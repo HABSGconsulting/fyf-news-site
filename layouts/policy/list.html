@@ -12,106 +12,591 @@
 {{- end }}
 {{- $sorted := sort $cards "Date" "desc" }}
 
+{{- /* Distinct active calendar days (YYYY-MM-DD), newest first */}}
 {{- $distinctDays := slice }}
+{{- $dayMeta := slice }}
+{{- $decisionTypes := slice }}
 {{- range $sorted }}
   {{- $d := .Date | time.Format "2006-01-02" }}
-  {{- if not (in $distinctDays $d) }}{{ $distinctDays = $distinctDays | append $d }}{{ end }}
+  {{- if not (in $distinctDays $d) }}
+    {{- $distinctDays = $distinctDays | append $d }}
+    {{- $dayMeta = $dayMeta | append (dict "iso" $d "dow" (.Date | time.Format "Mon") "dayNum" (.Date | time.Format "2") "mon" (.Date | time.Format "Jan") "full" (.Date | time.Format "Monday, 2 January 2006")) }}
+  {{- end }}
+  {{- $dt := .Params.decision_type | default "" }}
+  {{- if and (ne $dt "") (not (in $decisionTypes $dt)) }}
+    {{- $decisionTypes = $decisionTypes | append $dt }}
+  {{- end }}
 {{- end }}
-{{- $top3Days := first $homeDays $distinctDays }}
+{{- $calendarDays := first $homeDays $dayMeta }}
+{{- $decisionTypes = sort $decisionTypes }}
 
-<section class="nd-hero nd-hero--policy">
-  <div class="fyf-wrap nd-hero-inner">
-    <div>
-      <span class="nd-kicker">{{ if $isHindi }}पॉलिसी और नियामक डेस्क{{ else }}Policy &amp; Regulatory Desk{{ end }}</span>
-      <h1>{{ if $isHindi }}नीतिगत और नियामक निर्णय — स्पष्ट संदर्भ के साथ{{ else }}Government &amp; regulatory decisions in plain investor context.{{ end }}</h1>
-      <p class="nd-lead">
-        {{ if $isHindi }}मंत्रालयों और नियामकों की घोषणाओं का प्रभाव, कार्यप्रणाली और आगे की दिशा।{{ else }}Structured breakdown of context, impact mechanism, and forward horizon across policy dispatches.{{ end }}
-      </p>
-    </div>
-    <div class="nd-hero-actions">
-      <a class="nd-btn nd-btn--primary" href="{{ if $isHindi }}/hi/{{ else }}/{{ end }}">{{ if $isHindi }}← न्यूज़ डेस्क{{ else }}← News Desk{{ end }}</a>
-    </div>
-  </div>
-</section>
+{{- /* Build clean JSON payload for Policy Desk (cap JSON to latest 30 active days to keep page fast) */}}
+{{- $allowedJsonDays := first 30 $distinctDays }}
+{{- $policyJson := slice }}
+{{- range $sorted }}
+  {{- $dayIso := .Date | time.Format "2006-01-02" }}
+  {{- if in $allowedJsonDays $dayIso }}
+    {{- $p := .Params }}
+    {{- $policyJson = $policyJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "title" .Title "ministry" ($p.ministry | default "Government of India") "decisionType" ($p.decision_type | default "Policy") "horizon" ($p.horizon | default "") "sentiment" ($p.sentiment | default "neutral") "score" ($p.relevance_score | default 6) "materiality" ($p.materiality_flag | default false) "sourceUrl" ($p.source_url | default "") "context" ($p.context_and_trigger | default "") "mechanism" ($p.mechanism_of_impact | default "") "outlook" ($p.forward_outlook | default "") "personas" ($p.personas_affected | default slice) "sectors" ($p.sectors_affected | default slice)) }}
+  {{- end }}
+{{- end }}
 
-<section class="fyf-wrap nd-section">
-  <div class="nd-toolbar">
-    <div class="nd-window-switch" role="group" aria-label="Policy window">
-      <button type="button" class="nd-win-btn is-active" id="polBtn3d">{{ if $isHindi }}नवीनतम {{ $homeDays }} दिन{{ else }}Latest {{ $homeDays }} Days{{ end }}</button>
-      <button type="button" class="nd-win-btn" id="polBtnAll">{{ if $isHindi }}सभी उपलब्ध ({{ len $sorted }}){{ else }}All Active ({{ len $sorted }}){{ end }}</button>
+<!-- Policy Desk Masthead + 3-Day Desk Calendar -->
+<section class="nd-edition-hero nd-edition-hero--policy">
+  <div class="fyf-wrap nd-edition-grid">
+    <div class="nd-edition-copy">
+      <div class="nd-edition-meta-row">
+        <span class="nd-kicker">{{ if $isHindi }}पॉलिसी और नियामक डेस्क{{ else }}Policy &amp; Regulatory Desk{{ end }}</span>
+        <a class="nd-switch-desk-pill" href="{{ if $isHindi }}/hi/{{ else }}/{{ end }}">{{ if $isHindi }}← न्यूज़ डेस्क{{ else }}← News Desk{{ end }}</a>
+      </div>
+      <h1>{{ if $isHindi }}नीतिगत और नियामक निर्णय — स्पष्ट निवेशक संदर्भ के साथ{{ else }}Government &amp; regulatory decisions in plain investor context.{{ end }}</h1>
+      <p class="nd-lead">{{ if $isHindi }}शीर्ष 3 प्रमुख नीतिगत निर्णय ऊपर, दिन के अन्य निर्णय संदर्भ-प्रभाव-दिशा के साथ नीचे, और पिछले 2 दिन रेटिंग क्रम में।{{ else }}Three rotating lead policy briefs at the top, the rest of the day’s decisions with context, mechanism, and outlook below, and the previous two days stepped by relevance.{{ end }}</p>
     </div>
-    <div class="nd-filter-right">
-      <input id="polSearchInput" class="nd-search" type="search" placeholder="{{ if $isHindi }}मंत्रालय या नीति खोजें...{{ else }}Search ministry, policy, or sector...{{ end }}" autocomplete="off">
-    </div>
-  </div>
 
-  {{- if not $sorted }}
-    <div class="nd-empty"><p>{{ if $isHindi }}अभी कोई पॉलिसी कार्ड उपलब्ध नहीं है।{{ else }}No policy items published yet.{{ end }}</p></div>
-  {{- else }}
-    <div class="nd-policy-stack" id="policyList">
-      {{- range $sorted }}
-        {{- $day := .Date | time.Format "2006-01-02" }}
-        {{- $inTop3 := in $top3Days $day }}
-        {{- $ministry := .Params.ministry | default "" }}
-        {{- $dtype := .Params.decision_type | default "" }}
-        {{- $horizon := .Params.horizon | default "" }}
-        {{- $sentiment := .Params.sentiment | default "neutral" }}
-        {{- $score := .Params.relevance_score | default 0 }}
-        {{- $srcUrl := .Params.source_url | default "" }}
-        {{- $ctx := .Params.context_and_trigger | default "" }}
-        {{- $mech := .Params.mechanism_of_impact | default "" }}
-        {{- $fwd := .Params.forward_outlook | default "" }}
-        <article class="nd-policy-card"
-          data-in-top3="{{ if $inTop3 }}1{{ else }}0{{ end }}"
-          data-search="{{ lower .Title }} {{ lower $ministry }} {{ lower $dtype }} {{ lower $horizon }} {{ lower $ctx }} {{ lower $mech }} {{ lower $fwd }}"
-          {{ if not $inTop3 }}style="display:none"{{ end }}>
-          <div class="nd-card-top">
-            <span class="nd-time">{{ .Params.display_date | default (.Date | time.Format "02 Jan 2006, 03:04 PM") }}</span>
-            {{ with $ministry }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
-            {{ with $dtype }}<span class="nd-persona-tag">{{ . }}</span>{{ end }}
-            {{ with $horizon }}<span class="nd-horizon-tag">{{ . }}</span>{{ end }}
-            <span class="nd-sentiment nd-sentiment--{{ $sentiment }}">{{ upper $sentiment }}</span>
-            {{ if gt $score 0 }}<span class="nd-score">Relevance {{ $score }}/10</span>{{ end }}
-          </div>
-          <h2 class="nd-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-          <div class="nd-policy-blocks">
-            {{ with $ctx }}<p><strong>{{ if $isHindi }}पृष्ठभूमि:{{ else }}Context:{{ end }}</strong> {{ . }}</p>{{ end }}
-            {{ with $mech }}<p><strong>{{ if $isHindi }}प्रभाव तंत्र:{{ else }}Impact Mechanism:{{ end }}</strong> {{ . }}</p>{{ end }}
-            {{ with $fwd }}<p><strong>{{ if $isHindi }}आगे की दिशा:{{ else }}Forward Outlook:{{ end }}</strong> {{ . }}</p>{{ end }}
-          </div>
-          <div class="nd-card-foot">
-            <a href="{{ .RelPermalink }}">{{ if $isHindi }}पूरा विवरण पढ़ें →{{ else }}Read Full Brief →{{ end }}</a>
-            {{ if $srcUrl }}<a href="{{ $srcUrl }}" target="_blank" rel="noopener noreferrer">{{ if $isHindi }}आधिकारिक स्रोत ↗{{ else }}Official Source ↗{{ end }}</a>{{ end }}
-          </div>
-        </article>
+    {{- if $calendarDays }}
+    <div class="nd-desk-cal" role="tablist" aria-label="Select policy edition day">
+      {{- range $idx, $dm := $calendarDays }}
+      <button type="button" class="nd-cal-sheet{{ if eq $idx 0 }} is-active{{ end }}" data-pcal-day="{{ $dm.iso }}" role="tab" aria-selected="{{ if eq $idx 0 }}true{{ else }}false{{ end }}">
+        <span class="nd-cal-dow">{{ if eq $idx 0 }}{{ if $isHindi }}नवीनतम{{ else }}Latest{{ end }}{{ else }}{{ $dm.dow }}{{ end }}</span>
+        <strong class="nd-cal-num">{{ $dm.dayNum }}</strong>
+        <span class="nd-cal-mon">{{ $dm.mon }}</span>
+      </button>
       {{- end }}
     </div>
-  {{- end }}
+    {{- end }}
+  </div>
 </section>
 
+<!-- Neat 8/10 Decision Type Filter + 2/10 Shaded Search Bar -->
+<section class="nd-lens-band">
+  <div class="fyf-wrap">
+    <div class="nd-lens-deck">
+      <div class="nd-lens-left" id="polLensBar" role="group" aria-label="Filter by decision type">
+        <span class="nd-lens-title">{{ if $isHindi }}निर्णय प्रकार{{ else }}Decision Type{{ end }}</span>
+        <div class="nd-lens-pills">
+          <button type="button" class="nd-lens-pill is-active" data-plens="ALL">{{ if $isHindi }}सभी निर्णय{{ else }}All Decisions{{ end }}</button>
+          {{- range $decisionTypes }}
+            <button type="button" class="nd-lens-pill" data-plens="{{ . }}">{{ . }}</button>
+          {{- end }}
+        </div>
+      </div>
+      <div class="nd-lens-right">
+        <div class="nd-search-box">
+          <svg class="nd-search-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <input id="polQuickSearch" class="nd-deck-search" type="search" placeholder="{{ if $isHindi }}मंत्रालय या नीति खोजें...{{ else }}Search ministry or policy...{{ end }}" autocomplete="off">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Main 3-Tier Policy Stage -->
+<div class="fyf-wrap nd-edition-stage" id="polEditionStage">
+
+  <!-- TIER 1: Top 3 Rotating Policy Briefs -->
+  <section class="nd-tier nd-tier--leads" id="polTierLeads">
+    <div class="nd-tier-head">
+      <div>
+        <span class="nd-tier-eyebrow">{{ if $isHindi }}शीर्ष 3 नीतिगत निर्णय{{ else }}Top 3 Policy Briefs{{ end }}</span>
+        <h2 id="polActiveDayHeading">{{ with (index $calendarDays 0) }}{{ .full }}{{ end }}</h2>
+      </div>
+      <div class="nd-tier-actions">
+        <button type="button" class="nd-rotate-btn" id="polRotateBtn" style="display:none">
+          ↻ {{ if $isHindi }}अगले 3 निर्णय देखें{{ else }}Rotate Top 3{{ end }}
+        </button>
+        <button type="button" class="nd-mark-read-btn" id="polMarkDayReadBtn">
+          ✓ {{ if $isHindi }}दिन पढ़ा गया{{ else }}Mark Day Read{{ end }}
+        </button>
+      </div>
+    </div>
+    <div class="nd-leads-grid" id="polLeadsGrid"></div>
+  </section>
+
+  <!-- TIER 2: Rest of Selected Day (6-Cell Top Strip + 3-Col Context / Mechanism / Outlook) -->
+  <section class="nd-tier nd-tier--rest" id="polTierRest" style="display:none">
+    <div class="nd-tier-head">
+      <div>
+        <span class="nd-tier-eyebrow">{{ if $isHindi }}आज के अन्य नीतिगत निर्णय{{ else }}Rest of Today’s Policy Desk{{ end }}</span>
+        <h2>{{ if $isHindi }}अधिक विस्तार से{{ else }}More Policy Dispatches{{ end }}</h2>
+      </div>
+      <span class="nd-count-badge" id="polRestCount"></span>
+    </div>
+    <div class="nd-rest-stack" id="polRestStack"></div>
+  </section>
+
+  <!-- Empty State -->
+  <div class="nd-empty" id="polEditionEmpty" style="display:none">
+    <p>{{ if $isHindi }}इस फ़िल्टर से मेल खाने वाला कोई नीतिगत निर्णय नहीं मिला।{{ else }}No policy briefs match that filter or search.{{ end }}</p>
+    <button type="button" class="nd-btn nd-btn--ghost" id="polResetBtn">{{ if $isHindi }}फ़िल्टर रीसेट करें{{ else }}Reset Filters{{ end }}</button>
+  </div>
+
+  <!-- TIER 3: Previous 2 Days — Decision Type Left + Ascending Relevance Pyramid -->
+  <section class="nd-tier nd-tier--prev" id="polTierPrev" style="display:none">
+    <div class="nd-tier-head">
+      <div>
+        <span class="nd-tier-eyebrow">{{ if $isHindi }}पिछले 2 दिन · प्रासंगिकता क्रम में{{ else }}Previous 2 Days · Stepped by Relevance{{ end }}</span>
+        <h2>{{ if $isHindi }}हाल के नीतिगत निर्णय{{ else }}Recent Policy Archive{{ end }}</h2>
+      </div>
+      <button type="button" class="nd-link-btn" id="polToggleOlderBtn" style="display:none"></button>
+    </div>
+    <div class="nd-prev-groups" id="polPrevGroups"></div>
+  </section>
+</div>
+
+<!-- Slide-Over Paper Briefing Drawer (Policy) -->
+<div class="nd-drawer-backdrop" id="polDrawerBackdrop" hidden></div>
+<aside class="nd-drawer" id="polBriefDrawer" role="dialog" aria-modal="true" aria-labelledby="polDrawerTitle" hidden>
+  <div class="nd-drawer-head">
+    <span class="nd-drawer-desk-tag">{{ if $isHindi }}पॉलिसी डेस्क{{ else }}Policy Brief{{ end }}</span>
+    <div class="nd-drawer-head-right">
+      <a class="nd-drawer-full-link" id="polDrawerFullLink" href="#">{{ if $isHindi }}पूर्ण पृष्ठ ↗{{ else }}Full Page ↗{{ end }}</a>
+      <button type="button" class="nd-drawer-close" id="polDrawerClose" aria-label="Close policy brief">✕</button>
+    </div>
+  </div>
+  <div class="nd-drawer-body" id="polDrawerBody"></div>
+</aside>
+
+<script type="application/json" id="fyfPolicyData">{{ $policyJson | jsonify | safeJS }}</script>
+<script type="application/json" id="fyfPolicyCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
 <script>
 (function () {
-  var mode = "3d";
-  var b3 = document.getElementById("polBtn3d");
-  var ba = document.getElementById("polBtnAll");
-  var qEl = document.getElementById("polSearchInput");
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".nd-policy-card"));
+  var SITE_IS_HI = {{ if $isHindi }}true{{ else }}false{{ end }};
+  var allItems = [];
+  var calDays = [];
+  try { allItems = JSON.parse(document.getElementById("fyfPolicyData").textContent || "[]"); } catch (e) {}
+  try { calDays = JSON.parse(document.getElementById("fyfPolicyCalDays").textContent || "[]"); } catch (e) {}
 
-  function updatePol() {
-    var q = (qEl ? qEl.value : "").trim().toLowerCase();
-    var hasQ = !!q;
-    cards.forEach(function (c) {
-      var top3 = c.getAttribute("data-in-top3") === "1";
-      var wOk = (mode === "all") || hasQ || top3;
-      var qOk = !q || ((c.getAttribute("data-search") || "").indexOf(q) !== -1);
-      c.style.display = (wOk && qOk) ? "" : "none";
+  var activeDay = calDays.length ? calDays[0].iso : "";
+  var activeType = "ALL";
+  var searchQuery = "";
+  var rotateOffset = 0;
+  var showAllArchive = false;
+  var readIds = {};
+
+  function loadState() {
+    try {
+      var saved = JSON.parse(localStorage.getItem("fyf_policy_read_ids") || "[]");
+      if (Array.isArray(saved)) saved.forEach(function (id) { readIds[id] = true; });
+    } catch (e) {}
+  }
+  function saveReadIds() {
+    try { localStorage.setItem("fyf_policy_read_ids", JSON.stringify(Object.keys(readIds).slice(-300))); } catch (e) {}
+  }
+
+  function esc(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function shortMinistry(m) {
+    if (!m) return "Govt of India";
+    return String(m)
+      .replace(/^Ministry of\s+/i, "")
+      .replace(/^Department of\s+/i, "Dept. of ")
+      .replace(/\s+and\s+/gi, " & ");
+  }
+
+  function sourceDisplayName(url) {
+    if (!url) return "Official Release";
+    try {
+      var host = new URL(url).hostname.replace(/^www\./, "").toLowerCase();
+      var map = {
+        "pib.gov.in": "PIB",
+        "rbi.org.in": "RBI",
+        "sebi.gov.in": "SEBI",
+        "trai.gov.in": "TRAI",
+        "finmin.nic.in": "Finance Ministry",
+        "incometaxindia.gov.in": "Income Tax",
+        "mca.gov.in": "MCA"
+      };
+      if (map[host]) return map[host];
+      var parts = host.split(".");
+      var core = parts.length >= 2 ? parts[parts.length - 2] : host;
+      return core.toUpperCase();
+    } catch (e) {
+      return "Official Source";
+    }
+  }
+
+  function sentimentLabel(sent) {
+    var s = String(sent || "neutral").toLowerCase();
+    if (SITE_IS_HI) {
+      if (s === "positive") return "सकारात्मक";
+      if (s === "negative") return "नकारात्मक";
+      return "तटस्थ";
+    }
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+
+  function renderPips(score) {
+    var s = Math.max(0, Math.min(10, parseInt(score, 10) || 0));
+    var html = '<span class="nd-pips" title="Relevance ' + s + '/10">';
+    for (var i = 1; i <= 10; i++) {
+      var cls = i <= s ? (s >= 8 ? " is-high" : " is-on") : "";
+      html += '<i class="nd-pip' + cls + '"></i>';
+    }
+    html += '<em class="nd-pip-num">' + s + '/10</em></span>';
+    return html;
+  }
+
+  function matchesFilter(it) {
+    if (activeType !== "ALL" && it.decisionType !== activeType) return false;
+    if (searchQuery) {
+      var hay = (it.title + " " + it.ministry + " " + it.decisionType + " " + it.horizon + " " + it.context + " " + it.mechanism + " " + it.outlook).toLowerCase();
+      if (hay.indexOf(searchQuery) === -1) return false;
+    }
+    return true;
+  }
+
+  function rankForLeadRotation(list) {
+    if (!list.length) return [];
+    var copy = list.slice();
+    copy.sort(function (a, b) {
+      var aRead = readIds[a.id] ? 1 : 0;
+      var bRead = readIds[b.id] ? 1 : 0;
+      if (aRead !== bRead) return aRead - bRead;
+      var aMat = a.materiality ? 1 : 0;
+      var bMat = b.materiality ? 1 : 0;
+      if (aMat !== bMat) return bMat - aMat;
+      var sa = parseInt(a.score, 10) || 6;
+      var sb = parseInt(b.score, 10) || 6;
+      if (sa !== sb) return sb - sa;
+      return (b.ts || 0) - (a.ts || 0);
+    });
+    return copy;
+  }
+
+  // TIER 1: 6-Cell Architectural Policy Lead Card
+  function renderLeadCard(it) {
+    var isRead = !!readIds[it.id];
+    var sent = String(it.sentiment || "neutral").toLowerCase();
+    var scoreVal = parseInt(it.score, 10) || 6;
+    var pct = Math.max(20, Math.min(100, scoreVal * 10));
+    var minShort = shortMinistry(it.ministry);
+    return (
+      '<article class="nd-lead6' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-band3 nd-band3--top">' +
+          '<div class="nd-bcell nd-bcell--sent nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent)) + '</div>' +
+          '<div class="nd-bcell nd-bcell--rating" style="--r-pct:' + pct + '%"><span>' + scoreVal + '/10</span></div>' +
+          '<div class="nd-bcell nd-bcell--source" title="' + esc(it.horizon || "Policy") + '">' + esc(it.horizon || "Policy") + '</div>' +
+        '</div>' +
+        '<div class="nd-lead6-body">' +
+          '<h3 class="nd-lead6-title">' + esc(it.title) + '</h3>' +
+          (it.context ? '<p class="nd-lead6-desc">' + esc(it.context) + '</p>' : '') +
+        '</div>' +
+        '<div class="nd-band3 nd-band3--bot">' +
+          '<div class="nd-bcell nd-bcell--persona">' + esc(it.decisionType) + '</div>' +
+          '<div class="nd-bcell nd-bcell--cat" title="' + esc(it.ministry) + '">' + esc(minShort) + '</div>' +
+          '<div class="nd-bcell nd-bcell--go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</div>' +
+        '</div>' +
+      '</article>'
+    );
+  }
+
+  // TIER 2: Compact 6-Cell Top Strip + 3-Column Context | Impact Mechanism | Forward Outlook
+  function renderRestCard(it) {
+    var isRead = !!readIds[it.id];
+    var sent = String(it.sentiment || "neutral").toLowerCase();
+    var scoreVal = parseInt(it.score, 10) || 6;
+    var pct = Math.max(20, Math.min(100, scoreVal * 10));
+    var minShort = shortMinistry(it.ministry);
+    return (
+      '<article class="nd-rest6 nd-clickable-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-rest6-strip">' +
+          '<span class="nd-rs-cell nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent)) + '</span>' +
+          '<span class="nd-rs-cell nd-rs-rating" style="--r-pct:' + pct + '%">' + scoreVal + '/10</span>' +
+          '<span class="nd-rs-cell nd-rs-src" title="' + esc(it.horizon || "Policy") + '">' + esc(it.horizon || "Policy") + '</span>' +
+          '<span class="nd-rs-cell nd-rs-persona">' + esc(it.decisionType) + '</span>' +
+          '<span class="nd-rs-cell nd-rs-cat" title="' + esc(it.ministry) + '">' + esc(minShort) + '</span>' +
+          '<span class="nd-rs-cell nd-rs-go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</span>' +
+        '</div>' +
+        '<div class="nd-rest6-inner">' +
+          '<h3 class="nd-card-title">' + esc(it.title) + '</h3>' +
+          '<div class="nd-policy-tri">' +
+            '<div class="nd-ptri-col">' +
+              '<span class="nd-split-label">' + (SITE_IS_HI ? "पृष्ठभूमि" : "Context") + '</span>' +
+              '<p>' + esc(it.context) + '</p>' +
+            '</div>' +
+            '<div class="nd-ptri-col">' +
+              '<span class="nd-split-label">' + (SITE_IS_HI ? "प्रभाव तंत्र" : "Impact Mechanism") + '</span>' +
+              '<p>' + esc(it.mechanism) + '</p>' +
+            '</div>' +
+            '<div class="nd-ptri-col nd-ptri-col--outlook">' +
+              '<span class="nd-split-label nd-split-label--takeaway">' + (SITE_IS_HI ? "आगे की दिशा" : "Forward Outlook") + '</span>' +
+              '<p>' + esc(it.outlook) + '</p>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</article>'
+    );
+  }
+
+  // TIER 3: Decision Type Left + Headline (+ Ministry) + Ascending Relevance Pyramid Shading
+  function renderWireRow(it) {
+    var isRead = !!readIds[it.id];
+    var scoreVal = Math.max(1, Math.min(10, parseInt(it.score, 10) || 6));
+    var fillPct = Math.min(100, Math.max(24, (scoreVal - 2) * 12.5));
+    var tierCls = scoreVal >= 8 ? "is-tier-high" : (scoreVal >= 7 ? "is-tier-mid" : "is-tier-base");
+    var minShort = shortMinistry(it.ministry);
+    return (
+      '<button type="button" class="nd-pyr-row ' + tierCls + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" style="--pyr-w:' + fillPct + '%">' +
+        '<span class="nd-pyr-fill" aria-hidden="true"></span>' +
+        '<span class="nd-pyr-persona">' + esc(it.decisionType) + '</span>' +
+        '<span class="nd-pyr-title">' + esc(it.title) + ' <em class="nd-pyr-min">· ' + esc(minShort) + '</em></span>' +
+        '<span class="nd-pyr-score">' + scoreVal + '/10</span>' +
+      '</button>'
+    );
+  }
+
+  function renderEdition(animateFlip) {
+    var leadsSection = document.getElementById("polTierLeads");
+    var leadsGrid = document.getElementById("polLeadsGrid");
+    var restSection = document.getElementById("polTierRest");
+    var restStack = document.getElementById("polRestStack");
+    var restCount = document.getElementById("polRestCount");
+    var prevSection = document.getElementById("polTierPrev");
+    var prevGroups = document.getElementById("polPrevGroups");
+    var emptyEl = document.getElementById("polEditionEmpty");
+    var rotateBtn = document.getElementById("polRotateBtn");
+    var activeHeading = document.getElementById("polActiveDayHeading");
+    var toggleOlderBtn = document.getElementById("polToggleOlderBtn");
+
+    var filtered = allItems.filter(matchesFilter);
+    var dayItems = filtered.filter(function (it) { return it.day === activeDay; });
+
+    var calObj = calDays.filter(function (d) { return d.iso === activeDay; })[0];
+    if (activeHeading && calObj) activeHeading.textContent = calObj.full;
+
+    if (filtered.length === 0) {
+      leadsSection.style.display = "none";
+      restSection.style.display = "none";
+      prevSection.style.display = "none";
+      emptyEl.style.display = "";
+      return;
+    }
+    emptyEl.style.display = "none";
+
+    var rankedDay = rankForLeadRotation(dayItems);
+    var leadPool = rankedDay.slice();
+    if (leadPool.length < 3) {
+      var usedIds = {};
+      leadPool.forEach(function (x) { usedIds[x.id] = true; });
+      filtered.forEach(function (x) {
+        if (leadPool.length < 3 && !usedIds[x.id]) {
+          leadPool.push(x);
+          usedIds[x.id] = true;
+        }
+      });
+    }
+
+    var totalRotatable = rankedDay.length;
+    var leads = [];
+    if (totalRotatable > 3) {
+      var start = rotateOffset % totalRotatable;
+      for (var i = 0; i < 3; i++) {
+        leads.push(rankedDay[(start + i) % totalRotatable]);
+      }
+      rotateBtn.style.display = "";
+    } else {
+      leads = leadPool.slice(0, 3);
+      rotateBtn.style.display = "none";
+    }
+
+    var leadIdMap = {};
+    leads.forEach(function (x) { leadIdMap[x.id] = true; });
+
+    leadsSection.style.display = "";
+    leadsGrid.innerHTML = leads.map(renderLeadCard).join("");
+    if (animateFlip) {
+      leadsGrid.classList.remove("is-flipping");
+      void leadsGrid.offsetWidth;
+      leadsGrid.classList.add("is-flipping");
+    }
+
+    var restToday = dayItems.filter(function (it) { return !leadIdMap[it.id]; });
+    if (restToday.length > 0) {
+      restSection.style.display = "";
+      restCount.textContent = restToday.length + (SITE_IS_HI ? " अन्य निर्णय" : (restToday.length === 1 ? " more brief" : " more briefs"));
+      restStack.innerHTML = restToday.map(renderRestCard).join("");
+    } else {
+      restSection.style.display = "none";
+    }
+
+    var otherDays = [];
+    filtered.forEach(function (it) {
+      if (it.day !== activeDay && !leadIdMap[it.id] && otherDays.indexOf(it.day) === -1) {
+        otherDays.push(it.day);
+      }
+    });
+    var visiblePrevDays = showAllArchive ? otherDays : otherDays.slice(0, 2);
+    if (visiblePrevDays.length > 0) {
+      prevSection.style.display = "";
+      prevGroups.innerHTML = visiblePrevDays.map(function (dIso) {
+        var groupItems = filtered.filter(function (it) { return it.day === dIso && !leadIdMap[it.id]; });
+        groupItems.sort(function (a, b) {
+          var sa = parseInt(a.score, 10) || 6;
+          var sb = parseInt(b.score, 10) || 6;
+          if (sa !== sb) return sa - sb;
+          return (b.ts || 0) - (a.ts || 0);
+        });
+        var label = groupItems.length ? groupItems[0].dayFull : dIso;
+        return (
+          '<div class="nd-wire-day">' +
+            '<div class="nd-wire-day-head">' +
+              '<span>' + esc(label) + '</span>' +
+              '<em>' + groupItems.length + (SITE_IS_HI ? ' निर्णय' : ' briefs') + '</em>' +
+            '</div>' +
+            '<div class="nd-wire-list">' + groupItems.map(renderWireRow).join("") + '</div>' +
+          '</div>'
+        );
+      }).join("");
+
+      if (otherDays.length > 2) {
+        toggleOlderBtn.style.display = "";
+        toggleOlderBtn.textContent = showAllArchive
+          ? (SITE_IS_HI ? "केवल पिछले 2 दिन दिखाएँ" : "Show Last 2 Days Only")
+          : (SITE_IS_HI ? "पिछले 30 सक्रिय दिन देखें (" + otherDays.length + ")" : "View More Recent Days (" + otherDays.length + ")");
+      } else {
+        toggleOlderBtn.style.display = "none";
+      }
+    } else {
+      prevSection.style.display = "none";
+    }
+  }
+
+  // Slide-Over Policy Briefing Drawer
+  var backdrop = document.getElementById("polDrawerBackdrop");
+  var drawer = document.getElementById("polBriefDrawer");
+  var drawerBody = document.getElementById("polDrawerBody");
+  var drawerFullLink = document.getElementById("polDrawerFullLink");
+
+  function openDrawer(id) {
+    var it = allItems.filter(function (x) { return x.id === id; })[0];
+    if (!it) return;
+    readIds[it.id] = true;
+    saveReadIds();
+    if (drawerFullLink) drawerFullLink.href = it.url;
+
+    var pubName = sourceDisplayName(it.sourceUrl);
+    var waMsg = it.title + " (" + it.ministry + ") — " + (it.outlook || it.mechanism || "") + " " + it.permalink;
+
+    drawerBody.innerHTML =
+      '<div class="nd-card-top">' +
+        '<span class="nd-time">' + esc(it.dayFull) + '</span>' +
+        '<span class="nd-persona-tag">' + esc(it.decisionType) + '</span>' +
+        (it.horizon ? '<span class="nd-horizon-tag">' + esc(it.horizon) + '</span>' : '') +
+      '</div>' +
+      '<div class="nd-pol-ministry-line">' + esc(it.ministry) + '</div>' +
+      '<h2 class="nd-drawer-title" id="polDrawerTitle">' + esc(it.title) + '</h2>' +
+      '<div class="nd-drawer-meter">' + renderPips(it.score) +
+        '<span class="nd-sentiment nd-sentiment--' + esc(it.sentiment) + '">' + esc(sentimentLabel(it.sentiment)) + '</span>' +
+      '</div>' +
+      '<div class="nd-brief-box">' +
+        (it.context ? '<div class="nd-brief-row"><strong>' + (SITE_IS_HI ? 'पृष्ठभूमि:' : 'Context & Trigger:') + '</strong><p>' + esc(it.context) + '</p></div>' : '') +
+        (it.mechanism ? '<div class="nd-brief-row"><strong>' + (SITE_IS_HI ? 'प्रभाव तंत्र:' : 'Impact Mechanism:') + '</strong><p>' + esc(it.mechanism) + '</p></div>' : '') +
+        (it.outlook ? '<div class="nd-brief-row"><strong>' + (SITE_IS_HI ? 'आगे की दिशा:' : 'Forward Outlook:') + '</strong><p>' + esc(it.outlook) + '</p></div>' : '') +
+      '</div>' +
+      '<div class="nd-drawer-sources">' +
+        '<span class="nd-foot-label">' + (SITE_IS_HI ? 'आधिकारिक स्रोत व साझाकरण' : 'Official Source & Share') + '</span>' +
+        '<div class="nd-foot-links">' +
+          (it.sourceUrl ? '<a class="nd-source-pill" href="' + esc(it.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + (SITE_IS_HI ? "आधिकारिक विज्ञप्ति: " : "Read official release on ") + esc(pubName) + ' ↗</a>' : '') +
+          '<a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text=' + encodeURIComponent(waMsg) + '" target="_blank" rel="noopener noreferrer">' + (SITE_IS_HI ? "WhatsApp पर साझा करें ↗" : "Share on WhatsApp ↗") + '</a>' +
+        '</div>' +
+      '</div>';
+
+    backdrop.hidden = false;
+    drawer.hidden = false;
+    requestAnimationFrame(function () {
+      backdrop.classList.add("is-open");
+      drawer.classList.add("is-open");
+    });
+    document.body.style.overflow = "hidden";
+    renderEdition(false);
+  }
+
+  function closeDrawer() {
+    backdrop.classList.remove("is-open");
+    drawer.classList.remove("is-open");
+    document.body.style.overflow = "";
+    setTimeout(function () {
+      backdrop.hidden = true;
+      drawer.hidden = true;
+    }, 220);
+  }
+
+  loadState();
+
+  document.querySelectorAll("#polLensBar [data-plens]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activeType = btn.getAttribute("data-plens");
+      rotateOffset = 0;
+      document.querySelectorAll("#polLensBar [data-plens]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+      renderEdition(true);
+    });
+  });
+
+  document.querySelectorAll("[data-pcal-day]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activeDay = btn.getAttribute("data-pcal-day");
+      rotateOffset = 0;
+      document.querySelectorAll("[data-pcal-day]").forEach(function (b) {
+        var on = (b === btn);
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      renderEdition(true);
+    });
+  });
+
+  var rotBtn = document.getElementById("polRotateBtn");
+  if (rotBtn) rotBtn.addEventListener("click", function () { rotateOffset += 3; renderEdition(true); });
+
+  var markBtn = document.getElementById("polMarkDayReadBtn");
+  if (markBtn) {
+    markBtn.addEventListener("click", function () {
+      allItems.forEach(function (it) { if (it.day === activeDay) readIds[it.id] = true; });
+      saveReadIds();
+      markBtn.textContent = SITE_IS_HI ? "✓ पढ़ा हुआ चिह्नित" : "✓ Caught Up for Today";
+      markBtn.classList.add("is-done");
+      renderEdition(false);
     });
   }
 
-  if (b3) b3.addEventListener("click", function () { mode = "3d"; b3.classList.add("is-active"); if (ba) ba.classList.remove("is-active"); updatePol(); });
-  if (ba) ba.addEventListener("click", function () { mode = "all"; ba.classList.add("is-active"); if (b3) b3.classList.remove("is-active"); updatePol(); });
-  if (qEl) qEl.addEventListener("input", updatePol);
-  updatePol();
+  var qIn = document.getElementById("polQuickSearch");
+  if (qIn) qIn.addEventListener("input", function () { searchQuery = qIn.value.trim().toLowerCase(); rotateOffset = 0; renderEdition(false); });
+
+  var rstBtn = document.getElementById("polResetBtn");
+  if (rstBtn) {
+    rstBtn.addEventListener("click", function () {
+      activeType = "ALL";
+      searchQuery = "";
+      if (qIn) qIn.value = "";
+      document.querySelectorAll("#polLensBar [data-plens]").forEach(function (b) { b.classList.toggle("is-active", b.getAttribute("data-plens") === "ALL"); });
+      renderEdition(true);
+    });
+  }
+
+  var togOlder = document.getElementById("polToggleOlderBtn");
+  if (togOlder) togOlder.addEventListener("click", function () { showAllArchive = !showAllArchive; renderEdition(false); });
+
+  document.getElementById("polEditionStage").addEventListener("click", function (e) {
+    var target = e.target.closest("[data-open-id]");
+    if (target) { e.preventDefault(); openDrawer(target.getAttribute("data-open-id")); }
+  });
+  document.getElementById("polEditionStage").addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") {
+      var target = e.target.closest("[data-open-id]");
+      if (target) { e.preventDefault(); openDrawer(target.getAttribute("data-open-id")); }
+    }
+  });
+
+  document.getElementById("polDrawerClose").addEventListener("click", closeDrawer);
+  backdrop.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !drawer.hidden) closeDrawer(); });
+
+  renderEdition(false);
 })();
 </script>
 {{- end }}

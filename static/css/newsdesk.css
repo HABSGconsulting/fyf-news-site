@@ -1726,3 +1726,77 @@
     justify-self: start;
   }
 }
+
+
+/* ==========================================================================
+   PATCH v6 — UNIFIED POLICY DESK (3-COL CONTEXT/MECHANISM/OUTLOOK + POLISH)
+   ========================================================================== */
+.nd-switch-desk-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--fyf-ink);
+  background: var(--fyf-card);
+  border: 1px solid var(--fyf-line);
+  padding: 4px 11px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.nd-switch-desk-pill:hover { border-color: var(--fyf-teal); color: var(--fyf-teal-dark); }
+
+.nd-policy-tri {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #EFE9DD;
+  align-items: start;
+}
+.nd-ptri-col {
+  min-width: 0;
+}
+.nd-ptri-col p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--fyf-body);
+}
+.nd-ptri-col--outlook {
+  background: #FAF7F2;
+  border-left: 3px solid var(--fyf-teal);
+  border-radius: 8px;
+  padding: 10px 13px;
+}
+.nd-ptri-col--outlook p {
+  color: var(--fyf-ink);
+  font-weight: 500;
+}
+
+.nd-pyr-min {
+  font-style: normal;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--fyf-muted);
+}
+
+.nd-drawer-desk-tag {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--fyf-teal-dark);
+  background: var(--fyf-teal-soft);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+.nd-pol-ministry-line {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--fyf-teal-dark);
+  margin-top: 6px;
+}
+
+@media (max-width: 900px) {
+  .nd-policy-tri { grid-template-columns: 1fr; gap: 12px; }
+}
