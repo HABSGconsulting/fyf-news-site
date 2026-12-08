@@ -2,7 +2,9 @@ baseURL: "https://news.fundyourfreedom.in/"
 languageCode: "en-in"
 title: "News & Policy Desk · Fund Your Freedom"
 timeZone: "Asia/Kolkata"
-disableKinds: ["taxonomy", "term"]
+disableKinds:
+  - "taxonomy"
+  - "term"
 
 defaultContentLanguage: "en"
 defaultContentLanguageInSubdir: false
@@ -37,23 +39,21 @@ params:
   homePageDays: 3
   moreReadsMaxDays: 4
   retentionDays: 90
-
-  [params.subdomains]
-    main = "https://fundyourfreedom.in"
-    learn = "https://learn.fundyourfreedom.in"
-    storybooks = "https://storybooks.fundyourfreedom.in"
-    tools = "https://math.fundyourfreedom.in"
-    blog = "https://blog.fundyourfreedom.in"
-    books = "https://books.fundyourfreedom.in"
-    library = "https://library.fundyourfreedom.in"
-    news = "https://news.fundyourfreedom.in"
-    markets = "https://markets.fundyourfreedom.in"
-    data = "https://data.fundyourfreedom.in"
-
-  [params.social]
-    linkedin = "https://www.linkedin.com/in/akhilesh-gururani-a955ba367/"
-    youtube = "https://www.youtube.com/@MutualFundsGuide"
-    x = "https://x.com/_Mutual_Funds_"
+  subdomains:
+    main: "https://fundyourfreedom.in"
+    learn: "https://learn.fundyourfreedom.in"
+    storybooks: "https://storybooks.fundyourfreedom.in"
+    tools: "https://math.fundyourfreedom.in"
+    blog: "https://blog.fundyourfreedom.in"
+    books: "https://books.fundyourfreedom.in"
+    library: "https://library.fundyourfreedom.in"
+    news: "https://news.fundyourfreedom.in"
+    markets: "https://markets.fundyourfreedom.in"
+    data: "https://data.fundyourfreedom.in"
+  social:
+    linkedin: "https://www.linkedin.com/in/akhilesh-gururani-a955ba367/"
+    youtube: "https://www.youtube.com/@MutualFundsGuide"
+    x: "https://x.com/_Mutual_Funds_"
 
 languages:
   en:
@@ -63,22 +63,20 @@ languages:
     weight: 1
     title: "News & Policy Desk | Fund Your Freedom"
 
-    [[languages.en.menu.main]]
-      name = "News Desk"
-      url = "/"
-      weight: 1
-    [[languages.en.menu.main]]
-      name = "Policy Desk"
-      url = "/policy/"
-      weight: 2
-    [[languages.en.menu.main]]
-      name = "The Study"
-      url = "https://learn.fundyourfreedom.in/"
-      weight: 3
-    [[languages.en.menu.main]]
-      name = "Main Site"
-      url = "https://fundyourfreedom.in/"
-      weight: 4
+    menu:
+      main:
+        - name: "News Desk"
+          url: "/"
+          weight: 1
+        - name: "Policy Desk"
+          url: "/policy/"
+          weight: 2
+        - name: "The Study"
+          url: "https://learn.fundyourfreedom.in/"
+          weight: 3
+        - name: "Main Site"
+          url: "https://fundyourfreedom.in/"
+          weight: 4
 
   hi:
     languageName: "हिं"
@@ -87,22 +85,20 @@ languages:
     weight: 2
     title: "समाचार और पॉलिसी डेस्क | फंड योर फ्रीडम"
 
-    [[languages.hi.menu.main]]
-      name = "न्यूज़ डेस्क"
-      url = "/hi/"
-      weight: 1
-    [[languages.hi.menu.main]]
-      name = "पॉलिसी डेस्क"
-      url = "/hi/policy/"
-      weight: 2
-    [[languages.hi.menu.main]]
-      name = "अध्ययन (The Study)"
-      url = "https://learn.fundyourfreedom.in/"
-      weight: 3
-    [[languages.hi.menu.main]]
-      name = "मुख्य साइट"
-      url = "https://fundyourfreedom.in/"
-      weight: 4
+    menu:
+      main:
+        - name: "न्यूज़ डेस्क"
+          url: "/hi/"
+          weight: 1
+        - name: "पॉलिसी डेस्क"
+          url: "/hi/policy/"
+          weight: 2
+        - name: "अध्ययन (The Study)"
+          url: "https://learn.fundyourfreedom.in/"
+          weight: 3
+        - name: "मुख्य साइट"
+          url: "https://fundyourfreedom.in/"
+          weight: 4
 
 build:
   writeStats: false
