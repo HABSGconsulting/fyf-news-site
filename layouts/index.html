@@ -5,7 +5,7 @@
 {{- $homeDays := .Site.Params.homePageDays | default 3 }}
 {{- $moreMaxDays := .Site.Params.moreReadsMaxDays | default 4 }}
 
-{{- /* site.Sites[0] = EN site holds the full page pool in multilingual builds */}}
+{{- /* Unified EN page pool from site.Sites[0] */}}
 {{- $enNews := where (index site.Sites 0).RegularPages "Section" "news" }}
 {{- $impactPosts := slice }}
 {{- range $enNews }}
@@ -26,25 +26,42 @@
 {{- end }}
 {{- $sorted := sort $impactPosts "Date" "desc" }}
 
-{{- /* Collect distinct active calendar days (YYYY-MM-DD) in descending order */}}
+{{- /* Distinct active calendar days (YYYY-MM-DD), newest first */}}
 {{- $distinctDays := slice }}
+{{- $dayMeta := slice }}
 {{- range $sorted }}
   {{- $d := .Date | time.Format "2006-01-02" }}
   {{- if not (in $distinctDays $d) }}
     {{- $distinctDays = $distinctDays | append $d }}
+    {{- $dayMeta = $dayMeta | append (dict "iso" $d "dow" (.Date | time.Format "Mon") "dayNum" (.Date | time.Format "2") "mon" (.Date | time.Format "Jan") "full" (.Date | time.Format "Monday, 2 January 2006")) }}
   {{- end }}
 {{- end }}
+{{- $calendarDays := first $homeDays $dayMeta }}
 
-{{- $top3Days := first $homeDays $distinctDays }}
-{{- $threeDayPosts := slice }}
+{{- /* Build clean JSON payload for client-side Top 3 rotation, Desk Calendar, Lens filter, and Slide-Over Drawer */}}
+{{- $newsJson := slice }}
 {{- range $sorted }}
-  {{- $d := .Date | time.Format "2006-01-02" }}
-  {{- if in $top3Days $d }}
-    {{- $threeDayPosts = $threeDayPosts | append . }}
+  {{- $p := .Params }}
+  {{- $sc := $p.scoring | default dict }}
+  {{- $score := $sc.editorial_impact_score | default ($p.editorial_impact_score | default 5) }}
+  {{- $dayIso := .Date | time.Format "2006-01-02" }}
+  {{- $personaKey := $p.primary_persona | default "" }}
+  {{- $personaLbl := cond (ne $personaKey "") (index $personaLabels $personaKey | default ($personaKey | humanize | title)) "" }}
+  {{- $srcList := slice }}
+  {{- range ($p.source_links | default slice) }}
+    {{- $srcList = $srcList | append (dict "url" (.url | default "") "label" (.label | default "Source")) }}
   {{- end }}
+  {{- if and (eq (len $srcList) 0) ($p.source_url) }}
+    {{- $srcList = $srcList | append (dict "url" $p.source_url "label" "Source") }}
+  {{- end }}
+  {{- $learnList := slice }}
+  {{- range ($p.learn_links | default slice) }}
+    {{- $learnList = $learnList | append (dict "url" (.url | default "") "label" (.label | default "Read on The Study")) }}
+  {{- end }}
+  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "time" (.Date | time.Format "03:04 PM") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "advTpEn" ($p.advisor_talking_point_en | default "") "advTpHi" ($p.advisor_talking_point_hi | default "") "advOppEn" ($p.advisor_opportunity_en | default "") "advOppHi" ($p.advisor_opportunity_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList) }}
 {{- end }}
 
-{{- /* Collect More Reads YAML files & filter strictly to the latest 4 active days */}}
+{{- /* Capped More Reads: strictly last 4 active days, deduplicated by URL */}}
 {{- $allMoreReads := slice }}
 {{- $seenUrls := slice }}
 {{- $mrData := index site.Data "more-reads" | default dict }}
@@ -67,141 +84,123 @@
     {{- end }}
   {{- end }}
 {{- end }}
-
 {{- $mrSorted := sort $allMoreReads "day" "desc" }}
 {{- $mrDays := slice }}
 {{- range $mrSorted }}
-  {{- if and .day (not (in $mrDays .day)) }}
-    {{- $mrDays = $mrDays | append .day }}
-  {{- end }}
+  {{- if and .day (not (in $mrDays .day)) }}{{ $mrDays = $mrDays | append .day }}{{ end }}
 {{- end }}
 {{- $allowedMrDays := first $moreMaxDays $mrDays }}
 {{- $cappedMoreReads := slice }}
 {{- range $mrSorted }}
-  {{- if or (not .day) (in $allowedMrDays .day) }}
-    {{- $cappedMoreReads = $cappedMoreReads | append . }}
-  {{- end }}
+  {{- if or (not .day) (in $allowedMrDays .day) }}{{ $cappedMoreReads = $cappedMoreReads | append . }}{{ end }}
 {{- end }}
 
-<section class="nd-hero">
-  <div class="fyf-wrap nd-hero-inner">
-    <div>
-      <span class="nd-kicker">{{ if $isHindi }}लाइव न्यूज़ डेस्क · दिन में 4 बार अपडेट{{ else }}Live News Desk · Updated 4× Daily{{ end }}</span>
+<!-- Edition Masthead + Desk Calendar Strip -->
+<section class="nd-edition-hero">
+  <div class="fyf-wrap nd-edition-grid">
+    <div class="nd-edition-copy">
+      <div class="nd-edition-meta-row">
+        <span class="nd-kicker">{{ if $isHindi }}दैनिक एडिशन · दिन में 4–6 बार अपडेट{{ else }}Daily Edition · Refreshed Intraday{{ end }}</span>
+        <span class="nd-fresh-pill" id="ndNewSincePill" style="display:none"></span>
+      </div>
       <h1>{{ if $isHindi }}आज की वित्तीय खबरें आपके पैसे के लिए क्या मायने रखती हैं{{ else }}What today’s financial news means for your money.{{ end }}</h1>
-      <p class="nd-lead">
-        {{ if $isHindi }}प्रमुख पृष्ठ पर नवीनतम {{ $homeDays }} दिनों की चुनिंदा ख़बरें दिखती हैं — संक्षेप बाईं ओर और मुख्य निष्कर्ष दाईं ओर।{{ else }}Showing the latest {{ $homeDays }} active days of curated dispatches on the front page — summary on the left, key takeaway on the right.{{ end }}
-      </p>
+      <p class="nd-lead">{{ if $isHindi }}शीर्ष 3 प्रमुख ख़बरें हर अपडेट के साथ बदलती हैं, दिन की बाकी ख़बरें स्पष्ट संक्षेप के साथ नीचे हैं, और पिछले 2 दिन शांत संदर्भ के लिए।{{ else }}Three rotating lead briefs at the top, the rest of today’s dispatches right below with full context, and the previous two days tucked cleanly underneath.{{ end }}</p>
     </div>
-    <div class="nd-hero-actions">
-      <a class="nd-btn nd-btn--primary" href="{{ if $isHindi }}/hi/policy/{{ else }}/policy/{{ end }}">{{ if $isHindi }}पॉलिसी डेस्क देखें →{{ else }}Open Policy Desk →{{ end }}</a>
-      <a class="nd-btn nd-btn--ghost" href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">{{ if $isHindi }}अध्ययन (The Study) ↗{{ else }}The Study ↗{{ end }}</a>
+
+    {{- if $calendarDays }}
+    <div class="nd-desk-cal" role="tablist" aria-label="Select edition day">
+      {{- range $idx, $dm := $calendarDays }}
+      <button type="button" class="nd-cal-sheet{{ if eq $idx 0 }} is-active{{ end }}" data-cal-day="{{ $dm.iso }}" role="tab" aria-selected="{{ if eq $idx 0 }}true{{ else }}false{{ end }}">
+        <span class="nd-cal-dow">{{ if eq $idx 0 }}{{ if $isHindi }}नवीनतम{{ else }}Latest{{ end }}{{ else }}{{ $dm.dow }}{{ end }}</span>
+        <strong class="nd-cal-num">{{ $dm.dayNum }}</strong>
+        <span class="nd-cal-mon">{{ $dm.mon }}</span>
+      </button>
+      {{- end }}
+    </div>
+    {{- end }}
+  </div>
+</section>
+
+<!-- Sticky "My Lens" Persona Bar + Search -->
+<section class="nd-lens-band">
+  <div class="fyf-wrap nd-lens-inner">
+    <div class="nd-lens-pills" id="ndLensBar" role="group" aria-label="Filter by reader lens">
+      <span class="nd-lens-title">{{ if $isHindi }}मेरा दृष्टिकोण:{{ else }}My Lens:{{ end }}</span>
+      <button type="button" class="nd-lens-pill is-active" data-lens="ALL">{{ if $isHindi }}सभी पाठक{{ else }}All Readers{{ end }}</button>
+      {{- range $k, $v := $personaLabels }}
+        {{- if ne $k "hi" }}
+          <button type="button" class="nd-lens-pill" data-lens="{{ $k }}">{{ $v }}</button>
+        {{- end }}
+      {{- end }}
+    </div>
+    <div class="nd-lens-search-wrap">
+      <input id="ndQuickSearch" class="nd-search" type="search" placeholder="{{ if $isHindi }}ख़बर या विषय खोजें...{{ else }}Search headlines or concepts...{{ end }}" autocomplete="off">
     </div>
   </div>
 </section>
 
-<section class="fyf-wrap nd-section">
-  <div class="nd-toolbar">
-    <div class="nd-window-switch" role="group" aria-label="Feed window">
-      <button type="button" class="nd-win-btn is-active" id="btnLatest3Days" data-window="3d">
-        {{ if $isHindi }}नवीनतम {{ $homeDays }} दिन ({{ len $threeDayPosts }}){{ else }}Latest {{ $homeDays }} Days ({{ len $threeDayPosts }}){{ end }}
-      </button>
-      <button type="button" class="nd-win-btn" id="btnAllActive" data-window="all">
-        {{ if $isHindi }}सभी उपलब्ध ({{ len $sorted }}){{ else }}All Active ({{ len $sorted }}){{ end }}
-      </button>
-    </div>
+<!-- Main 4-Tier Newsroom Stage -->
+<div class="fyf-wrap nd-edition-stage" id="ndEditionStage">
 
-    <div class="nd-filter-right">
-      <select id="newsPersonaFilter" class="nd-select" aria-label="Filter by reader profile">
-        <option value="ALL">{{ if $isHindi }}सभी पाठक वर्ग{{ else }}All Reader Profiles{{ end }}</option>
-        {{- range $k, $v := $personaLabels }}
-          {{- if ne $k "hi" }}
-            <option value="{{ $k }}">{{ $v }}</option>
-          {{- end }}
-        {{- end }}
-      </select>
-      <input id="newsSearchInput" class="nd-search" type="search" placeholder="{{ if $isHindi }}ख़बर खोजें...{{ else }}Filter headlines or concepts...{{ end }}" autocomplete="off">
+  <!-- TIER 1: Top 3 Rotating Lead Stories -->
+  <section class="nd-tier nd-tier--leads" id="ndTierLeads">
+    <div class="nd-tier-head">
+      <div>
+        <span class="nd-tier-eyebrow" id="ndLeadsEyebrow">{{ if $isHindi }}शीर्ष 3 प्रमुख विश्लेषण{{ else }}Top 3 Lead Briefs{{ end }}</span>
+        <h2 id="ndActiveDayHeading">{{ with (index $calendarDays 0) }}{{ .full }}{{ end }}</h2>
+      </div>
+      <div class="nd-tier-actions">
+        <button type="button" class="nd-rotate-btn" id="ndRotateBtn" style="display:none" title="Cycle next 3 stories from this day">
+          ↻ {{ if $isHindi }}अगली 3 ख़बरें देखें{{ else }}Rotate Top 3{{ end }}
+        </button>
+        <button type="button" class="nd-mark-read-btn" id="ndMarkDayReadBtn">
+          ✓ {{ if $isHindi }}दिन पढ़ा गया{{ else }}Mark Day Read{{ end }}
+        </button>
+      </div>
     </div>
+    <div class="nd-leads-grid" id="ndLeadsGrid"></div>
+  </section>
+
+  <!-- TIER 2: Rest of Today (Higher Weightage Split Cards) -->
+  <section class="nd-tier nd-tier--rest" id="ndTierRest" style="display:none">
+    <div class="nd-tier-head">
+      <div>
+        <span class="nd-tier-eyebrow">{{ if $isHindi }}आज की अन्य महत्वपूर्ण ख़बरें{{ else }}Rest of Today’s Edition{{ end }}</span>
+        <h2 id="ndRestHeading">{{ if $isHindi }}अधिक विस्तार से{{ else }}More Dispatches Today{{ end }}</h2>
+      </div>
+      <span class="nd-count-badge" id="ndRestCount"></span>
+    </div>
+    <div class="nd-rest-stack" id="ndRestStack"></div>
+  </section>
+
+  <!-- Empty State when Search/Lens matches 0 items -->
+  <div class="nd-empty" id="ndEditionEmpty" style="display:none">
+    <p>{{ if $isHindi }}इस फ़िल्टर से मेल खाने वाली कोई ख़बर नहीं मिली।{{ else }}No dispatches match that lens or search. Try switching back to All Readers.{{ end }}</p>
+    <button type="button" class="nd-btn nd-btn--ghost" id="ndResetLensBtn">{{ if $isHindi }}फ़िल्टर रीसेट करें{{ else }}Reset Filters{{ end }}</button>
   </div>
 
-  {{- if not $sorted }}
-    <div class="nd-empty">
-      <p>{{ if $isHindi }}अभी कोई समाचार उपलब्ध नहीं है।{{ else }}No news items published yet.{{ end }}</p>
+  <!-- TIER 3: Previous 2 Days — Simple, Calm Wire at Bottom -->
+  <section class="nd-tier nd-tier--prev" id="ndTierPrev" style="display:none">
+    <div class="nd-tier-head">
+      <div>
+        <span class="nd-tier-eyebrow">{{ if $isHindi }}पिछले 2 दिन · संक्षिप्त संदर्भ{{ else }}Previous 2 Days · Quick Wire{{ end }}</span>
+        <h2>{{ if $isHindi }}हाल के दिनों की झलक{{ else }}In Case You Missed It{{ end }}</h2>
+      </div>
+      <button type="button" class="nd-link-btn" id="ndToggleOlderBtn" style="display:none"></button>
     </div>
-  {{- else }}
-    <div id="newsFeedContainer">
-      {{- $currentDay := "" }}
-      {{- range $idx, $page := $sorted }}
-        {{- $day := $page.Date | time.Format "2006-01-02" }}
-        {{- $inTop3 := in $top3Days $day }}
-        {{- if ne $day $currentDay }}
-          {{- if ne $currentDay "" }}</div></div>{{- end }}
-          <div class="nd-day-group{{ if not $inTop3 }} is-older-day{{ end }}" data-day="{{ $day }}"{{ if not $inTop3 }} style="display:none"{{ end }}>
-            <div class="nd-day-heading">{{ $page.Date | time.Format "Monday, 2 January 2006" }}</div>
-            <div class="nd-cards-list">
-          {{- $currentDay = $day }}
-        {{- end }}
+    <div class="nd-prev-groups" id="ndPrevGroups"></div>
+  </section>
 
-        {{- $sentiment := $page.Params.sentiment | default "neutral" }}
-        {{- $persona := $page.Params.primary_persona | default "" }}
-        {{- $uiLabel := cond (ne $persona "") (index $personaLabels $persona | default "") "" }}
-        {{- $scoring := $page.Params.scoring | default dict }}
-        {{- $score := $scoring.editorial_impact_score | default ($page.Params.editorial_impact_score | default 0) }}
-        {{- $cardTitle := cond (and $isHindi (ne ($page.Params.title_hi | default "") "")) ($page.Params.title_hi) ($page.Title) }}
-        {{- $whatTxt := cond (and $isHindi (ne ($page.Params.what_changes_hi | default "") "")) ($page.Params.what_changes_hi) ($page.Params.what_changes_en | default "") }}
-        {{- $doTxt := cond (and $isHindi (ne ($page.Params.action_command_hi | default "") "")) ($page.Params.action_command_hi) ($page.Params.action_command_en | default "") }}
-
-        <article class="nd-news-card"
-          data-day="{{ $day }}"
-          data-in-top3="{{ if $inTop3 }}1{{ else }}0{{ end }}"
-          data-persona="{{ $persona }}"
-          data-search="{{ lower $cardTitle }} {{ lower ($page.Params.category | default "") }} {{ lower $whatTxt }} {{ lower $doTxt }} {{ lower $uiLabel }}"
-          {{ if not $inTop3 }}style="display:none"{{ end }}>
-          <div class="nd-card-top">
-            <span class="nd-time">{{ $page.Date | time.Format "03:04 PM" }} IST</span>
-            {{ with $page.Params.category }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
-            {{ if $uiLabel }}<span class="nd-persona-tag">{{ $uiLabel }}</span>{{ end }}
-            <span class="nd-sentiment nd-sentiment--{{ $sentiment }}">{{ upper $sentiment }}</span>
-            {{ if gt $score 0 }}<span class="nd-score">Impact {{ $score }}/10</span>{{ end }}
-          </div>
-          <h2 class="nd-card-title"><a href="{{ $page.RelPermalink }}">{{ $cardTitle }}</a></h2>
-
-          {{- if and $whatTxt $doTxt }}
-          <div class="nd-card-split">
-            <div class="nd-split-summary">
-              <span class="nd-split-label">{{ if $isHindi }}क्या बदलता है{{ else }}Summary{{ end }}</span>
-              <p>{{ $whatTxt }}</p>
-            </div>
-            <div class="nd-split-takeaway">
-              <span class="nd-split-label nd-split-label--takeaway">{{ if $isHindi }}मुख्य निष्कर्ष{{ else }}Key Takeaway{{ end }}</span>
-              <p>{{ $doTxt }}</p>
-            </div>
-          </div>
-          {{- else if $whatTxt }}
-          <p class="nd-card-summary">{{ $whatTxt }}</p>
-          {{- else if $doTxt }}
-          <p class="nd-card-action"><strong>{{ if $isHindi }}मुख्य निष्कर्ष:{{ else }}Key Takeaway:{{ end }}</strong> {{ $doTxt }}</p>
-          {{- end }}
-        </article>
-      {{- end }}
-      {{- if ne $currentDay "" }}</div></div>{{- end }}
-    </div>
-
-    <div id="newsEmptyFilter" class="nd-empty" style="display:none">
-      <p>{{ if $isHindi }}इस फ़िल्टर से मेल खाने वाली कोई ख़बर नहीं मिली।{{ else }}No news items match the current filter. Try switching to All Active or clearing your search.{{ end }}</p>
-    </div>
-  {{- end }}
-
-  {{- /* Capped 3-Column Quick Links Grid: strictly last 4 active days only */}}
+  <!-- TIER 4: Further Reading / Quick Links (3-Column, Capped to 4 Days) -->
   {{- if $cappedMoreReads }}
-  <div class="nd-more-reads" id="moreReadsSection">
+  <section class="nd-more-reads" id="moreReadsSection">
     <div class="nd-more-head">
       <div>
-        <h2>{{ if $isHindi }}संक्षिप्त लिंक (अधिकतम {{ $moreMaxDays }} दिन){{ else }}Quick Links &amp; Briefs (Last {{ $moreMaxDays }} Days){{ end }}</h2>
-        <p>{{ if $isHindi }}सीमित अवधि के संदर्भ लिंक — केवल पिछले {{ $moreMaxDays }} सक्रिय दिनों तक प्रदर्शित।{{ else }}Capped automatically to the most recent {{ $moreMaxDays }} active days so archive links never accumulate.{{ end }}</p>
+        <h2>{{ if $isHindi }}अतिरिक्त पठन · संक्षिप्त लिंक (अधिकतम {{ $moreMaxDays }} दिन){{ else }}Further Reading · Quick Links (Last {{ $moreMaxDays }} Days){{ end }}</h2>
+        <p>{{ if $isHindi }}सीमित अवधि के संदर्भ लिंक — केवल पिछले {{ $moreMaxDays }} सक्रिय दिनों तक प्रदर्शित।{{ else }}Capped automatically to the most recent {{ $moreMaxDays }} active days so links never pile up.{{ end }}</p>
       </div>
       <span class="nd-more-count">{{ len $cappedMoreReads }} {{ if eq (len $cappedMoreReads) 1 }}link{{ else }}links{{ end }}</span>
     </div>
-
     <div class="nd-quick-grid-3">
       {{- range $cappedMoreReads }}
       <a class="nd-quick-card" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
@@ -214,68 +213,608 @@
       </a>
       {{- end }}
     </div>
-  </div>
+  </section>
   {{- end }}
-</section>
+</div>
 
+<!-- Slide-Over Paper Briefing Drawer -->
+<div class="nd-drawer-backdrop" id="ndDrawerBackdrop" hidden></div>
+<aside class="nd-drawer" id="ndBriefDrawer" role="dialog" aria-modal="true" aria-labelledby="ndDrawerTitle" hidden>
+  <div class="nd-drawer-head">
+    <div class="nd-drawer-lang" id="ndDrawerLangToggle" style="display:none">
+      <button type="button" class="nd-dlang-btn is-active" data-dlang="en">EN</button>
+      <button type="button" class="nd-dlang-btn" data-dlang="hi">हिं</button>
+    </div>
+    <div class="nd-drawer-head-right">
+      <a class="nd-drawer-full-link" id="ndDrawerFullLink" href="#">{{ if $isHindi }}पूर्ण पृष्ठ ↗{{ else }}Full Page ↗{{ end }}</a>
+      <button type="button" class="nd-drawer-close" id="ndDrawerClose" aria-label="Close briefing">✕</button>
+    </div>
+  </div>
+  <div class="nd-drawer-body" id="ndDrawerBody"></div>
+</aside>
+
+<script type="application/json" id="fyfNewsData">{{ $newsJson | jsonify | safeJS }}</script>
+<script type="application/json" id="fyfCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
 <script>
 (function () {
-  var winMode = "3d";
-  var btn3d = document.getElementById("btnLatest3Days");
-  var btnAll = document.getElementById("btnAllActive");
-  var personaSel = document.getElementById("newsPersonaFilter");
-  var searchEl = document.getElementById("newsSearchInput");
-  var emptyEl = document.getElementById("newsEmptyFilter");
-  var dayGroups = Array.prototype.slice.call(document.querySelectorAll(".nd-day-group"));
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".nd-news-card"));
+  var SITE_IS_HI = {{ if $isHindi }}true{{ else }}false{{ end }};
+  var allItems = [];
+  var calDays = [];
+  try { allItems = JSON.parse(document.getElementById("fyfNewsData").textContent || "[]"); } catch (e) {}
+  try { calDays = JSON.parse(document.getElementById("fyfCalDays").textContent || "[]"); } catch (e) {}
 
-  function applyFilters() {
-    var pVal = personaSel ? personaSel.value : "ALL";
-    var q = (searchEl ? searchEl.value : "").trim().toLowerCase();
-    var hasActiveFilter = (pVal !== "ALL") || !!q;
-    var visibleCount = 0;
+  var activeDay = calDays.length ? calDays[0].iso : "";
+  var activeLens = "ALL";
+  var searchQuery = "";
+  var rotateOffset = 0;
+  var showAllArchive = false;
+  var readIds = {};
+  var lastVisitTs = 0;
+  var currentDrawerItem = null;
+  var drawerLang = SITE_IS_HI ? "hi" : "en";
 
-    dayGroups.forEach(function (grp) {
-      var dayCards = Array.prototype.slice.call(grp.querySelectorAll(".nd-news-card"));
-      var dayShown = 0;
-      dayCards.forEach(function (c) {
-        var inTop3 = c.getAttribute("data-in-top3") === "1";
-        var windowOk = (winMode === "all") || hasActiveFilter || inTop3;
-        var pOk = (pVal === "ALL") || (c.getAttribute("data-persona") === pVal);
-        var qOk = !q || ((c.getAttribute("data-search") || "").indexOf(q) !== -1);
-        if (windowOk && pOk && qOk) {
-          c.style.display = "";
-          dayShown++;
-          visibleCount++;
-        } else {
-          c.style.display = "none";
+  // LocalStorage helpers
+  function loadState() {
+    try {
+      var savedLens = localStorage.getItem("fyf_news_lens");
+      if (savedLens) activeLens = savedLens;
+      var savedRead = JSON.parse(localStorage.getItem("fyf_news_read_ids") || "[]");
+      if (Array.isArray(savedRead)) savedRead.forEach(function (id) { readIds[id] = true; });
+      lastVisitTs = parseInt(localStorage.getItem("fyf_news_last_visit") || "0", 10) || 0;
+    } catch (e) {}
+  }
+  function saveReadIds() {
+    try {
+      var arr = Object.keys(readIds).slice(-300);
+      localStorage.setItem("fyf_news_read_ids", JSON.stringify(arr));
+    } catch (e) {}
+  }
+  function recordVisit() {
+    try {
+      localStorage.setItem("fyf_news_last_visit", String(Math.floor(Date.now() / 1000)));
+    } catch (e) {}
+  }
+
+  function esc(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function sourceDisplayName(url, fallback) {
+    if (!url) return fallback || "Original Source";
+    try {
+      var host = new URL(url).hostname.replace(/^www\./, "").toLowerCase();
+      var map = {
+        "livemint.com": "Livemint",
+        "economictimes.indiatimes.com": "Economic Times",
+        "moneycontrol.com": "Moneycontrol",
+        "business-standard.com": "Business Standard",
+        "financialexpress.com": "Financial Express",
+        "thehindubusinessline.com": "BusinessLine",
+        "cnbctv18.com": "CNBC-TV18",
+        "ndtvprofit.com": "NDTV Profit",
+        "pib.gov.in": "PIB",
+        "rbi.org.in": "RBI",
+        "sebi.gov.in": "SEBI",
+        "amfiindia.com": "AMFI",
+        "reuters.com": "Reuters",
+        "bloomberg.com": "Bloomberg",
+        "indianexpress.com": "Indian Express",
+        "hindustantimes.com": "Hindustan Times",
+        "timesofindia.indiatimes.com": "Times of India"
+      };
+      if (map[host]) return map[host];
+      var parts = host.split(".");
+      var core = parts.length >= 2 ? parts[parts.length - 2] : host;
+      return core.charAt(0).toUpperCase() + core.slice(1);
+    } catch (e) {
+      return fallback || "Original Source";
+    }
+  }
+
+  function renderPips(score) {
+    var s = Math.max(0, Math.min(10, parseInt(score, 10) || 0));
+    var html = '<span class="nd-pips" title="Impact ' + s + '/10" aria-label="Impact ' + s + ' out of 10">';
+    for (var i = 1; i <= 10; i++) {
+      var cls = i <= s ? (s >= 8 ? " is-high" : " is-on") : "";
+      html += '<i class="nd-pip' + cls + '"></i>';
+    }
+    html += '<em class="nd-pip-num">' + s + '/10</em></span>';
+    return html;
+  }
+
+  function getTitle(it, useHi) { return (useHi && it.titleHi) ? it.titleHi : it.titleEn; }
+  function getWhat(it, useHi)  { return (useHi && it.whatHi)  ? it.whatHi  : it.whatEn; }
+  function getDo(it, useHi)    { return (useHi && it.doHi)    ? it.doHi    : it.doEn; }
+  function getWho(it, useHi)   { return (useHi && it.whoHi)   ? it.whoHi   : it.whoEn; }
+  function getAdvTp(it, useHi) { return (useHi && it.advTpHi) ? it.advTpHi : it.advTpEn; }
+  function getAdvOpp(it, useHi){ return (useHi && it.advOppHi)? it.advOppHi: it.advOppEn; }
+
+  function matchesFilter(it) {
+    if (activeLens !== "ALL" && it.persona !== activeLens) return false;
+    if (searchQuery) {
+      var hay = (it.titleEn + " " + it.titleHi + " " + it.whatEn + " " + it.doEn + " " + it.category + " " + it.personaLabel).toLowerCase();
+      if (hay.indexOf(searchQuery) === -1) return false;
+    }
+    return true;
+  }
+
+  // Morning-to-afternoon smart lead ranker:
+  // 1) Unread stories come first so returning readers immediately see fresh leads
+  // 2) Blend recency + impact score so later intraday runs naturally rotate into Top 3
+  function rankForLeadRotation(list) {
+    if (!list.length) return [];
+    var maxTs = list.reduce(function (m, x) { return Math.max(m, x.ts || 0); }, 0);
+    var copy = list.slice();
+    copy.sort(function (a, b) {
+      var aRead = readIds[a.id] ? 1 : 0;
+      var bRead = readIds[b.id] ? 1 : 0;
+      if (aRead !== bRead) return aRead - bRead;
+      var aRecencyBoost = Math.max(0, 2.5 - ((maxTs - (a.ts || 0)) / 14400)); // +2.5 for latest 4h run
+      var bRecencyBoost = Math.max(0, 2.5 - ((maxTs - (b.ts || 0)) / 14400));
+      var aRank = (parseFloat(a.score) || 5) + aRecencyBoost;
+      var bRank = (parseFloat(b.score) || 5) + bRecencyBoost;
+      if (Math.abs(bRank - aRank) > 0.05) return bRank - aRank;
+      return (b.ts || 0) - (a.ts || 0);
+    });
+    return copy;
+  }
+
+  function renderLeadCard(it, rankNum) {
+    var title = getTitle(it, SITE_IS_HI);
+    var what = getWhat(it, SITE_IS_HI);
+    var isRead = !!readIds[it.id];
+    var isNew = lastVisitTs > 0 && (it.ts || 0) > lastVisitTs && !isRead;
+    var srcLabel = (it.sources && it.sources.length) ? sourceDisplayName(it.sources[0].url, it.sources[0].label) : "";
+    return (
+      '<article class="nd-lead-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-lead-top">' +
+          '<span class="nd-lead-rank">0' + rankNum + '</span>' +
+          '<span class="nd-time">' + esc(it.time) + ' IST</span>' +
+          (isNew ? '<span class="nd-new-dot">NEW</span>' : '') +
+          '<span class="nd-sentiment nd-sentiment--' + esc(it.sentiment) + '">' + esc(it.sentiment) + '</span>' +
+        '</div>' +
+        '<h3 class="nd-lead-title">' + esc(title) + '</h3>' +
+        (what ? '<p class="nd-lead-hook">' + esc(what) + '</p>' : '') +
+        '<div class="nd-lead-meta">' +
+          (it.personaLabel ? '<span class="nd-persona-tag">' + esc(it.personaLabel) + '</span>' : '') +
+          '<span class="nd-cat-tag">' + esc(it.category) + '</span>' +
+        '</div>' +
+        '<div class="nd-lead-foot">' +
+          renderPips(it.score) +
+          '<span class="nd-open-cue">' + (srcLabel ? esc(srcLabel) + ' · ' : '') + (SITE_IS_HI ? 'पढ़ें →' : 'Brief →') + '</span>' +
+        '</div>' +
+      '</article>'
+    );
+  }
+
+  function renderRestCard(it) {
+    var title = getTitle(it, SITE_IS_HI);
+    var what = getWhat(it, SITE_IS_HI);
+    var doTxt = getDo(it, SITE_IS_HI);
+    var isRead = !!readIds[it.id];
+    var isNew = lastVisitTs > 0 && (it.ts || 0) > lastVisitTs && !isRead;
+    return (
+      '<article class="nd-news-card nd-clickable-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-card-top">' +
+          '<span class="nd-time">' + esc(it.time) + ' IST</span>' +
+          (isNew ? '<span class="nd-new-dot">NEW</span>' : '') +
+          '<span class="nd-cat-tag">' + esc(it.category) + '</span>' +
+          (it.personaLabel ? '<span class="nd-persona-tag">' + esc(it.personaLabel) + '</span>' : '') +
+          '<span class="nd-sentiment nd-sentiment--' + esc(it.sentiment) + '">' + esc(it.sentiment) + '</span>' +
+          '<span class="nd-score-wrap">' + renderPips(it.score) + '</span>' +
+        '</div>' +
+        '<h3 class="nd-card-title">' + esc(title) + '</h3>' +
+        '<div class="nd-card-split">' +
+          '<div class="nd-split-summary">' +
+            '<span class="nd-split-label">' + (SITE_IS_HI ? 'क्या बदलता है' : 'Summary') + '</span>' +
+            '<p>' + esc(what) + '</p>' +
+          '</div>' +
+          '<div class="nd-split-takeaway">' +
+            '<span class="nd-split-label nd-split-label--takeaway">' + (SITE_IS_HI ? 'मुख्य निष्कर्ष' : 'Key Takeaway') + '</span>' +
+            '<p>' + esc(doTxt) + '</p>' +
+          '</div>' +
+        '</div>' +
+      '</article>'
+    );
+  }
+
+  function renderWireRow(it) {
+    var title = getTitle(it, SITE_IS_HI);
+    var isRead = !!readIds[it.id];
+    return (
+      '<button type="button" class="nd-wire-row' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '">' +
+        '<span class="nd-wire-dot nd-sentiment--' + esc(it.sentiment) + '" aria-hidden="true"></span>' +
+        '<span class="nd-wire-time">' + esc(it.time) + '</span>' +
+        '<span class="nd-wire-title">' + esc(title) + '</span>' +
+        (it.personaLabel ? '<span class="nd-wire-persona">' + esc(it.personaLabel) + '</span>' : '') +
+        '<span class="nd-wire-score">' + esc(it.score) + '/10</span>' +
+      '</button>'
+    );
+  }
+
+  function renderEdition(animateFlip) {
+    var stage = document.getElementById("ndEditionStage");
+    var leadsSection = document.getElementById("ndTierLeads");
+    var leadsGrid = document.getElementById("ndLeadsGrid");
+    var restSection = document.getElementById("ndTierRest");
+    var restStack = document.getElementById("ndRestStack");
+    var restCount = document.getElementById("ndRestCount");
+    var prevSection = document.getElementById("ndTierPrev");
+    var prevGroups = document.getElementById("ndPrevGroups");
+    var emptyEl = document.getElementById("ndEditionEmpty");
+    var rotateBtn = document.getElementById("ndRotateBtn");
+    var activeHeading = document.getElementById("ndActiveDayHeading");
+    var toggleOlderBtn = document.getElementById("ndToggleOlderBtn");
+
+    var filtered = allItems.filter(matchesFilter);
+    var dayItems = filtered.filter(function (it) { return it.day === activeDay; });
+
+    // Update active day heading
+    var calObj = calDays.filter(function (d) { return d.iso === activeDay; })[0];
+    if (activeHeading && calObj) activeHeading.textContent = calObj.full;
+
+    // Show "New since last visit" pill if returning visitor
+    var newPill = document.getElementById("ndNewSincePill");
+    if (newPill && lastVisitTs > 0) {
+      var newCount = allItems.filter(function (it) { return (it.ts || 0) > lastVisitTs && !readIds[it.id]; }).length;
+      if (newCount > 0) {
+        newPill.textContent = newCount + (SITE_IS_HI ? " नई ख़बरें पिछली विज़िट के बाद" : " new since your last visit");
+        newPill.style.display = "";
+      } else {
+        newPill.style.display = "none";
+      }
+    }
+
+    if (filtered.length === 0) {
+      leadsSection.style.display = "none";
+      restSection.style.display = "none";
+      prevSection.style.display = "none";
+      emptyEl.style.display = "";
+      return;
+    }
+    emptyEl.style.display = "none";
+
+    // Rank selected day's items for Top 3 rotation
+    var rankedDay = rankForLeadRotation(dayItems);
+    // If active day has < 3 matching items (e.g., early morning 6 AM run), smoothly top up from next most recent filtered items
+    var leadPool = rankedDay.slice();
+    if (leadPool.length < 3) {
+      var usedIds = {};
+      leadPool.forEach(function (x) { usedIds[x.id] = true; });
+      filtered.forEach(function (x) {
+        if (leadPool.length < 3 && !usedIds[x.id]) {
+          leadPool.push(x);
+          usedIds[x.id] = true;
         }
       });
-      grp.style.display = dayShown > 0 ? "" : "none";
-    });
+    }
 
-    if (emptyEl) emptyEl.style.display = visibleCount === 0 ? "" : "none";
+    // Apply user rotation offset cleanly across today's stories
+    var totalRotatable = rankedDay.length;
+    var leads = [];
+    if (totalRotatable > 3) {
+      var start = rotateOffset % totalRotatable;
+      for (var i = 0; i < 3; i++) {
+        leads.push(rankedDay[(start + i) % totalRotatable]);
+      }
+      rotateBtn.style.display = "";
+    } else {
+      leads = leadPool.slice(0, 3);
+      rotateBtn.style.display = "none";
+    }
+
+    var leadIdMap = {};
+    leads.forEach(function (x) { leadIdMap[x.id] = true; });
+
+    // Tier 1: Top 3 Rotating Leads
+    leadsSection.style.display = "";
+    leadsGrid.innerHTML = leads.map(function (it, idx) { return renderLeadCard(it, idx + 1); }).join("");
+    if (animateFlip) {
+      leadsGrid.classList.remove("is-flipping");
+      void leadsGrid.offsetWidth;
+      leadsGrid.classList.add("is-flipping");
+    }
+
+    // Tier 2: Rest of Today (remaining stories from activeDay, newest first, higher weightage)
+    var restToday = dayItems.filter(function (it) { return !leadIdMap[it.id]; });
+    if (restToday.length > 0) {
+      restSection.style.display = "";
+      restCount.textContent = restToday.length + (SITE_IS_HI ? " अन्य ख़बरें" : (restToday.length === 1 ? " more dispatch" : " more dispatches"));
+      restStack.innerHTML = restToday.map(renderRestCard).join("");
+    } else {
+      restSection.style.display = "none";
+    }
+
+    // Tier 3: Previous 2 Days (simple, calm compact wire at the bottom)
+    var otherDays = [];
+    filtered.forEach(function (it) {
+      if (it.day !== activeDay && !leadIdMap[it.id] && otherDays.indexOf(it.day) === -1) {
+        otherDays.push(it.day);
+      }
+    });
+    var visiblePrevDays = showAllArchive ? otherDays : otherDays.slice(0, 2);
+    if (visiblePrevDays.length > 0) {
+      prevSection.style.display = "";
+      var htmlPrev = visiblePrevDays.map(function (dIso) {
+        var groupItems = filtered.filter(function (it) { return it.day === dIso && !leadIdMap[it.id]; });
+        var label = groupItems.length ? groupItems[0].dayFull : dIso;
+        return (
+          '<div class="nd-wire-day">' +
+            '<div class="nd-wire-day-head">' +
+              '<span>' + esc(label) + '</span>' +
+              '<em>' + groupItems.length + (SITE_IS_HI ? ' ख़बरें' : ' items') + '</em>' +
+            '</div>' +
+            '<div class="nd-wire-list">' + groupItems.map(renderWireRow).join("") + '</div>' +
+          '</div>'
+        );
+      }).join("");
+      prevGroups.innerHTML = htmlPrev;
+
+      if (otherDays.length > 2) {
+        toggleOlderBtn.style.display = "";
+        toggleOlderBtn.textContent = showAllArchive
+          ? (SITE_IS_HI ? "केवल पिछले 2 दिन दिखाएँ" : "Show Last 2 Days Only")
+          : (SITE_IS_HI ? "सभी सक्रिय दिन देखें (" + otherDays.length + ")" : "View All Active Days (" + otherDays.length + ")");
+      } else {
+        toggleOlderBtn.style.display = "none";
+      }
+    } else {
+      prevSection.style.display = "none";
+    }
   }
 
-  if (btn3d) {
-    btn3d.addEventListener("click", function () {
-      winMode = "3d";
-      btn3d.classList.add("is-active");
-      if (btnAll) btnAll.classList.remove("is-active");
-      applyFilters();
+  // Slide-Over Briefing Drawer
+  var backdrop = document.getElementById("ndDrawerBackdrop");
+  var drawer = document.getElementById("ndBriefDrawer");
+  var drawerBody = document.getElementById("ndDrawerBody");
+  var drawerFullLink = document.getElementById("ndDrawerFullLink");
+  var drawerLangWrap = document.getElementById("ndDrawerLangToggle");
+
+  function renderDrawerContent() {
+    if (!currentDrawerItem) return;
+    var it = currentDrawerItem;
+    var useHi = (drawerLang === "hi");
+    var title = getTitle(it, useHi);
+    var who = getWho(it, useHi);
+    var what = getWhat(it, useHi);
+    var doTxt = getDo(it, useHi);
+    var advTp = getAdvTp(it, useHi);
+    var advOpp = getAdvOpp(it, useHi);
+    var hasAdv = !!(advTp || advOpp);
+    var waCap = it.waCaption || title;
+    var waMsg = advTp ? (waCap + "\n\n" + advTp + "\n" + it.permalink) : (waCap + "\n" + it.permalink);
+
+    var sourcesHtml = "";
+    if (it.sources && it.sources.length) {
+      sourcesHtml = it.sources.map(function (s) {
+        var pub = sourceDisplayName(s.url, s.label);
+        return '<a class="nd-source-pill" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' +
+          (useHi ? "पूरा लेख पढ़ें: " : "Read full report on ") + esc(pub) + ' ↗</a>';
+      }).join("");
+    }
+
+    var learnHtml = "";
+    if (it.learnLinks && it.learnLinks.length) {
+      learnHtml = '<div class="nd-drawer-learn"><span class="nd-foot-label">' +
+        (useHi ? 'अध्ययन (The Study) में आगे पढ़ें' : 'Go Deeper in The Study') + '</span><div class="nd-foot-links">' +
+        it.learnLinks.map(function (l) {
+          return '<a class="nd-source-pill nd-source-pill--study" href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label) + ' ↗</a>';
+        }).join("") + '</div></div>';
+    }
+
+    var advisorHtml = "";
+    if (hasAdv) {
+      advisorHtml =
+        '<div class="nd-wa-studio">' +
+          '<div class="nd-wa-studio-head">' +
+            '<strong>' + (useHi ? 'सलाहकार WhatsApp स्टूडियो (For Advisors)' : 'For Advisors · WhatsApp Forward Studio') + '</strong>' +
+          '</div>' +
+          '<div class="nd-wa-bubble">' +
+            '<p class="nd-wa-bubble-text">' + esc(advTp || waCap) + '</p>' +
+            (advOpp ? '<div class="nd-wa-opp"><strong>' + (useHi ? 'संवाद अवसर: ' : 'Client Opportunity: ') + '</strong>' + esc(advOpp) + '</div>' : '') +
+          '</div>' +
+          '<div class="nd-adv-actions">' +
+            '<a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text=' + encodeURIComponent(waMsg) + '" target="_blank" rel="noopener noreferrer">' +
+              (useHi ? 'WhatsApp पर भेजें ↗' : 'Forward on WhatsApp ↗') +
+            '</a>' +
+            '<button type="button" class="nd-copy-btn" id="ndDrawerCopyBtn">' + (useHi ? 'संदेश कॉपी करें' : 'Copy Note') + '</button>' +
+            '<span class="nd-copy-status" id="ndDrawerCopyStatus"></span>' +
+          '</div>' +
+        '</div>';
+    }
+
+    drawerBody.innerHTML =
+      '<div class="nd-card-top">' +
+        '<span class="nd-time">' + esc(it.dayFull) + ' · ' + esc(it.time) + ' IST</span>' +
+        '<span class="nd-cat-tag">' + esc(it.category) + '</span>' +
+        (it.horizon ? '<span class="nd-horizon-tag">' + esc(it.horizon) + '</span>' : '') +
+        (it.behavioralRisk ? '<span class="nd-horizon-tag">' + (useHi ? 'व्यवहार जोखिम: ' : 'Behavioral Risk: ') + esc(it.behavioralRisk) + '</span>' : '') +
+      '</div>' +
+      '<h2 class="nd-drawer-title" id="ndDrawerTitle">' + esc(title) + '</h2>' +
+      '<div class="nd-drawer-meter">' + renderPips(it.score) +
+        (it.personaLabel ? '<span class="nd-persona-tag">' + esc(it.personaLabel) + '</span>' : '') +
+      '</div>' +
+      '<div class="nd-brief-box">' +
+        (who ? '<div class="nd-brief-row"><strong>' + (useHi ? 'प्रभावित वर्ग:' : 'Who Is Affected:') + '</strong><p>' + esc(who) + '</p></div>' : '') +
+        (what ? '<div class="nd-brief-row"><strong>' + (useHi ? 'क्या बदलता है:' : 'What Changes:') + '</strong><p>' + esc(what) + '</p></div>' : '') +
+        (doTxt ? '<div class="nd-brief-row"><strong>' + (useHi ? 'मुख्य निष्कर्ष:' : 'Key Takeaway:') + '</strong><p>' + esc(doTxt) + '</p></div>' : '') +
+      '</div>' +
+      advisorHtml +
+      learnHtml +
+      '<div class="nd-drawer-sources">' +
+        '<span class="nd-foot-label">' + (useHi ? 'मूल स्रोत' : 'Original Source') + '</span>' +
+        '<div class="nd-foot-links">' + (sourcesHtml || '<span class="nd-muted-note">Source link not listed</span>') + '</div>' +
+      '</div>';
+
+    var cBtn = document.getElementById("ndDrawerCopyBtn");
+    var cStat = document.getElementById("ndDrawerCopyStatus");
+    if (cBtn) {
+      cBtn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(waMsg).then(function () { if (cStat) cStat.textContent = "Copied ✓"; });
+        }
+      });
+    }
+  }
+
+  function openDrawer(id) {
+    var it = allItems.filter(function (x) { return x.id === id; })[0];
+    if (!it) return;
+    currentDrawerItem = it;
+    readIds[it.id] = true;
+    saveReadIds();
+
+    var hasHi = !!(it.titleHi || it.whatHi);
+    drawerLang = (SITE_IS_HI && hasHi) ? "hi" : "en";
+    if (drawerLangWrap) {
+      drawerLangWrap.style.display = hasHi ? "inline-flex" : "none";
+      drawerLangWrap.querySelectorAll("[data-dlang]").forEach(function (b) {
+        b.classList.toggle("is-active", b.getAttribute("data-dlang") === drawerLang);
+      });
+    }
+    if (drawerFullLink) drawerFullLink.href = it.url;
+
+    renderDrawerContent();
+    backdrop.hidden = false;
+    drawer.hidden = false;
+    requestAnimationFrame(function () {
+      backdrop.classList.add("is-open");
+      drawer.classList.add("is-open");
+    });
+    document.body.style.overflow = "hidden";
+    renderEdition(false);
+  }
+
+  function closeDrawer() {
+    backdrop.classList.remove("is-open");
+    drawer.classList.remove("is-open");
+    document.body.style.overflow = "";
+    setTimeout(function () {
+      backdrop.hidden = true;
+      drawer.hidden = true;
+    }, 220);
+  }
+
+  // Wire events
+  loadState();
+
+  // Restore saved lens pill active state
+  document.querySelectorAll("#ndLensBar [data-lens]").forEach(function (btn) {
+    btn.classList.toggle("is-active", btn.getAttribute("data-lens") === activeLens);
+    btn.addEventListener("click", function () {
+      activeLens = btn.getAttribute("data-lens");
+      rotateOffset = 0;
+      try { localStorage.setItem("fyf_news_lens", activeLens); } catch (e) {}
+      document.querySelectorAll("#ndLensBar [data-lens]").forEach(function (b) {
+        b.classList.toggle("is-active", b === btn);
+      });
+      renderEdition(true);
+    });
+  });
+
+  // Desk Calendar tabs
+  document.querySelectorAll("[data-cal-day]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activeDay = btn.getAttribute("data-cal-day");
+      rotateOffset = 0;
+      document.querySelectorAll("[data-cal-day]").forEach(function (b) {
+        var on = (b === btn);
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      renderEdition(true);
+    });
+  });
+
+  // Rotate Top 3 button
+  var rotBtn = document.getElementById("ndRotateBtn");
+  if (rotBtn) {
+    rotBtn.addEventListener("click", function () {
+      rotateOffset += 3;
+      renderEdition(true);
     });
   }
-  if (btnAll) {
-    btnAll.addEventListener("click", function () {
-      winMode = "all";
-      btnAll.classList.add("is-active");
-      if (btn3d) btn3d.classList.remove("is-active");
-      applyFilters();
+
+  // Mark Day as Read ritual
+  var markBtn = document.getElementById("ndMarkDayReadBtn");
+  if (markBtn) {
+    markBtn.addEventListener("click", function () {
+      allItems.forEach(function (it) { if (it.day === activeDay) readIds[it.id] = true; });
+      saveReadIds();
+      markBtn.textContent = SITE_IS_HI ? "✓ पढ़ा हुआ चिह्नित" : "✓ Caught Up for Today";
+      markBtn.classList.add("is-done");
+      renderEdition(false);
     });
   }
-  if (personaSel) personaSel.addEventListener("change", applyFilters);
-  if (searchEl) searchEl.addEventListener("input", applyFilters);
-  applyFilters();
+
+  // Search input
+  var qIn = document.getElementById("ndQuickSearch");
+  if (qIn) {
+    qIn.addEventListener("input", function () {
+      searchQuery = qIn.value.trim().toLowerCase();
+      rotateOffset = 0;
+      renderEdition(false);
+    });
+  }
+
+  var resetBtn = document.getElementById("ndResetLensBtn");
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      activeLens = "ALL";
+      searchQuery = "";
+      if (qIn) qIn.value = "";
+      try { localStorage.setItem("fyf_news_lens", "ALL"); } catch (e) {}
+      document.querySelectorAll("#ndLensBar [data-lens]").forEach(function (b) {
+        b.classList.toggle("is-active", b.getAttribute("data-lens") === "ALL");
+      });
+      renderEdition(true);
+    });
+  }
+
+  var togOlder = document.getElementById("ndToggleOlderBtn");
+  if (togOlder) {
+    togOlder.addEventListener("click", function () {
+      showAllArchive = !showAllArchive;
+      renderEdition(false);
+    });
+  }
+
+  // Delegate clicks on cards & wire rows -> open Slide-Over Briefing Drawer
+  document.getElementById("ndEditionStage").addEventListener("click", function (e) {
+    var target = e.target.closest("[data-open-id]");
+    if (target) {
+      e.preventDefault();
+      openDrawer(target.getAttribute("data-open-id"));
+    }
+  });
+  document.getElementById("ndEditionStage").addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") {
+      var target = e.target.closest("[data-open-id]");
+      if (target) {
+        e.preventDefault();
+        openDrawer(target.getAttribute("data-open-id"));
+      }
+    }
+  });
+
+  // Drawer language switcher & close controls
+  if (drawerLangWrap) {
+    drawerLangWrap.querySelectorAll("[data-dlang]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        drawerLang = btn.getAttribute("data-dlang");
+        drawerLangWrap.querySelectorAll("[data-dlang]").forEach(function (b) {
+          b.classList.toggle("is-active", b === btn);
+        });
+        renderDrawerContent();
+      });
+    });
+  }
+  document.getElementById("ndDrawerClose").addEventListener("click", closeDrawer);
+  backdrop.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !drawer.hidden) closeDrawer(); });
+
+  renderEdition(false);
+  recordVisit();
 })();
 </script>
 {{- end }}

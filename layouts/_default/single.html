@@ -1,8 +1,12 @@
 {{- define "main" }}
 {{- $isHindi := eq site.Language.Lang "hi" }}
 {{- $params := .Params }}
+{{- $sc := $params.scoring | default dict }}
+{{- $score := $sc.editorial_impact_score | default ($params.editorial_impact_score | default 0) }}
 {{- $backUrl := cond (eq .Section "policy") (cond $isHindi "/hi/policy/" "/policy/") (cond $isHindi "/hi/" "/") }}
 {{- $backLabel := cond (eq .Section "policy") (cond $isHindi "← पॉलिसी डेस्क" "← Policy Desk") (cond $isHindi "← न्यूज़ डेस्क" "← News Desk") }}
+{{- $hasHi := or (ne ($params.title_hi | default "") "") (ne ($params.what_changes_hi | default "") "") }}
+
 {{- $headline := cond (and $isHindi (ne ($params.title_hi | default "") "")) ($params.title_hi) (.Title) }}
 {{- $who := cond (and $isHindi (ne ($params.who_affected_hi | default "") "")) ($params.who_affected_hi) ($params.who_affected_en | default "") }}
 {{- $what := cond (and $isHindi (ne ($params.what_changes_hi | default "") "")) ($params.what_changes_hi) ($params.what_changes_en | default "") }}
@@ -28,8 +32,14 @@
 {{- $waFullMsg := printf "%s %s" $waShareText .Permalink }}
 
 <article class="fyf-wrap nd-article-wrap">
-  <div class="nd-article-crumb">
-    <a href="{{ $backUrl }}">{{ $backLabel }}</a>
+  <div class="nd-article-top-bar">
+    <a class="nd-crumb-link" href="{{ $backUrl }}">{{ $backLabel }}</a>
+    {{- if $hasHi }}
+    <div class="nd-drawer-lang" id="singleLangToggle">
+      <button type="button" class="nd-dlang-btn{{ if not $isHindi }} is-active{{ end }}" data-slang="en">EN</button>
+      <button type="button" class="nd-dlang-btn{{ if $isHindi }} is-active{{ end }}" data-slang="hi">हिं</button>
+    </div>
+    {{- end }}
   </div>
 
   <header class="nd-article-head">
@@ -39,15 +49,27 @@
       {{ with $params.ministry }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
       {{ with $params.impact_horizon }}<span class="nd-horizon-tag">{{ . }}</span>{{ end }}
       {{ with $params.horizon }}<span class="nd-horizon-tag">{{ . }}</span>{{ end }}
+      {{ with $params.behavioral_risk }}<span class="nd-horizon-tag">Behavioral Risk: {{ . }}</span>{{ end }}
     </div>
-    <h1>{{ $headline }}</h1>
+    <h1 id="singleHeadline" data-en="{{ .Title }}" data-hi="{{ $params.title_hi | default .Title }}">{{ $headline }}</h1>
+
+    {{- if gt $score 0 }}
+    <div class="nd-drawer-meter">
+      <span class="nd-pips" aria-label="Impact {{ $score }} out of 10">
+        {{- range seq 1 10 }}
+          <i class="nd-pip{{ if le . $score }}{{ if ge $score 8 }} is-high{{ else }} is-on{{ end }}{{ end }}"></i>
+        {{- end }}
+        <em class="nd-pip-num">Impact {{ $score }}/10</em>
+      </span>
+    </div>
+    {{- end }}
   </header>
 
   {{- if or $who $what $act }}
   <div class="nd-brief-box">
-    {{ with $who }}<div class="nd-brief-row"><strong>{{ if $isHindi }}प्रभावित वर्ग:{{ else }}Who Is Affected:{{ end }}</strong><p>{{ . }}</p></div>{{ end }}
-    {{ with $what }}<div class="nd-brief-row"><strong>{{ if $isHindi }}क्या बदलता है:{{ else }}What Changes:{{ end }}</strong><p>{{ . }}</p></div>{{ end }}
-    {{ with $act }}<div class="nd-brief-row"><strong>{{ if $isHindi }}मुख्य निष्कर्ष:{{ else }}Key Takeaway:{{ end }}</strong><p>{{ . }}</p></div>{{ end }}
+    {{ with $who }}<div class="nd-brief-row"><strong>{{ if $isHindi }}प्रभावित वर्ग:{{ else }}Who Is Affected:{{ end }}</strong><p class="js-bilingual" data-en="{{ $params.who_affected_en | default . }}" data-hi="{{ $params.who_affected_hi | default . }}">{{ . }}</p></div>{{ end }}
+    {{ with $what }}<div class="nd-brief-row"><strong>{{ if $isHindi }}क्या बदलता है:{{ else }}What Changes:{{ end }}</strong><p class="js-bilingual" data-en="{{ $params.what_changes_en | default . }}" data-hi="{{ $params.what_changes_hi | default . }}">{{ . }}</p></div>{{ end }}
+    {{ with $act }}<div class="nd-brief-row"><strong>{{ if $isHindi }}मुख्य निष्कर्ष:{{ else }}Key Takeaway:{{ end }}</strong><p class="js-bilingual" data-en="{{ $params.action_command_en | default . }}" data-hi="{{ $params.action_command_hi | default . }}">{{ . }}</p></div>{{ end }}
   </div>
   {{- end }}
 
@@ -60,42 +82,26 @@
   {{- end }}
 
   {{- if .Content }}
-  <div class="nd-prose">
-    {{ .Content }}
-  </div>
+  <div class="nd-prose">{{ .Content }}</div>
   {{- end }}
 
   {{- if $hasAdvisor }}
-  <details class="nd-advisor-box" open>
-    <summary class="nd-advisor-summary">
-      <span>{{ if $isHindi }}सलाहकार मार्गदर्शन और WhatsApp नोट्स (For Advisors){{ else }}For Advisors · Talking Points &amp; Investor Share{{ end }}</span>
-    </summary>
-    <div class="nd-advisor-body">
-      {{ with $advTp }}
-      <div class="nd-adv-item">
-        <div class="nd-adv-label">{{ if $isHindi }}बात करने का बिंदु{{ else }}Talking Point{{ end }}</div>
-        <p id="advTalkingText">{{ . }}</p>
-      </div>
-      {{ end }}
-      {{ with $advOpp }}
-      <div class="nd-adv-item">
-        <div class="nd-adv-label">{{ if $isHindi }}निवेशक संवाद अवसर{{ else }}Investor Opportunity{{ end }}</div>
-        <p>{{ . }}</p>
-      </div>
-      {{ end }}
-      <div class="nd-adv-actions">
-        <a class="nd-wa-share-btn"
-           href="https://api.whatsapp.com/send?text={{ $waFullMsg | urlquery }}"
-           target="_blank" rel="noopener noreferrer">
-          {{ if $isHindi }}WhatsApp पर निवेशकों को भेजें ↗{{ else }}Send to Investors on WhatsApp ↗{{ end }}
-        </a>
-        <button type="button" class="nd-copy-btn" id="btnCopyAdvisorNote">
-          {{ if $isHindi }}नोट कॉपी करें{{ else }}Copy Advisor Note{{ end }}
-        </button>
-        <span class="nd-copy-status" id="copyAdvisorStatus" aria-live="polite"></span>
-      </div>
+  <div class="nd-wa-studio">
+    <div class="nd-wa-studio-head">
+      <strong>{{ if $isHindi }}सलाहकार WhatsApp स्टूडियो (For Advisors){{ else }}For Advisors · WhatsApp Forward Studio{{ end }}</strong>
     </div>
-  </details>
+    <div class="nd-wa-bubble">
+      {{ with $advTp }}<p class="nd-wa-bubble-text js-bilingual" data-en="{{ $advTpEn | default . }}" data-hi="{{ $advTpHi | default . }}">{{ . }}</p>{{ end }}
+      {{ with $advOpp }}<div class="nd-wa-opp"><strong>{{ if $isHindi }}संवाद अवसर: {{ else }}Client Opportunity: {{ end }}</strong><span class="js-bilingual" data-en="{{ $advOppEn | default . }}" data-hi="{{ $advOppHi | default . }}">{{ . }}</span></div>{{ end }}
+    </div>
+    <div class="nd-adv-actions">
+      <a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text={{ $waFullMsg | urlquery }}" target="_blank" rel="noopener noreferrer">
+        {{ if $isHindi }}WhatsApp पर निवेशकों को भेजें ↗{{ else }}Forward on WhatsApp ↗{{ end }}
+      </a>
+      <button type="button" class="nd-copy-btn" id="btnCopyAdvisorNote">{{ if $isHindi }}नोट कॉपी करें{{ else }}Copy Advisor Note{{ end }}</button>
+      <span class="nd-copy-status" id="copyAdvisorStatus" aria-live="polite"></span>
+    </div>
+  </div>
   {{- end }}
 
   {{- if $learnLinks }}
@@ -103,7 +109,7 @@
     <span class="nd-foot-label">{{ if $isHindi }}अध्ययन (The Study) से जुड़े लेख:{{ else }}Related in The Study:{{ end }}</span>
     <div class="nd-foot-links">
       {{- range $learnLinks }}
-      <a class="nd-source-pill" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label | default "Read on The Study" }} ↗</a>
+      <a class="nd-source-pill nd-source-pill--study" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label | default "Read on The Study" }} ↗</a>
       {{- end }}
     </div>
   </div>
@@ -111,13 +117,13 @@
 
   <footer class="nd-article-foot">
     <div class="nd-sources-row">
-      <span class="nd-foot-label">{{ if $isHindi }}स्रोत:{{ else }}Source:{{ end }}</span>
+      <span class="nd-foot-label">{{ if $isHindi }}मूल स्रोत:{{ else }}Original Source:{{ end }}</span>
       {{- if $sourceLinks }}
         {{- range $sourceLinks }}
-          <a class="nd-source-pill" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label | default "Original Source" }} ↗</a>
+          <a class="nd-source-pill js-named-source" href="{{ .url }}" data-fallback="{{ .label | default "Original Source" }}" target="_blank" rel="noopener noreferrer">{{ .label | default "Original Source" }} ↗</a>
         {{- end }}
       {{- else if $srcUrl }}
-        <a class="nd-source-pill" href="{{ $srcUrl }}" target="_blank" rel="noopener noreferrer">{{ if $isHindi }}आधिकारिक स्रोत{{ else }}Original Source{{ end }} ↗</a>
+        <a class="nd-source-pill js-named-source" href="{{ $srcUrl }}" data-fallback="Original Source" target="_blank" rel="noopener noreferrer">Original Source ↗</a>
       {{- else }}
         <span class="nd-muted-note">{{ if $isHindi }}मूल स्रोत लिंक उपलब्ध नहीं{{ else }}Source link not listed{{ end }}</span>
       {{- end }}
@@ -125,9 +131,7 @@
 
     <div class="nd-foot-right">
       {{- if not $hasAdvisor }}
-      <a class="nd-wa-share-btn"
-         href="https://api.whatsapp.com/send?text={{ printf "%s %s" $waCaption .Permalink | urlquery }}"
-         target="_blank" rel="noopener noreferrer">
+      <a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text={{ printf "%s %s" $waCaption .Permalink | urlquery }}" target="_blank" rel="noopener noreferrer">
         {{ if $isHindi }}WhatsApp पर साझा करें ↗{{ else }}Share on WhatsApp ↗{{ end }}
       </a>
       {{- end }}
@@ -136,23 +140,65 @@
   </footer>
 </article>
 
-{{- if $hasAdvisor }}
 <script>
 (function () {
+  // Format source pills with clean publication names
+  var pubMap = {
+    "livemint.com": "Livemint",
+    "economictimes.indiatimes.com": "Economic Times",
+    "moneycontrol.com": "Moneycontrol",
+    "business-standard.com": "Business Standard",
+    "financialexpress.com": "Financial Express",
+    "thehindubusinessline.com": "BusinessLine",
+    "cnbctv18.com": "CNBC-TV18",
+    "ndtvprofit.com": "NDTV Profit",
+    "pib.gov.in": "PIB",
+    "rbi.org.in": "RBI",
+    "sebi.gov.in": "SEBI"
+  };
+  document.querySelectorAll(".js-named-source").forEach(function (a) {
+    try {
+      var host = new URL(a.href).hostname.replace(/^www\./, "").toLowerCase();
+      var name = pubMap[host];
+      if (!name) {
+        var pts = host.split(".");
+        var core = pts.length >= 2 ? pts[pts.length - 2] : host;
+        name = core.charAt(0).toUpperCase() + core.slice(1);
+      }
+      a.textContent = "Read full report on " + name + " ↗";
+    } catch (e) {}
+  });
+
+  // Instant EN / HI toggle on single page
+  var slWrap = document.getElementById("singleLangToggle");
+  if (slWrap) {
+    slWrap.querySelectorAll("[data-slang]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var lg = btn.getAttribute("data-slang");
+        slWrap.querySelectorAll("[data-slang]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        var h1 = document.getElementById("singleHeadline");
+        if (h1 && h1.getAttribute("data-" + lg)) h1.textContent = h1.getAttribute("data-" + lg);
+        document.querySelectorAll(".js-bilingual").forEach(function (el) {
+          var v = el.getAttribute("data-" + lg);
+          if (v) el.textContent = v;
+        });
+      });
+    });
+  }
+
+  // Copy Advisor Note
   var btn = document.getElementById("btnCopyAdvisorNote");
   var status = document.getElementById("copyAdvisorStatus");
-  if (!btn) return;
-  btn.addEventListener("click", function () {
-    var payload = {{ $waFullMsg | jsonify }};
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(payload).then(function () {
-        if (status) status.textContent = "Copied";
-      }).catch(function () {
-        if (status) status.textContent = "Select text manually";
-      });
-    }
-  });
+  if (btn) {
+    btn.addEventListener("click", function () {
+      var payload = {{ $waFullMsg | jsonify }};
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(payload).then(function () {
+          if (status) status.textContent = "Copied ✓";
+        });
+      }
+    });
+  }
 })();
 </script>
-{{- end }}
 {{- end }}
