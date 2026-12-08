@@ -38,7 +38,7 @@
 {{- end }}
 {{- $calendarDays := first $homeDays $dayMeta }}
 
-{{- /* Build clean JSON payload for client-side Top 3 rotation, Desk Calendar, Lens filter, and Slide-Over Drawer */}}
+{{- /* Build clean JSON payload for client-side edition engine */}}
 {{- $newsJson := slice }}
 {{- range $sorted }}
   {{- $p := .Params }}
@@ -58,7 +58,7 @@
   {{- range ($p.learn_links | default slice) }}
     {{- $learnList = $learnList | append (dict "url" (.url | default "") "label" (.label | default "Read on The Study")) }}
   {{- end }}
-  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "time" (.Date | time.Format "03:04 PM") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "advTpEn" ($p.advisor_talking_point_en | default "") "advTpHi" ($p.advisor_talking_point_hi | default "") "advOppEn" ($p.advisor_opportunity_en | default "") "advOppHi" ($p.advisor_opportunity_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList) }}
+  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "advTpEn" ($p.advisor_talking_point_en | default "") "advTpHi" ($p.advisor_talking_point_hi | default "") "advOppEn" ($p.advisor_opportunity_en | default "") "advOppHi" ($p.advisor_opportunity_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList) }}
 {{- end }}
 
 {{- /* Capped More Reads: strictly last 4 active days, deduplicated by URL */}}
@@ -100,7 +100,7 @@
   <div class="fyf-wrap nd-edition-grid">
     <div class="nd-edition-copy">
       <div class="nd-edition-meta-row">
-        <span class="nd-kicker">{{ if $isHindi }}दैनिक एडिशन · दिन में 4–6 बार अपडेट{{ else }}Daily Edition · Refreshed Intraday{{ end }}</span>
+        <span class="nd-kicker">{{ if $isHindi }}दैनिक एडिशन · इंट्राडे अपडेट{{ else }}Daily Edition · Refreshed Intraday{{ end }}</span>
         <span class="nd-fresh-pill" id="ndNewSincePill" style="display:none"></span>
       </div>
       <h1>{{ if $isHindi }}आज की वित्तीय खबरें आपके पैसे के लिए क्या मायने रखती हैं{{ else }}What today’s financial news means for your money.{{ end }}</h1>
@@ -121,20 +121,30 @@
   </div>
 </section>
 
-<!-- Sticky "My Lens" Persona Bar + Search -->
+<!-- Neat 8/10 Tags + 2/10 Shaded Search Bar (Sticky) -->
 <section class="nd-lens-band">
-  <div class="fyf-wrap nd-lens-inner">
-    <div class="nd-lens-pills" id="ndLensBar" role="group" aria-label="Filter by reader lens">
-      <span class="nd-lens-title">{{ if $isHindi }}मेरा दृष्टिकोण:{{ else }}My Lens:{{ end }}</span>
-      <button type="button" class="nd-lens-pill is-active" data-lens="ALL">{{ if $isHindi }}सभी पाठक{{ else }}All Readers{{ end }}</button>
-      {{- range $k, $v := $personaLabels }}
-        {{- if ne $k "hi" }}
-          <button type="button" class="nd-lens-pill" data-lens="{{ $k }}">{{ $v }}</button>
-        {{- end }}
-      {{- end }}
-    </div>
-    <div class="nd-lens-search-wrap">
-      <input id="ndQuickSearch" class="nd-search" type="search" placeholder="{{ if $isHindi }}ख़बर या विषय खोजें...{{ else }}Search headlines or concepts...{{ end }}" autocomplete="off">
+  <div class="fyf-wrap">
+    <div class="nd-lens-deck">
+      <div class="nd-lens-left" id="ndLensBar" role="group" aria-label="Filter by reader lens">
+        <span class="nd-lens-title">{{ if $isHindi }}मेरा दृष्टिकोण{{ else }}My Lens{{ end }}</span>
+        <div class="nd-lens-pills">
+          <button type="button" class="nd-lens-pill is-active" data-lens="ALL">{{ if $isHindi }}सभी पाठक{{ else }}All Readers{{ end }}</button>
+          {{- range $k, $v := $personaLabels }}
+            {{- if and (ne $k "hi") (not (hasPrefix $k "_")) }}
+              <button type="button" class="nd-lens-pill" data-lens="{{ $k }}">{{ $v }}</button>
+            {{- end }}
+          {{- end }}
+        </div>
+      </div>
+      <div class="nd-lens-right">
+        <div class="nd-search-box">
+          <svg class="nd-search-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <input id="ndQuickSearch" class="nd-deck-search" type="search" placeholder="{{ if $isHindi }}ख़बर खोजें...{{ else }}Search news...{{ end }}" autocomplete="off">
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -142,11 +152,11 @@
 <!-- Main 4-Tier Newsroom Stage -->
 <div class="fyf-wrap nd-edition-stage" id="ndEditionStage">
 
-  <!-- TIER 1: Top 3 Rotating Lead Stories -->
+  <!-- TIER 1: Top 3 Rotating Lead Briefs (Clean 6-Cell Structured Cards) -->
   <section class="nd-tier nd-tier--leads" id="ndTierLeads">
     <div class="nd-tier-head">
       <div>
-        <span class="nd-tier-eyebrow" id="ndLeadsEyebrow">{{ if $isHindi }}शीर्ष 3 प्रमुख विश्लेषण{{ else }}Top 3 Lead Briefs{{ end }}</span>
+        <span class="nd-tier-eyebrow">{{ if $isHindi }}शीर्ष 3 प्रमुख विश्लेषण{{ else }}Top 3 Lead Briefs{{ end }}</span>
         <h2 id="ndActiveDayHeading">{{ with (index $calendarDays 0) }}{{ .full }}{{ end }}</h2>
       </div>
       <div class="nd-tier-actions">
@@ -161,29 +171,29 @@
     <div class="nd-leads-grid" id="ndLeadsGrid"></div>
   </section>
 
-  <!-- TIER 2: Rest of Today (Higher Weightage Split Cards) -->
+  <!-- TIER 2: Rest of Today (Compact 6-Cell Top Strip + Split Summary/Takeaway) -->
   <section class="nd-tier nd-tier--rest" id="ndTierRest" style="display:none">
     <div class="nd-tier-head">
       <div>
         <span class="nd-tier-eyebrow">{{ if $isHindi }}आज की अन्य महत्वपूर्ण ख़बरें{{ else }}Rest of Today’s Edition{{ end }}</span>
-        <h2 id="ndRestHeading">{{ if $isHindi }}अधिक विस्तार से{{ else }}More Dispatches Today{{ end }}</h2>
+        <h2>{{ if $isHindi }}अधिक विस्तार से{{ else }}More Dispatches Today{{ end }}</h2>
       </div>
       <span class="nd-count-badge" id="ndRestCount"></span>
     </div>
     <div class="nd-rest-stack" id="ndRestStack"></div>
   </section>
 
-  <!-- Empty State when Search/Lens matches 0 items -->
+  <!-- Empty State -->
   <div class="nd-empty" id="ndEditionEmpty" style="display:none">
     <p>{{ if $isHindi }}इस फ़िल्टर से मेल खाने वाली कोई ख़बर नहीं मिली।{{ else }}No dispatches match that lens or search. Try switching back to All Readers.{{ end }}</p>
     <button type="button" class="nd-btn nd-btn--ghost" id="ndResetLensBtn">{{ if $isHindi }}फ़िल्टर रीसेट करें{{ else }}Reset Filters{{ end }}</button>
   </div>
 
-  <!-- TIER 3: Previous 2 Days — Simple, Calm Wire at Bottom -->
+  <!-- TIER 3: Previous 2 Days — Persona Left + Ascending Rating Pyramid Shading -->
   <section class="nd-tier nd-tier--prev" id="ndTierPrev" style="display:none">
     <div class="nd-tier-head">
       <div>
-        <span class="nd-tier-eyebrow">{{ if $isHindi }}पिछले 2 दिन · संक्षिप्त संदर्भ{{ else }}Previous 2 Days · Quick Wire{{ end }}</span>
+        <span class="nd-tier-eyebrow">{{ if $isHindi }}पिछले 2 दिन · रेटिंग क्रम में{{ else }}Previous 2 Days · Stepped by Impact{{ end }}</span>
         <h2>{{ if $isHindi }}हाल के दिनों की झलक{{ else }}In Case You Missed It{{ end }}</h2>
       </div>
       <button type="button" class="nd-link-btn" id="ndToggleOlderBtn" style="display:none"></button>
@@ -191,28 +201,17 @@
     <div class="nd-prev-groups" id="ndPrevGroups"></div>
   </section>
 
-  <!-- TIER 4: Further Reading / Quick Links (3-Column, Capped to 4 Days) -->
+  <!-- TIER 4: Further Reading — Auto-Classified Themed Topic Rectangles (Last 4 Days) -->
   {{- if $cappedMoreReads }}
   <section class="nd-more-reads" id="moreReadsSection">
     <div class="nd-more-head">
       <div>
-        <h2>{{ if $isHindi }}अतिरिक्त पठन · संक्षिप्त लिंक (अधिकतम {{ $moreMaxDays }} दिन){{ else }}Further Reading · Quick Links (Last {{ $moreMaxDays }} Days){{ end }}</h2>
-        <p>{{ if $isHindi }}सीमित अवधि के संदर्भ लिंक — केवल पिछले {{ $moreMaxDays }} सक्रिय दिनों तक प्रदर्शित।{{ else }}Capped automatically to the most recent {{ $moreMaxDays }} active days so links never pile up.{{ end }}</p>
+        <h2>{{ if $isHindi }}अतिरिक्त पठन · विषयवार लिंक (अधिकतम {{ $moreMaxDays }} दिन){{ else }}Further Reading · By Topic (Last {{ $moreMaxDays }} Days){{ end }}</h2>
+        <p>{{ if $isHindi }}सीमित अवधि के संदर्भ लिंक — केवल पिछले {{ $moreMaxDays }} सक्रिय दिनों तक विषय के अनुसार व्यवस्थित।{{ else }}Grouped automatically by investor theme and capped to the latest {{ $moreMaxDays }} active days.{{ end }}</p>
       </div>
       <span class="nd-more-count">{{ len $cappedMoreReads }} {{ if eq (len $cappedMoreReads) 1 }}link{{ else }}links{{ end }}</span>
     </div>
-    <div class="nd-quick-grid-3">
-      {{- range $cappedMoreReads }}
-      <a class="nd-quick-card" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
-        <div class="nd-quick-meta">
-          <span class="nd-quick-cat">{{ .category | humanize | title }}</span>
-          <span class="nd-quick-arrow" aria-hidden="true">↗</span>
-        </div>
-        <div class="nd-quick-title">{{ .title }}</div>
-        {{- with .one_liner }}<p class="nd-quick-liner">{{ . }}</p>{{- end }}
-      </a>
-      {{- end }}
-    </div>
+    <div class="nd-topic-boxes-grid" id="ndMoreReadsGrouped"></div>
   </section>
   {{- end }}
 </div>
@@ -235,13 +234,16 @@
 
 <script type="application/json" id="fyfNewsData">{{ $newsJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
+<script type="application/json" id="fyfMoreReadsData">{{ $cappedMoreReads | jsonify | safeJS }}</script>
 <script>
 (function () {
   var SITE_IS_HI = {{ if $isHindi }}true{{ else }}false{{ end }};
   var allItems = [];
   var calDays = [];
+  var moreReadsRaw = [];
   try { allItems = JSON.parse(document.getElementById("fyfNewsData").textContent || "[]"); } catch (e) {}
   try { calDays = JSON.parse(document.getElementById("fyfCalDays").textContent || "[]"); } catch (e) {}
+  try { moreReadsRaw = JSON.parse(document.getElementById("fyfMoreReadsData").textContent || "[]"); } catch (e) {}
 
   var activeDay = calDays.length ? calDays[0].iso : "";
   var activeLens = "ALL";
@@ -253,26 +255,20 @@
   var currentDrawerItem = null;
   var drawerLang = SITE_IS_HI ? "hi" : "en";
 
-  // LocalStorage helpers
   function loadState() {
     try {
       var savedLens = localStorage.getItem("fyf_news_lens");
-      if (savedLens) activeLens = savedLens;
+      if (savedLens && savedLens.charAt(0) !== "_") activeLens = savedLens;
       var savedRead = JSON.parse(localStorage.getItem("fyf_news_read_ids") || "[]");
       if (Array.isArray(savedRead)) savedRead.forEach(function (id) { readIds[id] = true; });
       lastVisitTs = parseInt(localStorage.getItem("fyf_news_last_visit") || "0", 10) || 0;
     } catch (e) {}
   }
   function saveReadIds() {
-    try {
-      var arr = Object.keys(readIds).slice(-300);
-      localStorage.setItem("fyf_news_read_ids", JSON.stringify(arr));
-    } catch (e) {}
+    try { localStorage.setItem("fyf_news_read_ids", JSON.stringify(Object.keys(readIds).slice(-300))); } catch (e) {}
   }
   function recordVisit() {
-    try {
-      localStorage.setItem("fyf_news_last_visit", String(Math.floor(Date.now() / 1000)));
-    } catch (e) {}
+    try { localStorage.setItem("fyf_news_last_visit", String(Math.floor(Date.now() / 1000))); } catch (e) {}
   }
 
   function esc(s) {
@@ -280,7 +276,7 @@
   }
 
   function sourceDisplayName(url, fallback) {
-    if (!url) return fallback || "Original Source";
+    if (!url) return fallback || "Desk";
     try {
       var host = new URL(url).hostname.replace(/^www\./, "").toLowerCase();
       var map = {
@@ -307,19 +303,29 @@
       var core = parts.length >= 2 ? parts[parts.length - 2] : host;
       return core.charAt(0).toUpperCase() + core.slice(1);
     } catch (e) {
-      return fallback || "Original Source";
+      return fallback || "Desk";
     }
   }
 
   function renderPips(score) {
     var s = Math.max(0, Math.min(10, parseInt(score, 10) || 0));
-    var html = '<span class="nd-pips" title="Impact ' + s + '/10" aria-label="Impact ' + s + ' out of 10">';
+    var html = '<span class="nd-pips" title="Impact ' + s + '/10">';
     for (var i = 1; i <= 10; i++) {
       var cls = i <= s ? (s >= 8 ? " is-high" : " is-on") : "";
       html += '<i class="nd-pip' + cls + '"></i>';
     }
     html += '<em class="nd-pip-num">' + s + '/10</em></span>';
     return html;
+  }
+
+  function sentimentLabel(sent, useHi) {
+    var s = String(sent || "neutral").toLowerCase();
+    if (useHi) {
+      if (s === "positive") return "सकारात्मक";
+      if (s === "negative") return "नकारात्मक";
+      return "तटस्थ";
+    }
+    return s.charAt(0).toUpperCase() + s.slice(1);
   }
 
   function getTitle(it, useHi) { return (useHi && it.titleHi) ? it.titleHi : it.titleEn; }
@@ -338,9 +344,6 @@
     return true;
   }
 
-  // Morning-to-afternoon smart lead ranker:
-  // 1) Unread stories come first so returning readers immediately see fresh leads
-  // 2) Blend recency + impact score so later intraday runs naturally rotate into Top 3
   function rankForLeadRotation(list) {
     if (!list.length) return [];
     var maxTs = list.reduce(function (m, x) { return Math.max(m, x.ts || 0); }, 0);
@@ -349,91 +352,164 @@
       var aRead = readIds[a.id] ? 1 : 0;
       var bRead = readIds[b.id] ? 1 : 0;
       if (aRead !== bRead) return aRead - bRead;
-      var aRecencyBoost = Math.max(0, 2.5 - ((maxTs - (a.ts || 0)) / 14400)); // +2.5 for latest 4h run
-      var bRecencyBoost = Math.max(0, 2.5 - ((maxTs - (b.ts || 0)) / 14400));
-      var aRank = (parseFloat(a.score) || 5) + aRecencyBoost;
-      var bRank = (parseFloat(b.score) || 5) + bRecencyBoost;
+      var aBoost = Math.max(0, 2.5 - ((maxTs - (a.ts || 0)) / 14400));
+      var bBoost = Math.max(0, 2.5 - ((maxTs - (b.ts || 0)) / 14400));
+      var aRank = (parseFloat(a.score) || 5) + aBoost;
+      var bRank = (parseFloat(b.score) || 5) + bBoost;
       if (Math.abs(bRank - aRank) > 0.05) return bRank - aRank;
       return (b.ts || 0) - (a.ts || 0);
     });
     return copy;
   }
 
-  function renderLeadCard(it, rankNum) {
+  // TIER 1 Card: Lean 3-cell Top Bar | White Title + Description | Lean 3-cell Bottom Bar
+  function renderLeadCard(it) {
     var title = getTitle(it, SITE_IS_HI);
     var what = getWhat(it, SITE_IS_HI);
     var isRead = !!readIds[it.id];
-    var isNew = lastVisitTs > 0 && (it.ts || 0) > lastVisitTs && !isRead;
-    var srcLabel = (it.sources && it.sources.length) ? sourceDisplayName(it.sources[0].url, it.sources[0].label) : "";
+    var sent = String(it.sentiment || "neutral").toLowerCase();
+    var srcName = (it.sources && it.sources.length) ? sourceDisplayName(it.sources[0].url, it.sources[0].label) : "FYF Desk";
+    var scoreVal = parseInt(it.score, 10) || 5;
+    var pct = Math.max(20, Math.min(100, scoreVal * 10));
     return (
-      '<article class="nd-lead-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-lead-top">' +
-          '<span class="nd-lead-rank">0' + rankNum + '</span>' +
-          '<span class="nd-time">' + esc(it.time) + ' IST</span>' +
-          (isNew ? '<span class="nd-new-dot">NEW</span>' : '') +
-          '<span class="nd-sentiment nd-sentiment--' + esc(it.sentiment) + '">' + esc(it.sentiment) + '</span>' +
+      '<article class="nd-lead6' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-band3 nd-band3--top">' +
+          '<div class="nd-bcell nd-bcell--sent nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent, SITE_IS_HI)) + '</div>' +
+          '<div class="nd-bcell nd-bcell--rating" style="--r-pct:' + pct + '%"><span>' + scoreVal + '/10</span></div>' +
+          '<div class="nd-bcell nd-bcell--source" title="' + esc(srcName) + '">' + esc(srcName) + '</div>' +
         '</div>' +
-        '<h3 class="nd-lead-title">' + esc(title) + '</h3>' +
-        (what ? '<p class="nd-lead-hook">' + esc(what) + '</p>' : '') +
-        '<div class="nd-lead-meta">' +
-          (it.personaLabel ? '<span class="nd-persona-tag">' + esc(it.personaLabel) + '</span>' : '') +
-          '<span class="nd-cat-tag">' + esc(it.category) + '</span>' +
+        '<div class="nd-lead6-body">' +
+          '<h3 class="nd-lead6-title">' + esc(title) + '</h3>' +
+          (what ? '<p class="nd-lead6-desc">' + esc(what) + '</p>' : '') +
         '</div>' +
-        '<div class="nd-lead-foot">' +
-          renderPips(it.score) +
-          '<span class="nd-open-cue">' + (srcLabel ? esc(srcLabel) + ' · ' : '') + (SITE_IS_HI ? 'पढ़ें →' : 'Brief →') + '</span>' +
+        '<div class="nd-band3 nd-band3--bot">' +
+          '<div class="nd-bcell nd-bcell--persona" title="' + esc(it.personaLabel || "All Readers") + '">' + esc(it.personaLabel || (SITE_IS_HI ? "सभी पाठक" : "All Readers")) + '</div>' +
+          '<div class="nd-bcell nd-bcell--cat">' + esc(it.category || "General") + '</div>' +
+          '<div class="nd-bcell nd-bcell--go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</div>' +
         '</div>' +
       '</article>'
     );
   }
 
+  // TIER 2 Card: Clean single top 6-item strip + Headline + Left/Right Summary & Key Takeaway
   function renderRestCard(it) {
     var title = getTitle(it, SITE_IS_HI);
     var what = getWhat(it, SITE_IS_HI);
     var doTxt = getDo(it, SITE_IS_HI);
     var isRead = !!readIds[it.id];
-    var isNew = lastVisitTs > 0 && (it.ts || 0) > lastVisitTs && !isRead;
+    var sent = String(it.sentiment || "neutral").toLowerCase();
+    var srcName = (it.sources && it.sources.length) ? sourceDisplayName(it.sources[0].url, it.sources[0].label) : "FYF Desk";
+    var scoreVal = parseInt(it.score, 10) || 5;
+    var pct = Math.max(20, Math.min(100, scoreVal * 10));
     return (
-      '<article class="nd-news-card nd-clickable-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-card-top">' +
-          '<span class="nd-time">' + esc(it.time) + ' IST</span>' +
-          (isNew ? '<span class="nd-new-dot">NEW</span>' : '') +
-          '<span class="nd-cat-tag">' + esc(it.category) + '</span>' +
-          (it.personaLabel ? '<span class="nd-persona-tag">' + esc(it.personaLabel) + '</span>' : '') +
-          '<span class="nd-sentiment nd-sentiment--' + esc(it.sentiment) + '">' + esc(it.sentiment) + '</span>' +
-          '<span class="nd-score-wrap">' + renderPips(it.score) + '</span>' +
+      '<article class="nd-rest6 nd-clickable-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-rest6-strip">' +
+          '<span class="nd-rs-cell nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent, SITE_IS_HI)) + '</span>' +
+          '<span class="nd-rs-cell nd-rs-rating" style="--r-pct:' + pct + '%">' + scoreVal + '/10</span>' +
+          '<span class="nd-rs-cell nd-rs-src">' + esc(srcName) + '</span>' +
+          '<span class="nd-rs-cell nd-rs-persona">' + esc(it.personaLabel || (SITE_IS_HI ? "सभी पाठक" : "All Readers")) + '</span>' +
+          '<span class="nd-rs-cell nd-rs-cat">' + esc(it.category || "General") + '</span>' +
+          '<span class="nd-rs-cell nd-rs-go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</span>' +
         '</div>' +
-        '<h3 class="nd-card-title">' + esc(title) + '</h3>' +
-        '<div class="nd-card-split">' +
-          '<div class="nd-split-summary">' +
-            '<span class="nd-split-label">' + (SITE_IS_HI ? 'क्या बदलता है' : 'Summary') + '</span>' +
-            '<p>' + esc(what) + '</p>' +
-          '</div>' +
-          '<div class="nd-split-takeaway">' +
-            '<span class="nd-split-label nd-split-label--takeaway">' + (SITE_IS_HI ? 'मुख्य निष्कर्ष' : 'Key Takeaway') + '</span>' +
-            '<p>' + esc(doTxt) + '</p>' +
+        '<div class="nd-rest6-inner">' +
+          '<h3 class="nd-card-title">' + esc(title) + '</h3>' +
+          '<div class="nd-card-split">' +
+            '<div class="nd-split-summary">' +
+              '<span class="nd-split-label">' + (SITE_IS_HI ? 'क्या बदलता है' : 'Summary') + '</span>' +
+              '<p>' + esc(what) + '</p>' +
+            '</div>' +
+            '<div class="nd-split-takeaway">' +
+              '<span class="nd-split-label nd-split-label--takeaway">' + (SITE_IS_HI ? 'मुख्य निष्कर्ष' : 'Key Takeaway') + '</span>' +
+              '<p>' + esc(doTxt) + '</p>' +
+            '</div>' +
           '</div>' +
         '</div>' +
       '</article>'
     );
   }
 
+  // TIER 3 Row: Persona on Left | Headline | Visual Pyramid Rating Shading (Sorted Ascending)
   function renderWireRow(it) {
     var title = getTitle(it, SITE_IS_HI);
     var isRead = !!readIds[it.id];
+    var scoreVal = Math.max(1, Math.min(10, parseInt(it.score, 10) || 5));
+    // Stepped pyramid fill width & shade intensity based on rating (e.g., 5 -> 35%, 6 -> 48%, 7 -> 62%, 8 -> 78%, 9 -> 90%, 10 -> 100%)
+    var fillPct = Math.min(100, Math.max(24, (scoreVal - 2) * 12.5));
+    var tierCls = scoreVal >= 8 ? "is-tier-high" : (scoreVal >= 7 ? "is-tier-mid" : "is-tier-base");
+    var personaTxt = it.personaLabel || (SITE_IS_HI ? "सभी पाठक" : "General");
     return (
-      '<button type="button" class="nd-wire-row' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '">' +
-        '<span class="nd-wire-dot nd-sentiment--' + esc(it.sentiment) + '" aria-hidden="true"></span>' +
-        '<span class="nd-wire-time">' + esc(it.time) + '</span>' +
-        '<span class="nd-wire-title">' + esc(title) + '</span>' +
-        (it.personaLabel ? '<span class="nd-wire-persona">' + esc(it.personaLabel) + '</span>' : '') +
-        '<span class="nd-wire-score">' + esc(it.score) + '/10</span>' +
+      '<button type="button" class="nd-pyr-row ' + tierCls + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" style="--pyr-w:' + fillPct + '%">' +
+        '<span class="nd-pyr-fill" aria-hidden="true"></span>' +
+        '<span class="nd-pyr-persona">' + esc(personaTxt) + '</span>' +
+        '<span class="nd-pyr-title">' + esc(title) + '</span>' +
+        '<span class="nd-pyr-score">' + scoreVal + '/10</span>' +
       '</button>'
     );
   }
 
+  // TIER 4 Smart Classifier for Further Reading Quick Links
+  function classifyQuickLink(item) {
+    var txt = ((item.title || "") + " " + (item.one_liner || "")).toLowerCase();
+    if (/(gold|silver|bullion|24k|22k|jewellery|jewelry|sgb|sovereign gold|precious metal)/.test(txt)) {
+      return { key: "metals", labelEn: "Precious Metals", labelHi: "सोना और चाँदी", order: 1 };
+    }
+    if (/(bitcoin|crypto|rupee|forex|dollar|usd|currency|exchange rate|remittance)/.test(txt)) {
+      return { key: "forex", labelEn: "Forex & Crypto", labelHi: "विदेशी मुद्रा और क्रिप्टो", order: 2 };
+    }
+    if (/(pay commission|da hike|salary|bonus|epf|pf |pension|nps|ops|gratuity|rbi|bank|fd |fixed deposit|loan|emi|repo|post office|nsc|kvp)/.test(txt)) {
+      return { key: "salary", labelEn: "Salary, Banking & Rates", labelHi: "वेतन, बैंकिंग और ब्याज दरें", order: 3 };
+    }
+    if (/(tax|itr|itat|cbdt|gst|tds|high court|supreme court|hc |ruling|notice|family settlement|will |cash|income tax|reassessment)/.test(txt)) {
+      return { key: "tax", labelEn: "Tax, Law & ITAT", labelHi: "कर, कानून और न्यायालय", order: 4 };
+    }
+    if (/(nifty|sensex|stock|share|ipo|dow jones|wall street|asian stock|equity|adani|fed |mutual fund|nfo|sebi|market|f&o|nasdaq|tesla|nvidia)/.test(txt)) {
+      return { key: "markets", labelEn: "Markets & Equities", labelHi: "शेयर बाज़ार और निवेश", order: 5 };
+    }
+    return { key: "economy", labelEn: "Economy & Policy", labelHi: "अर्थव्यवस्था और नीति", order: 6 };
+  }
+
+  function renderGroupedQuickLinks() {
+    var container = document.getElementById("ndMoreReadsGrouped");
+    if (!container || !moreReadsRaw.length) return;
+    var buckets = {};
+    moreReadsRaw.forEach(function (item) {
+      var cls = classifyQuickLink(item);
+      if (!buckets[cls.key]) {
+        buckets[cls.key] = { meta: cls, items: [] };
+      }
+      buckets[cls.key].items.push(item);
+    });
+    var ordered = Object.keys(buckets).map(function (k) { return buckets[k]; }).sort(function (a, b) {
+      return a.meta.order - b.meta.order;
+    });
+
+    container.innerHTML = ordered.map(function (b) {
+      var heading = SITE_IS_HI ? b.meta.labelHi : b.meta.labelEn;
+      var itemsHtml = b.items.map(function (it) {
+        var pub = sourceDisplayName(it.url, "");
+        return (
+          '<li class="nd-tbox-item">' +
+            '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' +
+              '<span class="nd-tbox-link-title">' + esc(it.title) + ' <em class="nd-tbox-ext">↗</em></span>' +
+              (it.one_liner ? '<span class="nd-tbox-liner">' + esc(it.one_liner) + '</span>' : '') +
+              (pub ? '<span class="nd-tbox-pub">' + esc(pub) + '</span>' : '') +
+            '</a>' +
+          '</li>'
+        );
+      }).join("");
+      return (
+        '<div class="nd-topic-box nd-topic-box--' + esc(b.meta.key) + '">' +
+          '<div class="nd-topic-box-head">' +
+            '<h3>' + esc(heading) + '</h3>' +
+            '<span>' + b.items.length + '</span>' +
+          '</div>' +
+          '<ul class="nd-tbox-list">' + itemsHtml + '</ul>' +
+        '</div>'
+      );
+    }).join("");
+  }
+
   function renderEdition(animateFlip) {
-    var stage = document.getElementById("ndEditionStage");
     var leadsSection = document.getElementById("ndTierLeads");
     var leadsGrid = document.getElementById("ndLeadsGrid");
     var restSection = document.getElementById("ndTierRest");
@@ -449,11 +525,9 @@
     var filtered = allItems.filter(matchesFilter);
     var dayItems = filtered.filter(function (it) { return it.day === activeDay; });
 
-    // Update active day heading
     var calObj = calDays.filter(function (d) { return d.iso === activeDay; })[0];
     if (activeHeading && calObj) activeHeading.textContent = calObj.full;
 
-    // Show "New since last visit" pill if returning visitor
     var newPill = document.getElementById("ndNewSincePill");
     if (newPill && lastVisitTs > 0) {
       var newCount = allItems.filter(function (it) { return (it.ts || 0) > lastVisitTs && !readIds[it.id]; }).length;
@@ -474,9 +548,7 @@
     }
     emptyEl.style.display = "none";
 
-    // Rank selected day's items for Top 3 rotation
     var rankedDay = rankForLeadRotation(dayItems);
-    // If active day has < 3 matching items (e.g., early morning 6 AM run), smoothly top up from next most recent filtered items
     var leadPool = rankedDay.slice();
     if (leadPool.length < 3) {
       var usedIds = {};
@@ -489,7 +561,6 @@
       });
     }
 
-    // Apply user rotation offset cleanly across today's stories
     var totalRotatable = rankedDay.length;
     var leads = [];
     if (totalRotatable > 3) {
@@ -504,19 +575,25 @@
     }
 
     var leadIdMap = {};
-    leads.forEach(function (x) { leadIdMap[x.id] = true; });
+    var leadTitleMap = {};
+    leads.forEach(function (x) {
+      leadIdMap[x.id] = true;
+      leadTitleMap[String(x.titleEn || "").trim().toLowerCase()] = true;
+    });
 
-    // Tier 1: Top 3 Rotating Leads
+    // TIER 1: Top 3 Rotating Leads
     leadsSection.style.display = "";
-    leadsGrid.innerHTML = leads.map(function (it, idx) { return renderLeadCard(it, idx + 1); }).join("");
+    leadsGrid.innerHTML = leads.map(renderLeadCard).join("");
     if (animateFlip) {
       leadsGrid.classList.remove("is-flipping");
       void leadsGrid.offsetWidth;
       leadsGrid.classList.add("is-flipping");
     }
 
-    // Tier 2: Rest of Today (remaining stories from activeDay, newest first, higher weightage)
-    var restToday = dayItems.filter(function (it) { return !leadIdMap[it.id]; });
+    // TIER 2: Rest of Today (deduplicated strictly against Top 3)
+    var restToday = dayItems.filter(function (it) {
+      return !leadIdMap[it.id] && !leadTitleMap[String(it.titleEn || "").trim().toLowerCase()];
+    });
     if (restToday.length > 0) {
       restSection.style.display = "";
       restCount.textContent = restToday.length + (SITE_IS_HI ? " अन्य ख़बरें" : (restToday.length === 1 ? " more dispatch" : " more dispatches"));
@@ -525,7 +602,7 @@
       restSection.style.display = "none";
     }
 
-    // Tier 3: Previous 2 Days (simple, calm compact wire at the bottom)
+    // TIER 3: Previous 2 Days — Sorted Ascending by Rating (Pyramid Shading)
     var otherDays = [];
     filtered.forEach(function (it) {
       if (it.day !== activeDay && !leadIdMap[it.id] && otherDays.indexOf(it.day) === -1) {
@@ -537,6 +614,13 @@
       prevSection.style.display = "";
       var htmlPrev = visiblePrevDays.map(function (dIso) {
         var groupItems = filtered.filter(function (it) { return it.day === dIso && !leadIdMap[it.id]; });
+        // Sort ascending by rating (smallest -> highest) to create the pyramid crescendo
+        groupItems.sort(function (a, b) {
+          var sa = parseInt(a.score, 10) || 5;
+          var sb = parseInt(b.score, 10) || 5;
+          if (sa !== sb) return sa - sb;
+          return (b.ts || 0) - (a.ts || 0);
+        });
         var label = groupItems.length ? groupItems[0].dayFull : dIso;
         return (
           '<div class="nd-wire-day">' +
@@ -625,7 +709,7 @@
 
     drawerBody.innerHTML =
       '<div class="nd-card-top">' +
-        '<span class="nd-time">' + esc(it.dayFull) + ' · ' + esc(it.time) + ' IST</span>' +
+        '<span class="nd-time">' + esc(it.dayFull) + '</span>' +
         '<span class="nd-cat-tag">' + esc(it.category) + '</span>' +
         (it.horizon ? '<span class="nd-horizon-tag">' + esc(it.horizon) + '</span>' : '') +
         (it.behavioralRisk ? '<span class="nd-horizon-tag">' + (useHi ? 'व्यवहार जोखिम: ' : 'Behavioral Risk: ') + esc(it.behavioralRisk) + '</span>' : '') +
@@ -695,10 +779,8 @@
     }, 220);
   }
 
-  // Wire events
   loadState();
 
-  // Restore saved lens pill active state
   document.querySelectorAll("#ndLensBar [data-lens]").forEach(function (btn) {
     btn.classList.toggle("is-active", btn.getAttribute("data-lens") === activeLens);
     btn.addEventListener("click", function () {
@@ -712,7 +794,6 @@
     });
   });
 
-  // Desk Calendar tabs
   document.querySelectorAll("[data-cal-day]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       activeDay = btn.getAttribute("data-cal-day");
@@ -726,16 +807,9 @@
     });
   });
 
-  // Rotate Top 3 button
   var rotBtn = document.getElementById("ndRotateBtn");
-  if (rotBtn) {
-    rotBtn.addEventListener("click", function () {
-      rotateOffset += 3;
-      renderEdition(true);
-    });
-  }
+  if (rotBtn) rotBtn.addEventListener("click", function () { rotateOffset += 3; renderEdition(true); });
 
-  // Mark Day as Read ritual
   var markBtn = document.getElementById("ndMarkDayReadBtn");
   if (markBtn) {
     markBtn.addEventListener("click", function () {
@@ -747,15 +821,8 @@
     });
   }
 
-  // Search input
   var qIn = document.getElementById("ndQuickSearch");
-  if (qIn) {
-    qIn.addEventListener("input", function () {
-      searchQuery = qIn.value.trim().toLowerCase();
-      rotateOffset = 0;
-      renderEdition(false);
-    });
-  }
+  if (qIn) qIn.addEventListener("input", function () { searchQuery = qIn.value.trim().toLowerCase(); rotateOffset = 0; renderEdition(false); });
 
   var resetBtn = document.getElementById("ndResetLensBtn");
   if (resetBtn) {
@@ -772,32 +839,19 @@
   }
 
   var togOlder = document.getElementById("ndToggleOlderBtn");
-  if (togOlder) {
-    togOlder.addEventListener("click", function () {
-      showAllArchive = !showAllArchive;
-      renderEdition(false);
-    });
-  }
+  if (togOlder) togOlder.addEventListener("click", function () { showAllArchive = !showAllArchive; renderEdition(false); });
 
-  // Delegate clicks on cards & wire rows -> open Slide-Over Briefing Drawer
   document.getElementById("ndEditionStage").addEventListener("click", function (e) {
     var target = e.target.closest("[data-open-id]");
-    if (target) {
-      e.preventDefault();
-      openDrawer(target.getAttribute("data-open-id"));
-    }
+    if (target) { e.preventDefault(); openDrawer(target.getAttribute("data-open-id")); }
   });
   document.getElementById("ndEditionStage").addEventListener("keydown", function (e) {
     if (e.key === "Enter" || e.key === " ") {
       var target = e.target.closest("[data-open-id]");
-      if (target) {
-        e.preventDefault();
-        openDrawer(target.getAttribute("data-open-id"));
-      }
+      if (target) { e.preventDefault(); openDrawer(target.getAttribute("data-open-id")); }
     }
   });
 
-  // Drawer language switcher & close controls
   if (drawerLangWrap) {
     drawerLangWrap.querySelectorAll("[data-dlang]").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -813,6 +867,7 @@
   backdrop.addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !drawer.hidden) closeDrawer(); });
 
+  renderGroupedQuickLinks();
   renderEdition(false);
   recordVisit();
 })();

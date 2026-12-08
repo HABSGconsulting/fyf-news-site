@@ -1353,3 +1353,376 @@
   .nd-wire-row { flex-wrap: wrap; gap: 6px; }
   .nd-wire-persona { display: none; }
 }
+
+
+/* ==========================================================================
+   PATCH v5 — 8/10+2/10 LENS DECK, 6-CELL LEAD/REST CARDS, PYRAMID WIRE & TOPIC BOXES
+   ========================================================================== */
+
+/* 1. Neat 8/10 + 2/10 Rectangular My Lens + Shaded Search Deck */
+.nd-lens-band {
+  padding: 12px 0;
+}
+.nd-lens-deck {
+  display: grid;
+  grid-template-columns: 8fr 2fr;
+  background: var(--fyf-card);
+  border: 1px solid var(--fyf-line);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(18, 43, 37, 0.04);
+}
+.nd-lens-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  min-width: 0;
+}
+.nd-lens-left .nd-lens-title {
+  flex-shrink: 0;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fyf-teal-dark);
+  padding-right: 8px;
+  border-right: 1px solid var(--fyf-line);
+  margin-right: 0;
+}
+.nd-lens-left .nd-lens-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+}
+.nd-lens-right {
+  background: #F3EEE3;
+  border-left: 1px solid var(--fyf-line);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+}
+.nd-search-box {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.nd-search-ico {
+  position: absolute;
+  left: 10px;
+  width: 15px;
+  height: 15px;
+  color: var(--fyf-muted);
+  pointer-events: none;
+}
+.nd-deck-search {
+  width: 100%;
+  height: 34px;
+  border: 1px solid #DDD4C3;
+  border-radius: 9px;
+  background: #FFFFFF;
+  color: var(--fyf-ink);
+  font-family: var(--fyf-sans);
+  font-size: 13px;
+  padding: 0 10px 0 32px;
+  box-sizing: border-box;
+}
+.nd-deck-search:focus {
+  outline: none;
+  border-color: var(--fyf-teal);
+  box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.14);
+}
+
+/* 2. Top 3 Lead Cards — 6-Cell Architectural Frame (Top 3-part + White Body + Bottom 3-part) */
+.nd-lead6 {
+  background: var(--fyf-card);
+  border: 1px solid var(--fyf-line);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 20px rgba(18, 43, 37, 0.05);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.nd-lead6:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(18, 43, 37, 0.1);
+  border-color: var(--fyf-teal);
+}
+.nd-lead6.is-read { opacity: 0.82; }
+.nd-leads-grid.is-flipping .nd-lead6 {
+  animation: ndSheetRise 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.nd-leads-grid.is-flipping .nd-lead6:nth-child(2) { animation-delay: 0.05s; }
+.nd-leads-grid.is-flipping .nd-lead6:nth-child(3) { animation-delay: 0.1s; }
+
+.nd-band3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: #FAF7F2;
+  font-family: var(--fyf-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.nd-band3--top { border-bottom: 1px solid var(--fyf-line); }
+.nd-band3--bot { border-top: 1px solid var(--fyf-line); margin-top: auto; }
+.nd-bcell {
+  padding: 8px 10px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-right: 1px solid #EAE2D3;
+  color: var(--fyf-ink);
+}
+.nd-bcell:last-child { border-right: 0; }
+
+/* Sentiment Color-Shaded Cell */
+.nd-sent-bg--positive { background: #E3F6EA; color: #166534; }
+.nd-sent-bg--negative { background: #FDE8E8; color: #991B1B; }
+.nd-sent-bg--neutral  { background: #EEF2F6; color: #475569; }
+
+/* Rating Cell with Subtle Visual Fill Bar */
+.nd-bcell--rating,
+.nd-rs-rating {
+  position: relative;
+  background: linear-gradient(90deg, rgba(15, 118, 110, 0.16) 0%, rgba(15, 118, 110, 0.16) var(--r-pct, 60%), transparent var(--r-pct, 60%));
+  color: var(--fyf-teal-dark);
+}
+.nd-bcell--source { color: var(--fyf-body); }
+.nd-bcell--persona { color: #92400E; background: #FDF6E7; }
+.nd-bcell--cat { color: var(--fyf-teal-dark); background: #F0F9F7; }
+.nd-bcell--go { color: var(--fyf-ink); background: #FAF7F2; }
+.nd-lead6:hover .nd-bcell--go { background: var(--fyf-teal); color: #FFFFFF; }
+
+.nd-lead6-body {
+  padding: 18px 18px 16px;
+  background: #FFFFFF;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.nd-lead6-title {
+  font-family: var(--fyf-sans);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--fyf-ink);
+  margin: 0;
+}
+.nd-lead6-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--fyf-body);
+}
+
+/* 3. More Dispatches Today — Compact 6-Cell Top Strip + Split Summary/Takeaway */
+.nd-rest6 {
+  background: var(--fyf-card);
+  border: 1px solid var(--fyf-line);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--fyf-shadow-sm);
+}
+.nd-rest6-strip {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-bottom: 1px solid var(--fyf-line);
+  background: #FAF7F2;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.nd-rs-cell {
+  padding: 7px 10px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-right: 1px solid #EAE2D3;
+}
+.nd-rs-cell:last-child { border-right: 0; }
+.nd-rs-src { color: var(--fyf-body); }
+.nd-rs-persona { color: #92400E; background: #FDF6E7; }
+.nd-rs-cat { color: var(--fyf-teal-dark); background: #F0F9F7; }
+.nd-rs-go { color: var(--fyf-teal-dark); }
+.nd-rest6:hover .nd-rs-go { background: var(--fyf-teal); color: #FFFFFF; }
+.nd-rest6-inner {
+  padding: 16px 20px 18px;
+}
+
+/* 4. Previous 2 Days — Persona Left + Ascending Rating Pyramid Shading */
+.nd-pyr-row {
+  position: relative;
+  appearance: none;
+  border: 0;
+  border-bottom: 1px solid #EFE9DD;
+  background: #FFFFFF;
+  width: 100%;
+  text-align: left;
+  padding: 11px 18px;
+  display: grid;
+  grid-template-columns: 168px 1fr 54px;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  font-family: var(--fyf-sans);
+  overflow: hidden;
+}
+.nd-pyr-row:last-child { border-bottom: 0; }
+.nd-pyr-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: var(--pyr-w, 50%);
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 0.15s ease;
+}
+.nd-pyr-row.is-tier-base .nd-pyr-fill {
+  background: linear-gradient(90deg, rgba(15, 118, 110, 0.02) 0%, rgba(15, 118, 110, 0.08) 100%);
+}
+.nd-pyr-row.is-tier-mid .nd-pyr-fill {
+  background: linear-gradient(90deg, rgba(15, 118, 110, 0.04) 0%, rgba(15, 118, 110, 0.15) 100%);
+}
+.nd-pyr-row.is-tier-high .nd-pyr-fill {
+  background: linear-gradient(90deg, rgba(217, 119, 6, 0.05) 0%, rgba(217, 119, 6, 0.19) 100%);
+}
+.nd-pyr-row:hover { background: #FAF7F2; }
+.nd-pyr-row > span:not(.nd-pyr-fill) { position: relative; z-index: 1; }
+.nd-pyr-persona {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #92400E;
+  background: var(--fyf-amber-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+.nd-pyr-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--fyf-ink);
+  line-height: 1.38;
+}
+.nd-pyr-score {
+  font-size: 12.5px;
+  font-weight: 800;
+  text-align: right;
+  color: var(--fyf-teal-dark);
+}
+.nd-pyr-row.is-tier-high .nd-pyr-score { color: #B45309; }
+
+/* 5. Further Reading — Grouped Topic Boxes */
+.nd-topic-boxes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.nd-topic-box {
+  background: #FAF7F2;
+  border: 1px solid #E5DDD0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.nd-topic-box-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 16px;
+  background: #F2ECE0;
+  border-bottom: 1px solid #E5DDD0;
+}
+.nd-topic-box-head h3 {
+  font-family: var(--fyf-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--fyf-ink);
+  margin: 0;
+}
+.nd-topic-box-head span {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--fyf-teal-dark);
+  background: #FFFFFF;
+  border: 1px solid #DDD4C3;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.nd-topic-box--metals .nd-topic-box-head { border-left: 4px solid #D97706; }
+.nd-topic-box--forex .nd-topic-box-head  { border-left: 4px solid #0F766E; }
+.nd-topic-box--salary .nd-topic-box-head { border-left: 4px solid #2563EB; }
+.nd-topic-box--tax .nd-topic-box-head    { border-left: 4px solid #9333EA; }
+.nd-topic-box--markets .nd-topic-box-head{ border-left: 4px solid #15803D; }
+.nd-topic-box--economy .nd-topic-box-head{ border-left: 4px solid #475569; }
+
+.nd-tbox-list {
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+}
+.nd-tbox-item {
+  border-bottom: 1px solid #EBE4D7;
+}
+.nd-tbox-item:last-child { border-bottom: 0; }
+.nd-tbox-item a {
+  display: block;
+  padding: 11px 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.12s ease;
+}
+.nd-tbox-item a:hover { background: #FFFFFF; }
+.nd-tbox-link-title {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--fyf-ink);
+}
+.nd-tbox-item a:hover .nd-tbox-link-title { color: var(--fyf-teal-dark); }
+.nd-tbox-ext { font-style: normal; color: var(--fyf-muted); font-size: 12px; }
+.nd-tbox-liner {
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.44;
+  color: var(--fyf-muted);
+  margin-top: 3px;
+}
+.nd-tbox-pub {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--fyf-teal-dark);
+}
+
+@media (max-width: 960px) {
+  .nd-lens-deck { grid-template-columns: 1fr; }
+  .nd-lens-right { border-left: 0; border-top: 1px solid var(--fyf-line); }
+  .nd-rest6-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nd-rest6-strip .nd-rs-cell:nth-child(n+4) { border-top: 1px solid #EAE2D3; }
+  .nd-topic-boxes-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .nd-pyr-row {
+    grid-template-columns: 1fr 48px;
+    gap: 6px;
+  }
+  .nd-pyr-persona {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
