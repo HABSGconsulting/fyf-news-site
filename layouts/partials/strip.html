@@ -1,0 +1,13 @@
+{{- $p := .Site.Params -}}
+{{- $isHi := eq .Site.Language.Lang "hi" -}}
+<div class="fyf-strip">
+  <div class="fyf-wrap nd-strip-inner">
+    <span>
+      <b>{{ if $isHi }}AMFI-पंजीकृत म्यूचुअल फंड वितरक{{ else }}AMFI-registered Mutual Fund Distributor{{ end }}</b>
+      · {{ $p.arn }} · EUIN {{ $p.euin }}
+    </span>
+    <span>
+      <a href="{{ $p.amfi_verify_url }}" target="_blank" rel="noopener">{{ if $isHi }}AMFI पर ARN सत्यापित करें ↗{{ else }}Verify ARN on AMFI ↗{{ end }}</a>
+    </span>
+  </div>
+</div>

@@ -1,189 +1,31 @@
 {{- define "main" }}
 {{- $isHindi := eq site.Language.Lang "hi" }}
-
-{{- /* site.Sites[0] = EN site — always has the full page pool */}}
-{{- $allPages := where (index site.Sites 0).RegularPages "Section" .Section }}
-
-{{- $posts := slice }}
-{{- range $allPages }}
-  {{- if $isHindi }}
-    {{- if or (strings.HasSuffix .File.BaseFileName ".hi") (ne (.Params.title_hi | default "") "") }}
-      {{- $posts = $posts | append . }}
-    {{- end }}
+{{- $pages := sort .Pages "Date" "desc" }}
+<section class="nd-hero">
+  <div class="fyf-wrap nd-hero-inner">
+    <div>
+      <span class="nd-kicker">{{ .Section | upper }}</span>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="nd-lead">{{ . }}</p>{{ end }}
+    </div>
+  </div>
+</section>
+<section class="fyf-wrap nd-section">
+  {{- if not $pages }}
+    <div class="nd-empty"><p>{{ if $isHindi }}अभी कोई प्रविष्टि नहीं है।{{ else }}No items available yet.{{ end }}</p></div>
   {{- else }}
-    {{- if not (strings.HasSuffix .File.BaseFileName ".hi") }}
-      {{- $posts = $posts | append . }}
-    {{- end }}
-  {{- end }}
-{{- end }}
-
-{{- $personaLabelsAll := site.Data.persona_labels | default dict }}
-{{- $personaLabels    := cond $isHindi (index $personaLabelsAll "hi" | default dict) $personaLabelsAll }}
-
-<div class="fyf-feed">
-  {{- if not $posts }}
-    <p class="fyf-empty">{{ if $isHindi }}अभी कोई पोस्ट नहीं है।{{ else }}No posts here yet.{{ end }}</p>
-  {{- else }}
-    {{- $sorted := sort $posts "Date" "desc" }}
-    {{- $currentDay := "" }}
-    {{- range $sorted }}
-      {{- $day := .Date | time.Format "2006-01-02" }}
-      {{- if ne $day $currentDay }}
-        {{- if ne $currentDay "" }}</div>{{- end }}
-        <div class="fyf-day-block">
-          <div class="fyf-day-label">{{ .Date | time.Format "2 January 2006" }}</div>
-        {{- $currentDay = $day }}
-      {{- end }}
-
-      {{- $sentiment  := .Params.sentiment | default "neutral" }}
-      {{- $score      := .Params.editorial_impact_score | default (.Params.scoring.editorial_impact_score | default 0) }}
-      {{- $personaKey := .Params.primary_persona | default "" }}
-      {{- $persona    := cond (ne $personaKey "") (index $personaLabels $personaKey | default "") "" }}
-      {{- $cardTitle  := cond (and $isHindi (ne (.Params.title_hi | default "") "")) .Params.title_hi .Title }}
-
-      {{- /* Hindi list: Format-B (inline bilingual) → same EN URL + #hi hash
-               Hindi-native (.hi.md) → /hi/<relpath> */}}
-      {{- $isFormatB := ne (.Params.who_affected_en | default "") "" }}
-      {{- $cardHref := .Permalink }}
-      {{- if $isHindi }}
-        {{- if $isFormatB }}
-          {{- $cardHref = printf "%s#hi" .Permalink }}
-        {{- else }}
-          {{- $cardHref = printf "/hi%s" .RelPermalink }}
-        {{- end }}
-      {{- end }}
-
-      <a class="fyf-card" href="{{ $cardHref }}">
-        <div class="fyf-bar s-{{ $sentiment }}"></div>
-        <div class="fyf-card-body">
-          <div class="fyf-meta">
-            <span class="fyf-time">{{ .Date.Format "3:04 PM" }}</span>
-            {{- if $persona }}<span class="fyf-persona">{{ $persona }}</span>{{- end }}
-            {{- if gt $score 0 }}<span class="fyf-score s-{{ $sentiment }}">{{ $score }}/10</span>{{- end }}
+    <div class="nd-policy-stack">
+      {{- range $pages }}
+        <article class="nd-policy-card">
+          <div class="nd-card-top">
+            <span class="nd-time">{{ .Date | time.Format "02 Jan 2006" }}</span>
+            {{ with .Params.category }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
           </div>
-          <p class="fyf-title{{ if $isHindi }} fyf-hi{{ end }}">{{ $cardTitle }}</p>
-        </div>
-      </a>
-    {{- end }}
-    {{- if ne $currentDay "" }}</div>{{- end }}
+          <h2 class="nd-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          {{ with .Params.what_changes_en }}<p class="nd-card-summary">{{ . }}</p>{{ end }}
+        </article>
+      {{- end }}
+    </div>
   {{- end }}
-</div>
-
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;1,300&family=Noto+Sans+Devanagari:wght@400&display=swap');
-
-.fyf-feed {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 1.5rem 1rem 4rem;
-}
-.fyf-empty {
-  color: #9CA3AF;
-  padding: 2rem 0;
-  font-size: 0.9rem;
-}
-
-/* Day header */
-.fyf-day-block { margin-bottom: 2rem; }
-.fyf-day-label {
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #9CA3AF;
-  margin-bottom: 0.6rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid rgba(0,0,0,0.06);
-}
-
-/* Card */
-.fyf-card {
-  display: flex;
-  align-items: stretch;
-  text-decoration: none;
-  color: inherit;
-  margin-bottom: 0.15rem;
-  border-radius: 4px;
-  transition: background 0.15s ease;
-}
-.fyf-card:hover { background: rgba(22,78,99,0.04); text-decoration: none; }
-
-/* Sentiment bar */
-.fyf-bar {
-  width: 3px;
-  flex-shrink: 0;
-  border-radius: 2px;
-  margin: 0.3rem 0;
-}
-.s-positive { background: #059669; }
-.s-negative { background: #DC2626; }
-.s-neutral  { background: #CBD5E1; }
-.s-watch    { background: #D97706; }
-
-/* Card body */
-.fyf-card-body {
-  padding: 0.55rem 0.75rem;
-  flex: 1;
-  min-width: 0;
-}
-.fyf-meta {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.2rem;
-}
-.fyf-time {
-  font-size: 0.6rem;
-  color: #9CA3AF;
-  font-variant-numeric: tabular-nums;
-  flex-shrink: 0;
-}
-.fyf-persona {
-  font-size: 0.6rem;
-  color: #6B7280;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.fyf-score {
-  font-size: 0.6rem;
-  font-weight: 600;
-  margin-left: auto;
-  flex-shrink: 0;
-}
-.fyf-score.s-positive { color: #059669; }
-.fyf-score.s-negative { color: #DC2626; }
-.fyf-score.s-neutral  { color: #94A3B8; }
-.fyf-score.s-watch    { color: #D97706; }
-
-/* Title */
-.fyf-title {
-  font-family: 'Source Serif 4', Georgia, serif;
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.5;
-  color: #1C3A4A;
-  margin: 0;
-}
-.fyf-hi {
-  font-family: 'Noto Sans Devanagari', sans-serif;
-  font-weight: 400;
-  font-size: 0.95rem;
-  line-height: 1.7;
-}
-
-@media (prefers-color-scheme: dark) {
-  .fyf-day-label { color: #6B7280; border-bottom-color: rgba(255,255,255,0.07); }
-  .fyf-card:hover { background: rgba(255,255,255,0.04); }
-  .fyf-time { color: #6B7280; }
-  .fyf-persona { color: #9CA3AF; }
-  .fyf-title { color: #E2E8F0; }
-  .s-neutral { background: #475569; }
-}
-
-@media (max-width: 600px) {
-  .fyf-title { font-size: 0.95rem; }
-  .fyf-hi { font-size: 0.9rem; }
-}
-</style>
+</section>
 {{- end }}

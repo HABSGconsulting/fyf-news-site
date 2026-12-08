@@ -1,76 +1,120 @@
-baseURL: https://news.fundyourfreedom.in
-languageCode: en-in
-title: FundYourFreedom News
-theme: PaperMod
-timeZone: Asia/Kolkata
+baseURL: "https://news.fundyourfreedom.in/"
+languageCode: "en-in"
+title: "News & Policy Desk · Fund Your Freedom"
+timeZone: "Asia/Kolkata"
+disableKinds: ["taxonomy", "term"]
 
-defaultContentLanguage: en
+defaultContentLanguage: "en"
 defaultContentLanguageInSubdir: false
 
 pagination:
   pagerSize: 20
 
 params:
+  brand_name: "Fund Your Freedom"
+  brand_name_hi: "फंड योर फ्रीडम"
+  tagline_en: "Win Back Your Tomorrows."
+  tagline_hi: "अपने आने वाले कल को फिर से जीतें।"
+  author: "Akhilesh Gururani"
+  arn: "ARN-76668"
+  euin: "E-136766"
+  arn_valid_till_en: "14 January 2028"
+  arn_valid_till_hi: "14 जनवरी 2028"
+  amfi_verify_url: "https://www.amfiindia.com/locate-distributor"
+  scores_url: "https://scores.sebi.gov.in/"
+  smart_odr_url: "https://smartodr.in/"
+  whatsapp_url: "https://wa.me/918881851022?text=Hello%20Akhilesh%2C%20I%20read%20news.fundyourfreedom.in%20and%20would%20like%20to%20connect."
+  email: "info@fundyourfreedom.in"
+  phone_display: "+91 88818 51022"
+  phone_href: "+918881851022"
+  standard_warning_en: "Mutual Fund investments are subject to market risks, read all scheme related documents carefully."
+  standard_warning_hi: "म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।"
+  footer_disclosure_en: "Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. This news and policy desk is for investor education and awareness only, not investment advice or a recommendation of any scheme or security."
+  footer_disclosure_hi: "अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। यह समाचार और पॉलिसी डेस्क केवल निवेशक जागरूकता और शिक्षा के लिए है, किसी भी योजना या प्रतिभूति की निवेश सलाह या अनुशंसा नहीं है।"
   mainSections:
-    - news
-  homeInfoParams:
-    Title: "What today's financial news means for your money"
-    Content: "Investor-framed analysis of Indian personal finance events, six times a day."
-  ShowReadingTime: false
-  ShowShareButtons: false
-  ShowPostNavLinks: true
-  ShowBreadCrumbs: true
-  ShowCodeCopyButtons: false
-  hideMeta: false
-  dateFormat: "2 Jan 2006"
-  defaultTheme: light
-  disableThemeToggle: false
-  ShowToc: false
+    - "news"
+    - "policy"
+  homePageDays: 3
+  moreReadsMaxDays: 4
+  retentionDays: 90
 
-menu:
-  main:
-    - name: Policy Desk
-      url: /policy/
-      weight: 5
-    - name: Blog
-      url: https://blog.fundyourfreedom.in
-      weight: 10
-    - name: Learn
-      url: https://learn.fundyourfreedom.in
-      weight: 20
+  [params.subdomains]
+    main = "https://fundyourfreedom.in"
+    learn = "https://learn.fundyourfreedom.in"
+    storybooks = "https://storybooks.fundyourfreedom.in"
+    tools = "https://math.fundyourfreedom.in"
+    blog = "https://blog.fundyourfreedom.in"
+    books = "https://books.fundyourfreedom.in"
+    library = "https://library.fundyourfreedom.in"
+    news = "https://news.fundyourfreedom.in"
+    markets = "https://markets.fundyourfreedom.in"
+    data = "https://data.fundyourfreedom.in"
+
+  [params.social]
+    linkedin = "https://www.linkedin.com/in/akhilesh-gururani-a955ba367/"
+    youtube = "https://www.youtube.com/@MutualFundsGuide"
+    x = "https://x.com/_Mutual_Funds_"
 
 languages:
   en:
-    languageName: English
+    languageName: "EN"
+    languageCode: "en-IN"
+    contentDir: "content"
     weight: 1
-    contentDir: content
-    params:
-      mainSections:
-        - news
-      homeInfoParams:
-        Title: "What today's financial news means for your money"
-        Content: "Investor-framed analysis of Indian personal finance events, six times a day."
-  hi:
-    languageName: "हिंदी"
-    weight: 2
-    contentDir: content
-    params:
-      mainSections:
-        - news
-      homeInfoParams:
-        Title: "आज की वित्तीय खबरें आपके पैसे के लिए क्या मायने रखती हैं"
-        Content: "भारतीय पर्सनल फाइनेंस की निवेशक-केंद्रित विश्लेषण, दिन में छह बार।"
+    title: "News & Policy Desk | Fund Your Freedom"
 
-# This tells Hugo to render the hi homepage and list pages
-# even though content files are assigned to en
+    [[languages.en.menu.main]]
+      name = "News Desk"
+      url = "/"
+      weight: 1
+    [[languages.en.menu.main]]
+      name = "Policy Desk"
+      url = "/policy/"
+      weight: 2
+    [[languages.en.menu.main]]
+      name = "The Study"
+      url = "https://learn.fundyourfreedom.in/"
+      weight: 3
+    [[languages.en.menu.main]]
+      name = "Main Site"
+      url = "https://fundyourfreedom.in/"
+      weight: 4
+
+  hi:
+    languageName: "हिं"
+    languageCode: "hi-IN"
+    contentDir: "content"
+    weight: 2
+    title: "समाचार और पॉलिसी डेस्क | फंड योर फ्रीडम"
+
+    [[languages.hi.menu.main]]
+      name = "न्यूज़ डेस्क"
+      url = "/hi/"
+      weight: 1
+    [[languages.hi.menu.main]]
+      name = "पॉलिसी डेस्क"
+      url = "/hi/policy/"
+      weight: 2
+    [[languages.hi.menu.main]]
+      name = "अध्ययन (The Study)"
+      url = "https://learn.fundyourfreedom.in/"
+      weight: 3
+    [[languages.hi.menu.main]]
+      name = "मुख्य साइट"
+      url = "https://fundyourfreedom.in/"
+      weight: 4
+
 build:
   writeStats: false
 
 outputs:
   home:
-    - HTML
-    - RSS
-    - JSON
+    - "HTML"
+    - "RSS"
+  section:
+    - "HTML"
+  page:
+    - "HTML"
 
 markup:
   goldmark:

@@ -1,0 +1,34 @@
+/* Fund Your Freedom — Design Tokens v1.0
+ * Include this file FIRST on every subdomain (fundyourfreedom.in, math, learn, storybooks, blog, books, library).
+ */
+:root {
+  /* Surfaces */
+  --fyf-paper: #FAF7F2;
+  --fyf-card: #FFFFFF;
+  --fyf-soft: #F4EFE6;
+
+  /* Text & Borders */
+  --fyf-ink: #122B25;
+  --fyf-body: #3D524C;
+  --fyf-muted: #5B6E68;
+  --fyf-line: #E4DDD0;
+
+  /* Brand Accents */
+  --fyf-teal: #0F766E;
+  --fyf-teal-dark: #0B4F4A;
+  --fyf-teal-soft: #E6F4F1;
+  --fyf-amber: #D97706;
+  --fyf-amber-soft: #FCEFD9;
+
+  /* Typography */
+  --fyf-serif: "Fraunces", "Noto Serif Devanagari", Georgia, "Times New Roman", serif;
+  --fyf-sans: "Noto Sans", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Radii, Shadows, Layout */
+  --fyf-radius: 16px;
+  --fyf-radius-sm: 12px;
+  --fyf-radius-lg: 24px;
+  --fyf-shadow: 0 10px 30px rgba(18, 43, 37, 0.07);
+  --fyf-shadow-sm: 0 2px 10px rgba(18, 43, 37, 0.04);
+  --fyf-max: 1160px;
+}

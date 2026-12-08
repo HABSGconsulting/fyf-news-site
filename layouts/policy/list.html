@@ -1,381 +1,117 @@
 {{- define "main" }}
 {{- $isHindi := eq site.Language.Lang "hi" }}
-{{- $allCards := slice }}
-{{- range where site.RegularPages "Section" "policy" }}
+{{- $homeDays := .Site.Params.homePageDays | default 3 }}
+{{- $allPolicy := where site.RegularPages "Section" "policy" }}
+{{- $cards := slice }}
+{{- range $allPolicy }}
   {{- if $isHindi }}
-    {{/* Hindi view: include only .hi.md files (Lang == "hi") */}}
-    {{- if eq .Language.Lang "hi" }}
-      {{- $allCards = $allCards | append . }}
-    {{- end }}
+    {{- if eq .Language.Lang "hi" }}{{ $cards = $cards | append . }}{{ end }}
   {{- else }}
-    {{/* English view: exclude .hi.md translations */}}
-    {{- if eq .Language.Lang "en" }}
-      {{- $allCards = $allCards | append . }}
-    {{- end }}
+    {{- if eq .Language.Lang "en" }}{{ $cards = $cards | append . }}{{ end }}
   {{- end }}
 {{- end }}
-{{- $sorted := sort $allCards "Date" "desc" }}
+{{- $sorted := sort $cards "Date" "desc" }}
 
-<div class="fyf-policy-page{{ if $isHindi }} fyf-hindi{{ end }}">
+{{- $distinctDays := slice }}
+{{- range $sorted }}
+  {{- $d := .Date | time.Format "2006-01-02" }}
+  {{- if not (in $distinctDays $d) }}{{ $distinctDays = $distinctDays | append $d }}{{ end }}
+{{- end }}
+{{- $top3Days := first $homeDays $distinctDays }}
 
-  <div class="fyf-policy-header">
-    <h1 class="fyf-policy-title">{{ if $isHindi }}पॉलिसी डेस्क{{ else }}Policy Desk{{ end }}</h1>
-    <p class="fyf-policy-subtitle">{{ if $isHindi }}मैक्रो इंटेलिजेंस और नियामक जोखिम विश्लेषण। इंट्राडे अपडेट।{{ else }}Macro intelligence and regulatory risk synthesis. Updated intraday.{{ end }}</p>
+<section class="nd-hero nd-hero--policy">
+  <div class="fyf-wrap nd-hero-inner">
+    <div>
+      <span class="nd-kicker">{{ if $isHindi }}पॉलिसी और नियामक डेस्क{{ else }}Policy &amp; Regulatory Desk{{ end }}</span>
+      <h1>{{ if $isHindi }}नीतिगत और नियामक निर्णय — स्पष्ट संदर्भ के साथ{{ else }}Government &amp; regulatory decisions in plain investor context.{{ end }}</h1>
+      <p class="nd-lead">
+        {{ if $isHindi }}मंत्रालयों और नियामकों की घोषणाओं का प्रभाव, कार्यप्रणाली और आगे की दिशा।{{ else }}Structured breakdown of context, impact mechanism, and forward horizon across policy dispatches.{{ end }}
+      </p>
+    </div>
+    <div class="nd-hero-actions">
+      <a class="nd-btn nd-btn--primary" href="{{ if $isHindi }}/hi/{{ else }}/{{ end }}">{{ if $isHindi }}← न्यूज़ डेस्क{{ else }}← News Desk{{ end }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="fyf-wrap nd-section">
+  <div class="nd-toolbar">
+    <div class="nd-window-switch" role="group" aria-label="Policy window">
+      <button type="button" class="nd-win-btn is-active" id="polBtn3d">{{ if $isHindi }}नवीनतम {{ $homeDays }} दिन{{ else }}Latest {{ $homeDays }} Days{{ end }}</button>
+      <button type="button" class="nd-win-btn" id="polBtnAll">{{ if $isHindi }}सभी उपलब्ध ({{ len $sorted }}){{ else }}All Active ({{ len $sorted }}){{ end }}</button>
+    </div>
+    <div class="nd-filter-right">
+      <input id="polSearchInput" class="nd-search" type="search" placeholder="{{ if $isHindi }}मंत्रालय या नीति खोजें...{{ else }}Search ministry, policy, or sector...{{ end }}" autocomplete="off">
+    </div>
   </div>
 
   {{- if not $sorted }}
-    <p class="fyf-policy-empty">{{ if $isHindi }}अभी कोई पॉलिसी कार्ड नहीं है। जल्द वापस देखें।{{ else }}No policy cards yet. Check back soon.{{ end }}</p>
+    <div class="nd-empty"><p>{{ if $isHindi }}अभी कोई पॉलिसी कार्ड उपलब्ध नहीं है।{{ else }}No policy items published yet.{{ end }}</p></div>
   {{- else }}
-    <div class="fyf-policy-feed">
+    <div class="nd-policy-stack" id="policyList">
       {{- range $sorted }}
-        {{- $mat        := .Params.materiality_flag | default false }}
-        {{- $horizon    := .Params.horizon | default "" }}
-        {{- $ministry   := .Params.ministry | default "" }}
-        {{- $sentiment  := .Params.sentiment | default "neutral" }}
-        {{- $score      := .Params.relevance_score | default 0 }}
-        {{- $personas   := .Params.personas_affected | default slice }}
-        {{- $sectors    := .Params.sectors_affected  | default slice }}
-        {{- $source     := .Params.source_url | default "" }}
-        {{- $ctx        := .Params.context_and_trigger | default "" }}
-        {{- $mech       := .Params.mechanism_of_impact | default "" }}
-        {{- $fwd        := .Params.forward_outlook | default "" }}
-        {{- $marketLens := .Params.market_lens | default "" }}
-        {{- $matReason  := .Params.materiality_reason | default "" }}
-
-        <div class="fyf-pc s-{{ $sentiment }}{{ if $mat }} fyf-pc--material{{ end }}">
-          <div class="fyf-pc-topstripe s-{{ $sentiment }}"></div>
-
-          <div class="fyf-pc-inner">
-
-            {{/* Row 1: ministry badge + date + horizon pill */}}
-            <div class="fyf-pc-eyebrow">
-              {{- if $ministry }}
-              <span class="fyf-pc-ministry">{{ $ministry }}</span>
-              {{- end }}
-              <span class="fyf-pc-date">{{ .Date.Format "2 Jan 2006" }}</span>
-              {{- if $horizon }}
-              <span class="fyf-pc-horizon fyf-pc-horizon--{{ $horizon | urlize }}">{{ $horizon }}</span>
-              {{- end }}
-            </div>
-
-            {{/* KEY SHIFT badge */}}
-            {{- if $mat }}
-            <div class="fyf-pc-keyshift">
-              <span class="fyf-pc-keyshift-badge">{{ if $isHindi }}⚠️ प्रमुख मैक्रो बदलाव{{ else }}⚠️ KEY MACRO SHIFT{{ end }}</span>
-              {{- if $matReason }}
-              <span class="fyf-pc-keyshift-reason">{{ $matReason }}</span>
-              {{- end }}
-            </div>
-            {{- end }}
-
-            {{/* Headline */}}
-            <h2 class="fyf-pc-headline">{{ .Title }}</h2>
-
-            {{/* Tri-Partite Analyst Block */}}
-            {{- if or $ctx $mech $fwd }}
-            <div class="fyf-pc-triblock">
-              {{- if $ctx }}
-              <div class="fyf-pc-tri-row">
-                <span class="fyf-pc-tri-label">{{ if $isHindi }}संरचनात्मक लक्ष्य और संदर्भ{{ else }}Structural Target &amp; Context{{ end }}</span>
-                <p class="fyf-pc-tri-text">{{ $ctx }}</p>
-              </div>
-              {{- end }}
-              {{- if $mech }}
-              <div class="fyf-pc-tri-row">
-                <span class="fyf-pc-tri-label">{{ if $isHindi }}क्रियान्वयन तंत्र{{ else }}Execution Mechanism{{ end }}</span>
-                <p class="fyf-pc-tri-text">{{ $mech }}</p>
-              </div>
-              {{- end }}
-              {{- if $fwd }}
-              <div class="fyf-pc-tri-row fyf-pc-tri-row--outlook">
-                <span class="fyf-pc-tri-label fyf-pc-tri-label--outlook">{{ if $isHindi }}मैक्रो आउटलुक (12–36 माह){{ else }}Macro Outlook (12–36 Months){{ end }}</span>
-                <p class="fyf-pc-tri-text fyf-pc-tri-text--outlook">{{ $fwd }}</p>
-              </div>
-              {{- end }}
-            </div>
-            {{- end }}
-
-            {{/* Market lens — only for KEY SHIFT items */}}
-            {{- if and $mat $marketLens }}
-            <div class="fyf-pc-marketlens">
-              <span class="fyf-pc-ml-label">{{ if $isHindi }}बाजार दृष्टि (12–18 माह){{ else }}Market Lens (12–18M){{ end }}</span>
-              <span class="fyf-pc-ml-text">{{ $marketLens }}</span>
-            </div>
-            {{- end }}
-
-            {{/* Personas + Sectors */}}
-            <div class="fyf-pc-meta">
-              {{- if $personas }}
-              <div class="fyf-pc-meta-group">
-                <span class="fyf-pc-meta-label">{{ if $isHindi }}किसे ध्यान देना चाहिए{{ else }}Who should care{{ end }}</span>
-                <div class="fyf-pc-chips">
-                  {{- range $personas }}
-                  <span class="fyf-pc-chip fyf-pc-chip--persona">{{ . }}</span>
-                  {{- end }}
-                </div>
-              </div>
-              {{- end }}
-              {{- if $sectors }}
-              <div class="fyf-pc-meta-group">
-                <span class="fyf-pc-meta-label">{{ if $isHindi }}सेक्टर{{ else }}Sectors{{ end }}</span>
-                <div class="fyf-pc-chips">
-                  {{- range $sectors }}
-                  <span class="fyf-pc-chip fyf-pc-chip--sector">#{{ . }}</span>
-                  {{- end }}
-                </div>
-              </div>
-              {{- end }}
-            </div>
-
-            {{/* Footer: desk weight + source link */}}
-            <div class="fyf-pc-footer">
-              <span class="fyf-pc-score">{{ if $isHindi }}डेस्क भार{{ else }}Desk Weight{{ end }}: <strong>{{ $score }}/10</strong></span>
-              {{- if $source }}
-              <a href="{{ $source }}" class="fyf-pc-source" target="_blank" rel="noopener noreferrer">
-                {{ if $isHindi }}स्रोत दस्तावेज़ देखें &#x2197;{{ else }}Verify Source Document &#x2197;{{ end }}
-              </a>
-              {{- end }}
-            </div>
-
-          </div>{{/* .fyf-pc-inner */}}
-        </div>{{/* .fyf-pc */}}
+        {{- $day := .Date | time.Format "2006-01-02" }}
+        {{- $inTop3 := in $top3Days $day }}
+        {{- $ministry := .Params.ministry | default "" }}
+        {{- $dtype := .Params.decision_type | default "" }}
+        {{- $horizon := .Params.horizon | default "" }}
+        {{- $sentiment := .Params.sentiment | default "neutral" }}
+        {{- $score := .Params.relevance_score | default 0 }}
+        {{- $srcUrl := .Params.source_url | default "" }}
+        {{- $ctx := .Params.context_and_trigger | default "" }}
+        {{- $mech := .Params.mechanism_of_impact | default "" }}
+        {{- $fwd := .Params.forward_outlook | default "" }}
+        <article class="nd-policy-card"
+          data-in-top3="{{ if $inTop3 }}1{{ else }}0{{ end }}"
+          data-search="{{ lower .Title }} {{ lower $ministry }} {{ lower $dtype }} {{ lower $horizon }} {{ lower $ctx }} {{ lower $mech }} {{ lower $fwd }}"
+          {{ if not $inTop3 }}style="display:none"{{ end }}>
+          <div class="nd-card-top">
+            <span class="nd-time">{{ .Params.display_date | default (.Date | time.Format "02 Jan 2006, 03:04 PM") }}</span>
+            {{ with $ministry }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
+            {{ with $dtype }}<span class="nd-persona-tag">{{ . }}</span>{{ end }}
+            {{ with $horizon }}<span class="nd-horizon-tag">{{ . }}</span>{{ end }}
+            <span class="nd-sentiment nd-sentiment--{{ $sentiment }}">{{ upper $sentiment }}</span>
+            {{ if gt $score 0 }}<span class="nd-score">Relevance {{ $score }}/10</span>{{ end }}
+          </div>
+          <h2 class="nd-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          <div class="nd-policy-blocks">
+            {{ with $ctx }}<p><strong>{{ if $isHindi }}पृष्ठभूमि:{{ else }}Context:{{ end }}</strong> {{ . }}</p>{{ end }}
+            {{ with $mech }}<p><strong>{{ if $isHindi }}प्रभाव तंत्र:{{ else }}Impact Mechanism:{{ end }}</strong> {{ . }}</p>{{ end }}
+            {{ with $fwd }}<p><strong>{{ if $isHindi }}आगे की दिशा:{{ else }}Forward Outlook:{{ end }}</strong> {{ . }}</p>{{ end }}
+          </div>
+          <div class="nd-card-foot">
+            <a href="{{ .RelPermalink }}">{{ if $isHindi }}पूरा विवरण पढ़ें →{{ else }}Read Full Brief →{{ end }}</a>
+            {{ if $srcUrl }}<a href="{{ $srcUrl }}" target="_blank" rel="noopener noreferrer">{{ if $isHindi }}आधिकारिक स्रोत ↗{{ else }}Official Source ↗{{ end }}</a>{{ end }}
+          </div>
+        </article>
       {{- end }}
-    </div>{{/* .fyf-policy-feed */}}
+    </div>
   {{- end }}
+</section>
 
-</div>{{/* .fyf-policy-page */}}
+<script>
+(function () {
+  var mode = "3d";
+  var b3 = document.getElementById("polBtn3d");
+  var ba = document.getElementById("polBtnAll");
+  var qEl = document.getElementById("polSearchInput");
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".nd-policy-card"));
 
-<style>
-.fyf-policy-page {
-  max-width: 820px;
-  margin: 0 auto;
-  padding: 1.5rem 1rem 4rem;
-}
-.fyf-policy-header {
-  margin-bottom: 1.75rem;
-  padding-bottom: 1rem;
-  border-bottom: 2px solid var(--fyf-amber, #D97706);
-}
-.fyf-policy-title {
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: var(--fyf-navy, #164E63);
-  margin: 0 0 0.3rem;
-  letter-spacing: -0.01em;
-}
-.fyf-policy-subtitle {
-  font-size: 0.82rem;
-  color: var(--fyf-muted, #6B7280);
-  font-style: italic;
-  margin: 0;
-}
-.fyf-policy-empty { color: var(--fyf-muted, #6B7280); padding: 2rem 0; }
+  function updatePol() {
+    var q = (qEl ? qEl.value : "").trim().toLowerCase();
+    var hasQ = !!q;
+    cards.forEach(function (c) {
+      var top3 = c.getAttribute("data-in-top3") === "1";
+      var wOk = (mode === "all") || hasQ || top3;
+      var qOk = !q || ((c.getAttribute("data-search") || "").indexOf(q) !== -1);
+      c.style.display = (wOk && qOk) ? "" : "none";
+    });
+  }
 
-.fyf-policy-feed { display: flex; flex-direction: column; gap: 1rem; }
-
-.fyf-pc {
-  border: 1px solid var(--fyf-border, rgba(22,78,99,0.12));
-  border-radius: 8px;
-  overflow: hidden;
-  background: var(--entry);
-  transition: box-shadow 0.18s ease;
-}
-.fyf-pc:hover { box-shadow: 0 4px 20px rgba(22,78,99,0.09); }
-.fyf-pc--material {
-  border-color: rgba(217,119,6,0.4);
-  border-left: 5px solid #D97706;
-}
-
-.fyf-pc-topstripe { height: 3px; width: 100%; }
-.fyf-pc-topstripe.s-positive { background: #059669; }
-.fyf-pc-topstripe.s-negative { background: #DC2626; }
-.fyf-pc-topstripe.s-neutral  { background: #94A3B8; }
-.fyf-pc-topstripe.s-watch    { background: var(--fyf-amber, #D97706); }
-
-.fyf-pc-inner { padding: 1rem 1.1rem 0.9rem; }
-
-.fyf-pc-eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-  margin-bottom: 0.55rem;
-}
-.fyf-pc-ministry {
-  font-size: 0.62rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  background: rgba(22,78,99,0.08);
-  color: var(--fyf-navy, #164E63);
-  padding: 0.12rem 0.5rem;
-  border-radius: 4px;
-}
-.fyf-pc-date {
-  font-size: 0.61rem;
-  color: var(--fyf-muted, #6B7280);
-}
-.fyf-pc-horizon {
-  font-size: 0.6rem;
-  font-weight: 600;
-  padding: 0.11rem 0.48rem;
-  border-radius: 99px;
-  margin-left: auto;
-  white-space: nowrap;
-  background: rgba(22,78,99,0.06);
-  color: var(--fyf-navy, #164E63);
-  border: 1px solid rgba(22,78,99,0.15);
-}
-.fyf-pc-horizon--immediate            { background: rgba(5,150,105,0.1);  color: #065F46; border-color: rgba(5,150,105,0.25); }
-.fyf-pc-horizon--near-term-0-12m      { background: rgba(217,119,6,0.1);  color: #92400E; border-color: rgba(217,119,6,0.25); }
-.fyf-pc-horizon--cyclical-1-3y        { background: rgba(22,78,99,0.08);  color: #164E63; border-color: rgba(22,78,99,0.2); }
-.fyf-pc-horizon--structural-3-5y      { background: rgba(99,102,241,0.08);color: #3730A3; border-color: rgba(99,102,241,0.2); }
-.fyf-pc-horizon--pending-parliament   { background: rgba(220,38,38,0.08); color: #991B1B; border-color: rgba(220,38,38,0.2); }
-
-.fyf-pc-keyshift {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
-  margin-bottom: 0.6rem;
-  flex-wrap: wrap;
-}
-.fyf-pc-keyshift-badge {
-  font-size: 0.59rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  background: #FEF3C7;
-  color: #D97706;
-  padding: 0.12rem 0.5rem;
-  border-radius: 4px;
-  border: 1px solid #FDE68A;
-  flex-shrink: 0;
-}
-.fyf-pc-keyshift-reason {
-  font-size: 0.72rem;
-  color: var(--fyf-muted, #6B7280);
-  line-height: 1.45;
-  font-style: italic;
-}
-
-.fyf-pc-headline {
-  font-family: 'Source Serif 4', Georgia, serif;
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--fyf-navy, #164E63);
-  line-height: 1.45;
-  margin: 0 0 0.75rem;
-}
-.fyf-hindi .fyf-pc-headline {
-  font-family: 'Tiro Devanagari Hindi', serif;
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.6;
-}
-
-/* Tri-Partite Block */
-.fyf-pc-triblock {
-  background: #F8FAFC;
-  border: 1px solid #EDF2F7;
-  border-radius: 8px;
-  padding: 14px 16px;
-  margin-bottom: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.fyf-pc-tri-row { display: flex; flex-direction: column; gap: 2px; }
-.fyf-pc-tri-label {
-  font-size: 0.59rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #475569;
-  display: block;
-}
-.fyf-pc-tri-label--outlook { color: #0369A1; }
-.fyf-pc-tri-text {
-  margin: 0;
-  font-size: 0.84rem;
-  color: #1E293B;
-  line-height: 1.55;
-}
-.fyf-pc-tri-text--outlook {
-  font-weight: 500;
-  color: #0F172A;
-}
-.fyf-hindi .fyf-pc-tri-text,
-.fyf-hindi .fyf-pc-tri-text--outlook {
-  font-family: 'Tiro Devanagari Hindi', serif;
-  font-size: 0.9rem;
-  line-height: 1.8;
-}
-
-.fyf-pc-marketlens {
-  display: flex;
-  flex-direction: column;
-  gap: 0.18rem;
-  background: rgba(217,119,6,0.05);
-  border-left: 3px solid var(--fyf-amber, #D97706);
-  padding: 0.5rem 0.75rem;
-  border-radius: 0 6px 6px 0;
-  margin-bottom: 0.7rem;
-}
-.fyf-pc-ml-label {
-  font-size: 0.59rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
-  color: #92400E;
-  opacity: 0.75;
-}
-.fyf-pc-ml-text { font-size: 0.82rem; color: #78350F; line-height: 1.5; }
-
-.fyf-pc-meta { display: flex; flex-direction: column; gap: 0.45rem; margin-bottom: 0.75rem; }
-.fyf-pc-meta-group { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
-.fyf-pc-meta-label {
-  font-size: 0.59rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--fyf-muted, #6B7280);
-  min-width: 90px;
-}
-.fyf-pc-chips { display: flex; gap: 0.3rem; flex-wrap: wrap; }
-.fyf-pc-chip {
-  font-size: 0.6rem;
-  font-weight: 500;
-  padding: 0.1rem 0.42rem;
-  border-radius: 4px;
-}
-.fyf-pc-chip--persona { background: rgba(22,78,99,0.07); color: var(--fyf-navy, #164E63); }
-.fyf-pc-chip--sector  { background: rgba(99,102,241,0.07); color: #3730A3; }
-
-.fyf-pc-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-top: 0.6rem;
-  border-top: 1px solid var(--fyf-border, rgba(22,78,99,0.08));
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-.fyf-pc-score { font-size: 0.61rem; color: var(--fyf-muted, #6B7280); }
-.fyf-pc-score strong { color: #0F172A; }
-.fyf-pc-source {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: #0284C7;
-  text-decoration: none;
-  transition: color 0.12s;
-}
-.fyf-pc-source:hover { color: var(--fyf-amber, #D97706); }
-
-@media (max-width: 600px) {
-  .fyf-pc-headline  { font-size: 0.95rem; }
-  .fyf-pc-meta-label { min-width: unset; }
-  .fyf-pc-eyebrow { gap: 0.35rem; }
-  .fyf-pc-triblock { padding: 10px 12px; }
-}
-</style>
+  if (b3) b3.addEventListener("click", function () { mode = "3d"; b3.classList.add("is-active"); if (ba) ba.classList.remove("is-active"); updatePol(); });
+  if (ba) ba.addEventListener("click", function () { mode = "all"; ba.classList.add("is-active"); if (b3) b3.classList.remove("is-active"); updatePol(); });
+  if (qEl) qEl.addEventListener("input", updatePol);
+  updatePol();
+})();
+</script>
 {{- end }}

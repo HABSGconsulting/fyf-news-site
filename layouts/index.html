@@ -2,195 +2,276 @@
 {{- $isHindi := eq site.Language.Lang "hi" }}
 {{- $personaLabelsAll := site.Data.persona_labels | default dict }}
 {{- $personaLabels := cond $isHindi (index $personaLabelsAll "hi" | default dict) $personaLabelsAll }}
+{{- $homeDays := .Site.Params.homePageDays | default 3 }}
+{{- $moreMaxDays := .Site.Params.moreReadsMaxDays | default 4 }}
 
-{{- /* site.Sites[0] = EN site — always has the full page pool regardless of rendering language */}}
-{{- $enPages := where (index site.Sites 0).RegularPages "Section" "news" }}
-
+{{- /* site.Sites[0] = EN site holds the full page pool in multilingual builds */}}
+{{- $enNews := where (index site.Sites 0).RegularPages "Section" "news" }}
 {{- $impactPosts := slice }}
-{{- range $enPages }}
+{{- range $enNews }}
   {{- $ga := .Params.gate_action | default (.Params.scoring.gate_action | default "") }}
   {{- $include := false }}
   {{- if $isHindi }}
-    {{- /* Include: old-style .hi.md files OR new unified files that have title_hi */}}
     {{- if or (strings.HasSuffix .File.BaseFileName ".hi") (ne (.Params.title_hi | default "") "") }}
       {{- $include = true }}
     {{- end }}
   {{- else }}
-    {{- /* EN feed: exclude old .hi.md files only */}}
     {{- if not (strings.HasSuffix .File.BaseFileName ".hi") }}
       {{- $include = true }}
     {{- end }}
   {{- end }}
-  {{- if $include }}
-    {{- if and (ne $ga "Skip entirely") (ne $ga "More Reads") }}
-      {{- $impactPosts = $impactPosts | append . }}
-    {{- end }}
+  {{- if and $include (ne $ga "Skip entirely") (ne $ga "More Reads") }}
+    {{- $impactPosts = $impactPosts | append . }}
   {{- end }}
 {{- end }}
 {{- $sorted := sort $impactPosts "Date" "desc" }}
 
+{{- /* Collect distinct active calendar days (YYYY-MM-DD) in descending order */}}
+{{- $distinctDays := slice }}
+{{- range $sorted }}
+  {{- $d := .Date | time.Format "2006-01-02" }}
+  {{- if not (in $distinctDays $d) }}
+    {{- $distinctDays = $distinctDays | append $d }}
+  {{- end }}
+{{- end }}
+
+{{- $top3Days := first $homeDays $distinctDays }}
+{{- $threeDayPosts := slice }}
+{{- range $sorted }}
+  {{- $d := .Date | time.Format "2006-01-02" }}
+  {{- if in $top3Days $d }}
+    {{- $threeDayPosts = $threeDayPosts | append . }}
+  {{- end }}
+{{- end }}
+
+{{- /* Collect More Reads YAML files & filter strictly to the latest 4 active days */}}
 {{- $allMoreReads := slice }}
+{{- $seenUrls := slice }}
 {{- $mrData := index site.Data "more-reads" | default dict }}
 {{- range $year, $months := $mrData }}
   {{- range $month, $files := $months }}
     {{- range $filename, $data := $files }}
+      {{- /* Filename pattern YYYYMMDD-HHMM.yaml -> extract YYYY-MM-DD */}}
+      {{- $yymmdd := substr $filename 0 8 }}
+      {{- $isoDay := "" }}
+      {{- if ge (len $yymmdd) 8 }}
+        {{- $isoDay = printf "%s-%s-%s" (substr $yymmdd 0 4) (substr $yymmdd 4 2) (substr $yymmdd 6 2) }}
+      {{- end }}
       {{- $items := $data.items | default slice }}
       {{- range $items }}
-        {{- $allMoreReads = $allMoreReads | append . }}
+        {{- $u := .url | default "" }}
+        {{- if and $u (not (in $seenUrls $u)) }}
+          {{- $seenUrls = $seenUrls | append $u }}
+          {{- $allMoreReads = $allMoreReads | append (dict "title" (.title | default "") "url" $u "one_liner" (.one_liner | default "") "category" (.category | default "general") "day" $isoDay) }}
+        {{- end }}
       {{- end }}
     {{- end }}
   {{- end }}
 {{- end }}
 
-<div class="fyf-feed">
+{{- $mrSorted := sort $allMoreReads "day" "desc" }}
+{{- $mrDays := slice }}
+{{- range $mrSorted }}
+  {{- if and .day (not (in $mrDays .day)) }}
+    {{- $mrDays = $mrDays | append .day }}
+  {{- end }}
+{{- end }}
+{{- $allowedMrDays := first $moreMaxDays $mrDays }}
+{{- $cappedMoreReads := slice }}
+{{- range $mrSorted }}
+  {{- if or (not .day) (in $allowedMrDays .day) }}
+    {{- $cappedMoreReads = $cappedMoreReads | append . }}
+  {{- end }}
+{{- end }}
 
-  <div class="fyf-header">
-    <h1 class="fyf-site-title">{{ if $isHindi }}न्यूज़ डेस्क{{ else }}News Desk{{ end }}</h1>
-    <p class="fyf-site-sub">{{ if $isHindi }}आज की वित्तीय खबरें आपके पैसे के लिए क्या मायने रखती हैं{{ else }}Investor-framed analysis of Indian personal finance news. Updated intraday.{{ end }}</p>
+<section class="nd-hero">
+  <div class="fyf-wrap nd-hero-inner">
+    <div>
+      <span class="nd-kicker">{{ if $isHindi }}लाइव न्यूज़ डेस्क · दिन में 4 बार अपडेट{{ else }}Live News Desk · Updated 4× Daily{{ end }}</span>
+      <h1>{{ if $isHindi }}आज की वित्तीय खबरें आपके पैसे के लिए क्या मायने रखती हैं{{ else }}What today’s financial news means for your money.{{ end }}</h1>
+      <p class="nd-lead">
+        {{ if $isHindi }}प्रमुख पृष्ठ पर नवीनतम {{ $homeDays }} दिनों की चुनिंदा ख़बरें दिखती हैं ताकि फ़ीड लंबा न हो — साथ ही पाठकों, उधारकर्ताओं और बचतकर्ताओं के लिए स्पष्ट प्रभाव सारांश।{{ else }}Showing the latest {{ $homeDays }} active days of curated dispatches on the front page so the feed stays crisp, focused, and easy to scan.{{ end }}
+      </p>
+    </div>
+    <div class="nd-hero-actions">
+      <a class="nd-btn nd-btn--primary" href="{{ if $isHindi }}/hi/policy/{{ else }}/policy/{{ end }}">{{ if $isHindi }}पॉलिसी डेस्क देखें →{{ else }}Open Policy Desk →{{ end }}</a>
+      <a class="nd-btn nd-btn--ghost" href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">{{ if $isHindi }}अध्ययन (The Study) ↗{{ else }}The Study ↗{{ end }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="fyf-wrap nd-section">
+  <div class="nd-toolbar">
+    <div class="nd-window-switch" role="group" aria-label="Feed window">
+      <button type="button" class="nd-win-btn is-active" id="btnLatest3Days" data-window="3d">
+        {{ if $isHindi }}नवीनतम {{ $homeDays }} दिन ({{ len $threeDayPosts }}){{ else }}Latest {{ $homeDays }} Days ({{ len $threeDayPosts }}){{ end }}
+      </button>
+      <button type="button" class="nd-win-btn" id="btnAllActive" data-window="all">
+        {{ if $isHindi }}सभी उपलब्ध ({{ len $sorted }}){{ else }}All Active ({{ len $sorted }}){{ end }}
+      </button>
+    </div>
+
+    <div class="nd-filter-right">
+      <select id="newsPersonaFilter" class="nd-select" aria-label="Filter by reader profile">
+        <option value="ALL">{{ if $isHindi }}सभी पाठक वर्ग{{ else }}All Reader Profiles{{ end }}</option>
+        {{- range $k, $v := $personaLabels }}
+          {{- if ne $k "hi" }}
+            <option value="{{ $k }}">{{ $v }}</option>
+          {{- end }}
+        {{- end }}
+      </select>
+      <input id="newsSearchInput" class="nd-search" type="search" placeholder="{{ if $isHindi }}ख़बर खोजें...{{ else }}Filter headlines or concepts...{{ end }}" autocomplete="off">
+    </div>
   </div>
 
   {{- if not $sorted }}
-    <p class="fyf-empty">{{ if $isHindi }}अभी कोई पोस्ट नहीं है{{ else }}No posts yet. Check back soon.{{ end }}</p>
+    <div class="nd-empty">
+      <p>{{ if $isHindi }}अभी कोई समाचार उपलब्ध नहीं है।{{ else }}No news items published yet.{{ end }}</p>
+    </div>
   {{- else }}
-    {{- $currentDay := "" }}
-    {{- range $sorted }}
-      {{- $day := .Date | time.Format "2006-01-02" }}
-      {{- if ne $day $currentDay }}
-        {{- if ne $currentDay "" }}</div>{{- end }}
-        <div class="fyf-day-block">
-          <div class="fyf-day-label">{{ .Date | time.Format "2 January 2006" }}</div>
-        {{- $currentDay = $day }}
-      {{- end }}
+    <div id="newsFeedContainer">
+      {{- $currentDay := "" }}
+      {{- range $idx, $page := $sorted }}
+        {{- $day := $page.Date | time.Format "2006-01-02" }}
+        {{- $inTop3 := in $top3Days $day }}
+        {{- if ne $day $currentDay }}
+          {{- if ne $currentDay "" }}</div></div>{{- end }}
+          <div class="nd-day-group{{ if not $inTop3 }} is-older-day{{ end }}" data-day="{{ $day }}"{{ if not $inTop3 }} style="display:none"{{ end }}>
+            <div class="nd-day-heading">{{ $page.Date | time.Format "Monday, 2 January 2006" }}</div>
+            <div class="nd-cards-list">
+          {{- $currentDay = $day }}
+        {{- end }}
 
-      {{- $sentiment := .Params.sentiment | default "neutral" }}
-      {{- $persona   := .Params.primary_persona | default "" }}
-      {{- $uiLabel   := cond (ne $persona "") (index $personaLabels $persona | default "") "" }}
-      {{- $scoring   := .Params.scoring | default dict }}
-      {{- $score     := $scoring.editorial_impact_score | default (.Params.editorial_impact_score | default 0) }}
-      {{- $cardTitle := cond (and $isHindi (ne (.Params.title_hi | default "") "")) .Params.title_hi .Title }}
+        {{- $sentiment := $page.Params.sentiment | default "neutral" }}
+        {{- $persona := $page.Params.primary_persona | default "" }}
+        {{- $uiLabel := cond (ne $persona "") (index $personaLabels $persona | default "") "" }}
+        {{- $scoring := $page.Params.scoring | default dict }}
+        {{- $score := $scoring.editorial_impact_score | default ($page.Params.editorial_impact_score | default 0) }}
+        {{- $cardTitle := cond (and $isHindi (ne ($page.Params.title_hi | default "") "")) ($page.Params.title_hi) ($page.Title) }}
+        {{- $whatTxt := cond (and $isHindi (ne ($page.Params.what_changes_hi | default "") "")) ($page.Params.what_changes_hi) ($page.Params.what_changes_en | default "") }}
+        {{- $doTxt := cond (and $isHindi (ne ($page.Params.action_command_hi | default "") "")) ($page.Params.action_command_hi) ($page.Params.action_command_en | default "") }}
 
-      {{- /* For Hindi feed: old .hi.md files link to their own permalink;
-             new unified files link to the EN permalink with #hi hash so
-             single.html auto-switches to Hindi via fpLang('hi') */}}
-      {{- $cardHref := .Permalink }}
-      {{- if and $isHindi (not (strings.HasSuffix .File.BaseFileName ".hi")) }}
-        {{- $cardHref = printf "%s#hi" .Permalink }}
-      {{- end }}
-
-      <a class="fyf-card" href="{{ $cardHref }}">
-        <div class="fyf-bar s-{{ $sentiment }}"></div>
-        <div class="fyf-card-body">
-          <div class="fyf-meta">
-            <span class="fyf-time">{{ .Date.Format "3:04 PM" }}</span>
-            {{- if $uiLabel }}<span class="fyf-persona">{{ $uiLabel }}</span>{{- end }}
-            {{- if gt $score 0 }}<span class="fyf-score s-{{ $sentiment }}">{{ $score }}/10</span>{{- end }}
+        <article class="nd-news-card"
+          data-day="{{ $day }}"
+          data-in-top3="{{ if $inTop3 }}1{{ else }}0{{ end }}"
+          data-persona="{{ $persona }}"
+          data-search="{{ lower $cardTitle }} {{ lower ($page.Params.category | default "") }} {{ lower $whatTxt }} {{ lower $doTxt }} {{ lower $uiLabel }}"
+          {{ if not $inTop3 }}style="display:none"{{ end }}>
+          <div class="nd-card-top">
+            <span class="nd-time">{{ $page.Date | time.Format "03:04 PM" }} IST</span>
+            {{ with $page.Params.category }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
+            {{ if $uiLabel }}<span class="nd-persona-tag">{{ $uiLabel }}</span>{{ end }}
+            <span class="nd-sentiment nd-sentiment--{{ $sentiment }}">{{ upper $sentiment }}</span>
+            {{ if gt $score 0 }}<span class="nd-score">Impact {{ $score }}/10</span>{{ end }}
           </div>
-          <p class="fyf-title{{ if $isHindi }} fyf-hi{{ end }}">{{ $cardTitle }}</p>
-        </div>
-      </a>
-    {{- end }}
-    {{- if ne $currentDay "" }}</div>{{- end }}
+          <h2 class="nd-card-title"><a href="{{ $page.RelPermalink }}">{{ $cardTitle }}</a></h2>
+          {{ with $whatTxt }}<p class="nd-card-summary">{{ . }}</p>{{ end }}
+          {{ with $doTxt }}<p class="nd-card-action"><strong>{{ if $isHindi }}ध्यान दें:{{ else }}Key Takeaway:{{ end }}</strong> {{ . }}</p>{{ end }}
+        </article>
+      {{- end }}
+      {{- if ne $currentDay "" }}</div></div>{{- end }}
+    </div>
+
+    <div id="newsEmptyFilter" class="nd-empty" style="display:none">
+      <p>{{ if $isHindi }}इस फ़िल्टर से मेल खाने वाली कोई ख़बर नहीं मिली।{{ else }}No news items match the current filter. Try switching to All Active or clearing your search.{{ end }}</p>
+    </div>
   {{- end }}
 
-  {{- if $allMoreReads }}
-  <section class="fyf-more">
-    <div class="fyf-more-hd">
-      <span class="fyf-more-label">{{ if $isHindi }}और पढ़ें{{ else }}More Reads{{ end }}</span>
-      <span class="fyf-more-count">{{ len $allMoreReads }}</span>
+  {{- /* Capped More Reads: strictly last 4 active days only so links never pile up */}}
+  {{- if $cappedMoreReads }}
+  <div class="nd-more-reads" id="moreReadsSection">
+    <div class="nd-more-head">
+      <div>
+        <h2>{{ if $isHindi }}संक्षिप्त लिंक (अधिकतम {{ $moreMaxDays }} दिन){{ else }}Quick Links &amp; Briefs (Last {{ $moreMaxDays }} Days){{ end }}</h2>
+        <p>{{ if $isHindi }}सीमित अवधि के संदर्भ लिंक — केवल पिछले {{ $moreMaxDays }} सक्रिय दिनों तक प्रदर्शित।{{ else }}Capped automatically to the most recent {{ $moreMaxDays }} active days so archive links never accumulate.{{ end }}</p>
+      </div>
+      <span class="nd-more-count">{{ len $cappedMoreReads }} {{ if eq (len $cappedMoreReads) 1 }}link{{ else }}links{{ end }}</span>
     </div>
+
     {{- $byCategory := dict }}
-    {{- range $allMoreReads }}
+    {{- range $cappedMoreReads }}
       {{- $cat := .category | default "general" }}
       {{- $existing := index $byCategory $cat | default slice }}
       {{- $byCategory = merge $byCategory (dict $cat ($existing | append .)) }}
     {{- end }}
-    <div class="fyf-more-grid">
+
+    <div class="nd-more-grid">
       {{- range $cat, $items := $byCategory }}
-      <div class="fyf-more-col">
-        <div class="fyf-more-cat">{{ $cat | title }}</div>
-        <ul class="fyf-more-list">
+      <div class="nd-more-col">
+        <div class="nd-more-cat">{{ $cat | humanize | title }}</div>
+        <ul class="nd-more-list">
           {{- range $items }}
           <li>
-            <a href="{{ .url }}" class="fyf-more-link" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
-            {{- if .one_liner }}<span class="fyf-more-liner">{{ .one_liner }}</span>{{- end }}
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }} ↗</a>
+            {{- with .one_liner }}<span>{{ . }}</span>{{- end }}
           </li>
           {{- end }}
         </ul>
       </div>
       {{- end }}
     </div>
-  </section>
+  </div>
   {{- end }}
+</section>
 
-</div>
+<script>
+(function () {
+  var winMode = "3d";
+  var btn3d = document.getElementById("btnLatest3Days");
+  var btnAll = document.getElementById("btnAllActive");
+  var personaSel = document.getElementById("newsPersonaFilter");
+  var searchEl = document.getElementById("newsSearchInput");
+  var emptyEl = document.getElementById("newsEmptyFilter");
+  var dayGroups = Array.prototype.slice.call(document.querySelectorAll(".nd-day-group"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".nd-news-card"));
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;1,300&family=Noto+Sans+Devanagari:wght@400&display=swap');
+  function applyFilters() {
+    var pVal = personaSel ? personaSel.value : "ALL";
+    var q = (searchEl ? searchEl.value : "").trim().toLowerCase();
+    var hasActiveFilter = (pVal !== "ALL") || !!q;
+    var visibleCount = 0;
 
-/* ── Light (default) ── */
-.fyf-feed { max-width: 720px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
-.fyf-header { margin-bottom: 1.75rem; }
-.fyf-site-title { font-size: 1.3rem; font-weight: 700; color: #1C3A4A; margin: 0 0 0.25rem; letter-spacing: -0.01em; }
-.fyf-site-sub { font-size: 0.82rem; color: #4B5563; margin: 0; font-style: italic; }
-.fyf-empty { color: #9CA3AF; padding: 2rem 0; font-size: 0.9rem; }
+    dayGroups.forEach(function (grp) {
+      var dayCards = Array.prototype.slice.call(grp.querySelectorAll(".nd-news-card"));
+      var dayShown = 0;
+      dayCards.forEach(function (c) {
+        var inTop3 = c.getAttribute("data-in-top3") === "1";
+        var windowOk = (winMode === "all") || hasActiveFilter || inTop3;
+        var pOk = (pVal === "ALL") || (c.getAttribute("data-persona") === pVal);
+        var qOk = !q || ((c.getAttribute("data-search") || "").indexOf(q) !== -1);
+        if (windowOk && pOk && qOk) {
+          c.style.display = "";
+          dayShown++;
+          visibleCount++;
+        } else {
+          c.style.display = "none";
+        }
+      });
+      grp.style.display = dayShown > 0 ? "" : "none";
+    });
 
-.fyf-day-block { margin-bottom: 2rem; }
-.fyf-day-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9CA3AF; margin-bottom: 0.6rem; padding-bottom: 0.4rem; border-bottom: 1px solid rgba(0,0,0,0.08); }
+    if (emptyEl) emptyEl.style.display = visibleCount === 0 ? "" : "none";
+  }
 
-.fyf-card { display: flex; align-items: stretch; text-decoration: none; color: inherit; margin-bottom: 0.15rem; border-radius: 4px; transition: background 0.15s ease; }
-.fyf-card:hover { background: rgba(22,78,99,0.04); text-decoration: none; }
-
-.fyf-bar { width: 3px; flex-shrink: 0; border-radius: 2px; margin: 0.35rem 0; }
-.fyf-bar.s-positive { background: #059669; }
-.fyf-bar.s-negative { background: #DC2626; }
-.fyf-bar.s-neutral  { background: #94A3B8; }
-.fyf-bar.s-watch    { background: #D97706; }
-
-.fyf-card-body { padding: 0.55rem 0.75rem; flex: 1; min-width: 0; }
-.fyf-meta { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.2rem; }
-.fyf-time { font-size: 0.6rem; color: #9CA3AF; font-variant-numeric: tabular-nums; flex-shrink: 0; }
-.fyf-persona { font-size: 0.6rem; color: #6B7280; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-.fyf-score { font-size: 0.65rem; font-weight: 700; margin-left: auto; flex-shrink: 0; background: none; padding: 0; }
-.fyf-score.s-positive { color: #059669; }
-.fyf-score.s-negative { color: #DC2626; }
-.fyf-score.s-neutral  { color: #6B7280; }
-.fyf-score.s-watch    { color: #D97706; }
-
-.fyf-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; color: #1C3A4A; margin: 0; }
-.fyf-hi { font-family: 'Noto Sans Devanagari', sans-serif; font-weight: 400; font-size: 0.95rem; line-height: 1.7; }
-
-.fyf-more { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.08); }
-.fyf-more-hd { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
-.fyf-more-label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #6B7280; }
-.fyf-more-count { font-size: 0.6rem; font-weight: 600; color: #9CA3AF; }
-.fyf-more-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px,100%), 1fr)); gap: 1.25rem; }
-.fyf-more-cat { font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #9CA3AF; margin-bottom: 0.5rem; padding-bottom: 0.3rem; border-bottom: 1px solid rgba(0,0,0,0.06); }
-.fyf-more-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.65rem; }
-.fyf-more-list li { display: flex; flex-direction: column; gap: 0.15rem; }
-.fyf-more-link { font-size: 0.82rem; color: #1C3A4A; text-decoration: none; font-weight: 500; line-height: 1.4; }
-.fyf-more-link:hover { color: #D97706; }
-.fyf-more-liner { font-size: 0.7rem; color: #9CA3AF; line-height: 1.4; }
-
-/* ── Dark mode ── */
-[data-theme="dark"] .fyf-site-title { color: #E2E8F0; }
-[data-theme="dark"] .fyf-site-sub   { color: #9CA3AF; }
-[data-theme="dark"] .fyf-day-label  { color: #4B5563; border-bottom-color: rgba(255,255,255,0.07); }
-[data-theme="dark"] .fyf-card:hover { background: rgba(255,255,255,0.04); }
-[data-theme="dark"] .fyf-title      { color: #E2E8F0; }
-[data-theme="dark"] .fyf-bar.s-neutral { background: #64748B; }
-[data-theme="dark"] .fyf-score.s-neutral { color: #94A3B8; }
-[data-theme="dark"] .fyf-persona    { color: #9CA3AF; }
-[data-theme="dark"] .fyf-more       { border-top-color: rgba(255,255,255,0.07); }
-[data-theme="dark"] .fyf-more-label { color: #9CA3AF; }
-[data-theme="dark"] .fyf-more-cat   { border-bottom-color: rgba(255,255,255,0.06); }
-[data-theme="dark"] .fyf-more-link  { color: #CBD5E1; }
-[data-theme="dark"] .fyf-more-link:hover { color: #FCD34D; }
-
-@media (max-width: 600px) {
-  .fyf-title { font-size: 0.95rem; }
-  .fyf-hi { font-size: 0.9rem; }
-  .fyf-more-grid { grid-template-columns: 1fr; }
-}
-</style>
+  if (btn3d) {
+    btn3d.addEventListener("click", function () {
+      winMode = "3d";
+      btn3d.classList.add("is-active");
+      if (btnAll) btnAll.classList.remove("is-active");
+      applyFilters();
+    });
+  }
+  if (btnAll) {
+    btnAll.addEventListener("click", function () {
+      winMode = "all";
+      btnAll.classList.add("is-active");
+      if (btn3d) btn3d.classList.remove("is-active");
+      applyFilters();
+    });
+  }
+  if (personaSel) personaSel.addEventListener("change", applyFilters);
+  if (searchEl) searchEl.addEventListener("input", applyFilters);
+  applyFilters();
+})();
+</script>
 {{- end }}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- $pageTitle := cond .IsHome (printf "%s | Akhilesh Gururani" .Site.Title) (printf "%s | %s" .Title .Site.Title) -}}
+  {{- $pageDesc := .Description | default .Params.summary | default .Site.Params.footer_disclosure_en -}}
+  <title>{{ $pageTitle }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta name="description" content="{{ $pageDesc }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ $pageTitle }}">
+  <meta property="og:description" content="{{ $pageDesc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css?v={{ os.ReadFile "static/fyf-ui/tokens.css" | md5 }}">
+  <link rel="stylesheet" href="/fyf-ui/components.css?v={{ os.ReadFile "static/fyf-ui/components.css" | md5 }}">
+  <link rel="stylesheet" href="/css/newsdesk.css?v={{ os.ReadFile "static/css/newsdesk.css" | md5 }}">
+</head>
+<body class="fyf-body{{ if eq .Site.Language.Lang "hi" }} lang-hi{{ end }}">
+  {{ partial "strip.html" . }}
+  {{ partial "header.html" . }}
+  <main class="nd-main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+</body>
+</html>

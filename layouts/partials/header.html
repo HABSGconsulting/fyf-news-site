@@ -1,0 +1,55 @@
+{{- $p := .Site.Params -}}
+{{- $s := $p.subdomains -}}
+{{- $isHi := eq .Site.Language.Lang "hi" -}}
+{{- $curLang := .Site.Language.Lang -}}
+{{- $enHome := "/" -}}
+{{- $hiHome := "/hi/" -}}
+{{- $enPolicy := "/policy/" -}}
+{{- $hiPolicy := "/hi/policy/" -}}
+<header class="nd-header">
+  <div class="fyf-wrap nd-header-bar">
+    <a class="nd-brand" href="{{ .Site.Home.RelPermalink }}">
+      <img src="/fyf-ui/assets/logo.webp" alt="{{ $p.brand_name }} logo" width="42" height="38">
+      <span>
+        {{ if $isHi }}{{ $p.brand_name_hi }}{{ else }}{{ $p.brand_name }}{{ end }}
+        <span class="nd-brand-sub">{{ if $isHi }}समाचार और पॉलिसी डेस्क{{ else }}News &amp; Policy Desk{{ end }}</span>
+      </span>
+    </a>
+
+    <nav class="nd-nav" aria-label="Primary">
+      <ul class="nd-nav-list">
+        <li><a href="{{ if $isHi }}{{ $hiHome }}{{ else }}{{ $enHome }}{{ end }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ if $isHi }}न्यूज़ डेस्क{{ else }}News Desk{{ end }}</a></li>
+        <li><a href="{{ if $isHi }}{{ $hiPolicy }}{{ else }}{{ $enPolicy }}{{ end }}"{{ if eq .Section "policy" }} aria-current="page"{{ end }}>{{ if $isHi }}पॉलिसी डेस्क{{ else }}Policy Desk{{ end }}</a></li>
+        <li>
+          <details class="nd-explore-dd">
+            <summary>{{ if $isHi }}अन्य मंच ▾{{ else }}Explore ▾{{ end }}</summary>
+            <ul>
+              <li class="nd-dd-group">{{ if $isHi }}शिक्षा मंच{{ else }}Learning Ecosystem{{ end }}</li>
+              <li><a href="{{ $s.learn }}" target="_blank" rel="noopener">{{ if $isHi }}अध्ययन (The Study){{ else }}The Study{{ end }} <span>↗</span></a></li>
+              <li><a href="{{ $s.storybooks }}" target="_blank" rel="noopener">{{ if $isHi }}कहानियाँ (Storybooks){{ else }}Storybooks{{ end }} <span>↗</span></a></li>
+              <li><a href="{{ $s.tools }}" target="_blank" rel="noopener">{{ if $isHi }}गणित (Math &amp; Tools){{ else }}Math &amp; Tools{{ end }} <span>↗</span></a></li>
+              <li><a href="{{ $s.books }}" target="_blank" rel="noopener">{{ if $isHi }}पुस्तकें (Books){{ else }}Books{{ end }} <span>↗</span></a></li>
+              <li><a href="{{ $s.blog }}" target="_blank" rel="noopener">{{ if $isHi }}पठन कक्ष (The Reading Room){{ else }}The Reading Room{{ end }} <span>↗</span></a></li>
+              <li><a href="{{ $s.library }}" target="_blank" rel="noopener">{{ if $isHi }}गहन अध्ययन (Deep Dive){{ else }}Deep Dive{{ end }} <span>↗</span></a></li>
+              <li class="nd-dd-group nd-dd-group-sep">{{ if $isHi }}लाइव बाज़ार और डेटा{{ else }}Live Markets &amp; Data{{ end }}</li>
+              <li><a href="{{ $s.news }}" target="_blank" rel="noopener">{{ if $isHi }}समाचार (News){{ else }}News{{ end }} <span>↗</span></a></li>
+              <li><a href="{{ $s.markets }}" target="_blank" rel="noopener">{{ if $isHi }}बाज़ार (Markets){{ else }}Markets{{ end }} <span>↗</span></a></li>
+              <li><a href="{{ $s.data }}" target="_blank" rel="noopener">{{ if $isHi }}महत्वपूर्ण डेटा (Data){{ else }}Data That Matters{{ end }} <span>↗</span></a></li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="nd-tools">
+      <div class="nd-lang-switch" role="group" aria-label="Language toggle">
+        <a href="{{ if eq .Section "policy" }}{{ $enPolicy }}{{ else }}{{ $enHome }}{{ end }}"{{ if eq $curLang "en" }} aria-current="true"{{ end }}>EN</a>
+        <a href="{{ if eq .Section "policy" }}{{ $hiPolicy }}{{ else }}{{ $hiHome }}{{ end }}"{{ if eq $curLang "hi" }} aria-current="true"{{ end }}>हिं</a>
+      </div>
+
+      <a class="nd-wa-pill" href="{{ $p.whatsapp_url }}" target="_blank" rel="noopener">
+        <span>WhatsApp ↗</span>
+      </a>
+    </div>
+  </div>
+</header>

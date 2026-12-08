@@ -1,0 +1,72 @@
+{{- $p := .Site.Params -}}
+{{- $s := $p.subdomains -}}
+{{- $soc := $p.social -}}
+{{- $isHi := eq .Site.Language.Lang "hi" -}}
+<footer class="nd-footer">
+  <div class="fyf-wrap">
+    <div class="nd-footer-cols">
+      <div>
+        <a class="nd-brand nd-brand--light" href="{{ .Site.Home.RelPermalink }}">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="{{ $p.brand_name }} logo" width="48" height="44">
+          <span>
+            {{ if $isHi }}{{ $p.brand_name_hi }}{{ else }}{{ $p.brand_name }}{{ end }}
+            <span class="nd-brand-sub nd-brand-sub--light">{{ if $isHi }}{{ $p.tagline_hi }}{{ else }}{{ $p.tagline_en }}{{ end }}</span>
+          </span>
+        </a>
+        <p class="nd-footer-about">
+          {{ if $isHi }}निवेशकों के लिए स्पष्ट वित्तीय समाचार और नीतिगत विश्लेषण — बिना शोर के।{{ else }}Clear personal finance news and policy context for everyday investors — without the noise.{{ end }}
+        </p>
+      </div>
+
+      <div>
+        <h4>{{ if $isHi }}न्यूज़ और पॉलिसी{{ else }}News &amp; Policy{{ end }}</h4>
+        <ul>
+          <li><a href="{{ if $isHi }}/hi/{{ else }}/{{ end }}">{{ if $isHi }}न्यूज़ डेस्क (3 दिन मुख्य फ़ीड){{ else }}News Desk (Latest 3 Days){{ end }}</a></li>
+          <li><a href="{{ if $isHi }}/hi/policy/{{ else }}/policy/{{ end }}">{{ if $isHi }}पॉलिसी डेस्क{{ else }}Policy Desk{{ end }}</a></li>
+          <li><a href="{{ $s.news }}" target="_blank" rel="noopener">{{ if $isHi }}समाचार (News){{ else }}News{{ end }} ↗</a></li>
+          <li><a href="{{ $s.markets }}" target="_blank" rel="noopener">{{ if $isHi }}बाज़ार (Markets){{ else }}Markets{{ end }} ↗</a></li>
+          <li><a href="{{ $s.data }}" target="_blank" rel="noopener">{{ if $isHi }}महत्वपूर्ण डेटा{{ else }}Data That Matters{{ end }} ↗</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>{{ if $isHi }}शिक्षा मंच{{ else }}Learning Ecosystem{{ end }}</h4>
+        <ul>
+          <li><a href="{{ $s.learn }}" target="_blank" rel="noopener">{{ if $isHi }}अध्ययन (The Study){{ else }}The Study{{ end }} ↗</a></li>
+          <li><a href="{{ $s.storybooks }}" target="_blank" rel="noopener">{{ if $isHi }}कहानियाँ (Storybooks){{ else }}Storybooks{{ end }} ↗</a></li>
+          <li><a href="{{ $s.tools }}" target="_blank" rel="noopener">{{ if $isHi }}गणित (Math &amp; Tools){{ else }}Math &amp; Tools{{ end }} ↗</a></li>
+          <li><a href="{{ $s.books }}" target="_blank" rel="noopener">{{ if $isHi }}पुस्तकें (Books){{ else }}Books{{ end }} ↗</a></li>
+          <li><a href="{{ $s.blog }}" target="_blank" rel="noopener">{{ if $isHi }}पठन कक्ष (The Reading Room){{ else }}The Reading Room{{ end }} ↗</a></li>
+          <li><a href="{{ $s.library }}" target="_blank" rel="noopener">{{ if $isHi }}गहन अध्ययन (Deep Dive){{ else }}Deep Dive{{ end }} ↗</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>{{ if $isHi }}संपर्क व कानूनी{{ else }}Connect &amp; Legal{{ end }}</h4>
+        <ul>
+          <li><a href="{{ $s.main }}/contact/" target="_blank" rel="noopener">{{ if $isHi }}संपर्क करें{{ else }}Contact{{ end }} ↗</a></li>
+          <li><a href="{{ $s.main }}/legal/disclosures/" target="_blank" rel="noopener">{{ if $isHi }}प्रकटीकरण{{ else }}Disclosures{{ end }} ↗</a></li>
+          <li><a href="{{ $s.main }}/legal/disclaimer/" target="_blank" rel="noopener">{{ if $isHi }}अस्वीकरण{{ else }}Disclaimer{{ end }} ↗</a></li>
+          <li><a href="{{ $s.main }}/legal/grievance/" target="_blank" rel="noopener">{{ if $isHi }}शिकायत निवारण{{ else }}Grievance Redressal{{ end }} ↗</a></li>
+          <li class="nd-social-row">
+            <a href="{{ $soc.linkedin }}" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="{{ $soc.youtube }}" target="_blank" rel="noopener">YouTube</a> ·
+            <a href="{{ $soc.x }}" target="_blank" rel="noopener">X</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="nd-legal">
+      <p><strong>{{ if $isHi }}{{ $p.standard_warning_hi }}{{ else }}{{ $p.standard_warning_en }}{{ end }}</strong></p>
+      <p>
+        {{ if $isHi }}{{ $p.footer_disclosure_hi }}{{ else }}{{ $p.footer_disclosure_en }}{{ end }}
+        {{ if $isHi }}निवेशक शिकायत निवारण:{{ else }}Investor grievances:{{ end }}
+        <a href="{{ $p.scores_url }}" target="_blank" rel="noopener">SEBI SCORES</a> ·
+        <a href="{{ $p.smart_odr_url }}" target="_blank" rel="noopener">SEBI SMART ODR</a> ·
+        <a href="{{ $p.amfi_verify_url }}" target="_blank" rel="noopener">{{ if $isHi }}AMFI सत्यापन{{ else }}Verify ARN{{ end }} ↗</a>
+      </p>
+      <p>{{ if $isHi }}© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।{{ else }}© 2026 Fund Your Freedom. All rights reserved.{{ end }}</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,179 @@
+/* Fund Your Freedom — Shared Component Library v1.0
+ * Enforces uniform grids, cards, shaded highlight boxes, short CTAs, checklists,
+ * calculator shells, and regulatory header/footer across all subdomains.
+ */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body.fyf-body {
+  margin: 0;
+  background: var(--fyf-paper);
+  color: var(--fyf-body);
+  font: 400 17px/1.68 var(--fyf-sans);
+  -webkit-font-smoothing: antialiased;
+}
+.fyf-wrap { max-width: var(--fyf-max); margin: 0 auto; padding: 0 22px; }
+.fyf-section { padding: 60px 0; }
+.fyf-band { background: var(--fyf-soft); border-block: 1px solid var(--fyf-line); }
+
+/* Regulatory top strip */
+.fyf-strip { background: var(--fyf-ink); color: #d9e6e2; font-size: 13.5px; }
+.fyf-strip .fyf-wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 8px; padding-bottom: 8px; flex-wrap: wrap; }
+.fyf-strip b { color: #fff; font-weight: 600; }
+.fyf-strip a { color: #9ee6da; text-decoration: none; }
+.fyf-strip a:hover { text-decoration: underline; }
+
+/* Header */
+.fyf-header { position: sticky; top: 0; z-index: 20; background: rgba(250, 247, 242, 0.94); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--fyf-line); }
+.fyf-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.fyf-brand { font: 700 1.28rem/1.05 var(--fyf-serif); color: var(--fyf-ink); text-decoration: none; display: inline-flex; align-items: center; gap: 11px; }
+.fyf-brand img { height: 46px; width: auto; display: block; }
+.fyf-brand-sub { display: block; font: 600 11.5px/1.2 var(--fyf-sans); color: var(--fyf-teal); letter-spacing: 0.03em; margin-top: 2px; }
+.fyf-nav { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; align-items: center; flex-wrap: wrap; }
+.fyf-nav a { display: block; padding: 8px 11px; border-radius: 10px; color: var(--fyf-ink); text-decoration: none; font-weight: 600; font-size: 15px; }
+.fyf-nav a:hover, .fyf-nav a[aria-current="page"] { background: var(--fyf-soft); color: var(--fyf-teal-dark); }
+
+/* Buttons & Short CTAs */
+.fyf-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 22px; border-radius: 999px; font: 700 15.5px var(--fyf-sans); text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: transform 0.15s, box-shadow 0.15s, background 0.15s; }
+.fyf-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(15, 118, 110, 0.2); }
+.fyf-btn-primary { background: var(--fyf-teal); color: #fff; }
+.fyf-btn-primary:hover { background: var(--fyf-teal-dark); }
+.fyf-btn-ghost { background: #fff; color: var(--fyf-teal-dark); border-color: var(--fyf-teal); }
+.fyf-cta-link { font-weight: 700; text-decoration: none; color: var(--fyf-teal-dark); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+.fyf-cta-link:hover { text-decoration: underline; }
+
+/* Uniform Grids & Subgrid Cards */
+.fyf-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.fyf-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.fyf-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+
+.fyf-card {
+  background: var(--fyf-card);
+  border: 1px solid var(--fyf-line);
+  border-radius: var(--fyf-radius);
+  padding: 26px;
+  box-shadow: 0 1px 0 rgba(18, 43, 37, 0.03);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+.fyf-card:hover { transform: translateY(-4px); box-shadow: var(--fyf-shadow); }
+.fyf-card h3 { font-family: var(--fyf-serif); color: var(--fyf-ink); font-size: 1.32rem; margin: 0; }
+.fyf-card p { margin: 0; color: var(--fyf-body); }
+
+/* 5-track subgrid card for guaranteed horizontal alignment across rows */
+@supports (grid-template-rows: subgrid) {
+  .fyf-grid-uniform .fyf-card {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 14px;
+    align-content: start;
+  }
+}
+
+.fyf-badge {
+  font: 700 11.5px/1.2 var(--fyf-sans);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--fyf-teal-dark);
+  background: var(--fyf-teal-soft);
+  padding: 6px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Uniform Shaded Highlight Box inside Cards */
+.fyf-highlight {
+  background: var(--fyf-soft);
+  border: 1px solid var(--fyf-line);
+  border-radius: var(--fyf-radius-sm);
+  padding: 13px 15px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 76px;
+}
+.fyf-highlight-tag {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--fyf-amber);
+  margin-bottom: 3px;
+}
+.fyf-highlight a { color: var(--fyf-ink); font-weight: 600; text-decoration: none; }
+.fyf-highlight a:hover { color: var(--fyf-teal-dark); text-decoration: underline; }
+
+/* Standard Checklist / Bullet Box */
+.fyf-checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.fyf-checklist li { position: relative; padding-left: 26px; color: var(--fyf-body); }
+.fyf-checklist li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--fyf-teal-soft);
+  color: var(--fyf-teal-dark);
+  font: 700 11.5px/18px var(--fyf-sans);
+  text-align: center;
+}
+
+/* Callout & Transparency Box */
+.fyf-callout {
+  background: #fff;
+  border: 1px solid var(--fyf-line);
+  border-left: 5px solid var(--fyf-teal);
+  border-radius: var(--fyf-radius);
+  padding: 22px 24px;
+}
+.fyf-callout-amber { border-left-color: var(--fyf-amber); }
+
+/* Calculator Shell (for math.fundyourfreedom.in) */
+.fyf-calc-shell {
+  background: #fff;
+  border: 1px solid var(--fyf-line);
+  border-radius: var(--fyf-radius-lg);
+  padding: 32px;
+  box-shadow: var(--fyf-shadow);
+}
+.fyf-input-label { display: block; font: 600 14.5px var(--fyf-sans); color: var(--fyf-ink); margin-bottom: 6px; }
+.fyf-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid var(--fyf-line);
+  border-radius: 10px;
+  font: 500 16px var(--fyf-sans);
+  color: var(--fyf-ink);
+  background: var(--fyf-paper);
+}
+.fyf-input:focus { outline: 3px solid var(--fyf-amber); outline-offset: 2px; background: #fff; }
+.fyf-result-box {
+  background: var(--fyf-soft);
+  border: 1px solid var(--fyf-line);
+  border-radius: var(--fyf-radius);
+  padding: 22px;
+}
+.fyf-result-value { font: 700 clamp(1.6rem, 3vw, 2.3rem)/1.15 var(--fyf-serif); color: var(--fyf-teal-dark); }
+
+/* Compliance Footer */
+.fyf-footer { background: var(--fyf-ink); color: #b9ccc6; margin-top: 64px; font-size: 14.5px; }
+.fyf-footer .fyf-wrap { padding-top: 44px; padding-bottom: 30px; }
+.fyf-footer a { color: #cfe3de; text-decoration: none; }
+.fyf-footer a:hover { color: #fff; text-decoration: underline; }
+.fyf-footer-legal { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.15); font-size: 13.5px; line-height: 1.7; color: #a5bbb4; }
+.fyf-footer-legal strong { color: #fff; }
+
+@media (max-width: 980px) {
+  .fyf-grid-3, .fyf-grid-4 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .fyf-grid-2, .fyf-grid-3, .fyf-grid-4 { grid-template-columns: 1fr; }
+  .fyf-calc-shell { padding: 22px 18px; }
+}
