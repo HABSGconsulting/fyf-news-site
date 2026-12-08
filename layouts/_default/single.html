@@ -11,6 +11,21 @@
 {{- $mech := $params.mechanism_of_impact | default "" }}
 {{- $fwd := $params.forward_outlook | default "" }}
 {{- $srcUrl := $params.source_url | default "" }}
+{{- $sourceLinks := $params.source_links | default slice }}
+{{- $learnLinks := $params.learn_links | default slice }}
+
+{{- $advTpEn := $params.advisor_talking_point_en | default "" }}
+{{- $advTpHi := $params.advisor_talking_point_hi | default "" }}
+{{- $advOppEn := $params.advisor_opportunity_en | default "" }}
+{{- $advOppHi := $params.advisor_opportunity_hi | default "" }}
+{{- $advTp := cond (and $isHindi (ne $advTpHi "")) $advTpHi $advTpEn }}
+{{- $advOpp := cond (and $isHindi (ne $advOppHi "")) $advOppHi $advOppEn }}
+{{- $hasAdvisor := or (ne $advTp "") (ne $advOpp "") }}
+
+{{- $waCaption := $params.whatsapp_caption | default $headline }}
+{{- $waShareText := $waCaption }}
+{{- if ne $advTp "" }}{{- $waShareText = printf "%s -- %s" $waCaption $advTp }}{{- end }}
+{{- $waFullMsg := printf "%s %s" $waShareText .Permalink }}
 
 <article class="fyf-wrap nd-article-wrap">
   <div class="nd-article-crumb">
@@ -32,7 +47,7 @@
   <div class="nd-brief-box">
     {{ with $who }}<div class="nd-brief-row"><strong>{{ if $isHindi }}प्रभावित वर्ग:{{ else }}Who Is Affected:{{ end }}</strong><p>{{ . }}</p></div>{{ end }}
     {{ with $what }}<div class="nd-brief-row"><strong>{{ if $isHindi }}क्या बदलता है:{{ else }}What Changes:{{ end }}</strong><p>{{ . }}</p></div>{{ end }}
-    {{ with $act }}<div class="nd-brief-row"><strong>{{ if $isHindi }}ध्यान रखने योग्य कदम:{{ else }}Key Takeaway:{{ end }}</strong><p>{{ . }}</p></div>{{ end }}
+    {{ with $act }}<div class="nd-brief-row"><strong>{{ if $isHindi }}मुख्य निष्कर्ष:{{ else }}Key Takeaway:{{ end }}</strong><p>{{ . }}</p></div>{{ end }}
   </div>
   {{- end }}
 
@@ -50,11 +65,94 @@
   </div>
   {{- end }}
 
+  {{- if $hasAdvisor }}
+  <details class="nd-advisor-box" open>
+    <summary class="nd-advisor-summary">
+      <span>{{ if $isHindi }}सलाहकार मार्गदर्शन और WhatsApp नोट्स (For Advisors){{ else }}For Advisors · Talking Points &amp; Investor Share{{ end }}</span>
+    </summary>
+    <div class="nd-advisor-body">
+      {{ with $advTp }}
+      <div class="nd-adv-item">
+        <div class="nd-adv-label">{{ if $isHindi }}बात करने का बिंदु{{ else }}Talking Point{{ end }}</div>
+        <p id="advTalkingText">{{ . }}</p>
+      </div>
+      {{ end }}
+      {{ with $advOpp }}
+      <div class="nd-adv-item">
+        <div class="nd-adv-label">{{ if $isHindi }}निवेशक संवाद अवसर{{ else }}Investor Opportunity{{ end }}</div>
+        <p>{{ . }}</p>
+      </div>
+      {{ end }}
+      <div class="nd-adv-actions">
+        <a class="nd-wa-share-btn"
+           href="https://api.whatsapp.com/send?text={{ $waFullMsg | urlquery }}"
+           target="_blank" rel="noopener noreferrer">
+          {{ if $isHindi }}WhatsApp पर निवेशकों को भेजें ↗{{ else }}Send to Investors on WhatsApp ↗{{ end }}
+        </a>
+        <button type="button" class="nd-copy-btn" id="btnCopyAdvisorNote">
+          {{ if $isHindi }}नोट कॉपी करें{{ else }}Copy Advisor Note{{ end }}
+        </button>
+        <span class="nd-copy-status" id="copyAdvisorStatus" aria-live="polite"></span>
+      </div>
+    </div>
+  </details>
+  {{- end }}
+
+  {{- if $learnLinks }}
+  <div class="nd-learn-box">
+    <span class="nd-foot-label">{{ if $isHindi }}अध्ययन (The Study) से जुड़े लेख:{{ else }}Related in The Study:{{ end }}</span>
+    <div class="nd-foot-links">
+      {{- range $learnLinks }}
+      <a class="nd-source-pill" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label | default "Read on The Study" }} ↗</a>
+      {{- end }}
+    </div>
+  </div>
+  {{- end }}
+
   <footer class="nd-article-foot">
-    {{ if $srcUrl }}
-      <a class="nd-btn nd-btn--ghost" href="{{ $srcUrl }}" target="_blank" rel="noopener noreferrer">{{ if $isHindi }}आधिकारिक स्रोत देखें ↗{{ else }}View Official Source ↗{{ end }}</a>
-    {{ end }}
-    <a class="nd-btn nd-btn--primary" href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">{{ if $isHindi }}अध्ययन (The Study) पर आगे पढ़ें ↗{{ else }}Explore The Study ↗{{ end }}</a>
+    <div class="nd-sources-row">
+      <span class="nd-foot-label">{{ if $isHindi }}स्रोत:{{ else }}Source:{{ end }}</span>
+      {{- if $sourceLinks }}
+        {{- range $sourceLinks }}
+          <a class="nd-source-pill" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label | default "Original Source" }} ↗</a>
+        {{- end }}
+      {{- else if $srcUrl }}
+        <a class="nd-source-pill" href="{{ $srcUrl }}" target="_blank" rel="noopener noreferrer">{{ if $isHindi }}आधिकारिक स्रोत{{ else }}Original Source{{ end }} ↗</a>
+      {{- else }}
+        <span class="nd-muted-note">{{ if $isHindi }}मूल स्रोत लिंक उपलब्ध नहीं{{ else }}Source link not listed{{ end }}</span>
+      {{- end }}
+    </div>
+
+    <div class="nd-foot-right">
+      {{- if not $hasAdvisor }}
+      <a class="nd-wa-share-btn"
+         href="https://api.whatsapp.com/send?text={{ printf "%s %s" $waCaption .Permalink | urlquery }}"
+         target="_blank" rel="noopener noreferrer">
+        {{ if $isHindi }}WhatsApp पर साझा करें ↗{{ else }}Share on WhatsApp ↗{{ end }}
+      </a>
+      {{- end }}
+      <a class="nd-btn nd-btn--ghost" href="{{ $backUrl }}">{{ $backLabel }}</a>
+    </div>
   </footer>
 </article>
+
+{{- if $hasAdvisor }}
+<script>
+(function () {
+  var btn = document.getElementById("btnCopyAdvisorNote");
+  var status = document.getElementById("copyAdvisorStatus");
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var payload = {{ $waFullMsg | jsonify }};
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(payload).then(function () {
+        if (status) status.textContent = "Copied";
+      }).catch(function () {
+        if (status) status.textContent = "Select text manually";
+      });
+    }
+  });
+})();
+</script>
+{{- end }}
 {{- end }}

@@ -51,7 +51,6 @@
 {{- range $year, $months := $mrData }}
   {{- range $month, $files := $months }}
     {{- range $filename, $data := $files }}
-      {{- /* Filename pattern YYYYMMDD-HHMM.yaml -> extract YYYY-MM-DD */}}
       {{- $yymmdd := substr $filename 0 8 }}
       {{- $isoDay := "" }}
       {{- if ge (len $yymmdd) 8 }}
@@ -90,7 +89,7 @@
       <span class="nd-kicker">{{ if $isHindi }}लाइव न्यूज़ डेस्क · दिन में 4 बार अपडेट{{ else }}Live News Desk · Updated 4× Daily{{ end }}</span>
       <h1>{{ if $isHindi }}आज की वित्तीय खबरें आपके पैसे के लिए क्या मायने रखती हैं{{ else }}What today’s financial news means for your money.{{ end }}</h1>
       <p class="nd-lead">
-        {{ if $isHindi }}प्रमुख पृष्ठ पर नवीनतम {{ $homeDays }} दिनों की चुनिंदा ख़बरें दिखती हैं ताकि फ़ीड लंबा न हो — साथ ही पाठकों, उधारकर्ताओं और बचतकर्ताओं के लिए स्पष्ट प्रभाव सारांश।{{ else }}Showing the latest {{ $homeDays }} active days of curated dispatches on the front page so the feed stays crisp, focused, and easy to scan.{{ end }}
+        {{ if $isHindi }}प्रमुख पृष्ठ पर नवीनतम {{ $homeDays }} दिनों की चुनिंदा ख़बरें दिखती हैं — संक्षेप बाईं ओर और मुख्य निष्कर्ष दाईं ओर।{{ else }}Showing the latest {{ $homeDays }} active days of curated dispatches on the front page — summary on the left, key takeaway on the right.{{ end }}
       </p>
     </div>
     <div class="nd-hero-actions">
@@ -165,8 +164,23 @@
             {{ if gt $score 0 }}<span class="nd-score">Impact {{ $score }}/10</span>{{ end }}
           </div>
           <h2 class="nd-card-title"><a href="{{ $page.RelPermalink }}">{{ $cardTitle }}</a></h2>
-          {{ with $whatTxt }}<p class="nd-card-summary">{{ . }}</p>{{ end }}
-          {{ with $doTxt }}<p class="nd-card-action"><strong>{{ if $isHindi }}ध्यान दें:{{ else }}Key Takeaway:{{ end }}</strong> {{ . }}</p>{{ end }}
+
+          {{- if and $whatTxt $doTxt }}
+          <div class="nd-card-split">
+            <div class="nd-split-summary">
+              <span class="nd-split-label">{{ if $isHindi }}क्या बदलता है{{ else }}Summary{{ end }}</span>
+              <p>{{ $whatTxt }}</p>
+            </div>
+            <div class="nd-split-takeaway">
+              <span class="nd-split-label nd-split-label--takeaway">{{ if $isHindi }}मुख्य निष्कर्ष{{ else }}Key Takeaway{{ end }}</span>
+              <p>{{ $doTxt }}</p>
+            </div>
+          </div>
+          {{- else if $whatTxt }}
+          <p class="nd-card-summary">{{ $whatTxt }}</p>
+          {{- else if $doTxt }}
+          <p class="nd-card-action"><strong>{{ if $isHindi }}मुख्य निष्कर्ष:{{ else }}Key Takeaway:{{ end }}</strong> {{ $doTxt }}</p>
+          {{- end }}
         </article>
       {{- end }}
       {{- if ne $currentDay "" }}</div></div>{{- end }}
@@ -177,7 +191,7 @@
     </div>
   {{- end }}
 
-  {{- /* Capped More Reads: strictly last 4 active days only so links never pile up */}}
+  {{- /* Capped 3-Column Quick Links Grid: strictly last 4 active days only */}}
   {{- if $cappedMoreReads }}
   <div class="nd-more-reads" id="moreReadsSection">
     <div class="nd-more-head">
@@ -188,26 +202,16 @@
       <span class="nd-more-count">{{ len $cappedMoreReads }} {{ if eq (len $cappedMoreReads) 1 }}link{{ else }}links{{ end }}</span>
     </div>
 
-    {{- $byCategory := dict }}
-    {{- range $cappedMoreReads }}
-      {{- $cat := .category | default "general" }}
-      {{- $existing := index $byCategory $cat | default slice }}
-      {{- $byCategory = merge $byCategory (dict $cat ($existing | append .)) }}
-    {{- end }}
-
-    <div class="nd-more-grid">
-      {{- range $cat, $items := $byCategory }}
-      <div class="nd-more-col">
-        <div class="nd-more-cat">{{ $cat | humanize | title }}</div>
-        <ul class="nd-more-list">
-          {{- range $items }}
-          <li>
-            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }} ↗</a>
-            {{- with .one_liner }}<span>{{ . }}</span>{{- end }}
-          </li>
-          {{- end }}
-        </ul>
-      </div>
+    <div class="nd-quick-grid-3">
+      {{- range $cappedMoreReads }}
+      <a class="nd-quick-card" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+        <div class="nd-quick-meta">
+          <span class="nd-quick-cat">{{ .category | humanize | title }}</span>
+          <span class="nd-quick-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="nd-quick-title">{{ .title }}</div>
+        {{- with .one_liner }}<p class="nd-quick-liner">{{ . }}</p>{{- end }}
+      </a>
       {{- end }}
     </div>
   </div>
