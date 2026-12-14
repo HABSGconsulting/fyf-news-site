@@ -1800,3 +1800,14 @@
 @media (max-width: 900px) {
   .nd-policy-tri { grid-template-columns: 1fr; gap: 12px; }
 }
+
+/* Responsive: Explore menu stays on screen and scrolls on tablet and phone */
+@media (max-width: 1000px) {
+  .nd-nav, .nd-nav-list, .nd-nav-list > li, .nd-explore-dd { position: static; }
+  .nd-header-bar { position: relative; }
+  .nd-explore-dd ul {
+    left: 12px; right: 12px; top: 100%; min-width: 0; margin-top: 6px;
+    max-height: calc(100vh - 130px); max-height: calc(100dvh - 130px);
+    overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  }
+}
