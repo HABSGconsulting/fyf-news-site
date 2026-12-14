@@ -60,7 +60,7 @@
 ## 5. SEBI / AMFI Compliance Protocol (Non-Negotiable)
 - **Registration Data (`compliance.json`):**
   - Name: **Akhilesh Gururani** — AMFI-registered Mutual Fund Distributor
-  - ARN: **ARN-76668** (Valid till **14 January 2028**) · EUIN: **E-136766**
+  - ARN: **ARN-76668** (Valid till **[see fundyourfreedom.in/fyf-ui/compliance.json]**) · EUIN: **E-136766**
   - Verify link: `https://www.amfiindia.com/locate-distributor`
   - Grievances: `https://scores.sebi.gov.in/` and `https://smartodr.in/`
 - **Required on Every Subdomain:** Top regulatory strip + standard warning (*"Mutual Fund investments are subject to market risks, read all scheme related documents carefully."*) + ARN/EUIN/validity footer.
