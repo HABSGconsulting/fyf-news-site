@@ -60,7 +60,7 @@
         '</div>' +
         '<div class="fyf-footer-legal">' +
           '<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>' +
-          '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. ' +
+          '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. ' +
           'Educational tools and illustrations do not constitute investment advice or assurance of returns. ' +
           'Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · ' +
           '<a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · ' +

@@ -8,8 +8,6 @@
  "designation_en": "AMFI-registered Mutual Fund Distributor",
  "designation_hi": "AMFI-पंजीकृत म्यूचुअल फंड वितरक",
  "arn": "ARN-76668",
- "arn_valid_till_en": "14 January 2028",
- "arn_valid_till_hi": "14 जनवरी 2028",
  "euin": "E-136766",
  "amfi_verify_url": "https://www.amfiindia.com/locate-distributor",
  "scores_url": "https://scores.sebi.gov.in/",
@@ -28,5 +26,6 @@
   "data": "https://markets.fundyourfreedom.in/economy/"
  },
  "standard_warning_en": "Mutual Fund investments are subject to market risks, read all scheme related documents carefully.",
- "standard_warning_hi": "म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।"
+ "standard_warning_hi": "म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।",
+ "_note": "Validity date lives only in fundyourfreedom.in/fyf-ui/compliance.json"
 }

@@ -25,7 +25,9 @@
           <details class="nd-explore-dd">
             <summary>{{ if $isHi }}अन्य मंच ▾{{ else }}Explore ▾{{ end }}</summary>
             <ul>
-              <li class="nd-dd-group">{{ if $isHi }}शिक्षा मंच{{ else }}Learning Ecosystem{{ end }}</li>
+              <li class="nd-dd-group">{{ if $isHi }}योजना{{ else }}Plan{{ end }}</li>
+              <li><a href="{{ $s.freedom }}" target="_blank" rel="noopener">{{ if $isHi }}स्वतंत्रता राशि (Freedom Number){{ else }}Freedom Number{{ end }} <span>↗</span></a></li>
+              <li class="nd-dd-group nd-dd-group-sep">{{ if $isHi }}शिक्षा मंच{{ else }}Learning Ecosystem{{ end }}</li>
               <li><a href="{{ $s.learn }}" target="_blank" rel="noopener">{{ if $isHi }}अध्ययन (The Study){{ else }}The Study{{ end }} <span>↗</span></a></li>
               <li><a href="{{ $s.storybooks }}" target="_blank" rel="noopener">{{ if $isHi }}कहानियाँ (Storybooks){{ else }}Storybooks{{ end }} <span>↗</span></a></li>
               <li><a href="{{ $s.tools }}" target="_blank" rel="noopener">{{ if $isHi }}गणित (Math &amp; Tools){{ else }}Math &amp; Tools{{ end }} <span>↗</span></a></li>
