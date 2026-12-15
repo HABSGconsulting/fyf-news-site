@@ -21,7 +21,6 @@
   <link rel="stylesheet" href="/css/newsdesk.css?v={{ os.ReadFile "static/css/newsdesk.css" | md5 }}">
 </head>
 <body class="fyf-body{{ if eq .Site.Language.Lang "hi" }} lang-hi{{ end }}">
-  {{ partial "strip.html" . }}
   {{ partial "header.html" . }}
   <main class="nd-main">
     {{ block "main" . }}{{ end }}
