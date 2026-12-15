@@ -4,7 +4,7 @@
 {{- $p := .Site.Params -}}
 {{- $isHi := eq .Site.Language.Lang "hi" -}}
 {{- $isPolicy := eq .Section "policy" -}}
-<div id="fyf-header" data-site="news" data-lang="{{ .Site.Language.Lang }}" data-en="{{ if $isPolicy }}/policy/{{ else }}/{{ end }}" data-hi="{{ if $isPolicy }}/hi/policy/{{ else }}/hi/{{ end }}">
+<div id="fyf-header" data-row="single" data-site="news" data-lang="{{ .Site.Language.Lang }}" data-en="{{ if $isPolicy }}/policy/{{ else }}/{{ end }}" data-hi="{{ if $isPolicy }}/hi/policy/{{ else }}/hi/{{ end }}">
   {{ partial "strip.html" . }}
   <a class="fyfh-brand" href="{{ .Site.Home.RelPermalink }}">
     <img src="/fyf-ui/assets/logo.webp" alt="{{ $p.brand_name }} logo" width="42" height="38">
