@@ -151,6 +151,7 @@
 
 <!-- Main 4-Tier Newsroom Stage -->
 <div class="fyf-wrap nd-edition-stage" id="ndEditionStage">
+  <section class="dv" id="deskVisual" data-desk="news"></section>
 
   <!-- TIER 1: Top 3 Rotating Lead Briefs (Clean 6-Cell Structured Cards) -->
   <section class="nd-tier nd-tier--leads" id="ndTierLeads">
@@ -872,4 +873,5 @@
   recordVisit();
 })();
 </script>
+<script src="/js/desk-visual.js?v={{ os.ReadFile "static/js/desk-visual.js" | md5 }}"></script>
 {{- end }}
