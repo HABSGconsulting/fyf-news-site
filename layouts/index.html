@@ -67,8 +67,9 @@
 {{- /* /today.json: the latest day's strongest headlines, read by the home page of fundyourfreedom.in */}}
 {{- if and (not $isHindi) $distinctDays }}
   {{- $top := slice }}
-  {{- range first 12 (sort (where $newsJson "day" (index $distinctDays 0)) "score" "desc") }}
-    {{- $top = $top | append (dict "en" .titleEn "hi" .titleHi "url" .permalink) }}
+  {{- /* the whole day, with what the home page needs to pick the same five as brief.js */}}
+  {{- range where $newsJson "day" (index $distinctDays 0) }}
+    {{- $top = $top | append (dict "en" .titleEn "hi" .titleHi "url" .permalink "score" .score "risk" .behavioralRisk "horizon" .horizon "category" .category "ts" .ts "what" .whatEn "fig" (gt (len .figsEn) 0)) }}
   {{- end }}
   {{- $feed := resources.FromString "today.json" (dict "day" (index $distinctDays 0) "stories" $top | jsonify) }}
   {{- $feed.Publish }}
