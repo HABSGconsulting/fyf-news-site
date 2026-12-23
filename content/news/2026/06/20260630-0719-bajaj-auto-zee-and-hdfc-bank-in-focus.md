@@ -33,10 +33,6 @@ action_command_hi:  "इन कंपनियों में अपनी व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several stocks in your portfolio are seeing corporate news today. No immediate action is required, but keep an eye on volatility."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो के कुछ शेयरों में आज कॉर्पोरेट खबरें हैं। अभी कोई तत्काल कदम उठाने की जरूरत नहीं है, बस बाजार की अस्थिरता पर नजर रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss portfolio rebalancing or profit booking if these stocks have hit target prices."
-advisor_opportunity_hi:   "यदि ये शेयर आपके टारगेट प्राइस तक पहुंच गए हैं, तो पोर्टफोलियो रीबैलेंसिंग या प्रॉफिट बुकिंग पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

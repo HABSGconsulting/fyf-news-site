@@ -32,10 +32,6 @@ action_command_hi:  "अपने होल्डिंग्स में क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed the volatility in Kalyan Jewellers today. Given the strong revenue growth, this appears to be routine profit booking rather than a fundamental shift."
-advisor_talking_point_hi: "मैंने आज Kalyan Jewellers में उतार-चढ़ाव देखा। मजबूत रेवेन्यू ग्रोथ को देखते हुए, यह फंडामेंटल बदलाव के बजाय सामान्य प्रॉफिट बुकिंग लग रही है।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to reassure them about the fundamentals vs. market noise."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और उन्हें फंडामेंटल्स और मार्केट के शोर के बीच का अंतर समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

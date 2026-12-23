@@ -33,10 +33,6 @@ action_command_hi:  "घबराकर बिकवाली न करें; 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I know the recent drop in IT stocks is concerning. However, this is a sector-wide correction driven by global sentiment, and we should focus on the long-term fundamentals of your holdings."
-advisor_talking_point_hi: "मैं जानता हूँ कि IT शेयरों में हालिया गिरावट चिंताजनक है। हालाँकि, यह ग्लोबल सेंटीमेंट के कारण आई सेक्टर-व्यापी गिरावट है, और हमें आपकी होल्डिंग्स के दीर्घकालिक फंडामेंटल्स पर ध्यान केंद्रित करना चाहिए।"
-advisor_opportunity_en:   "Use this dip to rebalance portfolios for clients who are underweight on quality IT stocks."
-advisor_opportunity_hi:   "इस गिरावट का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के लिए करें जो क्वालिटी IT शेयरों में अंडरवेट हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

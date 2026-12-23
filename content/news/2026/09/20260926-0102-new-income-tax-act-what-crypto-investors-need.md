@@ -34,10 +34,6 @@ action_command_hi:  "सटीक ITR फाइलिंग सुनिश्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the new Income Tax Act 2025 mandates stricter record-keeping for your crypto assets. Please ensure you have all your wallet and exchange statements organized for your upcoming ITR filing."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि नए Income Tax Act 2025 के तहत आपके क्रिप्टो एसेट्स के लिए रिकॉर्ड रखना अनिवार्य हो गया है। कृपया सुनिश्चित करें कि आपके पास ITR फाइलिंग के लिए सभी वॉलेट और एक्सचेंज स्टेटमेंट व्यवस्थित हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to offer tax-filing assistance or refer clients to specialized tax consultants for VDA compliance."
-advisor_opportunity_hi:   "इसका उपयोग टैक्स फाइलिंग में सहायता प्रदान करने या क्लाइंट्स को VDA अनुपालन के लिए विशेषज्ञ टैक्स सलाहकारों के पास रेफर करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

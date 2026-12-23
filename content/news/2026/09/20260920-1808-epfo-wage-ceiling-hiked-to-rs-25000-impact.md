@@ -34,10 +34,6 @@ action_command_hi:  "अपनी अगली पे-स्लिप देख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The EPFO wage ceiling hike will impact your monthly take-home pay. I am here to help you adjust your budget and investment plans accordingly."
-advisor_talking_point_hi: "EPFO वेतन सीमा में बढ़ोतरी का असर आपकी मासिक टेक-होम सैलरी पर पड़ेगा। मैं आपके बजट और निवेश योजनाओं को उसी के अनुसार समायोजित करने में आपकी मदद करने के लिए यहाँ हूँ।"
-advisor_opportunity_en:   "Proactively reach out to salaried clients to discuss the impact on their cash flow and potential adjustments to their SIPs."
-advisor_opportunity_hi:   "वेतनभोगी क्लाइंट्स से संपर्क करें और उनके कैश फ्लो पर पड़ने वाले प्रभाव और उनके SIP में संभावित बदलावों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

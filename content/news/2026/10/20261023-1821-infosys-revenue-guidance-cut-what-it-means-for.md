@@ -33,10 +33,6 @@ action_command_hi:  "अपने IT सेक्टर के एलोके�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Infosys has lowered its growth guidance, which may cause some volatility in IT stocks. Please stay calm and focus on your long-term investment goals rather than reacting to short-term price swings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Infosys ने अपना ग्रोथ गाइडेंस कम किया है, जिससे IT स्टॉक्स में थोड़ी अस्थिरता आ सकती है। कृपया शांत रहें और शॉर्ट-टर्म उतार-चढ़ाव के बजाय अपने लॉन्ग-टर्म निवेश लक्ष्यों पर ध्यान दें।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification with your clients who are over-exposed to IT."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ सेक्टर डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें, जिनका IT सेक्टर में बहुत अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

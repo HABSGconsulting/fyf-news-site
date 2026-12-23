@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रोकर के नए नियम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI has streamlined the handling of unpaid securities. This is a positive move for transparency and will simplify your collateral management."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने अनपेड सिक्योरिटीज के प्रबंधन को सरल बना दिया है। यह पारदर्शिता के लिए एक अच्छा कदम है और इससे आपका कोलैटरल मैनेजमेंट आसान हो जाएगा।"
-advisor_opportunity_en:   "Use this update to reassure clients about the safety of their holdings and the modernization of market infrastructure."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स को उनकी होल्डिंग्स की सुरक्षा और मार्केट इंफ्रास्ट्रक्चर के आधुनिकीकरण के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

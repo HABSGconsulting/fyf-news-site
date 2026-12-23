@@ -32,10 +32,6 @@ action_command_hi:  "27 अगस्त से शुरू होने वा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Prudential is selling a small 2% stake in ICICI Prudential AMC to meet regulatory compliance. This is a routine move and not a reflection of the company's fundamentals."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Prudential, SEBI के नियमों का पालन करने के लिए ICICI Prudential AMC में अपनी 2% हिस्सेदारी बेच रहा है। यह एक सामान्य प्रक्रिया है और कंपनी के फंडामेंटल्स पर इसका कोई नकारात्मक प्रभाव नहीं है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's exposure to AMC stocks and discuss the impact of regulatory compliance on long-term holding."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के AMC स्टॉक्स में एक्सपोजर की समीक्षा करने और लंबी अवधि की होल्डिंग पर रेगुलेटरी अनुपालन के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

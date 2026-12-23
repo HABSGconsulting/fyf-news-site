@@ -33,10 +33,6 @@ action_command_hi:  "रिन्यूएबल एनर्जी में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "NTPC Green's strong earnings highlight the growth potential in the renewable energy sector. I'm monitoring this to see if it warrants any adjustments to your thematic holdings."
-advisor_talking_point_hi: "NTPC Green के मजबूत नतीजे रिन्यूएबल एनर्जी सेक्टर में विकास की संभावनाओं को दर्शाते हैं। मैं इस पर नजर रख रहा हूँ ताकि यह देख सकूँ कि क्या आपके थीमैटिक होल्डिंग्स में किसी बदलाव की आवश्यकता है।"
-advisor_opportunity_en:   "Leverage this news to discuss the role of green energy themes in a diversified long-term portfolio."
-advisor_opportunity_hi:   "एक डायवर्सिफाइड लॉन्ग-टर्म पोर्टफोलियो में ग्रीन एनर्जी थीम्स की भूमिका पर चर्चा करने के लिए इस खबर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are considering the Vishal Nirmiti IPO, remember that GMP is just an indicator and not a guarantee of listing gains. Focus on the fundamentals."
-advisor_talking_point_hi: "यदि आप विशाल निर्मिति IPO पर विचार कर रहे हैं, तो याद रखें कि GMP केवल एक संकेतक है, लिस्टिंग गेन्स की गारंटी नहीं। कंपनी के फंडामेंटल्स पर ध्यान दें।"
-advisor_opportunity_en:   "Use this as an educational moment to explain the risks of IPO investing versus long-term wealth creation."
-advisor_opportunity_hi:   "इसका उपयोग एक शैक्षिक अवसर के रूप में करें ताकि क्लाइंट्स को IPO निवेश के जोखिमों और लॉन्ग-टर्म वेल्थ क्रिएशन के बीच का अंतर समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you or your family members are planning to apply for the Delhi Lakshmi Yojana, please note the new requirement for MLA or MP approval."
-advisor_talking_point_hi: "यदि आप या आपके परिवार के सदस्य Delhi Lakshmi Yojana के लिए आवेदन करने की योजना बना रहे हैं, तो कृपया MLA या MP के अनुमोदन की नई आवश्यकता पर ध्यान दें।"
-advisor_opportunity_en:   "Help your clients navigate government benefit documentation to build trust and deeper advisory relationships."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को सरकारी लाभ के दस्तावेज़ीकरण में मदद करें ताकि विश्वास और गहरे सलाहकार संबंध बन सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

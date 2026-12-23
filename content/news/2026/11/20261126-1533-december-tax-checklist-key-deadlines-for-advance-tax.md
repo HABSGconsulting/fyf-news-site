@@ -34,10 +34,6 @@ action_command_hi:  "अभी अपनी अनुमानित वार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we approach the end of the year, please ensure your advance tax and TDS obligations are met to avoid any last-minute penalties."
-advisor_talking_point_hi: "जैसे-जैसे साल का अंत नजदीक आ रहा है, कृपया सुनिश्चित करें कि आपके एडवांस टैक्स और TDS के दायित्व पूरे हो गए हैं ताकि किसी भी अंतिम समय की पेनल्टी से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your business clients' cash flow and tax planning for the current financial year."
-advisor_opportunity_hi:   "इसका उपयोग अपने बिजनेस क्लाइंट्स के कैश फ्लो और चालू वित्त वर्ष के लिए टैक्स प्लानिंग की समीक्षा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

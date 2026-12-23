@@ -33,10 +33,6 @@ action_command_hi:  "अपने lender से तुरंत संपर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I am reaching out because recent volatility in gold prices may impact your gold loan. Please check your LTV status with your lender to ensure your pledged assets remain secure."
-advisor_talking_point_hi: "मैं आपसे संपर्क कर रहा हूँ क्योंकि सोने की कीमतों में हालिया उतार-चढ़ाव आपके gold loan को प्रभावित कर सकता है। कृपया अपने lender के साथ अपना LTV status चेक करें ताकि आपके गिरवी रखे गए गहने सुरक्षित रहें।"
-advisor_opportunity_en:   "This is a critical moment to offer advisory support on debt restructuring. Help clients consolidate high-cost gold loans into more stable credit lines."
-advisor_opportunity_hi:   "यह debt restructuring पर सलाह देने का एक महत्वपूर्ण समय है। ग्राहकों को महंगे gold loan को अधिक स्थिर credit lines में बदलने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

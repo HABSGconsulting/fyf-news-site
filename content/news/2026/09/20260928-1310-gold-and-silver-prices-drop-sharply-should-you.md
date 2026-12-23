@@ -33,10 +33,6 @@ action_command_hi:  "अपने asset allocation की समीक्षा 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent dip in gold and silver prices. It is a good time to check if your current gold allocation has drifted from your target asset mix."
-advisor_talking_point_hi: "मैं gold और silver की कीमतों में हालिया गिरावट की ओर आपका ध्यान दिलाना चाहता था। यह जांचने का अच्छा समय है कि क्या आपका मौजूदा gold allocation आपके लक्ष्य asset mix से हट गया है।"
-advisor_opportunity_en:   "Use this volatility to discuss the role of gold as a strategic hedge rather than a speculative asset with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ एक सट्टा संपत्ति के बजाय एक रणनीतिक बचाव (hedge) के रूप में gold की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

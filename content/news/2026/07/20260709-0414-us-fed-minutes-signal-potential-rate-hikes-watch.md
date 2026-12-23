@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म एसेट ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that recent US Fed minutes suggest a hawkish stance due to inflation concerns. While this may cause short-term volatility, it does not change the fundamental growth story of your current equity portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हालिया US Fed मिनट्स महंगाई को लेकर सख्त रुख दिखा रहे हैं। इससे बाजार में थोड़ी अस्थिरता आ सकती है, लेकिन यह आपके इक्विटी पोर्टफोलियो के फंडामेंटल ग्रोथ को प्रभावित नहीं करेगा।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios for clients who have become overweight in equities due to recent market rallies."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के लिए करें, जिनका इक्विटी एक्सपोजर हालिया रैली के कारण जरूरत से ज्यादा हो गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

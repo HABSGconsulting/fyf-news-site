@@ -32,10 +32,6 @@ action_command_hi:  "निकासी का अनुरोध करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the updated EPFO withdrawal rules, which provide more clarity on accessing your EPF corpus if you face an urgent financial need. Please ensure you check your UAN portal status before making any decisions."
-advisor_talking_point_hi: "मैं आपको EPFO के निकासी नियमों में हुए बदलावों के बारे में बताना चाहता था, जो जरूरत पड़ने पर EPF फंड निकालने की प्रक्रिया को स्पष्ट करते हैं। कोई भी निर्णय लेने से पहले कृपया अपना UAN पोर्टल स्टेटस जरूर चेक कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of maintaining your retirement corpus and suggest liquid emergency funds as a better alternative to EPF withdrawals."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ रिटायरमेंट कॉर्पस बनाए रखने के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें और EPF निकासी के विकल्प के रूप में लिक्विड इमरजेंसी फंड का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

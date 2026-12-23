@@ -33,10 +33,6 @@ action_command_hi:  "अपने ब्रोकरेज अपडेट्स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI is modernizing bond settlements via Demat 2.0. While it is currently in a pilot phase, it signals a more efficient future for your fixed income investments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI 'Demat 2.0' के माध्यम से बॉन्ड सेटलमेंट को आधुनिक बना रहा है। हालाँकि यह अभी पायलट चरण में है, लेकिन यह आपके फिक्स्ड इनकम निवेश के लिए भविष्य में अधिक दक्षता का संकेत है।"
-advisor_opportunity_en:   "Use this as a talking point to demonstrate your commitment to market infrastructure updates and reassure clients about the safety of their bond holdings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह दिखाने के लिए करें कि आप मार्केट इंफ्रास्ट्रक्चर के अपडेट्स पर नज़र रखते हैं और उनके बॉन्ड होल्डिंग्स की सुरक्षा को लेकर आश्वस्त करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

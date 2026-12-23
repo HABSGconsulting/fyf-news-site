@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो पर प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that IEX is filing for the IGX IPO to meet regulatory norms. This is a standard compliance move and shouldn't change your long-term thesis on IEX."
-advisor_talking_point_hi: "मैं आपको अपडेट करना चाहता था कि IEX, रेगुलेटरी नियमों को पूरा करने के लिए IGX IPO के लिए फाइल कर रहा है। यह एक सामान्य अनुपालन कदम है और इससे IEX पर आपकी लॉन्ग-टर्म थीसिस नहीं बदलनी चाहिए।"
-advisor_opportunity_en:   "Discuss the impact of regulatory compliance on corporate structure with clients holding IEX."
-advisor_opportunity_hi:   "IEX रखने वाले क्लाइंट्स के साथ कॉर्पोरेट स्ट्रक्चर पर रेगुलेटरी अनुपालन के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

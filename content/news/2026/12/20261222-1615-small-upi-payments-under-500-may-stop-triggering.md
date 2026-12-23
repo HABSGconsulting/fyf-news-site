@@ -36,10 +36,6 @@ action_command_hi:  "अपने अकाउंट की गतिविध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that RBI is updating notification rules for small transactions starting 2027. It's a good time to ensure your bank app notifications are enabled so you don't lose track of your spending."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि RBI 2027 से छोटे ट्रांजेक्शन के लिए नोटिफिकेशन नियमों में बदलाव कर रहा है। यह सुनिश्चित करने का सही समय है कि आपके बैंक ऐप के नोटिफिकेशन चालू हैं ताकि आप अपने खर्चों पर नजर रख सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients set up digital banking security features and introduce them to expense tracking tools within their banking apps."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि क्लाइंट्स को डिजिटल बैंकिंग सुरक्षा फीचर्स सेट करने में मदद मिल सके और उन्हें बैंकिंग ऐप्स के भीतर खर्च ट्रैक करने वाले टूल्स से परिचित कराया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

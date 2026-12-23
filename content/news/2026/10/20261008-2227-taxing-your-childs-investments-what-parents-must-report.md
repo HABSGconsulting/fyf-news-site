@@ -34,10 +34,6 @@ action_command_hi:  "अपने बच्चे के पोर्टफो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are managing a demat account for your child, please remember that the income is clubbed with your own. Let's ensure we have the correct documentation ready for your ITR."
-advisor_talking_point_hi: "यदि आप अपने बच्चे के लिए demat अकाउंट मैनेज कर रहे हैं, तो कृपया ध्यान रखें कि उनकी आय आपकी आय के साथ क्लब की जाती है। आइए सुनिश्चित करें कि आपके ITR के लिए सही डॉक्यूमेंटेशन तैयार है।"
-advisor_opportunity_en:   "Proactively reach out to clients with minor accounts to offer tax-filing assistance, strengthening your role as a comprehensive wealth manager."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास माइनर अकाउंट्स हैं, उनसे संपर्क करें और उन्हें टैक्स-फाइलिंग में सहायता प्रदान करें, जिससे एक व्यापक वेल्थ मैनेजर के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

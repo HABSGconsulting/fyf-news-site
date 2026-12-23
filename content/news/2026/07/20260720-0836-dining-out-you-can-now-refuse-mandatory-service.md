@@ -34,10 +34,6 @@ action_command_hi:  "भुगतान करने से पहले अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick update on consumer rights—restaurants cannot force a service charge on your bill anymore. It is a voluntary payment, so feel free to review your bills closely when dining out."
-advisor_talking_point_hi: "मैं उपभोक्ता अधिकारों पर एक त्वरित अपडेट साझा करना चाहता था—रेस्तरां अब आपके बिल पर सर्विस चार्ज थोप नहीं सकते हैं। यह एक स्वैच्छिक भुगतान है, इसलिए बाहर खाना खाते समय अपने बिलों की सावधानीपूर्वक जांच करने में संकोच न करें।"
-advisor_opportunity_en:   "Use this as a 'lifestyle' touchpoint to build rapport with clients by showing you care about their daily financial well-being beyond just investments."
-advisor_opportunity_hi:   "इसे एक 'जीवनशैली' टचपॉइंट के रूप में उपयोग करें ताकि आप अपने ग्राहकों के साथ बेहतर संबंध बना सकें और यह दिखा सकें कि आप केवल निवेश के अलावा उनके दैनिक वित्तीय कल्याण की भी परवाह करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

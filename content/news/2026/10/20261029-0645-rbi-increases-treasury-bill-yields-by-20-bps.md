@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that RBI has increased treasury bill yields. This reflects current liquidity conditions and may cause minor fluctuations in short-term debt fund NAVs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI ने ट्रेजरी बिल यील्ड बढ़ा दी है। यह वर्तमान तरलता की स्थिति को दर्शाता है और इससे शॉर्ट-टर्म डेट फंड के NAV में मामूली उतार-चढ़ाव हो सकता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of interest rate risk management and the role of liquid funds in a rising yield environment."
-advisor_opportunity_hi:   "इसका उपयोग ब्याज दर जोखिम प्रबंधन और बढ़ती यील्ड के माहौल में लिक्विड फंड की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

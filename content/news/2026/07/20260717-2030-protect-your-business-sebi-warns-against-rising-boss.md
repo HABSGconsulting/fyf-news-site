@@ -32,10 +32,6 @@ action_command_hi:  "सभी फंड ट्रांसफर अनुर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this SEBI warning regarding the 'Boss Scam'. Please ensure your finance team has strict verification protocols for any fund transfer requests."
-advisor_talking_point_hi: "मैं आपको SEBI की 'Boss Scam' के बारे में चेतावनी के प्रति सचेत करना चाहता था। कृपया सुनिश्चित करें कि आपकी फाइनेंस टीम के पास किसी भी फंड ट्रांसफर अनुरोध के लिए सख्त वेरिफिकेशन प्रोटोकॉल हों।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss operational risk management with your business owner clients, strengthening your role as a trusted advisor."
-advisor_opportunity_hi:   "इसे अपने बिजनेस ओनर क्लाइंट्स के साथ ऑपरेशनल रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें, जिससे एक विश्वसनीय सलाहकार के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

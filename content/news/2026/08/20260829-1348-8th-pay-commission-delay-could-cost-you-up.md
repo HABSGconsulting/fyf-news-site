@@ -32,10 +32,6 @@ action_command_hi:  "अपेक्षित वेतन वृद्धि �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the 8th Pay Commission updates; if you are a central government employee, let's review your financial goals to adjust for any potential delay in allowance hikes."
-advisor_talking_point_hi: "मैं 8th Pay Commission के अपडेट पर नज़र रख रहा हूँ; यदि आप केंद्र सरकार के कर्मचारी हैं, तो आइए भत्तों में किसी भी संभावित देरी के लिए अपने वित्तीय लक्ष्यों की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to government employee clients to stress-test their SIPs and loan repayment schedules."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और उनके SIP और लोन पुनर्भुगतान शेड्यूल का स्ट्रेस-टेस्ट करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

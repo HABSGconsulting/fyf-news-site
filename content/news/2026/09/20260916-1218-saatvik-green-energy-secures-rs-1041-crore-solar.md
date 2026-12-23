@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पोजीशन में बदलाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Saatvik Green Energy's recent order win reflects the strong demand in the renewable space. It is a positive development for the sector's outlook."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Saatvik Green Energy का हालिया ऑर्डर रिन्यूएबल सेक्टर में मजबूत मांग को दर्शाता है। यह सेक्टर के आउटलुक के लिए एक सकारात्मक विकास है।"
-advisor_opportunity_en:   "Discuss the growth potential of the green energy theme with clients interested in thematic or infrastructure-focused equity investments."
-advisor_opportunity_hi:   "थीमैटिक या इंफ्रास्ट्रक्चर-केंद्रित इक्विटी निवेश में रुचि रखने वाले क्लाइंट्स के साथ ग्रीन एनर्जी थीम की विकास क्षमता पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

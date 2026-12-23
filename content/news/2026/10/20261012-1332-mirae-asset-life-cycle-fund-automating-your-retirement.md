@@ -34,10 +34,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this new approach to retirement planning. Life cycle funds like this one can simplify asset allocation for those who prefer a 'set and forget' strategy."
-advisor_talking_point_hi: "मैं रिटायरमेंट प्लानिंग के इस नए तरीके को आपके साथ साझा करना चाहता था। इस तरह के लाइफ साइकिल फंड उन लोगों के लिए एसेट एलोकेशन को आसान बना सकते हैं जो 'सेट एंड फॉरगेट' रणनीति पसंद करते हैं।"
-advisor_opportunity_en:   "Use this as a conversation starter for clients who struggle with the discipline of periodic portfolio rebalancing."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ बातचीत शुरू करने के लिए उपयोग करें जिन्हें समय-समय पर पोर्टफोलियो रीबैलेंस करने में अनुशासन बनाए रखने में कठिनाई होती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "ऐप पर दिखने वाली अपने प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this case to remind you that while apps are convenient, always rely on official AMC statements for your portfolio valuation."
-advisor_talking_point_hi: "मैं यह केस आपके साथ साझा करना चाहता था ताकि आपको याद दिला सकूँ कि हालाँकि ऐप्स सुविधाजनक हैं, लेकिन अपने पोर्टफोलियो वैल्यूएशन के लिए हमेशा आधिकारिक AMC स्टेटमेंट पर ही भरोसा करें।"
-advisor_opportunity_en:   "Reinforce your value as an advisor by offering to provide consolidated, verified portfolio reports to your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को समेकित और सत्यापित पोर्टफोलियो रिपोर्ट प्रदान करने की पेशकश करके एक सलाहकार के रूप में अपनी वैल्यू को सुदृढ़ करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

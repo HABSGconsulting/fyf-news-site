@@ -33,10 +33,6 @@ action_command_hi:  "आज सब्सक्रिप्शन विंडो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The SBI Funds Management IPO is closing today. Given their market leadership and the current subscription trends, it is a strong candidate for those looking to add financial sector exposure to their portfolio."
-advisor_talking_point_hi: "SBI Funds Management IPO आज बंद हो रहा है। उनकी बाजार में लीडरशिप और वर्तमान सब्सक्रिप्शन ट्रेंड्स को देखते हुए, यह उन लोगों के लिए एक अच्छा विकल्प हो सकता है जो अपने पोर्टफोलियो में फाइनेंशियल सेक्टर का एक्सपोजर बढ़ाना चाहते हैं।"
-advisor_opportunity_en:   "Discuss the structural growth of the Indian AMC industry and how this IPO fits into a diversified equity portfolio."
-advisor_opportunity_hi:   "भारतीय AMC इंडस्ट्री की संरचनात्मक वृद्धि पर चर्चा करें और बताएं कि यह IPO एक डायवर्सिफाइड इक्विटी पोर्टफोलियो में कैसे फिट बैठता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

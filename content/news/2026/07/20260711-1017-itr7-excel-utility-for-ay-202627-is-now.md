@@ -32,10 +32,6 @@ action_command_hi:  "आधिकारिक ई-फाइलिंग पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The ITR-7 utility for the upcoming assessment year is out. If you manage a trust or institution, let's start the documentation process early."
-advisor_talking_point_hi: "आगामी असेसमेंट ईयर के लिए ITR-7 यूटिलिटी आ गई है। यदि आप किसी ट्रस्ट या संस्था का प्रबंधन करते हैं, तो आइए डॉक्यूमेंटेशन की प्रक्रिया जल्दी शुरू करें।"
-advisor_opportunity_en:   "Proactively reach out to your institutional clients to offer tax filing assistance and ensure timely compliance."
-advisor_opportunity_hi:   "अपने संस्थागत क्लाइंट्स से संपर्क करें और उन्हें टैक्स फाइलिंग में सहायता प्रदान करके समय पर अनुपालन सुनिश्चित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

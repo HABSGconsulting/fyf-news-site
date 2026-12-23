@@ -33,10 +33,6 @@ action_command_hi:  "नए डिजिटल इंटरफेस के म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that IPPB is expanding its offerings to include mutual funds and insurance. While it improves accessibility, ensure you still conduct a proper risk assessment before investing through new channels."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि IPPB अब म्यूचुअल फंड और इंश्योरेंस की सुविधा भी दे रहा है। हालांकि यह निवेश को आसान बनाता है, लेकिन किसी भी नए चैनल के माध्यम से निवेश करने से पहले अपनी रिस्क प्रोफाइलिंग जरूर करवा लें।"
-advisor_opportunity_en:   "Use this news to educate clients on the importance of professional financial planning versus buying products through banking apps."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि बैंकिंग ऐप्स के माध्यम से उत्पाद खरीदने के बजाय पेशेवर वित्तीय योजना (financial planning) क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

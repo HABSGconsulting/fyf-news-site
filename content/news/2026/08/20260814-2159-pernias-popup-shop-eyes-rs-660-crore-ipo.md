@@ -32,10 +32,6 @@ action_command_hi:  "कंपनी की विकास रणनीति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Pernia's Pop-Up Shop is planning an IPO by the end of August. We will review the prospectus once it is out to see if it fits your portfolio's growth allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Pernia's Pop-Up Shop अगस्त के अंत तक IPO लाने की योजना बना रही है। हम प्रोस्पेक्टस आने के बाद इसका विश्लेषण करेंगे कि क्या यह आपके पोर्टफोलियो के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Use this as a conversation starter with HNI clients interested in fashion and lifestyle brands to discuss IPO participation strategies."
-advisor_opportunity_hi:   "फैशन और लाइफस्टाइल ब्रांड्स में रुचि रखने वाले HNI क्लाइंट्स के साथ IPO पार्टिसिपेशन पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी लॉन्ग-टर्म निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am tracking the SEBI proposal on LTCG tax closely; it is a positive signal for market sentiment, but we should wait for the final policy before adjusting your tax planning."
-advisor_talking_point_hi: "मैं LTCG टैक्स पर SEBI के प्रस्ताव पर बारीकी से नजर रख रहा हूँ; यह बाजार के लिए एक सकारात्मक संकेत है, लेकिन हमें आपकी टैक्स प्लानिंग में बदलाव करने से पहले अंतिम नीति का इंतजार करना चाहिए।"
-advisor_opportunity_en:   "Position this as a reason to stay invested in equity mutual funds for the long term."
-advisor_opportunity_hi:   "इसे लॉन्ग-टर्म के लिए इक्विटी म्यूचुअल फंड में निवेशित रहने के एक कारण के रूप में प्रस्तुत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

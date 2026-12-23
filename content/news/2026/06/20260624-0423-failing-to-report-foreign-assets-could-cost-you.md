@@ -35,10 +35,6 @@ action_command_hi:  "अपने विदेशी निवेश के द�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strict reporting requirements for foreign assets in your ITR. Please ensure we have all your global investment statements ready to avoid any potential penalties."
-advisor_talking_point_hi: "मैं आपको ITR में विदेशी संपत्ति की सख्त रिपोर्टिंग आवश्यकताओं के बारे में याद दिलाना चाहता था। कृपया सुनिश्चित करें कि हमारे पास आपके सभी वैश्विक निवेश के दस्तावेज मौजूद हैं ताकि किसी भी जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's global portfolio and ensure their tax compliance is up to date, reinforcing your role as a comprehensive wealth manager."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के वैश्विक पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनका टैक्स अनुपालन अपडेट है, जिससे एक व्यापक वेल्थ मैनेजर के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने मूल निवेश लक्ष्य �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "BLS Polymers is listing today with strong sentiment. If you are an allottee, we can discuss whether to book your 45% gains or hold based on your portfolio strategy."
-advisor_talking_point_hi: "BLS Polymers आज मजबूत सेंटीमेंट के साथ लिस्ट हो रहा है। यदि आपको शेयर मिले हैं, तो हम चर्चा कर सकते हैं कि क्या 45% का मुनाफा बुक करना है या अपनी पोर्टफोलियो रणनीति के आधार पर होल्ड करना है।"
-advisor_opportunity_en:   "This is a great time to rebalance client portfolios by booking IPO gains and moving them into core long-term equity mutual funds."
-advisor_opportunity_hi:   "यह क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने का एक शानदार समय है, IPO से मिले मुनाफे को बुक करके उसे कोर लॉन्ग-टर्म इक्विटी mutual fund में निवेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

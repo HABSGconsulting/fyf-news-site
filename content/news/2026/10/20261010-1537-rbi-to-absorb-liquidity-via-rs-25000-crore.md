@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड के पोर्टफ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI is conducting an OMO sale to manage system liquidity, which may cause minor fluctuations in short-term bond yields."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI सिस्टम लिक्विडिटी को मैनेज करने के लिए OMO सेल कर रहा है, जिससे शॉर्ट-टर्म बॉन्ड यील्ड में मामूली उतार-चढ़ाव हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to explain the impact of RBI liquidity operations on debt fund NAVs to your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को यह समझाने के लिए करें कि RBI के लिक्विडिटी ऑपरेशंस का डेट फंड NAV पर क्या असर पड़ता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

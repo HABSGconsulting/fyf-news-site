@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्राइब करने का नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming SBI Funds Management IPO. Since it is entirely an offer for sale, we should focus on the underlying valuation rather than just the brand name."
-advisor_talking_point_hi: "मैं आपको SBI Funds Management के आने वाले IPO के बारे में बताना चाहता था। चूंकि यह पूरी तरह से offer for sale है, इसलिए हमें केवल ब्रांड नाम के बजाय इसके वैल्यूएशन पर ध्यान देना चाहिए।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss the growth of the Indian mutual fund industry with your clients."
-advisor_opportunity_hi:   "इस IPO का उपयोग अपने क्लाइंट्स के साथ भारतीय mutual fund इंडस्ट्री के विकास पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

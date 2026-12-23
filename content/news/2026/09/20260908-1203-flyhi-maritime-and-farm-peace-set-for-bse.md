@@ -33,10 +33,6 @@ action_command_hi:  "अपने डीमैट अकाउंट में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the SME IPOs you tracked are listing today. Given the flat GMP, keep a close watch on volatility during the first hour of trade."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि जिन SME IPOs पर आप नजर रखे हुए थे, उनकी आज लिस्टिंग है। फ्लैट GMP को देखते हुए, शुरुआती ट्रेडिंग घंटों में उतार-चढ़ाव पर ध्यान रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management in SME IPOs with clients who have a high-risk appetite."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ SME IPOs में जोखिम प्रबंधन पर चर्चा करने के अवसर के रूप में उपयोग करें, जिनकी जोखिम लेने की क्षमता अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

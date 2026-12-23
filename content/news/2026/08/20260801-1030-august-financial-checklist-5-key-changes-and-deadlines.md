@@ -33,10 +33,6 @@ action_command_hi:  "पेनल्टी और लेट फीस से ब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a friendly reminder that the ITR filing deadline is August 31. Please ensure your documents are in order so we can complete your filing on time."
-advisor_talking_point_hi: "एक विनम्र रिमाइंडर कि ITR फाइल करने की डेडलाइन 31 अगस्त है। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि हम समय पर आपकी फाइलिंग पूरी कर सकें।"
-advisor_opportunity_en:   "Use this as a prompt to reach out to clients who haven't filed their ITR yet, offering assistance or checking on their status."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स से संपर्क करने के लिए उपयोग करें जिन्होंने अभी तक अपना ITR फाइल नहीं किया है, उन्हें सहायता प्रदान करें या उनके स्टेटस की जांच करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

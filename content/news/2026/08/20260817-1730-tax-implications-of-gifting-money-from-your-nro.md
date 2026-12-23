@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स फाइलिंग के अनुप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that gifting funds from your NRO account to an HUF is generally tax-neutral for you. It is a useful way to manage family wealth, provided the documentation is handled correctly."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि अपने NRO account से HUF को फंड गिफ्ट करना आमतौर पर आपके लिए टैक्स-न्यूट्रल होता है। यदि डॉक्यूमेंटेशन सही तरीके से किया जाए, तो यह पारिवारिक संपत्ति प्रबंधन का एक अच्छा तरीका है।"
-advisor_opportunity_en:   "Use this to initiate conversations with NRI clients about estate planning and family wealth consolidation through HUF structures."
-advisor_opportunity_hi:   "इसका उपयोग NRI क्लाइंट्स के साथ एस्टेट प्लानिंग और HUF स्ट्रक्चर के माध्यम से पारिवारिक संपत्ति को व्यवस्थित करने पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

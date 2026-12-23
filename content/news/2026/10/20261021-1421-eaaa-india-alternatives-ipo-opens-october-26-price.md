@@ -32,10 +32,6 @@ action_command_hi:  "IPO खुलने से पहले कंपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the EAAA India Alternatives IPO opens on October 26. Let's review if this fits your current asset allocation before you decide to apply."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EAAA India Alternatives का IPO 26 अक्टूबर को खुल रहा है। आवेदन करने का निर्णय लेने से पहले आइए देख लें कि क्या यह आपके मौजूदा एसेट एलोकेशन के अनुकूल है।"
-advisor_opportunity_en:   "Use this IPO as a trigger to discuss the client's current equity exposure and whether they have sufficient liquidity for new primary market investments."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट के मौजूदा इक्विटी एक्सपोजर पर चर्चा करने के लिए करें, और यह देखें कि क्या उनके पास नए प्राइमरी मार्केट निवेश के लिए पर्याप्त लिक्विडिटी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

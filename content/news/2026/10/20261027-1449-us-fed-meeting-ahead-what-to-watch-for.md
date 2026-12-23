@@ -34,10 +34,6 @@ action_command_hi:  "वैश्विक बाजार की दिशा �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the US Fed meeting approaching, we may see some market volatility. I am monitoring the situation to ensure your portfolio remains resilient."
-advisor_talking_point_hi: "US Fed की बैठक नजदीक है, जिससे बाजार में कुछ उतार-चढ़ाव हो सकता है। मैं स्थिति पर नजर रख रहा हूँ ताकि आपका पोर्टफोलियो सुरक्षित रहे।"
-advisor_opportunity_en:   "Discuss the impact of global interest rates on domestic equity valuations with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ घरेलू इक्विटी वैल्यूएशन पर वैश्विक ब्याज दरों के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी लेटेस्ट सैलरी स्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've noticed many clients are concerned about the new Labour Code. If you see a change in your take-home pay, let's review your cash flow planning."
-advisor_talking_point_hi: "मैंने देखा है कि कई क्लाइंट्स नए Labour Code को लेकर चिंतित हैं। यदि आप अपनी इन-हैंड सैलरी में बदलाव देखते हैं, तो आइए आपकी कैश फ्लो प्लानिंग की समीक्षा करें।"
-advisor_opportunity_en:   "Help clients adjust their SIPs or financial goals if their net disposable income decreases due to higher statutory deductions."
-advisor_opportunity_hi:   "यदि वैधानिक कटौती (statutory deductions) बढ़ने के कारण क्लाइंट्स की डिस्पोजेबल इनकम कम होती है, तो उनकी SIP या वित्तीय लक्ष्यों को एडजस्ट करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

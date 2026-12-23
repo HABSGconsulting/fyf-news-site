@@ -33,10 +33,6 @@ action_command_hi:  "फिनटेक सेक्टर पर अपने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that MobiKwik has posted its third consecutive profitable quarter, signaling a potential turnaround in their business model. It is a positive development for those tracking the fintech space."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि MobiKwik ने लगातार तीसरी तिमाही में मुनाफा दर्ज किया है, जो उनके बिजनेस मॉडल में एक सकारात्मक बदलाव का संकेत है। फिनटेक सेक्टर पर नजर रखने वालों के लिए यह एक अच्छी खबर है।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the evolving profitability of new-age tech companies with clients interested in the fintech sector."
-advisor_opportunity_hi:   "फिनटेक सेक्टर में रुचि रखने वाले क्लाइंट्स के साथ नई पीढ़ी की टेक कंपनियों की बढ़ती लाभप्रदता पर चर्चा करने के लिए इसे एक विषय के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

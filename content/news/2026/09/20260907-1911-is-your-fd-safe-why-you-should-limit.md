@@ -35,10 +35,6 @@ action_command_hi:  "अपनी FD को कई प्रतिष्ठि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of diversifying your FD holdings. To ensure your capital is fully protected under DICGC rules, we should review your bank exposure."
-advisor_talking_point_hi: "मैं आपकी FD होल्डिंग्स में विविधता लाने के महत्व पर आपका ध्यान आकर्षित करना चाहता था। DICGC नियमों के तहत आपकी पूंजी पूरी तरह सुरक्षित रहे, इसके लिए हमें आपके बैंक एक्सपोजर की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with large FD portfolios to suggest diversifying into liquid funds or other banks."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास बड़ी FD हैं, उनसे संपर्क करें और उन्हें लिक्विड फंड या अन्य बैंकों में निवेश को डायवर्सिफाई करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

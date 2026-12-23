@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN और Aadhaar का उपयोग क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this new EPFO portal update for you; it is a great way to ensure all your retirement savings are consolidated under one UAN."
-advisor_talking_point_hi: "मैं आपको EPFO पोर्टल के इस नए अपडेट के बारे में बताना चाहता था; यह सुनिश्चित करने का एक शानदार तरीका है कि आपकी सभी रिटायरमेंट बचत एक ही UAN के तहत जमा हो जाए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement corpus and ensure their PF accounts are correctly linked for better portfolio tracking."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के कुल रिटायरमेंट कॉर्पस की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि बेहतर पोर्टफोलियो ट्रैकिंग के लिए उनके PF खाते सही ढंग से लिंक किए गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

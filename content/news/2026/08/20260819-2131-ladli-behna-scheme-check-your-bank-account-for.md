@@ -32,10 +32,6 @@ action_command_hi:  "फंड प्राप्त हुआ है या न
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have clients eligible for state schemes, ensure they are monitoring their bank accounts for timely receipt of these benefits."
-advisor_talking_point_hi: "यदि आपके क्लाइंट्स सरकारी योजनाओं के लिए पात्र हैं, तो सुनिश्चित करें कि वे इन लाभों की समय पर प्राप्ति के लिए अपने बैंक अकाउंट्स पर नजर रखें।"
-advisor_opportunity_en:   "Help clients integrate these government transfers into their monthly savings or SIP contributions."
-advisor_opportunity_hi:   "क्लाइंट्स को इन सरकारी ट्रांसफर को उनकी मासिक बचत या SIP योगदान में शामिल करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

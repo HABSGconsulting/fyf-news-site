@@ -33,10 +33,6 @@ action_command_hi:  "अपने पेंशन खाते के विव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent Supreme Court ruling regarding pension revisions for bank retirees. If you or your family members are eligible, please ensure you monitor your bank communications for the upcoming arrears payment."
-advisor_talking_point_hi: "मैं बैंक सेवानिवृत्त कर्मचारियों के लिए पेंशन संशोधन पर हालिया सुप्रीम कोर्ट के फैसले के बारे में बताना चाहता था। यदि आप या आपके परिवार के सदस्य इसके पात्र हैं, तो कृपया आगामी बकाया भुगतान के लिए अपने बैंक के संचार पर नज़र रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to reach out to retired banking clients to discuss their updated cash flow and potential reinvestment of the arrears into safe, income-generating instruments."
-advisor_opportunity_hi:   "इसका उपयोग सेवानिवृत्त बैंकिंग ग्राहकों से संपर्क करने के लिए करें ताकि उनके अपडेटेड कैश फ्लो और बकाया राशि को सुरक्षित, आय उत्पन्न करने वाले साधनों में पुनर्निवेश करने पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

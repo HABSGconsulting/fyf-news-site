@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इन स्टॉक्स में न
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that today is the last day to buy 38 stocks, including Maruti Suzuki and Grasim, to qualify for their upcoming dividends. If you were planning to add these to your portfolio, please ensure the trade is executed today."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि मारुति सुजुकी और ग्रासिम सहित 38 स्टॉक्स के डिविडेंड के लिए पात्र होने का आज अंतिम दिन है। यदि आप इन्हें अपने पोर्टफोलियो में शामिल करने की सोच रहे थे, तो कृपया आज ही ट्रेड पूरा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's dividend-yield strategy and discuss whether they prefer capital appreciation or regular cash flow."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की डिविडेंड-यील्ड रणनीति की समीक्षा करने के अवसर के रूप में उपयोग करें और चर्चा करें कि क्या वे कैपिटल एप्रिसिएशन चाहते हैं या नियमित कैश फ्लो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

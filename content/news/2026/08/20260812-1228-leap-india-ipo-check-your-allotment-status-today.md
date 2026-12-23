@@ -34,10 +34,6 @@ action_command_hi:  "अपने PAN का उपयोग करके रज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you applied for the LEAP India IPO, please check your allotment status today. We will monitor the listing performance to decide on the next steps."
-advisor_talking_point_hi: "यदि आपने LEAP India IPO के लिए आवेदन किया है, तो कृपया आज अपना अलॉटमेंट स्टेटस चेक कर लें। हम लिस्टिंग परफॉर्मेंस पर नजर रखेंगे ताकि आगे का निर्णय लिया जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's overall IPO strategy and risk appetite for future primary market issues."
-advisor_opportunity_hi:   "इसे क्लाइंट की ओवरऑल IPO रणनीति और भविष्य के प्राइमरी मार्केट इश्यूज के लिए उनके रिस्क एपेटाइट पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

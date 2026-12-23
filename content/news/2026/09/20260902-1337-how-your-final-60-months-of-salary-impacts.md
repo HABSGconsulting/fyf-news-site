@@ -33,10 +33,6 @@ action_command_hi:  "अपने अनुमानित पेंशन ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of your EPS contribution history as you approach retirement. It is vital to ensure your records are accurate to avoid any shortfall in your pension calculation."
-advisor_talking_point_hi: "मैं आपको रिटायरमेंट के करीब पहुँचने पर आपके EPS योगदान इतिहास के महत्व के बारे में बताना चाहता हूँ। यह सुनिश्चित करना महत्वपूर्ण है कि आपके रिकॉर्ड सही हैं ताकि पेंशन गणना में कोई कमी न आए।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive retirement planning discussion, highlighting the gap between EPS pension and actual lifestyle needs."
-advisor_opportunity_hi:   "इसका उपयोग एक व्यापक रिटायरमेंट प्लानिंग चर्चा शुरू करने के लिए करें, जिसमें EPS पेंशन और वास्तविक जीवनशैली की जरूरतों के बीच के अंतर को उजागर करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "नए international निवेश तलाशने स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that you can still gain global exposure through specific domestic mutual funds, even with current restrictions on dedicated international schemes. This is a great way to maintain geographical diversification in your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि dedicated international schemes पर पाबंदियों के बावजूद, आप कुछ domestic mutual funds के जरिए global exposure पा सकते हैं। अपने portfolio में geographical diversification बनाए रखने का यह एक बेहतरीन तरीका है।"
-advisor_opportunity_en:   "Use this list to identify clients who are frustrated by international fund caps and offer these domestic alternatives to fulfill their global asset allocation needs."
-advisor_opportunity_hi:   "इस सूची का उपयोग उन clients की पहचान करने के लिए करें जो international funds पर लगी पाबंदियों से परेशान हैं, और उन्हें global asset allocation की जरूरतों को पूरा करने के लिए ये domestic विकल्प सुझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

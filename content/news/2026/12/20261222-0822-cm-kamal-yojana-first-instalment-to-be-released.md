@@ -32,10 +32,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the CM Kamal Yojana launching today, many beneficiaries will receive funds. It's a great opportunity to discuss basic savings and formal banking habits with them."
-advisor_talking_point_hi: "आज CM Kamal Yojana के लॉन्च के साथ, कई लाभार्थियों को धनराशि प्राप्त होगी। यह उनके साथ बचत और औपचारिक बैंकिंग आदतों पर चर्चा करने का एक शानदार अवसर है।"
-advisor_opportunity_en:   "Use this event to onboard new clients into the formal financial system by helping them manage their DBT inflows through systematic savings."
-advisor_opportunity_hi:   "इस घटना का उपयोग नए ग्राहकों को औपचारिक वित्तीय प्रणाली में लाने के लिए करें, उन्हें व्यवस्थित बचत के माध्यम से अपने DBT इनफ्लो को प्रबंधित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

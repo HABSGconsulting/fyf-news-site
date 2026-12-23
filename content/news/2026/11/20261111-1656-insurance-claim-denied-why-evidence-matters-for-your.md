@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent case where a family successfully challenged a claim rejection. It is a good reminder to keep your policy documentation and medical history transparent to avoid future disputes."
-advisor_talking_point_hi: "मैं एक हालिया मामले के बारे में बताना चाहता था जहां एक परिवार ने क्लेम रिजेक्शन को सफलतापूर्वक चुनौती दी। यह याद रखने के लिए अच्छा है कि भविष्य के विवादों से बचने के लिए अपनी पॉलिसी के दस्तावेज और मेडिकल हिस्ट्री को स्पष्ट रखें।"
-advisor_opportunity_en:   "Use this to initiate a 'Policy Audit' with clients to ensure their nominations are updated and exclusions are clearly understood."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ 'पॉलिसी ऑडिट' शुरू करने के लिए करें ताकि यह सुनिश्चित हो सके कि नॉमिनेशन अपडेटेड हैं और एक्सक्लूजन को स्पष्ट रूप से समझा गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

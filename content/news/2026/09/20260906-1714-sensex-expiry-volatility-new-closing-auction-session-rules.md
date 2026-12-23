@@ -32,10 +32,6 @@ action_command_hi:  "Sensex एक्सपायरी के आखिरी 1
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Sensex derivatives due to the new Closing Auction Session. Please ensure your risk management is adjusted for the final minutes of expiry days."
-advisor_talking_point_hi: "मैं आपको Sensex डेरिवेटिव्स में नए Closing Auction Session के कारण बढ़ी अस्थिरता के बारे में बताना चाहता था। कृपया सुनिश्चित करें कि एक्सपायरी के आखिरी मिनटों के लिए आपका रिस्क मैनेजमेंट सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and hedging strategies with your active trading clients."
-advisor_opportunity_hi:   "इसे अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और हेजिंग रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

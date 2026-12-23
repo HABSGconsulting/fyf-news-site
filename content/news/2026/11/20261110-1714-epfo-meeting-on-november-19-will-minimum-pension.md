@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटायरमेंट कैश फ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am tracking the upcoming EPFO meeting on November 19 regarding the potential pension hike. If approved, this will provide a welcome boost to your monthly retirement cash flow."
-advisor_talking_point_hi: "मैं 19 नवंबर को होने वाली EPFO बैठक पर नज़र रख रहा हूँ, जिसमें पेंशन बढ़ोतरी पर चर्चा हो सकती है। यदि यह प्रस्ताव मंजूर होता है, तो इससे आपके मासिक रिटायरमेंट कैश फ्लो में अच्छी बढ़ोतरी होगी।"
-advisor_opportunity_en:   "Reach out to retired clients to discuss how this potential pension increase can be integrated into their existing retirement income strategy."
-advisor_opportunity_hi:   "रिटायर हो चुके क्लाइंट्स से संपर्क करें और चर्चा करें कि इस संभावित पेंशन बढ़ोतरी को उनकी मौजूदा रिटायरमेंट इनकम रणनीति में कैसे शामिल किया जा सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

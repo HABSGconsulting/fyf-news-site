@@ -34,10 +34,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Bombay High Court has provided a major relief for private sector employees regarding EPS-95 pensions. If you have been struggling with your higher pension application, this is a positive development to track."
-advisor_talking_point_hi: "बॉम्बे हाई कोर्ट ने EPS-95 पेंशन को लेकर प्राइवेट सेक्टर के कर्मचारियों को बड़ी राहत दी है। यदि आप अपनी उच्च पेंशन अर्जी को लेकर परेशान थे, तो यह एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Reach out to your salaried clients to help them assess if this court order impacts their retirement corpus and documentation needs."
-advisor_opportunity_hi:   "अपने सैलरीड क्लाइंट्स से संपर्क करें और उन्हें यह समझने में मदद करें कि क्या यह कोर्ट का आदेश उनके रिटायरमेंट कॉर्पस और दस्तावेजों की जरूरतों को प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

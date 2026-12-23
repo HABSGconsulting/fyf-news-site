@@ -32,10 +32,6 @@ action_command_hi:  "तेज इलेक्ट्रॉनिक भुगत
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to reassure you that the transition to EPS 2026 does not change your existing pension benefits. It is a structural update focused on digital efficiency."
-advisor_talking_point_hi: "मैं आपको आश्वस्त करना चाहता हूँ कि EPS 2026 में बदलाव से आपके मौजूदा पेंशन लाभों पर कोई असर नहीं पड़ेगा। यह केवल डिजिटल दक्षता बढ़ाने के लिए एक संरचनात्मक अपडेट है।"
-advisor_opportunity_en:   "Use this as an opportunity to review the overall retirement corpus of your clients and ensure their nomination details are current."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के समग्र रिटायरमेंट कॉर्पस की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके नॉमिनेशन विवरण अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी SGB सीरीज की डिटेल्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you hold SGBs, some of your tranches might now be eligible for early redemption. Let me know if you are looking to rebalance your portfolio, and we can discuss if exiting these bonds makes sense for your current goals."
-advisor_talking_point_hi: "यदि आप SGB होल्ड करते हैं, तो आपकी कुछ ट्रेंच अब प्रीमैच्योर रिडेम्पशन के लिए पात्र हो सकती हैं। मुझे बताएं कि क्या आप अपने पोर्टफोलियो को रिबैलेंस करना चाहते हैं, और हम चर्चा कर सकते हैं कि क्या इन बॉन्ड्स से बाहर निकलना आपके वर्तमान लक्ष्यों के लिए सही है।"
-advisor_opportunity_en:   "Proactively reach out to clients holding these SGB series to discuss reinvestment options if they choose to redeem, such as shifting into equity or debt funds."
-advisor_opportunity_hi:   "इन SGB सीरीज को होल्ड करने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि रिडेम्पशन के बाद री-इन्वेस्टमेंट विकल्पों पर चर्चा की जा सके, जैसे कि इक्विटी या डेट फंड्स में निवेश करना।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

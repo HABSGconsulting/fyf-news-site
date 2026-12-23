@@ -34,10 +34,6 @@ action_command_hi:  "अपने अधिकारों को समझन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these 5 IRDAI rules regarding health insurance claims. It is important to know these to ensure your claims are processed without unnecessary delays."
-advisor_talking_point_hi: "मैं हेल्थ इंश्योरेंस क्लेम से जुड़े ये 5 IRDAI नियम आपके साथ साझा करना चाहता हूँ। यह जानना महत्वपूर्ण है ताकि आपके क्लेम बिना किसी अनावश्यक देरी के प्रोसेस हो सकें।"
-advisor_opportunity_en:   "Use this to offer a 'Policy Audit' service for your clients' existing health insurance covers."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के मौजूदा हेल्थ इंश्योरेंस कवर के लिए 'पॉलिसी ऑडिट' सेवा प्रदान करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

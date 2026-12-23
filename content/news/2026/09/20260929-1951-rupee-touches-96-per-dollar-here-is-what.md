@@ -35,10 +35,6 @@ action_command_hi:  "यदि आपके पास विदेशी भु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the rupee touching 96, I am keeping a close watch on your international equity exposure. Let's discuss if any rebalancing is needed."
-advisor_talking_point_hi: "रुपये के 96 के स्तर को छूने के साथ, मैं आपके international equity exposure पर कड़ी नजर रख रहा हूं। आइए चर्चा करें कि क्या किसी rebalancing की आवश्यकता है।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with international portfolios to discuss currency hedging or diversification strategies."
-advisor_opportunity_hi:   "International portfolio वाले HNI क्लाइंट्स से संपर्क करें और currency hedging या विविधीकरण रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

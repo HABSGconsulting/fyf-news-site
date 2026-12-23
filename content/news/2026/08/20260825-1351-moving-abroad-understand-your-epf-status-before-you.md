@@ -32,10 +32,6 @@ action_command_hi:  "भारत छोड़ने से पहले अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning an international assignment, ensure your EPF records are updated. I can help you review your documentation to avoid any future withdrawal hurdles."
-advisor_talking_point_hi: "यदि आप विदेश में नौकरी की योजना बना रहे हैं, तो सुनिश्चित करें कि आपके EPF रिकॉर्ड अपडेटेड हैं। मैं भविष्य में निकासी की समस्याओं से बचने के लिए आपके दस्तावेजों की समीक्षा करने में आपकी मदद कर सकता हूँ।"
-advisor_opportunity_en:   "Use this to initiate financial planning conversations with clients moving abroad, focusing on retirement corpus portability."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ वित्तीय नियोजन पर चर्चा शुरू करने के लिए करें जो विदेश जा रहे हैं, ताकि उनके रिटायरमेंट कॉर्पस की पोर्टेबिलिटी सुनिश्चित की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

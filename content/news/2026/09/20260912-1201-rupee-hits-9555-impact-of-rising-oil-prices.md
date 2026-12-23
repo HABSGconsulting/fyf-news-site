@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपके पास फ्लोटिंग-�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the rupee weakening and oil prices rising, we are keeping a close watch on potential inflationary pressures that could influence RBI's next move."
-advisor_talking_point_hi: "रुपये में कमजोरी और तेल की कीमतों में बढ़ोतरी के साथ, हम उन संभावित महंगाई के दबावों पर नजर रख रहे हैं जो RBI के अगले कदम को प्रभावित कर सकते हैं।"
-advisor_opportunity_en:   "Discuss debt management strategies with clients who have significant floating-rate exposure."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का फ्लोटिंग-रेट लोन अधिक है, उनके साथ डेट मैनेजमेंट की रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

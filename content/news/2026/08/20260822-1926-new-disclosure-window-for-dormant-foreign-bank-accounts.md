@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new FAST-DS 2026 disclosure window. If you have any dormant foreign accounts that were previously unreported, this is a critical opportunity to regularize your tax filings."
-advisor_talking_point_hi: "मैं आपको FAST-DS 2026 डिस्क्लोजर विंडो के बारे में बताना चाहता हूँ। यदि आपके पास कोई निष्क्रिय विदेशी खाता है जिसे पहले रिपोर्ट नहीं किया गया था, तो यह अपनी टैक्स फाइलिंग को नियमित करने का एक महत्वपूर्ण अवसर है।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with international exposure to offer a tax audit of their foreign assets before the 2026 deadline."
-advisor_opportunity_hi:   "अंतरराष्ट्रीय निवेश वाले HNI क्लाइंट्स से सक्रिय रूप से संपर्क करें और 2026 की समय सीमा से पहले उनकी विदेशी संपत्तियों का टैक्स ऑडिट करने का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

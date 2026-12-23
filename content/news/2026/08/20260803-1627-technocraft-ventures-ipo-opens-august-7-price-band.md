@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Technocraft Ventures IPO is opening soon. If you are interested in this space, let's review the RHP together to see if it fits your portfolio."
-advisor_talking_point_hi: "Technocraft Ventures का IPO जल्द ही खुल रहा है। यदि आप इस क्षेत्र में रुचि रखते हैं, तो आइए RHP की समीक्षा करें और देखें कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this IPO launch to engage with clients who are interested in primary market opportunities."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग उन क्लाइंट्स के साथ जुड़ने के लिए करें जो प्राइमरी मार्केट के अवसरों में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

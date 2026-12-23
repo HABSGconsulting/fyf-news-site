@@ -33,10 +33,6 @@ action_command_hi:  "अपने रीअसेसमेंट नोटिस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent Delhi HC ruling regarding Section 151. If you have received any reassessment notices, please share them so we can ensure all procedural approvals are in order."
-advisor_talking_point_hi: "मैं आपको दिल्ली हाई कोर्ट के Section 151 से जुड़े हालिया फैसले के बारे में बताना चाहता था। यदि आपको कोई रीअसेसमेंट नोटिस मिला है, तो कृपया उसे साझा करें ताकि हम सुनिश्चित कर सकें कि सभी प्रक्रियात्मक मंजूरी सही हैं।"
-advisor_opportunity_en:   "Use this to offer a 'Tax Notice Audit' service to your HNI clients to build trust and demonstrate expertise in tax litigation."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स को 'टैक्स नोटिस ऑडिट' सेवा देने के लिए करें, ताकि आप उन पर भरोसा बढ़ा सकें और टैक्स लिटिगेशन में अपनी विशेषज्ञता दिखा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

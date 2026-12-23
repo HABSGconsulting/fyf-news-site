@@ -33,10 +33,6 @@ action_command_hi:  "तनावमुक्त फाइलिंग सुन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that the ITR filing season is approaching. Let's ensure your documentation is ready to avoid any last-minute penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि ITR फाइल करने का समय नजदीक आ रहा है। आइए सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि अंतिम समय में किसी जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's tax-saving investments and ensure their financial records are updated."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के tax-saving निवेशों की समीक्षा करने और उनके वित्तीय रिकॉर्ड को अपडेट करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

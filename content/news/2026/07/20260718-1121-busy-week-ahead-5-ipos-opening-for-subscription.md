@@ -33,10 +33,6 @@ action_command_hi:  "एक साथ कई IPO में आवेदन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The IPO market is quite active next week. If you are planning to apply, let's ensure it aligns with your long-term asset allocation."
-advisor_talking_point_hi: "अगले हफ्ते IPO बाजार काफी सक्रिय है। यदि आप आवेदन करने की योजना बना रहे हैं, तो आइए सुनिश्चित करें कि यह आपके लॉन्ग-टर्म एसेट एलोकेशन के अनुरूप है।"
-advisor_opportunity_en:   "Engage clients on the importance of selective investing in a crowded IPO market to avoid over-exposure."
-advisor_opportunity_hi:   "क्लाइंट्स को भीड़भाड़ वाले IPO बाजार में चुनिंदा निवेश के महत्व के बारे में बताएं ताकि ओवर-एक्सपोज़र से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

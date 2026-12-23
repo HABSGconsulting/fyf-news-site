@@ -33,10 +33,6 @@ action_command_hi:  "आज ही अपने एचआर विभाग क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a reminder about checking your family pension and nomination details. It is a critical part of your family's financial security planning."
-advisor_talking_point_hi: "मैं आपकी फैमिली पेंशन और नॉमिनेशन विवरण की जांच करने के बारे में एक रिमाइंडर साझा करना चाहता था। यह आपके परिवार की वित्तीय सुरक्षा योजना का एक महत्वपूर्ण हिस्सा है।"
-advisor_opportunity_en:   "Use this to offer a comprehensive 'Financial Health Check' for clients, including review of nominations and estate planning."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को 'फाइनेंशियल हेल्थ चेक' की पेशकश करने के लिए करें, जिसमें नॉमिनेशन और एस्टेट प्लानिंग की समीक्षा शामिल हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

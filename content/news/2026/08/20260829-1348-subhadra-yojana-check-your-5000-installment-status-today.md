@@ -32,10 +32,6 @@ action_command_hi:  "अपने भुगतान की स्थिति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to ensure you are aware of the latest Subhadra Yojana disbursement if you or your family members are eligible beneficiaries."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि यदि आप या आपके परिवार के सदस्य पात्र लाभार्थी हैं, तो आपको नवीनतम सुभद्रा योजना वितरण की जानकारी हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss household cash flow management and emergency fund building with clients."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ घरेलू कैश फ्लो प्रबंधन और इमरजेंसी फंड बनाने पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "तुरंत अपने बैंक को इस ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a growing risk with UPI transactions. If you ever receive an unknown credit, please do not initiate a refund yourself; contact your bank's customer support to report it officially."
-advisor_talking_point_hi: "मैं आपको UPI लेनदेन से जुड़े एक बढ़ते जोखिम के बारे में सचेत करना चाहता था। यदि आपको कभी कोई अनजान क्रेडिट प्राप्त हो, तो कृपया खुद रिफंड शुरू न करें; आधिकारिक तौर पर रिपोर्ट करने के लिए अपने बैंक के कस्टमर सपोर्ट से संपर्क करें।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to educate clients on digital hygiene and security, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे एक ट्रस्ट-बिल्डिंग अवसर के रूप में उपयोग करें ताकि क्लाइंट्स को डिजिटल सुरक्षा के प्रति शिक्षित किया जा सके और एक व्यापक वित्तीय सलाहकार के रूप में अपनी भूमिका को मजबूत किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

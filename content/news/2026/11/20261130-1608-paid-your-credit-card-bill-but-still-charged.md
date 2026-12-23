@@ -33,10 +33,6 @@ action_command_hi:  "अपने स्टेटमेंट में 'रे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that credit card interest can sometimes trigger even after full payment due to 'residual interest' cycles. Please check your statements carefully to avoid these unnecessary costs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कभी-कभी पूरा भुगतान करने के बाद भी 'रेसिडुअल इंटरेस्ट' के कारण क्रेडिट कार्ड पर ब्याज लग सकता है। अनावश्यक खर्चों से बचने के लिए कृपया अपने स्टेटमेंट को ध्यान से देखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss debt management and the importance of maintaining a healthy credit score with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ डेट मैनेजमेंट और हेल्दी क्रेडिट स्कोर बनाए रखने के महत्व पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

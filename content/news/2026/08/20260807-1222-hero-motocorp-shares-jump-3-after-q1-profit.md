@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Hero MotoCorp's strong Q1 results are a positive sign for the auto sector. I'm reviewing our current exposure to ensure it aligns with your long-term goals."
-advisor_talking_point_hi: "Hero MotoCorp के शानदार Q1 नतीजे ऑटो-सेक्टर के लिए एक सकारात्मक संकेत हैं। मैं हमारे मौजूदा एक्सपोजर की समीक्षा कर रहा हूँ ताकि यह सुनिश्चित हो सके कि यह आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this performance to discuss the resilience of the two-wheeler segment with clients who are underweight on the auto sector."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ टू-व्हीलर सेगमेंट की मजबूती पर चर्चा करने के लिए इस प्रदर्शन का उपयोग करें, जिनका ऑटो-सेक्टर में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

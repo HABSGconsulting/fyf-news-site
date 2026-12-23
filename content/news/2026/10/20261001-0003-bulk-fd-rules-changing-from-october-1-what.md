@@ -33,10 +33,6 @@ action_command_hi:  "1 अक्टूबर के बाद अपने ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new RBI rules for bulk FDs coming on October 1, I'll be reviewing your current deposit structures to ensure you benefit from the increased transparency."
-advisor_talking_point_hi: "1 अक्टूबर से बल्क FD के लिए RBI के नए नियम आ रहे हैं, मैं आपके मौजूदा डिपॉजिट स्ट्रक्चर की समीक्षा करूँगा ताकि आपको बेहतर पारदर्शिता का लाभ मिल सके।"
-advisor_opportunity_en:   "Use this to reach out to HNI and business clients to audit their cash management and FD laddering strategies."
-advisor_opportunity_hi:   "इसका उपयोग HNI और बिजनेस क्लाइंट्स से संपर्क करने और उनके कैश मैनेजमेंट और FD लैडरिंग रणनीतियों का ऑडिट करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

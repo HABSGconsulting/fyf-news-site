@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान लिक्विड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed you have some idle cash in your savings account. Money market funds are currently offering competitive returns; let's discuss if shifting some of this to a liquid or money market fund fits your plan."
-advisor_talking_point_hi: "मैंने देखा कि आपके बचत खाते में कुछ अतिरिक्त नकदी पड़ी है। मनी मार्केट फंड वर्तमान में प्रतिस्पर्धी रिटर्न दे रहे हैं; आइए चर्चा करें कि क्या इसे लिक्विड या मनी मार्केट फंड में स्थानांतरित करना आपकी योजना के लिए सही है।"
-advisor_opportunity_en:   "This is a great opportunity to convert low-yield savings account balances into liquid or money market mutual funds for clients."
-advisor_opportunity_hi:   "यह ग्राहकों के लिए कम-रिटर्न वाले बचत खाते की शेष राशि को लिक्विड या मनी मार्केट म्यूचुअल फंड में बदलने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

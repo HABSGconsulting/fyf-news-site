@@ -33,10 +33,6 @@ action_command_hi:  "अपनी भविष्य की संभावि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the 8th Pay Commission process has officially started with an 18-month timeline. It is a good time to review your long-term financial goals to ensure they remain aligned with your future income expectations."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि 8th Pay Commission की प्रक्रिया आधिकारिक तौर पर 18 महीने की समय-सीमा के साथ शुरू हो गई है। यह अपने लंबी अवधि के वित्तीय लक्ष्यों की समीक्षा करने का एक अच्छा समय है ताकि यह सुनिश्चित हो सके कि वे आपकी भविष्य की आय की उम्मीदों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this news to initiate financial planning reviews with government employee clients, focusing on optimizing their NPS contributions and debt management."
-advisor_opportunity_hi:   "इस समाचार का उपयोग सरकारी कर्मचारी ग्राहकों के साथ वित्तीय योजना की समीक्षा शुरू करने के लिए करें, जिसमें उनके NPS योगदान और कर्ज प्रबंधन को अनुकूलित करने पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "AI सेक्टर की ग्रोथ के लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming Anthropic IPO is shaping global AI sentiment. It's a good time to review your exposure to tech-heavy portfolios."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आने वाला Anthropic IPO ग्लोबल AI सेंटीमेंट को प्रभावित कर रहा है। अपने टेक-हैवी पोर्टफोलियो की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this to discuss the importance of global diversification in portfolios through international feeder funds."
-advisor_opportunity_hi:   "इसका उपयोग इंटरनेशनल फीडर फंड्स के माध्यम से पोर्टफोलियो में ग्लोबल डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "जांच लें कि क्या आपके प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that several stocks in the market are going ex-dividend this week. It's a good time to reconcile your expected cash inflows."
-advisor_talking_point_hi: "बस आपको एक छोटी सी जानकारी देनी थी कि इस हफ्ते बाजार में कई स्टॉक्स एक्स-डिविडेंड हो रहे हैं। अपने अपेक्षित कैश इनफ्लो को चेक करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss cash flow management and reinvestment strategies with your equity clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने इक्विटी क्लाइंट्स के साथ कैश फ्लो मैनेजमेंट और री-इन्वेस्टमेंट स्ट्रेटेजी पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

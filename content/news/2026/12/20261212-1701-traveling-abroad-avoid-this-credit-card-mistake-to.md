@@ -33,10 +33,6 @@ action_command_hi:  "अनावश्यक कन्वर्जन मार
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning an international trip, remember to always pay in the local currency to avoid extra conversion charges on your credit card."
-advisor_talking_point_hi: "यदि आप विदेश यात्रा की योजना बना रहे हैं, तो याद रखें कि अपने क्रेडिट कार्ड पर अतिरिक्त कन्वर्जन शुल्क से बचने के लिए हमेशा स्थानीय मुद्रा में ही भुगतान करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss travel insurance and forex card options with clients planning vacations."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ ट्रैवल इंश्योरेंस और फॉरेक्स कार्ड विकल्पों पर चर्चा करने के लिए करें जो छुट्टियों की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

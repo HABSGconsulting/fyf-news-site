@@ -33,10 +33,6 @@ action_command_hi:  "14 अगस्त की क्लोजिंग डे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Behari Lal Engineering IPO is seeing decent traction. If you are considering an application, ensure it aligns with your risk appetite for small-cap listings."
-advisor_talking_point_hi: "Behari Lal Engineering IPO को ठीक-ठाक रिस्पॉन्स मिल रहा है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि यह स्मॉल-कैप लिस्टिंग के लिए आपके रिस्क एपेटाइट के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss IPO allocation strategies with clients who are interested in short-term listing gains."
-advisor_opportunity_hi:   "जो क्लाइंट्स शॉर्ट-टर्म लिस्टिंग गेन्स में रुचि रखते हैं, उनके साथ IPO एलोकेशन रणनीतियों पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

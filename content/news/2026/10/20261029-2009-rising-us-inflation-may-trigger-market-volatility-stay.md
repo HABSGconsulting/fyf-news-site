@@ -34,10 +34,6 @@ action_command_hi:  "शॉर्ट-टर्म ग्लोबल खबर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the US inflation data closely. While it may cause some temporary market noise, it does not change the fundamental outlook for your long-term portfolio."
-advisor_talking_point_hi: "मैं US महंगाई के आंकड़ों पर बारीकी से नजर रख रहा हूँ। हालांकि इससे बाजार में कुछ समय के लिए शोर हो सकता है, लेकिन यह आपके लॉन्ग-टर्म पोर्टफोलियो के फंडामेंटल आउटलुक को नहीं बदलता है।"
-advisor_opportunity_en:   "Reassure clients that volatility is normal and use this as a teaching moment for the importance of diversification."
-advisor_opportunity_hi:   "क्लाइंट्स को आश्वस्त करें कि बाजार में उतार-चढ़ाव सामान्य है और इसे डाइवर्सिफिकेशन के महत्व को समझाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

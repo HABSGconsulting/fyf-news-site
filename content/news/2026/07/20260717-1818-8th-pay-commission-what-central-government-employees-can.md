@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक घोषणा के बाद �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the 8th Pay Commission developments, as this could significantly boost your disposable income in the coming months. Let's plan to review your investment allocation once the final recommendations are out."
-advisor_talking_point_hi: "मैं 8th Pay Commission के अपडेट्स के बारे में बताना चाहता था, क्योंकि इससे आने वाले महीनों में आपकी डिस्पोजेबल इनकम में बढ़ोतरी हो सकती है। सिफारिशें आने के बाद हम आपके इन्वेस्टमेंट एलोकेशन की समीक्षा करेंगे।"
-advisor_opportunity_en:   "Use this as a trigger to discuss increasing SIP amounts with government-employed clients once the salary hike is implemented."
-advisor_opportunity_hi:   "जब सैलरी हाइक लागू हो जाए, तो सरकारी नौकरी वाले क्लाइंट्स के साथ SIP राशि बढ़ाने पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

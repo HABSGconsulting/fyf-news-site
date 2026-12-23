@@ -32,10 +32,6 @@ action_command_hi:  "अपने रिलीफ क्लेम को रि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have received any salary arrears this year, please let me know so we can file Form 10E before your ITR to claim the necessary relief."
-advisor_talking_point_hi: "यदि आपको इस वर्ष कोई सैलरी एरियर मिला है, तो कृपया मुझे बताएं ताकि हम आपके ITR से पहले Form 10E फाइल कर सकें और जरूरी टैक्स रिलीफ का दावा कर सकें।"
-advisor_opportunity_en:   "Proactively identify clients who received bonuses or arrears to provide value-added tax planning support."
-advisor_opportunity_hi:   "ऐसे क्लाइंट्स की पहचान करें जिन्हें बोनस या एरियर मिला है ताकि उन्हें वैल्यू-एडेड टैक्स प्लानिंग सपोर्ट दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "गैस की कीमतों में संभा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the ongoing debate regarding LNG infrastructure costs. This could influence operational margins for gas-dependent businesses in the medium term."
-advisor_talking_point_hi: "मैं LNG इंफ्रास्ट्रक्चर लागत को लेकर चल रही बहस के बारे में बताना चाहता था। यह मध्यम अवधि में गैस पर निर्भर व्यवसायों के मार्जिन को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this to advise clients on hedging strategies for energy-intensive business operations."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को ऊर्जा-गहन व्यावसायिक कार्यों के लिए हेजिंग रणनीतियों पर सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

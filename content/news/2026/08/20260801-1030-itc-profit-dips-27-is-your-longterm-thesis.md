@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक मुनाफे में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that ITC's Q1 results show a profit dip, but the FMCG segment remains resilient. This is a good time to stay focused on your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि ITC के Q1 नतीजों में मुनाफा कम हुआ है, लेकिन FMCG सेगमेंट का प्रदर्शन स्थिर है। अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of holding quality stocks through temporary earnings volatility."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि अस्थायी उतार-चढ़ाव के दौरान भी क्वालिटी स्टॉक्स को होल्ड करना क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

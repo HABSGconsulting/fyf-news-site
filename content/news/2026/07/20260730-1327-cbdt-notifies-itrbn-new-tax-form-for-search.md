@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको सर्च और सीजर प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am highlighting the new ITR-BN form notified by the CBDT. If you or your business are ever subject to search and seizure, please ensure your tax team is aware of this new filing requirement for 2026."
-advisor_talking_point_hi: "मैं CBDT द्वारा अधिसूचित नए ITR-BN फॉर्म के बारे में जानकारी दे रहा हूं। यदि आप या आपका बिजनेस कभी सर्च और सीजर के दायरे में आते हैं, तो सुनिश्चित करें कि आपकी टैक्स टीम को 2026 के लिए इस नई फाइलिंग आवश्यकता के बारे में पता हो।"
-advisor_opportunity_en:   "Use this to demonstrate your expertise in complex tax compliance to your HNI and business owner clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI और बिजनेस ओनर क्लाइंट्स के सामने जटिल टैक्स अनुपालन में अपनी विशेषज्ञता प्रदर्शित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

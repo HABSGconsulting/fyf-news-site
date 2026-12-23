@@ -32,10 +32,6 @@ action_command_hi:  "किसी भी देरी से बचने के
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that bank branches have several holidays this week. Please plan your financial transactions accordingly to avoid any last-minute issues."
-advisor_talking_point_hi: "आपको बस याद दिलाना था कि इस सप्ताह बैंक शाखाओं में कई छुट्टियां हैं। कृपया किसी भी अंतिम समय की समस्या से बचने के लिए अपने वित्तीय लेनदेन की योजना पहले ही बना लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to encourage clients to shift to digital banking for routine tasks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को नियमित कार्यों के लिए डिजिटल बैंकिंग पर शिफ्ट होने के लिए प्रोत्साहित करने हेतु एक अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "ब्रोकरेज के टारगेट प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the recent brokerage reports on Maruti Suzuki. While the profit dip is notable, let's look at the long-term fundamentals before making any changes to your position."
-advisor_talking_point_hi: "मैंने Maruti Suzuki पर हालिया ब्रोकरेज रिपोर्ट्स देखी हैं। हालांकि मुनाफे में गिरावट ध्यान देने योग्य है, लेकिन अपनी पोजीशन में कोई भी बदलाव करने से पहले आइए लॉन्ग-टर्म फंडामेंटल्स पर नजर डालें।"
-advisor_opportunity_en:   "Use this as an opportunity to review the auto sector exposure in client portfolios and rebalance if necessary."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में ऑटो सेक्टर के एक्सपोजर की समीक्षा करने और यदि आवश्यक हो तो रिबैलेंस करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

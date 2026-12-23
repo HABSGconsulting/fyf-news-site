@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that rising crude oil prices due to Middle East tensions might impact inflation. It is a good time to ensure your portfolio remains diversified across non-oil-sensitive sectors."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि मिडल ईस्ट में तनाव के कारण क्रूड ऑयल की बढ़ती कीमतें महंगाई को प्रभावित कर सकती हैं। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो उन सेक्टरों में भी डायवर्सिफाइड है जो तेल की कीमतों पर निर्भर नहीं हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of asset allocation and defensive sector exposure with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ एसेट एलोकेशन और डिफेंसिव सेक्टर एक्सपोजर के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

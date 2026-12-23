@@ -34,10 +34,6 @@ action_command_hi:  "नजर रखें कि किन प्लेटफ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The SEC's move on tokenized stocks is an interesting long-term development. It is worth watching, but we should stick to traditional, regulated assets for your core portfolio."
-advisor_talking_point_hi: "टोकनाइज्ड स्टॉक पर SEC का कदम एक दिलचस्प लॉन्ग-टर्म विकास है। इस पर नजर रखना उचित है, लेकिन हमें आपके मुख्य पोर्टफोलियो के लिए पारंपरिक और विनियमित संपत्तियों पर ही टिके रहना चाहिए।"
-advisor_opportunity_en:   "Use this to educate clients on the evolving landscape of digital assets and the importance of regulatory compliance."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को डिजिटल संपत्तियों के बदलते परिदृश्य और नियामक अनुपालन के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

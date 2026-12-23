@@ -33,10 +33,6 @@ action_command_hi:  "लिस्टिंग गेन्स के पीछ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed interest in the Waterways Leisure Tourism IPO; given the weak subscription data, I recommend caution."
-advisor_talking_point_hi: "मैंने देखा कि आप Waterways Leisure Tourism IPO में रुचि ले रहे हैं; कमजोर सब्सक्रिप्शन डेटा को देखते हुए, मैं सावधानी बरतने की सलाह देता हूं।"
-advisor_opportunity_en:   "Use this as a teachable moment to explain the importance of GMP and subscription data in IPO analysis."
-advisor_opportunity_hi:   "इसे IPO विश्लेषण में GMP और सब्सक्रिप्शन डेटा के महत्व को समझाने के लिए एक शिक्षण अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

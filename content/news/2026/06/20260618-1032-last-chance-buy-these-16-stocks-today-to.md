@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप डिविडेंड के पात�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that today is the last day to buy HDFC Bank and others to qualify for their upcoming dividends. If you were planning to add these to your portfolio, today is the day to act."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि HDFC Bank और अन्य शेयरों के डिविडेंड के लिए पात्र होने के लिए आज खरीदारी का आखिरी दिन है। यदि आप इन्हें अपने पोर्टफोलियो में शामिल करने की योजना बना रहे थे, तो आज ही खरीदारी करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss dividend-yield strategies with clients who prioritize regular cash flow from their equity holdings."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ डिविडेंड-यील्ड रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें जो अपने इक्विटी निवेश से नियमित आय को प्राथमिकता देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

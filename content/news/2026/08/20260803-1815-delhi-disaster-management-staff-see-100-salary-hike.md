@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed the recent salary hike for DDMA personnel. It is a great time to review your financial goals and ensure this extra cash flow is put to work efficiently."
-advisor_talking_point_hi: "मैंने हाल ही में DDMA कर्मियों के लिए वेतन वृद्धि के बारे में सुना। यह आपके वित्तीय लक्ष्यों की समीक्षा करने और इस अतिरिक्त आय को सही निवेश विकल्पों में लगाने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Reach out to clients in the public sector to discuss tax-efficient investment strategies for their increased disposable income."
-advisor_opportunity_hi:   "सार्वजनिक क्षेत्र के अपने क्लाइंट्स से संपर्क करें और उनकी बढ़ी हुई आय के लिए टैक्स-एफिशिएंट निवेश रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

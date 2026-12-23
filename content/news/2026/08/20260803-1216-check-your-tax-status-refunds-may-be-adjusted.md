@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी लंबित टैक्स डि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the tax department is adjusting refunds against old demands. Please check your e-filing portal to ensure your current refund isn't impacted."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि आयकर विभाग पुराने बकाये के खिलाफ रिफंड को एडजस्ट कर रहा है। कृपया अपना e-filing पोर्टल चेक करें ताकि यह सुनिश्चित हो सके कि आपका वर्तमान रिफंड प्रभावित न हो।"
-advisor_opportunity_en:   "Offer a tax-filing review service to clients to help them clear old demands and ensure smooth refund processing."
-advisor_opportunity_hi:   "ग्राहकों को टैक्स-फाइलिंग समीक्षा सेवा प्रदान करें ताकि वे पुराने बकाये को निपटा सकें और रिफंड प्रक्रिया को सुचारू बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

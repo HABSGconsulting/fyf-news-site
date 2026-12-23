@@ -33,10 +33,6 @@ action_command_hi:  "खरीदारी पूरी करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick tip regarding 'no-cost' EMIs. Always compare the discounted cash price against the EMI price to see if you are actually paying interest in disguise."
-advisor_talking_point_hi: "मैं 'no-cost' EMI के बारे में एक जरूरी सलाह देना चाहता था। खरीदारी करते समय हमेशा नकद छूट वाली कीमत और EMI वाली कीमत की तुलना करें, ताकि आप छिपे हुए ब्याज से बच सकें।"
-advisor_opportunity_en:   "Use this to educate clients on debt management and the importance of cash-flow planning over impulsive credit usage."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को कर्ज प्रबंधन और आवेगपूर्ण क्रेडिट उपयोग के बजाय कैश-फ्लो प्लानिंग के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

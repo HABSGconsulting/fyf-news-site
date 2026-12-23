@@ -33,10 +33,6 @@ action_command_hi:  "अपने अंतरराष्ट्रीय पो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Bank of Japan is signaling potential rate hikes, which could increase volatility in global markets. It's a good time to ensure your international exposure remains within your risk tolerance."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Bank of Japan ब्याज दरों में वृद्धि के संकेत दे रहा है, जिससे वैश्विक बाजारों में अस्थिरता बढ़ सकती है। यह सुनिश्चित करने का अच्छा समय है कि आपका अंतरराष्ट्रीय निवेश आपके जोखिम सहन करने की क्षमता के भीतर है।"
-advisor_opportunity_en:   "Use this as an opportunity to review clients' international diversification and rebalance if their exposure has drifted due to currency movements."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के अंतरराष्ट्रीय विविधीकरण की समीक्षा करने और यदि मुद्रा उतार-चढ़ाव के कारण उनका एक्सपोजर बदल गया है, तो उसे पुनर्संतुलित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

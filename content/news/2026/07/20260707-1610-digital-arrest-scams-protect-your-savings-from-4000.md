@@ -34,10 +34,6 @@ action_command_hi:  "यदि कोई अधिकारी आपको 'ड
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to share a critical update on digital safety. Please be extremely cautious of 'digital arrest' calls; no government agency operates this way."
-advisor_talking_point_hi: "मैं डिजिटल सुरक्षा पर एक महत्वपूर्ण जानकारी साझा करना चाहता हूँ। कृपया 'डिजिटल अरेस्ट' कॉल से बेहद सावधान रहें; कोई भी सरकारी एजेंसी इस तरह से काम नहीं करती है।"
-advisor_opportunity_en:   "Host a webinar on cyber-security for your clients to build trust and demonstrate value beyond just returns."
-advisor_opportunity_hi:   "अपने ग्राहकों के लिए साइबर-सुरक्षा पर एक वेबिनार आयोजित करें ताकि विश्वास बढ़े और केवल रिटर्न से परे आपकी वैल्यू दिखे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

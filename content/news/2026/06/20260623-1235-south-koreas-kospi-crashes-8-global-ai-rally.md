@@ -34,10 +34,6 @@ action_command_hi:  "घबराकर बिकवाली न करें; 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the volatility in Asian markets. While the Kospi drop is significant, it is a reminder to maintain discipline and not react impulsively to global headlines."
-advisor_talking_point_hi: "मैं एशियाई बाजारों में अस्थिरता पर नजर रख रहा हूं। हालांकि Kospi में गिरावट महत्वपूर्ण है, लेकिन यह अनुशासन बनाए रखने और वैश्विक खबरों पर आवेगपूर्ण प्रतिक्रिया न देने की याद दिलाता है।"
-advisor_opportunity_en:   "Use this to reinforce the importance of asset allocation and rebalancing to protect portfolios from sudden global shocks."
-advisor_opportunity_hi:   "इसका उपयोग एसेट एलोकेशन और रीबैलेंसिंग के महत्व को सुदृढ़ करने के लिए करें ताकि पोर्टफोलियो को अचानक आने वाले वैश्विक झटकों से बचाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -31,10 +31,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have clients in the agricultural sector, remind them to complete their eKYC for the upcoming PM Kisan disbursement."
-advisor_talking_point_hi: "यदि आपके पास कृषि क्षेत्र के ग्राहक हैं, तो उन्हें आगामी PM Kisan भुगतान के लिए अपना eKYC पूरा करने की याद दिलाएं।"
-advisor_opportunity_en:   "This is a great opportunity to engage with rural clients and assist them with digital documentation and KYC compliance."
-advisor_opportunity_hi:   "यह ग्रामीण ग्राहकों के साथ जुड़ने और डिजिटल दस्तावेज़ीकरण और KYC अनुपालन में उनकी सहायता करने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

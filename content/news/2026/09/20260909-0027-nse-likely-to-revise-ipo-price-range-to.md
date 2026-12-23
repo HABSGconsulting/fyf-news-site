@@ -32,10 +32,6 @@ action_command_hi:  "अंतिम प्राइस बैंड के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Reports suggest a potential downward revision in the NSE IPO price, which may make the valuation more attractive for long-term investors."
-advisor_talking_point_hi: "रिपोर्ट्स के अनुसार NSE IPO की कीमतों में संभावित कमी हो सकती है, जो लॉन्ग-टर्म निवेशकों के लिए वैल्यूएशन को अधिक आकर्षक बना सकती है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of valuation in IPOs and how market feedback influences pricing."
-advisor_opportunity_hi:   "इसका उपयोग IPO में वैल्यूएशन के महत्व और बाजार की प्रतिक्रिया कैसे कीमतों को प्रभावित करती है, इस पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

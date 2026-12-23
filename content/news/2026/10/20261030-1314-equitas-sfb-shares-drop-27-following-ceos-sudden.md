@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी निर्णय लेने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Equitas SFB following the CEO's exit. We are monitoring the situation to see if this impacts the bank's long-term fundamentals."
-advisor_talking_point_hi: "मैं Equitas SFB में CEO के इस्तीफे के बाद आई हालिया अस्थिरता की ओर आपका ध्यान दिलाना चाहता था। हम स्थिति पर नजर रख रहे हैं कि क्या इसका बैंक के लॉन्ग-टर्म फंडामेंटल्स पर कोई असर पड़ेगा।"
-advisor_opportunity_en:   "Use this as a case study to discuss the importance of management stability and governance in your client's portfolio."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के पोर्टफोलियो में मैनेजमेंट की स्थिरता और गवर्नेंस के महत्व पर चर्चा करने के लिए एक केस स्टडी के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले SME IPO �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Sumax Engineering SME IPO has opened today. Please note that SME IPOs carry higher liquidity risks compared to mainboard issues."
-advisor_talking_point_hi: "Sumax Engineering SME IPO आज खुल गया है। कृपया ध्यान दें कि मेनबोर्ड इश्यू की तुलना में SME IPO में लिक्विडिटी का रिस्क अधिक होता है।"
-advisor_opportunity_en:   "Advise clients on the specific risks associated with SME IPOs to ensure they are not over-exposed."
-advisor_opportunity_hi:   "क्लाइंट्स को SME IPO से जुड़े विशिष्ट जोखिमों के बारे में सलाह दें ताकि यह सुनिश्चित हो सके कि वे ओवर-एक्सपोज्ड न हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

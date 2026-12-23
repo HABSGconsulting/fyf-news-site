@@ -33,10 +33,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just Dial's Q1 results show solid operational health. If you hold this stock, we can discuss whether to book partial profits or stay invested."
-advisor_talking_point_hi: "Just Dial के Q1 नतीजे मजबूत परिचालन स्थिति दिखाते हैं। यदि आपके पास यह स्टॉक है, तो हम चर्चा कर सकते हैं कि क्या आंशिक मुनाफा बुक करना है या निवेशित रहना है।"
-advisor_opportunity_en:   "Reach out to clients who hold tech-services stocks to discuss the impact of sustained margin performance."
-advisor_opportunity_hi:   "उन clients से संपर्क करें जिनके पास tech-services स्टॉक हैं, ताकि sustained margin performance के प्रभाव पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

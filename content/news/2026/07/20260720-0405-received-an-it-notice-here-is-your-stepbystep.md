@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक इनकम टैक्स प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you receive any communication from the I-T department, please share it with me immediately so we can review it together."
-advisor_talking_point_hi: "यदि आपको I-T विभाग से कोई नोटिस मिलता है, तो कृपया उसे तुरंत मेरे साथ साझा करें ताकि हम एक साथ इसकी समीक्षा कर सकें।"
-advisor_opportunity_en:   "Position yourself as a tax-compliant partner by offering to review notices for clients, deepening trust during stressful moments."
-advisor_opportunity_hi:   "क्लाइंट्स के नोटिस की समीक्षा करने की पेशकश करके खुद को एक भरोसेमंद टैक्स पार्टनर के रूप में स्थापित करें, जिससे तनावपूर्ण समय में विश्वास गहरा होता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Svatantra Microfin's IPO is opening soon. If you are considering an application, let's review the company's fundamentals against your risk profile first."
-advisor_talking_point_hi: "Svatantra Microfin का IPO जल्द ही खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए पहले कंपनी के फंडामेंटल्स की आपके रिस्क प्रोफाइल के साथ समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss the client's asset allocation and whether primary market exposure fits their current strategy."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट के साथ उनके एसेट एलोकेशन पर चर्चा करने के लिए करें और देखें कि क्या प्राइमरी मार्केट में एक्सपोजर उनकी मौजूदा रणनीति के अनुकूल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

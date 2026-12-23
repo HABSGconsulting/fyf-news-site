@@ -33,10 +33,6 @@ action_command_hi:  "13 जुलाई तक IPO के लिए आवेद
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are considering the Laser Power & Infra IPO, remember that GMP is just an indicator and not a guarantee of listing gains."
-advisor_talking_point_hi: "यदि आप Laser Power & Infra IPO पर विचार कर रहे हैं, तो याद रखें कि GMP केवल एक संकेतक है, लिस्टिंग गेन की गारंटी नहीं।"
-advisor_opportunity_en:   "Educate clients on the difference between GMP and fundamental value to prevent speculative losses."
-advisor_opportunity_hi:   "सट्टा नुकसान से बचने के लिए ग्राहकों को GMP और fundamental value के बीच के अंतर के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

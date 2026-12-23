@@ -33,10 +33,6 @@ action_command_hi:  "कीमती धातुओं में नया न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Markets are volatile ahead of the US Fed decision. I suggest waiting for the outcome before adjusting your gold or commodity exposure."
-advisor_talking_point_hi: "US Fed के निर्णय से पहले बाजार में अस्थिरता है। मेरा सुझाव है कि अपने सोने या कमोडिटी एक्सपोजर को बदलने से पहले निर्णय का इंतजार करें।"
-advisor_opportunity_en:   "Discuss the role of gold as a hedge in a diversified portfolio during periods of high macro uncertainty."
-advisor_opportunity_hi:   "मैक्रो अनिश्चितता के दौरान एक डायवर्सिफाइड पोर्टफोलियो में हेज के रूप में सोने की भूमिका पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

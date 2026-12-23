@@ -34,10 +34,6 @@ action_command_hi:  "हाई-डिमांड IPO के लिए अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "HD Fire Protect IPO is seeing significant demand as it enters its final day. If you are considering applying, remember that high subscription numbers don't guarantee listing gains."
-advisor_talking_point_hi: "HD Fire Protect IPO में अंतिम दिन काफी मांग देखी जा रही है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो याद रखें कि अधिक सब्सक्रिप्शन लिस्टिंग गेन्स की गारंटी नहीं देता है।"
-advisor_opportunity_en:   "This is a great time to remind clients about the importance of reading the Red Herring Prospectus (RHP) rather than just following GMP trends."
-advisor_opportunity_hi:   "यह क्लाइंट्स को याद दिलाने का सही समय है कि केवल GMP ट्रेंड्स का पालन करने के बजाय Red Herring Prospectus (RHP) को पढ़ना कितना महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

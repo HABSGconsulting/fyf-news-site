@@ -34,10 +34,6 @@ action_command_hi:  "लंबे समय तक अच्छे क्रे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed some clients are concerned about credit utilization spikes. Remember that a one-time high usage is fine as long as your repayment habits remain disciplined."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ क्लाइंट्स क्रेडिट यूटिलाइजेशन के बढ़ने को लेकर चिंतित हैं। याद रखें कि एक बार अधिक इस्तेमाल करने से कोई समस्या नहीं है, बशर्ते आपकी भुगतान की आदतें अनुशासित रहें।"
-advisor_opportunity_en:   "Use this to initiate a broader conversation about debt management and financial planning with your retail clients."
-advisor_opportunity_hi:   "इसे अपने रिटेल क्लाइंट्स के साथ डेट मैनेजमेंट और फाइनेंशियल प्लानिंग पर व्यापक चर्चा शुरू करने के लिए उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

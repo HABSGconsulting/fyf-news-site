@@ -34,10 +34,6 @@ action_command_hi:  "अपने लोन स्टेटमेंट की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that if you are managing multiple home loans, you can optimize your tax liability by claiming interest deductions under the current rules. Let's ensure your tax planning is aligned to maximize these benefits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि यदि आप एक से अधिक होम लोन का प्रबंधन कर रहे हैं, तो आप वर्तमान नियमों के तहत ब्याज कटौती का दावा करके अपनी टैक्स देनदारी को कम कर सकते हैं। आइए सुनिश्चित करें कि आपकी टैक्स प्लानिंग इन लाभों को अधिकतम करने के लिए सही है।"
-advisor_opportunity_en:   "Use this as a trigger to review the tax efficiency of your clients' real estate portfolios and identify opportunities for tax-saving advisory."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के रियल एस्टेट पोर्टफोलियो की टैक्स दक्षता की समीक्षा करने और टैक्स-बचत सलाह के अवसर पहचानने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

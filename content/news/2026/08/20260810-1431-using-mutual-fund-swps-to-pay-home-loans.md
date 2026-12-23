@@ -34,10 +34,6 @@ action_command_hi:  "अपने निकासी की रणनीति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share some clarity on using SWPs for home loan payments. It is a great strategy, provided we maintain a clear audit trail to simplify your tax filings."
-advisor_talking_point_hi: "मैं होम लोन के भुगतान के लिए SWP के उपयोग पर कुछ स्पष्टता साझा करना चाहता था। यह एक बेहतरीन रणनीति है, बशर्ते हम अपने टैक्स फाइलिंग को सरल बनाने के लिए एक स्पष्ट ऑडिट ट्रेल बनाए रखें।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive cash-flow review for clients holding both debt and equity portfolios."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के लिए एक व्यापक कैश-फ्लो समीक्षा शुरू करने के लिए करें जिनके पास debt और equity पोर्टफोलियो दोनों हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

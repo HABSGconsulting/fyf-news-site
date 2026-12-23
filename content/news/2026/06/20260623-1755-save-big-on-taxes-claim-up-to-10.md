@@ -35,10 +35,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that if you are planning to liquidate parts of your portfolio, we can explore Section 54F to optimize your tax liability. It is a powerful tool for those reinvesting in residential property."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप अपने पोर्टफोलियो का कुछ हिस्सा बेचने की योजना बना रहे हैं, तो हम आपकी टैक्स देनदारी को कम करने के लिए Section 54F का उपयोग कर सकते हैं। यह आवासीय प्रॉपर्टी में निवेश करने वालों के लिए एक बेहतरीन विकल्प है।"
-advisor_opportunity_en:   "Use this to initiate portfolio rebalancing discussions with HNI clients who have been holding legacy assets and are looking for tax-efficient exit strategies."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा शुरू करने के लिए करें, जिनके पास पुराने एसेट्स हैं और जो टैक्स-एफिशिएंट एग्जिट रणनीतियों की तलाश में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

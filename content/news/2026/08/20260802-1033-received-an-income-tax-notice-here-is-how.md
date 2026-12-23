@@ -34,10 +34,6 @@ action_command_hi:  "नोटिस की जानकारी वेरि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you receive any communication from the Income Tax department, please share it with us immediately. We can help you review the notice and ensure a timely, accurate response to avoid any unnecessary penalties."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आपको Income Tax विभाग से कोई भी नोटिस मिले, तो कृपया उसे तुरंत हमारे साथ साझा करें। हम नोटिस की समीक्षा करने और समय पर सही जवाब देने में आपकी मदद कर सकते हैं ताकि किसी भी अनावश्यक जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing audit services or to review their previous ITR filings for any potential discrepancies that might have triggered the notice."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को टैक्स-फाइलिंग ऑडिट सेवाएं प्रदान करें, या उनके पिछले ITR फाइलिंग की समीक्षा करें ताकि किसी भी संभावित विसंगति का पता लगाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

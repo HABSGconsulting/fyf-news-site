@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a quick refresher on the current capital gains tax structure. It is important to keep these thresholds in mind when planning your redemptions this year."
-advisor_talking_point_hi: "मैं वर्तमान कैपिटल गेन्स टैक्स स्ट्रक्चर पर एक क्विक रिफ्रेशर साझा करना चाहता था। इस साल अपने रिडेम्पशन की योजना बनाते समय इन टैक्स सीमाओं को ध्यान में रखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Proactively reach out to clients with portfolios nearing the 12-month mark to discuss tax-efficient rebalancing."
-advisor_opportunity_hi:   "उन ग्राहकों से सक्रिय रूप से संपर्क करें जिनके पोर्टफोलियो 12 महीने की अवधि के करीब हैं, ताकि टैक्स-एफिशिएंट रीबैलेंसिंग पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

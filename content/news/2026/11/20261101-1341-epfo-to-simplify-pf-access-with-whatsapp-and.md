@@ -32,10 +32,6 @@ action_command_hi:  "इन सेवाओं का लाभ उठाने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that EPFO is simplifying account management. If you have old, dormant PF accounts, these new automatic settlement rules will make it much easier to recover those funds."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO अपने अकाउंट मैनेजमेंट को आसान बना रहा है। यदि आपके पास पुराने या इनएक्टिव PF खाते हैं, तो ये नए ऑटोमैटिक सेटलमेंट नियम उन फंड्स को रिकवर करना बहुत आसान बना देंगे।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their old PF accounts and ensure their KYC is current, reinforcing your role as a comprehensive financial planner."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप क्लाइंट्स को उनके पुराने PF खातों को कंसोलिडेट करने और KYC अपडेट रखने में मदद कर सकें, जिससे एक व्यापक वित्तीय योजनाकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

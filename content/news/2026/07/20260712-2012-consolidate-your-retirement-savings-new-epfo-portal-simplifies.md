@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN मेंबर पोर्टल पर 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the EPFO has simplified the PF transfer process. If you have any old EPF accounts from previous jobs, it is a great time to consolidate them for better tracking."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO ने PF ट्रांसफर की प्रक्रिया को आसान बना दिया है। यदि आपकी पिछली नौकरियों के कोई पुराने EPF अकाउंट्स हैं, तो उन्हें एक साथ करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss retirement planning with your salaried clients and ensure their financial house is in order."
-advisor_opportunity_hi:   "अपने सैलरीड क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनका फाइनेंशियल पोर्टफोलियो व्यवस्थित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

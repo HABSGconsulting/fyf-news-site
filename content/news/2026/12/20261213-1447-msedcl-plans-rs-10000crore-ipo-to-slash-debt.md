@@ -34,10 +34,6 @@ action_command_hi:  "IPO आने से पहले कंपनी की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the MSEDCL IPO filing as a potential opportunity to track the power distribution sector. It is a significant move for state-owned utilities looking to deleverage their balance sheets."
-advisor_talking_point_hi: "मैं आपको MSEDCL के IPO फाइलिंग के बारे में बताना चाहता था, जो पावर डिस्ट्रीब्यूशन सेक्टर पर नजर रखने का एक अच्छा अवसर हो सकता है। सरकारी कंपनियों के लिए अपना कर्ज कम करने की दिशा में यह एक बड़ा कदम है।"
-advisor_opportunity_en:   "Use this news to initiate discussions with clients about the evolving PSU landscape and the potential for improved corporate governance in state-owned entities."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ सरकारी कंपनियों (PSU) के बदलते परिदृश्य और उनमें बेहतर कॉर्पोरेट गवर्नेंस की संभावनाओं पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा एसेट एलोक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight balanced hybrid funds as a stable option for your portfolio. They offer a disciplined 50:50 equity-debt mix that helps manage downside risk effectively."
-advisor_talking_point_hi: "मैं आपके पोर्टफोलियो के लिए बैलेंस्ड हाइब्रिड फंड्स को एक स्थिर विकल्प के रूप में सुझाना चाहता था। ये 50:50 का अनुशासित इक्विटी-डेट मिक्स प्रदान करते हैं जो गिरावट के जोखिम को प्रभावी ढंग से प्रबंधित करने में मदद करता है।"
-advisor_opportunity_en:   "Use this to rebalance portfolios for conservative clients who are currently over-exposed to pure equity."
-advisor_opportunity_hi:   "इसका उपयोग उन रूढ़िवादी निवेशकों के पोर्टफोलियो को रीबैलेंस करने के लिए करें जो वर्तमान में केवल इक्विटी में अधिक निवेशित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

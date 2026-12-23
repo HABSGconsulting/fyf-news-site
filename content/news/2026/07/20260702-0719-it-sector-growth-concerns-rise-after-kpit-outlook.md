@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent volatility in IT stocks, I wanted to remind you that sector-specific dips are part of market cycles. We will continue to monitor your IT exposure."
-advisor_talking_point_hi: "IT स्टॉक्स में हालिया अस्थिरता को देखते हुए, मैं आपको याद दिलाना चाहता हूँ कि सेक्टर-विशिष्ट गिरावट मार्केट साइकिल का हिस्सा हैं। हम आपके IT एक्सपोजर पर नजर बनाए रखेंगे।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios for clients who are over-indexed to the IT sector."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के अवसर के रूप में करें जो IT सेक्टर में बहुत अधिक निवेशित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

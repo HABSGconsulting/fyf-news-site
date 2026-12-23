@@ -34,10 +34,6 @@ action_command_hi:  "अपने लेंडर से पुष्टि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify the new UPI rules for loan repayments starting October 15. The Rs 5 MDR charge is a merchant-side cost, so it should not impact your EMI amount directly."
-advisor_talking_point_hi: "मैं 15 अक्टूबर से लोन रीपेमेंट के लिए UPI के नए नियमों के बारे में स्पष्ट करना चाहता था। 5 रुपये का MDR शुल्क मर्चेंट की तरफ से है, इसलिए इसका सीधा असर आपकी EMI राशि पर नहीं पड़ना चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with active loans to reassure them about their EMI structures and build trust as a reliable financial guide."
-advisor_opportunity_hi:   "सक्रिय लोन वाले क्लाइंट्स से संपर्क करें और उन्हें उनकी EMI संरचना के बारे में आश्वस्त करें, ताकि एक विश्वसनीय वित्तीय मार्गदर्शक के रूप में आपका भरोसा और मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

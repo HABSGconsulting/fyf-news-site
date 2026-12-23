@@ -34,10 +34,6 @@ action_command_hi:  "अपनी IPO निवेश रणनीति की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that IPO volatility often spikes around the 30-day mark due to anchor investor exits. Let's keep this in mind when evaluating new IPO applications."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 30-दिन का लॉक-इन खत्म होने पर IPO शेयरों में अस्थिरता बढ़ सकती है। नए IPO के लिए आवेदन करते समय इस बात का ध्यान रखें।"
-advisor_opportunity_en:   "Use this data to educate clients on why long-term fundamental analysis is superior to IPO flipping."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि IPO फ्लिपिंग के बजाय लॉन्ग-टर्म फंडामेंटल एनालिसिस क्यों बेहतर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

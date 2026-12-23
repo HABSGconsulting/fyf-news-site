@@ -34,10 +34,6 @@ action_command_hi:  "अपने CA के साथ तुरंत फाइ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a reminder that the tax audit deadline of September 30 is approaching. Please ensure your documentation is with your accountant to avoid last-minute penalties."
-advisor_talking_point_hi: "आपको याद दिलाना चाहता हूँ कि 30 सितंबर की tax audit डेडलाइन नजदीक है। कृपया सुनिश्चित करें कि आपके दस्तावेज आपके अकाउंटेंट के पास हैं ताकि आखिरी समय की पेनल्टी से बचा जा सके।"
-advisor_opportunity_en:   "Reach out to your business owner clients to offer tax planning services before the audit deadline to optimize their tax liability."
-advisor_opportunity_hi:   "अपने business owner क्लाइंट्स से संपर्क करें और ऑडिट डेडलाइन से पहले टैक्स प्लानिंग सेवाएं प्रदान करें ताकि उनकी टैक्स देनदारी को ऑप्टिमाइज़ किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

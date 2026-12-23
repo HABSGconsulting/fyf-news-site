@@ -34,10 +34,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल पर ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that filing your ITR is only half the job; please ensure you complete the e-verification within 30 days to avoid any processing delays."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि ITR फाइल करना ही काफी नहीं है; कृपया सुनिश्चित करें कि आप 30 दिनों के भीतर ई-वेरिफिकेशन पूरा कर लें ताकि रिफंड में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer assistance with tax filing or to review their tax-saving investments for the current year."
-advisor_opportunity_hi:   "इस अवसर का उपयोग टैक्स फाइलिंग में सहायता प्रदान करने या चालू वर्ष के लिए उनके टैक्स-सेविंग निवेशों की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

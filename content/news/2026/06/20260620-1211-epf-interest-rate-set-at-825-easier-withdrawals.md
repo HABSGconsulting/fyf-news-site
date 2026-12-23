@@ -34,10 +34,6 @@ action_command_hi:  "भविष्य में आसान लेनदे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the EPF interest rate has been confirmed at 8.25%. It is a stable return, and the upcoming UPI withdrawal feature will certainly improve liquidity for your retirement corpus."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPF पर ब्याज दर 8.25% तय कर दी गई है। यह एक स्थिर रिटर्न है, और आने वाली UPI निकासी सुविधा निश्चित रूप से आपके रिटायरमेंट फंड की लिक्विडिटी को बेहतर बनाएगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall retirement portfolio and ensure their EPF nominations and KYC are current."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप क्लाइंट के रिटायरमेंट पोर्टफोलियो की समीक्षा कर सकें और सुनिश्चित करें कि उनके EPF नॉमिनेशन और KYC अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

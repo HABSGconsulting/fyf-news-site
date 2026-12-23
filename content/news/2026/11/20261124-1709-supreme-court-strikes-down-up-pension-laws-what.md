@@ -33,10 +33,6 @@ action_command_hi:  "अपने सेवा इतिहास की सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am tracking the recent Supreme Court ruling regarding UP pension laws. If you or your family members have past service history that was previously excluded, it may be worth reviewing your pension status."
-advisor_talking_point_hi: "मैं UP पेंशन कानूनों के संबंध में हाल ही में आए सुप्रीम कोर्ट के फैसले पर नज़र रख रहा हूँ। यदि आपके या आपके परिवार के सदस्यों का पिछला सेवा इतिहास है जिसे पहले बाहर रखा गया था, तो अपनी पेंशन स्थिति की समीक्षा करना फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Reach out to clients with government service backgrounds in UP to offer assistance in navigating these new pension eligibility rules."
-advisor_opportunity_hi:   "UP में सरकारी सेवा पृष्ठभूमि वाले ग्राहकों से संपर्क करें और उन्हें इन नए पेंशन पात्रता नियमों को समझने में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपना स्टेटस चेक करने क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you or your family members are beneficiaries of the Karnataka state pension, please verify your status on the official portal immediately to avoid payment delays."
-advisor_talking_point_hi: "यदि आप या आपके परिवार के सदस्य कर्नाटक राज्य पेंशन के लाभार्थी हैं, तो कृपया भुगतान में देरी से बचने के लिए तुरंत आधिकारिक पोर्टल पर अपना स्टेटस चेक करें।"
-advisor_opportunity_en:   "Proactively reach out to elderly clients in the region to assist them with digital verification, deepening trust and relationship."
-advisor_opportunity_hi:   "क्षेत्र के बुजुर्ग क्लाइंट्स से संपर्क करें और डिजिटल वेरिफिकेशन में उनकी सहायता करें, इससे विश्वास और संबंध और मजबूत होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

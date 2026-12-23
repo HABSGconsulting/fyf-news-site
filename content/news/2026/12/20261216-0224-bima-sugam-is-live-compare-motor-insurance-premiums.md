@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा मोटर इंश्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Bima Sugam has launched, making it easier to compare motor insurance. It's a great tool for transparency in your annual insurance renewals."
-advisor_talking_point_hi: "Bima Sugam लॉन्च हो गया है, जिससे मोटर इंश्योरेंस की तुलना करना आसान हो गया है। यह आपके वार्षिक इंश्योरेंस रिन्यूअल में पारदर्शिता के लिए एक बेहतरीन टूल है।"
-advisor_opportunity_en:   "Educate clients on using the platform to optimize their insurance costs, reinforcing your role as a holistic financial guide."
-advisor_opportunity_hi:   "ग्राहकों को अपनी इंश्योरेंस लागत को अनुकूलित करने के लिए इस प्लेटफॉर्म का उपयोग करने के बारे में शिक्षित करें, जिससे एक समग्र वित्तीय मार्गदर्शक के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

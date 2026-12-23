@@ -34,10 +34,6 @@ action_command_hi:  "अपने आयात भुगतान शेड्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent RBI intervention in the forex market. While the rupee is under pressure, the central bank's active management is helping to contain extreme volatility."
-advisor_talking_point_hi: "मैं आपको हाल ही में forex बाजार में RBI के हस्तक्षेप के बारे में बताना चाहता था। हालांकि रुपया दबाव में है, लेकिन central bank का सक्रिय प्रबंधन अत्यधिक अस्थिरता को नियंत्रित करने में मदद कर रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss currency risk management with your business-owner clients who rely on imports."
-advisor_opportunity_hi:   "इसे अपने उन business-owner क्लाइंट्स के साथ currency risk management पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें जो आयात पर निर्भर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

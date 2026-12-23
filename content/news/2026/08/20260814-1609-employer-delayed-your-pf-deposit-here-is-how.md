@@ -32,10 +32,6 @@ action_command_hi:  "अपने EPFO मेंबर पोर्टल पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of monitoring your PF statements. If an employer delays the deposit, it can impact your interest accrual, so please check your portal periodically."
-advisor_talking_point_hi: "मैं आपको अपने PF स्टेटमेंट की निगरानी करने के महत्व के बारे में याद दिलाना चाहता था। यदि एम्प्लॉयर जमा करने में देरी करता है, तो यह आपके ब्याज पर असर डाल सकता है, इसलिए कृपया समय-समय पर अपना पोर्टल चेक करें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the importance of retirement planning beyond just PF, highlighting the need for diversified long-term investments."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को PF के अलावा रिटायरमेंट प्लानिंग के महत्व के बारे में शिक्षित करने के लिए करें, और विविध लॉन्ग-टर्म निवेश की आवश्यकता पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

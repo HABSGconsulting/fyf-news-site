@@ -34,10 +34,6 @@ action_command_hi:  "अपने IT सेक्टर फंड्स के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "TCS has delivered strong Q2 numbers, which is a positive indicator for the broader IT sector. This supports our current allocation to IT in your portfolio."
-advisor_talking_point_hi: "TCS ने शानदार Q2 नतीजे पेश किए हैं, जो व्यापक IT सेक्टर के लिए एक सकारात्मक संकेत है। यह आपके पोर्टफोलियो में IT सेक्टर के प्रति हमारे मौजूदा एलोकेशन को सही साबित करता है।"
-advisor_opportunity_en:   "Use this performance to discuss the resilience of IT blue-chips with clients who are worried about market volatility."
-advisor_opportunity_hi:   "बाजार की अस्थिरता को लेकर चिंतित क्लाइंट्स के साथ IT ब्लू-चिप शेयरों की मजबूती पर चर्चा करने के लिए इस प्रदर्शन का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

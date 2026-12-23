@@ -34,10 +34,6 @@ action_command_hi:  "अपने holding period और tax bracket की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI has reintroduced open-market buybacks effective August 2026. This shifts the tax burden to capital gains, so we should review your portfolio's exit strategy accordingly."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने अगस्त 2026 से ओपन-मार्केट बायबैक को फिर से शुरू कर दिया है। इससे टैक्स का दायरा capital gains के अंतर्गत आएगा, इसलिए हमें आपके portfolio की exit strategy की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this regulatory shift to conduct a portfolio review for clients holding stocks likely to announce buybacks, focusing on tax-efficient exit planning."
-advisor_opportunity_hi:   "इस नियामक बदलाव का उपयोग उन क्लाइंट्स के portfolio की समीक्षा करने के लिए करें जिनके पास ऐसी कंपनियां हैं जो बायबैक की घोषणा कर सकती हैं, और tax-efficient exit planning पर ध्यान दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

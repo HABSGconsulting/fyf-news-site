@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent 25% drop in gold prices is creating stress in the gold loan market. It is a good time to review any gold-backed debt you hold to ensure your LTV remains within safe limits."
-advisor_talking_point_hi: "सोने की कीमतों में हालिया 25% की गिरावट गोल्ड लोन बाजार में तनाव पैदा कर रही है। यह आपके द्वारा लिए गए किसी भी गोल्ड-बैक्ड लोन की समीक्षा करने का अच्छा समय है ताकि यह सुनिश्चित हो सके कि आपका LTV सुरक्षित सीमा के भीतर रहे।"
-advisor_opportunity_en:   "Use this macro insight to educate clients on the risks of collateral-based lending and suggest diversifying their debt sources."
-advisor_opportunity_hi:   "इस मैक्रो इनसाइट का उपयोग क्लाइंट्स को गिरवी-आधारित उधार के जोखिमों के बारे में शिक्षित करने और उनके डेट स्रोतों में विविधता लाने का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

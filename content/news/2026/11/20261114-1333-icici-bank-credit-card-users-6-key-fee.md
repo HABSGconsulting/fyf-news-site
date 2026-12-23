@@ -33,10 +33,6 @@ action_command_hi:  "अपने कार्ड पर पड़ने वा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that ICICI Bank is updating its credit card fee structure effective November 25. Please review your card statement or the bank's portal to see if your specific benefits are affected."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि ICICI Bank 25 नवंबर से अपने क्रेडिट कार्ड शुल्क ढांचे में बदलाव कर रहा है। कृपया अपने कार्ड स्टेटमेंट या बैंक पोर्टल पर जाकर चेक कर लें कि क्या आपके कार्ड के बेनिफिट्स पर कोई असर पड़ रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall debt and credit card management strategy. It's a great time to discuss consolidating high-interest debt or optimizing reward-based spending."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की ओवरऑल डेट और क्रेडिट कार्ड मैनेजमेंट स्ट्रैटेजी को रिव्यू करने के अवसर के रूप में उपयोग करें। यह हाई-इंटरेस्ट डेट को कम करने या रिवॉर्ड-बेस्ड स्पेंडिंग को ऑप्टिमाइज़ करने पर चर्चा करने का सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

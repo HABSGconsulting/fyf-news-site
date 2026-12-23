@@ -33,10 +33,6 @@ action_command_hi:  "अपने लोन स्टेटमेंट की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent RBI rate hike will likely increase your home loan EMI. Let's review your cash flow to ensure your financial goals remain on track despite this higher outflow."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI द्वारा हाल ही में रेपो रेट बढ़ाने से आपकी होम लोन EMI बढ़ सकती है। आइए आपके कैश फ्लो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि इस अतिरिक्त खर्च के बावजूद आपके वित्तीय लक्ष्य सही दिशा में रहें।"
-advisor_opportunity_en:   "Proactively reach out to clients with large floating-rate loans to discuss debt restructuring or prepayment strategies."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के बड़े फ्लोटिंग-रेट लोन हैं, उनसे संपर्क करें और डेट रीस्ट्रक्चरिंग या प्री-पेमेंट रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "इस SME इश्यू में सब्सक्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The R.K. Fashion Accessories SME IPO is open. Please remember that SME IPOs carry higher liquidity risks compared to mainboard issues."
-advisor_talking_point_hi: "R.K. Fashion Accessories SME IPO खुला है। कृपया ध्यान रखें कि मेनबोर्ड इश्यू की तुलना में SME IPO में लिक्विडिटी का रिस्क अधिक होता है।"
-advisor_opportunity_en:   "Use this to educate clients on the risk-reward profile of SME IPOs versus mainboard listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO और मेनबोर्ड लिस्टिंग के रिस्क-रिवॉर्ड प्रोफाइल के बीच अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

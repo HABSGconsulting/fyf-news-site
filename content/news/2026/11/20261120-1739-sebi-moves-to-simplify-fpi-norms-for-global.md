@@ -34,10 +34,6 @@ action_command_hi:  "बाजार की धारणा और लिक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is working on easing FPI norms, which could lead to better liquidity in the markets over the medium term. This is a positive structural move for the Indian equity ecosystem."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI FPI नियमों को आसान बनाने पर काम कर रहा है, जिससे मध्यम अवधि में बाजार में तरलता बेहतर हो सकती है। यह भारतीय इक्विटी इकोसिस्टम के लिए एक सकारात्मक संरचनात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to reassure HNI clients about the long-term structural attractiveness of Indian markets driven by regulatory ease."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने HNI क्लाइंट्स को यह भरोसा दिलाने के लिए करें कि नियामक सुगमता के कारण भारतीय बाजार दीर्घकालिक रूप से आकर्षक बने हुए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

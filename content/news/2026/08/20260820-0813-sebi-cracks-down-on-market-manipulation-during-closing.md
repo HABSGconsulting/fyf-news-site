@@ -33,10 +33,6 @@ action_command_hi:  "अपनी trading strategies की समीक्ष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that SEBI is actively monitoring closing auction sessions for manipulation. It's a good reminder to focus on fundamental-based trading rather than trying to exploit technical gaps."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI क्लोजिंग ऑक्शन सेशन में हेरफेर पर कड़ी नजर रख रहा है। यह एक अच्छा रिमाइंडर है कि हमें technical gaps का फायदा उठाने के बजाय fundamental-based trading पर ध्यान देना चाहिए।"
-advisor_opportunity_en:   "Use this to reinforce the importance of ethical trading practices and risk management with your active trading clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने active trading करने वाले क्लाइंट्स के साथ ethical trading practices और risk management के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

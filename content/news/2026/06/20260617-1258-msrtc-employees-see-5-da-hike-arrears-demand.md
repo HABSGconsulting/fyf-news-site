@@ -31,10 +31,6 @@ action_command_hi:  "बकाया भुगतान की समय-सी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The MSRTC DA hike is a sector-specific update with limited direct financial market impact."
-advisor_talking_point_hi: "MSRTC DA वृद्धि एक क्षेत्र-विशिष्ट अपडेट है जिसका वित्तीय बाजार पर सीमित प्रत्यक्ष प्रभाव है।"
-advisor_opportunity_en:   "Use this to discuss the impact of public sector wage revisions on inflation and consumer spending with clients."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ मुद्रास्फीति और उपभोक्ता खर्च पर सार्वजनिक क्षेत्र के वेतन संशोधन के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

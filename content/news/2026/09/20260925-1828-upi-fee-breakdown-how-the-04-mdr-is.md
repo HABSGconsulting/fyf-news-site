@@ -33,10 +33,6 @@ action_command_hi:  "अपने बिजनेस मार्जिन प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this breakdown of the UPI MDR structure so you have clarity on how digital transaction costs are distributed across the ecosystem."
-advisor_talking_point_hi: "मैं आपके साथ UPI MDR स्ट्रक्चर का यह विवरण साझा करना चाहता था ताकि आपको स्पष्टता रहे कि डिजिटल ट्रांजेक्शन की लागत इकोसिस्टम में कैसे बंटती है।"
-advisor_opportunity_en:   "Use this to advise MSME clients on optimizing their digital payment acceptance strategy to manage costs."
-advisor_opportunity_hi:   "इसका उपयोग MSME क्लाइंट्स को डिजिटल भुगतान स्वीकार करने की रणनीति को ऑप्टिमाइज़ करने और लागत प्रबंधित करने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

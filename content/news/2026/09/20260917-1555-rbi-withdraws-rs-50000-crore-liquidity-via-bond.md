@@ -32,10 +32,6 @@ action_command_hi:  "अपने डेट mutual fund पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the RBI's recent liquidity withdrawal. This could influence bond yields, so we should ensure your debt portfolio remains well-positioned for the current environment."
-advisor_talking_point_hi: "मैं RBI द्वारा हाल ही में लिक्विडिटी कम करने के कदम पर आपका ध्यान आकर्षित करना चाहता था। इससे बॉन्ड यील्ड पर असर पड़ सकता है, इसलिए हमें यह सुनिश्चित करना चाहिए कि आपका डेट पोर्टफोलियो मौजूदा माहौल के लिए सही स्थिति में है।"
-advisor_opportunity_en:   "Use this to educate clients on the importance of duration management in debt funds during changing liquidity cycles."
-advisor_opportunity_hi:   "बदलते लिक्विडिटी चक्र के दौरान डेट फंड्स में ड्यूरेशन मैनेजमेंट के महत्व के बारे में क्लाइंट्स को शिक्षित करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

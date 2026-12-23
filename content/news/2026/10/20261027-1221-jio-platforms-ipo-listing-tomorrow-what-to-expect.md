@@ -34,10 +34,6 @@ action_command_hi:  "अपने निवेश लक्ष्यों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Jio Platforms lists tomorrow; if you were allotted shares, we should discuss your exit or holding strategy based on your original investment horizon."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Jio Platforms की लिस्टिंग कल है; यदि आपको शेयर अलॉट हुए हैं, तो हमें आपके ओरिजिनल इन्वेस्टमेंट होराइजन के आधार पर आपकी एग्जिट या होल्डिंग स्ट्रैटेजी पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Use this listing to reach out to clients who received allotment to discuss portfolio rebalancing or reinvesting listing gains into core mutual funds."
-advisor_opportunity_hi:   "इस लिस्टिंग का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिन्हें अलॉटमेंट मिला है, ताकि पोर्टफोलियो रीबैलेंसिंग या लिस्टिंग गेन्स को कोर mutual fund में रीइन्वेस्ट करने पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

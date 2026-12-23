@@ -33,10 +33,6 @@ action_command_hi:  "अगले टैक्स फाइलिंग सी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Income Tax Department has introduced a mandatory secondary address field for the upcoming AY 2026-27 ITR filings. It is a simple update, but worth noting to ensure your communication records remain accurate."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि Income Tax Department ने आगामी AY 2026-27 ITR फाइलिंग के लिए एक सेकेंडरी एड्रेस फील्ड अनिवार्य कर दिया है। यह एक छोटा सा बदलाव है, लेकिन अपने रिकॉर्ड्स को अपडेट रखने के लिए इसे ध्यान में रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to review their KYC and contact details in their tax portals, ensuring a smooth filing experience next year."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को उनके टैक्स पोर्टल पर KYC और संपर्क विवरण की समीक्षा करने की याद दिलाएं, ताकि अगले साल फाइलिंग में कोई परेशानी न हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

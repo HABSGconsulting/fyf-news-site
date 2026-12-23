@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्राइब करने का नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Symbiotec Pharmalab's IPO is open today. It offers exposure to the pharma sector, but let's review the debt repayment strategy before you commit capital."
-advisor_talking_point_hi: "Symbiotec Pharmalab का IPO आज खुल गया है। यह फार्मा सेक्टर में निवेश का अवसर देता है, लेकिन कैपिटल लगाने से पहले आइए हम कंपनी की डेट रिपेमेंट रणनीति की समीक्षा कर लें।"
-advisor_opportunity_en:   "This is a great opportunity to educate clients on how debt repayment from IPO proceeds can improve a company's balance sheet health."
-advisor_opportunity_hi:   "यह क्लाइंट्स को यह समझाने का एक शानदार अवसर है कि IPO से प्राप्त राशि से कर्ज चुकाना कंपनी की बैलेंस शीट को कैसे बेहतर बना सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

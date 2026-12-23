@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप अंतरराष्ट्रीय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that global regulators are increasingly scrutinizing leveraged ETFs. It is a good time to ensure your portfolio isn't over-exposed to high-risk, volatile instruments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि वैश्विक नियामक लेवरेज्ड ETF पर कड़ी नजर रख रहे हैं। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो अत्यधिक जोखिम वाले और अस्थिर इंस्ट्रूमेंट्स के प्रति बहुत अधिक एक्सपोज्ड न हो।"
-advisor_opportunity_en:   "Use this as a talking point to educate clients on the dangers of excessive leverage and the benefits of a diversified, long-term portfolio."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को अत्यधिक लेवरेज के खतरों और डायवर्सिफाइड, लॉन्ग-टर्म पोर्टफोलियो के लाभों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

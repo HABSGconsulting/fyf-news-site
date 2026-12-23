@@ -31,10 +31,6 @@ action_command_hi:  "यदि आप डिविडेंड प्राप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Vedanta has announced a Rs 5 dividend with a record date of October 14. If you hold this stock, you are eligible for the payout."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Vedanta ने 14 अक्टूबर की रिकॉर्ड डेट के साथ 5 रुपये के डिविडेंड की घोषणा की है। यदि आपके पास यह शेयर है, तो आप इस भुगतान के लिए पात्र हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's current equity portfolio and discuss their income requirements."
-advisor_opportunity_hi:   "इसे क्लाइंट के मौजूदा इक्विटी पोर्टफोलियो की समीक्षा करने और उनकी आय संबंधी आवश्यकताओं पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

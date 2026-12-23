@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent policy announcement in Delhi regarding EVs. It is a positive development for the sector, but ensure your exposure remains aligned with your long-term risk profile."
-advisor_talking_point_hi: "मैं दिल्ली में EV को लेकर हुई हालिया नीतिगत घोषणा की ओर आपका ध्यान आकर्षित करना चाहता था। यह सेक्टर के लिए एक सकारात्मक कदम है, लेकिन सुनिश्चित करें कि आपका exposure आपके long-term risk profile के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this news to discuss sectoral trends with clients interested in thematic investing or EV-focused funds."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन ग्राहकों के साथ sectoral trends पर चर्चा करने के लिए करें जो thematic investing या EV-focused funds में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

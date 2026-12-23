@@ -33,10 +33,6 @@ action_command_hi:  "अपनी डिस्पोजेबल इनकम �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the 8th Pay Commission report is expected in May. If you are a government employee, we should review your financial plan once the official notification is out."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 8th Pay Commission की रिपोर्ट मई में आने की उम्मीद है। यदि आप सरकारी कर्मचारी हैं, तो आधिकारिक अधिसूचना आने के बाद हमें आपकी वित्तीय योजना की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to initiate financial planning conversations with government sector clients who may see a sudden increase in surplus income."
-advisor_opportunity_hi:   "इसका उपयोग उन सरकारी क्षेत्र के ग्राहकों के साथ वित्तीय योजना पर चर्चा शुरू करने के लिए करें, जिनकी अधिशेष आय में अचानक वृद्धि हो सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

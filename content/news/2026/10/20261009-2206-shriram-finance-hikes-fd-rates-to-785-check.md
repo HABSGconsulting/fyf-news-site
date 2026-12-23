@@ -33,10 +33,6 @@ action_command_hi:  "नई FD खोलने या पुरानी को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Shriram Finance has updated their FD rates. If you have maturing deposits, it is a good time to review your allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Shriram Finance ने अपनी FD दरों को अपडेट किया है। यदि आपकी कोई FD मैच्योर हो रही है, तो यह अपने पोर्टफोलियो की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this as a trigger to contact clients with maturing FDs to discuss current yield opportunities versus inflation."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों से संपर्क करने के लिए करें जिनकी FD मैच्योर हो रही है, ताकि उन्हें वर्तमान यील्ड और inflation के बारे में सलाह दी जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

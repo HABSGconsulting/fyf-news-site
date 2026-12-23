@@ -33,10 +33,6 @@ action_command_hi:  "बढ़ते ऑर्डर बैकलॉग और �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the sharp drop in Schneider Electric today. If this is a significant part of your portfolio, let's discuss if the long-term order book justifies holding."
-advisor_talking_point_hi: "मैंने आज Schneider Electric में आई बड़ी गिरावट देखी है। यदि यह आपके पोर्टफोलियो का एक महत्वपूर्ण हिस्सा है, तो आइए चर्चा करें कि क्या लंबी अवधि का ऑर्डर बुक इसे होल्ड करने के लिए पर्याप्त है।"
-advisor_opportunity_en:   "Proactively reach out to clients holding this stock to prevent panic selling and provide a fundamental perspective."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि पैनिक सेलिंग को रोका जा सके और उन्हें फंडामेंटल नजरिया दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

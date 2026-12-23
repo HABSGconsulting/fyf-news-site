@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the positive policy shift for our electronics manufacturing holdings. The extension of duty exemptions provides a clear runway for margin expansion through 2029."
-advisor_talking_point_hi: "मैं हमारे इलेक्ट्रॉनिक्स मैन्युफैक्चरिंग होल्डिंग्स के लिए आए इस सकारात्मक नीतिगत बदलाव के बारे में बताना चाहता था। ड्यूटी छूट का विस्तार 2029 तक मार्जिन बढ़ाने के लिए एक स्पष्ट रास्ता प्रदान करता है।"
-advisor_opportunity_en:   "Use this news to discuss the 'Make in India' theme with clients who are looking for long-term growth in the manufacturing sector."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ 'मेक इन इंडिया' थीम पर चर्चा करने के लिए करें जो मैन्युफैक्चरिंग सेक्टर में लॉन्ग-टर्म ग्रोथ की तलाश में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

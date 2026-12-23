@@ -33,10 +33,6 @@ action_command_hi:  "अपने संपत्ति रिकॉर्ड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This recent ITAT ruling highlights the importance of keeping your property documentation secure and monitoring your tax profile for any discrepancies."
-advisor_talking_point_hi: "यह हालिया ITAT फैसला इस बात पर जोर देता है कि अपने संपत्ति दस्तावेजों को सुरक्षित रखना और अपने टैक्स प्रोफाइल में किसी भी विसंगति की निगरानी करना कितना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this case to advise clients on the importance of periodic asset audits and maintaining updated KYC/property records."
-advisor_opportunity_hi:   "इस मामले का उपयोग क्लाइंट्स को समय-समय पर एसेट ऑडिट करने और अपडेटेड KYC/संपत्ति रिकॉर्ड बनाए रखने के महत्व पर सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

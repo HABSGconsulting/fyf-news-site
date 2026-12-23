@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Supreme Court's ruling on Yes Bank's AT-1 bonds. If you have exposure to similar high-yield debt instruments, we should review the risk profile of those holdings."
-advisor_talking_point_hi: "मैं Yes Bank के AT-1 बॉन्ड पर Supreme Court के फैसले के बारे में बताना चाहता था। यदि आपके पास समान उच्च-यील्ड वाले डेट इंस्ट्रूमेंट्स हैं, तो हमें उनके रिस्क प्रोफाइल की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this event to educate clients on the risks of AT-1 bonds and shift them toward more transparent, high-quality debt funds."
-advisor_opportunity_hi:   "इस घटना का उपयोग ग्राहकों को AT-1 बॉन्ड के जोखिमों के बारे में शिक्षित करने और उन्हें अधिक पारदर्शी, उच्च-गुणवत्ता वाले डेट फंड्स की ओर ले जाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

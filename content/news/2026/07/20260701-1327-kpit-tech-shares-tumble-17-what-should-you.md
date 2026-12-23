@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the sharp correction in KPIT Tech today. We are monitoring the situation and will review if this impacts your long-term thesis."
-advisor_talking_point_hi: "मैं आज KPIT Tech में आई भारी गिरावट के बारे में आपको बताना चाहता था। हम स्थिति पर नजर रख रहे हैं और समीक्षा करेंगे कि क्या यह आपके दीर्घकालिक निवेश के नजरिए को प्रभावित करता है।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to prevent panic selling and reinforce long-term discipline."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें ताकि पैनिक सेलिंग को रोका जा सके और दीर्घकालिक अनुशासन को सुदृढ़ किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

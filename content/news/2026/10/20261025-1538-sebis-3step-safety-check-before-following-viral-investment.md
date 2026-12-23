@@ -33,10 +33,6 @@ action_command_hi:  "फंड ट्रांसफर करने या न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am sharing this SEBI advisory to remind you to always verify the credentials of any platform or individual offering investment tips. Your capital safety is our priority."
-advisor_talking_point_hi: "मैं यह SEBI एडवाइजरी आपके साथ साझा कर रहा हूँ ताकि आपको याद दिला सकूँ कि निवेश टिप्स देने वाले किसी भी प्लेटफॉर्म या व्यक्ति की साख की जांच हमेशा करें। आपकी पूंजी की सुरक्षा हमारी प्राथमिकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce your own SEBI registration and build trust by educating clients on how to spot scams."
-advisor_opportunity_hi:   "इसे अपने स्वयं के SEBI रजिस्ट्रेशन को पुख्ता करने और ग्राहकों को घोटालों को पहचानने के तरीके सिखाकर विश्वास बनाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

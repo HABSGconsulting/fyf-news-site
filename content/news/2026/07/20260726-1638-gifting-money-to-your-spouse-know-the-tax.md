@@ -33,10 +33,6 @@ action_command_hi:  "अपने परिवार के निवेश ढ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that gifting money to your spouse for investment doesn't automatically shift the tax burden. The income clubbing rules mean the tax liability remains with you."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि निवेश के लिए जीवनसाथी को पैसे गिफ्ट करने से टैक्स का बोझ अपने आप कम नहीं होता है। इनकम क्लबिंग नियमों के कारण टैक्स की जिम्मेदारी आप पर ही बनी रहती है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review the client's family tax planning and ensure they are utilizing legal tax-saving instruments instead of ineffective gifting."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की फैमिली टैक्स प्लानिंग की समीक्षा करने के लिए करें और सुनिश्चित करें कि वे अप्रभावी गिफ्टिंग के बजाय कानूनी टैक्स-बचत साधनों का उपयोग कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

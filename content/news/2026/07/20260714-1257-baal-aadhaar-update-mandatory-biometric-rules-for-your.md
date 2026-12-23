@@ -34,10 +34,6 @@ action_command_hi:  "अपने बच्चे के Aadhaar स्टेट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check if your children require their mandatory Aadhaar biometric update this year. Keeping these documents current is essential for smooth school and financial documentation."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप जांच लें कि क्या आपके बच्चों को इस वर्ष अनिवार्य Aadhaar बायोमेट्रिक अपडेट की आवश्यकता है। स्कूल और वित्तीय दस्तावेजों के सुचारू प्रबंधन के लिए इन दस्तावेजों को अपडेट रखना आवश्यक है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's family KYC status and ensure all minor accounts are compliant for future investments."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के परिवार के KYC स्टेटस की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि भविष्य के निवेश के लिए सभी माइनर अकाउंट्स पूरी तरह से अनुपालन में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

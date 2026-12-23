@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा डेट पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is moving toward mandatory risk-o-meters for debt securities. This will make it much easier for us to compare the credit quality of your debt investments at a glance."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI डेट सिक्योरिटीज के लिए अनिवार्य रिस्क-ओ-मीटर लाने की तैयारी में है। इससे हमें आपके डेट निवेशों की क्रेडिट क्वालिटी को एक नज़र में समझना और तुलना करना बहुत आसान हो जाएगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' debt portfolios and explain the difference between interest rate risk and credit risk."
-advisor_opportunity_hi:   "इस मौके का उपयोग अपने क्लाइंट्स के डेट पोर्टफोलियो की समीक्षा करने और उन्हें इंटरेस्ट रेट रिस्क और क्रेडिट रिस्क के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

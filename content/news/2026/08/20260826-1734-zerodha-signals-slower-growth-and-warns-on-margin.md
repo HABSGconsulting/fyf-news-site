@@ -33,10 +33,6 @@ action_command_hi:  "अपनी ट्रेडिंग रणनीति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag Nithin Kamath's recent comments on market risks. It's a good reminder to keep your leverage in check and focus on long-term asset allocation rather than speculative trading."
-advisor_talking_point_hi: "मैं आपको बाजार के जोखिमों पर Nithin Kamath की हालिया टिप्पणियों के बारे में बताना चाहता हूँ। यह याद रखने का एक अच्छा समय है कि अपने लीवरेज को नियंत्रित रखें और सट्टा ट्रेडिंग के बजाय लंबी अवधि के एसेट एलोकेशन पर ध्यान दें।"
-advisor_opportunity_en:   "Use this to initiate conversations with clients about the dangers of over-leveraging and the benefits of a disciplined, long-term investment approach."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ ओवर-लीवरेजिंग के खतरों और अनुशासित, लंबी अवधि के निवेश दृष्टिकोण के लाभों के बारे में बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "ITR फाइलिंग की प्रक्रिय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we prepare for the upcoming tax filing season, please ensure you have the payment reference details for any charitable donations you intend to claim under Section 80G. This is a new mandatory requirement."
-advisor_talking_point_hi: "जैसे-जैसे हम आगामी टैक्स फाइलिंग सीजन की तैयारी कर रहे हैं, कृपया सुनिश्चित करें कि आपके पास उन सभी दान का भुगतान विवरण है जिनका आप Section 80G के तहत दावा करना चाहते हैं। यह एक नई अनिवार्य आवश्यकता है।"
-advisor_opportunity_en:   "Proactively send a checklist to your clients to help them organize their tax documents, positioning yourself as a value-added partner."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को उनके टैक्स दस्तावेजों को व्यवस्थित करने में मदद करने के लिए सक्रिय रूप से एक चेकलिस्ट भेजें, जिससे आप एक value-added पार्टनर के रूप में स्थापित हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

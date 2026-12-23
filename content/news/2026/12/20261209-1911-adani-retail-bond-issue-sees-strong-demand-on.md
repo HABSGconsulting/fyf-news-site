@@ -33,10 +33,6 @@ action_command_hi:  "अपने fixed income portfolio की समीक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the strong retail demand for the latest Adani bond issue. While yield looks attractive, ensure we maintain proper diversification across your fixed income holdings."
-advisor_talking_point_hi: "मैं Adani के नए बॉन्ड इश्यू को लेकर निवेशकों की मजबूत मांग के बारे में बताना चाहता था। हालांकि इसका yield आकर्षक लग रहा है, लेकिन हमें यह सुनिश्चित करना होगा कि आपके fixed income पोर्टफोलियो में पर्याप्त विविधीकरण (diversification) बना रहे।"
-advisor_opportunity_en:   "Use this as a trigger to review your client's fixed income allocation and discuss the risks of concentration in corporate debt."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के fixed income आवंटन की समीक्षा करने और कॉर्पोरेट debt में एकाग्रता (concentration) के जोखिमों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

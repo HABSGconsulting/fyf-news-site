@@ -35,10 +35,6 @@ action_command_hi:  "अपना अलॉटमेंट स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the Tempsens Instruments IPO allotment is out today. Please check your status to plan your next steps for the listing day."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Tempsens Instruments IPO का अलॉटमेंट आज आ गया है। लिस्टिंग डे के लिए अपनी योजना बनाने हेतु कृपया अपना स्टेटस चेक कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss IPO allocation strategies and the importance of diversification beyond high-hype listings."
-advisor_opportunity_hi:   "इसे IPO एलोकेशन रणनीतियों और हाई-हाइप लिस्टिंग से परे डाइवर्सिफिकेशन के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

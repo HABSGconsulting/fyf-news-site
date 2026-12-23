@@ -34,10 +34,6 @@ action_command_hi:  "इस अतिरिक्त समय का उपय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the CBDT has extended the tax audit deadline by 21 days for AY 2026-27. This is a good opportunity to ensure your filings are error-free without the last-minute rush."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि CBDT ने AY 2026-27 के लिए tax audit की समय सीमा 21 दिन बढ़ा दी है। यह आपके लिए बिना किसी जल्दबाजी के अपनी फाइलिंग को त्रुटिहीन सुनिश्चित करने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this extension to proactively reach out to your business owner clients to review their tax documentation and offer assistance in finalizing their ITR filings."
-advisor_opportunity_hi:   "इस विस्तार का उपयोग अपने business owner क्लाइंट्स से संपर्क करने के लिए करें ताकि आप उनके tax दस्तावेजों की समीक्षा कर सकें और उनकी ITR फाइलिंग को अंतिम रूप देने में सहायता प्रदान कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

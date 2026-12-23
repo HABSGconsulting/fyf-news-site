@@ -33,10 +33,6 @@ action_command_hi:  "जब तक ऐप पर डेटा ठीक नह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a technical glitch on Zerodha regarding MCX price feeds. Please check the official exchange portal if you need to manage your commodity positions today."
-advisor_talking_point_hi: "मैं आपको Zerodha पर MCX प्राइस फीड में आ रही तकनीकी समस्या के बारे में बताना चाहता था। यदि आपको आज अपनी कमोडिटी पोजीशन को मैनेज करना है, तो कृपया आधिकारिक एक्सचेंज पोर्टल का उपयोग करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss platform reliability and risk management with your active trading clients."
-advisor_opportunity_hi:   "इसे अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ प्लेटफॉर्म की विश्वसनीयता और रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "टैक्स फाइलिंग के लिए य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new tax rules for buybacks, please ensure you track your purchase price accurately. I am happy to help you calculate the tax impact on your portfolio."
-advisor_talking_point_hi: "बायबैक के लिए नए टैक्स नियमों के साथ, कृपया सुनिश्चित करें कि आप अपनी खरीद मूल्य को सही ढंग से ट्रैक कर रहे हैं। मैं आपके पोर्टफोलियो पर पड़ने वाले टैक्स प्रभाव की गणना करने में आपकी मदद कर सकता हूँ।"
-advisor_opportunity_en:   "Proactively reach out to clients holding Bajaj Auto to assist with tax computation and portfolio rebalancing post-buyback."
-advisor_opportunity_hi:   "Bajaj Auto रखने वाले ग्राहकों से संपर्क करें और उन्हें टैक्स गणना और बायबैक के बाद पोर्टफोलियो रीबैलेंसिंग में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that market volatility is currently driven by earnings reports and the upcoming RBI policy. It is a good time to ensure your portfolio remains aligned with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि बाजार में अभी उतार-चढ़ाव कंपनियों के नतीजों और RBI की आगामी पॉलिसी के कारण है। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this period of volatility to rebalance portfolios for clients who have become overweight in specific sectors due to recent rallies."
-advisor_opportunity_hi:   "बाजार में इस उतार-चढ़ाव का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रीबैलेंस करने के लिए करें, जिनका किसी विशेष सेक्टर में एक्सपोजर हालिया तेजी के कारण बहुत बढ़ गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

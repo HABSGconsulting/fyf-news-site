@@ -33,10 +33,6 @@ action_command_hi:  "अपने पुराने PF बैलेंस क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to consolidate your EPF accounts after your recent job change. It ensures your service history remains intact and your ₹7 lakh EDLI insurance cover stays active."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि नौकरी बदलने के बाद अपने EPF अकाउंट्स को जरूर कंसोलिडेट कर लें। इससे आपकी सर्विस हिस्ट्री सुरक्षित रहती है और ₹7 लाख का EDLI इंश्योरेंस कवर बना रहता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's retirement planning and ensure their NPS and EPF accounts are correctly mapped."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की रिटायरमेंट प्लानिंग को रिव्यू करने के एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके NPS और EPF अकाउंट सही तरीके से मैप किए गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

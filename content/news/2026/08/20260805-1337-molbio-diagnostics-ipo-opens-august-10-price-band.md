@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Molbio Diagnostics IPO is opening on August 10. If you are interested in the healthcare diagnostics space, we should review the prospectus together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Molbio Diagnostics का IPO 10 अगस्त से खुल रहा है। यदि आप हेल्थकेयर डायग्नोस्टिक्स सेक्टर में रुचि रखते हैं, तो हमें साथ मिलकर इसके प्रॉस्पेक्टस की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this IPO launch to initiate a conversation about sector-specific allocation within your client's equity portfolio."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट के इक्विटी पोर्टफोलियो में सेक्टर-विशिष्ट आवंटन पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

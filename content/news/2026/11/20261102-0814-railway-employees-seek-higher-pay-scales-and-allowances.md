@@ -31,10 +31,6 @@ action_command_hi:  "अपने वर्तमान वित्तीय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am keeping a close watch on the 8th Pay Commission developments. We will adjust your financial plan once the final salary structure is notified."
-advisor_talking_point_hi: "मैं 8वें Pay Commission के घटनाक्रमों पर बारीकी से नज़र रख रहा हूँ। एक बार अंतिम वेतन संरचना अधिसूचित हो जाने के बाद हम आपकी वित्तीय योजना को समायोजित करेंगे।"
-advisor_opportunity_en:   "Proactively reach out to railway clients to discuss how a potential salary hike can be optimized for tax-saving investments."
-advisor_opportunity_hi:   "रेलवे क्लाइंट्स से संपर्क करें और चर्चा करें कि संभावित वेतन वृद्धि का उपयोग टैक्स-बचत निवेशों के लिए कैसे किया जा सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

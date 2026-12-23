@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मैच्योरिटी डेट च�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that your PPF maturity is approaching. Let's discuss whether you want to extend it or redeploy the funds into other instruments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपका PPF मैच्योरिटी के करीब है। आइए चर्चा करें कि क्या आप इसे आगे बढ़ाना चाहते हैं या फंड को अन्य इंस्ट्रूमेंट्स में लगाना चाहते हैं।"
-advisor_opportunity_en:   "Use this as a trigger to review the client's entire debt portfolio and suggest tax-efficient reinvestment options."
-advisor_opportunity_hi:   "इसे क्लाइंट के पूरे डेट पोर्टफोलियो की समीक्षा करने और टैक्स-एफिशिएंट रीइन्वेस्टमेंट विकल्पों का सुझाव देने के लिए एक ट्रिगर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

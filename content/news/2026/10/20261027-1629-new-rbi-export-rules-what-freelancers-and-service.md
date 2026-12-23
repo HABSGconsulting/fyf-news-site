@@ -33,10 +33,6 @@ action_command_hi:  "अपनी विदेशी आय के लिए आ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new RBI export reporting rules effective October 1. If you receive foreign income as a freelancer or consultant, let's ensure your compliance process is set."
-advisor_talking_point_hi: "मैं 1 अक्टूबर से लागू होने वाले RBI के नए एक्सपोर्ट रिपोर्टिंग नियमों के बारे में बताना चाहता था। यदि आप फ्रीलांसर या कंसल्टेंट के रूप में विदेशी आय प्राप्त करते हैं, तो आइए सुनिश्चित करें कि आपकी कंप्लायंस प्रक्रिया तैयार है।"
-advisor_opportunity_en:   "Reach out to your freelance/consultant clients to offer assistance with regulatory compliance, positioning yourself as a comprehensive financial partner."
-advisor_opportunity_hi:   "अपने फ्रीलांसर/कंसल्टेंट क्लाइंट्स से संपर्क करें और उन्हें रेगुलेटरी कंप्लायंस में सहायता की पेशकश करें, ताकि आप एक व्यापक वित्तीय भागीदार के रूप में स्थापित हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

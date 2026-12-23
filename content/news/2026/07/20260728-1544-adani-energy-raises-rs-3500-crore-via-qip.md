@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Adani Energy's successful QIP shows strong institutional confidence. It's a positive sign for the company's capital expenditure plans."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Adani Energy का सफल QIP संस्थागत विश्वास को दर्शाता है। यह कंपनी की पूंजीगत व्यय योजनाओं के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the importance of institutional participation in large-cap growth stories."
-advisor_opportunity_hi:   "इसे लार्ज-कैप ग्रोथ कहानियों में संस्थागत भागीदारी के महत्व पर चर्चा करने के लिए एक विषय के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "जब सेवा आधिकारिक रूप स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With Apple Pay expected to launch soon, it's a good time to ensure your digital payment security is up to date. It's a convenient step forward for seamless transactions."
-advisor_talking_point_hi: "Apple Pay के जल्द लॉन्च होने की उम्मीद है, यह सुनिश्चित करने का अच्छा समय है कि आपकी डिजिटल भुगतान सुरक्षा अपडेटेड है। यह सहज लेनदेन के लिए एक सुविधाजनक कदम है।"
-advisor_opportunity_en:   "Discuss digital payment trends with younger clients to build rapport and demonstrate tech-savviness."
-advisor_opportunity_hi:   "युवा क्लाइंट्स के साथ डिजिटल भुगतान के रुझानों पर चर्चा करें ताकि उनके साथ बेहतर संबंध बन सकें और आप अपनी तकनीकी जानकारी का प्रदर्शन कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

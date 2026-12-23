@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the potential $1.5 billion acquisition by Aegis Logistics. We are monitoring how this debt-funded expansion might impact their balance sheet in the medium term."
-advisor_talking_point_hi: "मैं आपको Aegis Logistics द्वारा 1.5 बिलियन डॉलर के संभावित अधिग्रहण के बारे में बताना चाहता था। हम इस बात पर नजर रख रहे हैं कि यह कर्ज-आधारित विस्तार मध्यम अवधि में कंपनी की बैलेंस शीट को कैसे प्रभावित करेगा।"
-advisor_opportunity_en:   "Use this news to discuss the importance of corporate governance and debt management with clients holding logistics stocks."
-advisor_opportunity_hi:   "लॉजिस्टिक्स स्टॉक्स रखने वाले क्लाइंट्स के साथ कॉर्पोरेट गवर्नेंस और डेट मैनेजमेंट के महत्व पर चर्चा करने के लिए इस खबर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी मासिक आय में संभा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th pay commission discussions gaining momentum, it's a good time to review your long-term financial goals and how a potential salary increase can help accelerate your wealth creation."
-advisor_talking_point_hi: "8वें वेतन आयोग पर चर्चा तेज हो रही है, ऐसे में यह आपके लॉन्ग-टर्म वित्तीय लक्ष्यों की समीक्षा करने का सही समय है। हम यह देख सकते हैं कि संभावित सैलरी बढ़ोतरी आपकी वेल्थ क्रिएशन की गति को कैसे बढ़ा सकती है।"
-advisor_opportunity_en:   "Proactively reach out to government employee clients to discuss tax-efficient investment avenues for their potential salary surplus."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और उनकी संभावित अतिरिक्त आय के लिए टैक्स-एफिशिएंट निवेश विकल्पों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

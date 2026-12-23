@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning to liquidate your portfolio for a property purchase, let's discuss the Section 54F tax benefits to optimize your net proceeds."
-advisor_talking_point_hi: "यदि आप संपत्ति खरीदने के लिए अपने portfolio को बेचने की योजना बना रहे हैं, तो आइए Section 54F के टैक्स लाभों पर चर्चा करें ताकि आप अपनी बचत को बेहतर बना सकें।"
-advisor_opportunity_en:   "Use this to initiate conversations with NRI clients who are looking to repatriate funds or settle back in India."
-advisor_opportunity_hi:   "इसका उपयोग उन NRI क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें जो भारत में फंड वापस लाने या बसने की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

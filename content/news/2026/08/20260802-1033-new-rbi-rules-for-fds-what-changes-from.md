@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अगली FD रिन्यू करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the upcoming RBI changes to FD pricing, which will make comparing rates much easier."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप FD प्राइसिंग में RBI के आगामी बदलावों के बारे में जानें, जिससे दरों की तुलना करना बहुत आसान हो जाएगा।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' FD ladders and optimize for better yields."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की FD लैडर की समीक्षा करने और बेहतर यील्ड के लिए उसे ऑप्टिमाइज़ करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

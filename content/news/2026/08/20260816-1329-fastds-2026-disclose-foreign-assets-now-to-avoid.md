@@ -34,10 +34,6 @@ action_command_hi:  "31 दिसंबर की समय सीमा से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to bring the FAST-DS 2026 disclosure window to your attention. If you have any foreign assets that need reporting, we should discuss the implications immediately."
-advisor_talking_point_hi: "मैं आपका ध्यान FAST-DS 2026 डिस्क्लोजर विंडो की ओर दिलाना चाहता था। यदि आपके पास कोई ऐसी विदेशी संपत्ति है जिसकी रिपोर्टिंग जरूरी है, तो हमें इसके प्रभावों पर तुरंत चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients to ensure their tax compliance is up to date, reinforcing your role as a trusted wealth partner."
-advisor_opportunity_hi:   "अपने HNI क्लाइंट्स से संपर्क करें ताकि यह सुनिश्चित हो सके कि उनका टैक्स कंप्लायंस अपडेटेड है, इससे एक भरोसेमंद वेल्थ पार्टनर के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

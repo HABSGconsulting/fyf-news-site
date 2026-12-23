@@ -32,10 +32,6 @@ action_command_hi:  "बेहतर रिटायरमेंट ट्रै
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that EPFO has upgraded its portal to help you consolidate old PF accounts. It is a great step for your retirement planning."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO ने पुराने PF अकाउंट्स को एक साथ जोड़ने में मदद करने के लिए अपना पोर्टल अपग्रेड किया है। यह आपकी रिटायरमेंट प्लानिंग के लिए एक बेहतरीन कदम है।"
-advisor_opportunity_en:   "Use this as a trigger to help clients consolidate their retirement assets and discuss the importance of a unified financial plan."
-advisor_opportunity_hi:   "इसे क्लाइंट्स को उनके रिटायरमेंट एसेट्स को एक साथ जोड़ने में मदद करने और एक एकीकृत वित्तीय योजना के महत्व पर चर्चा करने के लिए एक ट्रिगर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "ट्रांसफर प्रक्रिया शु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you find managing your Post Office accounts difficult, you can now transfer them to your bank. Let me know if you need help understanding the documentation required for this."
-advisor_talking_point_hi: "यदि आपको अपने Post Office खातों को मैनेज करने में कठिनाई हो रही है, तो अब आप उन्हें अपने बैंक में ट्रांसफर कर सकते हैं। यदि आपको इसके लिए आवश्यक दस्तावेजों को समझने में मदद चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Offer assistance with the transfer process to deepen trust with clients who value consolidated financial management."
-advisor_opportunity_hi:   "ट्रांसफर प्रक्रिया में सहायता प्रदान करें ताकि उन क्लाइंट्स के साथ भरोसा गहरा हो सके जो एकीकृत वित्तीय प्रबंधन को महत्व देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

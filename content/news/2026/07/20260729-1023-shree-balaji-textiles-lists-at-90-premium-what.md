@@ -33,10 +33,6 @@ action_command_hi:  "याद रखें कि SME शेयरों मे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've received queries about the recent SME listing. While the 90% gain is exciting, please remember that SME stocks carry higher liquidity risks compared to mainboard stocks."
-advisor_talking_point_hi: "मुझे हालिया SME लिस्टिंग के बारे में कई सवाल मिले हैं। हालांकि 90% का मुनाफा रोमांचक है, लेकिन कृपया ध्यान रखें कि SME शेयरों में मेनबोर्ड शेयरों की तुलना में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Educate clients on the difference between SME and mainboard IPOs to manage their expectations for future applications."
-advisor_opportunity_hi:   "क्लाइंट्स को SME और मेनबोर्ड IPO के बीच का अंतर समझाएं ताकि भविष्य के आवेदनों के लिए उनकी उम्मीदें सही रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

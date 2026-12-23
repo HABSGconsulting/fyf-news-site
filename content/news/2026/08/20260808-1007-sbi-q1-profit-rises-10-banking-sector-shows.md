@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SBI's latest earnings confirm the ongoing strength in the banking sector's loan book. It's a good time to ensure your financial sector exposure remains balanced."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SBI के हालिया नतीजे बैंकिंग सेक्टर में लोन ग्रोथ की मजबूती की पुष्टि करते हैं। यह सुनिश्चित करने का अच्छा समय है कि आपका फाइनेंशियल सेक्टर का एक्सपोजर संतुलित बना रहे।"
-advisor_opportunity_en:   "Use this stability to discuss the benefits of diversified banking exposure with clients concerned about sector volatility."
-advisor_opportunity_hi:   "सेक्टर की अस्थिरता को लेकर चिंतित क्लाइंट्स के साथ डाइवर्सिफाइड बैंकिंग एक्सपोजर के फायदों पर चर्चा करने के लिए इस स्थिरता का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick reminder about the hidden benefits of your EPFO account, like the EDLI insurance cover. It is a vital part of your financial safety net."
-advisor_talking_point_hi: "मैं आपको आपके EPFO अकाउंट के छिपे हुए फायदों के बारे में याद दिलाना चाहता था, जैसे कि EDLI इंश्योरेंस कवर। यह आपके फाइनेंशियल सेफ्टी नेट का एक महत्वपूर्ण हिस्सा है।"
-advisor_opportunity_en:   "Use this to discuss the client's overall retirement corpus and ensure their EPFO is integrated into their broader financial plan."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के कुल रिटायरमेंट कॉर्पस पर चर्चा करने और यह सुनिश्चित करने के लिए करें कि उनका EPFO उनके व्यापक फाइनेंशियल प्लान में शामिल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "NBFC के साथ अपनी वर्तमान �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the proposed RBI changes regarding NBFC credit. If you rely on NBFC-based revolving credit, we should review your liquidity management strategy."
-advisor_talking_point_hi: "मैं आपको RBI के NBFC क्रेडिट से जुड़े प्रस्तावित बदलावों के बारे में सचेत करना चाहता हूँ। यदि आप NBFC-आधारित रिवॉल्विंग क्रेडिट का उपयोग करते हैं, तो हमें आपकी लिक्विडिटी मैनेजमेंट रणनीति की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with high NBFC exposure to discuss alternative credit sources or liquidity buffers."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का NBFC एक्सपोजर अधिक है, उनसे संपर्क करें और वैकल्पिक क्रेडिट स्रोतों या लिक्विडिटी बफर पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

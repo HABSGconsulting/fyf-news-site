@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Kusumgar IPO opens tomorrow with strong grey market sentiment. If you are considering an application, ensure it fits within your IPO allocation budget."
-advisor_talking_point_hi: "Kusumgar का IPO कल खुल रहा है और ग्रे मार्केट में अच्छी मांग है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि यह आपके IPO आवंटन बजट के भीतर हो।"
-advisor_opportunity_en:   "Help clients differentiate between speculative listing gains and long-term fundamental value to build trust."
-advisor_opportunity_hi:   "क्लाइंट्स को सट्टा लिस्टिंग गेन और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच अंतर समझने में मदद करें ताकि आप उनका भरोसा जीत सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

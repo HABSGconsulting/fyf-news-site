@@ -35,10 +35,6 @@ action_command_hi:  "पोर्टिंग प्रक्रिया शु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that health insurance portability isn't as simple as it sounds. If you're considering a switch, let's review your medical history and current waiting periods to ensure you don't lose your coverage benefits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि हेल्थ इंश्योरेंस पोर्ट करना सुनने में जितना आसान लगता है, उतना है नहीं। यदि आप स्विच करने पर विचार कर रहे हैं, तो आइए आपकी मेडिकल हिस्ट्री और वर्तमान वेटिंग पीरियड की समीक्षा करें ताकि आप अपनी कवरेज न खोएं।"
-advisor_opportunity_en:   "Use this to initiate a 'Financial Health Audit' with clients, helping them review their insurance coverage alongside their investment portfolio."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ 'फाइनेंशियल हेल्थ ऑडिट' शुरू करने के लिए करें, जिससे उन्हें अपने इन्वेस्टमेंट पोर्टफोलियो के साथ-साथ अपनी इंश्योरेंस कवरेज की समीक्षा करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

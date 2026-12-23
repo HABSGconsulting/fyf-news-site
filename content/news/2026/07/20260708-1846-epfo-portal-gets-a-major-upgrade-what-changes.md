@@ -32,10 +32,6 @@ action_command_hi:  "EPFO पोर्टल पर लॉग इन करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the EPFO portal has been revamped for faster service. It's a good time to ensure your KYC is in order to avoid any future delays in withdrawals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO पोर्टल को बेहतर सेवा के लिए अपडेट किया गया है। यह सही समय है कि आप अपनी KYC जांच लें ताकि भविष्य में विड्रॉल में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients verify their UAN and KYC, strengthening your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को उनके UAN और KYC को सत्यापित करने में मदद करें, जिससे आपका एक व्यापक वित्तीय सलाहकार के रूप में रिश्ता और मजबूत होगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

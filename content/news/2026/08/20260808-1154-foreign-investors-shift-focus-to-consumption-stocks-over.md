@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that we are seeing a tactical shift in FII flows toward consumption-oriented sectors. It is a good time to ensure your portfolio remains diversified across themes."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हम FII के निवेश में कंजम्पशन-आधारित सेक्टर की ओर एक बदलाव देख रहे हैं। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो विभिन्न थीम में संतुलित है।"
-advisor_opportunity_en:   "Use this trend to discuss the benefits of a balanced sectoral approach with clients who might be over-exposed to cyclical or capex-heavy stocks."
-advisor_opportunity_hi:   "इस रुझान का उपयोग उन क्लाइंट्स के साथ संतुलित सेक्टर दृष्टिकोण के लाभों पर चर्चा करने के लिए करें, जिनका पोर्टफोलियो साइक्लिकल या कैपिटल गुड्स शेयरों में बहुत अधिक केंद्रित हो सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

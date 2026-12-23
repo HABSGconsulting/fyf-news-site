@@ -34,10 +34,6 @@ action_command_hi:  "बेझिझक अपनी SIP जारी रखे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the recent news about UPI charges does not impact your SIP investments. Your contributions remain unaffected."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता था कि UPI चार्जेस के बारे में हालिया खबरों का आपके SIP निवेश पर कोई असर नहीं पड़ेगा। आपका योगदान पूरी तरह सुरक्षित है।"
-advisor_opportunity_en:   "Use this clarity to reassure nervous new investors and reinforce the simplicity of automated SIPs."
-advisor_opportunity_hi:   "इसका उपयोग नए और चिंतित इन्वेस्टर्स को आश्वस्त करने और ऑटोमेटेड SIP की सरलता को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

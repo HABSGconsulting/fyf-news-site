@@ -34,10 +34,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we approach the ITR deadline, I wanted to remind you that crypto transactions require precise reporting. Please ensure your TDS records in Form 26AS align with your exchange statements to avoid unnecessary scrutiny."
-advisor_talking_point_hi: "ITR की समय सीमा नजदीक है, इसलिए मैं आपको याद दिलाना चाहता था कि क्रिप्टो ट्रांजेक्शन की रिपोर्टिंग बहुत सावधानी से करनी होती है। कृपया सुनिश्चित करें कि Form 26AS में आपके TDS रिकॉर्ड आपके एक्सचेंज स्टेटमेंट से मेल खाते हों ताकि कोई अनावश्यक नोटिस न आए।"
-advisor_opportunity_en:   "Offer a tax-filing assistance service or a checklist for crypto-active clients to build trust and ensure their compliance."
-advisor_opportunity_hi:   "क्रिप्टो में सक्रिय क्लाइंट्स के लिए टैक्स फाइलिंग सहायता सेवा या चेकलिस्ट प्रदान करें ताकि उनका भरोसा बढ़े और वे नियमों का पालन कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

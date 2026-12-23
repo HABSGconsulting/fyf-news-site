@@ -32,10 +32,6 @@ action_command_hi:  "अपना वार्षिक वेरिफिके
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a helpful update for your pension documentation. India Post now offers doorstep service for your Jeevan Praaman Patra, which should make your annual compliance much easier."
-advisor_talking_point_hi: "मैं आपके पेंशन दस्तावेजों के लिए एक उपयोगी अपडेट साझा करना चाहता था। इंडिया पोस्ट अब आपके Jeevan Praaman Patra के लिए डोरस्टेप सर्विस दे रहा है, जिससे आपका वार्षिक अनुपालन बहुत आसान हो जाएगा।"
-advisor_opportunity_en:   "Use this to reach out to retired clients, showing you care about their convenience beyond just portfolio returns."
-advisor_opportunity_hi:   "अपने सेवानिवृत्त क्लाइंट्स से संपर्क करने के लिए इसका उपयोग करें, यह दिखाते हुए कि आप पोर्टफोलियो रिटर्न के अलावा उनकी सुविधा की भी परवाह करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

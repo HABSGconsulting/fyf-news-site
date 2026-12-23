@@ -33,10 +33,6 @@ action_command_hi:  "अपनी होल्डिंग्स की जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Zee Entertainment has announced a buyback at a significant premium. If you hold this stock, we should discuss whether to tender your shares or hold for the long term."
-advisor_talking_point_hi: "Zee Entertainment ने एक अच्छे प्रीमियम पर बायबैक की घोषणा की है। यदि आप यह स्टॉक रखते हैं, तो हमें चर्चा करनी चाहिए कि क्या आपको अपने शेयर टेंडर करने चाहिए या लॉन्ग-टर्म के लिए होल्ड करना चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients holding Zee to help them calculate the tax implications and potential gains of participating in the tender offer."
-advisor_opportunity_hi:   "Zee के शेयर रखने वाले क्लाइंट्स से संपर्क करें और उन्हें टेंडर ऑफर में भाग लेने के टैक्स प्रभावों और संभावित लाभों की गणना करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

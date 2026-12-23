@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की आधिकारिक घोष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Reliance has received a cautionary warning from SEBI regarding internal compliance. It is a procedural matter for now, so no immediate action is required for your portfolio."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Reliance को SEBI से अनुपालन संबंधी एक चेतावनी मिली है। यह अभी एक प्रक्रियात्मक मामला है, इसलिए आपके पोर्टफोलियो में कोई बदलाव करने की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall portfolio diversification and ensure they aren't over-exposed to a single large-cap stock."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के पोर्टफोलियो डायवर्सिफिकेशन की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि वे किसी एक लार्ज-कैप स्टॉक पर अत्यधिक निर्भर न हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

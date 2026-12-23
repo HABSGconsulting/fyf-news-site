@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming MSCI rebalancing on Nov 30 may cause temporary volatility in specific stocks. This is a standard index event and does not change the fundamental thesis of your holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 30 नवंबर को होने वाले MSCI रीबैलेंसिंग के कारण कुछ शेयरों में अस्थायी उतार-चढ़ाव हो सकता है। यह एक सामान्य इंडेक्स इवेंट है और इससे आपके होल्डिंग्स के फंडामेंटल पर कोई असर नहीं पड़ता है।"
-advisor_opportunity_en:   "Use this as an opportunity to review clients' index fund portfolios and explain the concept of tracking error during rebalancing events."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के इंडेक्स फंड पोर्टफोलियो की समीक्षा करने और रीबैलेंसिंग के दौरान ट्रैकिंग एरर की अवधारणा को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

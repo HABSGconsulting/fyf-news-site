@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI's move to buy back G-Secs is a positive liquidity measure. It should help stabilize bond yields, which is generally good for your debt fund holdings."
-advisor_talking_point_hi: "RBI का सरकारी बॉन्ड वापस खरीदने का फैसला लिक्विडिटी के लिहाज से एक सकारात्मक कदम है। इससे बॉन्ड यील्ड को स्थिर रहने में मदद मिलेगी, जो आपके डेट फंड निवेश के लिए अच्छा है।"
-advisor_opportunity_en:   "Use this as a talking point to explain how RBI's active liquidity management protects the stability of debt portfolios."
-advisor_opportunity_hi:   "इसका उपयोग यह समझाने के लिए करें कि कैसे RBI का सक्रिय लिक्विडिटी प्रबंधन डेट पोर्टफोलियो की स्थिरता की रक्षा करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

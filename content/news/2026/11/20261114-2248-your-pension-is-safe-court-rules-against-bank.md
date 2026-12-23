@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा लोन गारंट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent High Court ruling that provides strong protection for your pension if you've acted as a loan guarantor. It's a good time to review any outstanding guarantees you might have signed to ensure your retirement corpus remains protected."
-advisor_talking_point_hi: "मैं आपका ध्यान हाई कोर्ट के हालिया फैसले की ओर दिलाना चाहता हूँ, जो लोन गारंटर के रूप में आपकी पेंशन को मजबूत सुरक्षा प्रदान करता है। यह सही समय है कि आप अपनी उन सभी गारंटियों की समीक्षा कर लें जिन पर आपने हस्ताक्षर किए हैं, ताकि आपका रिटायरमेंट फंड सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this news to initiate a 'financial health check' with retired clients to identify and mitigate any hidden liabilities from past loan guarantees."
-advisor_opportunity_hi:   "इस खबर का उपयोग सेवानिवृत्त ग्राहकों के साथ 'फाइनेंशियल हेल्थ चेक' शुरू करने के लिए करें, ताकि पुरानी लोन गारंटियों से जुड़ी किसी भी छिपी हुई देनदारी की पहचान की जा सके और उसे कम किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "Nivesh karne se pehle apne existing corporate debt portfoli
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Adani group is planning a new public bond issuance. We should review your current debt allocation to ensure it aligns with your risk profile."
-advisor_talking_point_hi: "Main aapko batana chahta tha ki Adani group ek naya public bond issue la raha hai. Humein aapke debt allocation ko review karna chahiye taaki woh aapke risk profile ke hisaab se sahi rahe."
-advisor_opportunity_en:   "Use this as a trigger to conduct a portfolio health check for clients with high exposure to corporate debt."
-advisor_opportunity_hi:   "Is news ka upyog un clients ke portfolio health check ke liye karein jinka corporate debt mein zyada exposure hai."
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

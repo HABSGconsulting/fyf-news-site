@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप ट्रेडिंग कर रहे 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent dip in metal stocks is driven by global macro factors like rising yields. We should remain focused on the long-term fundamentals of your holdings."
-advisor_talking_point_hi: "मेटल stocks में हालिया गिरावट का कारण बढ़ती yields जैसे ग्लोबल मैक्रो कारक हैं। हमें आपके निवेश के long-term fundamentals पर ध्यान केंद्रित रखना चाहिए।"
-advisor_opportunity_en:   "Reach out to clients with high metal exposure to rebalance if their risk profile has changed due to volatility."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का मेटल सेक्टर में अधिक exposure है, उनसे संपर्क करें और यदि volatility के कारण उनका जोखिम प्रोफाइल बदल गया है, तो portfolio को rebalance करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

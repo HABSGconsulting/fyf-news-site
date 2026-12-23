@@ -33,10 +33,6 @@ action_command_hi:  "लंबी अवधि के लिए निवेश 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that some corporate FDs are offering up to 8.95% interest. While attractive, we must prioritize the credit rating of these issuers to ensure your capital safety."
-advisor_talking_point_hi: "मैं आपका ध्यान इस ओर दिलाना चाहता हूँ कि कुछ कॉर्पोरेट FD अब 8.95% तक ब्याज दे रही हैं। हालांकि यह आकर्षक है, लेकिन हमें आपकी पूंजी की सुरक्षा सुनिश्चित करने के लिए इन कंपनियों की क्रेडिट रेटिंग को प्राथमिकता देनी चाहिए।"
-advisor_opportunity_en:   "Use this data to discuss the risk-reward trade-off of corporate FDs versus debt mutual funds with your clients."
-advisor_opportunity_hi:   "इस डेटा का उपयोग अपने क्लाइंट्स के साथ कॉर्पोरेट FD बनाम डेट म्यूचुअल फंड के जोखिम और रिटर्न के अंतर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

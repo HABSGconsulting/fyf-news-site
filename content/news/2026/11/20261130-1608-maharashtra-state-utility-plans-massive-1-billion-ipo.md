@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की वित्तीय स्थि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that a major $1 billion utility IPO is in the pipeline. We will evaluate it once the draft papers are officially filed."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 1 बिलियन डॉलर का एक बड़ा utility IPO पाइपलाइन में है। ड्राफ्ट पेपर आधिकारिक रूप से दाखिल होने के बाद हम इसका मूल्यांकन करेंगे।"
-advisor_opportunity_en:   "Position yourself as a source of curated analysis for large PSU IPOs to build trust with conservative investors."
-advisor_opportunity_hi:   "Conservative निवेशकों के साथ विश्वास बनाने के लिए बड़े PSU IPOs के लिए curated analysis के स्रोत के रूप में खुद को स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

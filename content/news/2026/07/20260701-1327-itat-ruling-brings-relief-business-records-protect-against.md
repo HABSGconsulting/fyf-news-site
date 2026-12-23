@@ -34,10 +34,6 @@ action_command_hi:  "अपने सभी business transactions और cash de
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a positive ITAT ruling regarding demonetisation-era cash deposits. It reinforces how critical it is to maintain clean, documented business records for all your financial activities."
-advisor_talking_point_hi: "मैं demonetisation के दौरान जमा नकदी पर आए एक सकारात्मक ITAT फैसले को आपके साथ साझा करना चाहता था। यह दर्शाता है कि आपकी सभी financial activities के लिए व्यवस्थित और documented business records रखना कितना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this case to emphasize the importance of tax planning and record-keeping to your business owner clients. Offer a review of their current documentation practices to ensure they are audit-ready."
-advisor_opportunity_hi:   "इस मामले का उपयोग अपने business owner क्लाइंट्स को tax planning और record-keeping के महत्व को समझाने के लिए करें। उन्हें audit-ready रहने के लिए उनके वर्तमान दस्तावेज़ीकरण का रिव्यू करने का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी ऑडिट रिपोर्ट की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "Please remember that your tax audit process is not complete until you verify the report on the e-filing portal. Please complete this by September 30 to avoid any compliance issues."
-advisor_talking_point_hi: "कृपया याद रखें कि आपकी टैक्स ऑडिट प्रक्रिया तब तक पूरी नहीं होती जब तक आप e-filing पोर्टल पर रिपोर्ट को वेरिफाई नहीं करते। किसी भी अनुपालन समस्या से बचने के लिए कृपया इसे 30 सितंबर तक पूरा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to ensure your clients are compliant and avoid last-minute penalties."
-advisor_opportunity_hi:   "इसका उपयोग एक टचपॉइंट के रूप में करें ताकि यह सुनिश्चित हो सके कि आपके ग्राहक अनुपालन कर रहे हैं और अंतिम समय की पेनल्टी से बच रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपने वर्तमान निवेश दस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the new ITR forms for AY 2026-27 have been released with updated disclosure requirements. Let's ensure your documentation is organized early to avoid any last-minute filing issues."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि AY 2026-27 के लिए नए ITR फॉर्म जारी कर दिए गए हैं, जिनमें प्रकटीकरण के नए नियम हैं। आइए सुनिश्चित करें कि आपके दस्तावेज समय पर व्यवस्थित हों ताकि फाइलिंग के समय कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a 'Tax-Ready' audit for your clients, helping them organize their capital gains statements and investment proofs early."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'Tax-Ready' ऑडिट की पेशकश करने के अवसर के रूप में उपयोग करें, जिससे उन्हें अपने capital gains स्टेटमेंट और निवेश के प्रमाणों को व्यवस्थित करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

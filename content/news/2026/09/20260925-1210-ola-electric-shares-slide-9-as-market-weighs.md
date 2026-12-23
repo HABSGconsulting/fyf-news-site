@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के नजरिए के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the volatility in Ola Electric closely. If you have exposure here, let's review if it still fits your long-term portfolio strategy."
-advisor_talking_point_hi: "मैं Ola Electric में आई अस्थिरता पर बारीकी से नजर रख रहा हूँ। यदि आपने इसमें निवेश किया है, तो आइए समीक्षा करें कि क्या यह अभी भी आपकी लंबी अवधि की पोर्टफोलियो रणनीति के अनुकूल है।"
-advisor_opportunity_en:   "This is an opportunity to educate clients on the risks of 'cash-burn' companies and the importance of fundamental strength in EV sector investments."
-advisor_opportunity_hi:   "यह क्लाइंट्स को 'कैश-बर्न' वाली कंपनियों के जोखिमों और EV सेक्टर के निवेश में फंडामेंटल मजबूती के महत्व के बारे में शिक्षित करने का एक अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

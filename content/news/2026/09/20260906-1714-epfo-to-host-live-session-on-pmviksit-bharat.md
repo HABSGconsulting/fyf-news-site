@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप नियोक्ता या कर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that EPFO is hosting a session on the new employment scheme this Sunday; it might be useful if you are looking to understand the hiring incentives."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO इस रविवार को नई रोजगार योजना पर एक सेशन आयोजित कर रहा है; यदि आप हायरिंग इंसेंटिव्स को समझना चाहते हैं तो यह आपके लिए उपयोगी हो सकता है।"
-advisor_opportunity_en:   "Use this to advise business owner clients on how to structure their payroll to take advantage of government employment incentives."
-advisor_opportunity_hi:   "इसका उपयोग बिजनेस ओनर क्लाइंट्स को यह सलाह देने के लिए करें कि वे सरकारी रोजगार प्रोत्साहन का लाभ उठाने के लिए अपने पेरोल को कैसे व्यवस्थित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने डिफेंस सेक्टर के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Bharat Dynamics delivered strong Q1 numbers. I am monitoring your defense exposure to ensure it aligns with your long-term goals."
-advisor_talking_point_hi: "Bharat Dynamics के Q1 नतीजे काफी मजबूत रहे हैं। मैं आपके डिफेंस सेक्टर के एक्सपोजर पर नजर रख रहा हूँ ताकि यह आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप रहे।"
-advisor_opportunity_en:   "Use this performance to discuss the broader defense sector outlook with clients and rebalance overweight positions."
-advisor_opportunity_hi:   "इस प्रदर्शन का उपयोग क्लाइंट्स के साथ डिफेंस सेक्टर के आउटलुक पर चर्चा करने और ओवरवेट पोजीशंस को रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that as an EPF member, you have a free life insurance cover of up to Rs 7 lakh under the EDLI scheme. Please ensure your nomination is updated."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि एक EPF सदस्य के रूप में, आपको EDLI स्कीम के तहत 7 लाख रुपये तक का मुफ्त जीवन बीमा कवर मिलता है। कृपया सुनिश्चित करें कि आपका नॉमिनेशन अपडेटेड है।"
-advisor_opportunity_en:   "Help your clients audit their financial safety net by ensuring their EPF nominations are correctly filed."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के फाइनेंशियल सेफ्टी नेट को ऑडिट करने में मदद करें और सुनिश्चित करें कि उनके EPF नॉमिनेशन सही तरीके से फाइल किए गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने portfolio की जांच करें औ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that today is the last day to buy Goodluck India shares to qualify for the 2:1 bonus issue. Please note that this is a capital restructuring and not an increase in intrinsic value."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Goodluck India के 2:1 बोनस issue के लिए पात्र होने हेतु शेयर खरीदने का आज आखिरी दिन है। कृपया ध्यान दें कि यह केवल capital restructuring है, इससे कंपनी की intrinsic value में कोई बदलाव नहीं आता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall portfolio concentration in mid-cap stocks."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के mid-cap stocks में portfolio concentration की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

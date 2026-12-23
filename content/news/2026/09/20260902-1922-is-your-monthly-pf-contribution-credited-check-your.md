@@ -32,10 +32,6 @@ action_command_hi:  "अपने नवीनतम योगदान वि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I recommend all my salaried clients to periodically check their EPF passbook to ensure their retirement corpus is growing as expected. It is a simple step to avoid future reconciliation issues."
-advisor_talking_point_hi: "मैं अपने सभी वेतनभोगी ग्राहकों को सलाह देता हूँ कि वे समय-समय पर अपनी EPF पासबुक चेक करें ताकि यह सुनिश्चित हो सके कि उनका रिटायरमेंट कॉर्पस उम्मीद के मुताबिक बढ़ रहा है। भविष्य की समस्याओं से बचने के लिए यह एक आसान कदम है।"
-advisor_opportunity_en:   "Use this to build trust by helping clients organize their financial documents during annual reviews."
-advisor_opportunity_hi:   "वार्षिक समीक्षा के दौरान ग्राहकों को उनके वित्तीय दस्तावेजों को व्यवस्थित करने में मदद करके विश्वास बनाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

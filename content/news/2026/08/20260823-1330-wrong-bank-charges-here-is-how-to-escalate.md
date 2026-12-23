@@ -34,10 +34,6 @@ action_command_hi:  "अपनी प्रारंभिक शिकायत
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you know the correct escalation process if you ever face an unauthorized bank debit."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि यदि आप कभी किसी अनधिकृत बैंक डेबिट का सामना करते हैं, तो आप सही शिकायत प्रक्रिया जानते हों।"
-advisor_opportunity_en:   "Position yourself as a comprehensive financial partner by helping clients resolve banking disputes."
-advisor_opportunity_hi:   "ग्राहकों को बैंकिंग विवादों को हल करने में मदद करके खुद को एक व्यापक वित्तीय भागीदार के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

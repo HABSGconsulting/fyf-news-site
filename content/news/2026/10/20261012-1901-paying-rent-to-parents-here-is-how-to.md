@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Many clients ask about HRA exemption when living with parents. It is a legitimate tax-saving strategy if documented correctly."
-advisor_talking_point_hi: "कई क्लाइंट्स माता-पिता के साथ रहने पर HRA छूट के बारे में पूछते हैं। यदि इसे सही तरीके से डॉक्यूमेंट किया जाए, तो यह एक वैध टैक्स-सेविंग रणनीति है।"
-advisor_opportunity_en:   "Help clients structure their rent payments to ensure they are fully compliant with IT department requirements."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके रेंट भुगतान को व्यवस्थित करने में मदद करें ताकि यह सुनिश्चित हो सके कि वे आयकर विभाग की आवश्यकताओं का पूरी तरह पालन कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

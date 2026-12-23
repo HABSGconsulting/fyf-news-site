@@ -33,10 +33,6 @@ action_command_hi:  "अपनी FD को रिन्यू करने य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share the latest FD rate comparison with you. If you have maturing deposits, let's review these options to ensure your cash is earning the best possible yield."
-advisor_talking_point_hi: "मैं आपके साथ नवीनतम FD दर तुलना साझा करना चाहता हूँ। यदि आपकी कोई FD मैच्योर हो रही है, तो आइए इन विकल्पों की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका पैसा सर्वोत्तम संभव रिटर्न कमा रहा है।"
-advisor_opportunity_en:   "Use this to reach out to clients with maturing FDs and discuss if they should lock in current rates or consider tax-efficient alternatives like debt mutual funds."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनकी FD मैच्योर हो रही है, और चर्चा करें कि क्या उन्हें वर्तमान दरों पर लॉक-इन करना चाहिए या डेट म्यूचुअल फंड जैसे टैक्स-कुशल विकल्पों पर विचार करना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "इनमें से किसी भी इश्यू 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With several IPOs closing on September 11, please ensure you've reviewed the fundamentals of these companies rather than just following the hype. Let me know if you need help analyzing any of these prospectuses."
-advisor_talking_point_hi: "11 सितंबर को कई IPO बंद हो रहे हैं, कृपया सुनिश्चित करें कि आपने केवल प्रचार का पालन करने के बजाय इन कंपनियों के फंडामेंटल की समीक्षा की है। यदि आपको इनमें से किसी भी प्रॉस्पेक्टस का विश्लेषण करने में सहायता की आवश्यकता हो, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on the risks of IPO investing and the importance of reading the RHP."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को IPO निवेश के जोखिमों और RHP पढ़ने के महत्व के बारे में शिक्षित करने के लिए एक संपर्क बिंदु के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

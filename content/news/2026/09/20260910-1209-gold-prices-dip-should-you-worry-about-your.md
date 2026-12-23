@@ -33,10 +33,6 @@ action_command_hi:  "सोने को एक दीर्घकालिक �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With gold prices fluctuating ahead of US inflation data, I wanted to remind you that gold serves as a long-term hedge in your portfolio. Short-term volatility is expected and shouldn't impact your core strategy."
-advisor_talking_point_hi: "US inflation डेटा से पहले सोने की कीमतों में उतार-चढ़ाव को देखते हुए, मैं आपको याद दिलाना चाहता हूँ कि सोना आपके पोर्टफोलियो में एक दीर्घकालिक बचाव के रूप में कार्य करता है। अल्पकालिक अस्थिरता अपेक्षित है और इसे आपकी मुख्य रणनीति को प्रभावित नहीं करना चाहिए।"
-advisor_opportunity_en:   "Reiterate the role of gold as a portfolio diversifier to clients who might be anxious about the recent price dip."
-advisor_opportunity_hi:   "उन ग्राहकों को पोर्टफोलियो विविधीकरण के रूप में सोने की भूमिका के बारे में फिर से आश्वस्त करें जो हालिया गिरावट को लेकर चिंतित हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

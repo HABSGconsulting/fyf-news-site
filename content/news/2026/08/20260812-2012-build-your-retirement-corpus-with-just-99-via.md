@@ -34,10 +34,6 @@ action_command_hi:  "रजिस्टर करने और अपना म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new NPS accessibility for gig workers. It's a great way to encourage disciplined long-term savings for those in the platform economy."
-advisor_talking_point_hi: "मैं गिग वर्कर्स के लिए NPS की नई सुलभता के बारे में बताना चाहता था। यह प्लेटफॉर्म इकोनॉमी में काम करने वालों के लिए अनुशासित लॉन्ग-टर्म बचत शुरू करने का एक शानदार तरीका है।"
-advisor_opportunity_en:   "Use this to educate your clients who employ gig workers or have family members in the gig space about the benefits of early retirement planning."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को शिक्षित करने के लिए करें जो गिग वर्कर्स को रोजगार देते हैं या जिनके परिवार के सदस्य गिग इकोनॉमी में हैं, ताकि उन्हें रिटायरमेंट प्लानिंग के लाभ समझाए जा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

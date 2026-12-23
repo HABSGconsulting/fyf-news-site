@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य की देरी से बचने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The upcoming EPFO reforms are a positive step for transparency. It's a good time to ensure your clients have their digital credentials in order."
-advisor_talking_point_hi: "आगामी EPFO सुधार पारदर्शिता के लिए एक सकारात्मक कदम है। अपने क्लाइंट्स के digital credentials को व्यवस्थित रखने के लिए यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a reminder to help clients consolidate their PF accounts and update KYC, strengthening your role as a holistic financial planner."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके PF खातों को समेकित करने और KYC अपडेट करने में मदद करने के लिए एक रिमाइंडर के रूप में करें, जिससे एक holistic financial planner के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

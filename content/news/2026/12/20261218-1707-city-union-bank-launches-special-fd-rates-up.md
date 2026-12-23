@@ -34,10 +34,6 @@ action_command_hi:  "अपना पैसा लॉक करने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that City Union Bank has introduced new short-term FD tenures offering up to 7.80%. If you have idle liquidity, this could be a stable option for the next 12-18 months."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि City Union Bank ने 7.80% तक की ब्याज दर वाली नई अल्पकालिक FD पेश की है। यदि आपके पास अतिरिक्त नकदी है, तो यह अगले 12-18 महीनों के लिए एक सुरक्षित विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate a conversation with clients about their 'emergency fund' allocation and ensure they are earning optimal yields on idle cash."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ उनके 'इमरजेंसी फंड' एलोकेशन पर चर्चा करने के लिए करें और सुनिश्चित करें कि वे अपनी खाली नकदी पर बेहतर रिटर्न कमा रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

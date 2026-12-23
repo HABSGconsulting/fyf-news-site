@@ -35,10 +35,6 @@ action_command_hi:  "अपने नेट बैंकिंग या UPI ऐ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a common oversight: blocking a debit card doesn't automatically cancel your recurring e-mandates. It's a good practice to review your active mandates in your banking app to ensure you aren't paying for unused subscriptions."
-advisor_talking_point_hi: "मैं एक छोटी सी बात की ओर आपका ध्यान दिलाना चाहता था: डेबिट कार्ड ब्लॉक करने से आपके recurring e-mandate अपने आप रद्द नहीं होते हैं। अपने बैंकिंग ऐप में सक्रिय e-mandate की समीक्षा करना एक अच्छी आदत है ताकि आप उन सब्सक्रिप्शन के लिए भुगतान न करें जिनका आप उपयोग नहीं कर रहे हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients perform a 'financial health check' on their recurring expenses, positioning yourself as a comprehensive wealth manager."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ 'financial health check' करने के अवसर के रूप में उपयोग करें, जिससे आप उनके खर्चों को व्यवस्थित करने में मदद कर सकें और एक व्यापक वेल्थ मैनेजर के रूप में अपनी भूमिका मजबूत कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपने कर्ज और आय के अनुप
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that global stagflation risks are rising due to energy prices. We should ensure your portfolio has enough defensive exposure to weather potential volatility."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि ऊर्जा की कीमतों के कारण वैश्विक स्तर पर stagflation का जोखिम बढ़ रहा है। हमें यह सुनिश्चित करना चाहिए कि आपके पोर्टफोलियो में संभावित उतार-चढ़ाव से निपटने के लिए पर्याप्त रक्षात्मक निवेश हों।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios towards high-quality, low-debt companies that can withstand inflationary pressures."
-advisor_opportunity_hi:   "इसे उच्च गुणवत्ता वाली, कम कर्ज वाली कंपनियों की ओर पोर्टफोलियो को पुनर्संतुलित करने के अवसर के रूप में उपयोग करें, जो inflation के दबाव को झेल सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

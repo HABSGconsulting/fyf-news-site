@@ -32,10 +32,6 @@ action_command_hi:  "अपने KYC विवरण को सत्याप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your retirement planning—the updated EPFO portal makes managing your PF account much simpler."
-advisor_talking_point_hi: "आपकी रिटायरमेंट प्लानिंग के लिए अच्छी खबर है—अपडेटेड EPFO पोर्टल आपके PF अकाउंट को मैनेज करना बहुत सरल बनाता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to update their e-nomination and KYC, which is crucial for financial hygiene."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को अपना e-nomination और KYC अपडेट करने की याद दिलाने के लिए करें, जो वित्तीय स्वच्छता के लिए महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

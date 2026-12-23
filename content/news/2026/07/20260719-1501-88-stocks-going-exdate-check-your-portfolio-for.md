@@ -34,10 +34,6 @@ action_command_hi:  "एक्स-डेट की सूची के साथ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that several stocks in your portfolio have upcoming ex-dates this week. It is a good time to verify your holdings if you are expecting any corporate benefits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो में शामिल कुछ स्टॉक्स की एक्स-डेट इस सप्ताह है। यदि आप किसी कॉर्पोरेट लाभ की उम्मीद कर रहे हैं, तो अपने होल्डिंग्स की जांच करना सही रहेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's portfolio and discuss their long-term holding strategy for these specific companies."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो की समीक्षा करने और इन विशिष्ट कंपनियों के लिए उनकी लॉन्ग-टर्म होल्डिंग रणनीति पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -36,10 +36,6 @@ action_command_hi:  "अपने वर्तमान नॉमिनेशन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you have NRI family members as nominees for your PPF or NSC, there are specific non-repatriation rules to keep in mind. It is a good time to review your estate planning documents."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि यदि आपने अपने PPF या NSC के लिए NRI परिवार के सदस्यों को नॉमिनी बनाया है, तो कुछ विशेष नॉन-रिपैट्रिएशन नियम हैं। अपनी एस्टेट प्लानिंग के दस्तावेजों की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as a trigger to offer a comprehensive estate planning review for your clients, ensuring their nominations are updated and compliant."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए एक व्यापक एस्टेट प्लानिंग रिव्यू ऑफर करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके नॉमिनेशन अपडेटेड और नियमों के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "किसी ब्यूरो से अपनी नव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed some clients are facing issues with credit report discrepancies. Please check your latest report to ensure your loan eligibility remains unaffected."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ ग्राहकों को क्रेडिट रिपोर्ट में विसंगतियों के कारण समस्या हो रही है। कृपया अपनी नवीनतम रिपोर्ट देखें ताकि यह सुनिश्चित हो सके कि आपकी लोन पात्रता प्रभावित न हो।"
-advisor_opportunity_en:   "Offer a 'Credit Health Check' service to your clients to help them clean up their financial profile before major loan applications."
-advisor_opportunity_hi:   "अपने ग्राहकों को 'क्रेडिट हेल्थ चेक' सेवा प्रदान करें ताकि वे बड़े लोन आवेदन से पहले अपनी वित्तीय प्रोफाइल को साफ कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

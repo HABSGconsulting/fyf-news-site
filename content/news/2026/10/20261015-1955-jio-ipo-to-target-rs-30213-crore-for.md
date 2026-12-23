@@ -33,10 +33,6 @@ action_command_hi:  "इसे अपनी वॉचलिस्ट में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The upcoming Jio IPO is a significant event. I am monitoring the valuation and debt reduction strategy closely to see how it fits into your long-term growth portfolio."
-advisor_talking_point_hi: "आने वाला Jio IPO एक महत्वपूर्ण घटना है। मैं इसके वैल्यूएशन और कर्ज कम करने की रणनीति पर बारीकी से नजर रख रहा हूँ ताकि यह देख सकूँ कि यह आपके लॉन्ग-टर्म ग्रोथ पोर्टफोलियो में कैसे फिट बैठता है।"
-advisor_opportunity_en:   "Discuss the impact of large IPOs on market liquidity and sector rotation with your HNI clients to position their portfolios for the upcoming cycle."
-advisor_opportunity_hi:   "अपने HNI क्लाइंट्स के साथ मार्केट लिक्विडिटी और सेक्टर रोटेशन पर बड़े IPO के प्रभाव के बारे में चर्चा करें, ताकि उनके पोर्टफोलियो को आगामी साइकिल के लिए तैयार किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

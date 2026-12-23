@@ -34,10 +34,6 @@ action_command_hi:  "IPO लॉन्च से पहले कंपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Milky Mist is preparing for a large IPO. We should wait for the formal DRHP to assess if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Milky Mist एक बड़े IPO की तैयारी कर रही है। हमें इसके DRHP का इंतज़ार करना चाहिए ताकि हम देख सकें कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in FMCG and consumer-facing IPOs."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ चर्चा शुरू करने के लिए उपयोग करें जो FMCG और consumer-facing IPOs में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

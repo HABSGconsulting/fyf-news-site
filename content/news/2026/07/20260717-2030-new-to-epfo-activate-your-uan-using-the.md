@@ -33,10 +33,6 @@ action_command_hi:  "Umang ऐप डाउनलोड करें और अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update on UAN activation via the Umang app, as it is now mandatory for new EPFO users."
-advisor_talking_point_hi: "मैं Umang ऐप के माध्यम से UAN एक्टिवेशन पर यह अपडेट साझा करना चाहता था, क्योंकि अब यह नए EPFO उपयोगकर्ताओं के लिए अनिवार्य है।"
-advisor_opportunity_en:   "Use this as a value-add service for your younger, salaried clients to help them navigate digital EPFO processes."
-advisor_opportunity_hi:   "इसे अपने युवा, वेतनभोगी क्लाइंट्स के लिए एक वैल्यू-ऐड सर्विस के रूप में उपयोग करें ताकि उन्हें डिजिटल EPFO प्रक्रियाओं को समझने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "बाजार की छोटी अवधि की अ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the US Fed has kept rates steady, which helps maintain stability in global markets. We should continue to monitor how this impacts FII flows into India."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि US Fed ने ब्याज दरों को स्थिर रखा है, जिससे वैश्विक बाजारों में स्थिरता बनी रहेगी। हम इस पर नजर रखेंगे कि इसका भारत में FII निवेश पर क्या असर पड़ता है।"
-advisor_opportunity_en:   "Use this stability to discuss the importance of geographic diversification in portfolios with your HNI clients."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग अपने HNI क्लाइंट्स के साथ पोर्टफोलियो में भौगोलिक विविधता (geographic diversification) के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

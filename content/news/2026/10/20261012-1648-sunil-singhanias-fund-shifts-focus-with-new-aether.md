@@ -32,10 +32,6 @@ action_command_hi:  "अपने स्वयं के इक्विटी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm tracking the latest portfolio disclosures from key fund managers like Sunil Singhania to see how they are rotating sectors in this market."
-advisor_talking_point_hi: "मैं सुनील सिंघानिया जैसे प्रमुख फंड मैनेजरों के नवीनतम पोर्टफोलियो खुलासों पर नजर रख रहा हूं ताकि यह देख सकूं कि वे इस बाजार में सेक्टर रोटेशन कैसे कर रहे हैं।"
-advisor_opportunity_en:   "Share these insights to demonstrate your active monitoring of market trends and institutional strategy."
-advisor_opportunity_hi:   "बाजार के रुझानों और संस्थागत रणनीति की अपनी सक्रिय निगरानी प्रदर्शित करने के लिए इन जानकारियों को साझा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "Axis Bank में अपने पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the SEBI order on Axis Capital is now final, with no findings of investor harm. It is business as usual for the bank."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Axis Capital पर SEBI का आदेश अब अंतिम है, जिसमें निवेशकों को किसी भी नुकसान की पुष्टि नहीं हुई है। बैंक का कामकाज सामान्य रूप से जारी है।"
-advisor_opportunity_en:   "Use this clarity to reassure clients concerned about regulatory headlines and focus on the bank's core fundamentals."
-advisor_opportunity_hi:   "इस स्पष्टता का उपयोग उन ग्राहकों को आश्वस्त करने के लिए करें जो नियामक सुर्खियों को लेकर चिंतित हैं और बैंक के मूल सिद्धांतों पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

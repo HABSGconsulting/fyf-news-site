@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वार्षिक कुल प्रा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that if you are earning freelance income, Section 44ADA could significantly optimize your tax liability. Let’s review your income structure to see if this applies to you."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप फ्रीलांसिंग से आय अर्जित कर रहे हैं, तो Section 44ADA आपके टैक्स बोझ को काफी कम कर सकता है। आइए आपकी आय संरचना की समीक्षा करें कि क्या यह आप पर लागू होता है।"
-advisor_opportunity_en:   "Use this to initiate tax planning conversations with clients who have started side hustles or freelance work, positioning yourself as a holistic financial partner."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ टैक्स प्लानिंग पर चर्चा शुरू करने के लिए करें जिन्होंने साइड हसल या फ्रीलांस काम शुरू किया है, ताकि आप एक समग्र वित्तीय सलाहकार के रूप में अपनी भूमिका मजबूत कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

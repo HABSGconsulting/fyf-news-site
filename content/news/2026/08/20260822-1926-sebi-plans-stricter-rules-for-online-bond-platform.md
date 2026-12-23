@@ -33,10 +33,6 @@ action_command_hi:  "प्लेटफॉर्म के विज्ञाप
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing stricter advertisement norms for online bond platforms to curb misleading 'fixed return' claims. Always prioritize the credit rating of the issuer over platform marketing."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ऑनलाइन बॉन्ड प्लेटफॉर्म के विज्ञापनों के लिए सख्त नियम ला रहा है ताकि भ्रामक 'फिक्स्ड रिटर्न' दावों पर रोक लग सके। प्लेटफॉर्म की मार्केटिंग के बजाय हमेशा जारीकर्ता की क्रेडिट रेटिंग को प्राथमिकता दें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' bond portfolios and ensure they understand the credit risks associated with their current holdings."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स के बॉन्ड पोर्टफोलियो की समीक्षा करने के लिए करें और सुनिश्चित करें कि वे अपनी वर्तमान होल्डिंग्स से जुड़े क्रेडिट जोखिमों को समझते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

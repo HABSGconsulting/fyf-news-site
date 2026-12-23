@@ -34,10 +34,6 @@ action_command_hi:  "पुराने टैक्स रिजीम से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have business income, you cannot switch tax regimes every year. We need to finalize your strategy for the upcoming filing cycle to avoid compliance issues."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आपकी बिजनेस इनकम है, तो आप हर साल टैक्स रिजीम नहीं बदल सकते। हमें फाइलिंग से पहले अपनी रणनीति तय करनी होगी ताकि अनुपालन संबंधी कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a mid-year tax review for your business-owning clients to optimize their tax structure."
-advisor_opportunity_hi:   "इसे अपने बिजनेस मालिक क्लाइंट्स के साथ मिड-ईयर टैक्स रिव्यू करने के अवसर के रूप में उपयोग करें ताकि उनके टैक्स स्ट्रक्चर को बेहतर बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

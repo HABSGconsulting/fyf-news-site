@@ -33,10 +33,6 @@ action_command_hi:  "बढ़ती प्रतिस्पर्धा को �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in BSE shares due to the upcoming NSE IPO. We should monitor this competitive shift closely."
-advisor_talking_point_hi: "मैं आपको BSE के शेयरों में आई हालिया गिरावट के बारे में बताना चाहता था, जो NSE IPO के कारण है। हमें इस प्रतिस्पर्धात्मक बदलाव पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Review portfolios heavily weighted in exchange stocks and discuss diversification strategies."
-advisor_opportunity_hi:   "जिन पोर्टफोलियो में एक्सचेंज स्टॉक्स का हिस्सा ज्यादा है, उनकी समीक्षा करें और विविधीकरण (diversification) की रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

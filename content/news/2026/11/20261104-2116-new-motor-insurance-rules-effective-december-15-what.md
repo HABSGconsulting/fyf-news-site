@@ -33,10 +33,6 @@ action_command_hi:  "अपने अगले रिन्यूअल से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up regarding the new motor insurance rules starting December 15. Ensure you review your coverage details carefully during your next renewal."
-advisor_talking_point_hi: "15 दिसंबर से शुरू होने वाले मोटर इंश्योरेंस के नए नियमों के बारे में एक छोटी सी जानकारी। सुनिश्चित करें कि आप अपने अगले रिन्यूअल के दौरान अपने कवरेज विवरण को ध्यान से देखें।"
-advisor_opportunity_en:   "Use this to offer a 'financial health check' for clients, including their insurance portfolio review."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के लिए 'फाइनेंशियल हेल्थ चेक' की पेशकश करने के लिए करें, जिसमें उनके इंश्योरेंस पोर्टफोलियो की समीक्षा भी शामिल हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

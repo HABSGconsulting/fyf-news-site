@@ -34,10 +34,6 @@ action_command_hi:  "अपना टैक्स रिटर्न फाइ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that provides clarity on claiming capital gains exemptions under Section 54B and 54F. This is a positive development if you are planning to sell agricultural land and reinvest the proceeds."
-advisor_talking_point_hi: "मैं आपको ITAT के एक हालिया फैसले के बारे में बताना चाहता था, जो Section 54B और 54F के तहत capital gains छूट का दावा करने पर स्पष्टता प्रदान करता है। यदि आप कृषि भूमि बेचने और राशि को पुनर्निवेश करने की योजना बना रहे हैं, तो यह आपके लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this ruling to initiate conversations with HNI clients who own agricultural land and are considering liquidation for portfolio diversification."
-advisor_opportunity_hi:   "इस फैसले का उपयोग उन HNI ग्राहकों के साथ बातचीत शुरू करने के लिए करें जिनके पास कृषि भूमि है और जो पोर्टफोलियो विविधीकरण के लिए इसे बेचने पर विचार कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

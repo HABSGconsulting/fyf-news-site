@@ -32,10 +32,6 @@ action_command_hi:  "इंफ्रास्ट्रक्चर सेक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Dilip Buildcon has secured a significant Rs 1,800 crore project, which has led to a positive market reaction. It is a good time to ensure your infrastructure sector allocation remains within your target limits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Dilip Buildcon को 1,800 करोड़ रुपये का एक बड़ा प्रोजेक्ट मिला है, जिससे बाजार में सकारात्मक प्रतिक्रिया देखी गई है। यह सही समय है कि आप अपने पोर्टफोलियो में इंफ्रास्ट्रक्चर सेक्टर के निवेश की जांच कर लें।"
-advisor_opportunity_en:   "Use this news to initiate a portfolio review with clients who have high exposure to mid-cap infrastructure stocks."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रिव्यू शुरू करने के लिए करें जिनका मिड-कैप इंफ्रास्ट्रक्चर स्टॉक्स में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वर्तमान NPS निवेश र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that PFRDA is making NPS more flexible, which is a great opportunity to optimize your retirement income strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि PFRDA ने NPS को अधिक लचीला बना दिया है, जो आपकी रिटायरमेंट आय रणनीति को बेहतर बनाने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this to re-engage clients who have been hesitant about NPS due to perceived complexity."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ फिर से जुड़ने के लिए करें जो जटिलता के कारण NPS में निवेश करने से हिचकिचा रहे थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

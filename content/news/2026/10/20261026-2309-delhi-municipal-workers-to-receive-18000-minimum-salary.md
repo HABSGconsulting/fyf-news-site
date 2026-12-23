@@ -31,10 +31,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent salary revision for Delhi municipal employees. If you have clients in this sector, it is a good time to discuss their increased monthly savings potential."
-advisor_talking_point_hi: "मैं दिल्ली नगर निगम के कर्मचारियों के लिए हाल ही में हुए वेतन संशोधन पर आपका ध्यान आकर्षित करना चाहता था। यदि आपके क्लाइंट्स इस क्षेत्र में हैं, तो यह उनकी बढ़ी हुई मासिक बचत क्षमता पर चर्चा करने का सही समय है।"
-advisor_opportunity_en:   "Use this as a trigger to initiate SIP conversations with newly eligible employees who now have higher disposable income."
-advisor_opportunity_hi:   "इसका उपयोग उन कर्मचारियों के साथ SIP पर चर्चा शुरू करने के लिए करें, जिनकी डिस्पोजेबल इनकम अब बढ़ गई है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

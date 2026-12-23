@@ -34,10 +34,6 @@ action_command_hi:  "अपनी टैक्स श्रेणी की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the upcoming ITR deadlines for your specific tax category. Please let me know if you need any documentation from our end to complete your filing."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप अपनी टैक्स श्रेणी के लिए आगामी ITR डेडलाइन से अवगत हैं। यदि आपको फाइलिंग पूरी करने के लिए हमारी ओर से किसी दस्तावेज की आवश्यकता है, तो कृपया मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning services or help clients organize their investment statements for the current assessment year."
-advisor_opportunity_hi:   "इसे एक टचपॉइंट के रूप में उपयोग करें ताकि आप टैक्स-प्लानिंग सेवाएं प्रदान कर सकें या क्लाइंट्स को चालू असेसमेंट ईयर के लिए अपने निवेश स्टेटमेंट व्यवस्थित करने में मदद कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "पावर सेक्टर में अपने प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Tata Power's Q1 results show steady growth. It confirms the company's operational strength in the current energy transition."
-advisor_talking_point_hi: "Tata Power के Q1 नतीजे स्थिर विकास दर्शाते हैं। यह मौजूदा एनर्जी ट्रांजिशन में कंपनी की ऑपरेशनल मजबूती की पुष्टि करता है।"
-advisor_opportunity_en:   "Discuss the company's expansion in renewable energy as a long-term value driver for your clients' portfolios."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के पोर्टफोलियो के लिए लॉन्ग-टर्म वैल्यू ड्राइवर के रूप में कंपनी के रिन्यूएबल एनर्जी विस्तार पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

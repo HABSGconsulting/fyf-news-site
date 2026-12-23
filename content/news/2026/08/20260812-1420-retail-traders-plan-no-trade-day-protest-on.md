@@ -32,10 +32,6 @@ action_command_hi:  "प्रस्तावित विरोध प्रद
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that there is some planned protest activity by retail traders on August 12. It is best to avoid aggressive intraday bets on that day to steer clear of any artificial volatility."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 12 अगस्त को रिटेल ट्रेडर्स द्वारा विरोध प्रदर्शन की योजना है। उस दिन किसी भी तरह की कृत्रिम अस्थिरता से बचने के लिए आक्रामक इंट्राडे ट्रेडिंग से दूर रहना ही बेहतर होगा।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss long-term portfolio stability with your active trading clients, shifting their focus from daily noise to fundamental value."
-advisor_opportunity_hi:   "इसे अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ लॉन्ग-टर्म पोर्टफोलियो स्थिरता पर चर्चा करने के अवसर के रूप में उपयोग करें, ताकि उनका ध्यान दैनिक शोर से हटकर फंडामेंटल वैल्यू पर केंद्रित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

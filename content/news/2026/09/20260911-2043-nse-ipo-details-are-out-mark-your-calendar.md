@@ -35,10 +35,6 @@ action_command_hi:  "आवेदन करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the NSE IPO dates are finally out. It's a significant event for the market, and we should evaluate if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NSE IPO की तारीखें आ गई हैं। यह बाजार के लिए एक बड़ा इवेंट है, हमें यह देखना चाहिए कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's current equity allocation and discuss the role of market infrastructure stocks."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के मौजूदा इक्विटी एलोकेशन की समीक्षा करने और मार्केट इंफ्रास्ट्रक्चर स्टॉक्स के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

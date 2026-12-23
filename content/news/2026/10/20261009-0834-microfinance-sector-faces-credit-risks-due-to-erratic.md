@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the microfinance sector is seeing some stress due to weather-related issues in key states. We are monitoring your holdings in this space closely."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कुछ राज्यों में खराब मौसम के कारण माइक्रोफाइनेंस सेक्टर में थोड़ा दबाव दिख रहा है। हम इस क्षेत्र में आपके निवेश पर बारीकी से नज़र रख रहे हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss portfolio diversification away from high-risk lending sectors for your equity clients."
-advisor_opportunity_hi:   "इसे अपने इक्विटी क्लाइंट्स के साथ उच्च जोखिम वाले लेंडिंग सेक्टर से हटकर पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

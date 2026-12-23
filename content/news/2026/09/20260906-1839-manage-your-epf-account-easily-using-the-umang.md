@@ -33,10 +33,6 @@ action_command_hi:  "UMANG ऐप डाउनलोड करें और अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the government has simplified EPF management; you can now handle your UAN and claim status directly through the UMANG app."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि सरकार ने EPF मैनेजमेंट को सरल बना दिया है; अब आप UMANG ऐप के माध्यम से सीधे अपना UAN और क्लेम स्टेटस देख सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help your salaried clients organize their financial documents and ensure their KYC is updated for better retirement planning."
-advisor_opportunity_hi:   "इसे अपने वेतनभोगी क्लाइंट्स के साथ संपर्क का जरिया बनाएं ताकि वे अपने फाइनेंशियल डॉक्यूमेंट्स व्यवस्थित कर सकें और बेहतर रिटायरमेंट प्लानिंग के लिए अपना KYC अपडेट रख सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने ओपन F&O पोजीशन्स की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that markets are closed today for the holiday. Use this time to review your portfolio strategy for the coming week."
-advisor_talking_point_hi: "आपको याद दिलाना चाहता हूँ कि आज छुट्टी के कारण बाजार बंद है। इस समय का उपयोग अगले हफ्ते के लिए अपनी पोर्टफोलियो रणनीति की समीक्षा करने में करें।"
-advisor_opportunity_en:   "Use the market downtime to schedule portfolio review calls with clients who have been concerned about recent market volatility."
-advisor_opportunity_hi:   "बाजार की छुट्टी का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रिव्यू कॉल शेड्यूल करने के लिए करें जो हालिया बाजार की अस्थिरता को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

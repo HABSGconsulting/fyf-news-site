@@ -32,10 +32,6 @@ action_command_hi:  "अपने मूल निवेश थीसिस क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Dr Reddy's due to the semaglutide supply delay. While the long-term outlook remains intact, we should monitor the next few quarters for execution stability."
-advisor_talking_point_hi: "मैं Dr Reddy's में semaglutide सप्लाई में देरी के कारण आई हालिया अस्थिरता पर आपका ध्यान आकर्षित करना चाहता था। हालांकि लॉन्ग-टर्म आउटलुक बरकरार है, लेकिन हमें अगले कुछ तिमाहियों में कंपनी के प्रदर्शन पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's sector allocation in pharma and ensure their portfolio isn't over-concentrated in single-stock risks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के फार्मा सेक्टर एलोकेशन की समीक्षा करने के लिए करें और सुनिश्चित करें कि उनका पोर्टफोलियो किसी एक स्टॉक के जोखिम पर बहुत अधिक केंद्रित न हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

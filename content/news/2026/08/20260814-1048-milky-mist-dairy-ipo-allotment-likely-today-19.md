@@ -35,10 +35,6 @@ action_command_hi:  "रजिस्ट्रार की वेबसाइट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The allotment for Milky Mist Dairy IPO is expected today. I will update you once the status is live."
-advisor_talking_point_hi: "Milky Mist Dairy IPO का अलॉटमेंट आज आने की उम्मीद है। जैसे ही स्टेटस लाइव होगा, मैं आपको अपडेट कर दूँगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss post-listing strategy with clients who received allotment."
-advisor_opportunity_hi:   "जिन क्लाइंट्स को अलॉटमेंट मिला है, उनके साथ लिस्टिंग के बाद की रणनीति पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

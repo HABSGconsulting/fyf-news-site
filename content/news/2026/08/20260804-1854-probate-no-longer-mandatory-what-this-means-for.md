@@ -33,10 +33,6 @@ action_command_hi:  "यह समझने के लिए कि यह ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a significant legal change regarding probate that may simplify your estate planning process. Let's discuss how this affects your current Will."
-advisor_talking_point_hi: "मैं प्रोबेट से संबंधित एक महत्वपूर्ण कानूनी बदलाव पर प्रकाश डालना चाहता था जो आपकी एस्टेट प्लानिंग प्रक्रिया को सरल बना सकता है। आइए चर्चा करें कि यह आपकी वर्तमान वसीयत को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "This is a perfect opportunity to offer an 'Estate Planning Review' service to your HNI clients to update their succession plans."
-advisor_opportunity_hi:   "यह आपके HNI ग्राहकों को उनकी उत्तराधिकार योजनाओं को अपडेट करने के लिए 'एस्टेट प्लानिंग रिव्यू' सेवा प्रदान करने का एक सही अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

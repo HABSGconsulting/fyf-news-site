@@ -33,10 +33,6 @@ action_command_hi:  "अपने एसेट एलोकेशन को ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the US Fed signaling potential rate hikes, we might see some volatility in the markets. I recommend sticking to your long-term investment plan."
-advisor_talking_point_hi: "US Fed द्वारा ब्याज दरें बढ़ाने के संकेतों के कारण बाजारों में कुछ अस्थिरता दिख सकती है। मेरी सलाह है कि आप अपने लॉन्ग-टर्म निवेश प्लान पर टिके रहें।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of a diversified portfolio that can withstand global macro shocks."
-advisor_opportunity_hi:   "इसका उपयोग एक ऐसे डाइवर्सिफाइड पोर्टफोलियो के महत्व को समझाने के लिए करें जो ग्लोबल मैक्रो झटकों को झेल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

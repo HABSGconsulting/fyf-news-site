@@ -33,10 +33,6 @@ action_command_hi:  "एक्सचेंज से जुड़े जोख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent Binance breach is a stark reminder of the risks associated with leaving digital assets on exchanges. It is essential to prioritize security for any crypto holdings."
-advisor_talking_point_hi: "हाल ही में Binance में हुई सेंध इस बात की याद दिलाती है कि डिजिटल एसेट्स को एक्सचेंज पर छोड़ने के क्या जोखिम हो सकते हैं। किसी भी क्रिप्टो होल्डिंग के लिए सुरक्षा को प्राथमिकता देना बहुत जरूरी है।"
-advisor_opportunity_en:   "Use this event to educate clients on the difference between custodial and non-custodial wallets and the importance of self-custody for long-term digital asset safety."
-advisor_opportunity_hi:   "इस घटना का उपयोग क्लाइंट्स को कस्टोडियल और नॉन-कस्टोडियल वॉलेट्स के बीच के अंतर और लॉन्ग-टर्म डिजिटल एसेट सुरक्षा के लिए सेल्फ-कस्टडी के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

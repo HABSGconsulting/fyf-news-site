@@ -34,10 +34,6 @@ action_command_hi:  "लंबे समय तक विकास बनाए 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that NPS is an excellent tool for your irregular income structure, offering both tax efficiency and long-term discipline. It allows you to scale contributions based on your cash flow."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि NPS आपकी अनियमित आय संरचना के लिए एक बेहतरीन उपकरण है, जो टैक्स बचत और अनुशासन दोनों प्रदान करता है। यह आपको अपने कैश फ्लो के आधार पर योगदान को कम या ज्यादा करने की सुविधा देता है।"
-advisor_opportunity_en:   "Use this to initiate retirement planning conversations with your freelance or MSME clients who often overlook long-term wealth creation."
-advisor_opportunity_hi:   "इसका उपयोग उन फ्रीलांस या MSME क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के लिए करें जो अक्सर लंबी अवधि की वेल्थ क्रिएशन को नजरअंदाज कर देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

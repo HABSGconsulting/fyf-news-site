@@ -33,10 +33,6 @@ action_command_hi:  "फिजिकल गोल्ड और Gold ETF के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we approach Dhanteras, many clients are asking about gold. I recommend considering Gold ETFs for their superior tax efficiency compared to physical gold."
-advisor_talking_point_hi: "जैसे-जैसे धनतेरस नजदीक आ रहा है, कई ग्राहक सोने के बारे में पूछ रहे हैं। मैं फिजिकल गोल्ड की तुलना में बेहतर टैक्स दक्षता के लिए Gold ETF पर विचार करने की सलाह देता हूं।"
-advisor_opportunity_en:   "Use this as an opportunity to shift clients from physical gold purchases to Gold ETFs, highlighting the tax benefits and safety."
-advisor_opportunity_hi:   "इसे ग्राहकों को फिजिकल गोल्ड की खरीदारी से हटाकर Gold ETF की ओर ले जाने के अवसर के रूप में उपयोग करें, जिसमें टैक्स लाभ और सुरक्षा पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

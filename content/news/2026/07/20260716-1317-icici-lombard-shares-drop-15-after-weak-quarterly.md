@@ -33,10 +33,6 @@ action_command_hi:  "इंश्योरेंस सेक्टर के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "ICICI Lombard's recent earnings miss has caused some volatility. I am monitoring the situation to see if this is a temporary setback or a structural issue."
-advisor_talking_point_hi: "ICICI Lombard के हालिया नतीजों ने बाजार में कुछ उतार-चढ़ाव पैदा किया है। मैं स्थिति पर नजर रख रहा हूँ कि क्या यह एक अस्थायी झटका है या कोई बड़ी समस्या।"
-advisor_opportunity_en:   "This is a good time to re-evaluate the insurance sector allocation within client portfolios."
-advisor_opportunity_hi:   "क्लाइंट पोर्टफोलियो में इंश्योरेंस सेक्टर के एलोकेशन का पुनर्मूल्यांकन करने का यह सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने मूल निवेश के उद्द�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Following the weak debut of Purple Style Labs, I suggest we review your position. Let's look at the fundamentals rather than just the listing day price action."
-advisor_talking_point_hi: "Purple Style Labs की कमजोर लिस्टिंग के बाद, मैं सुझाव देता हूँ कि हम आपकी पोजीशन की समीक्षा करें। आइए लिस्टिंग के दिन की हलचल के बजाय कंपनी के फंडामेंटल्स पर ध्यान दें।"
-advisor_opportunity_en:   "Use this as a teaching moment on why celebrity backing does not guarantee IPO success."
-advisor_opportunity_hi:   "इसे एक उदाहरण के रूप में उपयोग करें कि कैसे सेलिब्रिटी का समर्थन IPO की सफलता की गारंटी नहीं देता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंकिंग पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the RBI is strengthening bank governance, which is a positive long-term signal for the stability of your banking sector investments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI बैंकों की गवर्नेंस को मजबूत कर रहा है, जो आपके बैंकिंग सेक्टर के निवेश की स्थिरता के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this to discuss the importance of corporate governance in banking stocks with clients who are concerned about sector volatility."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ बैंकिंग शेयरों में कॉर्पोरेट गवर्नेंस के महत्व पर चर्चा करने के लिए करें, जो सेक्टर की अस्थिरता को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

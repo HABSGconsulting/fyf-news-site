@@ -34,10 +34,6 @@ action_command_hi:  "अपने नियमित निवेश जार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've received queries about the CBDT sharing PPF/SSY data. Please note this is an administrative move for policy review and does not impact your current tax benefits or interest rates."
-advisor_talking_point_hi: "मुझे CBDT द्वारा PPF/SSY डेटा साझा करने को लेकर कुछ सवाल मिले हैं। कृपया ध्यान दें कि यह नीति समीक्षा के लिए एक प्रशासनिक कदम है और इससे आपके वर्तमान tax लाभों या ब्याज दरों पर कोई असर नहीं पड़ेगा।"
-advisor_opportunity_en:   "Use this to reach out to clients and reassure them about the safety of their government-backed investments."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स से संपर्क करने और उन्हें उनके सरकारी समर्थित निवेशों की सुरक्षा के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

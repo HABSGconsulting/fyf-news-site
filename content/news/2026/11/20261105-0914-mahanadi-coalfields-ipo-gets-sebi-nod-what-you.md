@@ -33,10 +33,6 @@ action_command_hi:  "एनर्जी सेक्टर में अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Mahanadi Coalfields IPO has received SEBI approval. We will monitor the valuation to see if it fits your long-term equity strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Mahanadi Coalfields IPO को SEBI की मंजूरी मिल गई है। हम इसके वैल्यूएशन पर नजर रखेंगे कि क्या यह आपकी लॉन्ग-टर्म इक्विटी रणनीति के लिए सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's current PSU and energy sector holdings."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट के मौजूदा PSU और एनर्जी सेक्टर होल्डिंग्स की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "घबराहट में बिकवाली न क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the volatility in Brazil markets following the election. While it may create noise, it does not change the fundamental thesis of your diversified portfolio."
-advisor_talking_point_hi: "मैं ब्राजील के चुनावों के बाद वहां के बाजारों में आई अस्थिरता के बारे में बताना चाहता था। हालांकि इससे बाजार में शोर हो सकता है, लेकिन यह आपके डायवर्सिफाइड पोर्टफोलियो के मूल सिद्धांतों को नहीं बदलता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of geographic diversification and why global market noise shouldn't trigger portfolio changes."
-advisor_opportunity_hi:   "इसे भौगोलिक विविधीकरण (geographic diversification) के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें और समझाएं कि वैश्विक बाजार के शोर से पोर्टफोलियो में बदलाव क्यों नहीं करना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

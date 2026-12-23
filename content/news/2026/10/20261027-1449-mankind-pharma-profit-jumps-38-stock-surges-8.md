@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Mankind Pharma's strong results are a positive sign for the sector. It's a good time to review your pharma holdings."
-advisor_talking_point_hi: "Mankind Pharma के मजबूत नतीजे सेक्टर के लिए सकारात्मक संकेत हैं। अपने फार्मा होल्डिंग्स की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this performance to highlight the importance of fundamental stock selection in pharma portfolios."
-advisor_opportunity_hi:   "इस प्रदर्शन का उपयोग फार्मा पोर्टफोलियो में फंडामेंटल स्टॉक चयन के महत्व को उजागर करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

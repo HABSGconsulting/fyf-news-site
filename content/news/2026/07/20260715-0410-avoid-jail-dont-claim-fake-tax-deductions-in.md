@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR जमा करने से पहले
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to ensure all your ITR documentation is accurate. The tax authorities are tightening scrutiny on deductions, so let's double-check your claims to avoid any unnecessary penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप सुनिश्चित करें कि आपके ITR के सभी दस्तावेज सटीक हों। टैक्स अधिकारी अब कटौती के दावों की कड़ी जांच कर रहे हैं, इसलिए किसी भी अनावश्यक जुर्माने से बचने के लिए आइए अपने दावों की दोबारा जांच कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to offer tax-filing assistance or review services to your clients, positioning yourself as a trusted partner in compliance."
-advisor_opportunity_hi:   "इसे अपने ग्राहकों को टैक्स फाइलिंग सहायता या समीक्षा सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें, और अनुपालन में एक विश्वसनीय भागीदार के रूप में अपनी स्थिति मजबूत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

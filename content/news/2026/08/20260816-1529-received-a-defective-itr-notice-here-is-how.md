@@ -33,10 +33,6 @@ action_command_hi:  "आयकर ई-फाइलिंग पोर्टल �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have received a defective return notice, please share it with us immediately so we can review the discrepancy and file the response on time."
-advisor_talking_point_hi: "यदि आपको दोषपूर्ण रिटर्न का नोटिस मिला है, तो कृपया इसे तुरंत हमारे साथ साझा करें ताकि हम विसंगति की समीक्षा कर सकें और समय पर जवाब दाखिल कर सकें।"
-advisor_opportunity_en:   "Offer tax filing review services to clients to ensure their ITRs are error-free and compliant."
-advisor_opportunity_hi:   "ग्राहकों को कर फाइलिंग समीक्षा सेवाएं प्रदान करें ताकि यह सुनिश्चित हो सके कि उनके ITR त्रुटि-मुक्त और अनुपालन के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

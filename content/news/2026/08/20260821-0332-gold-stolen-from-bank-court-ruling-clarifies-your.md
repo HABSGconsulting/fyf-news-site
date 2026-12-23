@@ -32,10 +32,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "A recent court ruling confirms banks are fully liable for pledged gold. It's a good time to ensure your loan documentation is secure."
-advisor_talking_point_hi: "हाल ही के एक कोर्ट के फैसले ने पुष्टि की है कि गिरवी रखे सोने के लिए बैंक पूरी तरह उत्तरदायी हैं। यह सुनिश्चित करने का अच्छा समय है कि आपके लोन के दस्तावेज सुरक्षित हैं।"
-advisor_opportunity_en:   "Educate clients on the importance of maintaining proper documentation for all collateralized assets."
-advisor_opportunity_hi:   "ग्राहकों को सभी गिरवी रखी गई संपत्तियों के लिए उचित दस्तावेज बनाए रखने के महत्व के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

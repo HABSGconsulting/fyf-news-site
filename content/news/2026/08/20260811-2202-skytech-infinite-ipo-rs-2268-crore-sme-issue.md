@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Skytech Infinite is entering the market on August 14; it's an SME IPO, so please keep the liquidity and risk factors in mind."
-advisor_talking_point_hi: "Skytech Infinite 14 अगस्त को बाजार में आ रही है; यह एक SME IPO है, इसलिए कृपया लिक्विडिटी और रिस्क फैक्टर्स को ध्यान में रखें।"
-advisor_opportunity_en:   "Educate clients on the difference between mainboard and SME IPOs, specifically regarding lot sizes and liquidity risks."
-advisor_opportunity_hi:   "क्लाइंट्स को मेनबोर्ड और SME IPO के बीच के अंतर के बारे में शिक्षित करें, विशेष रूप से लॉट साइज और लिक्विडिटी रिस्क के संबंध में।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

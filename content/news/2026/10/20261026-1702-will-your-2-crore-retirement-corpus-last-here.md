@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान खर्चों औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing retirement projections recently. If you'd like to see how your current corpus aligns with your goals, let's schedule a brief call to run the numbers."
-advisor_talking_point_hi: "मैं हाल ही में रिटायरमेंट प्रोजेक्शन की समीक्षा कर रहा था। यदि आप यह देखना चाहते हैं कि आपका वर्तमान फंड आपके लक्ष्यों के साथ कैसे मेल खाता है, तो चलिए एक कॉल शेड्यूल करते हैं।"
-advisor_opportunity_en:   "This is a perfect hook to initiate a comprehensive financial planning discussion and identify potential gaps in their retirement savings."
-advisor_opportunity_hi:   "यह व्यापक वित्तीय योजना पर चर्चा शुरू करने और रिटायरमेंट बचत में संभावित कमियों की पहचान करने का एक बेहतरीन मौका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

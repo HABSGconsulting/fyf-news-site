@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming EPFO rule changes. These updates aim to provide more flexibility in how you access your retirement savings."
-advisor_talking_point_hi: "मैं आपको EPFO के नए नियमों के बारे में बताना चाहता था। ये बदलाव आपके रिटायरमेंट फंड को निकालने के तरीके में अधिक लचीलापन लाएंगे।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss holistic retirement planning beyond just EPFO, emphasizing the need for a diversified portfolio."
-advisor_opportunity_hi:   "इसे एक बातचीत की शुरुआत के रूप में उपयोग करें ताकि आप क्लाइंट्स के साथ EPFO से परे रिटायरमेंट प्लानिंग और पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

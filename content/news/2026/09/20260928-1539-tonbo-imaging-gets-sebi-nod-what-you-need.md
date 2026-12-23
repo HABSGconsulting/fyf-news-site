@@ -33,10 +33,6 @@ action_command_hi:  "निवेश पर विचार करने से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Tonbo Imaging has received SEBI approval for its IPO. If you are interested in the defence sector, we should wait for the RHP to evaluate the valuation before making any decisions."
-advisor_talking_point_hi: "Tonbo Imaging को अपने IPO के लिए SEBI की मंजूरी मिल गई है। यदि आप डिफेंस सेक्टर में रुचि रखते हैं, तो हमें कोई भी निर्णय लेने से पहले वैल्यूएशन का मूल्यांकन करने के लिए RHP का इंतजार करना चाहिए।"
-advisor_opportunity_en:   "Use this to engage clients interested in the defence theme and prepare them for upcoming IPO analysis."
-advisor_opportunity_hi:   "इसका उपयोग डिफेंस थीम में रुचि रखने वाले क्लाइंट्स के साथ जुड़ने और उन्हें आगामी IPO विश्लेषण के लिए तैयार करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

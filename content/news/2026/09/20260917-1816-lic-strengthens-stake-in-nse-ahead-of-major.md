@@ -33,10 +33,6 @@ action_command_hi:  "भारतीय एक्सचेंज सेक्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The NSE anchor round signals strong institutional confidence in Indian market infrastructure. It is a positive indicator for the broader financial services sector."
-advisor_talking_point_hi: "NSE का एंकर राउंड भारतीय मार्केट इंफ्रास्ट्रक्चर में मजबूत संस्थागत विश्वास का संकेत देता है। यह व्यापक वित्तीय सेवा क्षेत्र के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this as a talking point to explain the growth of India's financialization and the importance of market infrastructure stocks to HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को भारत के फाइनेंशियलाइजेशन और मार्केट इंफ्रास्ट्रक्चर स्टॉक्स के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

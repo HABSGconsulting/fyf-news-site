@@ -33,10 +33,6 @@ action_command_hi:  "संपत्ति बेचने से पहले �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent Supreme Court clarification regarding ancestral property, as it might impact your estate planning or property sale decisions. It provides clearer guidelines on when you can act independently with inherited assets."
-advisor_talking_point_hi: "मैं आपको पैतृक संपत्ति पर सुप्रीम कोर्ट के इस हालिया स्पष्टीकरण के बारे में बताना चाहता था, क्योंकि यह आपकी एस्टेट प्लानिंग या संपत्ति बेचने के निर्णयों को प्रभावित कर सकता है। यह स्पष्ट दिशा-निर्देश देता है कि आप विरासत में मिली संपत्ति के साथ कब स्वतंत्र रूप से निर्णय ले सकते हैं।"
-advisor_opportunity_en:   "Use this update to initiate conversations about estate planning and succession with your HNI clients who hold significant land assets."
-advisor_opportunity_hi:   "अपने उन HNI क्लाइंट्स के साथ एस्टेट प्लानिंग और उत्तराधिकार पर चर्चा शुरू करने के लिए इस अपडेट का उपयोग करें जिनके पास बड़ी मात्रा में भूमि संपत्ति है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

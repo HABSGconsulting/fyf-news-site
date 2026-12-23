@@ -33,10 +33,6 @@ action_command_hi:  "नई यूटिलिटी सुविधाओं �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The ITR-5 utilities for the new assessment year are out. Let's start organizing your financial data early to avoid last-minute filing pressure."
-advisor_talking_point_hi: "नए असेसमेंट ईयर के लिए ITR-5 यूटिलिटीज आ गई हैं। आइए अंतिम समय के दबाव से बचने के लिए अभी से अपने वित्तीय डेटा को व्यवस्थित करना शुरू करें।"
-advisor_opportunity_en:   "Proactively reach out to business clients to schedule their tax planning and filing sessions, positioning yourself as a value-added partner."
-advisor_opportunity_hi:   "अपने बिजनेस क्लाइंट्स से संपर्क करके उनकी टैक्स प्लानिंग और फाइलिंग सत्रों को शेड्यूल करें, और खुद को एक वैल्यू-एडेड पार्टनर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

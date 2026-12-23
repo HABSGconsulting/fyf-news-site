@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपका एरियर बकाया ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This is a positive development for those relying on government pensions. If you or your family members are affected by such delays, this legal precedent is a strong basis for your claim."
-advisor_talking_point_hi: "सरकारी पेंशन पर निर्भर लोगों के लिए यह एक सकारात्मक खबर है। यदि आप या आपके परिवार के सदस्य ऐसी देरी से प्रभावित हैं, तो यह कानूनी मिसाल आपके दावे के लिए एक मजबूत आधार है।"
-advisor_opportunity_en:   "Help elderly clients or their families navigate the documentation required to claim these arrears effectively."
-advisor_opportunity_hi:   "बुजुर्ग क्लाइंट्स या उनके परिवारों को इन एरियर का दावा करने के लिए आवश्यक दस्तावेजों को व्यवस्थित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

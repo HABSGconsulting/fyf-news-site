@@ -34,10 +34,6 @@ action_command_hi:  "अपने कमोडिटी से जुड़े �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Global markets are reacting to China's manufacturing slowdown. I am monitoring our metal and commodity exposure closely to manage potential volatility."
-advisor_talking_point_hi: "ग्लोबल मार्केट चीन की मैन्युफैक्चरिंग सुस्ती पर प्रतिक्रिया दे रहे हैं। मैं संभावित उतार-चढ़ाव को मैनेज करने के लिए हमारे मेटल और कमोडिटी एक्सपोजर पर बारीकी से नजर रख रहा हूं।"
-advisor_opportunity_en:   "Proactively reach out to clients with high exposure to cyclical metal stocks to reiterate the importance of portfolio diversification."
-advisor_opportunity_hi:   "साइक्लिकल मेटल स्टॉक्स में अधिक एक्सपोजर वाले क्लाइंट्स से संपर्क करें और उन्हें पोर्टफोलियो डाइवर्सिफिकेशन के महत्व के बारे में याद दिलाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

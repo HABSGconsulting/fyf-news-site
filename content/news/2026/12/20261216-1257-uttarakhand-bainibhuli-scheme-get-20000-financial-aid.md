@@ -33,10 +33,6 @@ action_command_hi:  "सरकारी पोर्टल के माध्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have clients or family in Uttarakhand involved in self-help groups, please ensure they are aware of the Baini-Bhuli scheme to claim their benefits."
-advisor_talking_point_hi: "यदि आपके कोई क्लाइंट या परिवार के सदस्य उत्तराखंड में स्वयं सहायता समूहों से जुड़े हैं, तो कृपया सुनिश्चित करें कि उन्हें 'बैनी-भुली' योजना के लाभों के बारे में पता हो ताकि वे इसका दावा कर सकें।"
-advisor_opportunity_en:   "Help your clients navigate the documentation process for government schemes to build trust and long-term advisory value."
-advisor_opportunity_hi:   "सरकारी योजनाओं के लिए अपने क्लाइंट्स को डॉक्यूमेंटेशन प्रक्रिया में मदद करें, इससे विश्वास बढ़ता है और एडवाइजरी वैल्यू में सुधार होता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

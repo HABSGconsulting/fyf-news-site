@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक EPFO पोर्टल पर अ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have any young clients starting their careers, remind them to check their eligibility for the new EPFO incentive scheme."
-advisor_talking_point_hi: "यदि आपके कोई युवा क्लाइंट अपना करियर शुरू कर रहे हैं, तो उन्हें नई EPFO प्रोत्साहन योजना के लिए अपनी पात्रता जांचने की याद दिलाएं।"
-advisor_opportunity_en:   "This is a great touchpoint to initiate financial planning conversations with young professionals regarding their first savings and investments."
-advisor_opportunity_hi:   "युवा पेशेवरों के साथ उनकी पहली बचत और निवेश के बारे में वित्तीय योजना की बातचीत शुरू करने के लिए यह एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

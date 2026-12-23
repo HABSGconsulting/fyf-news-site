@@ -34,10 +34,6 @@ action_command_hi:  "इस NCD में निवेश करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new Muthoot FinCorp NCD issue for your consideration. While the yields are attractive, please ensure we balance this against your overall risk appetite for corporate debt."
-advisor_talking_point_hi: "मैं आपका ध्यान Muthoot FinCorp के नए NCD इश्यू की ओर दिलाना चाहता हूँ। हालांकि इसका यील्ड आकर्षक है, लेकिन हमें यह सुनिश्चित करना होगा कि यह आपके कॉर्पोरेट डेट रिस्क प्रोफाइल के अनुकूल हो।"
-advisor_opportunity_en:   "Use this to discuss the difference between secured NCDs and bank FDs with clients who are yield-hungry."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ चर्चा करने के लिए उपयोग करें जो अधिक यील्ड की तलाश में हैं और उन्हें सिक्योर्ड NCD और बैंक FD के बीच का अंतर समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

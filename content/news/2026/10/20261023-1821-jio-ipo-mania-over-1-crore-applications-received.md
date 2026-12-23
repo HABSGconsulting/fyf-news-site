@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी हाई-डिमांड IPO के
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the massive buzz around the Jio IPO, I want to remind you that popular issues don't always guarantee listing gains. Let's review your portfolio before you decide to commit capital to this IPO."
-advisor_talking_point_hi: "Jio IPO को लेकर मची भारी हलचल के बीच, मैं आपको याद दिलाना चाहता हूँ कि लोकप्रिय इश्यू हमेशा लिस्टिंग गेन्स की गारंटी नहीं देते। इस IPO में पूंजी लगाने का निर्णय लेने से पहले आइए अपने पोर्टफोलियो की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on IPO analysis versus long-term fundamental investing."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO एनालिसिस और लॉन्ग-टर्म फंडामेंटल इन्वेस्टिंग के बीच का अंतर समझाने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

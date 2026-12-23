@@ -36,10 +36,6 @@ action_command_hi:  "आप अपने Aadhaar का सामान्य �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that UIDAI is proactively upgrading Aadhaar security to quantum-proof standards. It’s a great sign that our digital infrastructure is staying ahead of future risks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि UIDAI Aadhaar की सुरक्षा को क्वांटम-प्रूफ मानकों के साथ अपडेट कर रहा है। यह एक अच्छा संकेत है कि हमारा डिजिटल इंफ्रास्ट्रक्चर भविष्य के खतरों से निपटने के लिए तैयार हो रहा है।"
-advisor_opportunity_en:   "Use this to reassure clients about the safety of digital KYC processes when discussing the security of their investment accounts."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ इन्वेस्टमेंट अकाउंट्स की सुरक्षा पर चर्चा करते समय, डिजिटल KYC प्रक्रियाओं की मजबूती के बारे में उन्हें आश्वस्त करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

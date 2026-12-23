@@ -36,10 +36,6 @@ action_command_hi:  "विमानन, पेंट्स और लॉजि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent surge in crude oil prices due to geopolitical tensions. We are monitoring how this might impact inflation and your portfolio's oil-sensitive holdings."
-advisor_talking_point_hi: "मैं आपको कच्चे तेल की कीमतों में हालिया उछाल के बारे में सचेत करना चाहता था। हम इस बात पर नजर रख रहे हैं कि यह महंगाई और आपके पोर्टफोलियो के तेल-संवेदनशील निवेशों को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this volatility to discuss defensive asset allocation and the importance of diversification in sectors less impacted by energy costs."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग रक्षात्मक एसेट एलोकेशन और ऊर्जा लागत से कम प्रभावित होने वाले क्षेत्रों में विविधीकरण के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन का निर्ण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Molbio Diagnostics has successfully completed its anchor book round, which is a positive signal for the upcoming IPO. If you are considering this for your portfolio, let's review the prospectus together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Molbio Diagnostics ने अपना एंकर बुक राउंड सफलतापूर्वक पूरा कर लिया है, जो आगामी IPO के लिए एक सकारात्मक संकेत है। यदि आप इसे अपने portfolio के लिए देख रहे हैं, तो आइए साथ मिलकर इसके prospectus की समीक्षा करें।"
-advisor_opportunity_en:   "Use this update to initiate a conversation with clients about their IPO strategy and risk appetite for new listings."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स के साथ उनके IPO स्ट्रैटेजी और नई लिस्टिंग के लिए रिस्क लेने की क्षमता पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक DRHP फाइलिंग से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Victura Technologies is exploring an IPO. We will track the DRHP filing to see if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Victura Technologies IPO लाने की योजना बना रही है। हम इसके DRHP फाइलिंग पर नजर रखेंगे ताकि देख सकें कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this to discuss sector-specific allocation with clients who have an appetite for primary market offerings."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ सेक्टर-विशिष्ट आवंटन पर चर्चा करने के लिए करें जो प्राइमरी मार्केट में निवेश करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

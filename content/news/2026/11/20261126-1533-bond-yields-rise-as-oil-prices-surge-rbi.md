@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising oil prices are putting pressure on bond yields. We are keeping a close watch on the upcoming RBI policy for any shifts in interest rate trajectory."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि तेल की बढ़ती कीमतों का असर बॉन्ड यील्ड पर पड़ रहा है। हम RBI की आगामी पॉलिसी पर नज़र रखे हुए हैं ताकि ब्याज दरों में किसी भी बदलाव का सही आकलन कर सकें।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of dynamic bond funds or liquid funds with clients who are overly exposed to long-duration gilt funds."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ डायनामिक बॉन्ड फंड्स या लिक्विड फंड्स के लाभों पर चर्चा करने के लिए करें, जिनका एक्सपोजर लॉन्ग-ड्यूरेशन गिल्ट फंड्स में बहुत अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

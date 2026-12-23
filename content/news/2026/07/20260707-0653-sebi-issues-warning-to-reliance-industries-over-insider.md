@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के आधिकारिक डिस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am tracking the SEBI warning issued to Reliance. While it is administrative, I will keep you updated if there are any material developments."
-advisor_talking_point_hi: "मैं Reliance को मिली SEBI की चेतावनी पर नजर रख रहा हूँ। हालाँकि यह एक प्रशासनिक मामला है, लेकिन अगर कोई बड़ी खबर आती है तो मैं आपको तुरंत सूचित करूँगा।"
-advisor_opportunity_en:   "Proactively reassure clients about the nature of the warning to prevent knee-jerk selling."
-advisor_opportunity_hi:   "क्लाइंट्स को चेतावनी की प्रकृति के बारे में आश्वस्त करें ताकि वे घबराहट में बिकवाली न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

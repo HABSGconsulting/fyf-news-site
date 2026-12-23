@@ -34,10 +34,6 @@ action_command_hi:  "अपने फंड मैनेजर की लाग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI has introduced new transparency norms regarding fund manager remuneration. I am monitoring these disclosures to ensure our selected funds continue to align with our performance and cost expectations."
-advisor_talking_point_hi: "SEBI ने फंड मैनेजर के वेतन के संबंध में पारदर्शिता के नए नियम पेश किए हैं। मैं इन खुलासों पर नजर रख रहा हूँ ताकि यह सुनिश्चित हो सके कि हमारे चुने हुए म्यूचुअल फंड हमारे प्रदर्शन और लागत अपेक्षाओं के अनुरूप बने रहें।"
-advisor_opportunity_en:   "Use this as a trust-building exercise by proactively sharing how these disclosures impact your fund selection process."
-advisor_opportunity_hi:   "इसका उपयोग विश्वास बनाने के लिए करें और सक्रिय रूप से साझा करें कि ये खुलासे आपकी फंड चयन प्रक्रिया को कैसे प्रभावित करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

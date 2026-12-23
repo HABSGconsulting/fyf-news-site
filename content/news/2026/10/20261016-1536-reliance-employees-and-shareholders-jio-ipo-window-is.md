@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming Jio IPO opportunities for Reliance shareholders. It is a good time to review your current allocation to the conglomerate."
-advisor_talking_point_hi: "मैं आपको Jio IPO के अवसरों के बारे में बताना चाहता था जो Reliance शेयरधारकों के लिए आ रहे हैं। अपने मौजूदा पोर्टफोलियो की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this event to discuss portfolio diversification with clients who are heavily overweight on Reliance stock."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के लिए करें जिनका Reliance स्टॉक में बहुत अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अपेक्षित भुगतान �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the recent High Court order regarding the release of DA arrears for Punjab government employees. If you are expecting these funds, let's discuss how to deploy this lump sum efficiently into your portfolio."
-advisor_talking_point_hi: "मैं पंजाब सरकार के कर्मचारियों के लिए DA बकाया जारी करने के हालिया हाई कोर्ट आदेश के बारे में बताना चाहता था। यदि आप इस राशि की उम्मीद कर रहे हैं, तो आइए चर्चा करें कि इस एकमुश्त राशि को आपके पोर्टफोलियो में कुशलतापूर्वक कैसे निवेश किया जाए।"
-advisor_opportunity_en:   "Use this liquidity event to re-engage with clients who are state employees and discuss topping up their SIPs or NPS contributions."
-advisor_opportunity_hi:   "इस लिक्विडिटी इवेंट का उपयोग उन क्लाइंट्स के साथ फिर से जुड़ने के लिए करें जो राज्य सरकार के कर्मचारी हैं, और उनके SIP या NPS योगदान को बढ़ाने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक e-filing पोर्टल से
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the ITR-5 and ITR-7 Excel utilities are now live. If your business or trust falls under these categories, let's ensure we get the documentation ready well before the 31 August deadline."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि ITR-5 और ITR-7 के लिए Excel यूटिलिटी अब live है। यदि आपका business या trust इन श्रेणियों में आता है, तो आइए 31 August की समय सीमा से पहले अपना दस्तावेजीकरण तैयार कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to business clients and offer assistance in coordinating with their auditors for timely ITR filing."
-advisor_opportunity_hi:   "इसे अपने business clients से संपर्क करने के अवसर के रूप में उपयोग करें और समय पर ITR फाइलिंग के लिए उनके ऑडिटर्स के साथ समन्वय करने में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

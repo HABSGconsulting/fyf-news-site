@@ -33,10 +33,6 @@ action_command_hi:  "अपने डीमैट अकाउंट में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that Wiscon Industries lists today. If you were allotted shares, monitor the price action closely during the first hour of trade."
-advisor_talking_point_hi: "मैं आपको अपडेट करना चाहता था कि Wiscon Industries आज लिस्ट हो रहा है। यदि आपको शेयर अलॉट हुए हैं, तो ट्रेड के पहले घंटे के दौरान प्राइस मूवमेंट पर बारीकी से नजर रखें।"
-advisor_opportunity_en:   "Use this listing to discuss the risks and liquidity constraints of SME IPOs with clients who show interest in high-risk small-cap bets."
-advisor_opportunity_hi:   "इस लिस्टिंग का उपयोग उन क्लाइंट्स के साथ SME IPO के जोखिमों और लिक्विडिटी की बाधाओं पर चर्चा करने के लिए करें जो हाई-रिस्क स्मॉल-कैप दांव में रुचि दिखाते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

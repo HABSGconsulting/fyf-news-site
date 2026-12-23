@@ -34,10 +34,6 @@ action_command_hi:  "अपने कैपिटल एलोकेशन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The NSE IPO has received Sebi approval. This is a significant development for the Indian markets, and we should keep an eye on the valuation as details emerge."
-advisor_talking_point_hi: "NSE IPO को Sebi की मंजूरी मिल गई है। भारतीय बाजारों के लिए यह एक महत्वपूर्ण घटना है, और जैसे-जैसे विवरण सामने आएंगे, हमें इसके वैल्यूएशन पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Position yourself as an expert by providing a comparative analysis of NSE versus other global exchange listings for your HNI clients."
-advisor_opportunity_hi:   "अपने HNI क्लाइंट्स के लिए NSE और अन्य ग्लोबल एक्सचेंज लिस्टिंग्स का तुलनात्मक विश्लेषण प्रदान करके खुद को एक विशेषज्ञ के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

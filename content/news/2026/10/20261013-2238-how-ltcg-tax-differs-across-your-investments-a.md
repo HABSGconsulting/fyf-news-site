@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've put together a quick summary of how LTCG tax applies to different assets in your portfolio. Understanding these nuances helps us keep your investments tax-efficient."
-advisor_talking_point_hi: "मैंने आपके पोर्टफोलियो में अलग-अलग एसेट्स पर LTCG टैक्स कैसे लागू होता है, इसका एक संक्षिप्त सारांश तैयार किया है। इन बारीकियों को समझने से हमें आपके निवेश को टैक्स-एफिशिएंट रखने में मदद मिलती है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review meeting to discuss tax-loss harvesting or asset rebalancing."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो समीक्षा मीटिंग शुरू करने के लिए करें ताकि टैक्स-लॉस हार्वेस्टिंग या एसेट रीबैलेंसिंग पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

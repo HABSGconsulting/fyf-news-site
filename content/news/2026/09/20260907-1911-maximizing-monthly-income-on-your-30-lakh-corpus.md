@@ -34,10 +34,6 @@ action_command_hi:  "अपना पैसा निवेश करने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this comparison for your retirement corpus. It is important to balance liquidity needs with the higher yields offered by government-backed schemes."
-advisor_talking_point_hi: "मैं आपके रिटायरमेंट फंड के लिए यह तुलना साझा करना चाहता था। सरकारी योजनाओं के उच्च रिटर्न और आपकी लिक्विडिटी की जरूरतों के बीच संतुलन बनाना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this data to review your client's retirement bucket strategy and optimize their monthly cash flow."
-advisor_opportunity_hi:   "इस डेटा का उपयोग अपने क्लाइंट की रिटायरमेंट बकेट रणनीति की समीक्षा करने और उनके मासिक कैश फ्लो को बेहतर बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

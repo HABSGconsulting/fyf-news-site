@@ -34,10 +34,6 @@ action_command_hi:  "अपने NPS अकाउंट में लॉग-इ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that NPS rules are changing on December 1. It is a good time to review your retirement portfolio and ensure your account details are updated."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 1 दिसंबर से NPS के नियमों में बदलाव हो रहे हैं। यह आपके रिटायरमेंट पोर्टफोलियो की समीक्षा करने और अकाउंट डिटेल्स को अपडेट करने का सही समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' retirement planning and ensure their NPS contributions are aligned with their long-term goals."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स की रिटायरमेंट प्लानिंग की समीक्षा करने के लिए करें और सुनिश्चित करें कि उनका NPS योगदान उनके दीर्घकालिक लक्ष्यों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

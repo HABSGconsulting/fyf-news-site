@@ -33,10 +33,6 @@ action_command_hi:  "अपने बिल्डर-बायर एग्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this Allahabad HC ruling for you; if you've faced possession delays, this confirms that accepting the keys doesn't waive your right to claim interest."
-advisor_talking_point_hi: "मैं आपको इलाहाबाद हाई कोर्ट के इस फैसले के बारे में बताना चाहता था; यदि आपको फ्लैट मिलने में देरी हुई है, तो यह स्पष्ट है कि पजेशन लेने के बाद भी आप ब्याज का दावा कर सकते हैं।"
-advisor_opportunity_en:   "Use this to reach out to clients who have recently moved into new homes to see if they faced delays and need guidance on legal recourse."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने हाल ही में नए घरों में प्रवेश किया है, ताकि यह पता चल सके कि क्या उन्हें देरी का सामना करना पड़ा और उन्हें कानूनी सहायता की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

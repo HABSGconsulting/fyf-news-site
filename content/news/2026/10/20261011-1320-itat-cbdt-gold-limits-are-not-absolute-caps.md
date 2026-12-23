@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स फाइलिंग के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "A recent ITAT ruling provides clarity that CBDT gold limits aren't absolute. It's a good reminder to keep your family's gold acquisition records organized to avoid unnecessary tax scrutiny."
-advisor_talking_point_hi: "ITAT का एक हालिया फैसला स्पष्ट करता है कि CBDT की गोल्ड लिमिट्स अंतिम नहीं हैं। यह याद रखने का अच्छा समय है कि अनावश्यक टैक्स जांच से बचने के लिए अपने परिवार के सोने की खरीद के रिकॉर्ड व्यवस्थित रखें।"
-advisor_opportunity_en:   "Use this to advise clients on organizing their family asset documentation for tax compliance."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को टैक्स अनुपालन के लिए अपने पारिवारिक एसेट दस्तावेजों को व्यवस्थित करने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

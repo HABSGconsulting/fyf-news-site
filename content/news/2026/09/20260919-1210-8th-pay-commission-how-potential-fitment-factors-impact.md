@@ -32,10 +32,6 @@ action_command_hi:  "संभावित सैलरी बढ़ोतरी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission discussions gaining momentum, let's review your financial plan to ensure we are ready to optimize any potential salary hike."
-advisor_talking_point_hi: "8वें वेतन आयोग की चर्चाओं के साथ, आइए अपने फाइनेंशियल प्लान की समीक्षा करें ताकि हम किसी भी संभावित सैलरी बढ़ोतरी का सही उपयोग कर सकें।"
-advisor_opportunity_en:   "Reach out to government employee clients to proactively plan for increased SIPs or tax-saving investments once the hike is announced."
-advisor_opportunity_hi:   "वेतन वृद्धि की घोषणा होने के बाद SIP बढ़ाने या टैक्स-सेविंग निवेश की योजना बनाने के लिए सरकारी कर्मचारियों से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

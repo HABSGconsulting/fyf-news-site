@@ -35,10 +35,6 @@ action_command_hi:  "अपनी लॉन्ग-टर्म इन्वे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in the closing auction. It was a technical glitch, not a fundamental shift, so please stay calm and stick to your SIPs."
-advisor_talking_point_hi: "मैं हाल ही में क्लोजिंग ऑक्शन में आई अस्थिरता के बारे में बताना चाहता था। यह एक तकनीकी खराबी थी, न कि बाजार के फंडामेंटल्स में कोई बदलाव, इसलिए कृपया शांत रहें और अपनी SIP जारी रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to reinforce the importance of long-term asset allocation over short-term market noise."
-advisor_opportunity_hi:   "इस मौके का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि बाजार के शोर के बजाय लॉन्ग-टर्म एसेट एलोकेशन पर ध्यान देना क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

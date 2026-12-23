@@ -34,10 +34,6 @@ action_command_hi:  "अपनी इक्विटी पोजीशन म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the recent spike in oil prices, we may see increased market volatility. I suggest we stick to our long-term asset allocation plan."
-advisor_talking_point_hi: "तेल की कीमतों में हालिया उछाल को देखते हुए, हम बाजार में अधिक अस्थिरता देख सकते हैं। मेरा सुझाव है कि हम अपनी लॉन्ग-टर्म एसेट एलोकेशन योजना पर टिके रहें।"
-advisor_opportunity_en:   "Reach out to business owner clients to discuss hedging strategies for fuel-intensive operations."
-advisor_opportunity_hi:   "ईंधन-गहन ऑपरेशन्स के लिए हेजिंग रणनीतियों पर चर्चा करने के लिए अपने बिजनेस ओनर ग्राहकों से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

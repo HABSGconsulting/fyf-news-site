@@ -32,10 +32,6 @@ action_command_hi:  "अंतिम समय की तकनीकी सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government is taking portal stability seriously this year. Please share your documents early so we can file your ITR well before the deadline."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सरकार इस साल पोर्टल की स्थिरता को लेकर गंभीर है। कृपया अपने दस्तावेज़ जल्दी साझा करें ताकि हम डेडलाइन से काफी पहले आपका ITR फाइल कर सकें।"
-advisor_opportunity_en:   "Use this as a nudge to get clients to submit their tax documents early, streamlining your filing workflow."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को अपने टैक्स दस्तावेज़ जल्दी जमा करने के लिए प्रेरित करने हेतु करें, जिससे आपकी फाइलिंग प्रक्रिया आसान हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

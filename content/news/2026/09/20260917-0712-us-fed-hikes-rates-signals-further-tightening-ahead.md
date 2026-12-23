@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The US Fed's rate hike is a reminder that global monetary policy remains tight. I am monitoring its impact on our debt holdings and will suggest rebalancing if necessary."
-advisor_talking_point_hi: "US Fed द्वारा ब्याज दरों में बढ़ोतरी इस बात का संकेत है कि ग्लोबल monetary policy अभी भी सख्त बनी हुई है। मैं हमारी डेट होल्डिंग्स पर इसके प्रभाव की निगरानी कर रहा हूं और जरूरत पड़ने पर रीबैलेंसिंग का सुझाव दूंगा।"
-advisor_opportunity_en:   "Use this to discuss the importance of duration management in debt funds and the benefits of global diversification."
-advisor_opportunity_hi:   "इसका उपयोग डेट फंड्स में ड्यूरेशन मैनेजमेंट के महत्व और ग्लोबल डायवर्सिफिकेशन के लाभों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in global tech stocks. It's a good time to ensure your portfolio remains diversified across sectors rather than being over-indexed to AI themes."
-advisor_talking_point_hi: "मैं हाल ही में ग्लोबल टेक स्टॉक्स में आई अस्थिरता के बारे में बताना चाहता था। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो केवल AI थीम्स पर केंद्रित न होकर विभिन्न सेक्टर्स में डायवर्सिफाइड रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of asset allocation and rebalancing with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ एसेट एलोकेशन और रीबैलेंसिंग के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो की क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing the Q1 earnings, and while revenue growth is robust, margin pressure remains a key theme. I am monitoring your portfolio holdings for cost-management efficiency."
-advisor_talking_point_hi: "मैं Q1 नतीजों की समीक्षा कर रहा हूँ, और रेवेन्यू ग्रोथ तो अच्छी है, लेकिन मार्जिन का दबाव एक मुख्य विषय बना हुआ है। मैं आपके पोर्टफोलियो की कंपनियों की कॉस्ट-मैनेजमेंट दक्षता पर नजर रख रहा हूँ।"
-advisor_opportunity_en:   "Use these insights to discuss portfolio diversification with clients who are over-exposed to sectors facing high margin pressure."
-advisor_opportunity_hi:   "इन जानकारियों का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के लिए करें, जिनका निवेश उन सेक्टरों में ज्यादा है जहाँ मार्जिन का दबाव अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

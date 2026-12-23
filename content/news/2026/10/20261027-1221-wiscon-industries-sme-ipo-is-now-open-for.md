@@ -34,10 +34,6 @@ action_command_hi:  "IPO में आवेदन करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Wiscon Industries SME IPO is now open. Please review the prospectus carefully as SME IPOs carry higher liquidity risks compared to mainboard issues."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Wiscon Industries का SME IPO अब खुला है। कृपया प्रॉस्पेक्टस को ध्यान से देखें क्योंकि SME IPO में मुख्य बोर्ड इश्यू की तुलना में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the risk-reward profile of SME IPOs versus traditional mutual fund investments."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO और पारंपरिक mutual fund निवेश के रिस्क-रिवॉर्ड प्रोफाइल के बीच अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

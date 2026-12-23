@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR फाइलिंग प्रोसे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a small but important update for your upcoming tax filing: the Income Tax Department now requires a secondary address in your ITR. Please ensure you have these details handy when we prepare your returns."
-advisor_talking_point_hi: "मैं आपको आगामी ITR फाइलिंग के लिए एक छोटा लेकिन महत्वपूर्ण अपडेट देना चाहता था: Income Tax Department ने अब ITR में सेकेंडरी एड्रेस देना अनिवार्य कर दिया है। कृपया सुनिश्चित करें कि जब हम आपका रिटर्न तैयार करें, तो ये विवरण आपके पास हों।"
-advisor_opportunity_en:   "Use this update as a touchpoint to initiate early tax planning conversations with your clients for the upcoming financial year."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स के साथ आगामी फाइनेंशियल ईयर के लिए टैक्स प्लानिंग पर चर्चा शुरू करने के एक अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

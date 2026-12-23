@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में SM
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in GSM Foils due to the unfortunate management incident. If you hold this stock, let's discuss your risk exposure during our next review."
-advisor_talking_point_hi: "मैं आपको GSM Foils में हुई दुर्भाग्यपूर्ण घटना और उसके कारण शेयर में आई गिरावट के बारे में सूचित करना चाहता था। यदि आपके पास यह शेयर है, तो आइए हम अपनी अगली समीक्षा में आपके रिस्क एक्सपोजर पर चर्चा करें।"
-advisor_opportunity_en:   "Use this event to educate clients on the risks of SME stocks and the importance of diversification beyond small-cap names."
-advisor_opportunity_hi:   "इस घटना का उपयोग क्लाइंट्स को SME स्टॉक्स के जोखिमों और स्मॉल-कैप से परे डायवर्सिफिकेशन के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

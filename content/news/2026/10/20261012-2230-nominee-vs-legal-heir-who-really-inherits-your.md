@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing client files and noticed some nomination details might be outdated. It is a good time to ensure your records are current to simplify the transmission process for your family."
-advisor_talking_point_hi: "मैंने क्लाइंट फाइलों की समीक्षा की है और पाया है कि कुछ नॉमिनेशन विवरण पुराने हो सकते हैं। अपने परिवार के लिए प्रक्रिया को सरल बनाने हेतु रिकॉर्ड को अपडेट करने का यह सही समय है।"
-advisor_opportunity_en:   "Offer a 'Portfolio Audit' service to clients to check nomination status and help them draft a simple will."
-advisor_opportunity_hi:   "ग्राहकों को 'पोर्टफोलियो ऑडिट' सेवा प्रदान करें ताकि उनके नॉमिनेशन स्टेटस की जांच हो सके और उन्हें वसीयत बनाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

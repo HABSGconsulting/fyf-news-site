@@ -33,10 +33,6 @@ action_command_hi:  "क्लोजिंग प्राइस मैकेन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio stability: SEBI has officially confirmed that the new closing auction system is robust and free from manipulation. This ensures your index fund NAVs remain accurate."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है: SEBI ने आधिकारिक तौर पर पुष्टि की है कि नया क्लोजिंग ऑक्शन सिस्टम मजबूत है और इसमें कोई हेरफेर नहीं है। यह सुनिश्चित करता है कि आपके इंडेक्स फंड की NAV सटीक बनी रहे।"
-advisor_opportunity_en:   "Reassure clients who were concerned about market news headlines regarding CAS, reinforcing the regulator's role in maintaining market fairness."
-advisor_opportunity_hi:   "उन क्लाइंट्स को आश्वस्त करें जो CAS से जुड़ी खबरों को लेकर चिंतित थे, और मार्केट की निष्पक्षता बनाए रखने में रेगुलेटर की भूमिका को दोहराएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

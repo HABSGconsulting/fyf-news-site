@@ -32,10 +32,6 @@ action_command_hi:  "अपने SGB सर्टिफिकेट सीर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the new RBI SGB redemption calendar. If you are considering liquidating any of your gold holdings for upcoming goals, let's review your specific tranches to see if they qualify for the 2026-27 window."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आपको RBI के नए SGB रिडेम्पशन कैलेंडर के बारे में जानकारी हो। यदि आप अपने किसी गोल्ड निवेश को भविष्य के लक्ष्यों के लिए लिक्विडेट करने पर विचार कर रहे हैं, तो आइए आपकी सीरीज की जांच करें कि क्या वे 2026-27 की विंडो के लिए पात्र हैं।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review with clients holding SGBs, helping them align their gold liquidity with upcoming financial goals."
-advisor_opportunity_hi:   "इसका उपयोग SGB रखने वाले क्लाइंट्स के साथ पोर्टफोलियो रिव्यू शुरू करने के लिए करें, ताकि उन्हें अपने गोल्ड निवेश को भविष्य के वित्तीय लक्ष्यों के साथ जोड़ने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

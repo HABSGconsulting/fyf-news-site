@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में PS
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government is moving ahead with its stake sale plan for PSU banks. This is a structural shift that may impact stock volatility in the banking sector."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि सरकार PSU बैंकों के लिए अपनी हिस्सेदारी बेचने की योजना पर आगे बढ़ रही है। यह एक स्ट्रक्चरल बदलाव है जो बैंकिंग सेक्टर में स्टॉक की अस्थिरता को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss portfolio diversification away from concentrated PSU bets if the client's risk profile warrants it."
-advisor_opportunity_hi:   "यदि क्लाइंट का रिस्क प्रोफाइल इसकी अनुमति देता है, तो इसे PSU शेयरों में केंद्रित निवेश से हटकर पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

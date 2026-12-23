@@ -34,10 +34,6 @@ action_command_hi:  "यह मूल्यांकन करें कि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Bernstein's recent report on PB Fintech highlights that cost rationalisation might offset regulatory impacts. It's a good time to assess if this fits your risk appetite."
-advisor_talking_point_hi: "PB Fintech पर Bernstein की हालिया रिपोर्ट बताती है कि कॉस्ट रेशनलाइजेशन रेगुलेटरी प्रभावों को कम कर सकता है। यह आकलन करने का अच्छा समय है कि क्या यह आपकी रिस्क क्षमता के अनुकूल है।"
-advisor_opportunity_en:   "Discuss the divergence between regulatory news and brokerage valuations with clients to help them make informed, non-emotional decisions."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ रेगुलेटरी खबरों और ब्रोकरेज वैल्यूएशन के बीच के अंतर पर चर्चा करें ताकि उन्हें सूचित और तर्कसंगत निर्णय लेने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

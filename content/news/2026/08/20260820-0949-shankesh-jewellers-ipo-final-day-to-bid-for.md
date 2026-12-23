@@ -34,10 +34,6 @@ action_command_hi:  "बाजार बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Shankesh Jewellers IPO closes today. Given the modest GMP, ensure your decision aligns with your long-term portfolio goals rather than just listing gains."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि Shankesh Jewellers IPO आज बंद हो रहा है। कम GMP को देखते हुए, सुनिश्चित करें कि आपका निर्णय केवल लिस्टिंग गेन्स के बजाय आपके लॉन्ग-टर्म पोर्टफोलियो लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's current IPO allocation strategy and ensure they aren't over-leveraging on small-cap issues."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट की IPO एलोकेशन रणनीति पर चर्चा करने के लिए करें और सुनिश्चित करें कि वे स्मॉल-कैप इश्यूज में जरूरत से ज्यादा जोखिम न ले रहे हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "बिना किसी अतिरिक्त शु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to reassure you that the upcoming UPI changes do not impose any costs on your personal transactions or SIP payments."
-advisor_talking_point_hi: "मैं आपको आश्वस्त करना चाहता हूँ कि आगामी UPI बदलावों का आपके व्यक्तिगत लेनदेन या SIP भुगतान पर कोई शुल्क नहीं लगेगा।"
-advisor_opportunity_en:   "Use this update to reinforce the reliability of digital payment infrastructure for your clients' financial planning."
-advisor_opportunity_hi:   "अपने ग्राहकों की वित्तीय योजना के लिए डिजिटल भुगतान इंफ्रास्ट्रक्चर की विश्वसनीयता को मजबूत करने के लिए इस अपडेट का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

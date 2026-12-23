@@ -33,10 +33,6 @@ action_command_hi:  "ट्रांजिशन अवधि के दौर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "BSE is entering the Nifty 50 index on September 30. This will lead to automatic buying by index funds."
-advisor_talking_point_hi: "BSE 30 सितंबर को Nifty 50 इंडेक्स में शामिल हो रहा है। इससे इंडेक्स फंड्स द्वारा ऑटोमैटिक खरीदारी होगी।"
-advisor_opportunity_en:   "Use this to explain the mechanics of index rebalancing to clients and why passive investing is a long-term strategy."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को इंडेक्स रीबैलेंसिंग की प्रक्रिया समझाने और यह बताने के लिए करें कि पैसिव इन्वेस्टिंग एक लॉन्ग-टर्म रणनीति क्यों है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

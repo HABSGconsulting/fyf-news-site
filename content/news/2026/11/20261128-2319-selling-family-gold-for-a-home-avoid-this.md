@@ -34,10 +34,6 @@ action_command_hi:  "विरासत में मिली सभी सं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT case regarding the sale of ancestral gold. Please ensure you have all documentation for inherited assets ready before planning any major property purchases."
-advisor_talking_point_hi: "मैं विरासत में मिले सोने की बिक्री से जुड़े हालिया ITAT मामले की ओर आपका ध्यान आकर्षित करना चाहता हूँ। कृपया किसी भी बड़ी संपत्ति की खरीदारी की योजना बनाने से पहले विरासत में मिली संपत्तियों के सभी दस्तावेज़ तैयार रखें।"
-advisor_opportunity_en:   "Use this case to initiate a 'financial health check' with clients, specifically focusing on documenting ancestral assets and tax planning for large asset liquidations."
-advisor_opportunity_hi:   "इस मामले का उपयोग ग्राहकों के साथ 'वित्तीय स्वास्थ्य जांच' शुरू करने के लिए करें, जिसमें विशेष रूप से विरासत में मिली संपत्तियों के दस्तावेजीकरण और बड़ी संपत्ति की बिक्री के लिए टैक्स प्लानिंग पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

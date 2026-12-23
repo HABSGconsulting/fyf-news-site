@@ -33,10 +33,6 @@ action_command_hi:  "जरूरी लेनदेन के लिए ने�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that IDBI Bank branches may see disruptions today due to the strike. Please rely on digital banking for any urgent transfers."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि हड़ताल के कारण आज IDBI Bank की शाखाओं में कामकाज प्रभावित हो सकता है। कृपया जरूरी लेनदेन के लिए डिजिटल बैंकिंग का उपयोग करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to encourage clients to adopt digital banking platforms for better convenience."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने ग्राहकों को बेहतर सुविधा के लिए डिजिटल बैंकिंग प्लेटफॉर्म अपनाने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

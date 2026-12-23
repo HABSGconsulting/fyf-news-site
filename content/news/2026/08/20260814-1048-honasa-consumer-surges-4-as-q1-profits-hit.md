@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के मूल उद्द�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q1 performance from Honasa Consumer. It is a good time to assess if your current position aligns with your long-term goals."
-advisor_talking_point_hi: "मैं Honasa Consumer के शानदार Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता था। यह सही समय है कि आप यह देखें कि क्या आपकी मौजूदा होल्डिंग आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this momentum to discuss portfolio rebalancing with clients who have high exposure to consumer discretionary stocks."
-advisor_opportunity_hi:   "इस तेजी का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें जिनका कंज्यूमर डिस्क्रिशनरी स्टॉक्स में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

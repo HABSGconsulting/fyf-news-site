@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंटरनेशनल म्यूचु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that rising US bond yields may cause some short-term volatility in international equity markets."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि US बॉन्ड यील्ड में बढ़ोतरी के कारण इंटरनेशनल इक्विटी मार्केट्स में थोड़ी शॉर्ट-टर्म अस्थिरता आ सकती है।"
-advisor_opportunity_en:   "Reassure clients about the importance of geographical diversification and the role of debt funds in hedging against global uncertainty."
-advisor_opportunity_hi:   "क्लाइंट्स को जियोग्राफिकल डायवर्सिफिकेशन के महत्व और ग्लोबल अनिश्चितता के खिलाफ डेट फंड्स की भूमिका के बारे में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

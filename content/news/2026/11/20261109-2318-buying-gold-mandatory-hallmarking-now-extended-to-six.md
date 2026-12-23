@@ -34,10 +34,6 @@ action_command_hi:  "सोना खरीदते समय हमेशा �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the government has expanded mandatory hallmarking to six more districts. If you are planning to buy physical gold, please ensure you check for the BIS hallmark and HUID code to protect your investment."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार ने छह और जिलों में अनिवार्य हॉलमार्किंग लागू कर दी है। यदि आप फिजिकल गोल्ड खरीदने की योजना बना रहे हैं, तो कृपया सुनिश्चित करें कि आप BIS हॉलमार्क और HUID कोड की जांच जरूर करें ताकि आपका निवेश सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on the purity risks of physical gold and pivot the conversation toward tax-efficient, transparent alternatives like Sovereign Gold Bonds (SGBs) or Gold ETFs."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को फिजिकल गोल्ड की शुद्धता से जुड़े जोखिमों के बारे में शिक्षित करने के लिए करें और उन्हें Sovereign Gold Bonds (SGBs) या Gold ETFs जैसे टैक्स-एफिशिएंट और पारदर्शी विकल्पों के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

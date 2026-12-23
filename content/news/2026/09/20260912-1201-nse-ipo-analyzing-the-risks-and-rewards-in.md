@@ -34,10 +34,6 @@ action_command_hi:  "बोली लगाने से पहले SEBI क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the NSE IPO RHP is out. It is a strong business, but we should carefully review the regulatory risks mentioned before deciding on an allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NSE IPO का RHP आ गया है। यह एक मजबूत बिजनेस है, लेकिन हमें एलोकेशन का फैसला लेने से पहले इसमें बताए गए रेगुलेटरी जोखिमों को ध्यान से देखना चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss IPO allocation strategies and risk management with your HNI clients."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ IPO एलोकेशन रणनीतियों और रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Juniper Green Energy IPO is opening on July 30. If you are interested in the renewable energy space, we should review the offer document to see if it aligns with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Juniper Green Energy का IPO 30 जुलाई से खुल रहा है। यदि आप रिन्यूएबल एनर्जी सेक्टर में रुचि रखते हैं, तो हमें इसके ऑफर डॉक्यूमेंट को देखना चाहिए कि क्या यह आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this IPO to initiate a conversation about sector-specific allocation in client portfolios. It is a good time to discuss the risk-reward profile of green energy investments."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट के पोर्टफोलियो में सेक्टर-स्पेसिफिक एलोकेशन पर चर्चा शुरू करने के लिए करें। ग्रीन एनर्जी निवेश के रिस्क-रिवॉर्ड प्रोफाइल पर बात करने का यह एक अच्छा समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

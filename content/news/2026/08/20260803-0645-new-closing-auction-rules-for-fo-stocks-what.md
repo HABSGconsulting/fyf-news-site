@@ -33,10 +33,6 @@ action_command_hi:  "नई ऑक्शन-आधारित प्राइ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that exchanges are changing the closing auction rules for F&O stocks. This is a positive move to reduce volatility in closing prices."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि एक्सचेंज F&O स्टॉक्स के लिए क्लोजिंग ऑक्शन नियमों में बदलाव कर रहे हैं। यह क्लोजिंग प्राइस में अस्थिरता कम करने के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to discuss market infrastructure improvements with your HNI clients who are active in the derivatives segment."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने उन HNI क्लाइंट्स के साथ बाजार के बुनियादी ढांचे में सुधार पर चर्चा करने के लिए करें जो डेरिवेटिव सेगमेंट में सक्रिय हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

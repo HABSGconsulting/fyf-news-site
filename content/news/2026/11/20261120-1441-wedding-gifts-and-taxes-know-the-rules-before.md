@@ -33,10 +33,6 @@ action_command_hi:  "महंगे तोहफों के लिए उच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the wedding season here, I wanted to share a quick reminder about the tax treatment of gifts to help you stay compliant."
-advisor_talking_point_hi: "शादी का सीजन शुरू हो चुका है, इसलिए मैं आपको तोहफों पर टैक्स के नियमों की एक छोटी सी जानकारी देना चाहता हूँ ताकि आप टैक्स नियमों का पालन कर सकें।"
-advisor_opportunity_en:   "Use this as a soft touchpoint to engage with younger clients who may be getting married or attending weddings."
-advisor_opportunity_hi:   "इसका उपयोग युवा क्लाइंट्स के साथ जुड़ने के लिए एक सॉफ्ट टचपॉइंट के रूप में करें, जो शायद शादी करने वाले हैं या शादियों में शामिल हो रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

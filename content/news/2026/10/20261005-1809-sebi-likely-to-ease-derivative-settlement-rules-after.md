@@ -34,10 +34,6 @@ action_command_hi:  "सेटलमेंट प्राइस कैलकु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is considering a shift back to VWAP for derivative settlements. This should reduce the extreme volatility we've seen on expiry days."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI डेरिवेटिव सेटलमेंट के लिए VWAP पर वापस जाने पर विचार कर रहा है। इससे एक्सपायरी डे पर देखी जाने वाली अत्यधिक अस्थिरता कम होनी चाहिए।"
-advisor_opportunity_en:   "Reach out to your active trading clients to discuss how this regulatory change impacts their risk management on expiry days."
-advisor_opportunity_hi:   "अपने सक्रिय ट्रेडिंग क्लाइंट्स से संपर्क करें और चर्चा करें कि यह नियामक बदलाव एक्सपायरी डे पर उनके रिस्क मैनेजमेंट को कैसे प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

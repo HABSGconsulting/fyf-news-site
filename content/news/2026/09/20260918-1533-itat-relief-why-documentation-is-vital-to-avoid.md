@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी संभावित जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing this recent ITAT case as a reminder of the importance of maintaining clean financial records. Always ensure your transactions are documented, especially if they involve family members."
-advisor_talking_point_hi: "मैं यह हालिया ITAT केस एक रिमाइंडर के रूप में साझा कर रहा हूँ कि साफ-सुथरे वित्तीय रिकॉर्ड रखना कितना महत्वपूर्ण है। हमेशा सुनिश्चित करें कि आपके लेनदेन प्रलेखित हों, विशेषकर यदि उनमें परिवार के सदस्य शामिल हों।"
-advisor_opportunity_en:   "Use this to advise business owners and HNI clients on the necessity of formalizing all family financial arrangements."
-advisor_opportunity_hi:   "इसका उपयोग बिजनेस मालिकों और HNI क्लाइंट्स को सभी पारिवारिक वित्तीय व्यवस्थाओं को औपचारिक बनाने की आवश्यकता पर सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

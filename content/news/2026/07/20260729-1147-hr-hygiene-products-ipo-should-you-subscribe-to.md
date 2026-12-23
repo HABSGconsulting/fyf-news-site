@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the H.R. Hygiene Products SME IPO is now open. Please review the risk profile of SME stocks before considering an application."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि H.R. Hygiene Products का SME IPO अब खुला है। कृपया आवेदन करने से पहले SME स्टॉक्स के रिस्क प्रोफाइल को ध्यान से समझ लें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the higher risk-reward profile of SME IPOs compared to mainboard issues."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को मुख्य बोर्ड इश्यू की तुलना में SME IPO के उच्च रिस्क-रिवॉर्ड प्रोफाइल के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

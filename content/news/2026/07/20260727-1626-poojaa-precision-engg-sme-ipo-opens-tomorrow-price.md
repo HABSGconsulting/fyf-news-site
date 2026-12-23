@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन के लिए आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Poojaa Precision Engg's SME IPO opens tomorrow. Please note that SME IPOs carry higher liquidity risks compared to mainboard issues."
-advisor_talking_point_hi: "Poojaa Precision Engg का SME IPO कल खुल रहा है। कृपया ध्यान दें कि मेनबोर्ड इश्यू की तुलना में SME IPO में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Advise clients on the risk-reward profile of SME IPOs versus traditional equity investments."
-advisor_opportunity_hi:   "क्लाइंट्स को पारंपरिक इक्विटी निवेश की तुलना में SME IPO के रिस्क-रिवॉर्ड प्रोफाइल के बारे में सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

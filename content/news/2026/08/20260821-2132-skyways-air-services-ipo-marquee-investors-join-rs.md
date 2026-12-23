@@ -33,10 +33,6 @@ action_command_hi:  "निवेश का निर्णय लेने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Skyways Air Services has attracted marquee names to its anchor book. Let's discuss if this fits your risk profile."
-advisor_talking_point_hi: "Skyways Air Services के एंकर बुक में बड़े नाम शामिल हुए हैं। आइए चर्चा करें कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Leverage this news to initiate a portfolio review for clients looking to diversify into logistics."
-advisor_opportunity_hi:   "लॉजिस्टिक्स में निवेश करने के इच्छुक क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के लिए इस खबर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

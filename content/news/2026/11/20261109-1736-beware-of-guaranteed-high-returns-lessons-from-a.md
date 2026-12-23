@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पूंजी निवेश करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing a recent report on a major investment fraud to remind you why we prioritize regulated, transparent investment avenues. Please avoid any scheme promising unrealistic monthly returns."
-advisor_talking_point_hi: "मैं एक बड़े निवेश फ्रॉड पर हालिया रिपोर्ट साझा कर रहा हूं ताकि आपको याद दिला सकूं कि हम विनियमित और पारदर्शी निवेश विकल्पों को प्राथमिकता क्यों देते हैं। कृपया अवास्तविक मासिक रिटर्न का वादा करने वाली किसी भी स्कीम से बचें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' portfolios and reinforce the value of your professional, regulated advisory services."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के पोर्टफोलियो की समीक्षा करने और अपनी पेशेवर, विनियमित सलाहकार सेवाओं के मूल्य को सुदृढ़ करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

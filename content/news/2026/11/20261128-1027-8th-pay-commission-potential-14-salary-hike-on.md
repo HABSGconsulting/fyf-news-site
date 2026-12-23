@@ -34,10 +34,6 @@ action_command_hi:  "अपनी भविष्य की वित्ती�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the potential 8th Pay Commission developments; if you are a government employee, let's discuss how to optimize this extra liquidity for your long-term goals."
-advisor_talking_point_hi: "मैं 8th Pay Commission से जुड़ी संभावित खबरों की ओर आपका ध्यान दिलाना चाहता हूँ। यदि आप सरकारी कर्मचारी हैं, तो आइए चर्चा करें कि इस अतिरिक्त आय का उपयोग आपके दीर्घकालिक लक्ष्यों के लिए कैसे किया जा सकता है।"
-advisor_opportunity_en:   "Use this as a trigger to initiate financial planning conversations with government employee clients regarding SIP top-ups or debt reduction."
-advisor_opportunity_hi:   "इस खबर का उपयोग सरकारी कर्मचारी ग्राहकों के साथ वित्तीय योजना पर चर्चा शुरू करने के लिए करें, विशेषकर SIP टॉप-अप या कर्ज कम करने के संदर्भ में।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

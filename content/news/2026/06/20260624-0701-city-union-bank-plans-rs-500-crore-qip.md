@@ -32,10 +32,6 @@ action_command_hi:  "शेयरधारक वोटिंग में भ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "City Union Bank has announced a dividend and capital raise. It's a positive sign for capital strength."
-advisor_talking_point_hi: "City Union Bank ने डिविडेंड और पूंजी जुटाने की घोषणा की है। यह बैंक की पूंजी मजबूती के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use the dividend announcement to discuss income generation strategies with clients holding banking stocks."
-advisor_opportunity_hi:   "बैंकिंग स्टॉक रखने वाले ग्राहकों के साथ आय सृजन रणनीतियों पर चर्चा करने के लिए इस डिविडेंड घोषणा का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान बैलेंस क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the EPFO portal is back online. It's a good time to verify your retirement corpus balance."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि EPFO पोर्टल फिर से ऑनलाइन हो गया है। अपने रिटायरमेंट फंड बैलेंस की जांच करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall retirement planning and NPS allocation."
-advisor_opportunity_hi:   "इसे क्लाइंट की समग्र रिटायरमेंट प्लानिंग और NPS एलोकेशन की समीक्षा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

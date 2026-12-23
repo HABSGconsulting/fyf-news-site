@@ -34,10 +34,6 @@ action_command_hi:  "अपने पास मौजूद सभी पार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding inherited gold. It is a good time to ensure your family's gold assets are properly documented to avoid any future tax scrutiny."
-advisor_talking_point_hi: "मैं आपको सोने की विरासत से जुड़े एक हालिया ITAT फैसले के बारे में बताना चाहता था। यह सुनिश्चित करने का सही समय है कि आपके परिवार के सोने के आभूषणों के दस्तावेज व्यवस्थित हों ताकि भविष्य में इनकम टैक्स से जुड़ी कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' estate planning and ensure their asset documentation is audit-ready."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की एस्टेट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके संपत्ति के दस्तावेज ऑडिट के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

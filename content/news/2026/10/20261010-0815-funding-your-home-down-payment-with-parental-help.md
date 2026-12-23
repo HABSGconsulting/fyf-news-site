@@ -34,10 +34,6 @@ action_command_hi:  "एक औपचारिक गिफ्ट डीड त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you're receiving financial support from family for your property purchase, we must ensure the documentation is airtight to avoid any tax queries later. Let's ensure the gift deed is in place before the transaction."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप प्रॉपर्टी खरीदने के लिए परिवार से आर्थिक मदद ले रहे हैं, तो हमें यह सुनिश्चित करना होगा कि भविष्य में किसी भी टैक्स जांच से बचने के लिए सभी दस्तावेज सही हों। लेनदेन से पहले गिफ्ट डीड तैयार करना उचित रहेगा।"
-advisor_opportunity_en:   "Use this as an opportunity to offer comprehensive financial planning services, including estate planning and tax-efficient wealth transfer advice for the entire family."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और पूरे परिवार को एस्टेट प्लानिंग और टैक्स-एफिशिएंट वेल्थ ट्रांसफर की सलाह देकर अपनी सेवाएं और गहरी करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने EPFO पंजीकरण विवरण क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the PM Viksit Bharat Rozgar Yojana incentive for your new hires. Ensuring their EPFO compliance is key to unlocking the full ₹15,000 benefit."
-advisor_talking_point_hi: "मैं आपके नए कर्मचारियों के लिए PM Viksit Bharat Rozgar Yojana प्रोत्साहन के बारे में बताना चाहता था। ₹15,000 का पूरा लाभ पाने के लिए EPFO अनुपालन सुनिश्चित करना बहुत महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss payroll compliance and employee benefit structuring with your MSME business owner clients."
-advisor_opportunity_hi:   "अपने MSME व्यवसाय के मालिक ग्राहकों के साथ पेरोल अनुपालन और कर्मचारी लाभ संरचना पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

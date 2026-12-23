@@ -33,10 +33,6 @@ action_command_hi:  "शाखा जाने के बजाय जरूर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that bank branches are closed today due to the fourth Saturday. Please plan any physical visits for Monday."
-advisor_talking_point_hi: "आपको सूचित करना है कि चौथे शनिवार के कारण आज बैंक शाखाएं बंद हैं। कृपया अपने किसी भी जरूरी काम के लिए सोमवार का समय रखें।"
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

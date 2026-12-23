@@ -33,10 +33,6 @@ action_command_hi:  "यदि ब्याज दरें बढ़ती ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that we might see a 50 bps hike in the repo rate by December. It is a good time to ensure your cash flow can handle a slight increase in EMI."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि दिसंबर तक repo rate में 50 bps की बढ़ोतरी हो सकती है। यह सुनिश्चित करने का अच्छा समय है कि आपका cash flow EMI में मामूली वृद्धि को संभाल सके।"
-advisor_opportunity_en:   "Proactively reach out to clients with floating-rate loans to discuss refinancing options or prepayments to mitigate interest burden."
-advisor_opportunity_hi:   "ब्याज के बोझ को कम करने के लिए refinancing विकल्पों या prepayment पर चर्चा करने के लिए floating-rate loan वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

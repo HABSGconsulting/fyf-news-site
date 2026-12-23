@@ -35,10 +35,6 @@ action_command_hi:  "इस सप्ताहांत अपने portfolio �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that market movements often cause 'portfolio drift', where your risk levels change silently. Let's schedule a quick review to ensure your current holdings still align with your long-term goals."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि बाजार की हलचल अक्सर 'portfolio drift' का कारण बनती है, जिससे आपका risk level चुपचाप बदल जाता है। आइए एक समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपकी वर्तमान holdings आपके long-term लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to dormant clients for a 'Portfolio Health Check' meeting, which often leads to rebalancing or consolidation of funds."
-advisor_opportunity_hi:   "इसे एक 'Portfolio Health Check' मीटिंग के लिए निष्क्रिय clients से संपर्क करने के अवसर के रूप में उपयोग करें, जिससे अक्सर rebalancing या funds के consolidation का मौका मिलता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

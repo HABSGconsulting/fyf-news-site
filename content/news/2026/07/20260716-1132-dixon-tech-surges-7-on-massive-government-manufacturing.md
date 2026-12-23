@@ -33,10 +33,6 @@ action_command_hi:  "इलेक्ट्रॉनिक्स मैन्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the government's massive push into electronics manufacturing, which is a strong tailwind for companies like Dixon Tech. Let's review if your portfolio needs a slight tilt towards this growth sector."
-advisor_talking_point_hi: "मैं आपको इलेक्ट्रॉनिक्स मैन्युफैक्चरिंग में सरकार के बड़े निवेश के बारे में बताना चाहता था, जो Dixon Tech जैसी कंपनियों के लिए एक बड़ा सकारात्मक कदम है। आइए समीक्षा करें कि क्या आपके पोर्टफोलियो को इस ग्रोथ सेक्टर की ओर थोड़ा और झुकाव की आवश्यकता है।"
-advisor_opportunity_en:   "Proactively reach out to clients interested in 'Make in India' themes to discuss potential opportunities in the electronics manufacturing value chain."
-advisor_opportunity_hi:   "'मेक इन इंडिया' थीम में रुचि रखने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें और इलेक्ट्रॉनिक्स मैन्युफैक्चरिंग वैल्यू चेन में संभावित अवसरों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

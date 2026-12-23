@@ -34,10 +34,6 @@ action_command_hi:  "अपने पेंडिंग ITR स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this ITAT ruling regarding ITR e-verification. Please ensure your filings are verified to avoid any procedural hassles with your refunds."
-advisor_talking_point_hi: "मैं आपको ITR ई-वेरिफिकेशन से जुड़े इस ITAT फैसले के बारे में बताना चाहता था। कृपया सुनिश्चित करें कि आपके फाइलिंग वेरिफाइड हैं ताकि रिफंड में कोई तकनीकी परेशानी न हो।"
-advisor_opportunity_en:   "Proactively offer a tax-filing audit service to your clients to ensure all their compliance is up to date."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स-फाइलिंग ऑडिट सर्विस ऑफर करें ताकि यह सुनिश्चित हो सके कि उनकी सभी कंप्लायंस अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

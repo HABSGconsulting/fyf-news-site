@@ -35,10 +35,6 @@ action_command_hi:  "अपनी टैक्स फाइलिंग स्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you missed the ITR deadline, you cannot carry forward capital losses to offset future gains. Please ensure we review your portfolio to plan for this tax impact."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि यदि आपने ITR डेडलाइन मिस कर दी है, तो आप कैपिटल लॉस को भविष्य के मुनाफे के साथ एडजस्ट करने के लिए कैरी फॉरवर्ड नहीं कर पाएंगे। कृपया सुनिश्चित करें कि हम इस टैक्स प्रभाव की योजना बनाने के लिए आपके पोर्टफोलियो की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios for tax-loss harvesting opportunities before the next financial year ends."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि अगले वित्तीय वर्ष के समाप्त होने से पहले क्लाइंट के पोर्टफोलियो में टैक्स-लॉस हार्वेस्टिंग के अवसरों की समीक्षा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

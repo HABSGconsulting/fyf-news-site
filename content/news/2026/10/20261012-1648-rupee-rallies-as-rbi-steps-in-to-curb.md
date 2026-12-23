@@ -33,10 +33,6 @@ action_command_hi:  "अपनी आगामी विदेशी मुद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the recent RBI intervention has stabilized the rupee, which may provide some relief for import-heavy businesses in the short term."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि हालिया RBI हस्तक्षेप ने रुपये को स्थिर किया है, जिससे आयात पर निर्भर व्यवसायों को अल्पावधि में कुछ राहत मिल सकती है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss currency risk management and hedging strategies with your business-owner clients."
-advisor_opportunity_hi:   "इसे अपने बिजनेस ओनर क्लाइंट्स के साथ करेंसी रिस्क मैनेजमेंट और हेजिंग रणनीतियों पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

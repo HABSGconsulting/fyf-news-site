@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी कैश ट्रांजेक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a recent tax case regarding cash payments for credit card bills. It's a good reminder to keep digital trails for all high-value expenses to avoid unnecessary tax notices."
-advisor_talking_point_hi: "मैं क्रेडिट कार्ड बिलों के कैश भुगतान से संबंधित एक हालिया टैक्स केस साझा करना चाहता था। यह याद रखने के लिए एक अच्छा उदाहरण है कि अनावश्यक टैक्स नोटिस से बचने के लिए सभी बड़े खर्चों का डिजिटल रिकॉर्ड रखना चाहिए।"
-advisor_opportunity_en:   "Advise clients on the benefits of digital payments to simplify their tax filings and avoid scrutiny."
-advisor_opportunity_hi:   "क्लाइंट्स को डिजिटल भुगतान के लाभों के बारे में सलाह दें ताकि उनकी टैक्स फाइलिंग सरल हो सके और वे जांच से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

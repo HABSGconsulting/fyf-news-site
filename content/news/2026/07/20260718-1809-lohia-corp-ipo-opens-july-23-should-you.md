@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन विंडो खु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Lohia Corp IPO opens on July 23. It is a pure offer for sale, so I suggest we review their recent 64% profit growth against the asking valuation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Lohia Corp का IPO 23 जुलाई से खुल रहा है। यह पूरी तरह से offer for sale है, इसलिए मेरा सुझाव है कि हम इनके हालिया 64% प्रॉफिट ग्रोथ और वैल्यूएशन का विश्लेषण करें।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss your client's current portfolio allocation and whether they have room for new industrial sector exposure."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट के साथ उनके पोर्टफोलियो एलोकेशन पर चर्चा करने के लिए करें और देखें कि क्या उनके पास इंडस्ट्रियल सेक्टर में निवेश की गुंजाइश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

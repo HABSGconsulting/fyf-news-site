@@ -34,10 +34,6 @@ action_command_hi:  "आयातित इलेक्ट्रॉनिक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the potential India-US trade deal. It could influence the cost of tech and consumer goods, which is a positive sign for managing your long-term discretionary spending."
-advisor_talking_point_hi: "मैं भारत-अमेरिका ट्रेड डील की संभावना पर आपका ध्यान आकर्षित करना चाहता था। यह टेक्नोलॉजी और उपभोक्ता वस्तुओं की लागत को प्रभावित कर सकता है, जो आपके दीर्घकालिक खर्चों को प्रबंधित करने के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Discuss how macro-economic shifts like trade deals impact inflation and, subsequently, the purchasing power of the client's portfolio."
-advisor_opportunity_hi:   "चर्चा करें कि ट्रेड डील जैसे मैक्रो-इकोनॉमिक बदलाव कैसे इन्फ्लेशन को प्रभावित करते हैं, और परिणामस्वरूप, क्लाइंट के पोर्टफोलियो की क्रय शक्ति (purchasing power) पर क्या असर पड़ता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

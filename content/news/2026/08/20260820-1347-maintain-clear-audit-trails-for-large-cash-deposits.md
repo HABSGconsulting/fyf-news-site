@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि सभी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of maintaining clear documentation for all large cash transactions. Recent ITAT rulings highlight that keeping a robust audit trail is essential to avoid unnecessary tax additions."
-advisor_talking_point_hi: "मैं आपको बड़े कैश ट्रांजेक्शन के लिए स्पष्ट डॉक्यूमेंटेशन रखने के महत्व के बारे में बताना चाहता था। हालिया ITAT फैसलों से पता चलता है कि अनावश्यक टैक्स डिमांड से बचने के लिए एक मजबूत ऑडिट ट्रेल रखना बहुत जरूरी है।"
-advisor_opportunity_en:   "Use this to advise your business owner clients on maintaining clean books and formalizing their cash flow management to avoid future tax disputes."
-advisor_opportunity_hi:   "इसका उपयोग अपने बिजनेस ओनर क्लाइंट्स को साफ-सुथरे बही-खाते रखने और भविष्य के टैक्स विवादों से बचने के लिए अपने कैश फ्लो मैनेजमेंट को औपचारिक बनाने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने बीमा दावे की भुगत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the recent PMFBY payout in MP is a positive liquidity event for the rural sector. If you have clients with exposure to rural-focused businesses, this could support short-term demand."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि मध्य प्रदेश में हालिया PMFBY भुगतान ग्रामीण क्षेत्र के लिए एक सकारात्मक घटना है। यदि आपके क्लाइंट्स का ग्रामीण-केंद्रित व्यवसायों में निवेश है, तो यह अल्पकालिक मांग को सहारा दे सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss financial planning and emergency fund creation with clients who have received these payouts."
-advisor_opportunity_hi:   "जिन क्लाइंट्स को यह भुगतान मिला है, उनके साथ वित्तीय योजना और आपातकालीन फंड बनाने के महत्व पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

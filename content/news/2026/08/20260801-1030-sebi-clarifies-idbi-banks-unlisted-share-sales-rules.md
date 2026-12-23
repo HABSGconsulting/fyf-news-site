@@ -32,10 +32,6 @@ action_command_hi:  "स्टॉक वैल्यू पर भविष्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI's clarification on IDBI Bank's asset sales provides much-needed regulatory certainty for their divestment process."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि IDBI बैंक की एसेट बिक्री पर SEBI का स्पष्टीकरण उनकी विनिवेश प्रक्रिया के लिए बहुत जरूरी नियामक निश्चितता प्रदान करता है।"
-advisor_opportunity_en:   "Use this to demonstrate your proactive tracking of regulatory developments that impact banking sector stocks."
-advisor_opportunity_hi:   "इसका उपयोग यह दिखाने के लिए करें कि आप बैंकिंग सेक्टर के शेयरों को प्रभावित करने वाले नियामक घटनाक्रमों पर सक्रिय रूप से नजर रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

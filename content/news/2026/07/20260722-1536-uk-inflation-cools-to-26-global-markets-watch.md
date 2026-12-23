@@ -33,10 +33,6 @@ action_command_hi:  "इस पर नजर रखें कि ग्लोब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Global inflation data is showing signs of cooling. This is a positive macro signal that may influence future interest rate trends globally."
-advisor_talking_point_hi: "ग्लोबल महंगाई के आंकड़े ठंडे होते दिख रहे हैं। यह एक सकारात्मक मैक्रो संकेत है जो वैश्विक स्तर पर भविष्य की ब्याज दरों के ट्रेंड को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of global diversification in a portfolio to mitigate local macro risks."
-advisor_opportunity_hi:   "लोकल मैक्रो रिस्क को कम करने के लिए पोर्टफोलियो में ग्लोबल डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

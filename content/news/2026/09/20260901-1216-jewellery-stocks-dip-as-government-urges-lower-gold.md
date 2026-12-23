@@ -32,10 +32,6 @@ action_command_hi:  "ज्वेलरी सेक्टर में अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in jewellery stocks due to policy-related sentiment. It is a good time to ensure your portfolio isn't over-concentrated in this sector."
-advisor_talking_point_hi: "मैं ज्वेलरी शेयरों में हालिया उतार-चढ़ाव की ओर आपका ध्यान आकर्षित करना चाहता था। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो इस सेक्टर में बहुत अधिक केंद्रित न हो।"
-advisor_opportunity_en:   "Use this as a trigger to rebalance portfolios that may have become overweight in consumer discretionary stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन पोर्टफोलियो को रिबैलेंस करने के लिए करें जिनमें कंज्यूमर डिस्क्रिशनरी शेयरों का वेटेज बहुत अधिक हो गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

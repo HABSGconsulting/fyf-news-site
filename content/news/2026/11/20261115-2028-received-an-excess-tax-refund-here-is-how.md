@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक income tax पोर्टल प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a quick administrative point: if you've received an excess tax refund, it's best to return it promptly to avoid future notices. Let me know if you need help navigating the portal to rectify this."
-advisor_talking_point_hi: "मैं एक जरूरी प्रशासनिक बात बताना चाहता था: यदि आपको गलती से अतिरिक्त tax refund मिला है, तो भविष्य के नोटिस से बचने के लिए इसे तुरंत वापस करना सबसे अच्छा है। यदि आपको इसे ठीक करने के लिए पोर्टल पर सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax filing assistance or a portfolio review, positioning yourself as a proactive partner in their financial compliance."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के साथ जुड़ने के एक अवसर के रूप में उपयोग करें। आप tax filing में सहायता या portfolio review की पेशकश करके उनके वित्तीय अनुपालन में एक सक्रिय भागीदार के रूप में अपनी भूमिका मजबूत कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

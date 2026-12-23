@@ -34,10 +34,6 @@ action_command_hi:  "नई FD खोलने या पुरानी को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that PNB and Canara Bank have revised their FD rates this month. If you have maturing deposits, let's review if these new rates align with your current income goals."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि PNB और Canara Bank ने इस महीने अपनी FD दरों में बदलाव किया है। यदि आपकी कोई FD मैच्योर हो रही है, तो आइए देखें कि क्या ये नई दरें आपके आय लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this update to initiate a portfolio review with clients who rely on FD interest for monthly expenses, and suggest diversifying into debt mutual funds if rates are declining."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन ग्राहकों के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जो मासिक खर्चों के लिए FD ब्याज पर निर्भर हैं, और यदि दरें कम हो रही हैं तो उन्हें डेट mutual fund में विविधता लाने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

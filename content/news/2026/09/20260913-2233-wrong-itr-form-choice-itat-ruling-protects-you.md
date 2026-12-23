@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले ITR फाइलिंग क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that protects taxpayers from double taxation due to procedural errors in ITR form selection. It is a good reminder to ensure your tax filings are accurate to avoid unnecessary scrutiny."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले के बारे में बताना चाहता था जो ITR फॉर्म चुनने में हुई प्रक्रियात्मक गलतियों के कारण दोहरे टैक्स से बचाता है। यह सुनिश्चित करने के लिए एक अच्छा रिमाइंडर है कि आपकी टैक्स फाइलिंग सटीक हो ताकि अनावश्यक परेशानी से बचा जा सके।"
-advisor_opportunity_en:   "Use this case to offer a 'Tax Filing Audit' service to your business owner clients to ensure their ITR forms match their income sources."
-advisor_opportunity_hi:   "इस केस का उपयोग अपने बिजनेस ओनर क्लाइंट्स को 'टैक्स फाइलिंग ऑडिट' सर्विस ऑफर करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनके ITR फॉर्म उनकी इनकम के स्रोतों से मेल खाते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

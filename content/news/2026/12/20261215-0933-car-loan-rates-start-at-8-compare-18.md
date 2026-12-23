@@ -33,10 +33,6 @@ action_command_hi:  "लोन आवेदन को अंतिम रूप 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this comparison of car loan rates for December. If you are planning a vehicle purchase, let's review your cash flow to ensure the EMI fits your long-term financial goals."
-advisor_talking_point_hi: "मैं आपके साथ दिसंबर के लिए कार लोन दरों की यह तुलना साझा करना चाहता था। यदि आप वाहन खरीदने की योजना बना रहे हैं, तो आइए आपके कैश फ्लो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि EMI आपके दीर्घकालिक वित्तीय लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this data to initiate a conversation about debt management and ensure clients aren't over-leveraging for depreciating assets."
-advisor_opportunity_hi:   "इस डेटा का उपयोग डेट मैनेजमेंट पर बातचीत शुरू करने के लिए करें और सुनिश्चित करें कि क्लाइंट्स गिरती हुई संपत्ति (depreciating assets) के लिए अत्यधिक लोन न लें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

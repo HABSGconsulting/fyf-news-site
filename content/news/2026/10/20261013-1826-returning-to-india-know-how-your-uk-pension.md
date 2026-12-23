@@ -33,10 +33,6 @@ action_command_hi:  "अपने रेजिडेंसी स्टेटस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to return to India, please note that your UK pension tax status will change once you become an ROR. Let's review your tax plan."
-advisor_talking_point_hi: "यदि आप भारत लौटने की योजना बना रहे हैं, तो कृपया ध्यान दें कि ROR बनने के बाद आपकी UK पेंशन का टैक्स स्टेटस बदल जाएगा। आइए आपकी टैक्स योजना की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to NRI clients planning to return to India to offer tax advisory services."
-advisor_opportunity_hi:   "भारत लौटने की योजना बना रहे NRI क्लाइंट्स से सक्रिय रूप से संपर्क करें और उन्हें टैक्स एडवाइजरी सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

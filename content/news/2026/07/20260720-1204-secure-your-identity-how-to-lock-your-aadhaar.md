@@ -38,10 +38,6 @@ action_command_hi:  "आधिकारिक Aadhaar ऐप डाउनलो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick tip on securing your digital identity. Enabling the Aadhaar biometric lock is a simple, effective step to protect your financial accounts from potential fraud."
-advisor_talking_point_hi: "मैं आपकी डिजिटल पहचान को सुरक्षित रखने के लिए एक छोटा सा सुझाव साझा करना चाहता था। Aadhaar बायोमेट्रिक लॉक को इनेबल करना आपके फाइनेंशियल अकाउंट्स को संभावित धोखाधड़ी से बचाने के लिए एक सरल और प्रभावी कदम है।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint with clients to demonstrate your commitment to their overall financial security beyond just portfolio management."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ विश्वास बनाने के लिए एक माध्यम के रूप में उपयोग करें, ताकि आप उन्हें दिखा सकें कि आप केवल पोर्टफोलियो मैनेजमेंट ही नहीं, बल्कि उनकी समग्र फाइनेंशियल सुरक्षा के प्रति भी प्रतिबद्ध हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

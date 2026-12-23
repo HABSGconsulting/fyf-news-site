@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक से खरीदे गए इ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag these upcoming RBI rules on mis-selling. It is a positive step for transparency in the financial products you hold."
-advisor_talking_point_hi: "मैं आपको RBI के mis-selling पर आने वाले नए नियमों के बारे में बताना चाहता था। यह आपके द्वारा रखे गए वित्तीय उत्पादों में पारदर्शिता लाने के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this as a trust-building exercise to review your client's existing bank-sold products and offer a professional audit."
-advisor_opportunity_hi:   "इसे एक विश्वास बनाने वाले अवसर के रूप में उपयोग करें और अपने क्लाइंट्स के बैंक से खरीदे गए उत्पादों का ऑडिट करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी संशोधित EMI शेड्यू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent repo rate hike, your floating-rate loan EMI is likely to increase. I recommend reviewing your monthly budget to accommodate this change."
-advisor_talking_point_hi: "हाल ही में repo rate में बढ़ोतरी के साथ, आपके floating-rate लोन की EMI बढ़ने की संभावना है। मैं आपको सलाह देता हूँ कि इस बदलाव के अनुसार अपने मासिक बजट की समीक्षा करें।"
-advisor_opportunity_en:   "Reach out to clients with large outstanding loans to discuss debt restructuring or partial prepayment strategies to mitigate interest burden."
-advisor_opportunity_hi:   "जिन क्लाइंट्स पर बड़े लोन बकाया हैं, उनसे संपर्क करें और ब्याज के बोझ को कम करने के लिए debt restructuring या आंशिक प्रीपेमेंट रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

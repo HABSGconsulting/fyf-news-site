@@ -34,10 +34,6 @@ action_command_hi:  "अपनी भारतीय आय के स्रो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that even if you've moved abroad, you might still have tax filing obligations in India. Let's review your income sources to ensure you stay compliant."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि भले ही आप विदेश चले गए हों, फिर भी भारत में आपकी टैक्स फाइलिंग की जिम्मेदारी हो सकती है। आइए आपकी आय के स्रोतों की समीक्षा करें ताकि आप नियमों का पालन कर सकें।"
-advisor_opportunity_en:   "Proactively reach out to NRI clients to offer tax compliance support, which helps in retaining them for long-term wealth management."
-advisor_opportunity_hi:   "NRI क्लाइंट्स से संपर्क करके उन्हें टैक्स कंप्लायंस सपोर्ट ऑफर करें, जो उन्हें लॉन्ग-टर्म वेल्थ मैनेजमेंट के लिए बनाए रखने में मदद करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "बिना किसी अतिरिक्त शु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update to reassure you that the upcoming UPI changes do not impact your personal retail transactions. You can continue your digital payments without any change."
-advisor_talking_point_hi: "आपको आश्वस्त करने के लिए एक छोटा सा अपडेट कि आने वाले UPI बदलाव आपके व्यक्तिगत रिटेल ट्रांजैक्शन को प्रभावित नहीं करेंगे। आप बिना किसी बदलाव के अपने डिजिटल भुगतान जारी रख सकते हैं।"
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

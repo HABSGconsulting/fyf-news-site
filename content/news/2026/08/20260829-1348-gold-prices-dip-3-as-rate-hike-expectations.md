@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Gold has seen a sharp correction due to rate hike expectations. It is a good opportunity to re-evaluate if your gold exposure is still aligned with your risk appetite."
-advisor_talking_point_hi: "ब्याज दरें बढ़ने की उम्मीदों के कारण सोने की कीमतों में तेज गिरावट आई है। यह दोबारा जांचने का अच्छा मौका है कि क्या आपका सोने में निवेश अभी भी आपके रिस्क लेने की क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Reach out to clients with high gold exposure to discuss the impact of interest rate cycles on non-yielding assets."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का सोने में अधिक निवेश है, उनसे संपर्क करें और ब्याज दर चक्रों का गैर-उपज वाली संपत्तियों पर पड़ने वाले प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "डिविडेंड भुगतान के लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Jio Financial Services has announced a record date of August 10 for its dividend. Please ensure your portfolio records are updated if you hold this stock."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Jio Financial Services ने डिविडेंड के लिए 10 अगस्त की रिकॉर्ड डेट घोषित की है। यदि आपके पास यह स्टॉक है, तो कृपया सुनिश्चित करें कि आपके पोर्टफोलियो रिकॉर्ड अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this dividend announcement to review the client's overall equity portfolio performance and rebalance if necessary."
-advisor_opportunity_hi:   "इस डिविडेंड घोषणा का उपयोग क्लाइंट के समग्र इक्विटी पोर्टफोलियो के प्रदर्शन की समीक्षा करने और यदि आवश्यक हो तो उसे रिबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

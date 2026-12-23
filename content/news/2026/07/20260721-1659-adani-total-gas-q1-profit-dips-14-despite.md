@@ -32,10 +32,6 @@ action_command_hi:  "अपने इन्वेस्टमेंट थीस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Q1 results for Adani Total Gas, where we saw a profit dip despite strong revenue growth. It's a good time to review your exposure to this stock to ensure it still aligns with your risk appetite."
-advisor_talking_point_hi: "मैं Adani Total Gas के Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता था, जहाँ रेवेन्यू बढ़ने के बावजूद मुनाफे में गिरावट देखी गई है। यह सही समय है कि हम आपके पोर्टफोलियो में इस स्टॉक की स्थिति की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a portfolio health check for clients with concentrated positions in the energy sector."
-advisor_opportunity_hi:   "एनर्जी सेक्टर में केंद्रित निवेश वाले क्लाइंट्स के पोर्टफोलियो की हेल्थ चेक करने के लिए इस मौके का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपना अंतिम निर्णय लेन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Credent Connect N Care's IPO has seen anchor interest from reputable names like Abakkus Asset Management. It is currently open if you are interested in healthcare logistics."
-advisor_talking_point_hi: "Credent Connect N Care के IPO में Abakkus Asset Management जैसे बड़े नामों ने एंकर निवेशक के तौर पर रुचि दिखाई है। यदि आप हेल्थकेयर लॉजिस्टिक्स में रुचि रखते हैं, तो यह अभी खुला है।"
-advisor_opportunity_en:   "Highlight the importance of anchor investor participation as a filter for quality when evaluating small-cap IPOs."
-advisor_opportunity_hi:   "स्मॉल-कैप IPO का मूल्यांकन करते समय गुणवत्ता के फिल्टर के रूप में एंकर निवेशकों की भागीदारी के महत्व पर प्रकाश डालें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

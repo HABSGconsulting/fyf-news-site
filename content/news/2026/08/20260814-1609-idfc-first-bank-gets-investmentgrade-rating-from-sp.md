@@ -32,10 +32,6 @@ action_command_hi:  "देखें कि यह रेटिंग अपग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "IDFC FIRST Bank has received an investment-grade rating from S&P. This is a positive development for the bank's long-term stability."
-advisor_talking_point_hi: "IDFC FIRST Bank को S&P से इन्वेस्टमेंट-ग्रेड रेटिंग मिली है। यह बैंक की लॉन्ग-टर्म स्थिरता के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this news to discuss the bank's improving fundamentals with clients who are looking for banking sector exposure."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ बैंक के बेहतर फंडामेंटल्स पर चर्चा करने के लिए करें जो बैंकिंग सेक्टर में निवेश करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

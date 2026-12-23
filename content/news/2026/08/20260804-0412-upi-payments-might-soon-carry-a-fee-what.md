@@ -35,10 +35,6 @@ action_command_hi:  "लेनदेन शुल्क संरचना म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the ongoing discussions regarding the potential reintroduction of MDR on UPI transactions. While no immediate changes are in effect, it is worth keeping an eye on how this might impact digital payment costs for your business or personal expenses."
-advisor_talking_point_hi: "मैं UPI लेनदेन पर MDR को फिर से लागू करने की चल रही चर्चाओं के बारे में आपको सूचित करना चाहता था। हालांकि अभी कोई तत्काल बदलाव नहीं हुआ है, लेकिन यह देखना महत्वपूर्ण होगा कि यह आपके व्यवसाय या व्यक्तिगत खर्चों के लिए डिजिटल भुगतान लागत को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss digital payment efficiency with your business owner clients and how they might optimize their cash flow if transaction costs change."
-advisor_opportunity_hi:   "इसे अपने व्यवसाय के मालिक ग्राहकों के साथ डिजिटल भुगतान दक्षता पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें, और यह बताएं कि यदि लेनदेन लागत बदलती है तो वे अपने कैश फ्लो को कैसे अनुकूलित कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

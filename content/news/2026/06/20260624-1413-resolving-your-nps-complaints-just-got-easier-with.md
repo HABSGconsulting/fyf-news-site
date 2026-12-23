@@ -33,10 +33,6 @@ action_command_hi:  "नए पोर्टल को बुकमार्क �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that PFRDA has launched the Pension Sahayak portal, which makes resolving NPS-related issues much faster and more accessible. If you have any pending queries regarding your NPS account, we can now track them more efficiently through this new system."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि PFRDA ने Pension Sahayak पोर्टल लॉन्च किया है, जिससे NPS संबंधी समस्याओं का समाधान अब बहुत तेज़ और आसान हो गया है। यदि आपके NPS अकाउंट को लेकर कोई लंबित सवाल हैं, तो अब हम इस नए सिस्टम के माध्यम से उन्हें अधिक कुशलता से ट्रैक कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients with long-standing NPS queries to demonstrate proactive service and improve their overall experience with retirement planning."
-advisor_opportunity_hi:   "इसे अपने उन क्लाइंट्स के साथ संपर्क करने के एक अवसर के रूप में उपयोग करें जिनकी NPS संबंधी पुरानी शिकायतें हैं, ताकि आप अपनी सक्रिय सेवा का प्रदर्शन कर सकें और रिटायरमेंट प्लानिंग के उनके अनुभव को बेहतर बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

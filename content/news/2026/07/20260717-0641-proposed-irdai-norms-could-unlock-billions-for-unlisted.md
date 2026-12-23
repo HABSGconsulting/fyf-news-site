@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप बिजनेस ओनर हैं य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am tracking a potential regulatory shift where insurers might get more flexibility to invest in unlisted companies. This could be a positive development for capital availability in the private sector."
-advisor_talking_point_hi: "मैं एक संभावित नियामक बदलाव पर नजर रख रहा हूँ जहाँ बीमा कंपनियों को अनलिस्टेड कंपनियों में निवेश करने के लिए अधिक लचीलापन मिल सकता है। यह प्राइवेट सेक्टर में पूंजी की उपलब्धता के लिए एक सकारात्मक कदम हो सकता है।"
-advisor_opportunity_en:   "Discuss this with HNI clients who are interested in private equity or unlisted space as a long-term diversification strategy."
-advisor_opportunity_hi:   "इसे उन HNI क्लाइंट्स के साथ चर्चा करें जो लॉन्ग-टर्म डाइवर्सिफिकेशन के लिए प्राइवेट इक्विटी या अनलिस्टेड स्पेस में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "विभिन्न बैंकों में अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing a useful resource from the RBI to help you check for any unclaimed deposits. It's a good practice to ensure all your legacy accounts are accounted for."
-advisor_talking_point_hi: "मैं आपके साथ RBI का एक उपयोगी रिसोर्स शेयर कर रहा हूं ताकि आप किसी भी अनक्लेम्ड डिपॉजिट की जांच कर सकें। यह सुनिश्चित करना एक अच्छी आदत है कि आपके सभी पुराने खाते ट्रैक में हैं।"
-advisor_opportunity_en:   "Use this as a value-add service to help elderly clients consolidate their financial assets and improve their net worth tracking."
-advisor_opportunity_hi:   "इसे एक वैल्यू-ऐड सर्विस के रूप में उपयोग करें ताकि बुजुर्ग क्लाइंट्स को उनके फाइनेंशियल एसेट्स को समेकित करने और उनकी नेट वर्थ ट्रैकिंग को बेहतर बनाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

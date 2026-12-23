@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन का निर्ण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Rays of Belief is launching its IPO on September 1. If you are interested in healthcare expansion stories, let's review the prospectus together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Rays of Belief का IPO 1 सितंबर को आ रहा है। यदि आप हेल्थकेयर सेक्टर में रुचि रखते हैं, तो आइए साथ मिलकर इसके प्रॉस्पेक्टस की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO to discuss sector-specific allocation within a client's equity portfolio."
-advisor_opportunity_hi:   "क्लाइंट के इक्विटी पोर्टफोलियो में सेक्टर-विशिष्ट आवंटन पर चर्चा करने के लिए इस IPO का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी टैक्स व्यवस्था क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that tax regime selection for professionals has specific compliance requirements that could impact your tax liability."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि पेशेवरों के लिए टैक्स व्यवस्था के चयन में विशिष्ट अनुपालन आवश्यकताएं होती हैं जो आपकी टैक्स देनदारी को प्रभावित कर सकती हैं।"
-advisor_opportunity_en:   "Offer a tax-planning review to your professional clients to ensure they are in the most efficient regime."
-advisor_opportunity_hi:   "अपने पेशेवर ग्राहकों को यह सुनिश्चित करने के लिए टैक्स-प्लानिंग समीक्षा की पेशकश करें कि वे सबसे कुशल टैक्स व्यवस्था में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

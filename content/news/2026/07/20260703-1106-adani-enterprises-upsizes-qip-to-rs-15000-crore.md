@@ -33,10 +33,6 @@ action_command_hi:  "इस बात पर नज़र रखें कि �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Adani Enterprises has successfully upsized its QIP, reflecting strong institutional confidence. This capital infusion should support their upcoming infrastructure projects."
-advisor_talking_point_hi: "Adani Enterprises ने सफलतापूर्वक अपना QIP बढ़ाया है, जो संस्थागत निवेशकों के मजबूत भरोसे को दर्शाता है। यह पूंजी निवेश उनके आगामी इंफ्रास्ट्रक्चर प्रोजेक्ट्स में मदद करेगा।"
-advisor_opportunity_en:   "Discuss the impact of large capital raises on the company's long-term growth trajectory with your equity-focused clients."
-advisor_opportunity_hi:   "अपने इक्विटी-केंद्रित क्लाइंट्स के साथ कंपनी के लॉन्ग-टर्म ग्रोथ पर बड़े पूंजी जुटाने के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

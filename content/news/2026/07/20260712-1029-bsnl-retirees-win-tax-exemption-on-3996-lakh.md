@@ -33,10 +33,6 @@ action_command_hi:  "अपने पुराने ITR की जांच क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight this ITAT ruling regarding the BSNL VRS payout, as it may impact your tax liability if you were a beneficiary. Please let me know if you need assistance in reviewing your past returns for a potential refund."
-advisor_talking_point_hi: "मैं BSNL VRS पेआउट पर आए इस ITAT फैसले के बारे में बताना चाहता था, क्योंकि यह आपकी टैक्स देनदारी को प्रभावित कर सकता है। यदि आप इस स्कीम का हिस्सा थे, तो कृपया मुझे बताएं ताकि हम रिफंड के लिए जरूरी कदम उठा सकें।"
-advisor_opportunity_en:   "Reach out to retired clients who were BSNL employees to offer tax-filing review services."
-advisor_opportunity_hi:   "BSNL से रिटायर हुए अपने क्लाइंट्स से संपर्क करें और उन्हें टैक्स-फाइलिंग रिव्यू की सुविधा ऑफर करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

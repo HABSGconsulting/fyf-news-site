@@ -35,10 +35,6 @@ action_command_hi:  "अपने PAN और Aadhaar का उपयोग क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the 'Your Money — Your Right' campaign, which is a great opportunity to consolidate any forgotten insurance or EPF assets. It is a simple way to improve your overall financial health."
-advisor_talking_point_hi: "मैं 'Your Money — Your Right' अभियान के बारे में बताना चाहता था, जो आपके भूले हुए इंश्योरेंस या EPF एसेट्स को वापस पाने का एक शानदार मौका है। यह आपकी वित्तीय स्थिति को बेहतर बनाने का एक सरल तरीका है।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their financial life, which builds trust and opens doors for holistic financial planning discussions."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ अपने संबंधों को गहरा करने के लिए एक अवसर के रूप में उपयोग करें, जिससे आप उनकी वित्तीय स्थिति को व्यवस्थित करने में मदद कर सकें और भविष्य की प्लानिंग पर चर्चा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

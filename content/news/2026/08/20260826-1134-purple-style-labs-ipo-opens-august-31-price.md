@@ -33,10 +33,6 @@ action_command_hi:  "IPO में निवेश का फैसला ले
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Purple Style Labs IPO is opening on August 31. If you are interested in the luxury fashion space, please review the offer documents carefully."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Purple Style Labs का IPO 31 अगस्त से खुल रहा है। यदि आप लक्जरी फैशन सेक्टर में रुचि रखते हैं, तो कृपया ऑफर डॉक्यूमेंट्स को ध्यान से देखें।"
-advisor_opportunity_en:   "Use this IPO launch to discuss portfolio diversification into consumer discretionary stocks with your clients."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट्स के साथ कंज्यूमर डिस्क्रिशनरी स्टॉक्स में पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

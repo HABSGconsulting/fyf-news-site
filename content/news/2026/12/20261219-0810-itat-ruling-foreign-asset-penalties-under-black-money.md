@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling regarding the Black Money Act. It provides some much-needed clarity that penalties aren't automatic, which is a positive development for those with international holdings."
-advisor_talking_point_hi: "मैं आपको Black Money Act पर आए हालिया ITAT फैसले के बारे में बताना चाहता था। यह स्पष्ट करता है कि जुर्माना स्वतः नहीं लगता, जो विदेशी संपत्ति रखने वालों के लिए एक राहत की बात है।"
-advisor_opportunity_en:   "Use this to reach out to HNI clients with global portfolios to audit their foreign asset disclosures and ensure compliance documentation is robust."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जिनके पास ग्लोबल पोर्टफोलियो है, ताकि उनके विदेशी संपत्ति डिस्क्लोजर की ऑडिट की जा सके और अनुपालन सुनिश्चित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

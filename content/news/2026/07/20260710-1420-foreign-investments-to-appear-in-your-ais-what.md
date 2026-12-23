@@ -34,10 +34,6 @@ action_command_hi:  "अपडेट होने के बाद अपने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the CBDT integrating foreign investment data into the AIS, I recommend we double-check your foreign asset disclosures to ensure full compliance before the next filing season."
-advisor_talking_point_hi: "CBDT द्वारा विदेशी निवेश डेटा को AIS में एकीकृत करने के साथ, मैं सलाह देता हूं कि हम आपकी विदेशी संपत्ति के खुलासे की दोबारा जांच कर लें ताकि फाइलिंग के दौरान पूरी तरह से अनुपालन सुनिश्चित हो सके।"
-advisor_opportunity_en:   "Offer a tax-compliance audit service for HNI clients to reconcile their foreign asset records with the new AIS data."
-advisor_opportunity_hi:   "HNI क्लाइंट्स के लिए टैक्स-अनुपालन ऑडिट सेवा प्रदान करें ताकि वे अपने विदेशी संपत्ति रिकॉर्ड को नए AIS डेटा के साथ मिला सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

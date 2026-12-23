@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Maruti's margin pressure is largely due to temporary input cost spikes. It remains a strong volume player, so no immediate portfolio changes are needed."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि मारुति के मार्जिन पर दबाव अस्थायी इनपुट लागत के कारण है। कंपनी की बिक्री अभी भी मजबूत है, इसलिए पोर्टफोलियो में बदलाव की कोई आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the resilience of market leaders during inflationary cycles with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ इन्फ्लेशनरी साइकिल के दौरान मार्केट लीडर्स की मजबूती पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

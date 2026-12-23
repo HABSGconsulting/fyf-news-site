@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि सभी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding cash sales documentation. It is a reminder to ensure your business records are robust and logically consistent to avoid tax complications."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले की ओर आपका ध्यान आकर्षित करना चाहता हूँ जो कैश सेल्स के डॉक्यूमेंटेशन से संबंधित है। यह एक रिमाइंडर है कि अपने बिजनेस रिकॉर्ड को मजबूत और तार्किक रूप से सही रखें ताकि टैक्स संबंधी जटिलताओं से बचा जा सके।"
-advisor_opportunity_en:   "Use this case to advise business clients on the importance of maintaining digital audit trails and formalizing cash-heavy business processes to avoid future tax penalties."
-advisor_opportunity_hi:   "इस केस का उपयोग अपने बिजनेस क्लाइंट्स को डिजिटल ऑडिट ट्रेल बनाए रखने और कैश-आधारित बिजनेस प्रक्रियाओं को औपचारिक बनाने के महत्व को समझाने के लिए करें, ताकि भविष्य में टैक्स पेनल्टी से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

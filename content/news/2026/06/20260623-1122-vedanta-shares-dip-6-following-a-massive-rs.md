@@ -33,10 +33,6 @@ action_command_hi:  "शॉर्ट-टर्म उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent movement in Vedanta due to the block deal. It is a good time to review if this aligns with your long-term holding strategy."
-advisor_talking_point_hi: "मैं आपको ब्लॉक डील के कारण Vedanta में हालिया हलचल के बारे में बताना चाहता था। यह देखने का सही समय है कि क्या यह आपकी लॉन्ग-टर्म होल्डिंग रणनीति के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to connect with clients and reinforce the importance of fundamental analysis over short-term price action."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट्स से जुड़ने और शॉर्ट-टर्म प्राइस एक्शन के बजाय फंडामेंटल एनालिसिस के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

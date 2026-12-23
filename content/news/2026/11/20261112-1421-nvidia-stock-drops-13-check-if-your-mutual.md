@@ -34,10 +34,6 @@ action_command_hi:  "कोई भी निर्णय लेने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent 13% correction in Nvidia. While this impacts some international funds, remember that your portfolio is diversified, and short-term volatility in a single stock is expected in high-growth sectors."
-advisor_talking_point_hi: "मैं Nvidia में आई 13% की हालिया गिरावट के बारे में बताना चाहता था। हालांकि यह कुछ international funds को प्रभावित करता है, लेकिन याद रखें कि आपका portfolio diversified है और high-growth sectors में एक शेयर में short-term volatility सामान्य है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the importance of geographic diversification and the role of international funds in a balanced portfolio."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को geographic diversification के महत्व और एक संतुलित portfolio में international funds की भूमिका के बारे में शिक्षित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

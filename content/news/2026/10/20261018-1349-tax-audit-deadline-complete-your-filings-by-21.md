@@ -33,10 +33,6 @@ action_command_hi:  "अपने turnover का GST records के साथ �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that the tax audit deadline is approaching on 21 October. Please ensure your documentation is ready to avoid any last-minute compliance issues."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि tax audit की अंतिम तिथि 21 अक्टूबर है। कृपया सुनिश्चित करें कि आपके सभी दस्तावेज तैयार हैं ताकि अंतिम समय में कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's business financial health and offer tax planning services for the next quarter."
-advisor_opportunity_hi:   "इसे अपने client की business financial health की समीक्षा करने और अगली तिमाही के लिए tax planning सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

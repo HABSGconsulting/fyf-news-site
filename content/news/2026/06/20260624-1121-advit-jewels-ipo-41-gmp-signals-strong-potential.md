@@ -34,10 +34,6 @@ action_command_hi:  "इश्यू बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the ongoing Advit Jewels IPO, which is seeing strong demand with a 41% GMP. Please ensure you only participate if this aligns with your risk profile for IPO investments."
-advisor_talking_point_hi: "मैं Advit Jewels IPO के बारे में बताना चाहता था, जिसमें 41% GMP के साथ काफी डिमांड दिख रही है। कृपया सुनिश्चित करें कि आप इसमें तभी भाग लें यदि यह आपके IPO निवेश के रिस्क प्रोफाइल के अनुरूप हो।"
-advisor_opportunity_en:   "Use this momentum to educate clients on the difference between GMP-based speculation and fundamental IPO analysis."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग क्लाइंट्स को GMP-आधारित सट्टेबाजी और फंडामेंटल IPO विश्लेषण के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

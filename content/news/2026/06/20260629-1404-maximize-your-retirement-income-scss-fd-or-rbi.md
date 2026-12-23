@@ -34,10 +34,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this comparison of retirement instruments. It’s a good time to review if your current allocation is optimized for both yield and tax efficiency."
-advisor_talking_point_hi: "मैं आपके साथ रिटायरमेंट निवेश के विकल्पों की यह तुलना साझा करना चाहता था। यह सही समय है कि हम यह देखें कि क्या आपका मौजूदा निवेश आपकी यील्ड और टैक्स बचत के लिए सही है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review the client's entire fixed-income bucket and suggest a tax-efficient mix of SCSS and debt mutual funds."
-advisor_opportunity_hi:   "इसे क्लाइंट के साथ चर्चा शुरू करने के लिए इस्तेमाल करें ताकि उनके पूरे फिक्स्ड इनकम पोर्टफोलियो की समीक्षा की जा सके और SCSS व डेट mutual fund का एक टैक्स-एफिशिएंट मिश्रण सुझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

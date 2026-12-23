@@ -33,10 +33,6 @@ action_command_hi:  "बल्क डील एक्टिविटी का �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "You might see news about Ashish Dhawan buying Religare Enterprises. It's interesting, but remember that institutional moves should be part of your own research, not the sole reason for buying."
-advisor_talking_point_hi: "आपने शायद Ashish Dhawan द्वारा Religare Enterprises के शेयर खरीदने की खबर देखी होगी। यह दिलचस्प है, लेकिन याद रखें कि संस्थागत निवेश आपकी अपनी रिसर्च का हिस्सा होना चाहिए, न कि खरीदारी का एकमात्र कारण।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between 'smart money' signals and fundamental investment analysis."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को 'स्मार्ट मनी' संकेतों और फंडामेंटल निवेश विश्लेषण के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

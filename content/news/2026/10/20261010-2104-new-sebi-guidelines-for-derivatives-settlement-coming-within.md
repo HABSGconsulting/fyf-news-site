@@ -34,10 +34,6 @@ action_command_hi:  "अपनी एक्सपायरी डे ट्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is expected to release new guidelines for derivatives settlement within a week. If you are active in F&O, we should monitor how these changes might impact expiry day volatility."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI एक हफ्ते के भीतर डेरिवेटिव्स सेटलमेंट के लिए नए दिशा-निर्देश जारी कर सकता है। यदि आप F&O में सक्रिय हैं, तो हमें यह देखना होगा कि ये बदलाव एक्सपायरी डे की अस्थिरता को कैसे प्रभावित करते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management with your active trading clients and ensure their strategies are robust against potential settlement changes."
-advisor_opportunity_hi:   "इसे अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनकी रणनीतियां सेटलमेंट में होने वाले संभावित बदलावों के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

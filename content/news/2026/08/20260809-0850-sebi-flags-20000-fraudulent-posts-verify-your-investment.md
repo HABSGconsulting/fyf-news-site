@@ -35,10 +35,6 @@ action_command_hi:  "सोशल मीडिया पर मिली कि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is actively cracking down on misleading financial content. Please ensure any investment ideas you see online are discussed with me before you act on them."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI सोशल मीडिया पर भ्रामक वित्तीय सामग्री के खिलाफ सख्त कार्रवाई कर रहा है। कृपया ऑनलाइन देखी गई किसी भी निवेश सलाह पर अमल करने से पहले मुझसे चर्चा जरूर करें।"
-advisor_opportunity_en:   "Use this as a trust-building exercise to reinforce your role as a SEBI-registered professional versus unverified social media influencers."
-advisor_opportunity_hi:   "इसे एक भरोसेमंद पेशेवर के रूप में अपनी भूमिका को मजबूत करने के लिए उपयोग करें, और बताएं कि कैसे आप एक SEBI-registered advisor के रूप में सोशल मीडिया के अनवेरिफाइड इन्फ्लुएंसर्स से अलग हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

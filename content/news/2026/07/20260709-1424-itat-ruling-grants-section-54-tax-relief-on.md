@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप इसी तरह के capital gains �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight this recent ITAT ruling regarding Section 54 exemptions for redevelopment projects. It provides a useful precedent if you are currently navigating any tax disputes related to your property deals."
-advisor_talking_point_hi: "मैं आपको Section 54 के तहत पुनर्विकास परियोजनाओं के लिए हालिया ITAT फैसले के बारे में बताना चाहता था। यदि आप वर्तमान में अपनी संपत्ति के सौदों से संबंधित किसी भी टैक्स विवाद का सामना कर रहे हैं, तो यह एक महत्वपूर्ण उदाहरण हो सकता है।"
-advisor_opportunity_en:   "Use this to reach out to HNI clients who have entered into redevelopment agreements to ensure their tax planning is robust."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने पुनर्विकास समझौते किए हैं, ताकि यह सुनिश्चित हो सके कि उनकी टैक्स प्लानिंग मजबूत है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

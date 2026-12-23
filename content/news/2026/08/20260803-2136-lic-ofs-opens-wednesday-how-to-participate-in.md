@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा इक्विटी ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the LIC OFS opens for retail investors this Wednesday. If you have been considering adding to your insurance sector exposure, this is a window to evaluate."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि LIC का OFS बुधवार से रिटेल निवेशकों के लिए खुल रहा है। यदि आप इंश्योरेंस सेक्टर में अपना एक्सपोजर बढ़ाना चाह रहे हैं, तो यह मूल्यांकन करने का एक अवसर है।"
-advisor_opportunity_en:   "Use this event to discuss the client's overall insurance sector weightage and ensure they aren't over-concentrated in a single PSU stock."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के इंश्योरेंस सेक्टर वेटेज पर चर्चा करने के लिए करें और सुनिश्चित करें कि वे किसी एक PSU स्टॉक में ओवर-कंसंट्रेटेड न हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

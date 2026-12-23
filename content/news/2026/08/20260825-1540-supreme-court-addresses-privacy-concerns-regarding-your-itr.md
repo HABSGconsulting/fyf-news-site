@@ -32,10 +32,6 @@ action_command_hi:  "अपनी वर्तमान टैक्स फा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Supreme Court is currently reviewing ITR data privacy, which is a positive step for your financial confidentiality."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सुप्रीम कोर्ट वर्तमान में ITR डेटा की गोपनीयता की समीक्षा कर रहा है, जो आपकी वित्तीय गोपनीयता के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this to discuss the importance of data security with clients and reinforce your role as their trusted financial guardian."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ डेटा सुरक्षा के महत्व पर चर्चा करने और उनके विश्वसनीय वित्तीय संरक्षक के रूप में अपनी भूमिका को मजबूत करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

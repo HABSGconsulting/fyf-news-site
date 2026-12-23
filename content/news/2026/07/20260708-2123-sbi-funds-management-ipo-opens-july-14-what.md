@@ -35,10 +35,6 @@ action_command_hi:  "IPO में निवेश करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the SBI Funds Management IPO is opening on July 14. It is a pure offer for sale, so it's a good time to evaluate if you want exposure to the asset management sector."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SBI Funds Management का IPO 14 जुलाई से खुल रहा है। यह पूरी तरह से offer for sale है, इसलिए यह सही समय है यह देखने का कि क्या आप asset management सेक्टर में निवेश करना चाहते हैं।"
-advisor_opportunity_en:   "Use this IPO launch to discuss the growth of the Indian mutual fund industry with clients and review their current equity allocation."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग क्लाइंट्स के साथ भारतीय mutual fund इंडस्ट्री की ग्रोथ पर चर्चा करने और उनके मौजूदा equity allocation की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

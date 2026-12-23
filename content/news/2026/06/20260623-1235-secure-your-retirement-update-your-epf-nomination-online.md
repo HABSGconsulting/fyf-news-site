@@ -32,10 +32,6 @@ action_command_hi:  "अपने EPFO अकाउंट में लॉग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm reaching out to remind you to check your EPF nomination status. It's a small but vital step to ensure your retirement corpus reaches your intended beneficiaries without hassle."
-advisor_talking_point_hi: "मैं आपको अपने EPF नॉमिनेशन स्टेटस को चेक करने की याद दिलाने के लिए संपर्क कर रहा हूँ। यह सुनिश्चित करने के लिए एक छोटा लेकिन महत्वपूर्ण कदम है कि आपका रिटायरमेंट फंड बिना किसी परेशानी के आपके परिवार तक पहुँचे।"
-advisor_opportunity_en:   "Use this as a trigger to review your client's overall estate planning and ensure all beneficiary nominations across assets are aligned."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की ओवरऑल एस्टेट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के लिए एक ट्रिगर के रूप में उपयोग करें कि सभी एसेट्स में नॉमिनी की जानकारी सही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

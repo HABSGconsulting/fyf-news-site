@@ -33,10 +33,6 @@ action_command_hi:  "रिटेल OFS विंडो में बोली 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Cochin Shipyard OFS has seen strong institutional interest. If you were considering adding this to your portfolio, the retail window is now open at a floor price of ₹1,400."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Cochin Shipyard OFS में संस्थागत निवेशकों की काफी रुचि देखी गई है। यदि आप इसे अपने portfolio में शामिल करने पर विचार कर रहे थे, तो रिटेल विंडो अब ₹1,400 के floor price पर खुल गई है।"
-advisor_opportunity_en:   "Use this event to discuss the role of PSU stocks in a diversified portfolio and help clients evaluate if the OFS price offers a margin of safety."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स के साथ एक विविध portfolio में PSU शेयरों की भूमिका पर चर्चा करने के लिए करें और उन्हें यह मूल्यांकन करने में मदद करें कि क्या OFS मूल्य सुरक्षा का मार्जिन प्रदान करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने दावे से संबंधित स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the ongoing dispute regarding EPS-95 pension claims. If you have a pending claim, ensure your documentation is in order while we monitor the situation."
-advisor_talking_point_hi: "मैं आपको EPS-95 पेंशन दावों से संबंधित चल रहे विवाद के बारे में सूचित करना चाहता था। यदि आपका कोई दावा लंबित है, तो सुनिश्चित करें कि आपके दस्तावेज व्यवस्थित हैं, जबकि हम स्थिति पर नजर बनाए हुए हैं।"
-advisor_opportunity_en:   "Use this to reach out to retired clients to review their overall retirement cash flow and ensure they are not solely dependent on contested pension schemes."
-advisor_opportunity_hi:   "इसका उपयोग सेवानिवृत्त ग्राहकों से संपर्क करने के लिए करें ताकि उनके कुल रिटायरमेंट कैश फ्लो की समीक्षा की जा सके और यह सुनिश्चित हो सके कि वे केवल विवादित पेंशन योजनाओं पर निर्भर न हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

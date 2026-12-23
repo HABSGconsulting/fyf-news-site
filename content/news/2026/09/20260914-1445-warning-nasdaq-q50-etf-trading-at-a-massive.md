@@ -34,10 +34,6 @@ action_command_hi:  "वर्तमान बाजार मूल्य प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a significant price anomaly in the Nasdaq Q50 ETF. Please avoid buying this ETF at the current market price, as the premium over its NAV is unsustainable."
-advisor_talking_point_hi: "मैं आपका ध्यान Nasdaq Q50 ETF में आई एक बड़ी विसंगति की ओर दिलाना चाहता हूँ। कृपया वर्तमान बाजार मूल्य पर इस ETF को खरीदने से बचें, क्योंकि इसका NAV के ऊपर चल रहा प्रीमियम टिकाऊ नहीं है।"
-advisor_opportunity_en:   "Educate clients on the risks of buying ETFs at a premium and the importance of checking NAV before placing orders."
-advisor_opportunity_hi:   "ग्राहकों को प्रीमियम पर ETF खरीदने के जोखिमों और ऑर्डर देने से पहले NAV की जांच करने के महत्व के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

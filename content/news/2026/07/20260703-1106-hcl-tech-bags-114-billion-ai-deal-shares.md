@@ -33,10 +33,6 @@ action_command_hi:  "बड़ी कंपनियों के लिए ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "HCL Tech's new $1.14 billion deal is a strong indicator of demand for AI-led digital transformation services. It adds significant long-term stability to their revenue."
-advisor_talking_point_hi: "HCL Tech की नई 1.14 बिलियन डॉलर की डील AI-आधारित डिजिटल ट्रांसफॉर्मेशन सेवाओं की मांग का एक मजबूत संकेत है। यह उनके रेवेन्यू में काफी लॉन्ग-टर्म स्थिरता जोड़ता है।"
-advisor_opportunity_en:   "Discuss the potential of AI-led growth in the IT sector with clients who are underweight on technology."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ IT सेक्टर में AI-आधारित ग्रोथ की संभावनाओं पर चर्चा करें जिनका टेक्नोलॉजी में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

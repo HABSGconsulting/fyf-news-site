@@ -33,10 +33,6 @@ action_command_hi:  "अपने क्रेडिट रिपोर्ट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this insight on credit scores; it's a good reminder that maintaining a healthy financial profile involves more than just a single number."
-advisor_talking_point_hi: "मैं क्रेडिट स्कोर पर यह जानकारी साझा करना चाहता था; यह याद रखने के लिए अच्छा है कि एक स्वस्थ वित्तीय प्रोफाइल बनाए रखने के लिए केवल एक नंबर से ज्यादा चीजों पर ध्यान देना जरूरी है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your clients' debt health and offer guidance on improving their credit profile before major loan applications."
-advisor_opportunity_hi:   "इसे बातचीत शुरू करने के लिए उपयोग करें ताकि आप अपने क्लाइंट्स के डेट हेल्थ की समीक्षा कर सकें और बड़े लोन आवेदन से पहले उनके क्रेडिट प्रोफाइल को बेहतर बनाने के लिए मार्गदर्शन दे सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

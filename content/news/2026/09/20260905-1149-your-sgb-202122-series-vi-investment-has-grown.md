@@ -33,10 +33,6 @@ action_command_hi:  "अपने वित्तीय लक्ष्यों
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that your SGB 2021-22 Series VI holdings have seen significant appreciation. We should discuss if you need this liquidity or if staying invested aligns better with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आपके SGB 2021-22 Series VI निवेश में काफी अच्छी वृद्धि हुई है। हमें चर्चा करनी चाहिए कि क्या आपको इस लिक्विडिटी की आवश्यकता है या निवेश को जारी रखना आपके दीर्घकालिक लक्ष्यों के लिए बेहतर है।"
-advisor_opportunity_en:   "Use this high-return event to discuss portfolio rebalancing and tax-efficient reinvestment strategies with your clients."
-advisor_opportunity_hi:   "इस उच्च रिटर्न वाली खबर का उपयोग अपने क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग और टैक्स-कुशल पुनर्निवेश रणनीतियों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

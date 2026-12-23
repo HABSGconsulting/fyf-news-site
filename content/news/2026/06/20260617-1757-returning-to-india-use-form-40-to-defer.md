@@ -33,10 +33,6 @@ action_command_hi:  "यह जांचने के लिए कि क्य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning your return to India, I wanted to flag Form 40 as a critical tool for managing your foreign retirement assets efficiently."
-advisor_talking_point_hi: "यदि आप भारत लौटने की योजना बना रहे हैं, तो मैं आपको बताना चाहता था कि Form 40 आपके foreign retirement assets को कुशलतापूर्वक प्रबंधित करने के लिए एक महत्वपूर्ण उपकरण है।"
-advisor_opportunity_en:   "Proactively reach out to NRI clients planning to return to India to offer tax planning services regarding their foreign assets."
-advisor_opportunity_hi:   "भारत लौटने की योजना बना रहे NRI clients से सक्रिय रूप से संपर्क करें और उनके foreign assets के संबंध में tax planning सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Patna Municipal Corporation bond is now live on NSE. It offers a competitive 9.20% yield for your fixed income bucket."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Patna Municipal Corporation का बॉन्ड अब NSE पर लाइव है। यह आपके फिक्स्ड इनकम पोर्टफोलियो के लिए 9.20% का आकर्षक यील्ड दे रहा है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss diversifying fixed income portfolios beyond just bank FDs."
-advisor_opportunity_hi:   "इसका उपयोग फिक्स्ड इनकम पोर्टफोलियो को केवल बैंक FD से आगे ले जाकर डाइवर्सिफाई करने के लिए चर्चा शुरू करने में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

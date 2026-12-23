@@ -32,10 +32,6 @@ action_command_hi:  "अपने निवेश के नजरिए की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Cochin Shipyard's Q1 results showed a dip in margins. It's a good time to re-evaluate if this aligns with your long-term holding strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Cochin Shipyard के Q1 नतीजों में मार्जिन कम हुआ है। यह सही समय है कि आप अपनी लॉन्ग-टर्म होल्डिंग रणनीति की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss portfolio rebalancing or sector allocation with clients holding public sector stocks."
-advisor_opportunity_hi:   "इसे अपने उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग या सेक्टर एलोकेशन पर चर्चा करने के अवसर के रूप में उपयोग करें जिनके पास पब्लिक सेक्टर के शेयर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

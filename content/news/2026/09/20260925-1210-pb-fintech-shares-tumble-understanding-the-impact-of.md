@@ -34,10 +34,6 @@ action_command_hi:  "बीमा टेक कंपनियों के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in PB Fintech following the new IRDAI proposals. While the price action is sharp, it is important to distinguish between short-term regulatory noise and the long-term structural value of the business."
-advisor_talking_point_hi: "मैं PB Fintech में IRDAI के नए प्रस्तावों के बाद आई हालिया अस्थिरता की ओर आपका ध्यान आकर्षित करना चाहता था। हालांकि शेयर की कीमत में गिरावट तेज है, लेकिन अल्पकालिक नियामक शोर और व्यवसाय के दीर्घकालिक संरचनात्मक मूल्य के बीच अंतर करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss risk management and sector concentration with clients who are over-exposed to high-beta fintech stocks."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ जोखिम प्रबंधन और सेक्टर एकाग्रता पर चर्चा करने के अवसर के रूप में उपयोग करें, जिनका हाई-बीटा फिनटेक शेयरों में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

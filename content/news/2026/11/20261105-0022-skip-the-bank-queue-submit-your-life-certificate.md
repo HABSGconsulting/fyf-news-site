@@ -33,10 +33,6 @@ action_command_hi:  "Jeevan Pramaan ऐप डाउनलोड करें �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing a quick update on how you can simplify your annual pension verification. You can now use face authentication on your phone to avoid visiting the bank."
-advisor_talking_point_hi: "मैं आपको एक त्वरित अपडेट भेज रहा हूं कि आप अपना वार्षिक पेंशन सत्यापन कैसे सरल बना सकते हैं। अब आप बैंक जाने से बचने के लिए अपने फोन पर फेस ऑथेंटिकेशन का उपयोग कर सकते हैं।"
-advisor_opportunity_en:   "Help your elderly clients set up this technology to build trust and demonstrate value beyond just investment advice."
-advisor_opportunity_hi:   "अपने बुजुर्ग क्लाइंट्स को इस तकनीक को सेट करने में मदद करें ताकि विश्वास बढ़े और केवल निवेश सलाह से परे मूल्य प्रदर्शित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

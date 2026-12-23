@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent correction in gold and silver prices following the US Fed's move. It is a good time to ensure your portfolio remains aligned with your long-term asset allocation strategy."
-advisor_talking_point_hi: "मैं आपको सोने और चांदी की कीमतों में आई हालिया गिरावट के बारे में बताना चाहता था, जो US Fed के फैसले के बाद हुई है। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो आपकी लॉन्ग-टर्म एसेट एलोकेशन रणनीति के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss the role of gold as a hedge in a rising interest rate environment and rebalance portfolios if gold weightage has drifted."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग बढ़ते ब्याज दर के माहौल में सोने की भूमिका पर चर्चा करने के लिए करें और यदि सोने का वेटेज बढ़ गया है, तो पोर्टफोलियो को रीबैलेंस करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

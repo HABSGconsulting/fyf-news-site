@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान एसेट एलो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the launch of the first REIT index fund, we have a new way to diversify into commercial real estate. Let's discuss if this fits your portfolio's risk profile."
-advisor_talking_point_hi: "पहले REIT इंडेक्स फंड के लॉन्च के साथ, हमारे पास कमर्शियल रियल एस्टेट में डाइवर्सिफिकेशन का एक नया तरीका है। आइए चर्चा करें कि क्या यह आपके पोर्टफोलियो के रिस्क प्रोफाइल के लिए सही है।"
-advisor_opportunity_en:   "Use this launch to initiate portfolio reviews and discuss the benefits of real estate exposure for long-term wealth creation."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग पोर्टफोलियो रिव्यू शुरू करने और लॉन्ग-टर्म वेल्थ क्रिएशन के लिए रियल एस्टेट एक्सपोजर के लाभों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

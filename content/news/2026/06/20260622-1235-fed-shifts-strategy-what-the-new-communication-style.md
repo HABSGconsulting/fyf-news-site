@@ -35,10 +35,6 @@ action_command_hi:  "आने वाली Fed मीटिंग्स के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the shift in the Fed's communication style. While it's a structural change, it may lead to more market sensitivity regarding inflation data."
-advisor_talking_point_hi: "मैं आपको Fed की संचार शैली में आए बदलाव के बारे में बताना चाहता था। हालांकि यह एक स्ट्रक्चरल बदलाव है, लेकिन इससे inflation डेटा को लेकर बाजार की संवेदनशीलता बढ़ सकती है।"
-advisor_opportunity_en:   "Use this to explain the importance of asset allocation and diversification to mitigate risks from global monetary policy shifts."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट को यह समझाने के लिए करें कि ग्लोबल मॉनेटरी पॉलिसी में बदलाव के जोखिमों को कम करने के लिए एसेट एलोकेशन और डाइवर्सिफिकेशन क्यों महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

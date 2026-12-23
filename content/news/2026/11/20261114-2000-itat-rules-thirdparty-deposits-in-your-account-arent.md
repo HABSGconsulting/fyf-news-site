@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक अकाउंट से हो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding third-party deposits in bank accounts. It serves as a strong reminder to always maintain clear documentation for any funds passing through your account that aren't yours."
-advisor_talking_point_hi: "मैं आपको ITAT के हालिया फैसले के बारे में बताना चाहता था जो बैंक अकाउंट में दूसरों के पैसे जमा करने से संबंधित है। यह एक महत्वपूर्ण रिमाइंडर है कि जो पैसा आपका नहीं है, उसके लिए हमेशा स्पष्ट दस्तावेजी प्रमाण रखें।"
-advisor_opportunity_en:   "Use this case to educate clients on the importance of financial hygiene and the risks of using personal accounts for business or third-party transactions."
-advisor_opportunity_hi:   "इस केस का उपयोग क्लाइंट्स को फाइनेंशियल हाइजीन के महत्व और पर्सनल अकाउंट्स का उपयोग बिजनेस या थर्ड-पार्टी लेनदेन के लिए करने के जोखिमों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

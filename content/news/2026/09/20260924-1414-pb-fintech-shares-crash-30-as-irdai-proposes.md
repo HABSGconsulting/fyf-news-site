@@ -33,10 +33,6 @@ action_command_hi:  "अपनी फिनटेक कंपनियों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to flag the recent volatility in PB Fintech due to proposed IRDAI commission changes. We should review your exposure to fintech stocks to ensure it aligns with your risk appetite."
-advisor_talking_point_hi: "मैं आपको PB Fintech में आई हालिया गिरावट के बारे में बताना चाहता था, जो IRDAI के नए नियमों के कारण है। हमें आपके पोर्टफोलियो में फिनटेक शेयरों की होल्डिंग की समीक्षा करनी चाहिए ताकि यह आपके रिस्क प्रोफाइल के अनुरूप रहे।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios and discuss the impact of regulatory risks on high-growth fintech business models."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग पोर्टफोलियो को रीबैलेंस करने और हाई-ग्रोथ फिनटेक बिजनेस मॉडल पर रेगुलेटरी रिस्क के असर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

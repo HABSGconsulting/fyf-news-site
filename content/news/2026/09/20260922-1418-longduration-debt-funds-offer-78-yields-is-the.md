@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के समय सीमा 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that while long-duration debt funds look attractive at 7.8% yields, they carry significant interest rate risk. Let's review your portfolio to ensure your duration exposure aligns with your actual liquidity needs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि लॉन्ग-ड्यूरेशन डेट फंड्स 7.8% यील्ड के साथ आकर्षक लग रहे हैं, लेकिन इनमें ब्याज दर का काफी जोखिम है। आइए आपके पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका एक्सपोजर आपकी लिक्विडिटी जरूरतों के अनुरूप है।"
-advisor_opportunity_en:   "Use this to rebalance client portfolios by shifting from high-duration funds to accrual-based or short-term debt funds for those with lower risk tolerance."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो को रिबैलेंस करने के लिए करें, ताकि कम जोखिम लेने वाले क्लाइंट्स को हाई-ड्यूरेशन फंड्स से हटाकर एक्रूअल-बेस्ड या शॉर्ट-टर्म डेट फंड्स में शिफ्ट किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

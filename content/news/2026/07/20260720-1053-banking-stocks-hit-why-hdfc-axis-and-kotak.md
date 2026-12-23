@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in private banking stocks. While the sector faces margin pressure, these are structural leaders; stay focused on your long-term asset allocation."
-advisor_talking_point_hi: "मैं प्राइवेट बैंकिंग शेयरों में हालिया उतार-चढ़ाव पर आपका ध्यान आकर्षित करना चाहता था। हालांकि सेक्टर मार्जिन दबाव का सामना कर रहा है, ये बैंक मार्केट लीडर्स हैं; अपने लॉन्ग-टर्म एसेट एलोकेशन पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of diversified index funds vs. concentrated stock bets with your clients."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग क्लाइंट्स के साथ डायवर्सिफाइड इंडेक्स फंड्स बनाम कंसंट्रेटेड स्टॉक बेट्स के लाभों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

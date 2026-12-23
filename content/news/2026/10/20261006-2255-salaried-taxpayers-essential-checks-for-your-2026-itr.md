@@ -33,10 +33,6 @@ action_command_hi:  "अपने नए Form 16 और पेरोल रि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Income Tax Act 2025 has introduced new reporting requirements for your payroll. It is a good time to review your tax documents to ensure everything is in order for your next ITR."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Income Tax Act 2025 के तहत पेरोल के लिए नई रिपोर्टिंग आवश्यकताएं आई हैं। यह सही समय है कि आप अपने टैक्स डॉक्यूमेंट्स की समीक्षा कर लें ताकि ITR फाइलिंग में कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax Compliance Review' service for your clients, helping them audit their payroll and investment declarations."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'Tax Compliance Review' सर्विस पेश करने के अवसर के रूप में उपयोग करें, जिससे आप उनके पेरोल और इन्वेस्टमेंट डिक्लेरेशन को ऑडिट करने में मदद कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

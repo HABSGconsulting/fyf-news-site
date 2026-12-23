@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप भाग लेना चाहते ह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are holding or tracking this travel stock, today is the last day to buy to qualify for the announced stock split."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि यदि आप इस ट्रैवल स्टॉक को ट्रैक कर रहे हैं, तो स्टॉक स्प्लिट के लिए पात्र होने के लिए आज खरीदारी का आखिरी दिन है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's recent gains in this stock and discuss profit-booking or rebalancing strategies."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के पोर्टफोलियो में इस स्टॉक से हुए मुनाफे की समीक्षा करने और प्रॉफिट-बुकिंग या रीबैलेंसिंग पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent 50 bps repo rate hike has caused some volatility in bond markets. We are monitoring your debt portfolio's duration to ensure it remains aligned with your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हाल ही में repo rate में 50 bps की बढ़ोतरी से बॉन्ड मार्केट में कुछ अस्थिरता आई है। हम आपके डेट पोर्टफोलियो के duration पर नजर रख रहे हैं ताकि यह आपके रिस्क प्रोफाइल के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of short-duration or floating-rate funds with clients concerned about interest rate risk."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ short-duration या floating-rate फंड्स के लाभों पर चर्चा करने के लिए करें जो interest rate risk को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

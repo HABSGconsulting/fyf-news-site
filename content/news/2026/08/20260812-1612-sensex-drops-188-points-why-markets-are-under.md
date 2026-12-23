@@ -34,10 +34,6 @@ action_command_hi:  "पैनिक सेलिंग से बचें; अ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Markets are seeing some volatility today due to specific stock news and global factors. I suggest staying calm and sticking to your long-term asset allocation plan."
-advisor_talking_point_hi: "विशिष्ट स्टॉक समाचारों और वैश्विक कारकों के कारण आज बाजार में कुछ उतार-चढ़ाव है। मेरा सुझाव है कि आप शांत रहें और अपनी लॉन्ग-टर्म एसेट एलोकेशन योजना पर टिके रहें।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios for clients who have become overweight in specific sectors."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के लिए करें जो विशिष्ट सेक्टरों में ओवरवेट हो गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

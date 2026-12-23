@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपका PPF अकाउंट अनिय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a recent court ruling that protects your interest income in PPF accounts even if there were past administrative irregularities. It's a reassuring precedent for long-term savers."
-advisor_talking_point_hi: "मैं आपके साथ एक हालिया कोर्ट का फैसला साझा करना चाहता हूँ जो PPF अकाउंट में आपके ब्याज की सुरक्षा करता है, भले ही पहले कोई प्रशासनिक अनियमितता रही हो। यह लॉन्ग-term बचत करने वालों के लिए एक राहत भरा फैसला है।"
-advisor_opportunity_en:   "Proactively reach out to clients with complex family accounts or older PPF holdings to review their account status."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास जटिल फैमिली अकाउंट्स या पुराने PPF होल्डिंग्स हैं, उनसे संपर्क करें और उनके अकाउंट की स्थिति की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "PAN आवेदन शुरू करने से पह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing an update on the new PAN application process starting April 2026. Please ensure you use the correct form to avoid any processing delays."
-advisor_talking_point_hi: "मैं आपको अप्रैल 2026 से शुरू होने वाली नई PAN आवेदन प्रक्रिया के बारे में अपडेट दे रहा हूँ। कृपया सुनिश्चित करें कि आप सही फॉर्म का उपयोग करें ताकि आवेदन में कोई देरी न हो।"
-advisor_opportunity_en:   "Create a checklist or guide for your clients to ensure their KYC documentation is ready for the new filing system."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के लिए एक चेकलिस्ट या गाइड तैयार करें ताकि वे सुनिश्चित कर सकें कि उनके KYC दस्तावेज नई फाइलिंग सिस्टम के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

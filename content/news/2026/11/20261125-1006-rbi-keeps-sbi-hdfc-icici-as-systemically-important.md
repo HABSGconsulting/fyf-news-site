@@ -34,10 +34,6 @@ action_command_hi:  "आप निश्चिंत होकर अपनी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI has reaffirmed the D-SIB status of major banks, which is a positive signal for the safety of your deposits in these institutions."
-advisor_talking_point_hi: "RBI ने प्रमुख बैंकों के D-SIB दर्जे को फिर से पुष्टि की है, जो इन संस्थानों में आपकी जमा राशि की सुरक्षा के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this to reassure clients concerned about banking safety and consolidate their banking relationships with these stable institutions."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को आश्वस्त करने के लिए करें जो बैंकिंग सुरक्षा को लेकर चिंतित हैं और उन्हें इन स्थिर संस्थानों के साथ अपने बैंकिंग संबंध मजबूत करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

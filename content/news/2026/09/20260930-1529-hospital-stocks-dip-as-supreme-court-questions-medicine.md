@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent dip in hospital stocks due to the Supreme Court's comments on medicine pricing. It is a short-term regulatory noise, so we should stay calm and monitor the impact on their margins."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि दवाओं की कीमतों पर सुप्रीम कोर्ट की टिप्पणी के कारण अस्पताल शेयरों में गिरावट आई है। यह एक अल्पकालिक नियामक शोर है, इसलिए हमें शांत रहना चाहिए और उनके मार्जिन पर पड़ने वाले असर पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification with your clients to mitigate regulatory risks."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें ताकि नियामक जोखिमों को कम किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

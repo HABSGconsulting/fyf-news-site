@@ -34,10 +34,6 @@ action_command_hi:  "अपनी SME स्टॉक होल्डिंग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is planning to tighten SME IPO norms. It is a positive move for governance, so we should be more selective with new SME listings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI SME IPO के नियमों को सख्त करने की योजना बना रहा है। यह गवर्नेंस के लिए एक अच्छा कदम है, इसलिए हमें नए SME लिस्टिंग्स में और अधिक सावधानी बरतनी चाहिए।"
-advisor_opportunity_en:   "Use this to discuss the importance of quality and governance with clients who are aggressive on SME IPOs."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ क्वालिटी और गवर्नेंस के महत्व पर चर्चा करने के लिए करें जो SME IPO में आक्रामक निवेश करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपने शॉर्ट-टर्म डेट फं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the RBI is tightening liquidity by 1 trillion rupees, which may cause short-term fluctuations in debt fund yields. Please stay invested as this is a standard monetary policy measure to manage inflation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI ने लिक्विडिटी कम करने के लिए 1 लाख करोड़ रुपये का कदम उठाया है, जिससे डेट फंड यील्ड में थोड़ी अस्थिरता आ सकती है। यह महंगाई को नियंत्रित करने का एक सामान्य कदम है, इसलिए अपने निवेश में बने रहें।"
-advisor_opportunity_en:   "Use this environment to discuss the benefits of accrual-based debt funds over duration-heavy funds with your clients."
-advisor_opportunity_hi:   "इस माहौल का उपयोग अपने क्लाइंट्स के साथ ड्यूरेशन-हैवी फंड्स के बजाय एक्रूअल-बेस्ड डेट फंड्स के फायदों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

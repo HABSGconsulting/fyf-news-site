@@ -33,10 +33,6 @@ action_command_hi:  "अपने इमरजेंसी फंड की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that EPF withdrawal rules have tightened. If you are planning a career break, let's review your liquidity plan to ensure you aren't caught off guard."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPF विड्रॉल के नियम सख्त हो गए हैं। यदि आप करियर ब्रेक की योजना बना रहे हैं, तो आइए आपकी लिक्विडिटी योजना की समीक्षा करें ताकि आपको कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a trigger to discuss the importance of building a dedicated emergency fund outside of retirement accounts."
-advisor_opportunity_hi:   "इसका उपयोग रिटायरमेंट अकाउंट्स के बाहर एक समर्पित इमरजेंसी फंड बनाने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

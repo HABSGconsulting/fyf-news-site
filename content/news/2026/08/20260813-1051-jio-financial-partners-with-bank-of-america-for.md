@@ -33,10 +33,6 @@ action_command_hi:  "इस पूंजी निवेश का कंपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the Jio Financial and Bank of America partnership, which provides a strong capital boost to their lending arm. It’s a positive development for long-term value creation in the stock."
-advisor_talking_point_hi: "मैं आपको Jio Financial और Bank of America की साझेदारी के बारे में बताना चाहता था, जो उनकी लेंडिंग आर्म को एक बड़ी पूंजी मजबूती देगी। यह स्टॉक में लॉन्ग-टर्म वैल्यू क्रिएशन के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the evolving fintech landscape with clients who have exposure to financial services stocks."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का फाइनेंशियल सर्विसेज स्टॉक्स में एक्सपोजर है, उनके साथ फिनटेक के बदलते परिदृश्य पर चर्चा करने के लिए इसे एक विषय के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

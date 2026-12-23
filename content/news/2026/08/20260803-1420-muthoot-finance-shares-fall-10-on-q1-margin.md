@@ -31,10 +31,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Muthoot Finance; we are monitoring the margin situation closely to see if it impacts your long-term thesis."
-advisor_talking_point_hi: "मैं Muthoot Finance में हालिया उतार-चढ़ाव के बारे में आपको बताना चाहता था; हम मार्जिन की स्थिति पर बारीकी से नजर रख रहे हैं ताकि यह देख सकें कि क्या यह आपके लॉन्ग-टर्म निवेश को प्रभावित करता है।"
-advisor_opportunity_en:   "Proactively reach out to clients with high exposure to NBFCs to discuss the competitive landscape in the gold loan market."
-advisor_opportunity_hi:   "NBFCs में अधिक निवेश वाले क्लाइंट्स से संपर्क करें और गोल्ड लोन मार्केट में बढ़ती प्रतिस्पर्धा पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

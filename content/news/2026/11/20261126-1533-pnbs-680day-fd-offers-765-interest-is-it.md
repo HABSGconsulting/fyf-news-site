@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले इस द
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "PNB has launched a 680-day FD at 7.65%; if you have liquidity available, this is a solid way to lock in current rates for a short duration."
-advisor_talking_point_hi: "PNB ने 7.65% पर 680-दिन की FD लॉन्च की है; यदि आपके पास लिक्विडिटी उपलब्ध है, तो यह कम अवधि के लिए वर्तमान दरों को लॉक करने का एक अच्छा तरीका है।"
-advisor_opportunity_en:   "Proactively reach out to clients with maturing FDs to suggest this as a reinvestment option to capture higher yields."
-advisor_opportunity_hi:   "मैच्योर हो रही FD वाले क्लाइंट्स से संपर्क करें और उन्हें उच्च यील्ड प्राप्त करने के लिए इसे रीइन्वेस्टमेंट विकल्प के रूप में सुझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

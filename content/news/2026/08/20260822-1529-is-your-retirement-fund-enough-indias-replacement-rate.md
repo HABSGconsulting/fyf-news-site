@@ -34,10 +34,6 @@ action_command_hi:  "अपने अनुमानित रिटायरम
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Recent data shows a retirement income gap in India. Let's review your current NPS and mutual fund allocation to ensure you are on track for your goals."
-advisor_talking_point_hi: "हालिया आंकड़े बताते हैं कि भारत में रिटायरमेंट इनकम का गैप बढ़ रहा है। आइए आपके NPS और mutual fund आवंटन की समीक्षा करें ताकि आप अपने लक्ष्यों के प्रति आश्वस्त रहें।"
-advisor_opportunity_en:   "Use this data to initiate retirement planning conversations and increase SIP inflows into long-term equity/NPS products."
-advisor_opportunity_hi:   "रिटायरमेंट प्लानिंग पर बातचीत शुरू करने और लॉन्ग-टर्म इक्विटी या NPS उत्पादों में SIP इनफ्लो बढ़ाने के लिए इस डेटा का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

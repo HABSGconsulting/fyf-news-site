@@ -34,10 +34,6 @@ action_command_hi:  "फंड ट्रांसफर करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that gifting funds to an HUF has specific tax implications under the current Income Tax Act. Let's review your family's transfer strategy to ensure compliance."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि वर्तमान Income Tax Act के तहत HUF को फंड गिफ्ट करने के विशिष्ट टैक्स निहितार्थ हैं। अनुपालन सुनिश्चित करने के लिए आइए आपकी फैमिली की ट्रांसफर रणनीति की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as an opportunity to offer comprehensive estate and tax planning services to your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स को व्यापक एस्टेट और टैक्स प्लानिंग सेवाएं प्रदान करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने आवेदन की स्थिति ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your family members have applied for the CM Kamal Yojana, please ensure you check the status online to avoid missing out on benefits due to minor errors."
-advisor_talking_point_hi: "यदि आपने या आपके परिवार के सदस्यों ने CM Kamal Yojana के लिए आवेदन किया है, तो कृपया ऑनलाइन स्थिति की जांच अवश्य कर लें ताकि छोटी त्रुटियों के कारण लाभ से वंचित न रहें।"
-advisor_opportunity_en:   "Help clients navigate government portals to build trust and demonstrate value beyond just investment management."
-advisor_opportunity_hi:   "क्लाइंट्स को सरकारी पोर्टल्स का उपयोग करने में मदद करें ताकि विश्वास बढ़े और इन्वेस्टमेंट मैनेजमेंट से परे आपकी उपयोगिता साबित हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

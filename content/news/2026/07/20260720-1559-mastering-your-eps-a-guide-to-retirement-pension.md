@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर लॉग इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed many clients have discrepancies in their EPFO records. It's a good time to ensure your UAN details are updated to avoid pension issues later."
-advisor_talking_point_hi: "मैंने देखा है कि कई क्लाइंट्स के EPFO रिकॉर्ड में विसंगतियां होती हैं। यह सुनिश्चित करने का अच्छा समय है कि आपके UAN विवरण अपडेट हैं ताकि बाद में पेंशन संबंधी समस्याओं से बचा जा सके।"
-advisor_opportunity_en:   "Offer a 'Retirement Audit' service to help clients reconcile their EPF/EPS records and ensure their long-term financial plan is on track."
-advisor_opportunity_hi:   "क्लाइंट्स को अपने EPF/EPS रिकॉर्ड को ठीक करने और यह सुनिश्चित करने के लिए 'रिटायरमेंट ऑडिट' सेवा प्रदान करें कि उनकी लॉन्ग-टर्म फाइनेंशियल प्लानिंग सही दिशा में है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

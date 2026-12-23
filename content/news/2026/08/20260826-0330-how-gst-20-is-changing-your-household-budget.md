@@ -33,10 +33,6 @@ action_command_hi:  "बढ़ते किराए के खर्च को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the shift in household spending patterns, it is a good time to review your monthly cash flow and ensure your SIPs remain on track despite rising rent costs."
-advisor_talking_point_hi: "घरेलू खर्च के पैटर्न में बदलाव को देखते हुए, यह आपके मासिक कैश फ्लो की समीक्षा करने का सही समय है। सुनिश्चित करें कि किराए में वृद्धि के बावजूद आपकी SIP जारी रहे।"
-advisor_opportunity_en:   "Help clients re-budget their surplus from lower grocery bills into tax-efficient investment avenues."
-advisor_opportunity_hi:   "क्लाइंट्स को ग्रोसरी बिल में कमी से हुई बचत को टैक्स-एफिशिएंट निवेश विकल्पों में लगाने के लिए बजट बनाने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

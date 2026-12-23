@@ -32,10 +32,6 @@ action_command_hi:  "अपने सेवा रिकॉर्ड की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight this recent Supreme Court ruling regarding pension protection. It serves as a reminder to ensure all your service and personal documentation is perfectly aligned to avoid any long-term administrative hurdles."
-advisor_talking_point_hi: "मैं आपका ध्यान पेंशन सुरक्षा पर आए सुप्रीम कोर्ट के हालिया फैसले की ओर दिलाना चाहता था। यह हमें याद दिलाता है कि भविष्य में किसी भी प्रशासनिक बाधा से बचने के लिए अपने सभी सेवा और व्यक्तिगत दस्तावेजों को पूरी तरह से व्यवस्थित रखना कितना जरूरी है।"
-advisor_opportunity_en:   "Use this as a conversation starter with government employee clients to review their financial planning and ensure their estate and retirement documentation is robust."
-advisor_opportunity_hi:   "सरकारी क्षेत्र के क्लाइंट्स के साथ बातचीत शुरू करने के लिए इसका उपयोग करें ताकि उनकी वित्तीय योजना की समीक्षा की जा सके और यह सुनिश्चित हो सके कि उनके रिटायरमेंट दस्तावेज पूरी तरह सुरक्षित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

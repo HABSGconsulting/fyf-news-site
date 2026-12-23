@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट फंड में पैनिक 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent spike in oil prices is creating some volatility in the bond market. I am monitoring your debt fund holdings closely to ensure we maintain the right duration strategy."
-advisor_talking_point_hi: "कच्चे तेल की कीमतों में हालिया उछाल से बॉन्ड मार्केट में थोड़ी अस्थिरता है। मैं आपके डेट फंड होल्डिंग्स पर बारीकी से नजर रख रहा हूँ ताकि हम सही ड्यूरेशन रणनीति बनाए रखें।"
-advisor_opportunity_en:   "Proactively reach out to debt fund investors to explain the impact of duration and interest rate risk in the current environment."
-advisor_opportunity_hi:   "डेट फंड निवेशकों से संपर्क करें और उन्हें मौजूदा माहौल में ड्यूरेशन और ब्याज दर के जोखिम के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

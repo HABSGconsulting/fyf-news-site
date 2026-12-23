@@ -35,10 +35,6 @@ action_command_hi:  "₹2,000 से अधिक का लेनदेन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that starting October 15, certain UPI transactions will attract new fees. It is a good time to review your payment methods for high-value recurring expenses."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि 15 अक्टूबर से कुछ UPI लेनदेन पर नए शुल्क लागू होंगे। यह अपने नियमित बड़े खर्चों के लिए भुगतान के तरीकों की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss digital payment hygiene and expense management with your clients."
-advisor_opportunity_hi:   "इसे अपने ग्राहकों के साथ डिजिटल भुगतान स्वच्छता और व्यय प्रबंधन पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

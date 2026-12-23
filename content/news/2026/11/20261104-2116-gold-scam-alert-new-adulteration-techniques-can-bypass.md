@@ -35,10 +35,6 @@ action_command_hi:  "हमेशा प्रतिष्ठित ज्वे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent rise in sophisticated gold adulteration scams. Please ensure you only buy BIS hallmarked gold from trusted sources to protect your physical assets."
-advisor_talking_point_hi: "मैं आपको गोल्ड में हो रही मिलावट की हालिया धोखाधड़ी के बारे में सतर्क करना चाहता था। अपने फिजिकल एसेट की सुरक्षा के लिए कृपया हमेशा भरोसेमंद ज्वेलर्स से ही BIS हॉलमार्क वाला गोल्ड खरीदें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the benefits of Sovereign Gold Bonds (SGBs) or Gold ETFs as a safer, scam-proof alternative to physical gold."
-advisor_opportunity_hi:   "इस मौके का उपयोग क्लाइंट्स को फिजिकल गोल्ड के सुरक्षित विकल्प के रूप में Sovereign Gold Bonds (SGBs) या Gold ETFs के फायदों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

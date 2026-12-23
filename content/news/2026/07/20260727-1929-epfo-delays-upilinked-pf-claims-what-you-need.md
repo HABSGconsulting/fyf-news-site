@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा PF क्लेम के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to inform you that the expected UPI-linked PF settlement facility has been delayed until August. Please plan any PF-related liquidity needs based on the existing timelines."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि UPI-लिंक्ड PF सेटलमेंट सुविधा अगस्त तक टाल दी गई है। कृपया अपनी PF से जुड़ी किसी भी जरूरत की योजना मौजूदा समय-सीमा के अनुसार ही बनाएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall emergency fund liquidity, ensuring they aren't overly reliant on PF for short-term needs."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के इमरजेंसी फंड की समीक्षा करने के लिए करें, ताकि यह सुनिश्चित हो सके कि वे छोटी अवधि की जरूरतों के लिए केवल PF पर निर्भर न हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

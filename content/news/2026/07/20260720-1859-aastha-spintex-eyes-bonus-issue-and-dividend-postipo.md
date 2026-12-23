@@ -34,10 +34,6 @@ action_command_hi:  "अपने निवेश के नजरिए की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Aastha Spintex is considering a bonus issue and dividend. While these look attractive, remember that corporate actions don't change the fundamental value of the business."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Aastha Spintex बोनस इश्यू और डिविडेंड पर विचार कर रही है। हालांकि ये आकर्षक लग सकते हैं, लेकिन याद रखें कि कॉर्पोरेट एक्शन से बिजनेस की फंडामेंटल वैल्यू नहीं बदलती है।"
-advisor_opportunity_en:   "Use this as an opening to discuss portfolio rebalancing for clients holding volatile small-cap IPO stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें जिनके पास अस्थिर स्मॉल-कैप IPO स्टॉक्स हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

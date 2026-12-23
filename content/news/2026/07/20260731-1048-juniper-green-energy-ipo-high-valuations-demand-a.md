@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप लॉन्ग-टर्म निवे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Juniper Green Energy IPO. While it has strong institutional interest, the high valuation of 270x suggests it is better suited for long-term investors rather than listing gains."
-advisor_talking_point_hi: "मैं आपको Juniper Green Energy IPO के बारे में बताना चाहता हूँ। हालांकि इसमें संस्थागत रुचि अच्छी है, लेकिन 270x का ऊंचा वैल्यूएशन यह बताता है कि यह लिस्टिंग गेन के बजाय लॉन्ग-टर्म निवेशकों के लिए ज्यादा उपयुक्त है।"
-advisor_opportunity_en:   "Use this to discuss the importance of valuation metrics in IPO selection with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ IPO चयन में वैल्यूएशन मेट्रिक्स के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

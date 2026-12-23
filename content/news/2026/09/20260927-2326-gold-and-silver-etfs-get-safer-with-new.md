@@ -34,10 +34,6 @@ action_command_hi:  "अपने ETF होल्डिंग्स की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has strengthened the safety norms for your Gold and Silver ETFs. This is a positive move that adds an extra layer of security to your physical bullion holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने आपके Gold और Silver ETF की सुरक्षा के लिए नियम कड़े कर दिए हैं। यह एक सकारात्मक कदम है जो आपकी फिजिकल बुलियन होल्डिंग्स को और अधिक सुरक्षित बनाता है।"
-advisor_opportunity_en:   "Use this to reassure conservative clients about the safety of commodity ETFs compared to physical gold."
-advisor_opportunity_hi:   "इसका उपयोग रूढ़िवादी ग्राहकों को फिजिकल गोल्ड की तुलना में कमोडिटी ETF की सुरक्षा के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

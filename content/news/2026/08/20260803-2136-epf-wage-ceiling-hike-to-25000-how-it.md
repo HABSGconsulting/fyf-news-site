@@ -33,10 +33,6 @@ action_command_hi:  "अनिवार्य EPF योगदान में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the potential hike in the EPF wage ceiling to ₹25,000. While this boosts your retirement corpus, it will slightly reduce your monthly take-home pay."
-advisor_talking_point_hi: "मैं आपको EPF वेज सीलिंग के ₹25,000 तक बढ़ने की संभावित खबर के बारे में बताना चाहता हूँ। हालाँकि यह आपके रिटायरमेंट कॉर्पस को बढ़ाएगा, लेकिन इससे आपकी मासिक टेक-होम सैलरी में थोड़ी कमी आएगी।"
-advisor_opportunity_en:   "Help clients adjust their monthly budget and SIP amounts if the increased EPF deduction impacts their liquidity."
-advisor_opportunity_hi:   "यदि बढ़ा हुआ EPF डिडक्शन क्लाइंट की लिक्विडिटी को प्रभावित करता है, तो उन्हें अपने मासिक बजट और SIP राशि को एडजस्ट करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

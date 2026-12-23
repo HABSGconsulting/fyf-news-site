@@ -34,10 +34,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the proposed EPFO changes that could offer more flexibility in how you manage your retirement corpus. These updates may allow for better cash flow management once they are officially notified."
-advisor_talking_point_hi: "मैं EPFO के उन प्रस्तावित बदलावों के बारे में बताना चाहता था जो आपके रिटायरमेंट कॉर्पस को मैनेज करने में अधिक लचीलापन दे सकते हैं। आधिकारिक अधिसूचना के बाद, ये बदलाव आपके कैश फ्लो मैनेजमेंट को बेहतर बनाने में मदद करेंगे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss retirement planning with clients who are nearing retirement, helping them integrate PF withdrawals with other income streams."
-advisor_opportunity_hi:   "इसे सेवानिवृत्ति के करीब पहुंच रहे ग्राहकों के साथ रिटायरमेंट प्लानिंग पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें, ताकि वे PF निकासी को अन्य आय स्रोतों के साथ जोड़ सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अस्पताल में भर्ती होन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that many clients overlook room rent caps and co-pay clauses in their health insurance. It is worth reviewing your current policy to ensure your coverage aligns with current hospital costs."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि कई क्लाइंट्स अपनी हेल्थ इंश्योरेंस में रूम रेंट कैप और को-पेमेंट जैसे क्लॉज पर ध्यान नहीं देते हैं। अपनी मौजूदा पॉलिसी को रिव्यू करना जरूरी है ताकि यह सुनिश्चित हो सके कि आपका कवर आज के अस्पताल के खर्चों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Policy Audit' for your clients to identify gaps in their existing health coverage and suggest top-up plans."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'पॉलिसी ऑडिट' करने के एक अवसर के रूप में उपयोग करें ताकि उनके मौजूदा हेल्थ कवर में कमियों की पहचान की जा सके और टॉप-अप प्लान का सुझाव दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "IPO के प्रॉस्पेक्टस को ध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Jio IPO has secured strong anchor interest, which is a positive signal for market sentiment. If you are considering an application, let's review your current equity allocation first."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Jio IPO को एंकर निवेशकों से काफी अच्छा रिस्पॉन्स मिला है, जो बाजार के लिए एक सकारात्मक संकेत है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए पहले आपके मौजूदा इक्विटी पोर्टफोलियो की समीक्षा करें।"
-advisor_opportunity_en:   "Use this high-profile IPO to initiate conversations with clients about their IPO strategy and overall portfolio diversification."
-advisor_opportunity_hi:   "इस बड़े IPO का उपयोग अपने क्लाइंट्स के साथ उनकी IPO रणनीति और पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

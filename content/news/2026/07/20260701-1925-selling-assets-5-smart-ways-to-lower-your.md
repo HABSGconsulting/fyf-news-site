@@ -35,10 +35,6 @@ action_command_hi:  "बिक्री करने से पहले अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to exit any positions, let's discuss the tax implications first. We can optimize your exit strategy to ensure you are not paying more capital gains tax than necessary."
-advisor_talking_point_hi: "यदि आप किसी निवेश से बाहर निकलने की योजना बना रहे हैं, तो आइए पहले इसके टैक्स प्रभावों पर चर्चा करें। हम आपकी एग्जिट स्ट्रैटेजी को ऑप्टिमाइज़ कर सकते हैं ताकि आप जरूरत से ज्यादा कैपिटल गेन्स टैक्स न दें।"
-advisor_opportunity_en:   "Proactively reach out to clients who have held assets for a long time to discuss tax-efficient rebalancing or liquidation strategies."
-advisor_opportunity_hi:   "उन क्लाइंट्स से सक्रिय रूप से संपर्क करें जिन्होंने लंबे समय से एसेट्स होल्ड किए हैं और उनके साथ टैक्स-एफिशिएंट रीबैलेंसिंग या लिक्विडेशन स्ट्रैटेजी पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

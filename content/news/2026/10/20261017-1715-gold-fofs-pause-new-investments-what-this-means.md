@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपके पास demat अकाउंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Gold FoFs have paused fresh inflows. If you were planning to add gold exposure, we should discuss using Gold ETFs instead."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Gold FoFs ने नया निवेश लेना बंद कर दिया है। यदि आप गोल्ड में निवेश बढ़ाना चाहते हैं, तो हमें Gold ETF के विकल्पों पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the benefits of Gold ETFs over FoFs, specifically regarding liquidity and tracking error."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को Gold ETF के फायदों के बारे में शिक्षित करने के लिए करें, विशेष रूप से लिक्विडिटी और ट्रैकिंग एरर के संदर्भ में।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

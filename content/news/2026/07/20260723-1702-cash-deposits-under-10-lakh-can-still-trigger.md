@@ -35,10 +35,6 @@ action_command_hi:  "संभावित इनकम टैक्स पू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Income Tax Department can scrutinize cash deposits even below the ₹10 lakh threshold. Please ensure you keep documentation for any significant cash transactions."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इनकम टैक्स विभाग ₹10 लाख की सीमा से कम के नकद जमा की भी जांच कर सकता है। कृपया सुनिश्चित करें कि आप किसी भी बड़े नकद लेनदेन के लिए दस्तावेज संभाल कर रखें।"
-advisor_opportunity_en:   "Advise business owner clients on digitizing their cash flow to minimize tax compliance risks and improve audit readiness."
-advisor_opportunity_hi:   "बिजनेस ओनर क्लाइंट्स को टैक्स अनुपालन जोखिमों को कम करने और ऑडिट के लिए तैयार रहने हेतु अपने कैश फ्लो को डिजिटल बनाने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

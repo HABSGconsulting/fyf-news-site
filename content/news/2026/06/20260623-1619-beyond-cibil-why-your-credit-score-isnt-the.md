@@ -33,10 +33,6 @@ action_command_hi:  "अपने क्रेडिट यूटिलाइज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that lenders are tightening their evaluation criteria beyond just the credit score. If you are planning to apply for a loan soon, let's review your recent credit utilisation to ensure your profile is strong."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि बैंक अब केवल क्रेडिट स्कोर के बजाय लोन के लिए कड़े मापदंड अपना रहे हैं। यदि आप जल्द ही लोन के लिए आवेदन करने की योजना बना रहे हैं, तो आइए आपके हालिया क्रेडिट यूटिलाइजेशन की समीक्षा करें ताकि आपका प्रोफाइल मजबूत रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' debt-to-income ratios and offer guidance on credit health before they apply for major loans."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के डेट-टू-इनकम रेशियो की समीक्षा करने और बड़े लोन के लिए आवेदन करने से पहले क्रेडिट हेल्थ पर मार्गदर्शन देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

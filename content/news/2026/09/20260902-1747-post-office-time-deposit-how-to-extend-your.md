@@ -33,10 +33,6 @@ action_command_hi:  "अपनी परिपक्वता तिथि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a reminder to check the maturity dates of your Post Office Time Deposits. Ensuring timely renewal is key to maintaining your interest earnings."
-advisor_talking_point_hi: "बस आपको अपने पोस्ट ऑफिस टाइम डिपॉजिट की परिपक्वता तिथियों की जांच करने की याद दिलाना चाहता था। समय पर नवीनीकरण सुनिश्चित करना आपकी ब्याज आय को बनाए रखने के लिए महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's overall fixed-income allocation and suggest more tax-efficient alternatives if applicable."
-advisor_opportunity_hi:   "इसे ग्राहक के समग्र फिक्स्ड-इनकम आवंटन की समीक्षा करने और यदि लागू हो तो अधिक कर-कुशल विकल्पों का सुझाव देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "यदि आपको डीएक्टिवेशन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update on Aadhaar deactivation, as it is an important part of the estate settlement process for your family's financial records."
-advisor_talking_point_hi: "मैं Aadhaar डीएक्टिवेशन पर यह अपडेट साझा करना चाहता था, क्योंकि यह आपके परिवार के वित्तीय रिकॉर्ड के लिए एस्टेट सेटलमेंट प्रक्रिया का एक महत्वपूर्ण हिस्सा है।"
-advisor_opportunity_en:   "Use this as an entry point to discuss comprehensive estate planning and nomination updates with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ व्यापक एस्टेट प्लानिंग और नॉमिनेशन अपडेट पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

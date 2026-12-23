@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको तीसरे पक्ष के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling that provides strong protection for taxpayers against arbitrary tax additions based on third-party documents. If you are currently in any property-related tax dispute, this precedent is worth discussing with your CA."
-advisor_talking_point_hi: "मैं आपको ITAT के एक हालिया फैसले के बारे में बताना चाहता था, जो तीसरे पक्ष के दस्तावेजों के आधार पर होने वाली टैक्स बढ़ोतरी से आपको सुरक्षा देता है। यदि आप प्रॉपर्टी से जुड़े किसी टैक्स विवाद में हैं, तो इस पर अपने CA से चर्चा जरूर करें।"
-advisor_opportunity_en:   "Use this to reach out to HNI clients who have recently purchased property and offer a review of their tax documentation to ensure they are protected against potential scrutiny."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने हाल ही में प्रॉपर्टी खरीदी है, और उन्हें संभावित जांच से बचने के लिए अपने टैक्स दस्तावेजों की समीक्षा करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

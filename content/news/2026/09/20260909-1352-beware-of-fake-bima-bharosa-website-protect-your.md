@@ -34,10 +34,6 @@ action_command_hi:  "कोई भी जानकारी दर्ज कर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a security alert regarding the Bima Bharosa portal. Please ensure you only use the official IRDAI website for any insurance grievances to avoid phishing risks."
-advisor_talking_point_hi: "मैं आपको Bima Bharosa पोर्टल से जुड़ी एक सुरक्षा चेतावनी देना चाहता था। कृपया किसी भी इंश्योरेंस शिकायत के लिए केवल आधिकारिक IRDAI वेबसाइट का ही उपयोग करें ताकि आप फिशिंग के खतरों से बच सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' insurance documentation and ensure their contact details are updated directly with their insurers."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के इंश्योरेंस दस्तावेजों की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनकी संपर्क जानकारी सीधे उनके इंश्योरेंस प्रदाता के पास अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "वित्तीय वर्ष के लिए अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new tax regime, high earners need to be mindful of the surcharge impact on their net income. Let's review your tax planning."
-advisor_talking_point_hi: "नई टैक्स रिजीम के साथ, उच्च आय वाले लोगों को अपनी नेट इनकम पर सरचार्ज के प्रभाव के प्रति सचेत रहने की आवश्यकता है। आइए आपकी टैक्स प्लानिंग की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to high-income clients to optimize their tax-saving investments under the new regime."
-advisor_opportunity_hi:   "नई रिजीम के तहत टैक्स-सेविंग निवेश को ऑप्टिमाइज़ करने के लिए उच्च आय वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

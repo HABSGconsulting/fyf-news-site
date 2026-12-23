@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Waterways Leisure Tourism IPO is opening soon. If you are interested in the tourism sector, let's review the RHP together to see if it fits your risk profile."
-advisor_talking_point_hi: "Waterways Leisure Tourism का IPO जल्द ही खुल रहा है। यदि आप टूरिज्म सेक्टर में रुचि रखते हैं, तो आइए RHP की समीक्षा करें और देखें कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this IPO to discuss the importance of sector-specific allocation and risk management in new listings."
-advisor_opportunity_hi:   "इस IPO का उपयोग सेक्टर-विशिष्ट एलोकेशन और नई लिस्टिंग में रिस्क मैनेजमेंट के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

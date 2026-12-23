@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप GIFT IFSC में फंड मैने
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the new TPFM regulations in GIFT IFSC could be a game-changer if you are considering launching your own fund structure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि GIFT IFSC में नए TPFM नियम आपके लिए बहुत फायदेमंद हो सकते हैं, यदि आप अपना खुद का फंड स्ट्रक्चर लॉन्च करने पर विचार कर रहे हैं।"
-advisor_opportunity_en:   "Use this to initiate conversations with HNI clients interested in private equity or alternative investment fund structures in GIFT City."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें जो GIFT City में प्राइवेट इक्विटी या अल्टरनेटिव इन्वेस्टमेंट फंड स्ट्रक्चर में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

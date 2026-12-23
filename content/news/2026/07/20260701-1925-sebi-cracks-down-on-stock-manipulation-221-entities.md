@@ -34,10 +34,6 @@ action_command_hi:  "अचानक और बिना कारण बढ़�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent SEBI crackdown on market manipulation as a reminder to stick to quality stocks. It is a good time to review your portfolio for any speculative bets that lack fundamental backing."
-advisor_talking_point_hi: "मैं SEBI द्वारा हाल ही में की गई कार्रवाई के बारे में बताना चाहता था, जो हमें याद दिलाती है कि हमेशा क्वालिटी स्टॉक्स में ही निवेश करना चाहिए। यह सही समय है कि हम आपके पोर्टफोलियो की समीक्षा करें और किसी भी ऐसे सट्टा-आधारित निवेश को हटाएं जिसमें फंडामेंटल नहीं हैं।"
-advisor_opportunity_en:   "Use this as a conversation starter to educate clients on the risks of 'tips' and why a research-backed portfolio is essential for long-term wealth."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को 'टिप्स' के जोखिमों के बारे में शिक्षित करने के लिए करें और समझाएं कि लंबी अवधि के वेल्थ क्रिएशन के लिए रिसर्च-आधारित पोर्टफोलियो क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने वर्तमान GST रजिस्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you run an online business, these GST changes are significant. It reduces your compliance overhead, so let's discuss if this impacts your current tax filing structure."
-advisor_talking_point_hi: "यदि आप ऑनलाइन व्यवसाय चलाते हैं, तो GST में हुए ये बदलाव महत्वपूर्ण हैं। इससे आपका अनुपालन बोझ कम होगा, तो आइए चर्चा करें कि क्या यह आपके वर्तमान टैक्स फाइलिंग स्ट्रक्चर को प्रभावित करता है।"
-advisor_opportunity_en:   "Proactively reach out to your business-owner clients to help them optimize their GST registration and reduce operational costs."
-advisor_opportunity_hi:   "अपने व्यवसायी क्लाइंट्स से संपर्क करें और उन्हें उनके GST रजिस्ट्रेशन को ऑप्टिमाइज़ करने और परिचालन लागत कम करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

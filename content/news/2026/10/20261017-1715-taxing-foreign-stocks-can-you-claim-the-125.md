@@ -33,10 +33,6 @@ action_command_hi:  "रिटर्न फाइल करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have realized gains from foreign stocks, please note that the standard LTCG exemption does not apply. Let's ensure your tax computation is accurate."
-advisor_talking_point_hi: "यदि आपने विदेशी शेयरों से मुनाफा कमाया है, तो कृपया ध्यान दें कि मानक LTCG छूट यहाँ लागू नहीं होती है। आइए सुनिश्चित करें कि आपकी टैक्स गणना सही है।"
-advisor_opportunity_en:   "Proactively reach out to clients with global portfolios to assist with tax planning and ensure compliance, preventing future scrutiny."
-advisor_opportunity_hi:   "ग्लोबल पोर्टफोलियो वाले क्लाइंट्स से संपर्क करें ताकि टैक्स प्लानिंग में मदद मिल सके और भविष्य की किसी भी जांच से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

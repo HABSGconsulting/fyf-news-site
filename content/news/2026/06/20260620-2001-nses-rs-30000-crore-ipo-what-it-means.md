@@ -33,10 +33,6 @@ action_command_hi:  "आगामी IPO में निवेश करने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The upcoming NSE IPO will be a significant market event. It is important to look beyond the brand name and evaluate the exchange's reliance on derivatives volume for its revenue."
-advisor_talking_point_hi: "आगामी NSE IPO एक महत्वपूर्ण मार्केट इवेंट होगा। ब्रांड नाम से परे देखना और एक्सचेंज की आय के लिए ऑप्शंस ट्रेडिंग वॉल्यूम पर उसकी निर्भरता का मूल्यांकन करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this event to educate clients on the risks of exchange-specific business models and the importance of revenue diversification."
-advisor_opportunity_hi:   "इस इवेंट का उपयोग क्लाइंट्स को एक्सचेंज-विशिष्ट बिजनेस मॉडल के जोखिमों और रेवेन्यू डाइवर्सिफिकेशन के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको बिल्डर डिस्क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for those who recently bought property: ITAT has clarified that early payment discounts from builders are not taxable. Keep this in mind if you face any scrutiny."
-advisor_talking_point_hi: "हाल ही में प्रॉपर्टी खरीदने वालों के लिए अच्छी खबर है: ITAT ने स्पष्ट किया है कि बिल्डर्स से मिलने वाले early payment डिस्काउंट पर टैक्स नहीं लगता है। यदि आपको कोई जांच का सामना करना पड़े, तो इसे ध्यान में रखें।"
-advisor_opportunity_en:   "Proactively reach out to clients who have purchased luxury real estate to ensure their tax filings correctly reflect this ruling."
-advisor_opportunity_hi:   "जिन क्लाइंट्स ने luxury real estate खरीदी है, उनसे संपर्क करें और सुनिश्चित करें कि उनकी tax filing में इस फैसले का सही लाभ लिया गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी सैलरी स्लिप, TDS सर्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sending over a quick guide on tax documentation to ensure you stay compliant and audit-ready for the upcoming cycle."
-advisor_talking_point_hi: "मैं आपको टैक्स डॉक्यूमेंटेशन पर एक संक्षिप्त गाइड भेज रहा हूं ताकि आप आगामी साइकिल के लिए पूरी तरह तैयार रहें।"
-advisor_opportunity_en:   "Position yourself as a comprehensive wealth partner by helping clients organize their financial life beyond just investments."
-advisor_opportunity_hi:   "क्लाइंट्स को निवेश के अलावा उनके वित्तीय जीवन को व्यवस्थित करने में मदद करके खुद को एक व्यापक वेल्थ पार्टनर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

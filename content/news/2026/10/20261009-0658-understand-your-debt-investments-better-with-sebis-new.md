@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI has launched a new Credit Risk-o-Meter for debt instruments. It's a great tool to verify the risk profile of your bond investments."
-advisor_talking_point_hi: "SEBI ने डेट इंस्ट्रूमेंट्स के लिए एक नया Credit Risk-o-Meter लॉन्च किया है। यह आपके बॉन्ड निवेश के जोखिम प्रोफाइल को सत्यापित करने के लिए एक बेहतरीन टूल है।"
-advisor_opportunity_en:   "Use this as an educational opportunity to review client debt portfolios and shift them toward higher-rated instruments if necessary."
-advisor_opportunity_hi:   "इसे क्लाइंट के डेट पोर्टफोलियो की समीक्षा करने और यदि आवश्यक हो तो उन्हें उच्च-रेटेड इंस्ट्रूमेंट्स की ओर स्थानांतरित करने के लिए एक शैक्षिक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

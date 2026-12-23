@@ -35,10 +35,6 @@ action_command_hi:  "अपना KYC अपडेट रखें और इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the 2026 IPO pipeline looks strong with names like Jio and NSE. It is a good time to ensure your liquidity is managed for potential applications."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 2026 का IPO पाइपलाइन Jio और NSE जैसे नामों के साथ काफी मजबूत दिख रहा है। संभावित निवेश के लिए अपनी लिक्विडिटी मैनेज करना सही रहेगा।"
-advisor_opportunity_en:   "Use this news to discuss asset allocation and liquidity management with clients who are keen on IPO participation."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ एसेट एलोकेशन और लिक्विडिटी मैनेजमेंट पर चर्चा करने के लिए करें जो IPO में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

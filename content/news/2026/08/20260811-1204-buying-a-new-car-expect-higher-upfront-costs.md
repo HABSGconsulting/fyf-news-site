@@ -33,10 +33,6 @@ action_command_hi:  "अंतिम समय में वित्तीय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that new car purchases will now require higher upfront insurance payments due to extended mandatory coverage."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि अनिवार्य कवरेज बढ़ने के कारण अब नई कार खरीदने पर अधिक इंश्योरेंस भुगतान करना होगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' overall debt and cash flow planning before they make large discretionary purchases."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ उनके कुल कर्ज और कैश फ्लो की समीक्षा करने के लिए करें, इससे पहले कि वे कोई बड़ी खरीदारी करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

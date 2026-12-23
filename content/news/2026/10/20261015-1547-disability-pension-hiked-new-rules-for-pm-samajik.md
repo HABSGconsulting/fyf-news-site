@@ -33,10 +33,6 @@ action_command_hi:  "पात्रता मानदंडों की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share an update on the revised social assistance pension rules that may benefit your family members or dependents."
-advisor_talking_point_hi: "मैं संशोधित सामाजिक सहायता पेंशन नियमों पर एक अपडेट साझा करना चाहता था, जिससे आपके परिवार के सदस्यों या आश्रितों को लाभ हो सकता है।"
-advisor_opportunity_en:   "Use this to build goodwill by helping clients or their elderly parents navigate the updated government benefit process."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों या उनके बुजुर्ग माता-पिता को अपडेटेड सरकारी लाभ प्रक्रिया को समझने में मदद करके सद्भावना बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

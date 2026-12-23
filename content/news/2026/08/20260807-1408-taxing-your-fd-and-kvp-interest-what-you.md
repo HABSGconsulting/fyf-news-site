@@ -34,10 +34,6 @@ action_command_hi:  "अपने फॉर्म 26AS और AIS की जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach tax filing, I wanted to remind you to consolidate your interest certificates from all banks to ensure your ITR reflects all FD and KVP income accurately."
-advisor_talking_point_hi: "टैक्स फाइलिंग का समय नजदीक है, मैं आपको याद दिलाना चाहता हूँ कि आप सभी बैंकों से अपने ब्याज प्रमाण पत्र एक साथ रख लें ताकि आपका ITR सभी FD और KVP आय को सही ढंग से दर्शा सके।"
-advisor_opportunity_en:   "Offer tax-filing assistance or a portfolio review to identify more tax-efficient investment avenues for your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स-फाइलिंग में सहायता प्रदान करें या अधिक टैक्स-एफिशिएंट इन्वेस्टमेंट विकल्पों की पहचान करने के लिए पोर्टफोलियो रिव्यू करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

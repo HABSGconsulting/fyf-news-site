@@ -33,10 +33,6 @@ action_command_hi:  "यह निर्धारित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new ITR forms for AY 2026-27, we need to be careful with your filing. Let's ensure we select the correct form to avoid any scrutiny."
-advisor_talking_point_hi: "AY 2026-27 के लिए नए ITR फॉर्म के साथ, हमें आपकी फाइलिंग में सावधानी बरतने की आवश्यकता है। आइए सुनिश्चित करें कि हम सही फॉर्म चुनें ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Offer tax filing assistance or a review of their tax-saving investments to ensure compliance and optimization."
-advisor_opportunity_hi:   "अनुपालन और टैक्स ऑप्टिमाइजेशन सुनिश्चित करने के लिए टैक्स फाइलिंग सहायता या उनके टैक्स-बचत निवेशों की समीक्षा की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

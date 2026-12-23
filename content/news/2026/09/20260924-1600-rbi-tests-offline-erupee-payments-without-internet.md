@@ -33,10 +33,6 @@ action_command_hi:  "ऑफलाइन डिजिटल करेंसी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI is making strides in digital infrastructure with offline e-rupee. It's a positive sign for the future of digital financial inclusion in India."
-advisor_talking_point_hi: "RBI ऑफलाइन e-rupee के साथ डिजिटल इंफ्रास्ट्रक्चर में प्रगति कर रहा है। यह भारत में डिजिटल फाइनेंशियल इंक्लूजन के भविष्य के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Educate clients on the evolving digital payment landscape to build trust as a forward-thinking advisor."
-advisor_opportunity_hi:   "क्लाइंट्स को बदलते डिजिटल पेमेंट परिदृश्य के बारे में शिक्षित करें ताकि एक फॉरवर्ड-थिंकिंग एडवाइजर के रूप में आपका भरोसा बढ़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

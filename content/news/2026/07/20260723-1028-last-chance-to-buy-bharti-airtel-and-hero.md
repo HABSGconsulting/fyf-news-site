@@ -33,10 +33,6 @@ action_command_hi:  "T+1 सेटलमेंट की आवश्यकत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that today is the last day to buy stocks like Bharti Airtel and Hero MotoCorp to be eligible for upcoming dividends."
-advisor_talking_point_hi: "एक छोटी सी याद दिलाने के लिए कि आगामी डिविडेंड के लिए पात्र होने हेतु Bharti Airtel और Hero MotoCorp जैसे शेयरों को खरीदने का आज आखिरी दिन है।"
-advisor_opportunity_en:   "Use this list to engage clients who prioritize regular income, and discuss the tax implications of dividends."
-advisor_opportunity_hi:   "इस सूची का उपयोग उन क्लाइंट्स के साथ जुड़ने के लिए करें जो नियमित आय को प्राथमिकता देते हैं, और डिविडेंड के टैक्स प्रभावों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने आंतरिक रिस्क मैन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has eased the Z-score limit for commodity stress testing to five. This should streamline your margin and compliance reporting processes."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने कमोडिटी स्ट्रेस टेस्टिंग के लिए Z-score की सीमा को घटाकर पांच कर दिया है। इससे आपकी मार्जिन और अनुपालन रिपोर्टिंग प्रक्रिया आसान हो जाएगी।"
-advisor_opportunity_en:   "Use this update to reach out to active commodity clients and discuss how this change impacts their capital efficiency."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने सक्रिय कमोडिटी क्लाइंट्स से संपर्क करने और यह चर्चा करने के लिए करें कि यह बदलाव उनकी कैपिटल एफिशिएंसी को कैसे प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "IPO या टैक्स के बड़े भुगत
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that UPI limits for IPOs and tax payments have been increased to ₹5 lakh, making your high-value transactions much smoother."
-advisor_talking_point_hi: "एक छोटी सी जानकारी कि IPO और टैक्स पेमेंट के लिए UPI लिमिट को बढ़ाकर ₹5 लाख कर दिया गया है, जिससे आपके बड़े ट्रांजैक्शन अब और आसान हो जाएंगे।"
-advisor_opportunity_en:   "Advise clients on using the higher UPI limit for seamless IPO applications, reducing the need for net banking or manual transfers."
-advisor_opportunity_hi:   "क्लाइंट्स को IPO एप्लीकेशन के लिए बढ़ी हुई UPI लिमिट का उपयोग करने की सलाह दें, जिससे नेट बैंकिंग या मैन्युअल ट्रांसफर की जरूरत कम हो जाएगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

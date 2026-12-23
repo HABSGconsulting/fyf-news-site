@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में HD
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent leadership news regarding HDFC Bank. While the market is reacting positively to the potential CEO transition, we should maintain our focus on the bank's long-term fundamentals rather than short-term price swings."
-advisor_talking_point_hi: "मैं HDFC Bank के नेतृत्व को लेकर आई हालिया खबरों की ओर आपका ध्यान दिलाना चाहता हूँ। हालांकि बाजार CEO पद की संभावित नियुक्ति पर सकारात्मक प्रतिक्रिया दे रहा है, लेकिन हमें शॉर्ट-टर्म उतार-चढ़ाव के बजाय बैंक के लॉन्ग-टर्म फंडामेंटल्स पर ध्यान देना चाहिए।"
-advisor_opportunity_en:   "Use this news to initiate a portfolio review for clients heavily concentrated in HDFC Bank to ensure their risk exposure remains balanced."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रिव्यू करने के लिए करें जिनका HDFC Bank में अधिक निवेश है, ताकि यह सुनिश्चित हो सके कि उनका रिस्क एक्सपोजर संतुलित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

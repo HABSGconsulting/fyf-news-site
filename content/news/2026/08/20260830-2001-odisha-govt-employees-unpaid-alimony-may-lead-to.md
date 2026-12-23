@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि कोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing this update regarding the new automated salary deduction rules for maintenance payments in Odisha. Please ensure your financial obligations are settled to avoid any unexpected impact on your monthly cash flow."
-advisor_talking_point_hi: "मैं ओडिशा में मेंटेनेंस भुगतान के लिए सैलरी कटौती के नए नियमों के बारे में यह अपडेट साझा कर रहा हूँ। कृपया सुनिश्चित करें कि आपके वित्तीय दायित्व पूरे हों ताकि आपके मासिक कैश फ्लो पर कोई अप्रत्याशित असर न पड़े।"
-advisor_opportunity_en:   "Use this to initiate a conversation about cash flow management and the importance of meeting financial liabilities for your government employee clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने सरकारी कर्मचारी क्लाइंट्स के साथ कैश फ्लो मैनेजमेंट और वित्तीय दायित्वों को पूरा करने के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

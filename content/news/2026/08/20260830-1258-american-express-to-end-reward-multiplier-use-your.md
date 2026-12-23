@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा रिवॉर्ड प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you hold an American Express card, please note the upcoming discontinuation of the Reward Multiplier program. I recommend reviewing your points balance to maximize value before the September 2026 deadline."
-advisor_talking_point_hi: "यदि आपके पास American Express कार्ड है, तो कृपया Reward Multiplier प्रोग्राम के आगामी बंद होने पर ध्यान दें। मैं सलाह देता हूं कि सितंबर 2026 की समय सीमा से पहले वैल्यू को अधिकतम करने के लिए अपने पॉइंट्स बैलेंस की समीक्षा करें।"
-advisor_opportunity_en:   "Reach out to HNI clients who use premium cards to offer assistance in optimizing their reward redemptions, reinforcing your role as a concierge-style advisor."
-advisor_opportunity_hi:   "प्रीमियम कार्ड का उपयोग करने वाले HNI क्लाइंट्स से संपर्क करें और उनके रिवॉर्ड रिडेम्पशन को ऑप्टिमाइज़ करने में सहायता प्रदान करें, जिससे एक कंसीयज-स्टाइल सलाहकार के रूप में आपकी भूमिका मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

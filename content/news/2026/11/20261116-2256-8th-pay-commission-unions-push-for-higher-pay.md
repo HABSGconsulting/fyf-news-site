@@ -33,10 +33,6 @@ action_command_hi:  "संभावित वेतन वृद्धि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the 8th Pay Commission discussions have begun with significant demands. We should keep these potential income changes in mind when we review your long-term financial goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 8th Pay Commission को लेकर चर्चा शुरू हो गई है और कुछ महत्वपूर्ण मांगें रखी गई हैं। हम आपके लॉन्ग-टर्म फाइनेंशियल गोल्स की समीक्षा करते समय इन संभावित बदलावों को ध्यान में रखेंगे।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a comprehensive financial health check for clients in government service to optimize their tax and investment allocation."
-advisor_opportunity_hi:   "सरकारी सेवा में कार्यरत क्लाइंट्स के साथ एक व्यापक फाइनेंशियल हेल्थ चेक करने के लिए इसका उपयोग करें ताकि उनके टैक्स और इन्वेस्टमेंट एलोकेशन को बेहतर बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

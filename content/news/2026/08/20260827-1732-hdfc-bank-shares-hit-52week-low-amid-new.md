@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में HD
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in HDFC Bank due to legal news. While the bank has termed the allegations meritless, we are monitoring the situation closely to ensure it aligns with your long-term goals."
-advisor_talking_point_hi: "मैं HDFC Bank में हालिया कानूनी खबरों के कारण आई अस्थिरता पर आपका ध्यान आकर्षित करना चाहता था। हालांकि बैंक ने इन आरोपों को निराधार बताया है, हम स्थिति पर बारीकी से नजर रख रहे हैं ताकि यह सुनिश्चित हो सके कि यह आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss portfolio rebalancing and the importance of sector diversification with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ पोर्टफोलियो रिबैलेंसिंग और सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

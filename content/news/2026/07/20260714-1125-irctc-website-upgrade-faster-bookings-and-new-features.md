@@ -34,10 +34,6 @@ action_command_hi:  "अपने लॉगिन क्रेडेंशिय
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that the IRCTC portal is getting a major upgrade on July 15. If you have travel plans, expect a smoother booking experience."
-advisor_talking_point_hi: "बस एक छोटी सी जानकारी कि IRCTC पोर्टल 15 जुलाई को एक बड़े अपग्रेड से गुजर रहा है। यदि आपकी यात्रा की योजना है, तो आप बेहतर बुकिंग अनुभव की उम्मीद कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a friendly touchpoint to engage with clients on their travel plans and lifestyle spending habits."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ उनके यात्रा प्लान और लाइफस्टाइल खर्चों पर चर्चा करने के लिए एक फ्रेंडली टचपॉइंट के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

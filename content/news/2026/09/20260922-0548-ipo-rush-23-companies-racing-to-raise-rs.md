@@ -35,10 +35,6 @@ action_command_hi:  "इस भीड़भाड़ वाले समय म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With a rush of IPOs hitting the market before September 30, it is crucial to remain selective. Let's review any specific issues you are considering to ensure they align with your long-term goals."
-advisor_talking_point_hi: "30 सितंबर से पहले बाजार में IPO की बाढ़ को देखते हुए, बहुत सोच-समझकर निवेश करना जरूरी है। आइए उन इश्यूज की समीक्षा करें जिन पर आप विचार कर रहे हैं, ताकि यह सुनिश्चित हो सके कि वे आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Position yourself as a filter for clients by providing fundamental analysis on the upcoming IPO pipeline to prevent impulsive retail participation."
-advisor_opportunity_hi:   "आगामी IPO पाइपलाइन पर फंडामेंटल एनालिसिस प्रदान करके अपने क्लाइंट्स के लिए एक फिल्टर के रूप में काम करें, ताकि वे बिना सोचे-समझे निवेश न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी वर्तमान पॉलिसी म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that standard motor insurance often excludes EV batteries. If you've recently switched to an EV, please review your policy add-ons to avoid a major out-of-pocket expense."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि साधारण मोटर इंश्योरेंस में अक्सर EV बैटरी कवर नहीं होती। यदि आपने हाल ही में EV ली है, तो कृपया अपनी पॉलिसी के ऐड-ऑन चेक करें ताकि आपको भविष्य में बड़ा खर्च न उठाना पड़े।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss comprehensive asset protection with clients who have recently purchased EVs."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ एसेट प्रोटेक्शन पर चर्चा करने के अवसर के रूप में उपयोग करें जिन्होंने हाल ही में EV खरीदी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

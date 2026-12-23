@@ -31,10 +31,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Your SGB investment has seen excellent growth. I suggest we discuss whether to redeem now to lock in these gains or continue holding for the remaining tenure."
-advisor_talking_point_hi: "आपके SGB निवेश ने बहुत अच्छा प्रदर्शन किया है। मेरा सुझाव है कि हम चर्चा करें कि क्या इन लाभों को सुरक्षित करने के लिए अभी रिडीम करना है या शेष अवधि के लिए होल्ड करना है।"
-advisor_opportunity_en:   "This is a perfect time to discuss reinvesting the proceeds into diversified mutual fund portfolios or other tax-efficient debt instruments."
-advisor_opportunity_hi:   "यह प्राप्त राशि को डायवर्सिफाइड mutual fund पोर्टफोलियो या अन्य टैक्स-एफिशिएंट डेट इंस्ट्रूमेंट्स में पुनर्निवेश करने पर चर्चा करने का सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

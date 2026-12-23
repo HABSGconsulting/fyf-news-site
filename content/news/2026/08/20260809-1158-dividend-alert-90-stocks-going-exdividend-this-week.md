@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that several stocks in your portfolio are turning ex-dividend this week. No action is required, but it is a good time to review your dividend reinvestment strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो के कुछ स्टॉक्स इस हफ्ते एक्स-डिविडेंड हो रहे हैं। इसमें किसी कार्रवाई की जरूरत नहीं है, लेकिन यह आपके डिविडेंड रीइन्वेस्टमेंट प्लान की समीक्षा करने का अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss dividend yield strategies and tax-efficient cash flow planning with your clients."
-advisor_opportunity_hi:   "इस मौके का उपयोग क्लाइंट्स के साथ डिविडेंड यील्ड स्ट्रैटेजी और टैक्स-एफिशिएंट कैश फ्लो प्लानिंग पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

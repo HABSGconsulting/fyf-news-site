@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent 13% rally in Aeroflex Industries ahead of their board meeting. It is a good time to check if this stock still fits your target allocation."
-advisor_talking_point_hi: "मैं आपको Aeroflex Industries में आई 13% की तेजी के बारे में बताना चाहता था। यह एक अच्छा समय है यह जांचने का कि क्या यह स्टॉक अभी भी आपके पोर्टफोलियो के लक्ष्य के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios for clients who may have become overweight in this specific stock."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रीबैलेंस करने के लिए करें जिनका इस स्टॉक में एक्सपोजर बहुत अधिक हो गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

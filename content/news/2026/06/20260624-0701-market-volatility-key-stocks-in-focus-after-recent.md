@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent volatility in your portfolio stocks. These are company-specific developments, so let's stay focused on the long-term fundamentals."
-advisor_talking_point_hi: "मैं आपके पोर्टफोलियो में शामिल कुछ शेयरों में हालिया उतार-चढ़ाव की ओर आपका ध्यान आकर्षित करना चाहता था। ये कंपनी-विशिष्ट घटनाक्रम हैं, इसलिए हमें अपने दीर्घकालिक लक्ष्यों पर ध्यान केंद्रित रखना चाहिए।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios and trim positions in stocks that have drifted from their original investment thesis."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग पोर्टफोलियो को पुनर्संतुलित करने और उन शेयरों में अपनी स्थिति कम करने के लिए करें जो अब आपके मूल निवेश लक्ष्यों के अनुरूप नहीं हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

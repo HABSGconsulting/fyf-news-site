@@ -32,10 +32,6 @@ action_command_hi:  "अपने राज्य सरकार की आध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that several states have announced DA hikes, which may improve your monthly cash flow if you are a state employee."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कई राज्यों ने DA बढ़ोतरी की घोषणा की है, जिससे यदि आप राज्य सरकार के कर्मचारी हैं तो आपकी मासिक आय में सुधार हो सकता है।"
-advisor_opportunity_en:   "Use this to discuss surplus income allocation into SIPs or debt instruments with government-employed clients."
-advisor_opportunity_hi:   "इस अतिरिक्त आय का उपयोग सरकारी नौकरी वाले ग्राहकों के साथ SIP या डेट फंड में निवेश की योजना बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

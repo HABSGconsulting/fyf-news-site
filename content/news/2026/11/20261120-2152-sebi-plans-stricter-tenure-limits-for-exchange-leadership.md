@@ -33,10 +33,6 @@ action_command_hi:  "SEBI की अंतिम अधिसूचना पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing tighter governance norms for exchanges to ensure better oversight. This is a structural move that reinforces the long-term stability of our market infrastructure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI बेहतर निगरानी सुनिश्चित करने के लिए एक्सचेंज के लिए सख्त गवर्नेंस नियमों का प्रस्ताव दे रहा है। यह एक स्ट्रक्चरल कदम है जो हमारे बाजार के बुनियादी ढांचे की लॉन्ग-टर्म स्थिरता को मजबूत करता है।"
-advisor_opportunity_en:   "Use this to reassure clients about the robustness of Indian market regulations and the focus on institutional transparency."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को भारतीय बाजार के नियमों की मजबूती और संस्थागत पारदर्शिता पर ध्यान केंद्रित करने के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

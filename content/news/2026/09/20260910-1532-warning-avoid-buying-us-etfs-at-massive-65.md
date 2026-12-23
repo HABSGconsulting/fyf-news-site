@@ -34,10 +34,6 @@ action_command_hi:  "खरीदने का ऑर्डर देने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that some US ETFs are currently trading at massive premiums. Please check the iNAV before placing any orders to ensure you aren't overpaying for your international exposure."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि कुछ US ETFs अभी बहुत अधिक प्रीमियम पर ट्रेड कर रहे हैं। कृपया कोई भी ऑर्डर देने से पहले iNAV चेक करें ताकि आप अपनी इंटरनेशनल होल्डिंग्स के लिए ज्यादा भुगतान न करें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between market price and iNAV, and suggest alternative routes like feeder funds if the premium is too high."
-advisor_opportunity_hi:   "इस मौके का उपयोग क्लाइंट्स को मार्केट प्राइस और iNAV के बीच के अंतर को समझाने के लिए करें, और यदि प्रीमियम बहुत ज्यादा है तो उन्हें feeder funds जैसे विकल्पों का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

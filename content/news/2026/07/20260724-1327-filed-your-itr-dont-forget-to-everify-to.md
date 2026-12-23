@@ -34,10 +34,6 @@ action_command_hi:  "तुरंत इनकम टैक्स पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that filing your ITR is only the first step. Please ensure you complete the e-verification process within 30 days to avoid any compliance issues."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि ITR फाइल करना केवल पहला कदम है। कृपया सुनिश्चित करें कि आप 30 दिनों के भीतर e-verification प्रक्रिया पूरी कर लें ताकि कोई कानूनी समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review their overall tax planning for the current year."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को टैक्स फाइलिंग में मदद या चालू वर्ष के लिए टैक्स प्लानिंग की समीक्षा का ऑफर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

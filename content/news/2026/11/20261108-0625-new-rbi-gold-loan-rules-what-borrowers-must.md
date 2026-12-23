@@ -33,10 +33,6 @@ action_command_hi:  "नए गहने वापसी की समय-सी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The RBI has updated gold loan guidelines to protect borrowers. If you have any outstanding gold loans, let's review your terms."
-advisor_talking_point_hi: "RBI ने उधारकर्ताओं की सुरक्षा के लिए गोल्ड लोन के दिशा-निर्देशों को अपडेट किया है। यदि आपका कोई गोल्ड लोन चल रहा है, तो आइए उसकी शर्तों की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to clients with gold loans to explain these protections, reinforcing your role as a guardian of their financial interests."
-advisor_opportunity_hi:   "गोल्ड लोन वाले ग्राहकों से संपर्क करें और उन्हें इन सुरक्षा नियमों के बारे में बताएं, जिससे उनके वित्तीय हितों के रक्षक के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

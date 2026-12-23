@@ -33,10 +33,6 @@ action_command_hi:  "रेवेन्यू स्टैम्प के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are paying rent in cash, please ensure you have proper receipts and the landlord's PAN. This is crucial to avoid any issues with your HRA claim during tax filing."
-advisor_talking_point_hi: "यदि आप नकद में किराया दे रहे हैं, तो कृपया सुनिश्चित करें कि आपके पास उचित रसीदें और मकान मालिक का PAN है। टैक्स फाइलिंग के दौरान अपने HRA दावे में किसी भी समस्या से बचने के लिए यह बहुत महत्वपूर्ण है।"
-advisor_opportunity_en:   "Advise clients on maintaining a digital folder of all tax-saving documents to simplify their annual filing process."
-advisor_opportunity_hi:   "क्लाइंट्स को अपने वार्षिक फाइलिंग प्रोसेस को सरल बनाने के लिए सभी टैक्स-बचत दस्तावेजों का एक डिजिटल फोल्डर बनाए रखने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

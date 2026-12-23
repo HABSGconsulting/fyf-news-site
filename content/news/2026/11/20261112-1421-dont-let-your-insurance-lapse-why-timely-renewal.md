@@ -34,10 +34,6 @@ action_command_hi:  "आज ही अपने पॉलिसी डॉक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the importance of timely insurance renewals. Please ensure your health and term covers are active to protect your financial plan."
-advisor_talking_point_hi: "मैं आपको इंश्योरेंस रिन्यूअल के महत्व के बारे में याद दिलाना चाहता हूँ। कृपया सुनिश्चित करें कि आपके हेल्थ और टर्म कवर एक्टिव हैं ताकि आपका फाइनेंशियल प्लान सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this to offer a complimentary 'Insurance Audit' for clients to check if their coverage is adequate and updated."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को 'इंश्योरेंस ऑडिट' ऑफर करने के लिए करें, ताकि यह चेक किया जा सके कि उनका कवर पर्याप्त और अपडेटेड है या नहीं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

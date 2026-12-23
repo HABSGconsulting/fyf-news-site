@@ -34,10 +34,6 @@ action_command_hi:  "टैक्स कैलेंडर डाउनलोड
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've shared the upcoming tax calendar for the second half of 2026. Let's ensure we plan your advance tax payments early to avoid any last-minute stress."
-advisor_talking_point_hi: "मैंने 2026 की दूसरी छमाही के लिए आगामी टैक्स कैलेंडर साझा किया है। आइए हम आपके एडवांस टैक्स भुगतान की योजना पहले से बना लें ताकि आखिरी समय में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Proactively reach out to business owner clients to estimate their advance tax liability based on current year performance."
-advisor_opportunity_hi:   "बिजनेस ओनर क्लाइंट्स से संपर्क करें और उनके वर्तमान वर्ष के प्रदर्शन के आधार पर उनके एडवांस टैक्स लायबिलिटी का अनुमान लगाने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

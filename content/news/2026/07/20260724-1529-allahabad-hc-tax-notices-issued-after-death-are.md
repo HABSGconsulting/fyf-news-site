@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको किसी मृत परिज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share an important update regarding tax liability for deceased taxpayers. The Allahabad HC has clarified that notices issued after death are invalid, which provides significant relief for legal heirs."
-advisor_talking_point_hi: "मैं आपको मृत करदाताओं की टैक्स देनदारी से जुड़ा एक महत्वपूर्ण अपडेट देना चाहता था। इलाहाबाद HC ने स्पष्ट किया है कि मृत्यु के बाद जारी किए गए नोटिस अमान्य हैं, जो कानूनी वारिसों के लिए एक बड़ी राहत है।"
-advisor_opportunity_en:   "Use this to offer estate planning and tax advisory services to clients, helping them organize their financial affairs and documentation to avoid future tax disputes."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को एस्टेट प्लानिंग और टैक्स एडवाइजरी सेवाएं देने के लिए करें, ताकि वे अपने वित्तीय मामलों और दस्तावेजों को व्यवस्थित कर सकें और भविष्य में टैक्स विवादों से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

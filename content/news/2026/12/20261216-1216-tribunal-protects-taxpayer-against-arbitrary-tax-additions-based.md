@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स विभाग के अनुमान�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that reinforces the need for robust financial documentation. It serves as a reminder to keep your personal expense records organized to avoid disputes during tax assessments."
-advisor_talking_point_hi: "मैं एक हालिया ITAT फैसले पर आपका ध्यान आकर्षित करना चाहता हूँ जो मजबूत वित्तीय दस्तावेजों की आवश्यकता को पुष्ट करता है। यह याद दिलाता है कि टैक्स असेसमेंट के दौरान विवादों से बचने के लिए अपने व्यक्तिगत खर्चों का रिकॉर्ड व्यवस्थित रखें।"
-advisor_opportunity_en:   "Use this case to advise clients on the importance of maintaining clean financial trails for all major transactions."
-advisor_opportunity_hi:   "इस मामले का उपयोग क्लाइंट्स को सभी बड़े लेनदेन के लिए स्पष्ट वित्तीय रिकॉर्ड बनाए रखने के महत्व पर सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

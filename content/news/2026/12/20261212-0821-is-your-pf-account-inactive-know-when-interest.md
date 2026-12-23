@@ -34,10 +34,6 @@ action_command_hi:  "अपने UAN पोर्टल पर लॉग इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent EPFO clarification regarding inoperative accounts. It is a good time to review your old PF balances to ensure they are still earning interest."
-advisor_talking_point_hi: "मैं आपको EPFO द्वारा निष्क्रिय खातों पर हाल ही में दी गई स्पष्टीकरण के बारे में बताना चाहता था। अपने पुराने PF बैलेंस की जांच करने का यह सही समय है ताकि यह सुनिश्चित हो सके कि उन पर ब्याज मिल रहा है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Financial Health Check' for clients, helping them consolidate old PF accounts into their current one or NPS."
-advisor_opportunity_hi:   "इसे ग्राहकों के 'वित्तीय स्वास्थ्य जांच' (Financial Health Check) के लिए एक अवसर के रूप में उपयोग करें, जिससे उन्हें पुराने PF खातों को उनके वर्तमान खाते या NPS में समेकित करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

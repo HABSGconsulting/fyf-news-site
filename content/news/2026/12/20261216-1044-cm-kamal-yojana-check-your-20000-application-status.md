@@ -32,10 +32,6 @@ action_command_hi:  "आधिकारिक पोर्टल पर जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update regarding the CM Kamal Yojana for those who may have applied. It is a good time to verify your application status online to ensure all documentation is in order."
-advisor_talking_point_hi: "मैं CM Kamal Yojana के संबंध में यह अपडेट साझा करना चाहता था, जिन्होंने इसके लिए आवेदन किया है। अपने आवेदन की स्थिति ऑनलाइन जांचना एक अच्छा कदम है ताकि यह सुनिश्चित हो सके कि सभी दस्तावेज सही हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to engage with clients on financial literacy and the importance of tracking government benefits to improve their household cash flow."
-advisor_opportunity_hi:   "इसे ग्राहकों के साथ वित्तीय साक्षरता और सरकारी लाभों को ट्रैक करने के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें, ताकि उनके घरेलू कैश फ्लो में सुधार हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

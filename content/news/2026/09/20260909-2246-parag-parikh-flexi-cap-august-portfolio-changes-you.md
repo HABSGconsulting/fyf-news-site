@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो ओवरल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share the latest portfolio updates for Parag Parikh Flexi Cap. It remains consistent with their long-term strategy, so no action is needed on your end."
-advisor_talking_point_hi: "मैं Parag Parikh Flexi Cap के नवीनतम पोर्टफोलियो अपडेट साझा करना चाहता था। यह उनकी लॉन्ग-टर्म रणनीति के अनुरूप है, इसलिए आपको कोई कदम उठाने की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this update to initiate a portfolio review with clients who hold this fund, reinforcing the value of active management."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन ग्राहकों के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जिनके पास यह फंड है, ताकि एक्टिव मैनेजमेंट के महत्व को सुदृढ़ किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

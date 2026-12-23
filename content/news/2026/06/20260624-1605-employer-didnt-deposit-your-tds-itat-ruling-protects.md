@@ -33,10 +33,6 @@ action_command_hi:  "नियमित रूप से अपना Form 26AS 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "A recent ITAT ruling provides significant relief regarding TDS credit. If your employer deducts tax but fails to deposit it, you are protected from being penalized."
-advisor_talking_point_hi: "TDS क्रेडिट को लेकर ITAT का एक हालिया फैसला काफी राहत देने वाला है। यदि आपका नियोक्ता टैक्स काटता है लेकिन उसे जमा नहीं करता है, तो आपको दंडित नहीं किया जाएगा।"
-advisor_opportunity_en:   "Advise clients to proactively check their Form 26AS and offer assistance in resolving any mismatch issues with the tax department."
-advisor_opportunity_hi:   "क्लाइंट्स को अपना Form 26AS सक्रिय रूप से चेक करने की सलाह दें और टैक्स विभाग के साथ किसी भी विसंगति को सुलझाने में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

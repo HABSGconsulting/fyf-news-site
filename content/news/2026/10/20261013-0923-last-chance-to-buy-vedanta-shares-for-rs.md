@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इस डिविडेंड का ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a reminder that today is the last day to buy Vedanta shares to qualify for the upcoming Rs 5 interim dividend."
-advisor_talking_point_hi: "बस एक रिमाइंडर कि आने वाले 5 रुपये के अंतरिम डिविडेंड के लिए पात्र होने हेतु Vedanta के शेयर खरीदने का आज आखिरी दिन है।"
-advisor_opportunity_en:   "Discuss dividend yield strategies with clients who prioritize regular cash flow over capital appreciation."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ डिविडेंड यील्ड रणनीतियों पर चर्चा करें जो कैपिटल एप्रिसिएशन के बजाय नियमित कैश फ्लो को प्राथमिकता देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

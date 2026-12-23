@@ -34,10 +34,6 @@ action_command_hi:  "अपने अगले टैक्स भुगता�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that you can pay your taxes conveniently online using the e-Pay Tax facility, which saves time and provides instant records."
-advisor_talking_point_hi: "बस एक छोटी सी याद दिलाना चाहता हूँ कि आप e-Pay Tax सुविधा का उपयोग करके ऑनलाइन आसानी से अपना टैक्स भर सकते हैं, जिससे समय की बचत होती है और रिकॉर्ड भी तुरंत मिल जाता है।"
-advisor_opportunity_en:   "Help your clients set up their e-filing accounts to ensure they are prepared for advance tax payments."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को उनके e-filing अकाउंट सेट करने में मदद करें ताकि वे एडवांस टैक्स भुगतान के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

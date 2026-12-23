@@ -32,10 +32,6 @@ action_command_hi:  "दोनों टैक्स व्यवस्थाओ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've analyzed the latest tax changes for your income bracket. Let's review your current investments to see if the new tax regime optimizes your take-home pay."
-advisor_talking_point_hi: "मैंने आपके इनकम ब्रैकेट के लिए नवीनतम टैक्स बदलावों का विश्लेषण किया है। आइए आपके वर्तमान निवेशों की समीक्षा करें ताकि यह देखा जा सके कि क्या नई टैक्स व्यवस्था आपकी टेक-होम सैलरी को ऑप्टिमाइज़ करती है।"
-advisor_opportunity_en:   "Offer a personalized tax-planning session to your clients to help them choose the most efficient regime."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को सबसे कुशल टैक्स व्यवस्था चुनने में मदद करने के लिए उन्हें व्यक्तिगत टैक्स-प्लानिंग सत्र प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -31,10 +31,6 @@ action_command_hi:  "पात्र कर्मचारी संघों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are part of a government employee association, please note the upcoming 8th Pay Commission consultations in Jaipur. Ensure your association applies by August 18."
-advisor_talking_point_hi: "यदि आप किसी सरकारी कर्मचारी संघ का हिस्सा हैं, तो कृपया जयपुर में होने वाले 8th Pay Commission के परामर्श पर ध्यान दें। सुनिश्चित करें कि आपका संघ 18 अगस्त तक आवेदन कर दे।"
-advisor_opportunity_en:   "Use this event to connect with government employee clients and discuss how potential salary revisions might impact their investment capacity."
-advisor_opportunity_hi:   "इस कार्यक्रम का उपयोग सरकारी कर्मचारी क्लाइंट्स से जुड़ने और यह चर्चा करने के लिए करें कि संभावित वेतन संशोधन उनकी निवेश क्षमता को कैसे प्रभावित कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

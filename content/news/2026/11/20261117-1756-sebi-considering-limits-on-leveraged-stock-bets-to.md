@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान मार्जिन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is looking into tightening leverage rules. If you use margin funding, we should review your risk exposure to ensure you aren't over-leveraged if these rules change."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI लेवरेज नियमों को सख्त करने पर विचार कर रहा है। यदि आप मार्जिन फंडिंग का उपयोग करते हैं, तो हमें आपके रिस्क एक्सपोजर की समीक्षा करनी चाहिए ताकि यह सुनिश्चित हो सके कि यदि ये नियम बदलते हैं तो आप ओवर-लेवरेज्ड न हों।"
-advisor_opportunity_en:   "Use this as an opportunity to move clients from high-risk margin trading to more stable, cash-based equity investing or hedged strategies."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को हाई-रिस्क मार्जिन ट्रेडिंग से अधिक स्थिर, कैश-आधारित इक्विटी निवेश या हेज्ड रणनीतियों की ओर ले जाने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

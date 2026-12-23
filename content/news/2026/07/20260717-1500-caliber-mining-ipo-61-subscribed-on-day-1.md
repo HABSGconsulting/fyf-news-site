@@ -33,10 +33,6 @@ action_command_hi:  "IPO के लिए आवेदन करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Many clients are asking about the Caliber Mining IPO. Remember, GMP is just a sentiment indicator and not a guarantee of listing performance."
-advisor_talking_point_hi: "कई क्लाइंट्स Caliber Mining IPO के बारे में पूछ रहे हैं। याद रखें, GMP केवल बाजार की भावना का सूचक है, लिस्टिंग प्रदर्शन की गारंटी नहीं।"
-advisor_opportunity_en:   "Use this as an opportunity to explain the risks of IPO investing and the importance of reading the DRHP."
-advisor_opportunity_hi:   "इसका उपयोग IPO निवेश के जोखिमों और DRHP पढ़ने के महत्व को समझाने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

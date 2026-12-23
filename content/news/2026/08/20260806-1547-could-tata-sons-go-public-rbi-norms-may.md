@@ -34,10 +34,6 @@ action_command_hi:  "NBFC क्लासिफिकेशन पर RBI की
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the ongoing discussion regarding Tata Sons' potential listing under new RBI norms. It is a long-term regulatory development, so there is no immediate impact on your current Tata group holdings."
-advisor_talking_point_hi: "मैं टाटा संस की संभावित लिस्टिंग को लेकर चल रही चर्चा के बारे में बताना चाहता था। यह एक लॉन्ग-टर्म रेगुलेटरी डेवलपमेंट है, इसलिए आपके मौजूदा टाटा ग्रुप के निवेश पर इसका कोई तत्काल असर नहीं है।"
-advisor_opportunity_en:   "Use this to discuss the value of holding diversified Tata group stocks with clients who are interested in potential IPO opportunities."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ टाटा ग्रुप के डायवर्सिफाइड स्टॉक्स की वैल्यू पर चर्चा करने के लिए करें, जो संभावित IPO के अवसरों में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

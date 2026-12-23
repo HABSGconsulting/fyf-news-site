@@ -34,10 +34,6 @@ action_command_hi:  "भविष्य की किसी भी परेश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the upcoming EPFO 3.0 updates, which will make managing your retirement corpus much more flexible with new withdrawal options."
-advisor_talking_point_hi: "मैं आपको EPFO 3.0 के आगामी अपडेट्स के बारे में बताना चाहता था, जो नई निकासी सुविधाओं के साथ आपकी रिटायरमेंट प्लानिंग को और अधिक लचीला बना देंगे।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement corpus and ensure their EPF is integrated into their long-term financial plan."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के रिटायरमेंट कॉर्पस की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनका EPF उनके दीर्घकालिक वित्तीय प्लान का हिस्सा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

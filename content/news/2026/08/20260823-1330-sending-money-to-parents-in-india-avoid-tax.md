@@ -34,10 +34,6 @@ action_command_hi:  "परिवार के सदस्यों को भ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed you've been sending remittances to India recently. Please ensure you have proper gift deeds or documentation for these transfers to avoid any unnecessary scrutiny from the tax department."
-advisor_talking_point_hi: "मैंने देखा कि आप हाल ही में भारत में रेमिटेंस भेज रहे हैं। कृपया सुनिश्चित करें कि इन ट्रांसफर के लिए आपके पास उचित गिफ्ट डीड या दस्तावेज हैं ताकि टैक्स विभाग से किसी भी अनावश्यक जांच से बचा जा सके।"
-advisor_opportunity_en:   "Position yourself as a holistic wealth manager by offering guidance on cross-border tax compliance and documentation for NRI clients."
-advisor_opportunity_hi:   "NRI क्लाइंट्स के लिए क्रॉस-बॉर्डर टैक्स अनुपालन और दस्तावेज़ीकरण पर मार्गदर्शन प्रदान करके खुद को एक होलिस्टिक वेल्थ मैनेजर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

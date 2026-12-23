@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent volatility in textile stocks due to US tariff news. It is a good time to ensure your portfolio remains diversified across sectors."
-advisor_talking_point_hi: "मैं आपको टेक्सटाइल शेयरों में हालिया उतार-चढ़ाव के बारे में बताना चाहता था। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो अलग-अलग सेक्टरों में अच्छी तरह डायवर्सिफाइड है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification with clients heavily exposed to export-oriented themes."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग उन क्लाइंट्स के साथ सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें, जिनका एक्सपोर्ट-ओरिएंटेड थीम में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

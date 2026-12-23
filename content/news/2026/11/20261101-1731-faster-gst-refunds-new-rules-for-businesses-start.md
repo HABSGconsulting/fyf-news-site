@@ -32,10 +32,6 @@ action_command_hi:  "अपनी रिफंड फाइलिंग प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the new GST refund rules starting November 1 should help improve your business's working capital cycle. Please ensure your tax team is updated on the new filing process."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 1 नवंबर से लागू होने वाले नए GST रिफंड नियम आपके व्यवसाय की वर्किंग कैपिटल साइकिल को बेहतर बनाने में मदद करेंगे। कृपया सुनिश्चित करें कि आपकी टैक्स टीम नई फाइलिंग प्रक्रिया से अपडेट है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss cash flow management with your business-owner clients and offer assistance in streamlining their tax compliance."
-advisor_opportunity_hi:   "अपने कारोबारी क्लाइंट्स के साथ कैश फ्लो मैनेजमेंट पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें और उनके टैक्स अनुपालन को सुव्यवस्थित करने में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

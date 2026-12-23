@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Apple shares due to supply chain issues. It is a good time to ensure your international allocation remains aligned with your long-term goals."
-advisor_talking_point_hi: "मैं Apple के शेयरों में supply chain की समस्याओं के कारण आई हालिया अस्थिरता की ओर आपका ध्यान दिलाना चाहता था। यह सुनिश्चित करने का अच्छा समय है कि आपका international allocation आपके long-term लक्ष्यों के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to rebalance international equity exposure for clients who are overweight on single-stock tech."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के लिए international equity exposure को rebalance करने के अवसर के रूप में उपयोग करें जिनका single-stock tech में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

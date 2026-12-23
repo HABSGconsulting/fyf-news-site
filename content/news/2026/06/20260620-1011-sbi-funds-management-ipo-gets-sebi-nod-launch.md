@@ -33,10 +33,6 @@ action_command_hi:  "आगामी IPO में भाग लेने के
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The upcoming SBI Funds Management IPO is a significant event for the industry. I will keep you updated on the valuation and subscription details as they emerge."
-advisor_talking_point_hi: "आने वाला SBI Funds Management का IPO इंडस्ट्री के लिए एक बड़ी घटना है। जैसे ही इसके वैल्यूएशन और सब्सक्रिप्शन की जानकारी आएगी, मैं आपको अपडेट कर दूँगा।"
-advisor_opportunity_en:   "Reach out to clients to gauge their interest in the IPO and discuss their current allocation to financial services."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें ताकि उनकी IPO में रुचि का पता चल सके और उनके वर्तमान फाइनेंशियल सर्विसेज एलोकेशन पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

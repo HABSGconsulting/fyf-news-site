@@ -31,10 +31,6 @@ action_command_hi:  "पेंशन का भुगतान बिना क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your parents are receiving a Delhi pension, please ensure all KYC documents are updated and handy for the ongoing verification survey."
-advisor_talking_point_hi: "यदि आप या आपके माता-पिता दिल्ली पेंशन प्राप्त कर रहे हैं, तो कृपया सुनिश्चित करें कि सभी KYC दस्तावेज अपडेटेड हैं और सत्यापन सर्वे के लिए तैयार हैं।"
-advisor_opportunity_en:   "This is a great opportunity to offer administrative support to elderly clients, strengthening the trust-based relationship."
-advisor_opportunity_hi:   "यह बुजुर्ग ग्राहकों को प्रशासनिक सहायता प्रदान करने का एक शानदार अवसर है, जिससे विश्वास आधारित संबंध और मजबूत होते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

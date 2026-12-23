@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान पेमेंट ग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the ongoing discussions regarding potential UPI merchant charges. While this primarily impacts businesses, it is worth monitoring how it might influence digital payment habits."
-advisor_talking_point_hi: "मैं UPI मर्चेंट चार्जेस को लेकर चल रही चर्चाओं के बारे में आपको अपडेट करना चाहता था। हालांकि इसका असर मुख्य रूप से बिजनेस पर पड़ेगा, लेकिन यह देखना जरूरी है कि यह डिजिटल पेमेंट की आदतों को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Use this to discuss digital payment efficiency with your MSME clients and help them optimize their cash flow management."
-advisor_opportunity_hi:   "इसका उपयोग अपने MSME क्लाइंट्स के साथ डिजिटल पेमेंट दक्षता पर चर्चा करने और उनके कैश फ्लो मैनेजमेंट को बेहतर बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

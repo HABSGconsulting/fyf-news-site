@@ -34,10 +34,6 @@ action_command_hi:  "निवेश का निर्णय लेने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Axis MF has launched a new equal-weight index fund. While it offers a different risk-return profile than standard market-cap-weighted funds, it's worth reviewing if it aligns with your long-term asset allocation."
-advisor_talking_point_hi: "Axis MF ने एक नया equal-weight index fund लॉन्च किया है। हालांकि यह स्टैंडर्ड market-cap-weighted फंड्स की तुलना में अलग रिस्क-रिटर्न प्रोफाइल प्रदान करता है, लेकिन यह देखना जरूरी है कि क्या यह आपके लॉन्ग-टर्म एसेट एलोकेशन के साथ मेल खाता है।"
-advisor_opportunity_en:   "Use this launch to discuss the benefits of equal-weight vs. market-cap-weighted strategies with clients interested in passive investing."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग उन क्लाइंट्स के साथ equal-weight बनाम market-cap-weighted रणनीतियों के लाभों पर चर्चा करने के लिए करें जो passive निवेश में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

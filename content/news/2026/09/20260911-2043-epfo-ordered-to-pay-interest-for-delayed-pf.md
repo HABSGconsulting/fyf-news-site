@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपका PF क्लेम 20 दिनो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for employees: a recent court order reinforces that EPFO must settle claims within 20 days, or face interest penalties."
-advisor_talking_point_hi: "कर्मचारियों के लिए अच्छी खबर है: हालिया कोर्ट ऑर्डर यह सुनिश्चित करता है कि EPFO को 20 दिनों के भीतर क्लेम सेटल करना होगा, अन्यथा उन्हें ब्याज देना होगा।"
-advisor_opportunity_en:   "Educate your salaried clients on how to track their PF status and use the grievance portal effectively."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स को PF स्टेटस ट्रैक करने और ग्रीवेंस पोर्टल का प्रभावी ढंग से उपयोग करने के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

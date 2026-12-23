@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन के लिए ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Ardee Industries IPO is opening on August 5. While the 13% GMP looks attractive, please ensure it aligns with your long-term portfolio goals before applying."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Ardee Industries का IPO 5 अगस्त को खुल रहा है। हालाँकि 13% का GMP आकर्षक लग रहा है, लेकिन आवेदन करने से पहले सुनिश्चित करें कि यह आपके पोर्टफोलियो के लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between GMP and actual listing performance to manage expectations."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को GMP और वास्तविक लिस्टिंग प्रदर्शन के बीच के अंतर के बारे में शिक्षित करने के लिए करें ताकि उनकी उम्मीदें सही रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

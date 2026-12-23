@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप अपनी पोर्टफोलि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI is tightening oversight on how listed companies use capital raised from investors. This is a positive move for long-term transparency in your equity holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI उन नियमों को सख्त कर रही है जिनके तहत लिस्टेड कंपनियां निवेशकों से जुटाए गए फंड का उपयोग करती हैं। यह आपके इक्विटी पोर्टफोलियो की पारदर्शिता के लिए एक अच्छा कदम है।"
-advisor_opportunity_en:   "Use this as a talking point to reassure clients about the robustness of Indian regulatory oversight in equity markets."
-advisor_opportunity_hi:   "इसे एक बातचीत के बिंदु के रूप में उपयोग करें ताकि क्लाइंट्स को भारतीय इक्विटी बाजारों में नियामक निगरानी की मजबूती के बारे में आश्वस्त किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अस्पताल में भर्ती होन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that health insurance claim deductions are common. Please keep your policy document handy and check for sub-limits to avoid surprises."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि हेल्थ इंश्योरेंस क्लेम में कटौती सामान्य है। कृपया अपनी पॉलिसी के दस्तावेज पास रखें और सरप्राइज से बचने के लिए सब-लिमिट चेक करें।"
-advisor_opportunity_en:   "Offer a complimentary policy audit for your clients to identify potential gaps in their current health insurance coverage."
-advisor_opportunity_hi:   "अपने ग्राहकों को एक मुफ्त पॉलिसी ऑडिट की पेशकश करें ताकि उनके वर्तमान हेल्थ इंश्योरेंस कवरेज में संभावित कमियों की पहचान की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

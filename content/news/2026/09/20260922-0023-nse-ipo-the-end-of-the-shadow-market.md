@@ -33,10 +33,6 @@ action_command_hi:  "अपने अनलिस्टेड पोर्टफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming NSE IPO may significantly impact the liquidity of unlisted NSE shares. It is a good time to review your holdings in this space."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि आगामी NSE IPO से अनलिस्टेड NSE शेयरों की लिक्विडिटी पर बड़ा असर पड़ सकता है। इस क्षेत्र में अपनी होल्डिंग्स की समीक्षा करना उचित रहेगा।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the benefits of regulated exchange-traded assets over opaque unlisted markets."
-advisor_opportunity_hi:   "इसे एक बातचीत के अवसर के रूप में उपयोग करें ताकि क्लाइंट्स को अपारदर्शी अनलिस्टेड बाजारों की तुलना में विनियमित एक्सचेंज-ट्रेडेड एसेट्स के लाभ समझा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "SEBI की अंतिम अधिसूचना पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a new SEBI proposal that could allow REITs and InvITs to raise foreign capital. This could improve liquidity and institutional interest in these assets over the medium term."
-advisor_talking_point_hi: "मैं आपको SEBI के एक नए प्रस्ताव के बारे में बताना चाहता हूँ, जिससे REITs और InvITs विदेशी पूंजी जुटा सकेंगे। इससे मीडियम-टर्म में इन एसेट्स में लिक्विडिटी और संस्थागत रुचि बढ़ सकती है।"
-advisor_opportunity_en:   "Discuss the potential for increased institutional participation in REITs/InvITs with HNI clients who are looking to diversify their portfolios beyond traditional equity."
-advisor_opportunity_hi:   "अपने उन HNI क्लाइंट्स के साथ REITs/InvITs में संस्थागत भागीदारी बढ़ने की संभावना पर चर्चा करें, जो पारंपरिक इक्विटी से हटकर अपने पोर्टफोलियो में विविधता लाना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

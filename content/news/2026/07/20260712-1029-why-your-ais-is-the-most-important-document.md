@@ -34,10 +34,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल से अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach the tax filing season, please ensure you review your AIS carefully. Discrepancies between your records and the AIS can lead to unnecessary tax notices."
-advisor_talking_point_hi: "जैसे-जैसे टैक्स फाइलिंग का समय नजदीक आ रहा है, कृपया अपने AIS को ध्यान से देखें। आपके रिकॉर्ड और AIS के बीच अंतर होने पर आपको इनकम टैक्स का नोटिस मिल सकता है।"
-advisor_opportunity_en:   "Offer a 'Tax Health Check' service to clients to help them reconcile their AIS before final filing."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को 'टैक्स हेल्थ चेक' सर्विस ऑफर करें ताकि वे फाइलिंग से पहले अपने AIS का मिलान कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

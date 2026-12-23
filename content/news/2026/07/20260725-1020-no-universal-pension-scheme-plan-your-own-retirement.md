@@ -35,10 +35,6 @@ action_command_hi:  "अपने रिटायरमेंट के लक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government has clarified there is no universal pension scheme in the works. It is a good reminder to ensure your retirement portfolio is self-sufficient."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि सरकार ने स्पष्ट कर दिया है कि कोई यूनिवर्सल पेंशन योजना नहीं आ रही है। यह एक अच्छा रिमाइंडर है कि आप सुनिश्चित करें कि आपका रिटायरमेंट पोर्टफोलियो आत्मनिर्भर हो।"
-advisor_opportunity_en:   "Use this news to initiate a retirement planning review with clients, emphasizing the need for higher NPS or mutual fund SIP allocations."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ रिटायरमेंट प्लानिंग की समीक्षा शुरू करने के लिए करें, जिसमें NPS या mutual fund SIP में अधिक निवेश की आवश्यकता पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने रिफंड स्टेटस की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that many taxpayers are seeing delays in refunds for AY 2026-27. Please check your Income Tax portal to ensure your bank account is validated and e-verification is complete."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि AY 2026-27 के रिफंड में देरी हो रही है। कृपया अपना इनकम टैक्स पोर्टल चेक करें और सुनिश्चित करें कि आपका बैंक अकाउंट वैलिड है और ई-वेरिफिकेशन पूरा हो चुका है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review their tax-saving investments for the current year."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स को टैक्स-फाइलिंग में सहायता देने या चालू वर्ष के लिए उनके टैक्स-बचत निवेशों की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

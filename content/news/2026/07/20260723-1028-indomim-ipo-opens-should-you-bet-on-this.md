@@ -33,10 +33,6 @@ action_command_hi:  "केवल अनौपचारिक GMP आंकड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Indo-MIM IPO has opened. I suggest we review the company's growth prospects before you decide to participate."
-advisor_talking_point_hi: "Indo-MIM का IPO खुल गया है। मेरा सुझाव है कि निवेश करने का निर्णय लेने से पहले हम कंपनी की विकास संभावनाओं की समीक्षा करें।"
-advisor_opportunity_en:   "Deepen relationships by offering a fundamental analysis report to your clients for this IPO."
-advisor_opportunity_hi:   "इस IPO के लिए अपने क्लाइंट्स को फंडामेंटल एनालिसिस रिपोर्ट प्रदान करके संबंध मजबूत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

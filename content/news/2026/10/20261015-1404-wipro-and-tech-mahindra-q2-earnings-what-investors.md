@@ -32,10 +32,6 @@ action_command_hi:  "IT सेक्टर में अपनी मौजू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Wipro and Tech Mahindra are announcing their Q2 results today. We will monitor these closely to see if they align with our long-term thesis for your IT portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Wipro और Tech Mahindra आज अपने Q2 नतीजे घोषित कर रहे हैं। हम इन पर बारीकी से नजर रखेंगे कि क्या ये आपके IT पोर्टफोलियो के लॉन्ग-टर्म लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss sector allocation with clients who are overweight on IT stocks."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का IT स्टॉक्स में निवेश ज्यादा है, उनके साथ सेक्टर एलोकेशन पर चर्चा करने के लिए इस मौके का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

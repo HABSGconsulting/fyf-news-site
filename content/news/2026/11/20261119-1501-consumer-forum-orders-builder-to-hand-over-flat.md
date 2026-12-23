@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपका बिल्डर डॉक्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this recent consumer forum ruling. It serves as a good reminder to maintain clear records if you are currently in the process of a home purchase."
-advisor_talking_point_hi: "मैं आपके साथ कंज्यूमर फोरम का यह हालिया फैसला साझा करना चाहता था। यदि आप वर्तमान में घर खरीदने की प्रक्रिया में हैं, तो यह स्पष्ट रिकॉर्ड बनाए रखने की याद दिलाता है।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of due diligence and legal documentation when buying under-construction properties."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को अंडर-कंस्ट्रक्शन प्रॉपर्टी खरीदते समय ड्यू डिलिजेंस और कानूनी डॉक्यूमेंटेशन के महत्व पर सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

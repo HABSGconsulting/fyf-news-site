@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपका क्लेम रिजेक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some recent updates on insurance grievance redressal. If you ever face issues with your policies, please reach out so we can navigate the formal process together."
-advisor_talking_point_hi: "मैंने इंश्योरेंस शिकायत निवारण पर हालिया अपडेट देखे हैं। यदि आपको कभी अपनी पॉलिसी के साथ कोई समस्या आती है, तो कृपया संपर्क करें ताकि हम औपचारिक प्रक्रिया को सही ढंग से पूरा कर सकें।"
-advisor_opportunity_en:   "Position yourself as a client advocate by helping them review their existing insurance policies for potential mis-selling."
-advisor_opportunity_hi:   "अपने क्लाइंट्स की मौजूदा इंश्योरेंस पॉलिसी की समीक्षा करने में मदद करके खुद को उनके पक्षधर के रूप में स्थापित करें, ताकि मिस-सेलिंग का पता लगाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

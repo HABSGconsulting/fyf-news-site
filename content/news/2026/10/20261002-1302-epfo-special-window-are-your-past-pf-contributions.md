@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता की पुष्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the new EPFO special enrollment window. If you or your employees were previously excluded from PF, this is a critical time to ensure your retirement corpus is protected."
-advisor_talking_point_hi: "मैं EPFO की नई स्पेशल एनरोलमेंट विंडो के बारे में बताना चाहता हूँ। यदि आप या आपके कर्मचारी पहले PF से बाहर थे, तो अपने रिटायरमेंट कॉर्पस को सुरक्षित करने के लिए यह एक महत्वपूर्ण समय है।"
-advisor_opportunity_en:   "Use this to help MSME clients formalize their workforce and ensure compliance, deepening your advisory relationship."
-advisor_opportunity_hi:   "इसका उपयोग MSME क्लाइंट्स को अपने वर्कफोर्स को औपचारिक बनाने और अनुपालन सुनिश्चित करने में मदद करने के लिए करें, जिससे आपका सलाहकार संबंध और गहरा होगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

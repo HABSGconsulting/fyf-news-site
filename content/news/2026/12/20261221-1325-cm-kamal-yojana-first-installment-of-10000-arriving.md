@@ -32,10 +32,6 @@ action_command_hi:  "अपने पंजीकृत बैंक खात�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have family members eligible for the CM-Kamal Yojana, please ensure their bank accounts are KYC compliant to receive the upcoming installment."
-advisor_talking_point_hi: "यदि आपके परिवार में कोई CM-Kamal Yojana के लिए पात्र है, तो कृपया सुनिश्चित करें कि आगामी किस्त प्राप्त करने के लिए उनके बैंक खाते KYC अनुपालन के साथ अपडेटेड हैं।"
-advisor_opportunity_en:   "This is a great time to help beneficiaries channel this lump sum into small, regular savings or SIPs to build a long-term habit."
-advisor_opportunity_hi:   "यह लाभार्थियों को इस एकमुश्त राशि को छोटी, नियमित बचत या SIP में निवेश करने के लिए प्रोत्साहित करने का एक अच्छा समय है, ताकि वे दीर्घकालिक आदत बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

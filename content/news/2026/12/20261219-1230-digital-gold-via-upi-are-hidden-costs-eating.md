@@ -33,10 +33,6 @@ action_command_hi:  "बेहतर पारदर्शिता और ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that digital gold on payment apps often carries hidden costs like GST and spreads. For your long-term wealth, I recommend we stick to regulated instruments like Gold ETFs or SGBs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि पेमेंट ऐप्स पर डिजिटल गोल्ड में अक्सर GST और स्प्रेड जैसे छिपे हुए शुल्क होते हैं। आपकी लंबी अवधि की वेल्थ के लिए, मेरा सुझाव है कि हम Gold ETFs या SGBs जैसे रेगुलेटेड विकल्पों पर ही टिके रहें।"
-advisor_opportunity_en:   "Use this as a conversation starter to move clients from speculative digital gold to structured Gold ETFs or SGBs within their portfolio."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सट्टा डिजिटल गोल्ड से हटाकर उनके पोर्टफोलियो में स्ट्रक्चर्ड Gold ETFs या SGBs की ओर ले जाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

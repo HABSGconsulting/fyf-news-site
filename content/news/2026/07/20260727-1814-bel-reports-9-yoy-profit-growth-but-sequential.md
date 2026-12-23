@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पोजीशन में कोई भी 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that BEL's sequential profit dip is likely due to the cyclical nature of defense contracts rather than a structural issue."
-advisor_talking_point_hi: "मैं यह बताना चाहता हूँ कि BEL के मुनाफे में तिमाही गिरावट संभवतः डिफेंस कॉन्ट्रैक्ट्स की चक्रीय प्रकृति के कारण है, न कि किसी स्ट्रक्चरल समस्या के कारण।"
-advisor_opportunity_en:   "Use this volatility to educate clients on why defense stocks should be evaluated on annual order execution rather than quarterly noise."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि डिफेंस शेयरों का मूल्यांकन तिमाही शोर के बजाय वार्षिक ऑर्डर निष्पादन के आधार पर क्यों किया जाना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

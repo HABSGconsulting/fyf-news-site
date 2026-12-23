@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट mutual fund पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent spike in bond yields following RBI's liquidity measures. It is a good time to ensure your debt allocation remains aligned with your risk profile."
-advisor_talking_point_hi: "मैं आपको RBI के लिक्विडिटी उपायों के बाद बॉन्ड यील्ड में आई तेजी के बारे में बताना चाहता था। यह सुनिश्चित करने का सही समय है कि आपका डेट एलोकेशन आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of short-duration or floater funds with clients concerned about interest rate risk."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग करके उन क्लाइंट्स के साथ शॉर्ट-ड्यूरेशन या फ्लोटर फंड्स के लाभों पर चर्चा करें जो ब्याज दर के जोखिम को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

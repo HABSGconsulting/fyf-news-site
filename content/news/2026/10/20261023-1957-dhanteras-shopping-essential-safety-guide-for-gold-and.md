@@ -33,10 +33,6 @@ action_command_hi:  "सोने पर हमेशा BIS हॉलमार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this quick guide for your Dhanteras shopping to ensure your physical gold purchases are verified and secure."
-advisor_talking_point_hi: "मैं आपके साथ धनतेरस की खरीदारी के लिए यह छोटी सी गाइड साझा करना चाहता था, ताकि आप सुनिश्चित कर सकें कि आपका फिजिकल गोल्ड सुरक्षित और प्रमाणित है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the benefits of Sovereign Gold Bonds (SGBs) or Gold ETFs as a more secure, tax-efficient alternative to physical gold."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को फिजिकल गोल्ड के सुरक्षित और टैक्स-एफिशिएंट विकल्प के रूप में सॉवरेन गोल्ड बॉन्ड (SGB) या गोल्ड ETF के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

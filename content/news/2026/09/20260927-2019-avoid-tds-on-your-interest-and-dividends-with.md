@@ -34,10 +34,6 @@ action_command_hi:  "अपनी अनुमानित वार्षिक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that if your total income is below the taxable limit, you should submit Form 15G or 15H to your banks to avoid TDS. It helps keep your cash flow intact throughout the year."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आपकी कुल आय कर योग्य सीमा से कम है, तो TDS से बचने के लिए आपको अपने बैंकों में फॉर्म 15G या 15H जमा करना चाहिए। इससे पूरे वर्ष आपका कैश फ्लो बना रहता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's tax-saving declarations and ensure their KYC and bank records are updated."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के टैक्स-सेविंग डिक्लेरेशन की समीक्षा करने और यह सुनिश्चित करने के लिए एक अवसर के रूप में उपयोग करें कि उनके KYC और बैंक रिकॉर्ड अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

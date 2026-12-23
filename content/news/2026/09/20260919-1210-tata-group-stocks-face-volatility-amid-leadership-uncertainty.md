@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Tata group stocks due to leadership news. Please stay calm, as these are short-term fluctuations and not a reflection of the underlying business fundamentals."
-advisor_talking_point_hi: "मैं टाटा ग्रुप के शेयरों में हालिया उतार-चढ़ाव के बारे में आपको बताना चाहता था। कृपया धैर्य रखें, क्योंकि यह शॉर्ट-टर्म हलचल है और कंपनी के फंडामेंटल्स पर इसका असर नहीं है।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios if Tata group holdings have exceeded their target allocation due to past performance."
-advisor_opportunity_hi:   "यदि पिछले प्रदर्शन के कारण टाटा ग्रुप के शेयरों का एलोकेशन आपके लक्ष्य से अधिक हो गया है, तो इसे पोर्टफोलियो रीबैलेंस करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

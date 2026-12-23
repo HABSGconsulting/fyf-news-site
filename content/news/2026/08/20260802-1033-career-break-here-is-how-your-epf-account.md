@@ -32,10 +32,6 @@ action_command_hi:  "अपनी वर्तमान कंपनी छो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that a career break doesn't mean you lose your EPF benefits; your corpus continues to earn interest."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता था कि करियर ब्रेक का मतलब यह नहीं है कि आप अपने EPF लाभ खो देंगे; आपका कॉर्पस ब्याज कमाना जारी रखेगा।"
-advisor_opportunity_en:   "Use this to advise clients on maintaining their retirement corpus during transitions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को करियर ट्रांजिशन के दौरान अपने रिटायरमेंट कॉर्पस को बनाए रखने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

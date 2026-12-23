@@ -33,10 +33,6 @@ action_command_hi:  "अपनी कंपनी की फॉरेक्स �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent RBI intervention in the forex market. If your business has significant import/export exposure, expect higher hedging costs in the short term."
-advisor_talking_point_hi: "मैं आपको RBI द्वारा फॉरेक्स बाजार में किए गए हालिया हस्तक्षेप के बारे में बताना चाहता था। यदि आपके व्यवसाय में महत्वपूर्ण आयात/निर्यात जोखिम है, तो निकट भविष्य में हेजिंग की लागत बढ़ने की उम्मीद रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to review your corporate clients' cash flow management and hedging strategies in light of the new RBI norms."
-advisor_opportunity_hi:   "RBI के नए नियमों के आलोक में अपने कॉर्पोरेट क्लाइंट्स के कैश फ्लो मैनेजमेंट और हेजिंग रणनीतियों की समीक्षा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "भारत लौटते ही अपने बैं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to move back to India, we need to review your NRE deposits. Converting them to RFC accounts is a critical step to ensure your foreign currency holdings remain compliant with FEMA."
-advisor_talking_point_hi: "यदि आप भारत वापस आने की योजना बना रहे हैं, तो हमें आपके NRE डिपॉजिट की समीक्षा करनी होगी। FEMA नियमों का पालन सुनिश्चित करने के लिए उन्हें RFC अकाउंट में बदलना एक महत्वपूर्ण कदम है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a comprehensive 'Return to India' financial health check for your NRI clients, including tax residency planning."
-advisor_opportunity_hi:   "इसे अपने NRI क्लाइंट्स के लिए 'रिटर्न टू इंडिया' फाइनेंशियल हेल्थ चेक करने के अवसर के रूप में उपयोग करें, जिसमें टैक्स रेजिडेंसी प्लानिंग भी शामिल हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

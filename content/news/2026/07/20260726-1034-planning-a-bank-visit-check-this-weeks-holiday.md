@@ -35,10 +35,6 @@ action_command_hi:  "अपने जरूरी बैंक के काम 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that bank branches may be closed on certain days this week due to holidays. Please plan any physical banking requirements accordingly."
-advisor_talking_point_hi: "आपको बस याद दिलाना था कि छुट्टियों के कारण इस सप्ताह बैंक की शाखाएं कुछ दिनों के लिए बंद रह सकती हैं। कृपया अपनी बैंकिंग संबंधी जरूरतों की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "Use this to nudge clients towards adopting digital banking and investment platforms, reducing their dependency on physical branches."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डिजिटल बैंकिंग और निवेश प्लेटफॉर्म अपनाने के लिए प्रोत्साहित करने के लिए करें, ताकि उनकी बैंक शाखाओं पर निर्भरता कम हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

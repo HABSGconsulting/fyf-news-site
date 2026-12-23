@@ -33,10 +33,6 @@ action_command_hi:  "बाजार बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Priority Jewels IPO is closing today. If you are planning to apply, please ensure your funds are ready."
-advisor_talking_point_hi: "Priority Jewels IPO आज बंद हो रहा है। यदि आप आवेदन करने की योजना बना रहे हैं, तो कृपया सुनिश्चित करें कि आपके फंड तैयार हैं।"
-advisor_opportunity_en:   "Help clients distinguish between speculative listing gains and long-term value creation in IPOs."
-advisor_opportunity_hi:   "क्लाइंट्स को IPO में सट्टा लिस्टिंग गेन और लॉन्ग-टर्म वैल्यू क्रिएशन के बीच अंतर समझने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

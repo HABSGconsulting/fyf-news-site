@@ -33,10 +33,6 @@ action_command_hi:  "IPO में आवेदन करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Juniper Green Energy IPO is opening on July 30. If you are interested in the renewable energy space, let's review the prospectus together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Juniper Green Energy का IPO 30 जुलाई से खुल रहा है। यदि आप रिन्यूएबल एनर्जी सेक्टर में रुचि रखते हैं, तो आइए साथ मिलकर इसके प्रॉस्पेक्टस की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO launch to initiate a conversation with clients about their sector-specific allocation in their equity portfolio."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट्स के साथ उनके इक्विटी पोर्टफोलियो में सेक्टर-विशिष्ट आवंटन पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

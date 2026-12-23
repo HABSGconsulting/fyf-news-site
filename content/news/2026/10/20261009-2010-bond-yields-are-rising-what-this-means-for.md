@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट mutual fund पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent rise in bond yields is putting pressure on debt fund NAVs. It is a good time to ensure your portfolio duration aligns with your risk appetite."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि बॉन्ड यील्ड में हालिया वृद्धि डेट mutual fund के NAV पर दबाव डाल रही है। यह सुनिश्चित करने का सही समय है कि आपके पोर्टफोलियो का ड्यूरेशन आपके जोखिम लेने की क्षमता के अनुरूप हो।"
-advisor_opportunity_en:   "Use this environment to shift clients from long-duration funds to liquid or ultra-short duration funds to mitigate interest rate risk."
-advisor_opportunity_hi:   "इस माहौल का उपयोग क्लाइंट्स को लॉन्ग-ड्यूरेशन फंड्स से लिक्विड या अल्ट्रा-शॉर्ट ड्यूरेशन फंड्स में शिफ्ट करने के लिए करें ताकि इंटरेस्ट रेट रिस्क को कम किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

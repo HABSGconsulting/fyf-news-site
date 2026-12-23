@@ -33,10 +33,6 @@ action_command_hi:  "आगामी चक्र के लिए अपडे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your fixed income portfolio; the RBI has increased the coupon rate on your Floating Rate Bond 2031 by 91 bps for the upcoming period."
-advisor_talking_point_hi: "आपके फिक्स्ड इनकम पोर्टफोलियो के लिए अच्छी खबर है; RBI ने आगामी अवधि के लिए आपके Floating Rate Bond 2031 पर कूपन दर में 91 bps की बढ़ोतरी की है।"
-advisor_opportunity_en:   "Use this update to discuss the benefits of floating-rate instruments in a volatile interest rate environment with your fixed-income clients."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने फिक्स्ड इनकम क्लाइंट्स के साथ अस्थिर ब्याज दर के माहौल में फ्लोटिंग-रेट इंस्ट्रूमेंट्स के लाभों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

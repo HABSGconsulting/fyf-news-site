@@ -35,10 +35,6 @@ action_command_hi:  "बढ़ती मेडिकल महंगाई क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As you approach your health insurance renewal, I recommend reviewing your sum insured to ensure it keeps pace with medical inflation."
-advisor_talking_point_hi: "जैसे-जैसे आपका हेल्थ इंश्योरेंस रिन्यूअल नजदीक आ रहा है, मैं आपको सलाह देता हूं कि आप अपने सम इंश्योर्ड की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह मेडिकल महंगाई के साथ तालमेल बिठा सके।"
-advisor_opportunity_en:   "Proactively reach out to clients during renewal season to offer a portfolio review, including their health insurance adequacy."
-advisor_opportunity_hi:   "रिन्यूअल सीजन के दौरान क्लाइंट्स से सक्रिय रूप से संपर्क करें और उन्हें पोर्टफोलियो रिव्यू की पेशकश करें, जिसमें उनके हेल्थ इंश्योरेंस की पर्याप्तता भी शामिल हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

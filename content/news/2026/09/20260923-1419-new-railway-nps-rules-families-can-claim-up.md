@@ -34,10 +34,6 @@ action_command_hi:  "अपने NPS नॉमिनेशन विवरण �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the upcoming changes to Railway NPS pension rules for 2026. It is a significant benefit for your family's long-term security."
-advisor_talking_point_hi: "मैं आपको 2026 के लिए रेलवे NPS पेंशन नियमों में होने वाले बदलावों के बारे में बताना चाहता था। यह आपके परिवार की दीर्घकालिक सुरक्षा के लिए एक महत्वपूर्ण लाभ है।"
-advisor_opportunity_en:   "Proactively reach out to your railway employee clients to help them update their NPS nominations and review their overall retirement corpus."
-advisor_opportunity_hi:   "अपने रेलवे कर्मचारी क्लाइंट्स से संपर्क करें और उन्हें NPS नॉमिनेशन अपडेट करने और उनके रिटायरमेंट कॉर्पस की समीक्षा करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

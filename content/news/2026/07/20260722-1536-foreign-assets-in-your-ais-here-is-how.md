@@ -34,10 +34,6 @@ action_command_hi:  "अपना वर्तमान ITR जमा करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the AIS now includes foreign asset data. Please ensure your current ITR matches your previous disclosures to avoid any scrutiny."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि AIS में अब विदेशी संपत्ति का डेटा शामिल है। कृपया सुनिश्चित करें कि आपका वर्तमान ITR आपके पिछले खुलासों से मेल खाता है ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a comprehensive tax audit service for HNI clients to ensure their global asset reporting is compliant."
-advisor_opportunity_hi:   "इसका उपयोग HNI ग्राहकों को व्यापक टैक्स ऑडिट सेवा प्रदान करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनकी वैश्विक संपत्ति की रिपोर्टिंग नियमों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

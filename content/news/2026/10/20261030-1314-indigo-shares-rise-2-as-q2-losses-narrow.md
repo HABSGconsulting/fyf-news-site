@@ -34,10 +34,6 @@ action_command_hi:  "एविएशन सेक्टर में अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "IndiGo's recent earnings show resilience despite cost pressures. It's a good time to review if this aligns with your sector allocation."
-advisor_talking_point_hi: "IndiGo के हालिया नतीजे लागत के दबाव के बावजूद मजबूती दिखाते हैं। यह समीक्षा करने का अच्छा समय है कि क्या यह आपके सेक्टर एलोकेशन के अनुरूप है।"
-advisor_opportunity_en:   "Use this news to initiate a portfolio rebalancing discussion for clients overweight on aviation stocks."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के लिए पोर्टफोलियो रीबैलेंसिंग चर्चा शुरू करने के लिए करें जिनका एविएशन स्टॉक्स में ओवरवेट एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

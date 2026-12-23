@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी IPO के लिए आवेदन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "There are 7 new IPOs opening this week. If you are considering any of these, let's review the fundamentals together before you apply."
-advisor_talking_point_hi: "इस हफ्ते 7 नए IPO खुल रहे हैं। यदि आप इनमें से किसी में निवेश करने पर विचार कर रहे हैं, तो आवेदन करने से पहले आइए हम साथ मिलकर इनके fundamentals की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this to engage clients on their IPO strategy and ensure they aren't over-allocating to speculative listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ उनकी IPO रणनीति पर चर्चा करने के लिए करें और सुनिश्चित करें कि वे speculative listings में बहुत अधिक निवेश न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

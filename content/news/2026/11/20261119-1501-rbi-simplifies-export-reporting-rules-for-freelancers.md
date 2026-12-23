@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंक से संपर्क कर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are a freelancer, the recent RBI update on export reporting is a positive step. Let me know if you need help understanding how this affects your current documentation."
-advisor_talking_point_hi: "यदि आप एक फ्रीलांसर हैं, तो एक्सपोर्ट रिपोर्टिंग पर RBI का हालिया अपडेट एक सकारात्मक कदम है। मुझे बताएं कि क्या आपको यह समझने में मदद चाहिए कि यह आपके वर्तमान डॉक्यूमेंटेशन को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Reach out to your freelance clients to offer assistance with updated compliance filings and banking documentation."
-advisor_opportunity_hi:   "अपने फ्रीलांसर क्लाइंट्स से संपर्क करें और उन्हें अपडेटेड कंप्लायंस फाइलिंग और बैंकिंग डॉक्यूमेंटेशन में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

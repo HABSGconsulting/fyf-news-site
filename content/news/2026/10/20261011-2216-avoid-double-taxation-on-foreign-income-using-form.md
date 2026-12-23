@@ -34,10 +34,6 @@ action_command_hi:  "अपने विदेशी आय के स्रो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that if you have foreign income, you can now use Form 42 to claim DTAA benefits and avoid double taxation. Please let me know if you need assistance in identifying if this applies to your current tax structure."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आपकी विदेशी आय है, तो अब आप DTAA लाभों का दावा करने और डबल टैक्सेशन से बचने के लिए Form 42 का उपयोग कर सकते हैं। यदि आपको यह समझने में सहायता चाहिए कि क्या यह आपके टैक्स स्ट्रक्चर पर लागू होता है, तो कृपया मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the tax efficiency of your HNI clients' global portfolios and ensure they are compliant with DTAA norms."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के ग्लोबल पोर्टफोलियो की टैक्स दक्षता की समीक्षा करने और यह सुनिश्चित करने के लिए एक अवसर के रूप में उपयोग करें कि वे DTAA नियमों का पालन कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

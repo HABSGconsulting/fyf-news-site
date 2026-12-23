@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वसीयत की समीक्षा �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that recent 2025 legal changes have updated how probate works for property inheritance. It is a good time to ensure your estate planning documents are aligned with these new rules."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 2025 के कानूनी बदलावों ने संपत्ति विरासत में मिलने की प्रक्रिया को प्रभावित किया है। यह सही समय है कि आप अपनी estate planning की समीक्षा कर लें ताकि सब कुछ नए नियमों के अनुसार हो।"
-advisor_opportunity_en:   "Use this as a trigger to initiate estate planning conversations with HNI clients to ensure their succession plans are robust."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ estate planning पर चर्चा शुरू करने के एक अवसर के रूप में उपयोग करें ताकि उनकी succession plans मजबूत बनी रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

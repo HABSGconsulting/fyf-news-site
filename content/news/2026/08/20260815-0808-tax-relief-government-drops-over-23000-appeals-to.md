@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government has withdrawn thousands of tax appeals. If you have any ongoing tax disputes, this might be a great time to check if your case is now eligible for closure."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि सरकार ने हजारों टैक्स अपीलें वापस ले ली हैं। यदि आपका कोई आयकर विवाद चल रहा है, तो यह जांचने का सही समय है कि क्या आपका मामला अब बंद होने के लिए पात्र है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients with pending tax litigation to offer a review of their status and provide peace of mind."
-advisor_opportunity_hi:   "इसे उन ग्राहकों से संपर्क करने के अवसर के रूप में उपयोग करें जिनका टैक्स विवाद लंबित है, ताकि आप उनके मामले की समीक्षा कर सकें और उन्हें राहत प्रदान कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

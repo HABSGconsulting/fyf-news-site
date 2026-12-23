@@ -31,10 +31,6 @@ action_command_hi:  "कोई भी नया निवेश करने स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Ratnamani Metals has secured a significant export order, which has driven a strong rally in the stock over the last two sessions."
-advisor_talking_point_hi: "Ratnamani Metals को एक बड़ा एक्सपोर्ट ऑर्डर मिला है, जिसके कारण पिछले दो सत्रों में स्टॉक में अच्छी तेजी देखी गई है।"
-advisor_opportunity_en:   "Discuss the importance of order book visibility in industrial stocks with clients looking for long-term growth."
-advisor_opportunity_hi:   "लॉन्ग-टर्म ग्रोथ चाहने वाले क्लाइंट्स के साथ इंडस्ट्रियल स्टॉक्स में ऑर्डर बुक विजिबिलिटी के महत्व पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

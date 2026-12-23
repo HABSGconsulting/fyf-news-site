@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the recent $127 billion FCNR(B) inflows are providing a structural boost to bank balance sheets. This liquidity should support credit growth in the coming quarters."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हालिया $127 बिलियन का FCNR(B) इनफ्लो बैंकों की बैलेंस शीट को मजबूती दे रहा है। यह लिक्विडिटी आने वाली तिमाहियों में क्रेडिट ग्रोथ को सपोर्ट करेगी।"
-advisor_opportunity_en:   "Use this as a talking point to reassure clients about the fundamental strength of private sector banks in their portfolios."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके पोर्टफोलियो में मौजूद प्राइवेट सेक्टर बैंकों की फंडामेंटल मजबूती के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

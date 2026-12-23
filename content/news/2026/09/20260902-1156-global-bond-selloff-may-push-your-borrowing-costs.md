@@ -35,10 +35,6 @@ action_command_hi:  "अपने लोन की वर्तमान ब्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With global bond markets under pressure, there is a possibility of upward pressure on domestic lending rates. It is a good time to review your debt obligations."
-advisor_talking_point_hi: "ग्लोबल बॉन्ड मार्केट के दबाव में होने के कारण, घरेलू लोन दरों पर भी ऊपर की ओर दबाव पड़ने की संभावना है। यह आपके कर्ज की देनदारियों की समीक्षा करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Proactively reach out to clients with large floating-rate loans to discuss debt restructuring or partial prepayment strategies."
-advisor_opportunity_hi:   "बड़े फ्लोटिंग-रेट लोन वाले ग्राहकों से सक्रिय रूप से संपर्क करें और डेट रीस्ट्रक्चरिंग या आंशिक प्री-पेमेंट रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

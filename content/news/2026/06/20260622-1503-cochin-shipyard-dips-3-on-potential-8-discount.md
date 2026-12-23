@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा होल्डिंग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the potential OFS in Cochin Shipyard. If you are holding this, expect some short-term volatility as the market adjusts to the discount pricing."
-advisor_talking_point_hi: "मैं Cochin Shipyard में संभावित OFS के बारे में बताना चाहता था। यदि आप इसे होल्ड कर रहे हैं, तो थोड़े समय के लिए उतार-चढ़ाव की उम्मीद रखें क्योंकि बाजार डिस्काउंट प्राइसिंग के हिसाब से खुद को एडजस्ट कर रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss portfolio rebalancing if the stock has become an overweight position in your client's portfolio."
-advisor_opportunity_hi:   "यदि यह स्टॉक आपके क्लाइंट के पोर्टफोलियो में बहुत अधिक हो गया है, तो इसे पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

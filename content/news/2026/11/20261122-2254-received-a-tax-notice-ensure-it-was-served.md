@@ -34,10 +34,6 @@ action_command_hi:  "Income Tax पोर्टल पर अपना वर्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding tax notices. If you ever receive a reassessment notice, please ensure it was served to your current address, as procedural lapses can invalidate the proceedings."
-advisor_talking_point_hi: "मैं आपको ITAT के एक हालिया फैसले के बारे में बताना चाहता था। यदि आपको कभी कोई टैक्स नोटिस मिले, तो कृपया सुनिश्चित करें कि वह आपके वर्तमान पते पर भेजा गया है, क्योंकि प्रक्रियात्मक चूक के कारण कार्यवाही अमान्य हो सकती है।"
-advisor_opportunity_en:   "Use this to remind clients to update their KYC and contact details on the Income Tax portal, positioning yourself as a proactive guardian of their financial compliance."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को Income Tax पोर्टल पर अपना KYC और संपर्क विवरण अपडेट करने की याद दिलाने के लिए करें, जिससे आप उनकी वित्तीय अनुपालन के प्रति एक सतर्क सलाहकार के रूप में स्थापित हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

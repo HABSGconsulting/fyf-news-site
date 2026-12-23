@@ -33,10 +33,6 @@ action_command_hi:  "कर्ज-मुक्त स्थिति और फ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PC Jeweller is showing strong signs of a turnaround with significant debt reduction. It is a positive development for those tracking the retail jewellery space."
-advisor_talking_point_hi: "PC Jeweller में कर्ज कम होने के साथ टर्नअराउंड के मजबूत संकेत दिख रहे हैं। रिटेल ज्वेलरी सेक्टर पर नजर रखने वालों के लिए यह एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this as a case study for clients interested in turnaround stories and balance sheet deleveraging."
-advisor_opportunity_hi:   "टर्नअराउंड कहानियों और बैलेंस शीट को कर्ज-मुक्त करने में रुचि रखने वाले क्लाइंट्स के लिए इसे एक केस स्टडी के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

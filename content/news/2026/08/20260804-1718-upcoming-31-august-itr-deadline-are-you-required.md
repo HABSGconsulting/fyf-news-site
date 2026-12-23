@@ -34,10 +34,6 @@ action_command_hi:  "अपना सही ITR फॉर्म चेक कर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that the 31 August ITR deadline is approaching for non-audit cases. Please ensure your documentation is ready to avoid last-minute filing errors."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि बिना ऑडिट वाले मामलों के लिए 31 अगस्त की ITR डेडलाइन नजदीक है। कृपया अपने दस्तावेज तैयार रखें ताकि अंतिम समय में कोई गलती न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's tax-saving investments and ensure their ITR aligns with their financial planning."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के टैक्स-सेविंग निवेशों की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनका ITR उनकी वित्तीय योजना के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

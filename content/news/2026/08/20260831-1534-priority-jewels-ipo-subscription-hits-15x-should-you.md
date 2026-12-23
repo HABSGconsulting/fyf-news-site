@@ -34,10 +34,6 @@ action_command_hi:  "लॉन्ग-टर्म निवेश का फै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Priority Jewels IPO is seeing strong demand. If you are considering applying, ensure it aligns with your long-term portfolio goals rather than just listing gains."
-advisor_talking_point_hi: "Priority Jewels IPO में काफी डिमांड दिख रही है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि यह केवल लिस्टिंग गेन्स के बजाय आपके लॉन्ग-टर्म पोर्टफोलियो लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between speculative listing gains and fundamental long-term investing."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सट्टा लिस्टिंग गेन्स और फंडामेंटल लॉन्ग-टर्म निवेश के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

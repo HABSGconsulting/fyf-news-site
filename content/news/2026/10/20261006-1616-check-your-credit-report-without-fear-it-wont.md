@@ -33,10 +33,6 @@ action_command_hi:  "गलतियों या अनधिकृत खा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I encourage you to monitor your credit report regularly; it's a soft enquiry and won't impact your score, but helps catch errors early."
-advisor_talking_point_hi: "मैं आपको नियमित रूप से अपनी क्रेडिट रिपोर्ट देखने के लिए प्रोत्साहित करता हूँ; यह एक सॉफ्ट इन्क्वायरी है और इससे आपके स्कोर पर असर नहीं पड़ेगा, लेकिन गलतियों को जल्दी पकड़ने में मदद मिलेगी।"
-advisor_opportunity_en:   "Offer to help clients interpret their credit reports as part of a holistic financial health check."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके वित्तीय स्वास्थ्य जांच के हिस्से के रूप में उनकी क्रेडिट रिपोर्ट समझने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

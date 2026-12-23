@@ -35,10 +35,6 @@ action_command_hi:  "यदि कोई मर्चेंट आपसे UPI 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify that while new UPI rules are coming, merchants cannot legally pass the MDR fee directly to you. Stay vigilant against any illegal surcharges during your festive shopping."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि UPI के नए नियमों के बावजूद, मर्चेंट कानूनी रूप से MDR शुल्क सीधे आप पर नहीं डाल सकते। अपने फेस्टिव शॉपिंग के दौरान किसी भी अवैध सरचार्ज के प्रति सतर्क रहें।"
-advisor_opportunity_en:   "Use this to educate your clients on consumer rights and digital payment safety, reinforcing your role as a trusted financial guide."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को कंज्यूमर राइट्स और डिजिटल पेमेंट सुरक्षा के बारे में शिक्षित करने के लिए करें, जिससे एक भरोसेमंद वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

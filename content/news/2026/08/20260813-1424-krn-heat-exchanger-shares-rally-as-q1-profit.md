@@ -33,10 +33,6 @@ action_command_hi:  "अपने मूल निवेश थीसिस क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the strong Q1 results for KRN Heat Exchanger. It's a positive development, but ensure you aren't making impulsive decisions based on short-term price spikes."
-advisor_talking_point_hi: "मैं KRN Heat Exchanger के शानदार Q1 नतीजों की ओर आपका ध्यान आकर्षित करना चाहता था। यह एक सकारात्मक विकास है, लेकिन सुनिश्चित करें कि आप अल्पकालिक तेजी के आधार पर कोई जल्दबाजी में निर्णय न लें।"
-advisor_opportunity_en:   "Use this momentum to discuss portfolio rebalancing with clients who have concentrated positions in mid-cap industrial stocks."
-advisor_opportunity_hi:   "इस तेजी का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें, जिनके पास मिड-कैप इंडस्ट्रियल स्टॉक्स में केंद्रित पोजीशन है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने यात्रा बजट की समी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With travel costs rising by 30-40%, I suggest we review your discretionary spending goals to ensure your long-term investment SIPs remain unaffected."
-advisor_talking_point_hi: "यात्रा की लागत में 30-40% की वृद्धि को देखते हुए, मेरा सुझाव है कि हम आपके खर्चों की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपके दीर्घकालिक निवेश SIP प्रभावित न हों।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss 'goal-based' budgeting with clients to protect their core investments."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ 'लक्ष्य-आधारित' बजटिंग पर चर्चा करने के लिए करें ताकि उनके मुख्य निवेश सुरक्षित रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन विंडो के
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the ESDS Software IPO is opening on August 28. If you are considering an application, let's review the prospectus together first."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि ESDS Software का IPO 28 अगस्त से खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए पहले प्रॉस्पेक्टस की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate first-time clients on the risks and rewards of IPO investing versus secondary market equity."
-advisor_opportunity_hi:   "इसका उपयोग नए ग्राहकों को सेकेंडरी मार्केट इक्विटी की तुलना में IPO निवेश के जोखिमों और लाभों के बारे में शिक्षित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

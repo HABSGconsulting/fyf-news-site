@@ -34,10 +34,6 @@ action_command_hi:  "अपने एसेट एलोकेशन की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that you now have a regulated channel to access US markets if you're looking for geographic diversification. It's a useful tool for long-term portfolio balancing."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि अब आपके पास US बाजारों में निवेश करने का एक रेगुलेटेड माध्यम उपलब्ध है, यदि आप भौगोलिक डाइवर्सिफिकेशन देख रहे हैं। यह आपके लॉन्ग-टर्म पोर्टफोलियो को संतुलित करने के लिए एक उपयोगी टूल है।"
-advisor_opportunity_en:   "Use this to initiate conversations about geographic diversification with clients who have high concentration in domestic equities."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ भौगोलिक डाइवर्सिफिकेशन पर चर्चा शुरू करने के लिए करें, जिनका पोर्टफोलियो घरेलू इक्विटी में बहुत अधिक केंद्रित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

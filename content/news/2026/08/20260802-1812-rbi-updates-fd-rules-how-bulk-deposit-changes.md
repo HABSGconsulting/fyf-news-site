@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंक के नवीनतम FD ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent RBI update on bulk deposit pricing. While this is primarily for institutional/bulk money, it's worth keeping an eye on how banks adjust their retail FD rates in response."
-advisor_talking_point_hi: "मैं RBI द्वारा बल्क डिपॉजिट प्राइसिंग पर हालिया अपडेट के बारे में बताना चाहता था। हालांकि यह मुख्य रूप से संस्थागत और बड़े डिपॉजिट के लिए है, लेकिन यह देखना जरूरी है कि बैंक इसके जवाब में अपनी रिटेल FD दरों को कैसे बदलते हैं।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your clients' cash allocation and suggest diversifying into liquid mutual funds if bank FD rates become less competitive."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ कैश एलोकेशन की समीक्षा करने के लिए एक बातचीत के अवसर के रूप में उपयोग करें। यदि बैंक FD दरें कम प्रतिस्पर्धी हो जाती हैं, तो उन्हें लिक्विड mutual fund में निवेश करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

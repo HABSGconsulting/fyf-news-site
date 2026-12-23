@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो का प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed the recent surge in Gold ETF interest. It's a good time to check if your current gold allocation aligns with your long-term goals."
-advisor_talking_point_hi: "मैंने हाल ही में Gold ETF में निवेश का रुझान देखा है। यह जांचने का सही समय है कि क्या आपका गोल्ड एलोकेशन आपके दीर्घकालिक लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this data to discuss portfolio rebalancing and the role of gold as a hedge in volatile markets."
-advisor_opportunity_hi:   "पोर्टफोलियो रीबैलेंसिंग और अस्थिर बाजारों में गोल्ड के महत्व पर चर्चा करने के लिए इस डेटा का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

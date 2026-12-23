@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the news about the upcoming NSE IPO. It is a major event, and we should keep our accounts ready to participate if it aligns with your strategy."
-advisor_talking_point_hi: "मैं आपको आगामी NSE IPO के बारे में खबर बताना चाहता था। यह एक बड़ा आयोजन है, और यदि यह आपकी रणनीति के अनुरूप है, तो हमें भाग लेने के लिए अपने खाते तैयार रखने चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients to ensure their demat accounts are active and they are ready for the IPO application."
-advisor_opportunity_hi:   "क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि यह सुनिश्चित हो सके कि उनके demat खाते सक्रिय हैं और वे IPO आवेदन के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

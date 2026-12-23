@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी निर्णय लेने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that surrendering insurance policies early often results in poor financial outcomes. Please reach out to me before canceling any policy so we can review the surrender value together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि इंश्योरेंस पॉलिसी को समय से पहले बंद करने से अक्सर नुकसान होता है। कोई भी पॉलिसी कैंसिल करने से पहले मुझसे संपर्क करें ताकि हम सरेंडर वैल्यू की समीक्षा कर सकें।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's insurance portfolio and ensure they have adequate term cover instead of expensive traditional plans."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के इंश्योरेंस पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनके पास महंगे ट्रेडिशनल प्लान के बजाय पर्याप्त टर्म कवर हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "AMC की वेबसाइट पर अपने फं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that several funds in your portfolio have participated in the Mahanadi Coalfields IPO anchor book. This is a standard portfolio addition and doesn't require any immediate action from your side."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो में मौजूद कुछ फंड्स ने Mahanadi Coalfields IPO की एंकर बुक में हिस्सा लिया है। यह एक सामान्य पोर्टफोलियो गतिविधि है और इसमें आपको अभी कोई बदलाव करने की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the fund manager's selection process and how they identify value in new IPOs."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट को फंड मैनेजर की सिलेक्शन प्रोसेस और नए IPO में वैल्यू पहचानने के तरीके के बारे में समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

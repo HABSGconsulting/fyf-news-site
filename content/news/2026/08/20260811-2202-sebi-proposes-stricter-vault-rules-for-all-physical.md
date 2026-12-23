@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपके पास फिजिकल गो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI is moving to tighten oversight on physical bullion, which could impact how you hold or trade gold in the future."
-advisor_talking_point_hi: "SEBI फिजिकल बुलियन पर निगरानी सख्त करने की दिशा में कदम उठा रहा है, जो भविष्य में आपके गोल्ड होल्डिंग्स या ट्रेडिंग पर असर डाल सकता है।"
-advisor_opportunity_en:   "Use this to discuss the benefits of shifting from physical gold to digital alternatives like Sovereign Gold Bonds or Gold ETFs."
-advisor_opportunity_hi:   "फिजिकल गोल्ड से डिजिटल विकल्पों जैसे Sovereign Gold Bonds या Gold ETFs में शिफ्ट होने के फायदों पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

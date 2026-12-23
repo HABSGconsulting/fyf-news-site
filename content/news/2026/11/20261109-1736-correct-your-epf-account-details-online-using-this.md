@@ -32,10 +32,6 @@ action_command_hi:  "EPFO मेंबर पोर्टल पर लॉग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have any discrepancies in your EPF records, the EPFO has simplified the correction process. It is a good time to ensure your KYC is updated."
-advisor_talking_point_hi: "यदि आपके EPF रिकॉर्ड में कोई विसंगति है, तो EPFO ने सुधार प्रक्रिया को सरल बना दिया है। यह सुनिश्चित करने का अच्छा समय है कि आपका KYC अपडेटेड है।"
-advisor_opportunity_en:   "Proactively ask your salaried clients if their EPF details match their Aadhaar to avoid future withdrawal hurdles."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स से सक्रिय रूप से पूछें कि क्या उनके EPF विवरण उनके आधार से मेल खाते हैं ताकि भविष्य में निकासी में कोई बाधा न आए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

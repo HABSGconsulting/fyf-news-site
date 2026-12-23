@@ -33,10 +33,6 @@ action_command_hi:  "इस हाई-रिस्क फंड को अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new Nifty Energy Index NFO. It's a high-risk sectoral play, so we should only consider it if it aligns with your long-term thematic allocation."
-advisor_talking_point_hi: "मैं आपको नए Nifty Energy Index NFO के बारे में बताना चाहता था। यह एक हाई-रिस्क सेक्टरल फंड है, इसलिए हम इसे केवल तभी विचार करेंगे यदि यह आपके लॉन्ग-टर्म थीमेटिक एलोकेशन के साथ मेल खाता हो।"
-advisor_opportunity_en:   "Use this launch to discuss the role of thematic and sectoral funds in a core-satellite portfolio strategy."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग कोर-सैटेलाइट पोर्टफोलियो रणनीति में थीमेटिक और सेक्टरल फंड्स की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

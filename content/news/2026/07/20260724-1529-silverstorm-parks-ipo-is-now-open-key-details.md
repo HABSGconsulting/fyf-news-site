@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed the Silverstorm Parks IPO is open. If you are considering an application, let's quickly review how it fits into your risk appetite."
-advisor_talking_point_hi: "मैंने देखा कि Silverstorm Parks का IPO खुल गया है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए जल्दी से देख लें कि यह आपके जोखिम लेने की क्षमता के अनुकूल है या नहीं।"
-advisor_opportunity_en:   "Guide clients on IPO evaluation metrics to build trust and demonstrate professional due diligence."
-advisor_opportunity_hi:   "क्लाइंट्स को IPO मूल्यांकन के तरीकों के बारे में बताएं ताकि भरोसा बढ़े और आप अपनी प्रोफेशनल विशेषज्ञता दिखा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

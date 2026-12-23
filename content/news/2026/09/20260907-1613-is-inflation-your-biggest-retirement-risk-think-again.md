@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing your retirement plan in light of increasing life expectancy. Let's adjust your corpus targets to ensure you remain financially secure for longer."
-advisor_talking_point_hi: "बढ़ती जीवन प्रत्याशा को देखते हुए मैं आपके रिटायरमेंट प्लान की समीक्षा कर रहा हूँ। आइए आपके कॉर्पस लक्ष्य को थोड़ा एडजस्ट करें ताकि आप लंबे समय तक आर्थिक रूप से सुरक्षित रहें।"
-advisor_opportunity_en:   "This is a perfect trigger to conduct a comprehensive retirement review for all clients aged 40+."
-advisor_opportunity_hi:   "यह 40 वर्ष से अधिक आयु के सभी क्लाइंट्स के लिए एक व्यापक रिटायरमेंट समीक्षा करने का सही अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

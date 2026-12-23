@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप भाग लेना चाहते ह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Today is the last day for the Augmont Enterprises IPO. If you are considering an application, ensure it is completed before the market close."
-advisor_talking_point_hi: "Augmont Enterprises IPO के लिए आज आखिरी दिन है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि मार्केट बंद होने से पहले यह पूरा हो जाए।"
-advisor_opportunity_en:   "Use the high subscription numbers to discuss the risks of over-subscription and the reality of allotment probabilities."
-advisor_opportunity_hi:   "ओवर-सब्सक्रिप्शन के जोखिमों और अलॉटमेंट की संभावनाओं की वास्तविकता पर चर्चा करने के लिए उच्च सब्सक्रिप्शन नंबरों का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

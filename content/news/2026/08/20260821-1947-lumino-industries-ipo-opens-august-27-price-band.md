@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्राइब करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Lumino Industries is launching its IPO soon. If you are considering an application, let's look at the fundamentals to see if it fits your long-term strategy."
-advisor_talking_point_hi: "Lumino Industries जल्द ही अपना IPO ला रही है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए इसके fundamentals की जांच करें कि क्या यह आपकी long-term रणनीति के लिए सही है।"
-advisor_opportunity_en:   "Offer a brief analysis of the IPO's valuation to clients to demonstrate value-add beyond just execution."
-advisor_opportunity_hi:   "क्लाइंट्स को IPO के valuation का संक्षिप्त विश्लेषण प्रदान करें ताकि आप केवल execution से परे अपना value-add दिखा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपना अलॉटमेंट स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the allotment for Horizon Industrial Parks is out. Please check your status to plan for the listing day."
-advisor_talking_point_hi: "मैं आपको अपडेट करना चाहता था कि Horizon Industrial Parks का अलॉटमेंट आ गया है। लिस्टिंग डे की योजना बनाने के लिए कृपया अपना स्टेटस चेक कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of subscription data and GMP in managing listing day expectations."
-advisor_opportunity_hi:   "इसका उपयोग लिस्टिंग डे की उम्मीदों को मैनेज करने के लिए सब्सक्रिप्शन डेटा और GMP के महत्व पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

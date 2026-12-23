@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स फाइलिंग के दौरा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you about the tax rules regarding gifts from non-relatives. Please keep records of any such transactions to avoid issues during your tax filing."
-advisor_talking_point_hi: "मैं आपको गैर-रिश्तेदारों से मिलने वाले उपहारों के संबंध में टैक्स नियमों की याद दिलाना चाहता था। कृपया ऐसी किसी भी ट्रांजेक्शन का रिकॉर्ड रखें ताकि टैक्स फाइलिंग के दौरान कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning reviews for your clients during the pre-filing season."
-advisor_opportunity_hi:   "इसका उपयोग टैक्स फाइलिंग से पहले के सीज़न के दौरान अपने क्लाइंट्स को टैक्स-प्लानिंग रिव्यू देने के लिए एक अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

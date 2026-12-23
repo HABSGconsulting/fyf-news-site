@@ -33,10 +33,6 @@ action_command_hi:  "RBI की वेबसाइट पर अपने शह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that tomorrow is a bank holiday in several regions for Janmashtami. Please plan any urgent branch visits for later in the week."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि कल जन्माष्टमी के कारण कई क्षेत्रों में बैंक बंद रहेंगे। कृपया अपनी शाखा से जुड़े जरूरी काम सप्ताह के अन्य दिनों के लिए प्लान करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to encourage clients to shift to digital banking channels for routine transactions."
-advisor_opportunity_hi:   "इस अवसर का उपयोग ग्राहकों को नियमित लेनदेन के लिए digital banking अपनाने के लिए प्रोत्साहित करने हेतु करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

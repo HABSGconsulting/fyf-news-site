@@ -35,10 +35,6 @@ action_command_hi:  "अगली फाइलिंग से पहले अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the tax department is tightening oversight on foreign assets via AIS. Please ensure your disclosures are complete to avoid any scrutiny."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि इनकम टैक्स विभाग AIS के माध्यम से विदेशी एसेट पर निगरानी बढ़ा रहा है। कृपया सुनिश्चित करें कि आपकी जानकारी पूरी है ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Tax Health Check' for your HNI clients to ensure their global asset reporting is compliant."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के लिए 'टैक्स हेल्थ चेक' करने के अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि उनकी ग्लोबल एसेट रिपोर्टिंग नियमों के अनुसार है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

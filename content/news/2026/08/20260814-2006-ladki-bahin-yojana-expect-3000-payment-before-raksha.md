@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंक खाते को Aadhaar स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you on the Ladki Bahin scheme; there is news of a potential ₹3,000 payout before Raksha Bandhan. Please ensure your KYC and bank details are updated to avoid any delays."
-advisor_talking_point_hi: "मैं आपको लाडकी बहिन योजना के बारे में अपडेट देना चाहता था; रक्षाबंधन से पहले ₹3,000 के भुगतान की संभावना है। कृपया सुनिश्चित करें कि आपका KYC और बैंक विवरण अपडेटेड है ताकि भुगतान में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients verify their KYC status and ensure their bank accounts are active for government transfers."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप अपने क्लाइंट्स का KYC स्टेटस वेरिफाई कर सकें और सुनिश्चित कर सकें कि उनके बैंक खाते सरकारी ट्रांसफर के लिए सक्रिय हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

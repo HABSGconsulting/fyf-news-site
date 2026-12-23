@@ -33,10 +33,6 @@ action_command_hi:  "अंतिम दिशा-निर्देशों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is further strengthening cybersecurity norms for market infrastructure, which is a positive step for overall platform safety."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI मार्केट इंफ्रास्ट्रक्चर के लिए साइबर सुरक्षा नियमों को और मजबूत कर रहा है, जो प्लेटफॉर्म की सुरक्षा के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this to reassure clients about the increasing safety and regulatory oversight of the Indian digital trading ecosystem."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को भारतीय डिजिटल ट्रेडिंग इकोसिस्टम की बढ़ती सुरक्षा और नियामक निगरानी के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

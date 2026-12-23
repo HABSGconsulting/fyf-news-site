@@ -33,10 +33,6 @@ action_command_hi:  "Unified Portal पर लॉग इन करें और 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that many employees miss out on pension benefits because they assume EPS transfers automatically. Please ensure your EPS service history is consolidated under your current UAN to avoid issues during retirement."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि कई कर्मचारी पेंशन लाभ से चूक जाते हैं क्योंकि उन्हें लगता है कि EPS अपने आप ट्रांसफर हो जाता है। कृपया सुनिश्चित करें कि आपकी EPS सर्विस हिस्ट्री आपके वर्तमान UAN के तहत जुड़ी हुई है ताकि रिटायरमेंट के समय कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' retirement planning and ensure their UAN records are clean and consolidated."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की रिटायरमेंट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके UAN रिकॉर्ड सही और एकीकृत हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

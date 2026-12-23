@@ -32,10 +32,6 @@ action_command_hi:  "भविष्य के संदर्भ के लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent update regarding PF claims. A consumer commission has ruled that EPFO must pay interest for processing delays, which highlights the importance of keeping your documentation organized."
-advisor_talking_point_hi: "मैं आपके साथ PF क्लेम से जुड़ी एक हालिया अपडेट साझा करना चाहता हूँ। कंज्यूमर कमीशन ने फैसला सुनाया है कि क्लेम में देरी होने पर EPFO को ब्याज देना होगा, जो यह दर्शाता है कि अपने दस्तावेजों को व्यवस्थित रखना कितना जरूरी है।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of maintaining updated KYC and documentation for all retirement assets."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को अपने रिटायरमेंट एसेट्स के लिए KYC और दस्तावेजों को अपडेट रखने के महत्व के बारे में सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

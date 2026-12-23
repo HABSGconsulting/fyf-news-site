@@ -33,10 +33,6 @@ action_command_hi:  "अपना वित्तीय डेटा साझ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on assisted ITR filing to ensure you are aware of the legal requirements when appointing a representative. It is crucial to work only with authorized professionals to maintain compliance."
-advisor_talking_point_hi: "मैं असिस्टेड ITR फाइलिंग पर यह गाइड साझा करना चाहता था ताकि आप प्रतिनिधि नियुक्त करते समय कानूनी आवश्यकताओं के बारे में जागरूक रहें। अनुपालन बनाए रखने के लिए केवल अधिकृत पेशेवरों के साथ काम करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint by offering to review your clients' tax filing process or recommending verified CAs from your professional network."
-advisor_opportunity_hi:   "इसे विश्वास बनाने के अवसर के रूप में उपयोग करें। आप अपने क्लाइंट्स की टैक्स फाइलिंग प्रक्रिया की समीक्षा करने की पेशकश कर सकते हैं या अपने पेशेवर नेटवर्क से सत्यापित CAs की सिफारिश कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

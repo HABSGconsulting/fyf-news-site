@@ -33,10 +33,6 @@ action_command_hi:  "नई FD में निवेश करने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that some small finance banks are offering up to 8.10% on FDs. If you have idle cash, this is a good time to optimize your fixed income allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कुछ स्मॉल फाइनेंस बैंक FD पर 8.10% तक ब्याज दे रहे हैं। यदि आपके पास अतिरिक्त नकदी है, तो अपने फिक्स्ड इनकम पोर्टफोलियो को बेहतर बनाने का यह सही समय है।"
-advisor_opportunity_en:   "Use this data to help clients with idle savings accounts move funds into higher-yielding, insured FD products."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स की मदद के लिए करें जिनके सेविंग अकाउंट में पैसा पड़ा है, ताकि वे उसे अधिक रिटर्न वाले इंश्योर्ड FD प्रोडक्ट्स में शिफ्ट कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

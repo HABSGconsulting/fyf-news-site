@@ -34,10 +34,6 @@ action_command_hi:  "खरीदारी पूरी करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As you plan your festive gold purchases, please ensure you check the HUID number on the BIS Care app. It is a simple step to protect your investment value."
-advisor_talking_point_hi: "त्योहारों पर सोने की खरीदारी करते समय, कृपया BIS Care ऐप पर HUID नंबर की जांच जरूर करें। यह आपके निवेश की वैल्यू को सुरक्षित रखने का एक आसान तरीका है।"
-advisor_opportunity_en:   "Educate clients on the difference between physical gold and digital gold/SGBs as a more secure and tax-efficient investment."
-advisor_opportunity_hi:   "क्लाइंट्स को फिजिकल गोल्ड और डिजिटल गोल्ड/SGBs के बीच के अंतर के बारे में बताएं, ताकि वे सुरक्षित और टैक्स-एफिशिएंट निवेश कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

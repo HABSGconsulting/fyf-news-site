@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक सरकारी पोर्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our West Bengal-based clients: the implementation of Ayushman Bharat will provide a significant safety net, potentially reducing your out-of-pocket medical expenses."
-advisor_talking_point_hi: "पश्चिम बंगाल में रहने वाले हमारे क्लाइंट्स के लिए अच्छी खबर है: आयुष्मान भारत योजना लागू होने से आपको एक बड़ा सुरक्षा कवच मिलेगा, जिससे आपके चिकित्सा खर्चों में कमी आ सकती है।"
-advisor_opportunity_en:   "Advise clients to review their existing private health insurance covers; with government schemes active, they may optimize their premium costs."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे अपने मौजूदा निजी स्वास्थ्य बीमा कवर की समीक्षा करें; सरकारी योजनाओं के सक्रिय होने से वे अपने प्रीमियम खर्चों को अनुकूलित कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

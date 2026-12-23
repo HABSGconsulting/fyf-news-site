@@ -34,10 +34,6 @@ action_command_hi:  "अपने शॉर्ट-टर्म डेट पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that CD rates have moved above 8% due to liquidity tightness. It is a good time to review your short-term debt holdings to ensure they are reflecting these market shifts."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि लिक्विडिटी की कमी के कारण CD रेट्स 8% से ऊपर चले गए हैं। अपने शॉर्ट-टर्म डेट होल्डिंग्स की समीक्षा करने का यह सही समय है ताकि यह सुनिश्चित हो सके कि वे इन मार्केट बदलावों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this environment to shift client cash from low-yield savings accounts into liquid or ultra-short-term debt funds that can capture these higher yields."
-advisor_opportunity_hi:   "इस माहौल का उपयोग क्लाइंट्स की नकदी को कम यील्ड वाले सेविंग्स अकाउंट से निकालकर लिक्विड या अल्ट्रा-शॉर्ट-टर्म डेट फंड्स में शिफ्ट करने के लिए करें, जो इन उच्च यील्ड्स का लाभ उठा सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

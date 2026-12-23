@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the growing popularity of hybrid funds. These can be a great way to manage volatility while keeping your SIPs on track."
-advisor_talking_point_hi: "मैं हाइब्रिड फंड्स की बढ़ती लोकप्रियता पर प्रकाश डालना चाहता था। ये आपकी SIP को पटरी पर रखते हुए अस्थिरता (volatility) को प्रबंधित करने का एक शानदार तरीका हो सकते हैं।"
-advisor_opportunity_en:   "Use this data to discuss asset allocation with clients who are overly concentrated in pure equity funds."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ एसेट एलोकेशन पर चर्चा करने के लिए करें जो पूरी तरह से इक्विटी फंड्स में केंद्रित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

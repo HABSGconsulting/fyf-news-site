@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the US Fed has kept rates unchanged, which stabilizes gold prices. It is a good time to rebalance your portfolio if your gold exposure has drifted."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि US Fed ने ब्याज दरों में कोई बदलाव नहीं किया है, जिससे गोल्ड की कीमतें स्थिर हैं। यदि आपके पोर्टफोलियो में गोल्ड का हिस्सा बढ़ गया है, तो इसे रीबैलेंस करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this stability to discuss long-term asset allocation with clients who are overly concentrated in physical gold."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का पैसा फिजिकल गोल्ड में बहुत ज्यादा लगा है, उनके साथ लॉन्ग-टर्म एसेट एलोकेशन पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

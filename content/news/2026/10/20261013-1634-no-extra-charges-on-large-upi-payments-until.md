@@ -34,10 +34,6 @@ action_command_hi:  "त्योहारी सीजन के दौरा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the proposed MDR on UPI payments has been deferred until after Diwali. This is great news for your cash flow during the festive rush."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि UPI भुगतान पर प्रस्तावित MDR को दिवाली के बाद तक के लिए टाल दिया गया है। त्योहारी सीजन के दौरान आपके कैश फ्लो के लिए यह एक अच्छी खबर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss digital payment efficiency with your MSME clients and review their overall business liquidity management."
-advisor_opportunity_hi:   "इसे अपने MSME क्लाइंट्स के साथ डिजिटल पेमेंट दक्षता पर चर्चा करने और उनके समग्र बिजनेस लिक्विडिटी मैनेजमेंट की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

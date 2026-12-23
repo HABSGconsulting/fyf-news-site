@@ -33,10 +33,6 @@ action_command_hi:  "जरूरी खाद्य पदार्थों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With food inflation rising, it is a good time to re-evaluate your monthly cash flow to ensure your SIPs remain unaffected."
-advisor_talking_point_hi: "खाद्य महंगाई बढ़ने के साथ, यह आपके मासिक कैश फ्लो का पुनर्मूल्यांकन करने का सही समय है ताकि यह सुनिश्चित हो सके कि आपकी SIP प्रभावित न हों।"
-advisor_opportunity_en:   "Help clients build an emergency buffer to handle rising living costs without disrupting their long-term investment goals."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके दीर्घकालिक निवेश लक्ष्यों को बाधित किए बिना बढ़ती जीवन-यापन लागत को संभालने के लिए एक इमरजेंसी बफर बनाने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "जुर्माने से बचने और नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI has updated the position limit rules for commodity derivatives. Please ensure your trading strategy aligns with these new limits to avoid any unnecessary penalties."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने कमोडिटी डेरिवेटिव्स के लिए पोजीशन लिमिट नियमों में बदलाव किया है। कृपया सुनिश्चित करें कि आपकी ट्रेडिंग स्ट्रेटेजी इन नई लिमिट्स के अनुरूप हो ताकि किसी भी अनावश्यक जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this update to reach out to active trading clients, demonstrating your value as a compliance-focused partner."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने सक्रिय ट्रेडिंग क्लाइंट्स से संपर्क करने के लिए करें, जिससे एक अनुपालन-केंद्रित (compliance-focused) पार्टनर के रूप में आपका महत्व बढ़ेगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

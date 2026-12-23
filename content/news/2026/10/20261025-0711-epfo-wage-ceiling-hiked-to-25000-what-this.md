@@ -34,10 +34,6 @@ action_command_hi:  "नियोक्ताओं को 31 अक्टूब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the new EPFO wage ceiling of ₹25,000 is now in effect. Please ensure your payroll systems are updated before the October 31 ECR deadline to avoid compliance issues."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि ₹25,000 की नई EPFO वेज सीलिंग अब प्रभावी हो गई है। कृपया सुनिश्चित करें कि 31 अक्टूबर की ECR डेडलाइन से पहले आपके पेरोल सिस्टम अपडेट हो गए हैं ताकि किसी भी अनुपालन संबंधी समस्या से बचा जा सके।"
-advisor_opportunity_en:   "Use this update to reach out to your MSME business owner clients to offer payroll audit services or help them streamline their statutory compliance processes."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने MSME बिजनेस ओनर क्लाइंट्स तक पहुँचने के लिए करें ताकि उन्हें पेरोल ऑडिट सेवाएँ दी जा सकें या उनकी वैधानिक अनुपालन प्रक्रियाओं को सुव्यवस्थित करने में मदद की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

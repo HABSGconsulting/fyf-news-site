@@ -35,10 +35,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the new RBI guidelines regarding digital fraud compensation effective January 1, 2027. Please ensure your bank contact details are current."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप 1 जनवरी 2027 से प्रभावी डिजिटल धोखाधड़ी मुआवजे के संबंध में RBI के नए दिशा-निर्देशों के बारे में जानते हैं। कृपया सुनिश्चित करें कि आपके बैंक के संपर्क विवरण अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about cybersecurity best practices and the importance of maintaining updated KYC records."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को साइबर सुरक्षा के सर्वोत्तम तरीकों और अपडेटेड KYC रिकॉर्ड बनाए रखने के महत्व के बारे में याद दिलाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

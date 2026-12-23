@@ -33,10 +33,6 @@ action_command_hi:  "लिस्टिंग गेन्स के लिए �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the MV Electrosystems IPO closes today. Given the high subscription and GMP, ensure you've reviewed the risks before participating."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि MV Electrosystems IPO आज बंद हो रहा है। हाई सब्सक्रिप्शन और GMP को देखते हुए, सुनिश्चित करें कि आपने भाग लेने से पहले जोखिमों की समीक्षा कर ली है।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between listing gains and long-term fundamental value in IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO में लिस्टिंग गेन्स और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

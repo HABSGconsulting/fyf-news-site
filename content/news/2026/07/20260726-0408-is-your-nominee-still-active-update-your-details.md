@@ -34,10 +34,6 @@ action_command_hi:  "अपने नॉमिनी विवरण को स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check your nomination status across your portfolio. If a nominee has passed away, it is crucial to update the records now to ensure a smooth transition for your family later."
-advisor_talking_point_hi: "मैं आपको अपने पूरे portfolio में नॉमिनेशन स्टेटस की जांच करने की याद दिलाना चाहता था। यदि किसी नॉमिनी का निधन हो गया है, तो भविष्य में अपने परिवार के लिए प्रक्रिया को आसान बनाने हेतु रिकॉर्ड को अभी अपडेट करना बहुत महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as a touchpoint to conduct an annual 'Portfolio Health Check' with your clients, ensuring all KYC and nomination data is current."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ वार्षिक 'Portfolio Health Check' करने के एक अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि सभी KYC और नॉमिनेशन डेटा अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

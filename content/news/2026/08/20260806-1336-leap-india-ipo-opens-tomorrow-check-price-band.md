@@ -33,10 +33,6 @@ action_command_hi:  "IPO में सब्सक्राइब करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "LEAP India IPO opens tomorrow. If you are considering applying, let's review the company's financials together."
-advisor_talking_point_hi: "LEAP India का IPO कल खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए कंपनी के फाइनेंशियल्स की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as an opportunity to guide clients on IPO evaluation and risk assessment."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO मूल्यांकन और जोखिम आकलन पर मार्गदर्शन करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

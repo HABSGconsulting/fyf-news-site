@@ -34,10 +34,6 @@ action_command_hi:  "अपने इनकम टैक्स पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this ITAT ruling regarding delayed ITR verification. It provides much-needed relief for clients who have faced issues with refund processing due to technical delays."
-advisor_talking_point_hi: "मैं आपको ITR वेरिफिकेशन में देरी से जुड़े इस ITAT फैसले के बारे में बताना चाहता था। यह उन क्लाइंट्स के लिए बड़ी राहत है जिन्हें तकनीकी देरी के कारण रिफंड मिलने में समस्या आ रही थी।"
-advisor_opportunity_en:   "Use this to proactively reach out to clients who have pending ITRs or past refund issues to offer assistance in filing condonation requests."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनके ITR पेंडिंग हैं या जिन्हें रिफंड में समस्या है, ताकि आप उन्हें condonation रिक्वेस्ट फाइल करने में मदद कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

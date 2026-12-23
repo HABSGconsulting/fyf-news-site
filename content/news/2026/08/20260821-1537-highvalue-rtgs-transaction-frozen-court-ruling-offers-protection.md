@@ -32,10 +32,6 @@ action_command_hi:  "सभी बड़े इनवर्ड रेमिट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent court ruling regarding bank account freezes. It highlights the importance of keeping your business documentation in order for large transactions."
-advisor_talking_point_hi: "मैं बैंक अकाउंट फ्रीज करने के संबंध में हाल ही में आए एक कोर्ट के फैसले को साझा करना चाहता था। यह बड़े ट्रांजैक्शन के लिए आपके बिजनेस दस्तावेजों को व्यवस्थित रखने के महत्व को दर्शाता है।"
-advisor_opportunity_en:   "Use this to advise business clients on the importance of maintaining a 'Compliance Folder' for all major business inflows."
-advisor_opportunity_hi:   "इसका उपयोग बिजनेस ग्राहकों को सभी बड़े इनफ्लो के लिए 'अनुपालन फोल्डर' (Compliance Folder) बनाए रखने के महत्व पर सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

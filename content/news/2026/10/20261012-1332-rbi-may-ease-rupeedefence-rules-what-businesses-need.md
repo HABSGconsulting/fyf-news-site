@@ -33,10 +33,6 @@ action_command_hi:  "अपनी आगामी विदेशी मुद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm tracking the potential RBI policy shift regarding hedging deposits. If you have significant foreign currency exposure, let's discuss how this might affect your cash flow."
-advisor_talking_point_hi: "मैं हेजिंग डिपॉजिट को लेकर RBI की संभावित नीति में बदलाव पर नजर रख रहा हूँ। यदि आपका विदेशी मुद्रा में बड़ा एक्सपोजर है, तो आइए चर्चा करें कि यह आपके कैश फ्लो को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Proactively reach out to MSME clients with import/export businesses to discuss hedging strategies in light of potential regulatory relief."
-advisor_opportunity_hi:   "संभावित नियामक राहत के मद्देनजर हेजिंग रणनीतियों पर चर्चा करने के लिए आयात/निर्यात करने वाले MSME क्लाइंट्स से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

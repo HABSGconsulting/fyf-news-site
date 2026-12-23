@@ -34,10 +34,6 @@ action_command_hi:  "अपनी cash flow की जरूरतों की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the difference between Growth and IDCW plans for your portfolio. For long-term wealth creation, Growth plans are generally more tax-efficient and effective."
-advisor_talking_point_hi: "मैं आपके portfolio के लिए Growth और IDCW प्लान के बीच के अंतर को स्पष्ट करना चाहता था। लंबी अवधि में धन सृजन के लिए, Growth प्लान आमतौर पर अधिक tax-efficient और प्रभावी होते हैं।"
-advisor_opportunity_en:   "Use this to audit client portfolios and switch them from IDCW to Growth plans if they don't need regular income, improving their compounding efficiency."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के portfolio की समीक्षा करने के लिए करें और यदि उन्हें नियमित आय की आवश्यकता नहीं है, तो उन्हें IDCW से Growth प्लान में स्विच करने की सलाह दें, जिससे उनकी compounding efficiency बेहतर होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान SWP के टैक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify how your SWP is taxed, as it's a common point of confusion. Only the gains portion is taxable, which makes it quite efficient compared to other income sources."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता था कि आपके SWP पर टैक्स कैसे लगता है, क्योंकि यह अक्सर उलझन का विषय होता है। केवल गेन्स वाले हिस्से पर ही टैक्स लगता है, जो इसे अन्य आय स्रोतों की तुलना में काफी टैक्स-एफिशिएंट बनाता है।"
-advisor_opportunity_en:   "Position SWP as a tax-efficient income tool for retirees compared to traditional FDs."
-advisor_opportunity_hi:   "रिटायर्ड लोगों के लिए पारंपरिक FD की तुलना में SWP को एक टैक्स-एफिशिएंट इनकम टूल के रूप में पेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

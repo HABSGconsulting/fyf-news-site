@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक EPFO WhatsApp चैनल खो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that EPFO has launched an official WhatsApp channel for easier access to your PF and pension updates. It is a good way to stay informed about your retirement corpus without needing to log into the portal constantly."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO ने अब अपना आधिकारिक WhatsApp चैनल शुरू किया है, जिससे आपको अपने PF और पेंशन से जुड़े अपडेट्स आसानी से मिल जाएंगे। यह आपके रिटायरमेंट फंड के बारे में अपडेट रहने का एक सरल तरीका है।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to check their UAN status and ensure their KYC is updated for a smooth retirement planning journey."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को याद दिलाएं कि वे अपना UAN स्टेटस चेक करें और रिटायरमेंट प्लानिंग को बेहतर बनाने के लिए अपना KYC अपडेट रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

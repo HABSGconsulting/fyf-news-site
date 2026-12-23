@@ -32,10 +32,6 @@ action_command_hi:  "निकासी का अनुरोध करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these updated EPF withdrawal guidelines. While it's possible to tap into your EPF for major life events, remember that this impacts your long-term retirement corpus."
-advisor_talking_point_hi: "मैं आपके साथ EPF निकासी के नए नियम साझा करना चाहता था। हालांकि जीवन के बड़े खर्चों के लिए EPF से पैसा निकालना संभव है, लेकिन याद रखें कि यह आपके रिटायरमेंट कॉर्पस को प्रभावित करता है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the importance of maintaining a separate emergency fund or liquid investment portfolio to avoid dipping into retirement savings."
-advisor_opportunity_hi:   "इसे एक बातचीत के अवसर के रूप में उपयोग करें ताकि क्लाइंट्स को रिटायरमेंट सेविंग्स को सुरक्षित रखने और अलग से इमरजेंसी फंड बनाने के महत्व के बारे में समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

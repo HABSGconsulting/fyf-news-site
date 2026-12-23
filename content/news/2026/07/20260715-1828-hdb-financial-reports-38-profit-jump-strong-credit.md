@@ -34,10 +34,6 @@ action_command_hi:  "अपने NBFC एक्सपोजर की समी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that HDB Financial's latest results show strong momentum in the NBFC space. It is a positive indicator for the broader credit cycle."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि HDB Financial के हालिया नतीजे NBFC सेक्टर में मजबूती दिखा रहे हैं। यह व्यापक क्रेडिट साइकिल के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use these results to discuss the resilience of well-managed NBFCs with clients who are underweight on the financial services sector."
-advisor_opportunity_hi:   "इन नतीजों का उपयोग उन क्लाइंट्स के साथ अच्छी तरह से प्रबंधित NBFCs की मजबूती पर चर्चा करने के लिए करें, जिनका फाइनेंशियल सर्विसेज सेक्टर में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

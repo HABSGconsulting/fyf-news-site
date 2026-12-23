@@ -34,10 +34,6 @@ action_command_hi:  "SEBI के पूरे consultation paper को पढ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is tightening norms for SME IPOs, which is a positive step for retail protection. I'll keep you updated on how this impacts our strategy for upcoming issues."
-advisor_talking_point_hi: "SEBI SME IPO के लिए नियमों को सख्त कर रहा है, जो retail सुरक्षा के लिए एक सकारात्मक कदम है। मैं आपको अपडेट रखूंगा कि यह आगामी issues के लिए हमारी रणनीति को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Position yourself as a thought leader by summarizing these complex regulatory changes for your clients, highlighting how it makes the SME space safer."
-advisor_opportunity_hi:   "इन जटिल नियामक परिवर्तनों को अपने क्लाइंट्स के लिए सरल बनाकर एक thought leader के रूप में अपनी पहचान बनाएं, और यह बताएं कि यह SME स्पेस को कैसे सुरक्षित बनाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

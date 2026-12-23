@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising US rate hike expectations may cause short-term volatility in Indian markets. We are monitoring the situation to ensure your portfolio remains aligned with your long-term goals."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि US में ब्याज दरें बढ़ने की संभावना से भारतीय बाजारों में थोड़ी अस्थिरता आ सकती है। हम स्थिति पर नजर रखे हुए हैं ताकि आपका पोर्टफोलियो आपके दीर्घकालिक लक्ष्यों के अनुरूप रहे।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of asset allocation and hedging strategies with your HNI clients."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ एसेट एलोकेशन और हेजिंग रणनीतियों के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

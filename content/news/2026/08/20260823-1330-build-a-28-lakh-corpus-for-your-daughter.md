@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान बचत की सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this projection for the Sukanya Samriddhi Yojana, as it's a great way to secure your daughter's future with tax-efficient, government-backed returns. Let's review if this fits into your overall long-term asset allocation."
-advisor_talking_point_hi: "मैं Sukanya Samriddhi Yojana के लिए यह प्रोजेक्शन साझा करना चाहता था, क्योंकि यह टैक्स-एफिशिएंट और सरकारी गारंटी वाले रिटर्न के साथ आपकी बेटी के भविष्य को सुरक्षित करने का एक शानदार तरीका है। आइए देखें कि क्या यह आपके लॉन्ग-टर्म एसेट एलोकेशन में फिट बैठता है।"
-advisor_opportunity_en:   "Use this as a conversation starter with young parents to discuss their child's education planning and cross-sell other long-term investment products."
-advisor_opportunity_hi:   "इसे युवा माता-पिता के साथ बातचीत शुरू करने के लिए उपयोग करें ताकि उनकी बेटी की शिक्षा की योजना पर चर्चा की जा सके और अन्य लॉन्ग-टर्म निवेश उत्पादों को क्रॉस-सेल किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

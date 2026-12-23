@@ -33,10 +33,6 @@ action_command_hi:  "अपने स्मार्टफोन पर Jeevan P
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to ensure you are aware that the annual life certificate submission for your EPFO pension can now be done digitally from home. Please complete this at your earliest convenience to avoid any delays in your monthly pension credit."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप जानते हों कि आपकी EPFO पेंशन के लिए वार्षिक लाइफ सर्टिफिकेट अब घर बैठे डिजिटल रूप से जमा किया जा सकता है। कृपया अपनी मासिक पेंशन में किसी भी देरी से बचने के लिए इसे जल्द से जल्द पूरा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to check on your retired clients' overall cash flow management and ensure their KYC records are updated across other investment accounts."
-advisor_opportunity_hi:   "इसे अपने सेवानिवृत्त ग्राहकों के समग्र कैश फ्लो प्रबंधन की जांच करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके अन्य निवेश खातों में भी KYC रिकॉर्ड अपडेट हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

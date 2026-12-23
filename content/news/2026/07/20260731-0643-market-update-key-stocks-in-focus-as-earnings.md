@@ -33,10 +33,6 @@ action_command_hi:  "इन कंपनियों में अपनी ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several major companies are in the news today due to earnings and operational updates. It's a good time to ensure your portfolio remains aligned with your long-term goals despite the daily market noise."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आज कई बड़ी कंपनियां अपने नतीजों और ऑपरेशनल अपडेट्स के कारण चर्चा में हैं। यह सही समय है कि आप सुनिश्चित करें कि आपका पोर्टफोलियो डेली मार्केट शोर के बावजूद आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this update to initiate a portfolio review with clients who hold significant positions in the mentioned companies, reinforcing the importance of fundamental analysis over daily news."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रिव्यू शुरू करने के लिए करें जिनके पास इन कंपनियों के बड़े शेयर हैं, और उन्हें डेली न्यूज़ के बजाय फंडामेंटल एनालिसिस के महत्व के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

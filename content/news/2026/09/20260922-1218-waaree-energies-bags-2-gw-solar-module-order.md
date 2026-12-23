@@ -33,10 +33,6 @@ action_command_hi:  "आने वाले quarterly results में कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Waaree Energies has secured a significant 2 GW order, which helps clarify their revenue visibility for the coming years. It's a positive development despite recent stock price volatility."
-advisor_talking_point_hi: "Waaree Energies ने 2 GW का बड़ा ऑर्डर हासिल किया है, जो आने वाले वर्षों के लिए उनकी revenue visibility को स्पष्ट करने में मदद करता है। हालिया स्टॉक प्राइस वोलेटिलिटी के बावजूद यह एक सकारात्मक घटना है।"
-advisor_opportunity_en:   "Review client portfolios for exposure to solar manufacturing and discuss the long-term structural tailwinds in the sector."
-advisor_opportunity_hi:   "क्लाइंट्स के पोर्टफोलियो में solar manufacturing के एक्सपोजर की समीक्षा करें और सेक्टर में मौजूद long-term structural tailwinds पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

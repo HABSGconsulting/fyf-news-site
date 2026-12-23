@@ -33,10 +33,6 @@ action_command_hi:  "लाइफ सर्टिफिकेट अपडेट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am sharing an important security alert regarding your pension account. Please be cautious of any messages asking you to click links for life certificate updates."
-advisor_talking_point_hi: "मैं आपके पेंशन खाते के संबंध में एक महत्वपूर्ण सुरक्षा अलर्ट साझा कर रहा हूं। कृपया लाइफ सर्टिफिकेट अपडेट के लिए लिंक पर क्लिक करने के लिए कहने वाले किसी भी संदेश से सावधान रहें।"
-advisor_opportunity_en:   "Use this to build trust by proactively educating your retired clients on digital safety."
-advisor_opportunity_hi:   "अपने रिटायर्ड क्लाइंट्स को डिजिटल सुरक्षा पर सक्रिय रूप से शिक्षित करके विश्वास बनाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

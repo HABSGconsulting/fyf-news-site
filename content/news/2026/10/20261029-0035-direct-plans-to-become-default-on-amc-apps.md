@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is making direct plans the default on AMC apps from November 1. This is a positive move for transparency, and I am here to help you evaluate if your current portfolio structure remains optimal."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI 1 नवंबर से AMC ऐप्स पर डायरेक्ट प्लान को डिफॉल्ट विकल्प बना रहा है। यह पारदर्शिता के लिए एक अच्छा कदम है, और मैं यह समझने में आपकी मदद कर सकता हूँ कि क्या आपके पोर्टफोलियो का मौजूदा स्ट्रक्चर अभी भी आपके लक्ष्यों के लिए सही है।"
-advisor_opportunity_en:   "Use this regulatory change to conduct a portfolio review with your clients, highlighting the value of your advisory services beyond just execution."
-advisor_opportunity_hi:   "इस नियामक बदलाव का उपयोग अपने क्लाइंट्स के साथ पोर्टफोलियो समीक्षा करने के लिए करें, और उन्हें केवल ट्रांजेक्शन से परे आपकी एडवाइजरी सेवाओं के महत्व के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

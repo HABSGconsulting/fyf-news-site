@@ -33,10 +33,6 @@ action_command_hi:  "अपनी लेटेस्ट payslip चेक कर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that many salaried clients are seeing a dip in take-home pay due to the new EPF ceiling. It is a mandatory change, so please ensure your monthly budget accounts for this slightly lower cash flow."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि नई EPF सीमा के कारण कई salaried क्लाइंट्स की take-home सैलरी में कमी आई है। यह एक अनिवार्य बदलाव है, इसलिए कृपया सुनिश्चित करें कि आपका मासिक बजट इस कम हुई राशि के अनुसार व्यवस्थित हो।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's overall cash flow and suggest optimizing their tax-saving investments to compensate for the reduced liquidity."
-advisor_opportunity_hi:   "इसे क्लाइंट के कुल cash flow की समीक्षा करने के अवसर के रूप में उपयोग करें और कम हुई लिक्विडिटी की भरपाई के लिए उनके tax-saving निवेशों को ऑप्टिमाइज़ करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

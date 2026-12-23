@@ -34,10 +34,6 @@ action_command_hi:  "बिड लगाने से पहले कंपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Dhoot Transmission IPO is open today. While GMP looks attractive, ensure it aligns with your risk appetite before applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Dhoot Transmission का IPO आज खुल गया है। हालांकि GMP आकर्षक लग रहा है, लेकिन निवेश करने से पहले अपनी रिस्क क्षमता का ध्यान जरूर रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's overall IPO strategy and risk management."
-advisor_opportunity_hi:   "इसे क्लाइंट के साथ उनकी ओवरऑल IPO रणनीति और रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

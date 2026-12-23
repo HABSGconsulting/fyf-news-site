@@ -33,10 +33,6 @@ action_command_hi:  "इन कंपनियों की तिमाही �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent rally in city gas stocks is driven by the new government PNG incentive scheme. It is a positive development for the sector's long-term infrastructure expansion."
-advisor_talking_point_hi: "सिटी गैस शेयरों में हालिया तेजी सरकार की नई PNG प्रोत्साहन योजना के कारण है। यह सेक्टर के दीर्घकालिक बुनियादी ढांचे के विस्तार के लिए एक सकारात्मक विकास है।"
-advisor_opportunity_en:   "Discuss the potential for infrastructure-led growth in the energy sector with clients interested in thematic investments."
-advisor_opportunity_hi:   "थीमैटिक निवेश में रुचि रखने वाले क्लाइंट्स के साथ ऊर्जा क्षेत्र में इंफ्रास्ट्रक्चर-आधारित विकास की संभावनाओं पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

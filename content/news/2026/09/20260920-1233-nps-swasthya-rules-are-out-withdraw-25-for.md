@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा स्वास्थ्य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The final rules for NPS Swasthya are out, offering a new layer of flexibility for your retirement corpus. Let's discuss how this integrates with your existing health insurance."
-advisor_talking_point_hi: "NPS Swasthya के अंतिम नियम जारी हो गए हैं, जो आपके रिटायरमेंट कॉर्पस के लिए लचीलेपन की एक नई परत प्रदान करते हैं। आइए चर्चा करें कि यह आपके मौजूदा स्वास्थ्य बीमा के साथ कैसे जुड़ता है।"
-advisor_opportunity_en:   "Reach out to clients to review their overall health insurance adequacy in light of these new NPS features."
-advisor_opportunity_hi:   "इन नई NPS सुविधाओं के आलोक में अपने क्लाइंट्स से संपर्क करें ताकि उनके स्वास्थ्य बीमा की पर्याप्तता की समीक्षा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

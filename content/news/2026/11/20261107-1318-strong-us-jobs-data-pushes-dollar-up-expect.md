@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent US payroll data has strengthened the dollar, which may cause some short-term volatility in Indian markets. Please stay calm and stick to your long-term investment strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हालिया US जॉब डेटा के कारण डॉलर मजबूत हुआ है, जिससे भारतीय बाजारों में थोड़ी शॉर्ट-टर्म अस्थिरता आ सकती है। कृपया शांत रहें और अपनी लॉन्ग-टर्म इन्वेस्टमेंट स्ट्रैटेजी पर कायम रहें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of global diversification and hedging strategies with your HNI clients."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ ग्लोबल डाइवर्सिफिकेशन और हेजिंग स्ट्रैटेजी के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

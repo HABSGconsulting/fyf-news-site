@@ -32,10 +32,6 @@ action_command_hi:  "बाजार की लिक्विडिटी औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that new RBI collateral rules for prop firms might lead to tighter liquidity in specific segments. It is worth keeping an eye on market volatility in the coming sessions."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि प्रोप फर्मों के लिए RBI के नए कोलैटरल नियमों से बाजार की लिक्विडिटी पर असर पड़ सकता है। आने वाले सत्रों में बाजार की वोलेटिलिटी पर नजर रखना उचित होगा।"
-advisor_opportunity_en:   "Use this to discuss risk management and the importance of trading with well-capitalized brokers with clients who are active in F&O."
-advisor_opportunity_hi:   "इसका उपयोग अपने उन क्लाइंट्स के साथ रिस्क मैनेजमेंट और अच्छी तरह से कैपिटलाइज्ड ब्रोकर्स के साथ ट्रेडिंग के महत्व पर चर्चा करने के लिए करें जो F&O में सक्रिय हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

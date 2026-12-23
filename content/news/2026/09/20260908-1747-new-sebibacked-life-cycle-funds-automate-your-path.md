@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान लक्ष्य-आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the introduction of SEBI's new life cycle funds. These could be a great tool for clients who struggle with manual portfolio rebalancing."
-advisor_talking_point_hi: "मैं आपको SEBI के नए लाइफ साइकिल फंड्स के बारे में बताना चाहता हूँ। ये उन क्लाइंट्स के लिए एक बेहतरीन टूल हो सकते हैं जिन्हें पोर्टफोलियो को मैन्युअल रूप से रीबैलेंस करने में कठिनाई होती है।"
-advisor_opportunity_en:   "Use this to initiate goal-planning conversations with clients who prefer a 'set-and-forget' investment approach."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ लक्ष्य-योजना पर चर्चा शुरू करने के लिए करें जो 'सेट-एंड-फॉरगेट' निवेश दृष्टिकोण पसंद करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

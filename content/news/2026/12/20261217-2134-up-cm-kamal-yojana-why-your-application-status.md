@@ -33,10 +33,6 @@ action_command_hi:  "अपने KYC दस्तावेजों और Aadh
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you or your family members have applied for the UP CM Kamal Yojana, a 'pending' status is likely due to the high volume of applications. Please ensure your Aadhaar and KYC details are updated to avoid any further delays."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आपने या आपके परिवार ने UP CM Kamal Yojana के लिए आवेदन किया है, तो 'पेंडिंग' स्टेटस भारी संख्या में आवेदनों के कारण है। कृपया सुनिश्चित करें कि आपके Aadhaar और KYC विवरण अपडेटेड हैं ताकि देरी न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to assist clients with their digital document hygiene, ensuring their KYC and Aadhaar records are updated across all financial platforms."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के डिजिटल दस्तावेजों को व्यवस्थित करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके KYC और Aadhaar रिकॉर्ड सभी वित्तीय प्लेटफॉर्म्स पर अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

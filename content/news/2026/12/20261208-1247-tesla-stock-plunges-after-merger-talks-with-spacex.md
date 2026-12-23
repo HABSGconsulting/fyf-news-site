@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Tesla shares due to the failed merger talks. It is a good time to review your international equity exposure to ensure it still fits your long-term goals."
-advisor_talking_point_hi: "Tesla के शेयरों में हालिया उतार-चढ़ाव को देखते हुए, मैं आपको अपने पोर्टफोलियो की समीक्षा करने की सलाह दूँगा। यह सुनिश्चित करना महत्वपूर्ण है कि आपका इंटरनेशनल इक्विटी एक्सपोजर अभी भी आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of geographic and sectoral diversification with your clients."
-advisor_opportunity_hi:   "इस वोलेटिलिटी का उपयोग अपने क्लाइंट्स के साथ जियोग्राफिक और सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

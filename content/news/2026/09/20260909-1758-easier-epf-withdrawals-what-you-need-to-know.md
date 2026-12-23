@@ -33,10 +33,6 @@ action_command_hi:  "EPF से पैसा केवल अंतिम वि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that while EPF withdrawals are now easier, I strongly advise against using your retirement savings for non-emergency expenses to protect your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हालांकि EPF विड्रॉल अब आसान हो गए हैं, लेकिन मैं आपको सलाह दूंगा कि अपने लॉन्ग-टर्म लक्ष्यों की सुरक्षा के लिए रिटायरमेंट सेविंग्स का उपयोग गैर-आपातकालीन खर्चों के लिए न करें।"
-advisor_opportunity_en:   "Use this to initiate a conversation about building a separate emergency fund so clients don't have to dip into their retirement corpus."
-advisor_opportunity_hi:   "इसका उपयोग एक अलग इमरजेंसी फंड बनाने के बारे में बातचीत शुरू करने के लिए करें ताकि क्लाइंट्स को अपने रिटायरमेंट कॉर्पस को छूने की जरूरत न पड़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

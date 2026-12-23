@@ -32,10 +32,6 @@ action_command_hi:  "अपने सेक्टर के निवेश क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio—Nifty earnings have come in stronger than expected, suggesting resilient corporate health."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—Nifty के नतीजे उम्मीद से बेहतर रहे हैं, जो कॉर्पोरेट जगत की मजबूती को दर्शाते हैं।"
-advisor_opportunity_en:   "Use this data to review client portfolios for potential overweight positions in sectors that are currently underperforming."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन सेक्टर्स की पहचान करने के लिए करें जो खराब प्रदर्शन कर रहे हैं, ताकि क्लाइंट के पोर्टफोलियो को रीबैलेंस किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

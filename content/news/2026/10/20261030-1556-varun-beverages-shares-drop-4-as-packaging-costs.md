@@ -32,10 +32,6 @@ action_command_hi:  "आने वाली तिमाही रिपोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Varun Beverages' recent stock correction is driven by margin pressure due to packaging costs. While revenue growth is strong, we should watch how they manage input costs in the coming quarters."
-advisor_talking_point_hi: "Varun Beverages के शेयरों में हालिया गिरावट का कारण पैकेजिंग लागत के चलते मार्जिन पर दबाव है। हालांकि रेवेन्यू ग्रोथ मजबूत है, हमें यह देखना होगा कि वे आने वाली तिमाहियों में इनपुट कॉस्ट को कैसे मैनेज करते हैं।"
-advisor_opportunity_en:   "This is a good time to review your client's exposure to FMCG stocks and discuss the impact of commodity price cycles on their portfolio."
-advisor_opportunity_hi:   "यह अपने क्लाइंट के FMCG शेयरों में एक्सपोजर की समीक्षा करने और पोर्टफोलियो पर कमोडिटी प्राइस साइकिल के प्रभाव पर चर्चा करने का सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

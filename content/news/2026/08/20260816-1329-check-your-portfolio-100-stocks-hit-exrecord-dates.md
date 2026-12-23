@@ -35,10 +35,6 @@ action_command_hi:  "एक्स-डेट से पहले पात्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several stocks in your portfolio have upcoming record dates this week for corporate actions. Please let me know if you have questions regarding how these dividends or splits impact your tax planning."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो में शामिल कुछ शेयरों की इस सप्ताह कॉर्पोरेट एक्शन के लिए रिकॉर्ड डेट है। यदि इन डिविडेंड या स्टॉक स्प्लिट का आपके टैक्स प्लानिंग पर असर को लेकर कोई सवाल हो, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios and discuss reinvestment strategies for dividend payouts."
-advisor_opportunity_hi:   "क्लाइंट के पोर्टफोलियो की समीक्षा करने और डिविडेंड से मिलने वाली राशि को दोबारा निवेश करने की रणनीतियों पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

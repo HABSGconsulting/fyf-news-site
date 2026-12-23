@@ -32,10 +32,6 @@ action_command_hi:  "यह निर्धारित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the importance of comparing tax regimes for FY26 early. Let's review your investment declarations to see which regime suits your cash flow better."
-advisor_talking_point_hi: "मैं FY26 के लिए टैक्स व्यवस्थाओं की तुलना करने के महत्व के बारे में आपको याद दिलाना चाहता था। आइए आपकी निवेश घोषणाओं की समीक्षा करें ताकि यह देख सकें कि कौन सी व्यवस्था आपके कैश फ्लो के लिए बेहतर है।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive tax-saving review for your clients, potentially identifying gaps in their current investment portfolio."
-advisor_opportunity_hi:   "इसका उपयोग अपने ग्राहकों के लिए एक व्यापक टैक्स-बचत समीक्षा शुरू करने के लिए करें, जिससे उनके वर्तमान निवेश पोर्टफोलियो में कमियों की पहचान की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप एक अल्पकालिक ट्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Suzlon's Q1 results show a mixed bag with revenue growth but margin pressure. It's a good time to review your thesis if you hold this stock."
-advisor_talking_point_hi: "Suzlon के Q1 परिणाम मिले-जुले हैं, जिसमें राजस्व वृद्धि तो है लेकिन मार्जिन पर दबाव है। यदि आप यह शेयर रखते हैं, तो अपनी निवेश थीसिस की समीक्षा करने का यह अच्छा समय है।"
-advisor_opportunity_en:   "Advise clients to focus on fundamental earnings quality rather than just revenue growth in volatile sectors."
-advisor_opportunity_hi:   "ग्राहकों को सलाह दें कि वे अस्थिर क्षेत्रों में केवल राजस्व वृद्धि के बजाय मौलिक कमाई की गुणवत्ता पर ध्यान दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

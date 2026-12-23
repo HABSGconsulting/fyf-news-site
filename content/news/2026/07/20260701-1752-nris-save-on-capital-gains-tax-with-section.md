@@ -33,10 +33,6 @@ action_command_hi:  "बिक्री करने से पहले अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that if you are planning to liquidate your Indian portfolio, Section 215 of the Income Tax Act offers potential tax relief. Let's review your exit strategy to ensure you meet the reinvestment conditions."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप अपने भारतीय portfolio को बेचने की योजना बना रहे हैं, तो Income Tax Act की Section 215 आपको tax में राहत दिला सकती है। आइए आपकी exit strategy की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आप reinvestment की शर्तों को पूरा करते हैं।"
-advisor_opportunity_en:   "Reach out to your NRI clients to offer tax-efficient exit planning services, positioning yourself as an expert in cross-border tax compliance."
-advisor_opportunity_hi:   "अपने NRI clients से संपर्क करें और उन्हें tax-efficient exit planning सेवाएं प्रदान करें, जिससे आप cross-border tax compliance के विशेषज्ञ के रूप में अपनी पहचान बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

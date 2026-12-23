@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Reliance has delivered strong Q2 numbers. It's a good time to ensure your portfolio isn't over-leveraged on a single stock."
-advisor_talking_point_hi: "Reliance के Q2 नतीजे काफी मजबूत रहे हैं। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो किसी एक स्टॉक पर बहुत अधिक निर्भर न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance client portfolios if RIL's weightage has exceeded their target allocation."
-advisor_opportunity_hi:   "यदि RIL का वेटेज क्लाइंट के टारगेट एलोकेशन से अधिक हो गया है, तो पोर्टफोलियो को रीबैलेंस करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको विदेशी आय पर TDS
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "This ITAT ruling is a significant win for our NRI clients. If you have previously paid tax on foreign salary credited to your NRE account, we should look into filing for a refund."
-advisor_talking_point_hi: "यह ITAT का फैसला हमारे NRI क्लाइंट्स के लिए एक बड़ी जीत है। यदि आपने पहले अपने NRE अकाउंट में जमा विदेशी सैलरी पर टैक्स दिया है, तो हमें रिफंड फाइल करने पर विचार करना चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to all NRI clients to review their tax filings and identify potential refund opportunities based on this ruling."
-advisor_opportunity_hi:   "अपने सभी NRI क्लाइंट्स से संपर्क करें ताकि उनकी tax filings की समीक्षा की जा सके और इस फैसले के आधार पर रिफंड के अवसरों की पहचान की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

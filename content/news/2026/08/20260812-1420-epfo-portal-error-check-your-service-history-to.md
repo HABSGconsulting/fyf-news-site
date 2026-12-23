@@ -34,10 +34,6 @@ action_command_hi:  "अपनी सर्विस हिस्ट्री �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to alert you to check your EPFO portal. Recent system updates might have caused errors in your service history, which could affect your pension."
-advisor_talking_point_hi: "मैं आपको सतर्क करना चाहता था कि आप अपना EPFO पोर्टल चेक कर लें। हालिया सिस्टम अपडेट के कारण आपकी सर्विस हिस्ट्री में गलतियां हो सकती हैं, जो आपकी पेंशन को प्रभावित कर सकती हैं।"
-advisor_opportunity_en:   "Use this as a value-add service to help clients audit their retirement documents, strengthening the advisor-client relationship."
-advisor_opportunity_hi:   "इसे एक वैल्यू-ऐड सर्विस के रूप में उपयोग करें ताकि क्लाइंट्स को उनके रिटायरमेंट दस्तावेजों की ऑडिट करने में मदद मिले, जिससे आपका रिश्ता और मजबूत होगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

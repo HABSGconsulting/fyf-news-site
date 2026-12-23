@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप या आपके परिवार क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight this new service from India Post for EPS pensioners. It is a great way to ensure your life certificate is submitted without the need to travel."
-advisor_talking_point_hi: "मैं EPS पेंशनभोगियों के लिए इंडिया पोस्ट की इस नई सेवा के बारे में बताना चाहता था। यह बिना कहीं जाए अपना लाइफ सर्टिफिकेट जमा करने का एक शानदार तरीका है।"
-advisor_opportunity_en:   "Reach out to your retired clients or their families to help them navigate this process, strengthening your role as a trusted advisor."
-advisor_opportunity_hi:   "अपने सेवानिवृत्त क्लाइंट्स या उनके परिवारों से संपर्क करें और इस प्रक्रिया में उनकी मदद करें, जिससे एक भरोसेमंद सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

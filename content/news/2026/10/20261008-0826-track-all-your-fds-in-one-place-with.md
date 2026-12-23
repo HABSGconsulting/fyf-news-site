@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI is working on a consolidated statement for all your FDs. It's a great move for tracking your wealth, and I'll keep you updated as the implementation progresses."
-advisor_talking_point_hi: "RBI आपकी सभी FD के लिए एक कंसोलिडेटेड स्टेटमेंट पर काम कर रहा है। यह आपकी संपत्ति को ट्रैक करने के लिए एक बेहतरीन कदम है, और जैसे-जैसे इसका कार्यान्वयन आगे बढ़ेगा, मैं आपको अपडेट करता रहूँगा।"
-advisor_opportunity_en:   "Use this as a reminder to help clients clean up their KYC and consolidate their fragmented bank accounts, positioning yourself as their primary financial organizer."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके KYC को व्यवस्थित करने और उनके बिखरे हुए बैंक खातों को एक साथ लाने में मदद करने के लिए एक रिमाइंडर के रूप में करें, जिससे आप उनके प्राथमिक वित्तीय आयोजक के रूप में स्थापित हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

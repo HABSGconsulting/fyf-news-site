@@ -32,10 +32,6 @@ action_command_hi:  "अपने लेंडर से 'No Dues Certificate' �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have any past loan settlements, it is crucial to review your credit report. A 'settled' tag can be a major hurdle for future financing."
-advisor_talking_point_hi: "अगर आपने अतीत में कोई लोन सेटल किया है, तो अपनी क्रेडिट रिपोर्ट की समीक्षा करना बहुत जरूरी है। 'settled' टैग भविष्य में लोन लेने में बड़ी बाधा बन सकता है।"
-advisor_opportunity_en:   "Use this to educate clients on credit hygiene and offer to help them interpret their CIBIL reports during annual financial reviews."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को क्रेडिट हाइजीन के बारे में शिक्षित करने के लिए करें और एनुअल फाइनेंशियल रिव्यू के दौरान उनकी CIBIL रिपोर्ट समझने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

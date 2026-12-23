@@ -33,10 +33,6 @@ action_command_hi:  "अपने सेक्टर एलोकेशन म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The fertiliser sector saw a sharp move today due to geopolitical news. It's a reminder of how external factors influence specific sectors."
-advisor_talking_point_hi: "जियोपॉलिटिकल खबरों के कारण आज फर्टिलाइजर सेक्टर में तेज हलचल देखी गई। यह याद दिलाता है कि कैसे बाहरी कारक विशिष्ट सेक्टर को प्रभावित करते हैं।"
-advisor_opportunity_en:   "Use this to educate clients on the impact of global supply chains on domestic sectoral performance."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को घरेलू सेक्टर परफॉर्मेंस पर ग्लोबल सप्लाई चेन के प्रभाव के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "जांच के दौरान अपने टैक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing a recent ITAT ruling that highlights the importance of maintaining clean records for cash business receipts to avoid tax complications."
-advisor_talking_point_hi: "मैं ITAT का एक हालिया फैसला साझा कर रहा हूँ जो टैक्स संबंधी जटिलताओं से बचने के लिए नकद व्यावसायिक रसीदों के स्पष्ट रिकॉर्ड रखने के महत्व पर जोर देता है।"
-advisor_opportunity_en:   "Advise your business owner clients to digitize their accounting processes to ensure compliance and audit readiness."
-advisor_opportunity_hi:   "अपने व्यावसायिक क्लाइंट्स को सलाह दें कि वे अनुपालन (compliance) और ऑडिट के लिए तैयार रहने के लिए अपनी अकाउंटिंग प्रक्रियाओं को डिजिटल करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

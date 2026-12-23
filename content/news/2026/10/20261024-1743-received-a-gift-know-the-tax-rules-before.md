@@ -35,10 +35,6 @@ action_command_hi:  "उपहार के स्रोतों का स्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the tax implications of receiving gifts. If you've received significant assets recently, let's ensure we have the right documentation to claim exemptions."
-advisor_talking_point_hi: "मैं आपको उपहारों पर लगने वाले टैक्स के बारे में सतर्क करना चाहता था। यदि आपको हाल ही में कोई बड़ी संपत्ति उपहार में मिली है, तो आइए सुनिश्चित करें कि हमारे पास छूट का दावा करने के लिए सही दस्तावेज मौजूद हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's overall tax planning and ensure their gift-related documentation is audit-ready."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की समग्र टैक्स प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके उपहार-संबंधी दस्तावेज ऑडिट के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "योजना के लिए अपनी पात्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are advising clients eligible for the Delhi Lakshmi Yojana, please ensure they are aware of the new spending restrictions to avoid disqualification."
-advisor_talking_point_hi: "यदि आप दिल्ली लक्ष्मी योजना के लिए पात्र क्लाइंट्स को सलाह दे रहे हैं, तो कृपया सुनिश्चित करें कि वे नए खर्च प्रतिबंधों के बारे में जानते हैं ताकि अयोग्यता से बचा जा सके।"
-advisor_opportunity_en:   "Help clients manage their household budget and financial planning effectively alongside government support schemes."
-advisor_opportunity_hi:   "सरकारी सहायता योजनाओं के साथ-साथ क्लाइंट्स को उनके घरेलू बजट और वित्तीय योजना को प्रभावी ढंग से प्रबंधित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

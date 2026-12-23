@@ -34,10 +34,6 @@ action_command_hi:  "अनावश्यक कानूनी विवाद
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this recent ITAT ruling regarding ITR filing. While the taxpayer got relief, it is a good reminder to keep your tax filings updated to avoid any scrutiny."
-advisor_talking_point_hi: "मैं आपके साथ ITR फाइलिंग से जुड़ा यह हालिया ITAT फैसला साझा करना चाहता हूँ। हालांकि करदाता को राहत मिली, लेकिन यह एक अच्छा रिमाइंडर है कि किसी भी जांच से बचने के लिए अपनी टैक्स फाइलिंग अपडेट रखें।"
-advisor_opportunity_en:   "Use this to reach out to clients for their annual tax planning and ITR compliance check."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स से संपर्क करके उनके वार्षिक टैक्स प्लानिंग और ITR कंप्लायंस चेक के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

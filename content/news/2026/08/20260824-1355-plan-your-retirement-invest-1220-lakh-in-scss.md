@@ -34,10 +34,6 @@ action_command_hi:  "अपने रिटायरमेंट पोर्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this quick calculation on SCSS, which remains a cornerstone for secure retirement income. It is a great benchmark to discuss when we review your fixed-income allocation."
-advisor_talking_point_hi: "मैं आपके साथ SCSS पर यह गणना साझा करना चाहता था, जो सुरक्षित रिटायरमेंट आय के लिए एक बेहतरीन विकल्प है। जब हम आपके फिक्स्ड-इनकम पोर्टफोलियो की समीक्षा करेंगे, तो इस पर चर्चा करना उपयोगी रहेगा।"
-advisor_opportunity_en:   "Use this data to initiate retirement planning conversations with clients nearing 60. It helps in positioning SCSS as a reliable anchor in a diversified portfolio."
-advisor_opportunity_hi:   "इस जानकारी का उपयोग उन ग्राहकों के साथ रिटायरमेंट प्लानिंग शुरू करने के लिए करें जो 60 वर्ष की आयु के करीब हैं। यह SCSS को एक विविध पोर्टफोलियो में एक विश्वसनीय आधार के रूप में स्थापित करने में मदद करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

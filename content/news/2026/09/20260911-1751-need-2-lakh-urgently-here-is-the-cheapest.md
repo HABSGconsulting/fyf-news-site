@@ -34,10 +34,6 @@ action_command_hi:  "सबसे पहले अपनी इमरजें�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed many people resort to credit cards for emergencies; I wanted to share this guide to help you choose the most cost-effective funding route."
-advisor_talking_point_hi: "मैंने देखा है कि कई लोग आपात स्थिति में क्रेडिट कार्ड का उपयोग करते हैं; मैं यह गाइड साझा करना चाहता हूँ ताकि आप सबसे किफायती विकल्प चुन सकें।"
-advisor_opportunity_en:   "Use this to initiate a conversation about building an emergency fund, which is a key pillar of financial planning."
-advisor_opportunity_hi:   "इसका उपयोग इमरजेंसी फंड बनाने के बारे में बातचीत शुरू करने के लिए करें, जो वित्तीय नियोजन का एक मुख्य आधार है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

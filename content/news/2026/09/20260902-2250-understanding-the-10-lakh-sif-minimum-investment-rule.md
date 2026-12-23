@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the ₹10 lakh SIF threshold is calculated at the PAN level. If you are planning to invest across multiple strategies, we should ensure your total allocation meets this requirement."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SIF की ₹10 लाख की सीमा की गणना PAN स्तर पर की जाती है। यदि आप कई रणनीतियों में निवेश करने की योजना बना रहे हैं, तो हमें यह सुनिश्चित करना चाहिए कि आपका कुल आवंटन इस आवश्यकता को पूरा करता है।"
-advisor_opportunity_en:   "Use this to guide HNI clients on structuring their SIF investments efficiently across different strategies."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स को विभिन्न रणनीतियों में अपने SIF निवेश को कुशलतापूर्वक व्यवस्थित करने के लिए मार्गदर्शन देने में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

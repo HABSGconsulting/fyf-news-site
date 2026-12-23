@@ -34,10 +34,6 @@ action_command_hi:  "सरेंडर करने से पहले, वा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed a trend of policy surrenders. If you're considering this, let's review the impact on your long-term financial goals first."
-advisor_talking_point_hi: "मैंने पॉलिसी सरेंडर करने का एक चलन देखा है। यदि आप ऐसा करने पर विचार कर रहे हैं, तो आइए पहले आपके लॉन्ग-टर्म वित्तीय लक्ष्यों पर इसके प्रभाव की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to educate clients on the importance of staying invested and conducting a policy audit to ensure they have the right products."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को निवेशित रहने के महत्व के बारे में शिक्षित करने और पॉलिसी ऑडिट करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनके पास सही उत्पाद हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

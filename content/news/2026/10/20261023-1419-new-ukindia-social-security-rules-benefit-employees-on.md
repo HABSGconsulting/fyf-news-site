@@ -32,10 +32,6 @@ action_command_hi:  "अपने HR विभाग से संपर्क �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning or currently on a UK assignment, this 5-year exemption is a significant cash-flow benefit."
-advisor_talking_point_hi: "यदि आप UK असाइनमेंट की योजना बना रहे हैं या वर्तमान में वहां हैं, तो यह 5 साल की छूट आपके कैश-फ्लो के लिए एक बड़ा लाभ है।"
-advisor_opportunity_en:   "Reach out to NRI/expat clients to review their tax and social security planning under the new bilateral agreement."
-advisor_opportunity_hi:   "NRI या एक्सपैट क्लाइंट्स से संपर्क करें और नए द्विपक्षीय समझौते के तहत उनकी टैक्स और सोशल सिक्योरिटी प्लानिंग की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

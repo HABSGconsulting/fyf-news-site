@@ -34,10 +34,6 @@ action_command_hi:  "अपने सभी बिजनेस ट्रां�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that protects your business income from being clubbed with your spouse's. It is a good reminder to keep your business documentation and financial records strictly separate."
-advisor_talking_point_hi: "मैं आपको ITAT के हालिया फैसले के बारे में बताना चाहता था, जो आपकी बिजनेस इनकम को आपके जीवनसाथी की इनकम के साथ क्लब होने से बचाता है। यह सुनिश्चित करने का अच्छा समय है कि आपके बिजनेस के दस्तावेज और वित्तीय रिकॉर्ड पूरी तरह से अलग हों।"
-advisor_opportunity_en:   "Use this to initiate a 'financial hygiene' check with business owner clients, ensuring their business structures and tax filings are clearly demarcated."
-advisor_opportunity_hi:   "इसका उपयोग बिजनेस ओनर क्लाइंट्स के साथ 'फाइनेंशियल हाइजीन' चेक शुरू करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनके बिजनेस स्ट्रक्चर और टैक्स फाइलिंग स्पष्ट रूप से अलग हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

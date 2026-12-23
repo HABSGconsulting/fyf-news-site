@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ऑनलाइन फाइलिंग प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach the tax filing deadline, please ensure you have all your 80C and 80D proofs organized to avoid any issues with your ITR-4 filing."
-advisor_talking_point_hi: "जैसे-जैसे टैक्स फाइलिंग की समय सीमा नजदीक आ रही है, कृपया सुनिश्चित करें कि आपके पास 80C और 80D के सभी प्रमाण व्यवस्थित हैं ताकि ITR-4 फाइलिंग में कोई समस्या न हो।"
-advisor_opportunity_en:   "Reach out to clients to offer help with tax documentation or to cross-sell tax-saving products for the next cycle."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें और उन्हें टैक्स डॉक्यूमेंटेशन में मदद की पेशकश करें या अगले चक्र के लिए टैक्स-बचत उत्पादों को क्रॉस-सेल करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

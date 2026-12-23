@@ -33,10 +33,6 @@ action_command_hi:  "अपने द्वारा हस्ताक्षर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this important court ruling that protects your pension from being attached if you've acted as a loan guarantor. It provides significant security for your retirement corpus."
-advisor_talking_point_hi: "मैं आपके साथ यह महत्वपूर्ण कोर्ट फैसला साझा करना चाहता था जो आपकी पेंशन को सुरक्षा प्रदान करता है, भले ही आपने किसी के लोन के लिए गारंटर के रूप में हस्ताक्षर किए हों। यह आपके रिटायरमेंट फंड के लिए एक बड़ी राहत है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your clients' estate planning and ensure they understand the risks associated with being a loan guarantor for family or friends."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ एस्टेट प्लानिंग पर चर्चा शुरू करने के लिए करें और सुनिश्चित करें कि वे परिवार या दोस्तों के लिए लोन गारंटर बनने से जुड़े जोखिमों को समझते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

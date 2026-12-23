@@ -33,10 +33,6 @@ action_command_hi:  "अपनी बिड लगाने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Juniper Green Energy IPO is currently open. If you are planning to apply, ensure your application is submitted within the window."
-advisor_talking_point_hi: "Juniper Green Energy का IPO अभी खुला है। यदि आप इसमें आवेदन करने की योजना बना रहे हैं, तो सुनिश्चित करें कि आपका आवेदन समय सीमा के भीतर जमा हो जाए।"
-advisor_opportunity_en:   "Use this active IPO to help clients understand the mechanics of bidding and the importance of checking GMP versus fundamental value."
-advisor_opportunity_hi:   "इस एक्टिव IPO का उपयोग क्लाइंट्स को बिडिंग की प्रक्रिया और GMP बनाम फंडामेंटल वैल्यू की जांच करने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

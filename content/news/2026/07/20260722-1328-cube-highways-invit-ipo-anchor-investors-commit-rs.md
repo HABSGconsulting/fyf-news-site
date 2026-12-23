@@ -34,10 +34,6 @@ action_command_hi:  "अंडरलाइंग रोड एसेट पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming Cube Highways InvIT IPO, which has seen strong anchor interest. It could be an interesting addition for clients looking for stable, infrastructure-backed yields."
-advisor_talking_point_hi: "मैं आपको आगामी Cube Highways InvIT IPO के बारे में बताना चाहता था, जिसमें एंकर निवेशकों ने काफी रुचि दिखाई है। यह उन क्लाइंट्स के लिए एक अच्छा विकल्प हो सकता है जो इंफ्रास्ट्रक्चर-आधारित स्थिर यील्ड की तलाश में हैं।"
-advisor_opportunity_en:   "Use this as a conversation starter with HNI clients interested in diversifying away from traditional FDs into infrastructure yield products."
-advisor_opportunity_hi:   "इसे उन HNI क्लाइंट्स के साथ चर्चा शुरू करने के लिए उपयोग करें जो पारंपरिक FD से हटकर इंफ्रास्ट्रक्चर यील्ड प्रोडक्ट्स में निवेश करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

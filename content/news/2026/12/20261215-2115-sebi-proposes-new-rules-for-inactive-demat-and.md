@@ -34,10 +34,6 @@ action_command_hi:  "अपने पुराने और इस्तेम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI has proposed new rules for inactive accounts. If you have any old demat accounts you aren't using, let's consolidate them to keep your portfolio management simple and compliant."
-advisor_talking_point_hi: "SEBI ने इनएक्टिव अकाउंट्स के लिए नए नियम प्रस्तावित किए हैं। यदि आपके पास कोई पुराना डीमैट अकाउंट है जिसका आप उपयोग नहीं कर रहे हैं, तो आइए उन्हें कंसोलिडेट करें ताकि आपका पोर्टफोलियो मैनेजमेंट आसान और नियमों के अनुरूप रहे।"
-advisor_opportunity_en:   "Proactively reach out to clients to help them clean up their financial records and consolidate holdings, deepening the advisory relationship."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें और उनके वित्तीय रिकॉर्ड्स को व्यवस्थित करने में मदद करें, इससे आपका एडवाइजरी रिश्ता और मजबूत होगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

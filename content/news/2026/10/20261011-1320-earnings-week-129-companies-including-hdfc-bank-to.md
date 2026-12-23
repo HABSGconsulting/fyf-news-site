@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that this week is heavy on Q2 earnings, including major banks and IT firms. Expect some volatility in these sectors as the market reacts to the numbers."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि इस सप्ताह HDFC Bank और अन्य प्रमुख कंपनियों के Q2 नतीजे आने वाले हैं। नतीजों के बाद इन सेक्टरों में कुछ उतार-चढ़ाव देखने को मिल सकता है।"
-advisor_opportunity_en:   "Use this earnings week to discuss long-term fundamentals with clients who might be anxious about short-term price swings."
-advisor_opportunity_hi:   "इस कमाई के सीजन का उपयोग उन क्लाइंट्स के साथ लॉन्ग-टर्म फंडामेंटल्स पर चर्चा करने के लिए करें जो शॉर्ट-टर्म उतार-चढ़ाव को लेकर चिंतित हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

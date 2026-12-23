@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक प्रदर्शन पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am monitoring the performance divergence in your small-cap holdings. It is normal for active funds to deviate from the benchmark over short periods."
-advisor_talking_point_hi: "मैं आपके स्मॉल-कैप निवेशों के प्रदर्शन में अंतर पर नजर रख रहा हूँ। सक्रिय रूप से प्रबंधित फंडों का अल्पकालिक अवधि में बेंचमार्क से अलग प्रदर्शन करना सामान्य है।"
-advisor_opportunity_en:   "Use this to reinforce the importance of portfolio diversification and patience in small-cap investing."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो डाइवर्सिफिकेशन और स्मॉल-कैप निवेश में धैर्य के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

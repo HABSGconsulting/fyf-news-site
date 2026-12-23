@@ -32,10 +32,6 @@ action_command_hi:  "अपनी बढ़ी हुई मासिक आय 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the recent 8% DA hike for Punjab state employees is a great opportunity to increase your monthly SIP contributions. Let's review your current allocation to ensure this surplus works harder for your goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि पंजाब सरकार द्वारा DA में 8% की बढ़ोतरी आपके लिए अपनी SIP राशि बढ़ाने का एक अच्छा अवसर है। आइए अपने पोर्टफोलियो की समीक्षा करें ताकि यह अतिरिक्त राशि आपके लक्ष्यों के लिए बेहतर काम कर सके।"
-advisor_opportunity_en:   "Use this news to reach out to state-employed clients and suggest a 'top-up' on their existing SIPs to capture the surplus income."
-advisor_opportunity_hi:   "इस खबर का उपयोग राज्य सरकार के कर्मचारियों से संपर्क करने और उनके मौजूदा SIP में 'टॉप-अप' का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

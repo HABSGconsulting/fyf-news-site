@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले दो वर्षों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the I-T department is currently scrutinizing ITRs for incorrect exemption claims. Please ensure your tax documentation is in order to avoid any unnecessary notices."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि I-T विभाग गलत तरीके से टैक्स छूट का दावा करने वाले ITR की जांच कर रहा है। कृपया सुनिश्चित करें कि आपके टैक्स दस्तावेज सही हैं ताकि किसी भी अनावश्यक नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a 'Tax Compliance Audit' service to your clients to review their past filings and ensure they are audit-ready."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को 'टैक्स कंप्लायंस ऑडिट' सेवा प्रदान करने के अवसर के रूप में उपयोग करें, ताकि आप उनके पिछले फाइलिंग की समीक्षा कर सकें और उन्हें ऑडिट के लिए तैयार रख सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले ब्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Technocraft Ventures IPO has opened. While there is a positive brokerage outlook, ensure any subscription aligns with your long-term asset allocation strategy."
-advisor_talking_point_hi: "Technocraft Ventures का IPO खुल गया है। हालाँकि ब्रोकरेज का नजरिया सकारात्मक है, लेकिन सुनिश्चित करें कि कोई भी सब्सक्रिप्शन आपकी दीर्घकालिक एसेट एलोकेशन रणनीति के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' current equity exposure and see if they have room for new IPO allocations."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के मौजूदा इक्विटी एक्सपोजर की समीक्षा करने के लिए करें और देखें कि क्या उनके पास नए IPO आवंटन के लिए जगह है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

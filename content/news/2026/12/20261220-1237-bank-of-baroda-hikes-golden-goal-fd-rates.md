@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पूंजी को लॉक करने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Bank of Baroda has revised their 555-day FD rates. If you have idle cash, this could be a stable option for your short-term liquidity needs."
-advisor_talking_point_hi: "Bank of Baroda ने अपनी 555-दिन वाली FD दरों में बदलाव किया है। यदि आपके पास खाली नकदी पड़ी है, तो यह आपकी शॉर्ट-टर्म जरूरतों के लिए एक स्थिर विकल्प हो सकता है।"
-advisor_opportunity_en:   "Review clients' cash holdings and suggest this FD as a tax-efficient or safe alternative to keeping funds in a low-interest savings account."
-advisor_opportunity_hi:   "ग्राहकों की नकदी होल्डिंग्स की समीक्षा करें और उन्हें कम ब्याज वाले सेविंग्स अकाउंट के बजाय इस FD को एक सुरक्षित विकल्प के रूप में सुझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

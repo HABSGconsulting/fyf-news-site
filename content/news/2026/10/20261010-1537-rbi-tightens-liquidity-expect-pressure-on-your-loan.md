@@ -35,10 +35,6 @@ action_command_hi:  "अपने लोन की ब्याज दरों 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the RBI tightening liquidity, we may see interest rates remain firm. I recommend reviewing your debt obligations to ensure they align with your cash flow."
-advisor_talking_point_hi: "RBI द्वारा लिक्विडिटी कम करने के साथ, ब्याज दरें स्थिर रहने की संभावना है। मैं आपको सलाह देता हूँ कि आप अपने कर्ज की समीक्षा करें ताकि वे आपके कैश फ्लो के साथ तालमेल बिठा सकें।"
-advisor_opportunity_en:   "Proactively reach out to clients with floating-rate loans to discuss debt restructuring or prepayment strategies."
-advisor_opportunity_hi:   "फ्लोटिंग-रेट लोन वाले क्लाइंट्स से संपर्क करें और उन्हें डेट रीस्ट्रक्चरिंग या प्रीपेमेंट रणनीतियों के बारे में सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

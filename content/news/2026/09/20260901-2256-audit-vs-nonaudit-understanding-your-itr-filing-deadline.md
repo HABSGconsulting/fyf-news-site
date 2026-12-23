@@ -34,10 +34,6 @@ action_command_hi:  "अपने अकाउंटेंट से पुष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the non-audit deadline passed, I want to ensure we have clarity on your audit status for this year to avoid any late filing penalties."
-advisor_talking_point_hi: "नॉन-ऑडिट डेडलाइन बीत जाने के बाद, मैं यह सुनिश्चित करना चाहता हूं कि इस वर्ष के लिए आपकी ऑडिट स्थिति पर हमारे पास स्पष्टता हो ताकि किसी भी देरी के जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Proactively reach out to business clients to review their books and ensure audit compliance before the October deadline."
-advisor_opportunity_hi:   "अक्टूबर की डेडलाइन से पहले अपने बिजनेस क्लाइंट्स से संपर्क करें ताकि उनके खातों की समीक्षा की जा सके और ऑडिट अनुपालन सुनिश्चित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

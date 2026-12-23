@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक NPCI पोर्टल पर अ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you run a business, you might want to look into the new NPCI UPI Vyapaar Saksham Scheme to see if you qualify for the transaction incentives."
-advisor_talking_point_hi: "यदि आप कोई व्यवसाय चलाते हैं, तो आपको NPCI की नई UPI Vyapaar Saksham Scheme के बारे में जरूर देखना चाहिए कि क्या आप ट्रांजेक्शन इंसेंटिव के लिए पात्र हैं।"
-advisor_opportunity_en:   "Help your business-owner clients optimize their digital payment infrastructure to capture these incentives."
-advisor_opportunity_hi:   "अपने बिजनेस-ओनर क्लाइंट्स को उनके डिजिटल पेमेंट इंफ्रास्ट्रक्चर को बेहतर बनाने में मदद करें ताकि वे इन इंसेंटिव्स का लाभ उठा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

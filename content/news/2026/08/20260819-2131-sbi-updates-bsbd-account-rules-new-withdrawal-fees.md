@@ -34,10 +34,6 @@ action_command_hi:  "अनावश्यक शुल्क से बचन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to alert you that SBI is updating its BSBD account fee structure from October 1. Please be mindful of your withdrawal limits to avoid extra charges."
-advisor_talking_point_hi: "मैं आपको सतर्क करना चाहता था कि SBI 1 अक्टूबर से अपने BSBD अकाउंट के शुल्क ढांचे को अपडेट कर रहा है। अतिरिक्त शुल्क से बचने के लिए कृपया अपनी निकासी सीमा का ध्यान रखें।"
-advisor_opportunity_en:   "Use this to educate clients on the cost-efficiency of digital payments and the importance of maintaining regular savings accounts for higher transaction needs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डिजिटल भुगतान की लागत-दक्षता और अधिक लेनदेन आवश्यकताओं के लिए नियमित बचत खाते बनाए रखने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

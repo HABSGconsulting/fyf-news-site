@@ -33,10 +33,6 @@ action_command_hi:  "अपनी लिक्विडिटी जरूरत
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing an update on KVP rates. It's a solid option for your debt bucket if you have a long-term horizon and zero risk appetite."
-advisor_talking_point_hi: "मैं KVP दरों पर एक अपडेट साझा कर रहा हूँ। यदि आपका निवेश का नजरिया लंबा है और आप जोखिम नहीं लेना चाहते, तो यह आपके डेट पोर्टफोलियो के लिए एक अच्छा विकल्प है।"
-advisor_opportunity_en:   "Use this to discuss the role of government-backed schemes in a diversified retirement portfolio."
-advisor_opportunity_hi:   "इसका उपयोग एक डायवर्सिफाइड रिटायरमेंट पोर्टफोलियो में सरकारी योजनाओं की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

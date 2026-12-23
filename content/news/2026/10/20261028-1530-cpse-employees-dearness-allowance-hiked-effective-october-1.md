@@ -32,10 +32,6 @@ action_command_hi:  "अपनी नवीनतम सैलरी स्ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent hike in Dearness Allowance, this is a good time to review your monthly savings allocation to ensure the surplus is invested effectively."
-advisor_talking_point_hi: "Dearness Allowance में हालिया बढ़ोतरी के साथ, यह आपकी मासिक बचत के आवंटन की समीक्षा करने का एक अच्छा समय है ताकि यह सुनिश्चित हो सके कि अतिरिक्त राशि का प्रभावी ढंग से निवेश किया गया है।"
-advisor_opportunity_en:   "Use this salary increase as a trigger to encourage clients to increase their existing SIP amounts."
-advisor_opportunity_hi:   "वेतन में इस वृद्धि का उपयोग क्लाइंट्स को उनकी मौजूदा SIP राशि बढ़ाने के लिए प्रोत्साहित करने हेतु करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

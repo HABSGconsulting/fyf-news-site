@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर जाकर य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the new EPS-2026 does not change the minimum pension floor. Your retirement corpus planning remains unaffected by this procedural update."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि नए EPS-2026 से न्यूनतम पेंशन की सीमा में कोई बदलाव नहीं हुआ है। आपकी रिटायरमेंट प्लानिंग इस प्रक्रियात्मक अपडेट से प्रभावित नहीं है।"
-advisor_opportunity_en:   "Use this to initiate a broader conversation about retirement adequacy and the need for supplemental NPS or mutual fund investments."
-advisor_opportunity_hi:   "इसका उपयोग रिटायरमेंट की पर्याप्तता और NPS या mutual fund में अतिरिक्त निवेश की आवश्यकता पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

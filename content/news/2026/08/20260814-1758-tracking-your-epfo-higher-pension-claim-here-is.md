@@ -33,10 +33,6 @@ action_command_hi:  "अपने हायर पेंशन क्लेम �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have applied for the higher pension under EPS, you can now easily track your status online. Let me know if you need any help navigating the portal."
-advisor_talking_point_hi: "यदि आपने EPS के तहत हायर पेंशन के लिए आवेदन किया है, तो अब आप आसानी से अपना स्टेटस ऑनलाइन ट्रैक कर सकते हैं। यदि आपको पोर्टल का उपयोग करने में कोई सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to reconnect with retired clients and offer assistance with their digital financial management."
-advisor_opportunity_hi:   "इसे सेवानिवृत्त क्लाइंट्स के साथ फिर से जुड़ने और उनके डिजिटल वित्तीय प्रबंधन में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

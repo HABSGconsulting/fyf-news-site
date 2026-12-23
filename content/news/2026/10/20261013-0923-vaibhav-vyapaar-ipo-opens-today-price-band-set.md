@@ -34,10 +34,6 @@ action_command_hi:  "NBFC के विकास और अपने रिस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Vaibhav Vyapaar SME IPO is open today. Please note that SME stocks carry higher liquidity risks compared to mainboard listings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Vaibhav Vyapaar का SME IPO आज खुल गया है। कृपया ध्यान दें कि SME स्टॉक्स में मुख्य बोर्ड लिस्टिंग की तुलना में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the specific risks and higher lot sizes associated with SME IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO से जुड़े विशिष्ट जोखिमों और उच्च लॉट साइज के बारे में शिक्षित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "स्टॉक में नया निवेश कर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Yes Bank's operational performance is improving, but the AT1 bond liability is a significant overhang. I suggest we wait for more clarity on the legal front before increasing exposure."
-advisor_talking_point_hi: "Yes Bank का परिचालन प्रदर्शन बेहतर हो रहा है, लेकिन AT1 बॉन्ड की देनदारी एक बड़ा जोखिम है। मेरा सुझाव है कि हम एक्सपोजर बढ़ाने से पहले कानूनी मोर्चे पर अधिक स्पष्टता का इंतजार करें।"
-advisor_opportunity_en:   "This is a good time to review client portfolios for exposure to stressed banking assets and rebalance if necessary."
-advisor_opportunity_hi:   "यह ग्राहकों के पोर्टफोलियो में तनावग्रस्त बैंकिंग एसेट्स के एक्सपोजर की समीक्षा करने और यदि आवश्यक हो तो पुनर्संतुलन (rebalance) करने का एक अच्छा समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

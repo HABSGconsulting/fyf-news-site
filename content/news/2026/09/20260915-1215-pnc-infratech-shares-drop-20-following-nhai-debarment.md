@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की लॉन्ग-टर्म ग्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent 20% drop in PNC Infratech due to the NHAI debarment. While existing projects are safe, this impacts their future bidding pipeline."
-advisor_talking_point_hi: "मैं आपको PNC Infratech में आई 20% की गिरावट के बारे में बताना चाहता था, जो NHAI के प्रतिबंध के कारण हुई है। हालांकि मौजूदा प्रोजेक्ट्स सुरक्षित हैं, लेकिन यह कंपनी के भविष्य के नए प्रोजेक्ट्स पर असर डालेगा।"
-advisor_opportunity_en:   "Use this as a trigger to rebalance concentrated infrastructure bets and ensure client portfolios are diversified across multiple construction firms."
-advisor_opportunity_hi:   "इसका उपयोग इंफ्रास्ट्रक्चर सेक्टर में केंद्रित निवेश को रीबैलेंस करने और यह सुनिश्चित करने के लिए करें कि क्लाइंट का पोर्टफोलियो कई कंस्ट्रक्शन कंपनियों में डायवर्सिफाइड हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

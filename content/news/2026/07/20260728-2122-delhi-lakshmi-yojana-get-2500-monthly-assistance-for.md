@@ -33,10 +33,6 @@ action_command_hi:  "पात्रता मानदंडों की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new Delhi Lakshmi Yojana as it may impact the household cash flow of some of our clients. It is a good opportunity to discuss how these funds can be integrated into their broader savings goals."
-advisor_talking_point_hi: "मैं दिल्ली लक्ष्मी योजना के बारे में बताना चाहता था, क्योंकि यह हमारे कुछ क्लाइंट्स के घर के कैश फ्लो को प्रभावित कर सकती है। यह चर्चा करने का एक अच्छा अवसर है कि इन फंड्स को उनकी बचत के लक्ष्यों में कैसे शामिल किया जा सकता है।"
-advisor_opportunity_en:   "Use this as a conversation starter with Delhi-based clients to discuss the importance of disciplined savings, even for small monthly inflows."
-advisor_opportunity_hi:   "दिल्ली स्थित क्लाइंट्स के साथ अनुशासित बचत के महत्व पर चर्चा करने के लिए इसे एक बातचीत की शुरुआत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

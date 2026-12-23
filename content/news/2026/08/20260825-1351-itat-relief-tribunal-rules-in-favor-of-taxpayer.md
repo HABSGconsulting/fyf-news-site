@@ -33,10 +33,6 @@ action_command_hi:  "अनुपालन सुनिश्चित करन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This ITAT ruling underscores why we prioritize transparency and detailed reporting for your foreign investments. Let's ensure your disclosures remain current."
-advisor_talking_point_hi: "यह ITAT फैसला इस बात पर जोर देता है कि हम आपके विदेशी निवेशों के लिए पारदर्शिता और विस्तृत रिपोर्टिंग को प्राथमिकता क्यों देते हैं। आइए सुनिश्चित करें कि आपके खुलासे अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this to reinforce the value of professional tax advisory and meticulous record-keeping for HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग HNI ग्राहकों के लिए पेशेवर टैक्स एडवाइजरी और सटीक रिकॉर्ड रखने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "संभावित वेतन वृद्धि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission nearing completion, many government employees are expecting a salary revision. It is a good time to discuss how to deploy potential arrears effectively."
-advisor_talking_point_hi: "8th Pay Commission के पूरा होने के करीब आने के साथ, कई सरकारी कर्मचारी वेतन संशोधन की उम्मीद कर रहे हैं। यह चर्चा करने का सही समय है कि संभावित एरियर का प्रभावी ढंग से उपयोग कैसे किया जाए।"
-advisor_opportunity_en:   "Reach out to government employee clients to discuss tax-efficient investment strategies for their potential lump-sum arrears."
-advisor_opportunity_hi:   "अपने सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और उनके संभावित एकमुश्त एरियर के लिए टैक्स-कुशल निवेश रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

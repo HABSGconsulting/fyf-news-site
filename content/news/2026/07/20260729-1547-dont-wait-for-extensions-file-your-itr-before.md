@@ -33,10 +33,6 @@ action_command_hi:  "अपने Form 16, AIS और TIS डॉक्यूम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reaching out to remind you that the ITR deadline is approaching and we should not expect an extension this year. Let's ensure your filing is completed on time."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि ITR की डेडलाइन नजदीक है और इस साल एक्सटेंशन की उम्मीद नहीं है। आइए सुनिश्चित करें कि आपका फाइलिंग समय पर पूरा हो जाए।"
-advisor_opportunity_en:   "Offer assistance or documentation support to clients to ensure their tax compliance is seamless."
-advisor_opportunity_hi:   "क्लाइंट्स को डॉक्यूमेंटेशन सपोर्ट ऑफर करें ताकि उनकी टैक्स कंप्लायंस बिना किसी परेशानी के पूरी हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

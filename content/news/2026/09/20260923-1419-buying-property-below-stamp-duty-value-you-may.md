@@ -34,10 +34,6 @@ action_command_hi:  "अपने प्रॉपर्टी खरीद स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling regarding property purchases below stamp duty value. It provides a useful 10% tolerance buffer that could save you from unexpected tax liabilities."
-advisor_talking_point_hi: "मैं आपको प्रॉपर्टी खरीद पर आए हालिया ITAT फैसले के बारे में बताना चाहता था। इसमें 10% की छूट का प्रावधान है, जो आपको अप्रत्याशित टैक्स देनदारियों से बचा सकता है।"
-advisor_opportunity_en:   "Use this to reach out to clients currently scouting for real estate to position yourself as a tax-efficient wealth planner."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जो रियल एस्टेट देख रहे हैं, ताकि आप एक टैक्स-कुशल वेल्थ प्लानर के रूप में अपनी भूमिका मजबूत कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

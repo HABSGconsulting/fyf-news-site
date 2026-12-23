@@ -33,10 +33,6 @@ action_command_hi:  "EPFO पोर्टल पर लॉग इन करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that EPFO has started crediting the 8.25% interest. It's a good time to check your balance and ensure your retirement planning remains on track."
-advisor_talking_point_hi: "एक छोटी सी अपडेट कि EPFO ने 8.25% ब्याज जमा करना शुरू कर दिया है। अपना बैलेंस चेक करने और यह सुनिश्चित करने का यह अच्छा समय है कि आपकी रिटायरमेंट प्लानिंग सही दिशा में है।"
-advisor_opportunity_en:   "Use this as a prompt to discuss long-term retirement goals and whether the client's current asset allocation needs rebalancing."
-advisor_opportunity_hi:   "इसे रिटायरमेंट के दीर्घकालिक लक्ष्यों पर चर्चा करने के लिए एक संकेत के रूप में उपयोग करें और देखें कि क्या क्लाइंट के मौजूदा एसेट एलोकेशन को रीबैलेंस करने की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

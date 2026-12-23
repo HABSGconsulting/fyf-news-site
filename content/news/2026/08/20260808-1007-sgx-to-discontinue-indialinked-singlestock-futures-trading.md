@@ -32,10 +32,6 @@ action_command_hi:  "अपनी मौजूदा डेरिवेटिव
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With SGX phasing out India-linked single-stock futures, I am helping clients transition their derivative exposure to GIFT City to maintain continuity."
-advisor_talking_point_hi: "SGX द्वारा भारत से जुड़े सिंगल-स्टॉक फ्यूचर्स को बंद करने के साथ, मैं क्लाइंट्स को अपनी डेरिवेटिव पोजीशन को GIFT City में शिफ्ट करने में मदद कर रहा हूँ ताकि निरंतरता बनी रहे।"
-advisor_opportunity_en:   "Reach out to HNI clients who trade derivatives to assist with the migration to GIFT City infrastructure."
-advisor_opportunity_hi:   "डेरिवेटिव ट्रेड करने वाले HNI क्लाइंट्स से संपर्क करें और उन्हें GIFT City इंफ्रास्ट्रक्चर पर माइग्रेट करने में सहायता करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

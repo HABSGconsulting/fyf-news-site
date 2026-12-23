@@ -33,10 +33,6 @@ action_command_hi:  "जांचें कि आपके शेयर डी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Bajaj Auto's record buyback is approaching. If you hold these shares, we should discuss whether tendering them fits your current tax and portfolio strategy."
-advisor_talking_point_hi: "Bajaj Auto का बड़ा बायबैक आने वाला है। यदि आपके पास ये शेयर हैं, तो हमें चर्चा करनी चाहिए कि क्या इन्हें टेंडर करना आपकी टैक्स और पोर्टफोलियो रणनीति के लिए सही है।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to discuss the tax implications of tendering shares versus holding for long-term growth."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और शेयर टेंडर करने बनाम लॉन्ग-टर्म ग्रोथ के लिए रखने के टैक्स प्रभावों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

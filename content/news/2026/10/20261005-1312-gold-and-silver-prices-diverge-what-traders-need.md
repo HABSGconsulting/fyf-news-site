@@ -33,10 +33,6 @@ action_command_hi:  "कीमती धातुओं में कोई भ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some divergence in gold and silver prices today. If you are tracking commodities, keep a close eye on the technical resistance levels."
-advisor_talking_point_hi: "मैंने आज सोने और चांदी की कीमतों में कुछ अंतर देखा है। यदि आप कमोडिटीज को ट्रैक कर रहे हैं, तो टेक्निकल रेजिस्टेंस लेवल पर कड़ी नजर रखें।"
-advisor_opportunity_en:   "Use this to educate clients on why gold and silver often move differently based on industrial vs. store-of-value demand."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि औद्योगिक मांग और निवेश की मांग के आधार पर सोना और चांदी अक्सर अलग-अलग व्यवहार क्यों करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

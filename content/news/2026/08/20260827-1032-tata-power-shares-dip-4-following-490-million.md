@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent arbitration ruling against Tata Power. While the company plans to appeal, we should monitor how this impacts their balance sheet in the short term."
-advisor_talking_point_hi: "मैं टाटा पावर के खिलाफ हालिया आर्बिट्रेशन फैसले के बारे में आपको बताना चाहता था। हालांकि कंपनी अपील करने की योजना बना रही है, लेकिन हमें यह देखना होगा कि इसका असर शॉर्ट-टर्म में कंपनी की बैलेंस शीट पर कैसे पड़ता है।"
-advisor_opportunity_en:   "Use this as an opportunity to review sector-specific exposure and ensure your clients' portfolios are not over-concentrated in single stocks facing legal headwinds."
-advisor_opportunity_hi:   "इसका उपयोग सेक्टर-स्पेसिफिक एक्सपोजर की समीक्षा करने के लिए करें और सुनिश्चित करें कि आपके क्लाइंट्स का पोर्टफोलियो कानूनी चुनौतियों का सामना कर रहे किसी एक स्टॉक में बहुत अधिक केंद्रित न हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

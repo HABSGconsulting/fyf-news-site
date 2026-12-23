@@ -33,10 +33,6 @@ action_command_hi:  "इसे अपनी वॉचलिस्ट में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Coca-Cola is initiating plans for a major $1 billion IPO for its Indian bottling arm. It is a development worth tracking for your long-term portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Coca-Cola अपनी भारतीय बॉटलिंग इकाई के लिए $1 बिलियन के IPO की योजना बना रही है। यह आपके लॉन्ग-टर्म पोर्टफोलियो के लिए एक महत्वपूर्ण घटना हो सकती है।"
-advisor_opportunity_en:   "Use this to discuss the importance of tracking large-cap IPO pipelines with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ लार्ज-कैप IPO पाइपलाइन पर नजर रखने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

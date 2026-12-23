@@ -32,10 +32,6 @@ action_command_hi:  "यदि संशोधन को मंजूरी म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With discussions around the 8th Pay Commission picking up, it's a good time to review your long-term financial goals in case of a salary revision."
-advisor_talking_point_hi: "8th Pay Commission को लेकर चर्चाएं तेज हो रही हैं, ऐसे में यह आपके long-term financial goals की समीक्षा करने का अच्छा समय है ताकि salary revision की स्थिति में आप तैयार रहें।"
-advisor_opportunity_en:   "Use this to initiate a 'financial health check' with salaried clients to optimize their tax planning and SIP contributions."
-advisor_opportunity_hi:   "इसका उपयोग salaried क्लाइंट्स के साथ 'financial health check' शुरू करने के लिए करें ताकि उनकी tax planning और SIP contributions को बेहतर बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

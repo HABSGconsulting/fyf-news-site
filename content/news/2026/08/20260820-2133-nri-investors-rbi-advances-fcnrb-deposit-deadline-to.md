@@ -33,10 +33,6 @@ action_command_hi:  "अपनी विदेशी मुद्रा की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the RBI has advanced the FCNR(B) deadline to August 31. If you have been considering this for your foreign currency holdings, we should review the math this week."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि RBI ने FCNR(B) की समय सीमा 31 अगस्त तक बढ़ा दी है। यदि आप अपनी विदेशी मुद्रा होल्डिंग्स के लिए इस पर विचार कर रहे हैं, तो हमें इस सप्ताह इसके गणित की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this deadline to initiate a portfolio review for your NRI clients, focusing on their global asset allocation and currency risk management."
-advisor_opportunity_hi:   "इस समय सीमा का उपयोग अपने NRI क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के लिए करें, जिसमें उनके वैश्विक एसेट एलोकेशन और करेंसी रिस्क मैनेजमेंट पर ध्यान केंद्रित किया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

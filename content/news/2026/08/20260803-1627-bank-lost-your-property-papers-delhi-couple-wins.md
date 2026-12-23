@@ -33,10 +33,6 @@ action_command_hi:  "अपने loan closure की स्थिति जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent consumer court ruling regarding lost property documents. Please ensure you have collected your original papers if you have recently closed any home loans."
-advisor_talking_point_hi: "मैं आपका ध्यान हाल ही में आए एक उपभोक्ता अदालत के फैसले की ओर दिलाना चाहता हूँ। यदि आपने हाल ही में अपना home loan बंद किया है, तो कृपया सुनिश्चित करें कि आपने अपने मूल प्रॉपर्टी दस्तावेज बैंक से प्राप्त कर लिए हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients who have recently paid off their mortgages to offer a 'portfolio health check' and ensure their documentation is in order."
-advisor_opportunity_hi:   "इस घटना का उपयोग उन ग्राहकों से संपर्क करने के लिए करें जिन्होंने हाल ही में अपना mortgage चुकाया है, ताकि आप उनके 'पोर्टफोलियो हेल्थ चेक' के साथ-साथ उनके दस्तावेजों की स्थिति भी सुनिश्चित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

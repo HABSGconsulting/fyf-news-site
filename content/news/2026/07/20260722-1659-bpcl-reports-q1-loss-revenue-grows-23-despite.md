@@ -32,10 +32,6 @@ action_command_hi:  "OMC सेक्टर पर अपने निवेश 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that BPCL's Q1 results show margin pressure due to higher input costs. It's a good time to review your exposure to OMCs within your equity portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि BPCL के Q1 नतीजों में बढ़ती लागत के कारण मार्जिन पर दबाव दिख रहा है। अपने इक्विटी पोर्टफोलियो में OMC सेक्टर के एक्सपोजर की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a portfolio health check for clients with concentrated PSU holdings."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के पोर्टफोलियो की सेहत जांचने के बहाने के रूप में इस्तेमाल करें जिनके पास PSU होल्डिंग्स ज्यादा हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

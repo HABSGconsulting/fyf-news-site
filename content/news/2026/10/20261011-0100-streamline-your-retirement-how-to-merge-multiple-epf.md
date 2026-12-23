@@ -33,10 +33,6 @@ action_command_hi:  "EPFO मेंबर पोर्टल पर लॉग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that having multiple UANs can complicate your retirement tracking and tax filings. It is a good practice to consolidate your EPF accounts to ensure your retirement corpus is managed efficiently."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि एक से अधिक UAN होने से आपके रिटायरमेंट की प्लानिंग और टैक्स फाइलिंग में दिक्कत आ सकती है। अपने सभी EPF अकाउंट्स को एक साथ मर्ज करना एक बेहतर विकल्प है ताकि आपका रिटायरमेंट फंड सही तरीके से मैनेज हो सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement readiness and ensure their EPF, NPS, and other assets are correctly mapped."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की रिटायरमेंट प्लानिंग को रिव्यू करने के एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके EPF, NPS और अन्य एसेट्स सही तरीके से व्यवस्थित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

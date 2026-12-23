@@ -33,10 +33,6 @@ action_command_hi:  "निवेश उत्पादों की जां�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI is tightening rules on celebrity-led financial ads to protect you from misleading marketing. Always remember that a celebrity's face on an ad is not a substitute for professional financial advice."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI सेलिब्रिटी-आधारित विज्ञापनों के नियमों को सख्त कर रहा है ताकि आपको भ्रामक विज्ञापनों से बचाया जा सके। हमेशा याद रखें कि विज्ञापन में किसी सेलिब्रिटी का चेहरा पेशेवर निवेश सलाह का विकल्प नहीं है।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce your role as a trusted advisor versus the noise of celebrity marketing."
-advisor_opportunity_hi:   "इसे एक भरोसेमंद सलाहकार के रूप में अपनी भूमिका को मजबूत करने के अवसर के रूप में उपयोग करें, जो सेलिब्रिटी मार्केटिंग के शोर से अलग है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

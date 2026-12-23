@@ -33,10 +33,6 @@ action_command_hi:  "अपने व्यवसाय के लंबित E
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new EPFO Vishwas 2026 scheme. If your business has any pending EPF litigation, this is a great opportunity to settle at reduced rates."
-advisor_talking_point_hi: "मैं आपको EPFO Vishwas 2026 योजना के बारे में बताना चाहता था। यदि आपके व्यवसाय का कोई EPF मामला लंबित है, तो यह कम दरों पर निपटान करने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Proactively reach out to your business owner clients to audit their compliance status and help them apply for this amnesty."
-advisor_opportunity_hi:   "अपने व्यवसाय के मालिक क्लाइंट्स से संपर्क करें, उनके अनुपालन स्थिति की जांच करें और इस योजना का लाभ उठाने में उनकी मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

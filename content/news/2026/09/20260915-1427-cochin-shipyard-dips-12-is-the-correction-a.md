@@ -34,10 +34,6 @@ action_command_hi:  "यह आकलन करें कि क्या मा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the recent correction in Cochin Shipyard. While the margin guidance is lower, the long-term order visibility remains strong, so let's stay calm."
-advisor_talking_point_hi: "मैं Cochin Shipyard में हालिया गिरावट पर नजर रखे हुए हूँ। हालांकि मार्जिन गाइडेंस कम है, लेकिन लंबी अवधि के लिए ऑर्डर की स्थिति मजबूत है, इसलिए धैर्य रखें।"
-advisor_opportunity_en:   "Proactively reach out to clients holding this stock to explain the difference between short-term margin pressure and long-term structural growth."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और उन्हें शॉर्ट-टर्म मार्जिन दबाव और लॉन्ग-टर्म स्ट्रक्चरल ग्रोथ के बीच का अंतर समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

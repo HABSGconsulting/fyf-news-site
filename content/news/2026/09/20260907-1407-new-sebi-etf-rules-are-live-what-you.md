@@ -34,10 +34,6 @@ action_command_hi:  "बाजार में उतार-चढ़ाव क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI's new ETF rules are now live, which should lead to tighter spreads and better price alignment with NAV. It is a positive step for transparency in your ETF holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI के नए ETF नियम अब लागू हो गए हैं, जिससे NAV और मार्केट प्राइस के बीच का अंतर कम होगा। यह आपके ETF निवेश के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to educate clients on why ETFs are becoming more efficient and reliable for long-term core portfolio building."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि ETF अब लॉन्ग-टर्म पोर्टफोलियो के लिए और भी अधिक कुशल और विश्वसनीय क्यों हो गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

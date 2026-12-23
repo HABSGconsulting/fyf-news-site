@@ -33,10 +33,6 @@ action_command_hi:  "अपनी संपत्ति की बिक्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are planning to reinvest your property sale proceeds, you can utilize Section 54 for under-construction units. Just ensure the three-year timeline is strictly met to avoid tax complications."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि यदि आप अपनी संपत्ति की बिक्री से प्राप्त राशि को फिर से निवेश करने की योजना बना रहे हैं, तो आप अंडर-कंस्ट्रक्शन यूनिट्स के लिए Section 54 का लाभ उठा सकते हैं। बस यह सुनिश्चित करें कि tax संबंधी जटिलताओं से बचने के लिए तीन साल की समय सीमा का सख्ती से पालन किया जाए।"
-advisor_opportunity_en:   "Use this to initiate tax-planning conversations with clients who have recently liquidated real estate assets. Help them structure their reinvestment to maximize tax efficiency."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ tax-planning पर चर्चा शुरू करने के लिए करें जिन्होंने हाल ही में real estate संपत्तियों को बेचा है। उन्हें tax दक्षता को अधिकतम करने के लिए अपने पुनर्निवेश को व्यवस्थित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "HUF बनाने से पहले किसी टै
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some interest in HUF structures recently. It is important to remember that it is not a 'shortcut' and comes with significant legal complexities."
-advisor_talking_point_hi: "मैंने हाल ही में HUF स्ट्रक्चर में कुछ रुचि देखी है। यह याद रखना महत्वपूर्ण है कि यह कोई 'शॉर्टकट' नहीं है और इसके साथ महत्वपूर्ण कानूनी जटिलताएं जुड़ी होती हैं।"
-advisor_opportunity_en:   "Use this to position yourself as a holistic planner who prevents clients from making costly tax errors."
-advisor_opportunity_hi:   "इसका उपयोग खुद को एक होलिस्टिक प्लानर के रूप में स्थापित करने के लिए करें जो क्लाइंट्स को महंगी टैक्स गलतियां करने से बचाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

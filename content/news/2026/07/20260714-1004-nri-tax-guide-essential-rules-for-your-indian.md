@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on NRI taxation. It covers important updates on capital gains and mutual fund rules that may affect your Indian holdings."
-advisor_talking_point_hi: "मैं NRI टैक्स पर यह गाइड साझा करना चाहता था। इसमें कैपिटल गेन्स और mutual fund नियमों पर महत्वपूर्ण अपडेट शामिल हैं जो आपकी भारतीय होल्डिंग्स को प्रभावित कर सकते हैं।"
-advisor_opportunity_en:   "Reach out to NRI clients to offer a portfolio tax-audit to ensure compliance with the latest regulations."
-advisor_opportunity_hi:   "नवीनतम नियमों के अनुपालन को सुनिश्चित करने के लिए पोर्टफोलियो टैक्स-ऑडिट की पेशकश करने के लिए NRI क्लाइंट्स से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

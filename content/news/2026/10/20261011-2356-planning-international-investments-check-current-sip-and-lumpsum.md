@@ -34,10 +34,6 @@ action_command_hi:  "कोई भी SIP या लम्प-सम निव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that international fund availability remains restricted. Please check with me before attempting any new SIPs in these funds to avoid transaction failures."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि international funds में निवेश अभी भी सीमित है। किसी भी नए SIP या निवेश से पहले मुझसे संपर्क करें ताकि ट्रांजेक्शन फेल न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss alternative domestic diversification strategies with clients who are unable to access international funds."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ घरेलू डाइवर्सिफिकेशन रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें जो international funds में निवेश नहीं कर पा रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

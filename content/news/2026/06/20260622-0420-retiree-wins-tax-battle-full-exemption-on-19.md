@@ -34,10 +34,6 @@ action_command_hi:  "अपने रिटायरमेंट बेनिफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that provides clarity on tax exemptions for leave encashment. This is a positive development for your retirement tax planning."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले के बारे में बताना चाहता था जो लीव एनकैशमेंट पर टैक्स छूट को लेकर स्पष्टता देता है। यह आपकी रिटायरमेंट टैक्स प्लानिंग के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this case to initiate retirement planning reviews with clients nearing retirement to ensure their tax efficiency is optimized."
-advisor_opportunity_hi:   "इस केस का उपयोग उन क्लाइंट्स के साथ रिटायरमेंट प्लानिंग की समीक्षा शुरू करने के लिए करें जो रिटायरमेंट के करीब हैं, ताकि उनकी टैक्स एफिशिएंसी को बेहतर बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

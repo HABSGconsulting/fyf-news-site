@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपने रिवाइज्ड ITR के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this ITAT ruling; it provides much-needed clarity for investors who were worried about losing their tax-loss carry-forward benefits after revising their returns."
-advisor_talking_point_hi: "मैं इस ITAT फैसले के बारे में बताना चाहता था; यह उन निवेशकों के लिए बहुत जरूरी स्पष्टता प्रदान करता है जो अपना रिटर्न रिवाइज करने के बाद टैक्स-लॉस कैरी-फॉरवर्ड लाभ खोने को लेकर चिंतित थे।"
-advisor_opportunity_en:   "Reach out to clients with significant trading activity to ensure they are correctly reporting and carrying forward losses to optimize their tax liability."
-advisor_opportunity_hi:   "जिन क्लाइंट्स की ट्रेडिंग एक्टिविटी अधिक है, उनसे संपर्क करें ताकि यह सुनिश्चित हो सके कि वे अपनी टैक्स देनदारी को कम करने के लिए नुकसान को सही ढंग से रिपोर्ट और कैरी-फॉरवर्ड कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

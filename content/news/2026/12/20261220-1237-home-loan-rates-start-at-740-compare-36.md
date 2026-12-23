@@ -32,10 +32,6 @@ action_command_hi:  "बैलेंस ट्रांसफर करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that home loan rates are currently starting at 7.40%. If you are considering a new property or looking to refinance, it is a good time to review your options."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि होम लोन की दरें अभी 7.40% से शुरू हो रही हैं। यदि आप नई प्रॉपर्टी लेने की सोच रहे हैं या लोन रिफाइनेंस करना चाहते हैं, तो यह अपने विकल्पों की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Proactively reach out to clients with high-interest floating rate loans to discuss potential savings through refinancing."
-advisor_opportunity_hi:   "जिन ग्राहकों के पास उच्च ब्याज दर वाले फ्लोटिंग लोन हैं, उनसे संपर्क करें और रिफाइनेंसिंग के जरिए संभावित बचत पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

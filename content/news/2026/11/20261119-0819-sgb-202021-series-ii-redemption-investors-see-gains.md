@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो लक्ष
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the SGB 2020-21 Series II redemption window opening, we should discuss if booking these profits aligns with your current financial goals."
-advisor_talking_point_hi: "SGB 2020-21 सीरीज II रिडेम्पशन विंडो खुलने के साथ, हमें यह चर्चा करनी चाहिए कि क्या इस मुनाफे को बुक करना आपके वर्तमान वित्तीय लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "This is a perfect time to discuss reinvestment strategies for the redeemed capital, potentially into equity mutual funds or balanced advantage funds."
-advisor_opportunity_hi:   "रिडीम की गई पूंजी को फिर से निवेश करने की रणनीतियों पर चर्चा करने का यह सही समय है, जिसे इक्विटी mutual fund या balanced advantage fund में निवेश किया जा सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

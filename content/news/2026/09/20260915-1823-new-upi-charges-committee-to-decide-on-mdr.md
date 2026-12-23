@@ -35,10 +35,6 @@ action_command_hi:  "आधिकारिक घोषणाओं पर न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm keeping an eye on the upcoming UPI MDR decision. While it's still under discussion, it might impact how we handle large digital payments in the future."
-advisor_talking_point_hi: "मैं UPI MDR पर आने वाले फैसले पर नजर रख रहा हूँ। हालांकि अभी यह चर्चा के चरण में है, लेकिन भविष्य में यह हमारे बड़े डिजिटल पेमेंट करने के तरीके को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Educate business owner clients on potential cost implications and help them optimize their payment gateway strategies."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स को संभावित लागत के बारे में शिक्षित करें और उन्हें अपनी पेमेंट गेटवे रणनीतियों को बेहतर बनाने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

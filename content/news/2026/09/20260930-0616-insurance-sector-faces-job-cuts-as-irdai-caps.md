@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा इंश्योरें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent IRDAI commission caps, which are causing significant restructuring in the insurance brokerage space. If you are involved in this sector, it is a good time to audit your operational costs and long-term sustainability."
-advisor_talking_point_hi: "मैं आपका ध्यान IRDAI के हालिया कमीशन कैप नियमों की ओर दिलाना चाहता हूँ, जिससे इंश्योरेंस ब्रोकिंग सेक्टर में काफी बदलाव आ रहे हैं। यदि आप इस क्षेत्र में हैं, तो यह अपने ऑपरेशनल खर्चों और लॉन्ग-टर्म सस्टेनेबिलिटी की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this regulatory shift to consult with insurance business owners on optimizing their cost structures and diversifying their revenue streams beyond traditional commissions."
-advisor_opportunity_hi:   "इस रेगुलेटरी बदलाव का उपयोग इंश्योरेंस बिजनेस मालिकों को उनके ऑपरेशनल खर्चों को ऑप्टिमाइज़ करने और पारंपरिक कमीशन के अलावा रेवेन्यू के अन्य स्रोत तलाशने में सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

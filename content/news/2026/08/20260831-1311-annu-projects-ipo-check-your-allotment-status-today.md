@@ -35,10 +35,6 @@ action_command_hi:  "अपने PAN या एप्लीकेशन नं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the Annu Projects IPO allotment is expected today. If you applied, please check your status on the registrar's portal."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Annu Projects IPO का अलॉटमेंट आज आने की उम्मीद है। यदि आपने आवेदन किया है, तो कृपया रजिस्ट्रार के पोर्टल पर अपना स्टेटस चेक कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's overall IPO strategy and ensure their portfolio remains balanced regardless of the allotment outcome."
-advisor_opportunity_hi:   "इसे क्लाइंट की ओवरऑल IPO रणनीति पर चर्चा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि अलॉटमेंट के परिणाम चाहे जो भी हों, उनका पोर्टफोलियो संतुलित रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

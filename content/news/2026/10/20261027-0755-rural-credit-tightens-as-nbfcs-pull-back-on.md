@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप प्रभावित क्षेत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that credit conditions in rural markets are tightening due to monsoon-led repayment risks. If your business has significant exposure to these regions, let's review your liquidity buffers."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि मानसून के कारण ग्रामीण क्षेत्रों में लोन रिपेमेंट का जोखिम बढ़ गया है, जिससे NBFCs ने ऋण वितरण सख्त कर दिया है। यदि आपके व्यवसाय का इन क्षेत्रों में एक्सपोजर है, तो आइए आपके लिक्विडिटी बफर की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to advise business owners on maintaining higher emergency cash reserves and diversifying their credit sources beyond NBFCs."
-advisor_opportunity_hi:   "इसका उपयोग बिजनेस ओनर को आपातकालीन कैश रिजर्व बनाए रखने और NBFCs के अलावा अन्य क्रेडिट स्रोतों में विविधता लाने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

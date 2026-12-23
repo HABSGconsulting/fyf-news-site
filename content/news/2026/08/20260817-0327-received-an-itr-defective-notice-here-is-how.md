@@ -34,10 +34,6 @@ action_command_hi:  "Income tax पोर्टल पर लॉग इन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you receive a Section 139(9) notice, please don't ignore it. It usually just requires a simple correction on the portal within 15 days to keep your filing valid."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आपको Section 139(9) का नोटिस मिलता है, तो कृपया उसे अनदेखा न करें। यह आमतौर पर केवल पोर्टल पर 15 दिनों के भीतर एक साधारण सुधार की मांग करता है ताकि आपकी फाइलिंग वैध बनी रहे।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a 'Tax Health Check' service to your clients, ensuring their ITR filings are error-free and compliant."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को 'Tax Health Check' सेवा प्रदान करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनकी ITR फाइलिंग त्रुटि-मुक्त और compliant है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

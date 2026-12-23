@@ -34,10 +34,6 @@ action_command_hi:  "आयात-प्रधान क्षेत्रों
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI is actively managing currency volatility to keep the rupee stable. This is a sign of a proactive central bank and shouldn't impact your long-term equity strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI रुपये को स्थिर रखने के लिए मुद्रा में उतार-चढ़ाव को सक्रिय रूप से प्रबंधित कर रहा है। यह एक सक्रिय केंद्रीय बैंक का संकेत है और इससे आपकी दीर्घकालिक इक्विटी रणनीति पर कोई असर नहीं पड़ना चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of geographic diversification in portfolios to hedge against currency risk."
-advisor_opportunity_hi:   "मुद्रा जोखिम से बचाव के लिए पोर्टफोलियो में भौगोलिक विविधीकरण के महत्व पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

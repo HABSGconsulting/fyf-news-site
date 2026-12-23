@@ -35,10 +35,6 @@ action_command_hi:  "इन नए प्लान्स पर विचार 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that LIC is launching three new plans on 19 October. If you are currently reviewing your retirement or health protection needs, let's discuss if these align with your goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि LIC 19 अक्टूबर को तीन नए प्लान लॉन्च कर रहा है। यदि आप अपनी रिटायरमेंट या हेल्थ प्रोटेक्शन की जरूरतों की समीक्षा कर रहे हैं, तो आइए चर्चा करें कि क्या ये आपके लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this launch as a trigger to conduct a comprehensive insurance audit for your clients to identify gaps in their current protection portfolio."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग अपने क्लाइंट्स के लिए एक व्यापक इंश्योरेंस ऑडिट करने के अवसर के रूप में करें, ताकि उनके मौजूदा प्रोटेक्शन पोर्टफोलियो में कमियों की पहचान की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

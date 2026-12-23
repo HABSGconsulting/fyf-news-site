@@ -33,10 +33,6 @@ action_command_hi:  "रीबैलेंसिंग शुरू होने
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming MSCI index rebalancing. This usually leads to short-term volatility in specific stocks."
-advisor_talking_point_hi: "मैं आगामी MSCI इंडेक्स रीबैलेंसिंग के बारे में आपको बताना चाहता था। इससे आमतौर पर कुछ स्टॉक्स में शॉर्ट-टर्म वोलैटिलिटी देखने को मिलती है।"
-advisor_opportunity_en:   "Educate clients on how passive inflows work and why index funds might see temporary tracking deviations."
-advisor_opportunity_hi:   "क्लाइंट्स को समझाएं कि पैसिव इनफ्लो कैसे काम करते हैं और इंडेक्स फंड्स में अस्थायी ट्रैकिंग डेविएशन क्यों हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

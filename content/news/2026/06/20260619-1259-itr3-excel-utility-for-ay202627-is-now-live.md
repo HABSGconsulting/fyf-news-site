@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक ई-फाइलिंग पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the ITR-3 utility is now available. If you have business income, let's start gathering your documents early to ensure a smooth filing process."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि ITR-3 यूटिलिटी अब उपलब्ध है। यदि आपकी व्यावसायिक आय है, तो आइए फाइलिंग प्रक्रिया को सुचारू बनाने के लिए अभी से अपने दस्तावेज जुटाना शुरू करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to your business owner clients and offer assistance with tax documentation, positioning yourself as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे अपने व्यावसायिक क्लाइंट्स से संपर्क करने के एक अवसर के रूप में उपयोग करें और उन्हें टैक्स डॉक्यूमेंटेशन में सहायता प्रदान करें, जिससे आप एक व्यापक वित्तीय भागीदार के रूप में अपनी पहचान बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

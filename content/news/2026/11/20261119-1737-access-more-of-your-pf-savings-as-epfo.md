@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान PF बैलेंस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that the EPFO has lowered the minimum balance requirement for withdrawals to 10%. This provides you with greater flexibility to access your funds during emergencies."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO ने निकासी के लिए न्यूनतम बैलेंस की आवश्यकता को घटाकर 10% कर दिया है। यह आपको आपातकालीन स्थिति में अपने फंड तक पहुँचने के लिए अधिक लचीलापन प्रदान करता है।"
-advisor_opportunity_en:   "Use this update to initiate a conversation about retirement planning and the importance of not dipping into long-term savings unless absolutely necessary."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के लिए करें और क्लाइंट्स को समझाएं कि जब तक बहुत जरूरी न हो, अपनी लंबी अवधि की बचत को न निकालें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

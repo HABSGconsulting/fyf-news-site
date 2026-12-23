@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the requirement to link Aadhaar with your bank account for Direct Benefit Transfer. It is a simple but necessary step to avoid any disruption in government payments."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप Direct Benefit Transfer के लिए Aadhaar को बैंक अकाउंट से लिंक करने की आवश्यकता के बारे में जानते हैं। सरकारी भुगतान में किसी भी रुकावट से बचने के लिए यह एक सरल लेकिन आवश्यक कदम है।"
-advisor_opportunity_en:   "Assist your clients in navigating these administrative requirements to build trust and demonstrate value beyond investment advice."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को इन प्रशासनिक आवश्यकताओं को पूरा करने में सहायता करें ताकि विश्वास बढ़े और निवेश सलाह से परे आपका महत्व साबित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

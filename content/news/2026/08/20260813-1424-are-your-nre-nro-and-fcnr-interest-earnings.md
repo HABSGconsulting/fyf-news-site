@@ -34,10 +34,6 @@ action_command_hi:  "अपने अकाउंट के प्रकार �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify the tax treatment of your NRE/NRO accounts to ensure your tax planning is accurate. Let's review your interest income disclosures."
-advisor_talking_point_hi: "मैं आपके NRE/NRO खातों पर टैक्स के नियमों को स्पष्ट करना चाहता था ताकि आपकी टैक्स प्लानिंग सटीक रहे। आइए आपकी ब्याज आय के खुलासों की समीक्षा करें।"
-advisor_opportunity_en:   "Offer a tax-compliance audit for NRI clients to ensure their Indian income reporting is error-free."
-advisor_opportunity_hi:   "NRI क्लाइंट्स के लिए टैक्स-अनुपालन ऑडिट की पेशकश करें ताकि यह सुनिश्चित हो सके कि उनकी भारतीय आय की रिपोर्टिंग त्रुटिहीन है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

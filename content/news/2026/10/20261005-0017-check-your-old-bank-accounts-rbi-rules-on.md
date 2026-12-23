@@ -35,10 +35,6 @@ action_command_hi:  "अपने पुराने बैंक अकाउ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the latest RBI guidelines on dormant accounts. It is a good time to consolidate your old, unused bank accounts to avoid unnecessary KYC hassles later."
-advisor_talking_point_hi: "मैं आपको RBI के निष्क्रिय खातों (dormant accounts) पर आए नए नियमों के बारे में बताना चाहता था। अपने पुराने और इस्तेमाल न होने वाले बैंक खातों को बंद करना या अपडेट करना एक अच्छा विचार है ताकि बाद में KYC की परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their financial life. Offer to assist them in closing redundant accounts and streamlining their portfolio."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ जुड़ने के एक मौके के रूप में इस्तेमाल करें। उन्हें अपने अनावश्यक बैंक खातों को बंद करने और अपने पोर्टफोलियो को व्यवस्थित करने में मदद करने का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने नए नियोक्ता को Form 12
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to switch jobs, please remember to submit Form 12B to your new employer. It prevents a significant tax shortfall at the end of the year."
-advisor_talking_point_hi: "यदि आप नौकरी बदलने की योजना बना रहे हैं, तो कृपया अपने नए नियोक्ता को Form 12B जमा करना याद रखें। यह साल के अंत में होने वाली बड़ी टैक्स कमी को रोकता है।"
-advisor_opportunity_en:   "Proactively reach out to clients who have recently switched jobs to ensure they have filed Form 12B, adding value beyond just investment advice."
-advisor_opportunity_hi:   "हाल ही में नौकरी बदलने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि यह सुनिश्चित हो सके कि उन्होंने Form 12B फाइल किया है, यह निवेश सलाह से परे एक अतिरिक्त वैल्यू है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

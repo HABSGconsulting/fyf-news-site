@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले ITR फाइलिंग औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight this ITAT ruling regarding tax-free bonds. If you hold these in your portfolio, let's verify that your tax filings are accurate."
-advisor_talking_point_hi: "मैं tax-free bonds से संबंधित ITAT के इस फैसले के बारे में बताना चाहता था। यदि आपके पोर्टफोलियो में ये बॉन्ड्स हैं, तो आइए सुनिश्चित करें कि आपकी टैक्स फाइलिंग सही है।"
-advisor_opportunity_en:   "Proactively reach out to all HNI and senior citizen clients holding tax-free bonds to audit their tax filings."
-advisor_opportunity_hi:   "tax-free bonds रखने वाले सभी HNI और सीनियर सिटीजन क्लाइंट्स से संपर्क करें और उनकी टैक्स फाइलिंग का ऑडिट करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

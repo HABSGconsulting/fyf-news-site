@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that IRDAI has tightened ownership norms for insurance companies. This is a positive step for corporate governance, though it may impact how promoter groups manage their stakes."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि IRDAI ने बीमा कंपनियों के लिए स्वामित्व नियमों को और सख्त कर दिया है। यह कॉर्पोरेट गवर्नेंस के लिए एक अच्छा कदम है, जो लंबी अवधि में निवेशकों के लिए फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this update to discuss the importance of corporate governance with clients holding insurance stocks."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ कॉर्पोरेट गवर्नेंस के महत्व पर चर्चा करने के लिए करें जिनके पास बीमा कंपनियों के शेयर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

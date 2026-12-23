@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in the automotive software space following KPIT's guidance. It's a good time to ensure your portfolio isn't over-exposed to a single sub-sector."
-advisor_talking_point_hi: "KPIT की गाइडेंस के बाद ऑटोमोटिव सॉफ्टवेयर सेक्टर में आई हालिया अस्थिरता पर मैं आपका ध्यान दिलाना चाहता था। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो किसी एक सेक्टर पर बहुत अधिक निर्भर न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance client portfolios that have become overweight in IT/Engineering services."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पोर्टफोलियो में IT और इंजीनियरिंग सर्विसेज का वेटेज बहुत अधिक हो गया है, उनके पोर्टफोलियो को रीबैलेंस करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

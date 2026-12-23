@@ -33,10 +33,6 @@ action_command_hi:  "यह मूल्यांकन करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a recent update on tax clubbing provisions that could be beneficial for your family's tax planning strategy."
-advisor_talking_point_hi: "मैं टैक्स क्लबिंग प्रावधानों पर एक हालिया अपडेट साझा करना चाहता था जो आपके परिवार की टैक्स प्लानिंग रणनीति के लिए फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this insight to initiate a family wealth planning discussion with your HNI clients to optimize their tax efficiency."
-advisor_opportunity_hi:   "अपने HNI क्लाइंट्स के साथ उनकी टैक्स दक्षता को अनुकूलित करने के लिए पारिवारिक धन योजना (family wealth planning) पर चर्चा शुरू करने के लिए इस जानकारी का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "IPO में आवेदन करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Advit Jewels IPO opens tomorrow with high grey market interest. Please ensure you only apply if it aligns with your risk profile and long-term asset allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Advit Jewels का IPO कल खुल रहा है और इसमें काफी चर्चा है। कृपया तभी आवेदन करें यदि यह आपके रिस्क प्रोफाइल और लॉन्ग-टर्म पोर्टफोलियो के अनुकूल हो।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between listing gains and fundamental value in IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO में लिस्टिंग गेन्स और फंडामेंटल वैल्यू के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

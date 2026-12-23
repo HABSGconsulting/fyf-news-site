@@ -34,10 +34,6 @@ action_command_hi:  "अपने NPS अकाउंट में लॉग इ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that PFRDA is standardizing NPS scheme names. Your portfolio remains secure, but you might notice name changes in your NPS statement over the next month."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि PFRDA NPS स्कीम के नामों को मानकीकृत (standardize) कर रहा है। आपका पोर्टफोलियो सुरक्षित है, लेकिन आप अगले एक महीने में अपने NPS स्टेटमेंट में स्कीम के नामों में बदलाव देख सकते हैं।"
-advisor_opportunity_en:   "Reach out to NPS clients to offer a portfolio review, ensuring their asset allocation still aligns with their retirement goals."
-advisor_opportunity_hi:   "अपने NPS क्लाइंट्स से संपर्क करें और उन्हें पोर्टफोलियो रिव्यू की पेशकश करें, ताकि यह सुनिश्चित हो सके कि उनका एसेट एलोकेशन अभी भी उनके रिटायरमेंट लक्ष्यों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising oil prices are putting pressure on bond yields. We are monitoring your debt portfolio's duration to ensure it remains aligned with your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि तेल की बढ़ती कीमतों का बॉन्ड यील्ड पर दबाव है। हम आपके डेट पोर्टफोलियो की ड्यूरेशन पर नजर रख रहे हैं ताकि यह आपके रिस्क प्रोफाइल के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of dynamic bond funds or liquid funds for clients concerned about interest rate risk."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन ग्राहकों के साथ डायनामिक बॉन्ड फंड या लिक्विड फंड के लाभों पर चर्चा करने के लिए करें जो ब्याज दर जोखिम को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

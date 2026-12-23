@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that EPFO has simplified balance tracking via WhatsApp. It is a good practice to keep your retirement accounts updated and monitored."
-advisor_talking_point_hi: "एक छोटी सी जानकारी कि EPFO ने WhatsApp के जरिए बैलेंस चेक करना आसान बना दिया है। अपने रिटायरमेंट अकाउंट्स को ट्रैक करना एक अच्छी आदत है।"
-advisor_opportunity_en:   "This is a great 'value-add' tip to share with clients to build trust and demonstrate that you keep them updated on all financial tools."
-advisor_opportunity_hi:   "यह ग्राहकों के साथ साझा करने के लिए एक बेहतरीन 'वैल्यू-ऐड' टिप है, जिससे भरोसा बढ़ता है और यह दिखता है कि आप उन्हें सभी वित्तीय साधनों के बारे में अपडेट रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

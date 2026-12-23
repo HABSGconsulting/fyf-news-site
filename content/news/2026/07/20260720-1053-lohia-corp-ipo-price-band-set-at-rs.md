@@ -34,10 +34,6 @@ action_command_hi:  "IPO में आवेदन करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Lohia Corp IPO price band has been announced. Please review the offer document if you are considering participating in this primary market issue."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Lohia Corp IPO का प्राइस बैंड घोषित कर दिया गया है। यदि आप इस प्राइमरी मार्केट इश्यू में भाग लेने पर विचार कर रहे हैं, तो कृपया ऑफर डॉक्यूमेंट को ध्यान से पढ़ें।"
-advisor_opportunity_en:   "Use this launch to discuss the role of IPOs in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ एक डायवर्सिफाइड पोर्टफोलियो में IPO की भूमिका पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

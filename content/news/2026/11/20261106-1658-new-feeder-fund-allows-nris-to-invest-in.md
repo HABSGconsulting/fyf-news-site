@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप एक NRI निवेशक हैं �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our NRI clients—you now have a streamlined route to invest in the Parag Parikh Flexi Cap Fund via their new GIFT City feeder fund."
-advisor_talking_point_hi: "हमारे NRI क्लाइंट्स के लिए अच्छी खबर है—अब आपके पास उनके नए GIFT City फीडर फंड के माध्यम से Parag Parikh Flexi Cap Fund में निवेश करने का एक सरल रास्ता है।"
-advisor_opportunity_en:   "Reach out to your NRI client base to discuss this new avenue for accessing high-performing domestic equity funds."
-advisor_opportunity_hi:   "उच्च प्रदर्शन करने वाले घरेलू इक्विटी फंडों तक पहुँचने के इस नए रास्ते पर चर्चा करने के लिए अपने NRI क्लाइंट्स से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "ब्यूरो से अपनी क्रेडि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I recommend checking your credit report periodically to ensure there are no errors that could affect your borrowing capacity. It's a simple step that can save you significant interest costs."
-advisor_talking_point_hi: "मैं सलाह देता हूं कि आप समय-समय पर अपनी क्रेडिट रिपोर्ट की जांच करें ताकि यह सुनिश्चित हो सके कि ऐसी कोई त्रुटि नहीं है जो आपकी उधार लेने की क्षमता को प्रभावित कर सके। यह एक सरल कदम है जो आपको महत्वपूर्ण ब्याज लागतों से बचा सकता है।"
-advisor_opportunity_en:   "Offer a complimentary 'credit health check' to your clients to build trust and identify potential financing needs before they approach banks."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को विश्वास बनाने और बैंकों से संपर्क करने से पहले संभावित फाइनेंसिंग जरूरतों की पहचान करने के लिए एक मानार्थ 'क्रेडिट हेल्थ चेक' प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

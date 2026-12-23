@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के पोस्ट-IPO कर्ज प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Jio Platforms is prioritizing debt reduction ahead of its IPO, which is a positive signal for long-term stability. This deleveraging could free up cash flow for future tech-led growth."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Jio Platforms अपने IPO से पहले कर्ज कम करने को प्राथमिकता दे रही है, जो लॉन्ग-टर्म स्थिरता के लिए एक सकारात्मक संकेत है। यह कदम भविष्य में टेक-आधारित विकास के लिए कैश फ्लो को मुक्त कर सकता है।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the importance of balance sheet strength when evaluating IPOs with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ IPO का मूल्यांकन करते समय बैलेंस शीट की मजबूती के महत्व पर चर्चा करने के लिए इसे एक विषय के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

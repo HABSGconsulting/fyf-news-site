@@ -34,10 +34,6 @@ action_command_hi:  "अपनी SIP को अनुशासन के सा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is actively cracking down on front-running cases. This is a positive sign for the safety of your mutual fund investments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI front-running मामलों पर सख्ती से कार्रवाई कर रहा है। यह आपके mutual fund निवेश की सुरक्षा के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this to reassure clients about the robustness of the Indian regulatory framework and the safety of their long-term portfolio."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को भारतीय नियामक ढांचे की मजबूती और उनके long-term portfolio की सुरक्षा के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

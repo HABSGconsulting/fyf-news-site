@@ -31,10 +31,6 @@ action_command_hi:  "अपने पंजीकृत मोबाइल न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to ensure you are aware that the latest PM Kisan installment has been released today for eligible beneficiaries."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप अवगत रहें कि पात्र लाभार्थियों के लिए PM Kisan की नवीनतम किस्त आज जारी कर दी गई है।"
-advisor_opportunity_en:   "Use this as a touchpoint to verify if your rural or MSME clients have received their benefits and assist them with portal navigation if needed."
-advisor_opportunity_hi:   "इसका उपयोग यह जांचने के लिए करें कि क्या आपके ग्रामीण या MSME ग्राहकों को उनका लाभ मिला है और यदि आवश्यक हो तो पोर्टल नेविगेशन में उनकी सहायता करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

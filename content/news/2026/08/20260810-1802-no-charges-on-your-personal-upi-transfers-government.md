@@ -35,10 +35,6 @@ action_command_hi:  "बिना किसी चिंता के अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "There is a lot of noise regarding UPI charges. I wanted to clarify that your daily transactions remain free, so please ignore any viral messages suggesting otherwise."
-advisor_talking_point_hi: "UPI शुल्क को लेकर काफी अफवाहें चल रही हैं। मैं स्पष्ट करना चाहता हूँ कि आपके दैनिक ट्रांजेक्शन पूरी तरह मुफ्त हैं, इसलिए ऐसी किसी भी वायरल मैसेज पर ध्यान न दें।"
-advisor_opportunity_en:   "Use this to position yourself as a reliable source of truth for your clients, cutting through the noise of social media."
-advisor_opportunity_hi:   "इसका उपयोग अपने ग्राहकों के लिए एक विश्वसनीय स्रोत के रूप में खुद को स्थापित करने के लिए करें, ताकि वे सोशल मीडिया की अफवाहों से दूर रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

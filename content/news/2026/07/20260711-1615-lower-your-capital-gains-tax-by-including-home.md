@@ -34,10 +34,6 @@ action_command_hi:  "अपना रिटर्न फाइल करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that allows you to include home loan interest in your property's acquisition cost. This could significantly lower your capital gains tax liability when you sell your property."
-advisor_talking_point_hi: "मैं एक हालिया ITAT फैसले के बारे में बताना चाहता था, जो आपको अपनी संपत्ति की cost of acquisition में होम लोन ब्याज को शामिल करने की अनुमति देता है। इससे संपत्ति बेचते समय आपकी capital gains tax देनदारी काफी कम हो सकती है।"
-advisor_opportunity_en:   "Proactively reach out to clients who have recently sold or are planning to sell property to help them optimize their tax liability using this new ruling."
-advisor_opportunity_hi:   "हाल ही में संपत्ति बेचने वाले या बेचने की योजना बना रहे ग्राहकों से सक्रिय रूप से संपर्क करें और इस नए फैसले का उपयोग करके उनकी टैक्स देनदारी को अनुकूलित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

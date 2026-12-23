@@ -35,10 +35,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have any crypto holdings, ensure your tax disclosures are accurate this year. The tax department is strictly monitoring VDA transactions."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आपके पास कोई क्रिप्टो होल्डिंग्स हैं, तो इस वर्ष अपना टैक्स डिस्क्लोजर सही रखें। टैक्स विभाग VDA ट्रांजेक्शन पर कड़ी नजर रख रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall asset allocation and ensure their tax filings are clean across all asset classes."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप अपने क्लाइंट के कुल एसेट एलोकेशन की समीक्षा कर सकें और सुनिश्चित करें कि उनके सभी एसेट क्लास के टैक्स फाइलिंग सही हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

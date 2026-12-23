@@ -32,10 +32,6 @@ action_command_hi:  "अपने अकाउंट में लॉग इन 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Binance has resumed withdrawals for major tokens. If you had exposure there, please check your account status today."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Binance ने प्रमुख टोकन्स के लिए विड्रॉल फिर से शुरू कर दिए हैं। यदि आपका वहां कोई एक्सपोजर था, तो कृपया आज ही अपने अकाउंट का स्टेटस चेक करें।"
-advisor_opportunity_en:   "Use this as a conversation starter on the importance of cold storage and platform diversification for crypto assets."
-advisor_opportunity_hi:   "इसे क्रिप्टो एसेट्स के लिए कोल्ड स्टोरेज और प्लेटफॉर्म डाइवर्सिफिकेशन के महत्व पर चर्चा शुरू करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

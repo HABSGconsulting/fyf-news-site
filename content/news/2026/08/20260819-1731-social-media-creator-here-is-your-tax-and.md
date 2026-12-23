@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रांड कोलैबोरेश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the tax filing season here, I wanted to ensure your creator income is being reported correctly. Let's make sure your GST and ITR filings are aligned to avoid any scrutiny."
-advisor_talking_point_hi: "टैक्स फाइलिंग का सीजन आ गया है, मैं यह सुनिश्चित करना चाहता था कि आपकी क्रिएटर आय का सही विवरण दिया जा रहा है। आइए सुनिश्चित करें कि आपकी GST और ITR फाइलिंग सही है ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Reach out to young clients in the digital space to offer tax advisory services and help them structure their income efficiently."
-advisor_opportunity_hi:   "डिजिटल क्षेत्र के युवा ग्राहकों से संपर्क करें और उन्हें टैक्स एडवाइजरी सेवाएं प्रदान करें ताकि वे अपनी आय को बेहतर तरीके से व्यवस्थित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

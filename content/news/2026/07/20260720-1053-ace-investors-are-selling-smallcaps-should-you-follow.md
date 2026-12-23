@@ -33,10 +33,6 @@ action_command_hi:  "अपने स्मॉल-कैप एलोकेश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some big names are trimming their small-cap holdings. It's a good time for us to review your portfolio's risk profile to ensure it remains aligned with your goals."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ बड़े निवेशक अपनी स्मॉल-कैप होल्डिंग्स कम कर रहे हैं। यह आपके पोर्टफोलियो के रिस्क प्रोफाइल की समीक्षा करने का अच्छा समय है ताकि यह सुनिश्चित हो सके कि यह आपके लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Reach out to clients to review their small-cap exposure and suggest shifting excess gains to large-cap or hybrid funds for stability."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें और उनके स्मॉल-कैप एक्सपोजर की समीक्षा करें। स्थिरता के लिए अतिरिक्त मुनाफे को लार्ज-कैप या हाइब्रिड फंड में शिफ्ट करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

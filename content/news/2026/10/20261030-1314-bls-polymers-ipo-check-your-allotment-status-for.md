@@ -35,10 +35,6 @@ action_command_hi:  "अपना अलॉटमेंट स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the BLS Polymers IPO allotment is out today. Please check your status to plan your next steps regarding your portfolio."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि BLS Polymers IPO का अलॉटमेंट आज आ गया है। कृपया अपने पोर्टफोलियो के अगले कदम की योजना बनाने के लिए अपना स्टेटस चेक कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's risk appetite for SME/Mainboard IPOs and refine their future application strategy."
-advisor_opportunity_hi:   "इसे क्लाइंट के साथ SME/मेनबोर्ड IPO के लिए उनके जोखिम लेने की क्षमता पर चर्चा करने और उनकी भविष्य की आवेदन रणनीति को बेहतर बनाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

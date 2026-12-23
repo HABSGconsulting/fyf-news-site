@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा mutual fund distributor स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that NPS onboarding is now much simpler through the StAR NPS platform. If you've been considering adding NPS to your retirement bucket, we can now manage it seamlessly alongside your mutual fund portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि StAR NPS प्लेटफॉर्म के जरिए अब NPS में निवेश करना बहुत आसान हो गया है। यदि आप अपने रिटायरमेंट पोर्टफोलियो में NPS को शामिल करने पर विचार कर रहे हैं, तो अब हम इसे आपके mutual fund पोर्टफोलियो के साथ आसानी से मैनेज कर सकते हैं।"
-advisor_opportunity_en:   "Use this to consolidate client assets by offering NPS as a value-add service, deepening the relationship and increasing AUM stickiness."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के एसेट्स को एक जगह लाने के लिए करें। NPS को एक वैल्यू-ऐड सर्विस के रूप में पेश करें, जिससे क्लाइंट के साथ संबंध मजबूत होंगे और AUM में भी बढ़ोतरी होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

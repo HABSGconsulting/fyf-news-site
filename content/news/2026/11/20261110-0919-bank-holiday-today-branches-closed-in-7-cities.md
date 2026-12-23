@@ -33,10 +33,6 @@ action_command_hi:  "शाखा में जाने के बजाय ज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that bank branches are closed in several cities today. Please plan your financial transactions accordingly."
-advisor_talking_point_hi: "आपको बस यह सूचित करना था कि आज कई शहरों में बैंक शाखाएं बंद हैं। कृपया अपने वित्तीय लेनदेन की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "Encourage clients to shift to digital banking platforms for better efficiency, reducing their reliance on physical branch visits."
-advisor_opportunity_hi:   "ग्राहकों को बेहतर दक्षता के लिए डिजिटल बैंकिंग प्लेटफॉर्म पर शिफ्ट होने के लिए प्रोत्साहित करें, जिससे उनकी शाखाओं पर निर्भरता कम हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

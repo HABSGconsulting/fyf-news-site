@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के कॉर्पोरेट गव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the SEBI notice issued to Paytm regarding past disclosures. While the company is responding, it is a good time to review your exposure to this stock in light of governance standards."
-advisor_talking_point_hi: "मैं आपको Paytm को मिले SEBI नोटिस के बारे में सूचित करना चाहता था। कंपनी अपना जवाब दे रही है, लेकिन गवर्नेंस के मानकों को देखते हुए अपने पोर्टफोलियो में इस स्टॉक की हिस्सेदारी की समीक्षा करना उचित रहेगा।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss risk management and the importance of holding companies with transparent governance frameworks."
-advisor_opportunity_hi:   "इसे रिस्क मैनेजमेंट और पारदर्शी गवर्नेंस वाली कंपनियों में निवेश के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

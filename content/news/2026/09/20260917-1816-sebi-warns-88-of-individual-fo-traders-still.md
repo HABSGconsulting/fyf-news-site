@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ट्रेडिंग रणनीति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the latest SEBI data on F&O losses. It is a good time to review your portfolio and ensure your capital is allocated to wealth-building assets rather than speculative segments."
-advisor_talking_point_hi: "मैं SEBI के F&O नुकसान के आंकड़ों की ओर आपका ध्यान आकर्षित करना चाहता था। यह आपके पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने का सही समय है कि आपकी पूंजी वेल्थ क्रिएशन में लगी है, न कि सट्टेबाजी में।"
-advisor_opportunity_en:   "Use this data to pivot clients from speculative F&O trading toward disciplined SIPs and long-term equity portfolios."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स को सट्टा ट्रेडिंग से हटाकर अनुशासित SIP और लॉन्ग-टर्म इक्विटी पोर्टफोलियो की ओर ले जाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

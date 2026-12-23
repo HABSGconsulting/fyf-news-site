@@ -34,10 +34,6 @@ action_command_hi:  "अगर आपको जल्द ही इमरजे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your liquidity planning—the EPFO has simplified withdrawal rules. While this is helpful for emergencies, remember to prioritize your long-term retirement corpus."
-advisor_talking_point_hi: "आपकी लिक्विडिटी प्लानिंग के लिए एक अच्छी खबर है—EPFO ने विड्रॉल के नियमों को आसान बना दिया है। हालांकि यह इमरजेंसी के लिए मददगार है, लेकिन अपने रिटायरमेंट कॉर्पस को प्राथमिकता देना न भूलें।"
-advisor_opportunity_en:   "Use this to discuss the importance of maintaining a separate emergency fund so that clients don't have to dip into their retirement savings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को एक अलग इमरजेंसी फंड बनाने के महत्व के बारे में समझाने के लिए करें, ताकि उन्हें अपने रिटायरमेंट की बचत को न छेड़ना पड़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

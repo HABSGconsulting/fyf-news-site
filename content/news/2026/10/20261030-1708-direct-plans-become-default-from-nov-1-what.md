@@ -34,10 +34,6 @@ action_command_hi:  "दीर्घकालिक बचत को समझ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the upcoming change to direct plans as the default, I'm here to help you evaluate if your current portfolio strategy remains optimal."
-advisor_talking_point_hi: "Direct प्लान के डिफॉल्ट होने के आगामी बदलाव के साथ, मैं यह मूल्यांकन करने में आपकी मदद करने के लिए यहाँ हूँ कि क्या आपकी वर्तमान पोर्टफोलियो रणनीति इष्टतम है।"
-advisor_opportunity_en:   "Use this as an opportunity to demonstrate the value of your advisory services beyond just fund selection."
-advisor_opportunity_hi:   "इसे केवल फंड चयन से परे अपनी सलाहकार सेवाओं के मूल्य को प्रदर्शित करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

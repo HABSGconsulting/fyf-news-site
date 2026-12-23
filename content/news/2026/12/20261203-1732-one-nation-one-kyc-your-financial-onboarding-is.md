@@ -36,10 +36,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the government is moving toward a 'One Nation, One KYC' framework. It is a great time to ensure your KYC records are perfectly aligned across all your accounts."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि सरकार 'One Nation, One KYC' की दिशा में काम कर रही है। यह सही समय है कि आप अपने सभी खातों में अपने KYC रिकॉर्ड्स को अपडेट और सही करवा लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients and offer a 'KYC Health Check' to ensure their documentation is future-proof."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को 'KYC हेल्थ चेक' की सुविधा दें ताकि उनके दस्तावेज भविष्य के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में बैंकिंग स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent decline in FII ownership in HDFC Bank. While the stock's valuation is attractive, we are monitoring the post-merger execution closely."
-advisor_talking_point_hi: "मैं HDFC Bank में FII की हिस्सेदारी में हालिया गिरावट की ओर आपका ध्यान आकर्षित करना चाहता था। हालांकि stock का valuation आकर्षक है, हम merger के बाद के प्रदर्शन पर बारीकी से नज़र रख रहे हैं।"
-advisor_opportunity_en:   "Use this as a trigger to discuss portfolio diversification away from over-concentration in a single banking stock."
-advisor_opportunity_hi:   "इसे एक single बैंकिंग stock में अत्यधिक concentration से बचने और portfolio में विविधता लाने पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

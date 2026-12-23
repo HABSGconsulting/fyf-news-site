@@ -33,10 +33,6 @@ action_command_hi:  "IPO खुलने से पहले कंपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that Hero Motors is planning an IPO. It's a distinct entity from Hero MotoCorp, so we should review the financials carefully once the DRHP is out."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Hero Motors IPO लाने की योजना बना रही है। यह Hero MotoCorp से एक अलग इकाई है, इसलिए DRHP आने के बाद हमें इसके फाइनेंशियल्स की सावधानीपूर्वक समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this to engage clients interested in IPOs and discuss the importance of distinguishing between group companies."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ जुड़ने के लिए करें जो IPO में रुचि रखते हैं और ग्रुप कंपनियों के बीच अंतर करने के महत्व पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

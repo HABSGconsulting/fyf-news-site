@@ -35,10 +35,6 @@ action_command_hi:  "1 सितंबर से शुरू होने व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is updating the trading framework for Gold ETFs starting September 1. These changes are designed to make your trades more stable by introducing dynamic price bands."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI 1 सितंबर से Gold ETF के लिए ट्रेडिंग फ्रेमवर्क अपडेट कर रहा है। ये बदलाव डायनामिक प्राइस बैंड लाकर आपकी ट्रेडिंग को अधिक स्थिर बनाने के लिए हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the importance of liquidity and price discovery in ETFs, reinforcing the value of professional guidance in navigating regulatory changes."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को ETF में लिक्विडिटी और प्राइस डिस्कवरी के महत्व के बारे में शिक्षित करने के लिए करें, जिससे नियामक परिवर्तनों को समझने में पेशेवर मार्गदर्शन का मूल्य बढ़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

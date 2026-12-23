@@ -32,10 +32,6 @@ action_command_hi:  "अपने EPFO मेंबर पोर्टल पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that EPFO has launched a new Service History feature. It is a great time to help your clients consolidate their PF accounts for better retirement planning."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO ने एक नया सर्विस हिस्ट्री फीचर लॉन्च किया है। यह अपने क्लाइंट्स के PF अकाउंट्स को व्यवस्थित करने और रिटायरमेंट प्लानिंग को बेहतर बनाने का सही समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' retirement corpus and ensure their UAN is linked and updated."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के रिटायरमेंट कॉर्पस की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनका UAN लिंक और अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN से जुड़े किसी भी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to check for any old, inactive EPF accounts from your previous employers. It is a good practice to consolidate these into your current account to ensure your retirement corpus is fully tracked."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि आप अपने पिछले नियोक्ताओं के किसी भी पुराने, निष्क्रिय EPF खाते की जांच कर लें। अपने retirement corpus को पूरी तरह से ट्रैक करने के लिए इन्हें अपने वर्तमान खाते में consolidate करना एक अच्छी आदत है।"
-advisor_opportunity_en:   "Help clients consolidate their UANs and PF accounts as part of a comprehensive retirement planning review."
-advisor_opportunity_hi:   "Comprehensive retirement planning review के हिस्से के रूप में ग्राहकों को उनके UAN और PF खातों को consolidate करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

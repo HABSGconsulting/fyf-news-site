@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान रिटायरमे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share an update on the Unified Pension Scheme, which is now an optional framework available alongside the NPS for your retirement planning."
-advisor_talking_point_hi: "मैं आपको Unified Pension Scheme के बारे में एक अपडेट देना चाहता था, जो अब आपकी रिटायरमेंट प्लानिंग के लिए NPS के साथ एक वैकल्पिक ढांचे के रूप में उपलब्ध है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your clients' overall retirement strategy and ensure their NPS contributions are optimized."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की रिटायरमेंट रणनीति की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनके NPS योगदान पूरी तरह से अनुकूलित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "किसी भी ऐसी संस्था को प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI warning regarding social media investment scams. Please ensure you only transfer funds to verified entities and use the new SEBI tool to cross-check any suspicious payment details."
-advisor_talking_point_hi: "मैं आपको SEBI की हालिया चेतावनी के बारे में बताना चाहता था जो सोशल मीडिया पर चल रहे निवेश घोटालों के बारे में है। कृपया सुनिश्चित करें कि आप केवल वेरिफाइड संस्थाओं को ही फंड ट्रांसफर करें और किसी भी संदिग्ध पेमेंट डिटेल की जांच के लिए SEBI के नए टूल का उपयोग करें।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce your role as a trusted, regulated advisor versus anonymous social media 'gurus'. Offer to help clients verify any suspicious platforms they may have encountered."
-advisor_opportunity_hi:   "इसे एक भरोसेमंद और रेगुलेटेड सलाहकार के रूप में अपनी भूमिका को मजबूत करने के अवसर के रूप में उपयोग करें। अपने क्लाइंट्स को उन संदिग्ध प्लेटफॉर्म्स को वेरिफाई करने में मदद करें जिनका उन्होंने सामना किया हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

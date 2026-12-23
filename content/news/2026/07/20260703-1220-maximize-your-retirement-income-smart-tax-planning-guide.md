@@ -33,10 +33,6 @@ action_command_hi:  "ITR फाइल करने से पहले दोन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that tax planning for the upcoming ITR cycle is crucial for your retirement cash flow. Let's review your income sources to see if the new tax regime offers better savings for you this year."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि आने वाले ITR साइकिल के लिए टैक्स प्लानिंग आपकी रिटायरमेंट कैश फ्लो के लिए बहुत जरूरी है। आइए आपकी इनकम के स्रोतों की समीक्षा करें ताकि यह देख सकें कि क्या इस साल न्यू टैक्स रेजिम आपके लिए बेहतर बचत प्रदान करती है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the overall asset allocation of retired clients and ensure their tax-saving investments are aligned with their liquidity needs."
-advisor_opportunity_hi:   "इसे अपने रिटायर्ड क्लाइंट्स के एसेट एलोकेशन की समीक्षा करने के लिए एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके टैक्स-सेविंग इन्वेस्टमेंट उनकी लिक्विडिटी जरूरतों के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

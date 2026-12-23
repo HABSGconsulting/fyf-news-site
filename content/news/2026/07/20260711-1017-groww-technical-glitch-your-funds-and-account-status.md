@@ -32,10 +32,6 @@ action_command_hi:  "अपने अकाउंट में लॉग इन 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent technical issues at Groww have been resolved. Please check your dashboard to ensure all your holdings and balances are reflected correctly."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Groww पर आई हालिया तकनीकी समस्या का समाधान हो गया है। कृपया अपने डैशबोर्ड को चेक करें ताकि यह सुनिश्चित हो सके कि आपकी होल्डिंग्स और बैलेंस सही दिख रहे हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of platform diversification for high-volume traders to mitigate operational risks."
-advisor_opportunity_hi:   "इसे हाई-वॉल्यूम ट्रेडर्स के साथ ऑपरेशनल रिस्क को कम करने के लिए प्लेटफॉर्म डाइवर्सिफिकेशन के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SBI's Q2 results show robust growth, reinforcing the strength of the banking sector. It is a good time to ensure your portfolio's banking exposure remains balanced."
-advisor_talking_point_hi: "SBI के Q2 नतीजे मजबूत विकास दर्शाते हैं, जो बैंकिंग सेक्टर की मजबूती की पुष्टि करते हैं। यह सुनिश्चित करने का अच्छा समय है कि आपके portfolio का बैंकिंग exposure संतुलित बना रहे।"
-advisor_opportunity_en:   "Use these results to discuss the resilience of PSU banks with clients who are underweight on the sector."
-advisor_opportunity_hi:   "इन नतीजों का उपयोग उन क्लाइंट्स के साथ PSU बैंकों के लचीलेपन पर चर्चा करने के लिए करें जिनका इस सेक्टर में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

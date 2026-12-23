@@ -33,10 +33,6 @@ action_command_hi:  "निवेश का कोई भी निर्णय 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SBI Mutual Fund is likely launching its IPO in early July. It is a significant development for the asset management space that we should keep on our radar."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SBI Mutual Fund जुलाई की शुरुआत में अपना IPO ला सकता है। यह एसेट मैनेजमेंट सेक्टर के लिए एक बड़ा कदम है, जिस पर हमें नज़र रखनी चाहिए।"
-advisor_opportunity_en:   "Use this upcoming IPO to discuss the growth potential of the Indian asset management industry with your clients."
-advisor_opportunity_hi:   "इस आने वाले IPO का उपयोग अपने क्लाइंट्स के साथ भारतीय एसेट मैनेजमेंट इंडस्ट्री की ग्रोथ संभावनाओं पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

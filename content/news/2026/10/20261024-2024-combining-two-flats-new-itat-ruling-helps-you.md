@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप फ्लैट्स को जोड़न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that provides clarity on claiming capital gains tax exemptions when buying adjoining flats. This could be relevant if you are planning any real estate consolidation."
-advisor_talking_point_hi: "मैं आपके साथ ITAT का एक हालिया फैसला साझा करना चाहता था, जो adjoining फ्लैट्स खरीदने पर capital gains tax छूट का दावा करने में स्पष्टता प्रदान करता है। यदि आप कोई real estate consolidation की योजना बना रहे हैं, तो यह आपके काम आ सकता है।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients who have recently sold property to discuss tax-efficient reinvestment strategies."
-advisor_opportunity_hi:   "उन HNI क्लाइंट्स से संपर्क करें जिन्होंने हाल ही में property बेची है ताकि tax-efficient reinvestment रणनीतियों पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

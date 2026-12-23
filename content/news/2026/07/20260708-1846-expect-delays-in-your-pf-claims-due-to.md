@@ -32,10 +32,6 @@ action_command_hi:  "समय-समय पर EPFO पोर्टल पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that EPFO is currently undergoing system upgrades, so if you have a pending PF claim, expect a slight delay in processing. Please don't worry, as this is a temporary technical transition."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि EPFO में सिस्टम अपग्रेड चल रहा है, इसलिए यदि आपका कोई PF क्लेम पेंडिंग है, तो उसके सेटलमेंट में थोड़ी देरी हो सकती है। कृपया चिंता न करें, यह एक अस्थायी तकनीकी प्रक्रिया है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall emergency fund liquidity, ensuring they aren't overly dependent on PF withdrawals for immediate needs."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट के इमरजेंसी फंड की समीक्षा करें, ताकि यह सुनिश्चित हो सके कि वे अपनी तत्काल जरूरतों के लिए केवल PF निकासी पर निर्भर न रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

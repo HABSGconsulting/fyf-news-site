@@ -33,10 +33,6 @@ action_command_hi:  "संभावित टैक्स पेनल्टी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling regarding cash in property deals. While the seller got relief, it serves as a strong reminder to keep all high-value transactions strictly within banking channels to avoid unnecessary tax scrutiny."
-advisor_talking_point_hi: "मैं प्रॉपर्टी डील में कैश को लेकर आए हालिया ITAT फैसले के बारे में बताना चाहता था। हालांकि विक्रेता को राहत मिल गई, लेकिन यह एक चेतावनी है कि अनावश्यक टैक्स जांच से बचने के लिए सभी बड़े लेनदेन केवल बैंकिंग चैनलों के माध्यम से ही करें।"
-advisor_opportunity_en:   "Use this to educate clients on the risks of cash in real estate and emphasize the importance of clean, documented financial planning."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को रियल एस्टेट में कैश के जोखिमों के बारे में शिक्षित करने और स्पष्ट, प्रलेखित वित्तीय योजना के महत्व पर जोर देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

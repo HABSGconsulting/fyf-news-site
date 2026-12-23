@@ -34,10 +34,6 @@ action_command_hi:  "अंतिम भुगतान करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this quick update on consumer rights regarding restaurant service charges. It's a useful tip for your personal expense management when dining out."
-advisor_talking_point_hi: "मैं रेस्टोरेंट में लगने वाले सर्विस चार्ज के बारे में उपभोक्ता अधिकारों पर यह जानकारी आपसे साझा करना चाहता था। बाहर खाना खाते समय यह आपके खर्च प्रबंधन के लिए एक उपयोगी टिप है।"
-advisor_opportunity_en:   "Use this as a 'lifestyle value-add' in your client communication to build rapport beyond just investment portfolio discussions."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट कम्युनिकेशन में एक 'लाइफस्टाइल वैल्यू-ऐड' के रूप में उपयोग करें ताकि निवेश पोर्टफोलियो चर्चाओं से परे एक बेहतर संबंध बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म रिस्क �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q2 performance from Nykaa, which shows significant operational improvement. It is a good time to review if your current exposure to consumer discretionary stocks aligns with your goals."
-advisor_talking_point_hi: "मैं Nykaa के मजबूत Q2 प्रदर्शन की ओर आपका ध्यान आकर्षित करना चाहता था, जो महत्वपूर्ण ऑपरेशनल सुधार दिखाता है। यह समीक्षा करने का अच्छा समय है कि क्या कंज्यूमर डिस्क्रीशनरी स्टॉक्स में आपका मौजूदा एक्सपोजर आपके लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this momentum to discuss the importance of tracking quarterly earnings for individual stock holdings with your clients."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग अपने क्लाइंट्स के साथ इंडिविजुअल स्टॉक होल्डिंग्स के लिए क्वार्टरली अर्निंग्स को ट्रैक करने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

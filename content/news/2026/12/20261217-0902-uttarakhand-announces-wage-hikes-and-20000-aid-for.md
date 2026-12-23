@@ -33,10 +33,6 @@ action_command_hi:  "पात्र लाभार्थियों को �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent Uttarakhand cabinet decision regarding wage hikes and SHG assistance. If you have family members in the state who are teachers or part of SHGs, ensure they are aware of these new benefits."
-advisor_talking_point_hi: "मैं उत्तराखंड कैबिनेट के हालिया फैसले के बारे में बताना चाहता था, जिसमें शिक्षकों का वेतन बढ़ा है और SHG सदस्यों के लिए सहायता की घोषणा हुई है। यदि आपके परिवार में कोई शिक्षक है या SHG से जुड़ा है, तो उन्हें इन लाभों के बारे में जरूर बताएं।"
-advisor_opportunity_en:   "Use this update to engage with clients in the region, helping them organize their household cash flows or plan the deployment of these new funds into SIPs or liquid assets."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्षेत्रीय क्लाइंट्स के साथ जुड़ने के लिए करें, ताकि उन्हें घर के बजट को व्यवस्थित करने या इस अतिरिक्त राशि को SIP या लिक्विड एसेट्स में निवेश करने की योजना बनाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

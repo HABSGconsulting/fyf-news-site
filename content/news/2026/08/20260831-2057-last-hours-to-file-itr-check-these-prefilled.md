@@ -33,10 +33,6 @@ action_command_hi:  "सबमिट बटन दबाने से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "With the ITR deadline ending today, please ensure your ITR-3 or ITR-4 filings are submitted. Double-check your pre-filled data against your AIS to avoid future tax notices."
-advisor_talking_point_hi: "ITR की डेडलाइन आज समाप्त हो रही है, कृपया सुनिश्चित करें कि आपका ITR-3 या ITR-4 फाइल हो गया है। भविष्य में टैक्स नोटिस से बचने के लिए अपने प्री-फिल्ड डेटा का AIS से मिलान जरूर करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer last-minute tax filing support or to schedule a post-filing review of their tax efficiency for the next year."
-advisor_opportunity_hi:   "इसका उपयोग अंतिम समय में टैक्स फाइलिंग सहायता प्रदान करने या अगले वर्ष के लिए उनकी टैक्स दक्षता की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

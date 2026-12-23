@@ -33,10 +33,6 @@ action_command_hi:  "नियमित रूप से अपना Form 26AS 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding TDS non-compliance by tenants. Please ensure you verify your Form 26AS periodically to protect your tax credits."
-advisor_talking_point_hi: "मैं आपको किरायेदारों द्वारा TDS अनुपालन न करने के संबंध में ITAT के एक हालिया फैसले के बारे में सचेत करना चाहता हूँ। कृपया अपने टैक्स क्रेडिट की सुरक्षा के लिए समय-समय पर अपना Form 26AS जरूर चेक करें।"
-advisor_opportunity_en:   "Offer a tax-compliance review service for HNI clients with rental income to ensure their tax filings are robust."
-advisor_opportunity_hi:   "किराया आय वाले HNI क्लाइंट्स के लिए टैक्स-अनुपालन समीक्षा सेवा प्रदान करें ताकि यह सुनिश्चित हो सके कि उनकी टैक्स फाइलिंग मजबूत है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

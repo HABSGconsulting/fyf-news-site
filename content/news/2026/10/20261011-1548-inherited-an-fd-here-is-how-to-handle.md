@@ -34,10 +34,6 @@ action_command_hi:  "TDS और टैक्स रिपोर्टिंग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are managing an inherited FD, please ensure the interest income is correctly reported in your ITR to avoid any tax notices."
-advisor_talking_point_hi: "यदि आप विरासत में मिली FD का प्रबंधन कर रहे हैं, तो कृपया सुनिश्चित करें कि ब्याज आय को आपके ITR में सही ढंग से रिपोर्ट किया गया है ताकि किसी भी टैक्स नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "This is an excellent opportunity to offer estate planning services and help clients consolidate their family's financial assets."
-advisor_opportunity_hi:   "यह एस्टेट प्लानिंग सेवाओं की पेशकश करने और क्लाइंट्स को उनके परिवार की वित्तीय संपत्तियों को व्यवस्थित करने में मदद करने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

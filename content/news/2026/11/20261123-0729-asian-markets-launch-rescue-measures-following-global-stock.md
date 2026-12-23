@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Asian markets are taking proactive steps to stabilize after the recent global sell-off. It is a good time to ensure your portfolio remains aligned with your long-term goals rather than reacting to short-term noise."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि हालिया ग्लोबल गिरावट के बाद एशियाई बाजार स्थिरता के लिए सक्रिय कदम उठा रहे हैं। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो शॉर्ट-टर्म शोर के बजाय आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this volatility to conduct portfolio reviews with clients, emphasizing the importance of asset allocation and the safety of SIPs during market corrections."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट्स के साथ पोर्टफोलियो समीक्षा करने के लिए करें, जिसमें एसेट एलोकेशन के महत्व और मार्केट करेक्शन के दौरान SIP की सुरक्षा पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

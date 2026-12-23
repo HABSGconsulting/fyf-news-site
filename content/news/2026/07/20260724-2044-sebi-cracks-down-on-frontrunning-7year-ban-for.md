@@ -34,10 +34,6 @@ action_command_hi:  "अपनी SIP जारी रखें, यह जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI's recent action against front-running is a positive sign for market transparency. It reinforces that your investments are being monitored by a vigilant regulator."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि फ्रंट-रनिंग के खिलाफ SEBI की हालिया कार्रवाई बाजार में पारदर्शिता के लिए एक सकारात्मक संकेत है। यह सुनिश्चित करता है कि आपके निवेश की निगरानी एक सतर्क नियामक द्वारा की जा रही है।"
-advisor_opportunity_en:   "Use this to reassure clients about the robustness of the Indian regulatory framework when discussing fund selection."
-advisor_opportunity_hi:   "फंड चयन पर चर्चा करते समय भारतीय नियामक ढांचे की मजबूती के बारे में ग्राहकों को आश्वस्त करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

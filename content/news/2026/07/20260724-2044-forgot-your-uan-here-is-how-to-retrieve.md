@@ -32,10 +32,6 @@ action_command_hi:  "भविष्य में एक्सेस संब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are having trouble accessing your EPF account, here is a quick guide to recovering your UAN."
-advisor_talking_point_hi: "यदि आपको अपने EPF खाते तक पहुंचने में समस्या हो रही है, तो अपना UAN रिकवर करने के लिए यहां एक त्वरित गाइड है।"
-advisor_opportunity_en:   "This is a great touchpoint to remind clients to link their Aadhaar with their UAN for seamless access."
-advisor_opportunity_hi:   "यह ग्राहकों को निर्बाध एक्सेस के लिए अपने Aadhaar को अपने UAN के साथ लिंक करने की याद दिलाने का एक अच्छा अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

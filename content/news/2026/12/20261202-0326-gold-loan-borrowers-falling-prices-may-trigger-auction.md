@@ -34,10 +34,6 @@ action_command_hi:  "तुरंत अपने लोन अकाउंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I am reaching out to ensure you are aware that falling gold prices may trigger margin calls on gold loans. Please check your loan status if you have any outstanding gold-backed credit."
-advisor_talking_point_hi: "मैं आपको यह सुनिश्चित करने के लिए संपर्क कर रहा हूँ कि आप जागरूक रहें कि सोने की गिरती कीमतें गोल्ड लोन पर मार्जिन कॉल ट्रिगर कर सकती हैं। यदि आपका कोई गोल्ड-बैक्ड लोन बकाया है, तो कृपया अपने लोन स्टेटस की जांच करें।"
-advisor_opportunity_en:   "Proactively contact clients with gold loans to assess their liquidity and offer refinancing or debt restructuring options before they face auction notices."
-advisor_opportunity_hi:   "गोल्ड लोन वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उनकी लिक्विडिटी का आकलन किया जा सके और नीलामी नोटिस मिलने से पहले उन्हें रिफाइनेंसिंग या डेट रीस्ट्रक्चरिंग के विकल्प दिए जा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

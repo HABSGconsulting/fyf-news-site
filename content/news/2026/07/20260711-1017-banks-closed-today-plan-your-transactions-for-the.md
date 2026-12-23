@@ -33,10 +33,6 @@ action_command_hi:  "जरूरी ट्रांजेक्शन के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that bank branches are closed today due to the second Saturday. Please plan any urgent physical documentation or cheque clearing accordingly."
-advisor_talking_point_hi: "आपको याद दिलाना चाहता हूँ कि दूसरे शनिवार की छुट्टी के कारण आज बैंक शाखाएं बंद हैं। कृपया किसी भी जरूरी कागजी काम या चेक क्लियरिंग की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "Encourage clients to shift to digital banking modes for a smoother experience during bank holidays."
-advisor_opportunity_hi:   "क्लाइंट्स को बैंक छुट्टियों के दौरान बेहतर अनुभव के लिए डिजिटल बैंकिंग मोड अपनाने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

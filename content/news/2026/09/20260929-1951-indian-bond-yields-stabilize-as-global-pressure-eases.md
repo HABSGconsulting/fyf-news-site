@@ -34,10 +34,6 @@ action_command_hi:  "अपने debt portfolio के duration की सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that bond markets are showing some stability today. It is a good time to ensure your debt allocation remains balanced."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि बॉन्ड मार्केट में आज कुछ स्थिरता दिख रही है। अपने debt allocation को संतुलित रखने के लिए यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of dynamic bond funds with clients who are concerned about interest rate cycles."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ dynamic bond funds के लाभों पर चर्चा करने के लिए करें जो ब्याज दर चक्र को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

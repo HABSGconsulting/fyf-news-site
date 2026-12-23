@@ -34,10 +34,6 @@ action_command_hi:  "अपने अकाउंट की स्थिति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are switching jobs or returning after a break, ensuring your UAN is active is critical for seamless PF transfers. Please check your status to avoid future withdrawal delays."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आप नौकरी बदल रहे हैं या ब्रेक के बाद लौट रहे हैं, तो PF ट्रांसफर के लिए अपने UAN को सक्रिय रखना बहुत जरूरी है। भविष्य में निकासी की समस्याओं से बचने के लिए कृपया अपना स्टेटस चेक कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their PF accounts, which often leads to discussions about long-term retirement planning."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को उनके PF अकाउंट को समेकित करने में मदद करें, जिससे अक्सर दीर्घकालिक रिटायरमेंट प्लानिंग पर चर्चा का रास्ता खुलता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

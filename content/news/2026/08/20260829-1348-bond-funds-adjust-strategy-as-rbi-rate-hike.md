@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With RBI rate hike risks back on the table, some debt funds are shortening their duration. I am reviewing your debt allocation to ensure it aligns with your risk profile."
-advisor_talking_point_hi: "RBI द्वारा रेट हाइक के जोखिम को देखते हुए, कुछ डेट फंड अपना ड्यूरेशन कम कर रहे हैं। मैं आपके डेट एलोकेशन की समीक्षा कर रहा हूं ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Proactively reach out to clients in long-duration debt funds to explain the impact of duration risk and offer a shift to liquid or ultra-short funds if needed."
-advisor_opportunity_hi:   "लॉन्ग-ड्यूरेशन डेट फंड वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें, उन्हें ड्यूरेशन रिस्क का प्रभाव समझाएं और जरूरत पड़ने पर लिक्विड या अल्ट्रा-शॉर्ट फंड में शिफ्ट होने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

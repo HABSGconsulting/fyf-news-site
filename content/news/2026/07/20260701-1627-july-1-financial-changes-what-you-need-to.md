@@ -35,10 +35,6 @@ action_command_hi:  "अपने आधार का स्टेटस चे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that several regulatory changes take effect from July 1. Please ensure your KYC and ITR documentation is in order to avoid any last-minute compliance issues."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि 1 जुलाई से कई नियामक बदलाव लागू हो रहे हैं। कृपया सुनिश्चित करें कि आपका KYC और ITR दस्तावेज़ सही हैं ताकि अंतिम समय में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' tax filing status and offer assistance with their financial documentation."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ जुड़ने के एक अवसर के रूप में उपयोग करें और उनके ITR फाइलिंग स्टेटस की समीक्षा करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

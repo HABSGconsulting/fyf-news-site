@@ -34,10 +34,6 @@ action_command_hi:  "अपनी SIP अनुशासन बनाए रख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "You might see news about heavy selling by promoters and PE funds. This is part of market cycles, and it's important to stay focused on your long-term goals rather than short-term noise."
-advisor_talking_point_hi: "आपने प्रमोटर्स और PE फंड्स द्वारा भारी बिकवाली की खबरें देखी होंगी। यह मार्केट साइकिल का हिस्सा है, और शॉर्ट-टर्म शोर के बजाय अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Reassure clients about the robustness of their portfolio and use this to reinforce the benefits of SIPs during volatile market phases."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके पोर्टफोलियो की मजबूती के बारे में आश्वस्त करें और अस्थिर बाजार के दौरान SIP के लाभों को समझाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

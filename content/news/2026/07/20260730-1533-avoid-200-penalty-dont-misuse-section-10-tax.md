@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि सभी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to be cautious with your tax declarations this year. Claiming exemptions without proper documentation can lead to severe penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि इस वर्ष अपने टैक्स डिक्लेरेशन को लेकर सावधान रहें। बिना उचित दस्तावेजों के छूट का दावा करने पर भारी जुर्माना लग सकता है।"
-advisor_opportunity_en:   "Proactively review your clients' salary structures to ensure they are claiming legitimate exemptions."
-advisor_opportunity_hi:   "अपने क्लाइंट्स की सैलरी संरचना की सक्रिय रूप से समीक्षा करें ताकि यह सुनिश्चित हो सके कि वे वैध छूट का ही दावा कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

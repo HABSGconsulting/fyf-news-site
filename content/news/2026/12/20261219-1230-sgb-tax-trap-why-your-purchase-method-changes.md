@@ -33,10 +33,6 @@ action_command_hi:  "अपने SGB खरीद के स्रोत की
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed you hold SGBs. It is important to note that the tax treatment differs based on whether you bought them from the RBI or the secondary market."
-advisor_talking_point_hi: "मैंने देखा कि आपके पास SGB हैं। यह ध्यान रखना महत्वपूर्ण है कि टैक्स का नियम इस आधार पर अलग होता है कि आपने उन्हें RBI से खरीदा है या सेकेंडरी मार्केट से।"
-advisor_opportunity_en:   "Proactively review your clients' gold portfolios to optimize their tax strategy before they plan to exit their SGB positions."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के गोल्ड पोर्टफोलियो की सक्रिय रूप से समीक्षा करें ताकि उनके SGB पोजीशन से बाहर निकलने से पहले उनकी टैक्स रणनीति को अनुकूलित किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

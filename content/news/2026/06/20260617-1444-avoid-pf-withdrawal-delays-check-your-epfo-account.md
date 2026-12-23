@@ -31,10 +31,6 @@ action_command_hi:  "अपने EPFO पोर्टल पर लॉग इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Remind clients to keep their EPFO details current to avoid withdrawal delays when needed."
-advisor_talking_point_hi: "ग्राहकों को याद दिलाएं कि जरूरत पड़ने पर निकासी में देरी से बचने के लिए अपनी EPFO जानकारी अद्यतन रखें।"
-advisor_opportunity_en:   "Use this as a prompt to discuss retirement corpus planning and liquidity needs with clients."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ सेवानिवृत्ति कोष योजना और तरलता आवश्यकताओं पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

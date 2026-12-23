@@ -33,10 +33,6 @@ action_command_hi:  "30 सितंबर की समय सीमा से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the new Form 3CD requirements for your upcoming tax audit are quite specific. Please ensure your books are updated to reflect the new MSME and loan reporting mandates before we finalize your filing."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि आपके आगामी टैक्स ऑडिट के लिए फॉर्म 3CD की नई आवश्यकताएं काफी विशिष्ट हैं। कृपया सुनिश्चित करें कि आपकी फाइलिंग को अंतिम रूप देने से पहले आपकी बुक्स में नए MSME और ऋण रिपोर्टिंग नियमों को अपडेट कर लिया गया है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a pre-audit review service, ensuring your clients' financial data is audit-ready and compliant with the new disclosure norms."
-advisor_opportunity_hi:   "इसे एक प्री-ऑडिट समीक्षा सेवा प्रदान करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि आपके क्लाइंट्स का वित्तीय डेटा ऑडिट के लिए तैयार है और नए प्रकटीकरण मानदंडों का पालन करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने लेंडर के साथ अपना 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "If you have an active gold loan, please monitor the LTV ratio closely as the recent dip in gold prices may lead to margin calls from your lender."
-advisor_talking_point_hi: "यदि आपका गोल्ड लोन चल रहा है, तो कृपया LTV अनुपात पर बारीकी से नज़र रखें क्योंकि सोने की कीमतों में हालिया गिरावट के कारण आपके लेंडर की ओर से मार्जिन कॉल आ सकती है।"
-advisor_opportunity_en:   "Proactively reach out to clients with gold loans to help them manage liquidity and avoid potential asset auctions."
-advisor_opportunity_hi:   "गोल्ड लोन वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें लिक्विडिटी मैनेज करने और संभावित नीलामी से बचने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

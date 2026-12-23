@@ -32,10 +32,6 @@ action_command_hi:  "अपने डीमैट अकाउंट होल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that some stocks in your portfolio have upcoming corporate actions this week. No action is needed, but I wanted to keep you informed."
-advisor_talking_point_hi: "आपको बस याद दिलाना था कि आपके पोर्टफोलियो में मौजूद कुछ शेयरों में इस हफ्ते कॉर्पोरेट एक्शन होने वाले हैं। कोई कार्रवाई करने की जरूरत नहीं है, बस आपको सूचित रखना चाहता था।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall portfolio performance and rebalance if necessary."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के कुल पोर्टफोलियो प्रदर्शन की समीक्षा करने और यदि आवश्यक हो तो रीबैलेंसिंग करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

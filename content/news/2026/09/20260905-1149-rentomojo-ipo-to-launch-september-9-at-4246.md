@@ -33,10 +33,6 @@ action_command_hi:  "IPO लॉन्च से पहले कंपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Rentomojo IPO is opening on September 9. It is a good time to review your current allocation before considering new primary market entries."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Rentomojo का IPO 9 सितंबर को खुल रहा है। नए IPO में निवेश करने से पहले अपने मौजूदा पोर्टफोलियो की समीक्षा करना एक अच्छा विचार होगा।"
-advisor_opportunity_en:   "Use this IPO launch to discuss the role of primary market investments in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट्स के साथ एक डायवर्सिफाइड पोर्टफोलियो में प्राइमरी मार्केट निवेश की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

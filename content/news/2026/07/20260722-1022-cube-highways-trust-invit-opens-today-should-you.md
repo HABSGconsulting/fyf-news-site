@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने से पहले अंड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Cube Highways Trust InvIT is open for subscription today. It offers a way to diversify into operational infrastructure assets if you are looking for long-term yield."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Cube Highways Trust InvIT आज सब्सक्रिप्शन के लिए खुल गया है। यदि आप लॉन्ग-टर्म यील्ड की तलाश में हैं, तो यह ऑपरेशनल इंफ्रास्ट्रक्चर एसेट्स में डायवर्सिफिकेशन का एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss asset allocation beyond traditional equity and debt for HNI clients."
-advisor_opportunity_hi:   "HNI क्लाइंट्स के लिए पारंपरिक इक्विटी और डेट से परे एसेट एलोकेशन पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

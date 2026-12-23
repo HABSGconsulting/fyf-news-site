@@ -34,10 +34,6 @@ action_command_hi:  "जब तक सरकार की ओर से वि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the government is moving closer to providing social security for gig workers. It is a good time to review your personal insurance and retirement planning if you are in the gig space."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि सरकार gig workers के लिए social security प्रदान करने की दिशा में आगे बढ़ रही है। यदि आप gig economy में काम करते हैं, तो यह अपनी insurance और retirement planning की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this update to initiate conversations with gig-worker clients about the importance of building a private safety net, regardless of upcoming government schemes."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग gig-worker क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें, ताकि उन्हें सरकारी योजनाओं के अलावा अपना निजी safety net बनाने के महत्व के बारे में समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

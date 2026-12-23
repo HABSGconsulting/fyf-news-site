@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की ईंधन लागत को प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "IndiGo's recent loss highlights the volatility in the aviation sector due to rising fuel costs. I am keeping a close watch on how this impacts your broader portfolio exposure."
-advisor_talking_point_hi: "IndiGo का हालिया नुकसान ईंधन की बढ़ती कीमतों के कारण aviation sector में अस्थिरता को दर्शाता है। मैं इस बात पर बारीकी से नजर रख रहा हूँ कि यह आपके portfolio के exposure को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Discuss the importance of sector diversification to mitigate risks from volatile industries like aviation."
-advisor_opportunity_hi:   "Aviation जैसे अस्थिर उद्योगों से होने वाले जोखिमों को कम करने के लिए sector diversification के महत्व पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

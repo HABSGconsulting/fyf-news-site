@@ -34,10 +34,6 @@ action_command_hi:  "ब्रोकरेज की अल्पकालिक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that TCS Q1 results are out. While the stock is up, brokerages are cautious about discretionary spending, so maintain your long-term view."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि TCS के Q1 परिणाम आ गए हैं। शेयर में तेजी है, लेकिन ब्रोकरेज discretionary spending को लेकर सतर्क हैं, इसलिए अपना long-term नजरिया बनाए रखें।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification with your clients who are over-exposed to IT."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग उन ग्राहकों के साथ sector diversification के महत्व पर चर्चा करने के लिए करें जो IT सेक्टर में अधिक निवेशित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

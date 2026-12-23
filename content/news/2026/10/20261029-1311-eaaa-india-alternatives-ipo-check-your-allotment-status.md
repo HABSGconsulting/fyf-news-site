@@ -34,10 +34,6 @@ action_command_hi:  "अपना अलॉटमेंट स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the EAAA India Alternatives IPO allotment is expected today. Please check your demat account or the registrar's portal for your status."
-advisor_talking_point_hi: "मैं आपको अपडेट करना चाहता था कि EAAA India Alternatives IPO का अलॉटमेंट आज आने की उम्मीद है। कृपया अपने स्टेटस के लिए अपना demat अकाउंट या रजिस्ट्रार का पोर्टल चेक करें।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's IPO application strategy and discuss long-term portfolio allocation."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की IPO आवेदन रणनीति की समीक्षा करने और लॉन्ग-टर्म पोर्टफोलियो एलोकेशन पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

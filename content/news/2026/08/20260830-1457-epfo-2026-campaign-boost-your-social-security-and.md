@@ -34,10 +34,6 @@ action_command_hi:  "नियोक्ताओं को अपने पे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the upcoming EPFO 2026 campaign as a proactive step for your business compliance. It is a great opportunity to clean up any past payroll gaps and secure your employees' future."
-advisor_talking_point_hi: "मैं आपको आगामी EPFO 2026 अभियान के बारे में बताना चाहता था, जो आपके बिजनेस के अनुपालन के लिए एक महत्वपूर्ण कदम है। यह पेरोल की पुरानी कमियों को दूर करने और अपने कर्मचारियों के भविष्य को सुरक्षित करने का एक बेहतरीन अवसर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer payroll audit services to your MSME clients or to educate salaried clients on the importance of UAN-Aadhaar integration for their retirement corpus."
-advisor_opportunity_hi:   "इसे अपने MSME क्लाइंट्स को पेरोल ऑडिट सेवाएं देने के लिए एक अवसर के रूप में उपयोग करें, या वेतनभोगी क्लाइंट्स को उनके रिटायरमेंट कॉर्पस के लिए UAN-Aadhaar इंटीग्रेशन के महत्व के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

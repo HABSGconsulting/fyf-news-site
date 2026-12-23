@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपका मामला सर्च ऑप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent Delhi HC ruling that reinforces taxpayer rights during search operations. It is a reminder that procedural compliance by authorities is as important as taxpayer disclosure."
-advisor_talking_point_hi: "मैं आपके साथ Delhi HC का एक हालिया फैसला साझा करना चाहता हूँ जो सर्च ऑपरेशन के दौरान करदाताओं के अधिकारों को मजबूत करता है। यह याद दिलाता है कि अधिकारियों द्वारा प्रक्रियात्मक अनुपालन उतना ही महत्वपूर्ण है जितना कि करदाता का खुलासा।"
-advisor_opportunity_en:   "Use this to discuss the importance of maintaining clean, documented financial records with HNI clients to avoid procedural pitfalls."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ साफ और प्रलेखित वित्तीय रिकॉर्ड बनाए रखने के महत्व पर चर्चा करने के लिए करें, ताकि प्रक्रियात्मक समस्याओं से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

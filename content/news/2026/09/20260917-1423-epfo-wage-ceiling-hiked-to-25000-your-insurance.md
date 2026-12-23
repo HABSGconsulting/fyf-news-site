@@ -34,10 +34,6 @@ action_command_hi:  "अपनी अगली सैलरी स्लिप �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The EPFO wage ceiling hike is a positive move for your social security; it increases your insurance protection significantly."
-advisor_talking_point_hi: "EPFO वेज सीलिंग में बढ़ोतरी आपकी सोशल सिक्योरिटी के लिए एक अच्छा कदम है; इससे आपका इंश्योरेंस प्रोटेक्शन काफी बढ़ जाएगा।"
-advisor_opportunity_en:   "Advise clients to review their overall life insurance needs now that their employer-provided cover has increased."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे अपनी कुल लाइफ इंश्योरेंस जरूरतों की समीक्षा करें, क्योंकि अब उनका एम्प्लॉयर-प्रोवाइडेड कवर बढ़ गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

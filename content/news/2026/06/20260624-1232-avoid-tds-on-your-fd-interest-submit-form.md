@@ -34,10 +34,6 @@ action_command_hi:  "जांचें कि क्या आपकी कु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If your total income is below the taxable limit, remember to submit Form 15G/15H to your bank to avoid TDS on your FD interest."
-advisor_talking_point_hi: "यदि आपकी कुल आय कर योग्य सीमा से कम है, तो याद रखें कि अपनी FD ब्याज पर TDS से बचने के लिए अपने बैंक में Form 15G/15H जमा करें।"
-advisor_opportunity_en:   "Proactively remind senior citizen clients to file Form 15H to ensure their cash flow remains uninterrupted by TDS."
-advisor_opportunity_hi:   "वरिष्ठ नागरिक क्लाइंट्स को Form 15H फाइल करने के लिए सक्रिय रूप से याद दिलाएं ताकि यह सुनिश्चित हो सके कि उनका कैश फ्लो TDS के कारण बाधित न हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

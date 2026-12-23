@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य में निकासी की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming changes to the EPF scheme in 2026. It is a positive shift toward digital simplification, so ensure your KYC records are current."
-advisor_talking_point_hi: "मैं आपको 2026 में आने वाले EPF स्कीम के बदलावों के बारे में बताना चाहता था। यह डिजिटल सरलीकरण की दिशा में एक सकारात्मक कदम है, इसलिए सुनिश्चित करें कि आपके KYC रिकॉर्ड अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's overall retirement corpus and ensure their EPF is integrated into their broader financial plan."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट के कुल रिटायरमेंट कॉर्पस की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनका EPF उनके व्यापक वित्तीय प्लान में शामिल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "IPO खुलने से पहले कंपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Razorpay and Sembcorp Green Infra have received SEBI approval for their IPOs. These represent significant growth opportunities in the fintech and green energy spaces."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Razorpay और Sembcorp Green Infra को अपने IPO के लिए SEBI की मंजूरी मिल गई है। ये फिनटेक और ग्रीन एनर्जी सेक्टर में निवेश के बड़े अवसर हो सकते हैं।"
-advisor_opportunity_en:   "Use this news to initiate discussions with clients about their interest in upcoming IPOs and assess if these fit their long-term portfolio strategy."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ आगामी IPO में उनकी रुचि पर चर्चा करने और यह आकलन करने के लिए करें कि क्या ये उनके लॉन्ग-टर्म पोर्टफोलियो के लिए उपयुक्त हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल पर उ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "If you have already filed your ITR, please check your AIS/TIS on the portal to ensure there are no discrepancies that require a revised return."
-advisor_talking_point_hi: "यदि आपने अपना ITR पहले ही फाइल कर दिया है, तो कृपया पोर्टल पर अपना AIS/TIS चेक करें ताकि यह सुनिश्चित हो सके कि कोई विसंगति तो नहीं है जिसके लिए रिवाइज्ड रिटर्न की आवश्यकता हो।"
-advisor_opportunity_en:   "Offer a tax-filing review service to your clients to ensure their returns match the latest AIS data, preventing future notices."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स-फाइलिंग रिव्यू सर्विस ऑफर करें ताकि यह सुनिश्चित हो सके कि उनके रिटर्न नवीनतम AIS डेटा से मेल खाते हैं और भविष्य के नोटिस से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

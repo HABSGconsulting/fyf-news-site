@@ -34,10 +34,6 @@ action_command_hi:  "अपना अकाउंट स्टेटमेंट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your portfolio—Invesco is resuming existing SIPs in select international funds from August 18. I will monitor your account to ensure your investments are back on track."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—Invesco 18 अगस्त से चुनिंदा इंटरनेशनल फंड्स में मौजूदा SIP को फिर से शुरू कर रहा है। मैं आपके अकाउंट पर नजर रखूँगा ताकि यह सुनिश्चित हो सके कि आपका निवेश फिर से पटरी पर आ जाए।"
-advisor_opportunity_en:   "Proactively reach out to clients holding these funds to provide clarity and reassure them about their international allocation strategy."
-advisor_opportunity_hi:   "इन फंड्स को रखने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें स्पष्टता मिले और उनकी इंटरनेशनल एलोकेशन स्ट्रेटेजी को लेकर आश्वस्त किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

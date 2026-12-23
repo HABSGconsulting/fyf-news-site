@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SBI's Q1 results are a positive indicator for the banking sector. The improvement in NIMs is a solid sign of operational efficiency."
-advisor_talking_point_hi: "SBI के Q1 नतीजे बैंकिंग सेक्टर के लिए एक सकारात्मक संकेत हैं। NIM में सुधार ऑपरेशनल दक्षता का एक अच्छा संकेत है।"
-advisor_opportunity_en:   "Reassure clients invested in banking-heavy portfolios about the stability of the sector."
-advisor_opportunity_hi:   "बैंकिंग सेक्टर में भारी निवेश वाले क्लाइंट्स को सेक्टर की स्थिरता के बारे में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

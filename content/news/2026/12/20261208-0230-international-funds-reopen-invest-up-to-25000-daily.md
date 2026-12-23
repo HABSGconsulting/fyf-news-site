@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंटरनेशनल एलोकेश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Edelweiss has reopened some international schemes for small lump-sum investments. If you were looking to add global exposure, we can now execute this within the new ₹25,000 daily limit."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Edelweiss ने कुछ इंटरनेशनल स्कीमों में छोटे लम्प-सम निवेश के लिए दरवाजे खोल दिए हैं। यदि आप ग्लोबल एक्सपोजर बढ़ाना चाहते थे, तो अब हम ₹25,000 की दैनिक सीमा के भीतर निवेश कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss geographical diversification with clients who were previously frustrated by the total freeze on international funds."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ जियोग्राफिकल डायवर्सिफिकेशन पर चर्चा करने के लिए करें जो पहले इंटरनेशनल फंड्स पर लगी रोक से परेशान थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

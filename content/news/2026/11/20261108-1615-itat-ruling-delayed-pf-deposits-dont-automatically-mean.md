@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको PF/ESI भुगतान में 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that provides some relief regarding penalties for delayed PF/ESI deposits. It is a useful precedent if your business has faced similar tax scrutiny."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले पर प्रकाश डालना चाहता था जो PF/ESI जमा करने में देरी के लिए दंड के संबंध में कुछ राहत देता है। यदि आपके व्यवसाय को समान टैक्स जांच का सामना करना पड़ा है, तो यह एक उपयोगी मिसाल है।"
-advisor_opportunity_en:   "Use this ruling to reach out to corporate/MSME clients who may be struggling with tax litigation related to payroll compliance."
-advisor_opportunity_hi:   "इस फैसले का उपयोग उन कॉर्पोरेट/MSME क्लाइंट्स तक पहुंचने के लिए करें जो पेरोल अनुपालन से संबंधित टैक्स मुकदमेबाजी से जूझ रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने US रिटायरमेंट अकाउ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent US PERM suspension, I am proactively reviewing the cross-border asset structures for my NRI clients. Let's ensure your 401(k) and US investments are compliant if you decide to relocate."
-advisor_talking_point_hi: "हालिया US PERM सस्पेंशन को देखते हुए, मैं अपने NRI क्लाइंट्स के लिए क्रॉस-बॉर्डर एसेट स्ट्रक्चर की समीक्षा कर रहा हूँ। आइए सुनिश्चित करें कि यदि आप वापस लौटने का निर्णय लेते हैं, तो आपका 401(k) और US निवेश नियमों के अनुरूप हो।"
-advisor_opportunity_en:   "Offer specialized NRI advisory services for repatriation of funds and tax-efficient asset liquidation."
-advisor_opportunity_hi:   "फंड्स की वापसी और टैक्स-कुशल एसेट लिक्विडेशन के लिए विशेष NRI एडवाइजरी सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपना अपडेटेड बैलेंस च�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that the EPFO has started crediting interest. It is a good time to log in and ensure your records are accurate."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि EPFO ने ब्याज क्रेडिट करना शुरू कर दिया है। यह एक अच्छा समय है कि आप लॉग इन करें और सुनिश्चित करें कि आपके रिकॉर्ड सही हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss retirement planning and whether the client's current asset allocation is sufficient to meet their long-term goals."
-advisor_opportunity_hi:   "इसे रिटायरमेंट प्लानिंग पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें और देखें कि क्या क्लाइंट का वर्तमान एसेट एलोकेशन उनके दीर्घकालिक लक्ष्यों को पूरा करने के लिए पर्याप्त है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

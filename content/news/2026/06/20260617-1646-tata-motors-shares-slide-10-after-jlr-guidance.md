@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपके पास Tata Motors है, तो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "The JLR guidance cut is a significant negative for Tata Motors' near-term earnings outlook. Help clients avoid panic selling while reassessing the thesis."
-advisor_talking_point_hi: "JLR गाइडेंस कटौती Tata Motors के निकट अवधि की आय दृष्टिकोण के लिए एक महत्वपूर्ण नकारात्मक है। ग्राहकों को थीसिस का पुनर्मूल्यांकन करते समय घबराहट में बेचने से बचने में मदद करें।"
-advisor_opportunity_en:   "Use this to review auto sector exposure in client portfolios and discuss JLR's long-term EV strategy."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में ऑटो सेक्टर एक्सपोजर की समीक्षा करने और JLR की दीर्घकालिक EV रणनीति पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

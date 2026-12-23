@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के भ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that with domestic international funds being constrained, GIFT City is emerging as a viable alternative for global exposure. It's a good time to review if your portfolio needs this geographic diversification."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि घरेलू international mutual fund पर लगी सीमाओं के कारण, GIFT City ग्लोबल एक्सपोजर के लिए एक अच्छा विकल्प बनकर उभर रहा है। यह सही समय है यह देखने का कि क्या आपके पोर्टफोलियो को इस भौगोलिक डाइवर्सिफिकेशन की आवश्यकता है।"
-advisor_opportunity_en:   "Use this to initiate conversations with HNI clients about geographic diversification and explain the nuances of LRS-based investments."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ भौगोलिक डाइवर्सिफिकेशन पर चर्चा शुरू करने और LRS-आधारित निवेश की बारीकियों को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

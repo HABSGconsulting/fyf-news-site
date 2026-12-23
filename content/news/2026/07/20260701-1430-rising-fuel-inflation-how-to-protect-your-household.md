@@ -35,10 +35,6 @@ action_command_hi:  "अपने इमरजेंसी फंड के आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With fuel inflation impacting household budgets, I recommend we review your current SIP amounts to ensure your long-term goals remain on track despite rising costs."
-advisor_talking_point_hi: "फ्यूल की महंगाई का असर घरेलू बजट पर पड़ रहा है, इसलिए मैं सुझाव देता हूँ कि हम आपके SIP अमाउंट की समीक्षा करें ताकि बढ़ती लागत के बावजूद आपके लॉन्ग-टर्म गोल्स पूरे होते रहें।"
-advisor_opportunity_en:   "Use this to discuss the importance of inflation-adjusted financial planning and potentially increasing SIP contributions."
-advisor_opportunity_hi:   "इसका उपयोग इन्फ्लेशन-एडजस्टेड फाइनेंशियल प्लानिंग के महत्व पर चर्चा करने और संभवतः SIP कॉन्ट्रिब्यूशन बढ़ाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

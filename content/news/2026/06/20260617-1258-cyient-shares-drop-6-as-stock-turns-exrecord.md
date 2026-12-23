@@ -32,10 +32,6 @@ action_command_hi:  "घबराएं नहीं; यह गिरावट 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "You might see a dip in Cyient shares today. This is a technical adjustment for the buyback, not a change in company fundamentals."
-advisor_talking_point_hi: "आप आज Cyient के शेयरों में गिरावट देख सकते हैं। यह बायबैक के लिए एक तकनीकी समायोजन है, कंपनी के फंडामेंटल्स में कोई बदलाव नहीं है।"
-advisor_opportunity_en:   "Use this to explain technical price adjustments to clients to prevent panic selling during corporate actions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को तकनीकी मूल्य समायोजन समझाने के लिए करें ताकि कॉर्पोरेट कार्रवाइयों के दौरान पैनिक सेलिंग को रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

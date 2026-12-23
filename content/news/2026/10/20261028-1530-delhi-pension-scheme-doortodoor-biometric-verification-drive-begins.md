@@ -32,10 +32,6 @@ action_command_hi:  "वेरिफिकेशन टीम के लिए �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your family members are beneficiaries of the Delhi pension scheme, please ensure your biometric and KYC documents are updated for the ongoing verification drive."
-advisor_talking_point_hi: "यदि आप या आपके परिवार के सदस्य दिल्ली पेंशन योजना के लाभार्थी हैं, तो कृपया सुनिश्चित करें कि चल रहे वेरिफिकेशन अभियान के लिए आपके बायोमेट्रिक और KYC दस्तावेज अपडेटेड हैं।"
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

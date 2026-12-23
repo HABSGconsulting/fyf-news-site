@@ -33,10 +33,6 @@ action_command_hi:  "अपनी सालाना ड्राइविंग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have clients with multiple cars or low usage, suggest they look into PAYD insurance. It is a simple way to optimize their annual fixed expenses."
-advisor_talking_point_hi: "यदि आपके किसी क्लाइंट के पास एक से ज्यादा कारें हैं या वे कम गाड़ी चलाते हैं, तो उन्हें PAYD इंश्योरेंस के बारे में बताएं। यह उनके सालाना खर्चों को कम करने का एक आसान तरीका है।"
-advisor_opportunity_en:   "Position yourself as a holistic financial planner by helping clients identify and reduce unnecessary fixed costs like insurance premiums."
-advisor_opportunity_hi:   "क्लाइंट्स के अनावश्यक फिक्स्ड खर्चों, जैसे कि इंश्योरेंस प्रीमियम, को कम करने में मदद करके खुद को एक होलिस्टिक फाइनेंशियल प्लानर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Steamhouse IPO opens on September 9. Please review the offer documents if you are considering an application."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Steamhouse IPO 9 सितंबर से खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो कृपया ऑफर डॉक्यूमेंट्स को ध्यान से पढ़ें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between fresh issues and offer for sale in IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO में फ्रेश इश्यू और ऑफर फॉर सेल के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपना नवीनतम PF स्टेटमें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm reaching out to ensure you're aware of the transition to EPS-2026. It's a good time to review your retirement projections to ensure your pension expectations remain aligned with the new rules."
-advisor_talking_point_hi: "मैं आपको EPS-2026 में हुए बदलाव के बारे में सूचित करना चाहता था। यह आपके रिटायरमेंट प्रोजेक्शन की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि आपकी पेंशन की उम्मीदें नए नियमों के अनुरूप हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients nearing retirement to explain the new EPS-2026 framework and offer a portfolio health check."
-advisor_opportunity_hi:   "रिटायरमेंट के करीब पहुंच रहे क्लाइंट्स से संपर्क करें, उन्हें नए EPS-2026 ढांचे के बारे में समझाएं और पोर्टफोलियो हेल्थ चेक की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

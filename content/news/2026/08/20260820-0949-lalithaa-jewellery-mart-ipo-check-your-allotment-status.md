@@ -33,10 +33,6 @@ action_command_hi:  "अपने PAN का उपयोग करके रज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Lalithaa Jewellery Mart IPO saw massive interest. If you applied, please check your allotment status today."
-advisor_talking_point_hi: "Lalithaa Jewellery Mart IPO में काफी ज्यादा रुचि देखी गई है। यदि आपने आवेदन किया है, तो कृपया आज अपना अलॉटमेंट स्टेटस चेक कर लें।"
-advisor_opportunity_en:   "High oversubscription is a great time to educate clients on the probability of allotment in popular IPOs."
-advisor_opportunity_hi:   "हाई ओवरसब्सक्रिप्शन लोकप्रिय IPO में अलॉटमेंट की संभावनाओं के बारे में क्लाइंट्स को शिक्षित करने का एक शानदार समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

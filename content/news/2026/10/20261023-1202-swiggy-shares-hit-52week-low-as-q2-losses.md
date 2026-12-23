@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Swiggy shares following their Q2 results. It is a good time to review your exposure to high-growth, loss-making tech stocks to ensure they align with your risk appetite."
-advisor_talking_point_hi: "मैं Swiggy के Q2 नतीजों के बाद आए उतार-चढ़ाव की ओर आपका ध्यान दिलाना चाहता था। यह सही समय है कि आप हाई-ग्रोथ और नुकसान वाली टेक कंपनियों में अपने निवेश की समीक्षा करें ताकि यह सुनिश्चित हो सके कि वे आपके रिस्क प्रोफाइल के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of fundamental analysis over market hype in new-age tech stocks. It is an opportunity to rebalance portfolios toward more stable, profit-generating companies."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग करके क्लाइंट्स को नई पीढ़ी के टेक स्टॉक्स में मार्केट हाइप के बजाय फंडामेंटल एनालिसिस के महत्व के बारे में समझाएं। यह पोर्टफोलियो को अधिक स्थिर और मुनाफा कमाने वाली कंपनियों की ओर रीबैलेंस करने का एक अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

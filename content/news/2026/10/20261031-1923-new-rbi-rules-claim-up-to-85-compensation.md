@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक के डिजिटल सु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a positive update regarding your digital security. RBI has announced new compensation rules for digital fraud effective from 2027, providing better protection for your accounts."
-advisor_talking_point_hi: "मैं आपकी डिजिटल सुरक्षा के संबंध में एक सकारात्मक अपडेट साझा करना चाहता था। RBI ने 2027 से प्रभावी डिजिटल फ्रॉड के लिए नए मुआवजे के नियमों की घोषणा की है, जो आपके खातों को बेहतर सुरक्षा प्रदान करेंगे।"
-advisor_opportunity_en:   "Use this to build trust by educating clients on digital hygiene and security, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "ग्राहकों को डिजिटल हाइजीन और सुरक्षा पर शिक्षित करके विश्वास बनाने के लिए इसका उपयोग करें, जो एक व्यापक वित्तीय भागीदार के रूप में आपकी भूमिका को मजबूत करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

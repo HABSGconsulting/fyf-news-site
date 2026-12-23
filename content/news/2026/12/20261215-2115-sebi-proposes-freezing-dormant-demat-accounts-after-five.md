@@ -33,10 +33,6 @@ action_command_hi:  "अपने पुराने demat अकाउंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing stricter rules for dormant demat accounts. If you have any old, unused accounts, it is a good time to consolidate them to avoid any compliance issues later."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI निष्क्रिय demat अकाउंट के लिए सख्त नियम ला रहा है। यदि आपके पास कोई पुराना, इस्तेमाल न होने वाला अकाउंट है, तो उसे अभी बंद करना या समेकित करना बेहतर होगा ताकि बाद में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to clients and help them consolidate their portfolio, potentially uncovering assets held in forgotten accounts."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स से संपर्क करने और उनके पोर्टफोलियो को समेकित करने में मदद करने के लिए करें, जिससे भूले हुए अकाउंट्स में पड़ी संपत्ति का पता चल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

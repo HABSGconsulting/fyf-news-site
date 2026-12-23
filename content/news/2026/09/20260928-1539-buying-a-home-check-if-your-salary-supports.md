@@ -33,10 +33,6 @@ action_command_hi:  "वित्तीय स्थिरता सुनिश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed a lot of discussion around home affordability. If you are planning a property purchase, let's review your cash flow to ensure your EMI doesn't impact your other investments."
-advisor_talking_point_hi: "मैंने घर की सामर्थ्य (affordability) के बारे में काफी चर्चा देखी है। यदि आप प्रॉपर्टी खरीदने की योजना बना रहे हैं, तो आइए आपके कैश फ्लो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपकी EMI आपके अन्य निवेशों को प्रभावित न करे।"
-advisor_opportunity_en:   "Proactively offer a 'Home Purchase Readiness' financial plan to young clients to build trust."
-advisor_opportunity_hi:   "युवा क्लाइंट्स के साथ विश्वास बनाने के लिए सक्रिय रूप से 'होम परचेज रेडीनेस' फाइनेंशियल प्लान पेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "हड़ताल शुरू होने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a quick heads-up that there is a bank strike scheduled from September 28-30. Please ensure you have completed any urgent branch-related transactions before then."
-advisor_talking_point_hi: "आपको बस एक छोटी सी जानकारी देनी थी कि 28-30 सितंबर तक बैंक हड़ताल है। कृपया सुनिश्चित करें कि आप उससे पहले ब्रांच से जुड़े अपने जरूरी काम निपटा लें।"
-advisor_opportunity_en:   "Reach out to business owner clients to ensure their liquidity needs are met during the strike period."
-advisor_opportunity_hi:   "अपने बिज़नेस ओनर ग्राहकों से संपर्क करें ताकि यह सुनिश्चित हो सके कि हड़ताल के दौरान उनकी नकदी की जरूरतें पूरी हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

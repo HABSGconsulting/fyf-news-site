@@ -33,10 +33,6 @@ action_command_hi:  "गिरावट में खरीदारी कर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to address the recent volatility in PB Fintech. While analyst targets remain high, the regulatory uncertainty from IRDAI is significant; let's review your exposure to ensure it aligns with your risk profile."
-advisor_talking_point_hi: "मैं PB Fintech में हालिया उतार-चढ़ाव पर बात करना चाहता हूँ। हालांकि एनालिस्ट के टारगेट्स अभी भी ऊंचे हैं, लेकिन IRDAI की ओर से रेगुलेटरी अनिश्चितता काफी ज्यादा है। आइए आपके पोर्टफोलियो की जांच करें ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this to discuss the importance of regulatory risk in fintech and the necessity of portfolio diversification to mitigate sector-specific shocks."
-advisor_opportunity_hi:   "इसका उपयोग फिनटेक में रेगुलेटरी रिस्क के महत्व और सेक्टर-विशिष्ट झटकों को कम करने के लिए पोर्टफोलियो डाइवर्सिफिकेशन की आवश्यकता पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

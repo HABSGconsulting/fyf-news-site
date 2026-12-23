@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इन IPO में आवेदन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "There is significant activity in the primary market this week with the Jio Platforms IPO. If you are interested in participating, let's discuss if it aligns with your long-term goals."
-advisor_talking_point_hi: "इस हफ्ते प्राइमरी मार्केट में काफी हलचल है, खासकर Jio Platforms के IPO को लेकर। यदि आप इसमें भाग लेने के इच्छुक हैं, तो आइए चर्चा करें कि क्या यह आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use the IPO buzz to initiate conversations about asset allocation and ensure clients aren't over-allocating to speculative listings."
-advisor_opportunity_hi:   "IPO की चर्चा का उपयोग एसेट एलोकेशन पर बातचीत शुरू करने के लिए करें और सुनिश्चित करें कि क्लाइंट्स सट्टा लिस्टिंग में जरूरत से ज्यादा निवेश न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

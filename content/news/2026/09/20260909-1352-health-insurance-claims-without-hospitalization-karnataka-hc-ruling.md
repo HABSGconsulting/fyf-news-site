@@ -35,10 +35,6 @@ action_command_hi:  "डे-केयर प्रक्रियाओं औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a positive legal development regarding health insurance claims. If you have been worried about claims for day-care treatments, this ruling provides much-needed clarity and protection."
-advisor_talking_point_hi: "मैं हेल्थ इंश्योरेंस क्लेम से संबंधित एक सकारात्मक कानूनी विकास पर प्रकाश डालना चाहता था। यदि आप डे-केयर उपचारों के लिए क्लेम को लेकर चिंतित थे, तो यह फैसला बहुत जरूरी स्पष्टता और सुरक्षा प्रदान करता है।"
-advisor_opportunity_en:   "Proactively reach out to clients to review their health insurance coverage, specifically checking for 'Day Care' procedure inclusions."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें और उनके हेल्थ इंश्योरेंस कवरेज की समीक्षा करें, विशेष रूप से 'डे-केयर' प्रक्रियाओं के शामिल होने की जांच करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी शाखा में जाने स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the recent viral news about all Saturdays being bank holidays is fake. Please continue your banking operations as per the existing schedule."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि सभी शनिवार को बैंक अवकाश होने की हालिया वायरल खबर फर्जी है। कृपया मौजूदा शेड्यूल के अनुसार ही अपने बैंकिंग कार्य जारी रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to rely only on official communication channels for banking updates, reinforcing your role as a trusted information source."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को यह याद दिलाने के लिए करें कि वे बैंकिंग अपडेट के लिए केवल आधिकारिक संचार चैनलों पर भरोसा करें, जिससे एक विश्वसनीय सूचना स्रोत के रूप में आपकी भूमिका मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

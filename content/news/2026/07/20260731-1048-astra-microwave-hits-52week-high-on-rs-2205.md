@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the significant order win for Astra Microwave. While this is positive for the company, ensure your defence sector exposure remains within your risk appetite."
-advisor_talking_point_hi: "मैं Astra Microwave को मिले बड़े ऑर्डर के बारे में बताना चाहता था। हालांकि यह कंपनी के लिए अच्छा है, लेकिन यह सुनिश्चित करें कि आपका डिफेंस सेक्टर का एक्सपोजर आपके रिस्क लेने की क्षमता के भीतर ही रहे।"
-advisor_opportunity_en:   "Use this as a trigger to discuss the 'thematic concentration' risk with clients who are heavily invested in defence stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ 'थीमैटिक कंसंट्रेशन' रिस्क पर चर्चा करने के लिए करें, जिनका डिफेंस स्टॉक्स में बहुत ज्यादा निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि यह एरियर 2027 में मिल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the potential 8th Pay Commission arrears. If you are a government employee, we should review your long-term investment goals to optimize this future inflow."
-advisor_talking_point_hi: "मैं 8th Pay Commission से मिलने वाले संभावित एरियर के बारे में बताना चाहता था। यदि आप सरकारी कर्मचारी हैं, तो हमें इस भविष्य की आय का सही उपयोग करने के लिए अपनी निवेश योजना की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to discuss goal-based financial planning with government-employed clients, specifically focusing on debt reduction or SIP top-ups."
-advisor_opportunity_hi:   "सरकारी नौकरी वाले क्लाइंट्स के साथ लक्ष्य-आधारित वित्तीय योजना (goal-based planning) पर चर्चा करने के लिए इसका उपयोग करें, विशेष रूप से कर्ज कम करने या SIP top-up पर ध्यान दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

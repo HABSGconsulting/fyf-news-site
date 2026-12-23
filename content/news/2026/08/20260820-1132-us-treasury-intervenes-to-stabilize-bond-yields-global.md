@@ -33,10 +33,6 @@ action_command_hi:  "नजर रखें कि यह लिक्विड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The US Treasury's move to curb bond yields is a positive signal for market stability. It helps reduce the pressure on global equity valuations."
-advisor_talking_point_hi: "US Treasury द्वारा बॉन्ड यील्ड को नियंत्रित करने का कदम बाजार की स्थिरता के लिए एक सकारात्मक संकेत है। इससे वैश्विक इक्विटी वैल्यूएशन पर दबाव कम करने में मदद मिलेगी।"
-advisor_opportunity_en:   "Use this as a talking point to reassure clients concerned about global market volatility and the impact of US interest rates."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को वैश्विक बाजार की अस्थिरता और US ब्याज दरों के प्रभाव को लेकर आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

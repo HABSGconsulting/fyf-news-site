@@ -34,10 +34,6 @@ action_command_hi:  "Income Tax पोर्टल पर लॉग इन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that tax credit mismatches are a common reason for ITR processing delays. Please ensure your TDS entries match your Form 26AS before final submission."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि tax credit मिसमैच ITR प्रोसेसिंग में देरी का एक आम कारण है। कृपया फाइनल सबमिशन से पहले सुनिश्चित करें कि आपकी TDS एंट्रीज आपके Form 26AS से मेल खाती हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer ITR filing assistance to your clients, ensuring their tax compliance is error-free and timely."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को ITR फाइलिंग में सहायता प्रदान करने के एक अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनका tax compliance त्रुटिहीन और समय पर हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

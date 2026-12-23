@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the news regarding TCS variable pay cuts for senior grades. If this impacts your cash flow, let's ensure your SIPs remain on track by adjusting your discretionary spending for the quarter."
-advisor_talking_point_hi: "मैं TCS में सीनियर ग्रेड के लिए वेरिएबल पे में कटौती की खबर की ओर आपका ध्यान दिलाना चाहता था। यदि इससे आपके कैश फ्लो पर असर पड़ता है, तो आइए सुनिश्चित करें कि आपके discretionary खर्चों को मैनेज करके आपकी SIP जारी रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss emergency fund adequacy with clients in the IT sector to ensure they are prepared for such income volatility."
-advisor_opportunity_hi:   "IT सेक्टर के क्लाइंट्स के साथ इमरजेंसी फंड की पर्याप्तता पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें, ताकि वे ऐसी इनकम अस्थिरता के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

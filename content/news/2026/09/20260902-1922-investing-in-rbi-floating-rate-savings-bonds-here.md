@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन प्रक्रिया शुरू �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that RBI Floating Rate Savings Bonds are a great way to secure your capital. If you are looking for a safe, government-backed instrument, let's discuss if this fits your current portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI Floating Rate Savings Bonds आपकी पूंजी सुरक्षित रखने का एक बेहतरीन तरीका हैं। यदि आप किसी सुरक्षित सरकारी निवेश की तलाश में हैं, तो आइए चर्चा करें कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review the debt allocation of your conservative clients."
-advisor_opportunity_hi:   "अपने रूढ़िवादी ग्राहकों के डेट एलोकेशन की समीक्षा करने के लिए इसे एक चर्चा के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

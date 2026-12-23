@@ -34,10 +34,6 @@ action_command_hi:  "अपनी संपत्ति के स्वाम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to sell a significant portion of your equity portfolio, let's discuss the Section 54F implications beforehand to optimize your tax liability."
-advisor_talking_point_hi: "यदि आप अपने इक्विटी पोर्टफोलियो का एक बड़ा हिस्सा बेचने की योजना बना रहे हैं, तो आइए अपनी टैक्स देनदारी को अनुकूलित करने के लिए पहले ही Section 54F के प्रभावों पर चर्चा कर लें।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients who have large unrealized equity gains to discuss tax-efficient reinvestment strategies."
-advisor_opportunity_hi:   "उन HNI ग्राहकों से सक्रिय रूप से संपर्क करें जिनके पास बड़ा unrealized इक्विटी लाभ है, ताकि टैक्स-कुशल पुनर्निवेश रणनीतियों पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

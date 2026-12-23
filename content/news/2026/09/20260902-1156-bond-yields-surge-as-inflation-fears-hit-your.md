@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in the bond market caused by inflation concerns. It is a good time to review your debt allocation to ensure it aligns with your current risk appetite."
-advisor_talking_point_hi: "महंगाई को लेकर बाजार में जो अस्थिरता है, उसके चलते मैं आपके डेट पोर्टफोलियो की समीक्षा करना चाहता हूँ। यह सुनिश्चित करना जरूरी है कि आपका निवेश अभी भी आपके जोखिम लेने की क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of shifting to shorter-duration or liquid funds to minimize interest rate risk for your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग करके अपने क्लाइंट्स को शॉर्ट-ड्यूरेशन या लिक्विड फंड्स में शिफ्ट करने के फायदों के बारे में समझाएं, ताकि इंटरेस्ट रेट रिस्क को कम किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

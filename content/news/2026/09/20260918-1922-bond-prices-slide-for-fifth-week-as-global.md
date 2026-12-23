@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट mutual fund पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent bond market volatility is impacting debt fund NAVs. It is a good time to review your portfolio's interest rate sensitivity."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि बॉन्ड मार्केट में हालिया अस्थिरता का असर डेट mutual fund के NAV पर पड़ रहा है। अपने पोर्टफोलियो की interest rate संवेदनशीलता की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this volatility to explain the benefits of dynamic bond funds or shorter-duration instruments to clients concerned about capital erosion."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन ग्राहकों को dynamic bond fund या कम ड्यूरेशन वाले इंस्ट्रूमेंट्स के लाभ समझाने के लिए करें जो पूंजी की सुरक्षा को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

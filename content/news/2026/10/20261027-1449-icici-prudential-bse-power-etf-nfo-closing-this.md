@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले फंड 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed the ICICI Prudential Power ETF NFO is closing soon. If you are looking to increase your thematic exposure to energy, this might be worth a look."
-advisor_talking_point_hi: "मैंने देखा कि ICICI Prudential Power ETF का NFO जल्द ही बंद हो रहा है। यदि आप एनर्जी सेक्टर में अपना एक्सपोजर बढ़ाना चाहते हैं, तो यह एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this to educate clients on the risks and benefits of thematic ETFs versus diversified mutual funds."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डायवर्सिफाइड म्यूचुअल फंड्स की तुलना में थीमैटिक ETF के जोखिमों और फायदों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

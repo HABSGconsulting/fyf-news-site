@@ -34,10 +34,6 @@ action_command_hi:  "अपने क्रेडिट कार्ड बि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a quick reminder about credit card payments. Please ensure your auto-pay is active to avoid unnecessary high-interest charges."
-advisor_talking_point_hi: "मैं आपको क्रेडिट कार्ड भुगतान के बारे में एक छोटी सी याद दिलाना चाहता था। कृपया सुनिश्चित करें कि आपका ऑटो-पे सक्रिय है ताकि आप अनावश्यक रूप से भारी ब्याज शुल्क से बच सकें।"
-advisor_opportunity_en:   "Use this as a conversation starter for holistic financial planning, emphasizing debt management and emergency funds."
-advisor_opportunity_hi:   "इसे होलिस्टिक फाइनेंशियल प्लानिंग के लिए बातचीत की शुरुआत के रूप में उपयोग करें, जिसमें डेट मैनेजमेंट और इमरजेंसी फंड पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको अधिक अस्थिरत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a heads up regarding the recent BSE technical glitch. If you were trading today, please double-check your trade execution prices against the official exchange data."
-advisor_talking_point_hi: "BSE में आई हालिया तकनीकी खराबी के बारे में आपको सतर्क करना चाहता हूँ। यदि आपने आज ट्रेडिंग की है, तो कृपया अपने ट्रेड की कीमतों को आधिकारिक एक्सचेंज डेटा से दोबारा चेक कर लें।"
-advisor_opportunity_en:   "Use this to emphasize the importance of having a secondary trading terminal or reliable data source for active traders."
-advisor_opportunity_hi:   "इसका उपयोग सक्रिय ट्रेडर्स को एक सेकेंडरी ट्रेडिंग टर्मिनल या विश्वसनीय डेटा सोर्स रखने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

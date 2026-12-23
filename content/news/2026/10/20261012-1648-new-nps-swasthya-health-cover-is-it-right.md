@@ -35,10 +35,6 @@ action_command_hi:  "एनरोल करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new NPS Swasthya health cover option. It is a useful top-up for families, but we should check if it complements your existing health insurance adequately."
-advisor_talking_point_hi: "मैं आपको नए NPS Swasthya हेल्थ कवर विकल्प के बारे में बताना चाहता था। यह परिवारों के लिए एक उपयोगी टॉप-अप है, लेकिन हमें यह देखना चाहिए कि क्या यह आपकी मौजूदा हेल्थ इंश्योरेंस पॉलिसी के साथ सही तालमेल बिठाता है।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive health insurance review for your NPS-investing clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने उन क्लाइंट्स के साथ हेल्थ इंश्योरेंस की व्यापक समीक्षा शुरू करने के लिए करें जो NPS में निवेश करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

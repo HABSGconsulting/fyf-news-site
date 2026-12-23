@@ -33,10 +33,6 @@ action_command_hi:  "पॉलिसी की घोषणा के बाद 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that global central bank actions, like the potential Bank of Japan rate hike, may influence market sentiment. We are monitoring these shifts for your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Bank of Japan द्वारा संभावित रेट हाइक जैसे ग्लोबल सेंट्रल बैंक के कदम मार्केट सेंटीमेंट को प्रभावित कर सकते हैं। हम आपके पोर्टफोलियो के लिए इन बदलावों पर नजर रख रहे हैं।"
-advisor_opportunity_en:   "Use this to educate clients on how global macro events influence domestic market volatility and the importance of a diversified portfolio."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि कैसे ग्लोबल मैक्रो इवेंट्स घरेलू बाजार की अस्थिरता को प्रभावित करते हैं और डायवर्सिफाइड पोर्टफोलियो क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

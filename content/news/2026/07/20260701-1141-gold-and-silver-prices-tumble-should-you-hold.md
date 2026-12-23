@@ -33,10 +33,6 @@ action_command_hi:  "पैनिक सेलिंग से बचें औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've received queries regarding the dip in gold prices. This is largely due to global macro factors; I recommend staying calm and maintaining your long-term allocation."
-advisor_talking_point_hi: "मुझे सोने की कीमतों में गिरावट के संबंध में कई सवाल मिले हैं। यह मुख्य रूप से ग्लोबल मैक्रो कारकों के कारण है; मैं शांत रहने और अपने लॉन्ग-टर्म एलोकेशन को बनाए रखने की सलाह देता हूँ।"
-advisor_opportunity_en:   "Use this volatility to educate clients on why gold should be a small, strategic part of a diversified portfolio, not a speculative bet."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि सोना एक डायवर्सिफाइड पोर्टफोलियो का एक छोटा, रणनीतिक हिस्सा क्यों होना चाहिए, न कि सट्टा लगाने का जरिया।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

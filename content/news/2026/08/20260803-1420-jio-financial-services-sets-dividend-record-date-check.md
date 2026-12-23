@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप डिविडेंड प्राप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Jio Financial Services has announced a record date of August 10 for their final dividend. If you hold this stock, please ensure your records are updated."
-advisor_talking_point_hi: "Jio Financial Services ने अपने अंतिम डिविडेंड के लिए 10 अगस्त की रिकॉर्ड डेट घोषित की है। यदि आप यह स्टॉक रखते हैं, तो कृपया सुनिश्चित करें कि आपके रिकॉर्ड अपडेटेड हैं।"
-advisor_opportunity_en:   "Remind clients about the importance of corporate actions and how they impact portfolio cash flow."
-advisor_opportunity_hi:   "क्लाइंट्स को कॉर्पोरेट एक्शन के महत्व और पोर्टफोलियो कैश फ्लो पर उनके प्रभाव के बारे में याद दिलाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

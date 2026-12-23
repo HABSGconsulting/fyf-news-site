@@ -32,10 +32,6 @@ action_command_hi:  "अपने निवेश के मूल कारण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Q1 earnings for Zen Technologies. While the numbers are soft, the management's commentary on the order book remains a key factor to watch."
-advisor_talking_point_hi: "मैं Zen Technologies के हालिया Q1 नतीजों पर आपका ध्यान दिलाना चाहता था। हालांकि आंकड़े कमजोर हैं, लेकिन कंपनी का ऑर्डर बुक अभी भी एक महत्वपूर्ण सकारात्मक पहलू है।"
-advisor_opportunity_en:   "Use this dip to discuss the importance of monitoring quarterly execution against long-term order visibility with your clients."
-advisor_opportunity_hi:   "इस गिरावट का उपयोग अपने क्लाइंट्स के साथ लॉन्ग-टर्म ऑर्डर विजिबिलिटी और तिमाही नतीजों के बीच संतुलन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

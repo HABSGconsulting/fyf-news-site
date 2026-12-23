@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक योजना अधिसूच
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this clarification regarding the CM-KAMAL Yojana eligibility criteria, as it may affect your application process. Please review these details before submitting your documents to avoid any potential rejection."
-advisor_talking_point_hi: "मैं CM-KAMAL योजना की पात्रता मानदंडों के बारे में यह स्पष्टीकरण साझा करना चाहता था, क्योंकि यह आपकी आवेदन प्रक्रिया को प्रभावित कर सकता है। कृपया आवेदन जमा करने से पहले इन विवरणों की समीक्षा करें ताकि किसी भी तरह की अस्वीकृति से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to assist clients in navigating government documentation and verifying their eligibility for state-sponsored financial support."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सरकारी दस्तावेजों को समझने और राज्य-प्रायोजित वित्तीय सहायता के लिए उनकी पात्रता की पुष्टि करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने BHIM ऐप को अपडेट करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for those looking to start retirement planning; NPS is now much easier to access via the BHIM app."
-advisor_talking_point_hi: "रिटायरमेंट प्लानिंग शुरू करने वालों के लिए अच्छी खबर है; अब BHIM ऐप के जरिए NPS तक पहुंचना बहुत आसान हो गया है।"
-advisor_opportunity_en:   "Use this to nudge younger clients to start their retirement corpus early with minimal friction."
-advisor_opportunity_hi:   "इसका उपयोग युवा ग्राहकों को कम मेहनत के साथ जल्दी रिटायरमेंट कॉर्पस शुरू करने के लिए प्रोत्साहित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

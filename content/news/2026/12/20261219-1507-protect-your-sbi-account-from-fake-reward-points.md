@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी संदिग्ध संदेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a rise in phishing scams targeting bank customers. Please ensure you never click on links or download apps from unsolicited messages claiming to offer reward points."
-advisor_talking_point_hi: "मैं आपको बैंक ग्राहकों को निशाना बनाने वाले फिशिंग स्कैम के बारे में सचेत करना चाहता था। कृपया सुनिश्चित करें कि आप रिवॉर्ड पॉइंट्स देने का दावा करने वाले किसी भी संदिग्ध संदेश के लिंक पर क्लिक न करें या ऐप डाउनलोड न करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on digital hygiene and reinforce your role as a trusted advisor beyond just investments."
-advisor_opportunity_hi:   "इसे डिजिटल सुरक्षा के बारे में ग्राहकों को शिक्षित करने और निवेश के अलावा एक विश्वसनीय सलाहकार के रूप में अपनी भूमिका को मजबूत करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

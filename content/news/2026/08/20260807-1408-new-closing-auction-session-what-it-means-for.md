@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ट्रेडिंग एल्गोरि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight SEBI's recent clarification on the Closing Auction Session. It's a structural shift aimed at better price discovery, so ensure your trading desk is updated."
-advisor_talking_point_hi: "मैं SEBI के Closing Auction Session पर हालिया स्पष्टीकरण के बारे में बताना चाहता था। यह बेहतर price discovery के लिए एक संरचनात्मक बदलाव है, इसलिए सुनिश्चित करें कि आपका ट्रेडिंग डेस्क अपडेटेड है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and execution efficiency with your active trading clients."
-advisor_opportunity_hi:   "अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और निष्पादन दक्षता पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a quick reminder to check your tax compliance status for October; let's ensure all your filings are up to date to avoid any unnecessary penalties."
-advisor_talking_point_hi: "अक्टूबर के लिए अपने टैक्स अनुपालन की स्थिति की जांच करने के लिए एक त्वरित रिमाइंडर; आइए सुनिश्चित करें कि अनावश्यक पेनल्टी से बचने के लिए आपकी सभी फाइलिंग अपडेटेड हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients to offer tax filing assistance or review their compliance status."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें और उन्हें टैक्स फाइलिंग में सहायता या उनके अनुपालन की स्थिति की समीक्षा करने का ऑफर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

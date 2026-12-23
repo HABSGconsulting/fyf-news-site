@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Bajaj Finance is planning a significant capital raise via QIP. While this strengthens their balance sheet, keep an eye on potential short-term price fluctuations due to dilution."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Bajaj Finance QIP के जरिए बड़ी पूंजी जुटाने की योजना बना रही है। हालाँकि यह उनकी बैलेंस शीट को मजबूत करता है, लेकिन डाइल्यूशन के कारण शॉर्ट-टर्म में कीमतों में उतार-चढ़ाव पर नज़र रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss portfolio rebalancing with clients who have high concentration in Bajaj Finance."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का Bajaj Finance में अधिक निवेश है, उनके साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

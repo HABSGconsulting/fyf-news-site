@@ -35,10 +35,6 @@ action_command_hi:  "अपनी IPO आवेदन रणनीति की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI has extended the IPO size flexibility window until March 2027. This is a positive move that should help companies better manage their capital raising in volatile market conditions."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने IPO साइज में बदलाव की फ्लेक्सिबिलिटी को मार्च 2027 तक बढ़ा दिया है। यह एक सकारात्मक कदम है जो कंपनियों को बाजार की स्थितियों के अनुसार अपना कैपिटल जुटाने में मदद करेगा।"
-advisor_opportunity_en:   "Use this update to discuss the upcoming IPO pipeline with your clients and explain how regulatory flexibility can lead to more stable listing outcomes."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स के साथ आगामी IPO पाइपलाइन पर चर्चा करने के लिए करें और समझाएं कि कैसे रेगुलेटरी फ्लेक्सिबिलिटी बेहतर लिस्टिंग परिणामों में मदद कर सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

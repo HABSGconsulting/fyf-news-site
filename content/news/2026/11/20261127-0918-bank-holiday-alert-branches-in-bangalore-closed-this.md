@@ -33,10 +33,6 @@ action_command_hi:  "अपने सभी जरूरी बैंकिं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that bank branches in Bangalore will be closed this Friday. Please ensure any urgent cheque clearances or physical documentation are handled today."
-advisor_talking_point_hi: "एक छोटी सी याद दिलाना चाहता हूँ कि बेंगलुरु में बैंक शाखाएं इस शुक्रवार को बंद रहेंगी। कृपया सुनिश्चित करें कि कोई भी जरूरी चेक क्लियरेंस या फिजिकल डॉक्यूमेंटेशन आज ही निपटा लिया जाए।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to transition to digital banking for routine transactions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को नियमित लेनदेन के लिए डिजिटल बैंकिंग पर स्विच करने के लिए याद दिलाने के एक माध्यम के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

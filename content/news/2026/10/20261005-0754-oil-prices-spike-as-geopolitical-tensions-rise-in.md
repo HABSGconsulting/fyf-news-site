@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising oil prices may cause short-term market volatility. We are keeping a close watch on how this impacts inflation and corporate margins."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कच्चे तेल की बढ़ती कीमतों के कारण बाजार में शॉर्ट-टर्म अस्थिरता हो सकती है। हम इस बात पर कड़ी नजर रख रहे हैं कि इसका महंगाई और कॉर्पोरेट मार्जिन पर क्या असर पड़ेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss asset allocation and the importance of holding defensive sectors during geopolitical uncertainty."
-advisor_opportunity_hi:   "इसे एसेट एलोकेशन पर चर्चा करने और भू-राजनीतिक अनिश्चितता के दौरान डिफेंसिव सेक्टरों को होल्ड करने के महत्व को समझाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

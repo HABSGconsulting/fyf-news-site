@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपने OFS के लिए आवेदन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the strong subscription in the LIC OFS reflects healthy retail appetite for large-cap PSU stocks. It's a positive sign for the stock's liquidity moving forward."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि LIC OFS में मजबूत सब्सक्रिप्शन लार्ज-कैप PSU शेयरों के प्रति रिटेल निवेशकों का अच्छा रुझान दिखाता है। यह स्टॉक की लिक्विडिटी के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients who are interested in PSU stocks to discuss their long-term portfolio allocation."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ बातचीत शुरू करने के लिए उपयोग करें जो PSU शेयरों में रुचि रखते हैं, ताकि उनके लॉन्ग-टर्म पोर्टफोलियो एलोकेशन पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

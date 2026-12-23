@@ -33,10 +33,6 @@ action_command_hi:  "अपने लोन के कागजात देख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Bank of India has hiked specific MCLR rates. If you have a floating-rate loan with them, it is worth checking your next reset date to anticipate any EMI changes."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Bank of India ने कुछ MCLR दरों में वृद्धि की है। यदि आपका लोन उनके साथ चल रहा है, तो अपनी अगली reset date चेक कर लें ताकि आप EMI में होने वाले बदलाव के लिए तैयार रहें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' overall debt structure and check if they are over-leveraged in high-interest floating rate loans."
-advisor_opportunity_hi:   "इस मौके का उपयोग अपने क्लाइंट्स के लोन पोर्टफोलियो की समीक्षा करने के लिए करें और देखें कि क्या वे महंगे floating rate लोन के बोझ तले दबे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "ओपनिंग प्राइस पर नजर र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "For those who received an allotment in the Sotefin Bharat IPO, keep in mind that SME listings can be volatile. I suggest reviewing your position once the price stabilizes after the opening."
-advisor_talking_point_hi: "जिन्हें Sotefin Bharat IPO में शेयर मिले हैं, वे ध्यान रखें कि SME लिस्टिंग में काफी उतार-चढ़ाव हो सकता है। मेरा सुझाव है कि लिस्टिंग के बाद जब प्राइस स्थिर हो जाए, तब अपनी पोजीशन की समीक्षा करें।"
-advisor_opportunity_en:   "Help clients manage expectations regarding SME liquidity and volatility post-listing."
-advisor_opportunity_hi:   "क्लाइंट्स को लिस्टिंग के बाद SME लिक्विडिटी और उतार-चढ़ाव के बारे में उम्मीदें मैनेज करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

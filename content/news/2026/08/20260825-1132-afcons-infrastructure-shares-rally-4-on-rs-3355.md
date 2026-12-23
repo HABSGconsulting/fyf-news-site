@@ -33,10 +33,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Afcons Infrastructure received a positive arbitration award today. I'm monitoring the stock's reaction to see if it impacts our holding strategy."
-advisor_talking_point_hi: "Afcons Infrastructure को आज एक सकारात्मक आर्बिट्रेशन अवार्ड मिला है। मैं स्टॉक की प्रतिक्रिया पर नज़र रख रहा हूँ ताकि देख सकूँ कि क्या यह हमारी होल्डिंग रणनीति को प्रभावित करता है।"
-advisor_opportunity_en:   "Reach out to clients holding infrastructure stocks to discuss the impact of legal/arbitration outcomes on company valuations."
-advisor_opportunity_hi:   "इंफ्रास्ट्रक्चर स्टॉक रखने वाले ग्राहकों से संपर्क करें और कंपनी के मूल्यांकन पर कानूनी/आर्बिट्रेशन परिणामों के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

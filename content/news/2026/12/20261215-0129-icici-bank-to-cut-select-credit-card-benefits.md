@@ -31,10 +31,6 @@ action_command_hi:  "अपने क्रेडिट कार्ड के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that ICICI Bank is trimming some lifestyle benefits on their premium cards starting mid-December. Please review your card usage to see if these changes impact your current perks."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि ICICI Bank दिसंबर के मध्य से अपने कुछ प्रीमियम क्रेडिट कार्ड्स पर मिलने वाले लाइफस्टाइल बेनिफिट्स को कम कर रहा है। कृपया अपने कार्ड के लाभों की जांच कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall credit card portfolio and ensure they are maximizing rewards on the cards they actually use."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के क्रेडिट कार्ड पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि वे अपने कार्ड्स का सही लाभ उठा रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

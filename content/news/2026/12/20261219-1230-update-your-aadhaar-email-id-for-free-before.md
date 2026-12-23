@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक Aadhaar App डाउनलोड 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check if your email ID is linked to your Aadhaar. You can do this for free via the app until 2026."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप चेक कर लें कि आपका ईमेल आईडी आपके Aadhaar से लिंक है या नहीं। आप 2026 तक ऐप के जरिए इसे मुफ्त में कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients ensure their KYC documents are updated for seamless financial transactions."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि क्लाइंट्स के KYC दस्तावेज निर्बाध वित्तीय लेनदेन के लिए अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

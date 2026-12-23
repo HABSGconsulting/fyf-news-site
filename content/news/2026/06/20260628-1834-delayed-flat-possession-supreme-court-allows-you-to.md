@@ -32,10 +32,6 @@ action_command_hi:  "अपने बिल्डर-बायर एग्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent Supreme Court ruling regarding delayed possession claims. If you or someone you know has faced significant delays in property delivery, this provides a clear legal precedent for seeking compensation."
-advisor_talking_point_hi: "मैं आपको सुप्रीम कोर्ट के इस हालिया फैसले के बारे में बताना चाहता था जो फ्लैट पजेशन में देरी से संबंधित है। यदि आपने या आपके किसी जानने वाले ने प्रॉपर्टी मिलने में देरी का सामना किया है, तो यह फैसला मुआवजे का दावा करने के लिए एक मजबूत आधार देता है।"
-advisor_opportunity_en:   "Use this to initiate conversations with clients holding real estate assets to review their property documentation and ensure their legal rights are protected."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें जिनके पास रियल एस्टेट एसेट्स हैं, ताकि उनके प्रॉपर्टी दस्तावेजों की समीक्षा की जा सके और उनके कानूनी अधिकारों की सुरक्षा सुनिश्चित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

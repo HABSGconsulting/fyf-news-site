@@ -34,10 +34,6 @@ action_command_hi:  "अपने सोने के सभी खरीद ब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify the rules around gold holdings at home. It is essential to keep your purchase records organized to avoid any unnecessary scrutiny during tax assessments."
-advisor_talking_point_hi: "मैं घर में रखे सोने से जुड़े नियमों के बारे में स्पष्ट करना चाहता था। टैक्स असेसमेंट के दौरान किसी भी अनावश्यक परेशानी से बचने के लिए अपने सोने की खरीद के रिकॉर्ड को व्यवस्थित रखना बहुत जरूरी है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss moving physical gold to digital alternatives like Sovereign Gold Bonds (SGBs) for better tax efficiency and safety."
-advisor_opportunity_hi:   "इसे बेहतर टैक्स दक्षता और सुरक्षा के लिए भौतिक सोने को Sovereign Gold Bonds (SGBs) जैसे डिजिटल विकल्पों में बदलने पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

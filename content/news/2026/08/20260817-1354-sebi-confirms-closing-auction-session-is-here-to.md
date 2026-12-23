@@ -33,10 +33,6 @@ action_command_hi:  "Closing Auction Session के दौरान होने
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI has confirmed the Closing Auction Session is permanent. If you trade frequently, ensure your systems are optimized for this window."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने स्पष्ट कर दिया है कि Closing Auction Session जारी रहेगा। यदि आप सक्रिय रूप से ट्रेडिंग करते हैं, तो सुनिश्चित करें कि आपकी रणनीति इस समय के लिए तैयार है।"
-advisor_opportunity_en:   "Use this to discuss risk management with active clients who may be frustrated by end-of-day price swings."
-advisor_opportunity_hi:   "इसका उपयोग उन सक्रिय क्लाइंट्स के साथ जोखिम प्रबंधन पर चर्चा करने के लिए करें जो दिन के अंत में होने वाले उतार-चढ़ाव से परेशान हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

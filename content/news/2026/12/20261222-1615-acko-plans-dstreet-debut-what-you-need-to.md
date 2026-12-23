@@ -34,10 +34,6 @@ action_command_hi:  "कंपनी के बिजनेस मॉडल औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Acko has filed its DRHP. It's an interesting addition to the insurance space, but we should wait for the final price band before making any decisions."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Acko ने अपना DRHP फाइल कर दिया है। यह इंश्योरेंस सेक्टर के लिए एक दिलचस्प कदम है, लेकिन हमें निवेश का फैसला लेने से पहले फाइनल प्राइस बैंड का इंतजार करना चाहिए।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in fintech and insurance stocks to gauge their risk appetite for new-age IPOs."
-advisor_opportunity_hi:   "फिनटेक और इंश्योरेंस शेयरों में रुचि रखने वाले क्लाइंट्स के साथ इस खबर पर चर्चा करें ताकि उनके नए IPO में निवेश के जोखिम लेने की क्षमता को समझा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

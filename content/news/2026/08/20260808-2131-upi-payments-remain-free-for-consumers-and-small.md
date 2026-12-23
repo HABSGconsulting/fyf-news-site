@@ -34,10 +34,6 @@ action_command_hi:  "सामान्य खुदरा खरीदारी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update to clarify that UPI transactions remain free for your personal and small business use, despite recent market chatter."
-advisor_talking_point_hi: "एक छोटा अपडेट कि हालिया बाजार की चर्चाओं के बावजूद, आपके व्यक्तिगत और छोटे व्यवसाय के उपयोग के लिए UPI लेनदेन मुफ्त हैं।"
-advisor_opportunity_en:   "Use this clarity to reassure business owner clients about their cost structures and digital payment strategy."
-advisor_opportunity_hi:   "इस स्पष्टता का उपयोग बिजनेस ओनर क्लाइंट्स को उनकी लागत संरचना और डिजिटल भुगतान रणनीति के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

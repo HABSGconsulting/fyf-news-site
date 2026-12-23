@@ -33,10 +33,6 @@ action_command_hi:  "अपनी लंबी अवधि की वित्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update on the 8th Pay Commission. While it is still in the proposal stage, it is a good time to review your long-term goals so we can plan effectively once the final numbers are announced."
-advisor_talking_point_hi: "मैं आपके साथ 8th Pay Commission का यह अपडेट साझा करना चाहता था। हालांकि यह अभी केवल प्रस्ताव के स्तर पर है, लेकिन यह सही समय है कि हम आपके लॉन्ग-टर्म लक्ष्यों की समीक्षा कर लें ताकि अंतिम घोषणा के बाद हम प्रभावी ढंग से योजना बना सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the financial plans of government employee clients and discuss potential increases in SIP contributions post-hike."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी कर्मचारी क्लाइंट्स के फाइनेंशियल प्लान की समीक्षा करने और सैलरी बढ़ने के बाद SIP कॉन्ट्रिब्यूशन बढ़ाने की संभावना पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

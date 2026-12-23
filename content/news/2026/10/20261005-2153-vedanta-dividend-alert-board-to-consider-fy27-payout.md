@@ -32,10 +32,6 @@ action_command_hi:  "14 अक्टूबर की रिकॉर्ड ड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Vedanta has announced a board meeting for a dividend payout on October 8. If you hold this stock, please note the record date is October 14."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Vedanta ने 8 अक्टूबर को डिविडेंड पेआउट के लिए बोर्ड मीटिंग की घोषणा की है। यदि आपके पास यह स्टॉक है, तो कृपया ध्यान दें कि रिकॉर्ड डेट 14 अक्टूबर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's equity portfolio and discuss their income requirements from dividend-paying stocks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के इक्विटी पोर्टफोलियो की समीक्षा करने और डिविडेंड देने वाले शेयरों से उनकी आय की आवश्यकताओं पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

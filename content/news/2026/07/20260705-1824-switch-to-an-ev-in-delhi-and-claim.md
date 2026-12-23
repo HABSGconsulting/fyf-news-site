@@ -33,10 +33,6 @@ action_command_hi:  "नई कार खरीदने की योजना 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new Delhi EV policy, which offers a ₹1 lakh incentive for switching to electric vehicles. If you are planning to replace your car soon, this could significantly lower your total cost of ownership."
-advisor_talking_point_hi: "मैं आपको दिल्ली की नई EV पॉलिसी के बारे में बताना चाहता था, जिसके तहत इलेक्ट्रिक वाहन अपनाने पर ₹1 लाख का प्रोत्साहन मिल रहा है। यदि आप जल्द ही अपनी कार बदलने की सोच रहे हैं, तो यह आपके लिए एक अच्छा वित्तीय अवसर हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate conversations with clients about their long-term asset replacement plans and potential tax-efficient ways to fund new vehicle purchases."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ उनके लॉन्ग-टर्म एसेट रिप्लेसमेंट प्लान और नई कार खरीदने के लिए टैक्स-एफिशिएंट फंडिंग विकल्पों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

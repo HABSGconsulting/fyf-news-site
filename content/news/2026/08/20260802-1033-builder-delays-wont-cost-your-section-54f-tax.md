@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने के अपने इरा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This is a positive development for clients worried about tax implications due to project delays."
-advisor_talking_point_hi: "यह उन क्लाइंट्स के लिए एक सकारात्मक खबर है जो प्रोजेक्ट में देरी के कारण टैक्स संबंधी चिंताओं से जूझ रहे हैं।"
-advisor_opportunity_en:   "Reach out to clients currently stuck in property disputes to offer tax planning reassurance."
-advisor_opportunity_hi:   "संपत्ति विवादों में फंसे क्लाइंट्स से संपर्क करें और उन्हें टैक्स प्लानिंग के संबंध में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

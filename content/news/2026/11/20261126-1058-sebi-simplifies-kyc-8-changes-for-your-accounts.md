@@ -36,10 +36,6 @@ action_command_hi:  "Deadline se pehle apne broker ya mutual fund house ke saath
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio management—SEBI is simplifying KYC norms from December 24th, which will make managing your multiple accounts much easier."
-advisor_talking_point_hi: "Aapke portfolio management ke liye achhi khabar hai—SEBI 24 December se KYC niyam saral kar raha hai, jisse aapke multiple accounts ko manage karna bahut aasaan ho jayega."
-advisor_opportunity_en:   "Reach out to clients who have been hesitant to open new accounts due to paperwork fatigue."
-advisor_opportunity_hi:   "Un clients se sampark karein jo paperwork ke dar se naye accounts kholne mein hichkicha rahe the."
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

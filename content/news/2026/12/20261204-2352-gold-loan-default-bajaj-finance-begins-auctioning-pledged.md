@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपका गोल्ड लोन बका�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am flagging this news as a reminder to check on any outstanding high-interest loans. If you are facing cash flow issues, let's discuss managing your debt before it impacts your assets."
-advisor_talking_point_hi: "मैं इस खबर को एक रिमाइंडर के रूप में साझा कर रहा हूँ कि आप अपने किसी भी बकाया हाई-इंटरेस्ट लोन की जांच कर लें। यदि आप कैश फ्लो की समस्या का सामना कर रहे हैं, तो आइए अपनी संपत्ति पर असर पड़ने से पहले अपने कर्ज के प्रबंधन पर चर्चा करें।"
-advisor_opportunity_en:   "Proactively identify clients with high debt-to-income ratios and offer debt consolidation or liquidity planning services."
-advisor_opportunity_hi:   "सक्रिय रूप से उन ग्राहकों की पहचान करें जिनका डेट-टू-इनकम रेशियो अधिक है और उन्हें डेट कंसोलिडेशन या लिक्विडिटी प्लानिंग सेवाओं की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

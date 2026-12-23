@@ -33,10 +33,6 @@ action_command_hi:  "PFRDA की आधिकारिक घोषणाओं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am tracking the upcoming NPS Swasthya product, which could be a game-changer for your retirement health planning."
-advisor_talking_point_hi: "मैं आगामी NPS Swasthya प्रोडक्ट पर नजर रख रहा हूँ, जो आपकी रिटायरमेंट हेल्थ प्लानिंग के लिए बहुत महत्वपूर्ण हो सकता है।"
-advisor_opportunity_en:   "Proactively discuss retirement health gaps with clients and position this as a future solution to watch."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ रिटायरमेंट हेल्थ गैप्स पर चर्चा करें और इसे भविष्य के एक संभावित समाधान के रूप में पेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

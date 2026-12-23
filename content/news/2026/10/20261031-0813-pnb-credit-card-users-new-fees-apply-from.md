@@ -34,10 +34,6 @@ action_command_hi:  "PNB की आधिकारिक वेबसाइट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that PNB is updating its credit card fee structure from November 1. Please ensure you are aware of these changes to avoid any unexpected charges on your statement."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि PNB 1 नवंबर से अपने credit card शुल्क ढांचे में बदलाव कर रहा है। कृपया इन बदलावों के बारे में जागरूक रहें ताकि आपके स्टेटमेंट पर कोई अनावश्यक शुल्क न लगे।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall debt management and suggest consolidating high-interest credit card debt into more efficient instruments."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के समग्र debt प्रबंधन की समीक्षा करने के अवसर के रूप में उपयोग करें और high-interest credit card debt को अधिक कुशल साधनों में बदलने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

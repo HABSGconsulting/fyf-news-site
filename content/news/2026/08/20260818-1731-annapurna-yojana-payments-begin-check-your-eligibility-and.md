@@ -33,10 +33,6 @@ action_command_hi:  "अपने आवेदन की स्थिति क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "For clients in West Bengal, please note that the Annapurna Yojana payments have started. Ensure your KYC and bank records are current to avoid any delays."
-advisor_talking_point_hi: "पश्चिम बंगाल के क्लाइंट्स के लिए, कृपया ध्यान दें कि अन्नपूर्णा योजना का भुगतान शुरू हो गया है। किसी भी देरी से बचने के लिए सुनिश्चित करें कि आपके KYC और बैंक रिकॉर्ड अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients organize their financial documents and verify their government benefit status."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके वित्तीय दस्तावेजों को व्यवस्थित करने और सरकारी लाभ की स्थिति की जांच करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अंतिम समय की गलतियों स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the September 30 tax audit deadline approaching, I recommend we finalize your reconciliation of GST and TDS records this week to avoid any last-minute stress."
-advisor_talking_point_hi: "30 सितंबर की टैक्स ऑडिट समय सीमा नजदीक है, इसलिए मैं सुझाव देता हूँ कि हम अंतिम समय के तनाव से बचने के लिए इस सप्ताह आपके GST और TDS रिकॉर्ड का मिलान पूरा कर लें।"
-advisor_opportunity_en:   "This is a perfect time to offer a 'pre-audit health check' service to your business clients to strengthen your value proposition as a trusted advisor."
-advisor_opportunity_hi:   "यह अपने व्यावसायिक क्लाइंट्स को 'प्री-ऑडिट हेल्थ चेक' सेवा प्रदान करने का सही समय है, जिससे एक विश्वसनीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

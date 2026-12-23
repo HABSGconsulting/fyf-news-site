@@ -34,10 +34,6 @@ action_command_hi:  "CBDT के FAQs देखें और अपने टै
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new Income-tax Act, 2025, there is clarity on carrying forward losses. I recommend we review your tax filings to ensure we are optimizing your set-off opportunities."
-advisor_talking_point_hi: "नए Income-tax Act, 2025 के साथ, नुकसान को आगे ले जाने (carry forward) पर स्पष्टता है। मैं अनुशंसा करता हूँ कि हम आपके टैक्स फाइलिंग की समीक्षा करें ताकि यह सुनिश्चित हो सके कि हम आपके सेट-ऑफ अवसरों का अनुकूलन कर रहे हैं।"
-advisor_opportunity_en:   "This is a perfect opportunity to conduct a 'Tax Health Check' for your clients, strengthening your role as a comprehensive wealth manager."
-advisor_opportunity_hi:   "यह आपके क्लाइंट्स के लिए 'टैक्स हेल्थ चेक' आयोजित करने का एक सही अवसर है, जो एक व्यापक वेल्थ मैनेजर के रूप में आपकी भूमिका को मजबूत करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

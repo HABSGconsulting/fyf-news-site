@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The market is showing resilience today. I am monitoring the banking sector closely following the latest CRR updates to ensure your portfolio remains balanced."
-advisor_talking_point_hi: "बाजार आज मजबूती दिखा रहा है। मैं नवीनतम CRR अपडेट के बाद बैंकिंग सेक्टर पर बारीकी से नजर रख रहा हूं ताकि यह सुनिश्चित हो सके कि आपका पोर्टफोलियो संतुलित रहे।"
-advisor_opportunity_en:   "Use this market recovery to rebalance portfolios for clients who have been waiting for a better entry point in quality banking stocks."
-advisor_opportunity_hi:   "इस बाजार रिकवरी का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के लिए करें जो क्वालिटी बैंकिंग शेयरों में बेहतर एंट्री पॉइंट का इंतजार कर रहे थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "TDS फाइलिंग के लिए TAN के ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the process for buying property from NRIs is becoming simpler from October 1. You can now use your PAN for TDS compliance instead of needing a TAN."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 1 अक्टूबर से NRI से प्रॉपर्टी खरीदने की प्रक्रिया आसान हो रही है। अब आपको TDS अनुपालन के लिए TAN की जगह अपने PAN का उपयोग करने की सुविधा मिलेगी।"
-advisor_opportunity_en:   "Use this update to proactively reach out to clients planning real estate investments to ensure they are aware of the simplified compliance path."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जो रियल एस्टेट निवेश की योजना बना रहे हैं, ताकि वे सरलीकृत अनुपालन प्रक्रिया से अवगत रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "23 जून को सब्सक्रिप्शन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Turtlemint IPO is currently 47% subscribed. If you are considering an application, please ensure your funds are ready before the June 23 closure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Turtlemint IPO अभी 47% सब्सक्राइब हो चुका है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि 23 जून की समय सीमा से पहले आपके फंड तैयार हों।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's current equity allocation and whether IPOs fit their long-term portfolio strategy."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के साथ उनके मौजूदा इक्विटी एलोकेशन पर चर्चा करने के लिए करें और यह देखें कि क्या IPO उनके लॉन्ग-टर्म पोर्टफोलियो रणनीति के लिए उपयुक्त है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

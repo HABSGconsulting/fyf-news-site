@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The strong anchor book for the Indo MIM IPO shows institutional confidence. If you're considering applying, let's review the RHP together to ensure it fits your risk profile."
-advisor_talking_point_hi: "Indo MIM IPO के लिए मजबूत एंकर बुक संस्थागत विश्वास को दर्शाती है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए RHP की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the importance of anchor investor participation in IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO में एंकर निवेशकों की भागीदारी के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मूल एंट्री रणनीत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the volatility in IDBI Bank. Profit booking is natural after such a significant rally, so let's review your position to ensure it still fits your risk profile."
-advisor_talking_point_hi: "मैं IDBI Bank में आई अस्थिरता के बारे में बताना चाहता था। इतनी बड़ी रैली के बाद प्रॉफिट बुकिंग स्वाभाविक है, इसलिए आइए आपकी पोजीशन की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह अभी भी आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this volatility to discuss the difference between speculative trading and long-term value investing with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ सट्टा ट्रेडिंग और लॉन्ग-टर्म वैल्यू इन्वेस्टिंग के बीच के अंतर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

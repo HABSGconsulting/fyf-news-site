@@ -34,10 +34,6 @@ action_command_hi:  "अपनी पात्रता मानदंड क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share that the PMAY-U 2.0 scheme is now active. If you or your family members are planning to buy a home, this could be a great way to reduce your overall cost."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि PMAY-U 2.0 स्कीम अब सक्रिय है। यदि आप या आपके परिवार के सदस्य घर खरीदने की योजना बना रहे हैं, तो यह आपकी कुल लागत को कम करने का एक शानदार तरीका हो सकता है।"
-advisor_opportunity_en:   "Use this to assist clients in planning their home purchase and optimizing their loan structure by incorporating government subsidies."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को घर खरीदने की योजना बनाने और सरकारी सब्सिडी का लाभ उठाकर उनके लोन स्ट्रक्चर को ऑप्टिमाइज़ करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "नई FD बुक करने से पहले बै
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your fixed income allocation; we expect FD rates to rise following the RBI's move. Let's hold off on new FD bookings for a few days to see the revised bank rates."
-advisor_talking_point_hi: "आपके fixed income एलोकेशन के लिए अच्छी खबर है; RBI के इस कदम के बाद हमें FD दरों में बढ़ोतरी की उम्मीद है। आइए, नई FD बुक करने से पहले कुछ दिन रुकें ताकि हम संशोधित बैंक दरों का लाभ उठा सकें।"
-advisor_opportunity_en:   "Use this as an opportunity to help clients ladder their FD investments to capture rising rates without locking in all capital at once."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनकी FD निवेशों की laddering करने में मदद करने के लिए करें, ताकि वे एक साथ सारा पैसा लॉक किए बिना बढ़ती दरों का लाभ उठा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

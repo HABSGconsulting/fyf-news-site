@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन का निर्ण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the LEAP India IPO opens on August 7. If you are interested in this space, let's review the prospectus together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि LEAP India का IPO 7 अगस्त से खुल रहा है। यदि आप इसमें रुचि रखते हैं, तो आइए साथ मिलकर इसके प्रॉस्पेक्टस की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO to discuss portfolio diversification strategies with clients interested in logistics and supply chain sectors."
-advisor_opportunity_hi:   "लॉजिस्टिक्स और सप्लाई चेन सेक्टर में रुचि रखने वाले ग्राहकों के साथ पोर्टफोलियो डाइवर्सिफिकेशन रणनीतियों पर चर्चा करने के लिए इस IPO का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

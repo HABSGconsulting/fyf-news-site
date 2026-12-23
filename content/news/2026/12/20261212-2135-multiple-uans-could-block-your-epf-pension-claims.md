@@ -34,10 +34,6 @@ action_command_hi:  "EPFO पोर्टल पर लॉग इन करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the importance of consolidating your UANs. It is a common oversight that can cause significant delays in your retirement benefit claims later."
-advisor_talking_point_hi: "मैं आपको UAN को मर्ज करने के महत्व के बारे में याद दिलाना चाहता था। यह एक छोटी सी चूक है जो बाद में आपके रिटायरमेंट बेनिफिट क्लेम में बड़ी देरी पैदा कर सकती है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement readiness and ensure their documentation is audit-ready."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की रिटायरमेंट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके सभी दस्तावेज सही हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "कैपिटल गेन्स सहित अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've had questions about whether capital gains are covered under the new tax regime rebate; it is important to note that they are taxed separately."
-advisor_talking_point_hi: "मेरे पास इस बारे में सवाल आए हैं कि क्या कैपिटल गेन्स नई टैक्स व्यवस्था की छूट के दायरे में आते हैं; यह ध्यान रखना महत्वपूर्ण है कि उन पर अलग से टैक्स लगता है।"
-advisor_opportunity_en:   "Use this to review your client's tax-loss harvesting strategy and overall portfolio tax efficiency."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट की टैक्स-लॉस हार्वेस्टिंग रणनीति और पोर्टफोलियो की कुल टैक्स दक्षता की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

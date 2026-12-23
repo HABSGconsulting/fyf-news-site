@@ -32,10 +32,6 @@ action_command_hi:  "कोई भी नया निवेश निर्ण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent RBI classification of Tata Sons is creating market buzz. I am monitoring this closely as it may impact the valuation of Tata holding companies in your portfolio."
-advisor_talking_point_hi: "Tata Sons के हालिया RBI वर्गीकरण से बाजार में हलचल है। मैं इस पर बारीकी से नजर रख रहा हूँ क्योंकि यह आपके पोर्टफोलियो में मौजूद Tata होल्डिंग कंपनियों के वैल्यूएशन को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Discuss the long-term value unlocking potential of Tata group holding companies with HNI clients who have a long investment horizon."
-advisor_opportunity_hi:   "HNI क्लाइंट्स के साथ, जिनका निवेश का नजरिया लंबा है, Tata ग्रुप की होल्डिंग कंपनियों के लॉन्ग-टर्म वैल्यू अनलॉकिंग की संभावनाओं पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

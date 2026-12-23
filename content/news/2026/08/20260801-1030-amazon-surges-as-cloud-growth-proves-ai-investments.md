@@ -33,10 +33,6 @@ action_command_hi:  "जांचें कि क्या आपका मौ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Amazon's strong cloud performance is a positive signal for the broader AI-tech theme. It reinforces the value of staying invested in quality growth companies."
-advisor_talking_point_hi: "Amazon का मजबूत cloud performance व्यापक AI-tech थीम के लिए एक सकारात्मक संकेत है। यह quality growth कंपनियों में निवेशित रहने के महत्व को पुष्ट करता है।"
-advisor_opportunity_en:   "Discuss the 'AI-monetization' phase with clients to shift focus from speculative AI stocks to companies showing actual revenue growth."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ 'AI-monetization' चरण पर चर्चा करें ताकि उनका ध्यान speculative AI शेयरों से हटकर वास्तविक revenue growth दिखाने वाली कंपनियों पर जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

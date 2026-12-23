@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा लोन एग्री�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag how rising interest rates significantly impact your total loan cost over time. Let's review your current EMI structure to see if prepayments could save you substantial interest."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि बढ़ती ब्याज दरें समय के साथ आपके कुल लोन की लागत को कैसे प्रभावित करती हैं। आइए आपके मौजूदा EMI स्ट्रक्चर की समीक्षा करें ताकि यह देखा जा सके कि क्या प्रीपेमेंट से आप काफी ब्याज बचा सकते हैं।"
-advisor_opportunity_en:   "Use this analysis to initiate a 'debt audit' with your clients, positioning yourself as a holistic financial partner beyond just investments."
-advisor_opportunity_hi:   "इस विश्लेषण का उपयोग अपने क्लाइंट्स के साथ 'डेट ऑडिट' शुरू करने के लिए करें, और खुद को केवल निवेश से परे एक समग्र वित्तीय भागीदार के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

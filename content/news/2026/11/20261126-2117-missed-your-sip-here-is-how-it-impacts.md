@@ -34,10 +34,6 @@ action_command_hi:  "बैंक के अनावश्यक रिटर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed a failed SIP payment in your account. While it won't impact your long-term portfolio, please ensure sufficient funds to avoid bank penalty charges."
-advisor_talking_point_hi: "मैंने आपके खाते में एक SIP पेमेंट फेल होते देखा है। हालांकि इससे आपके लॉन्ग-टर्म पोर्टफोलियो पर कोई असर नहीं पड़ेगा, लेकिन कृपया बैंक की पेनल्टी से बचने के लिए पर्याप्त बैलेंस बनाए रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's cash flow management and suggest setting up a buffer in their linked bank account."
-advisor_opportunity_hi:   "इसे क्लाइंट के कैश फ्लो मैनेजमेंट की समीक्षा करने और उनके लिंक्ड बैंक खाते में एक बफर राशि रखने का सुझाव देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

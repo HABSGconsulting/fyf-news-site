@@ -32,10 +32,6 @@ action_command_hi:  "आगामी पात्रता वेरिफिक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The UP government has announced new financial aid for farmers. If you have clients in the agricultural sector, suggest they keep their documentation updated."
-advisor_talking_point_hi: "UP सरकार ने किसानों के लिए नई वित्तीय सहायता की घोषणा की है। यदि आपके क्लाइंट्स कृषि क्षेत्र में हैं, तो उन्हें अपने दस्तावेज़ अपडेट रखने की सलाह दें।"
-advisor_opportunity_en:   "Use this to engage with rural or agri-business clients by providing timely updates on state-sponsored financial support."
-advisor_opportunity_hi:   "राज्य-प्रायोजित वित्तीय सहायता पर समय पर अपडेट प्रदान करके ग्रामीण या कृषि-व्यवसाय क्लाइंट्स के साथ जुड़ें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने अकाउंट का स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check your old EPF accounts. If they have been inactive for 3 years, it is important to update your KYC to ensure your retirement corpus continues to earn interest."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि आप अपने पुराने EPF अकाउंट्स की जांच कर लें। यदि वे 3 साल से निष्क्रिय हैं, तो यह सुनिश्चित करने के लिए कि आपके रिटायरमेंट कॉर्पस पर ब्याज मिलता रहे, अपना KYC अपडेट करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Help your clients consolidate their old PF accounts into their current one or a PPF account to simplify their retirement planning."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को उनके पुराने PF अकाउंट्स को वर्तमान अकाउंट या PPF अकाउंट में समेकित करने में मदद करें ताकि उनकी रिटायरमेंट प्लानिंग सरल हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

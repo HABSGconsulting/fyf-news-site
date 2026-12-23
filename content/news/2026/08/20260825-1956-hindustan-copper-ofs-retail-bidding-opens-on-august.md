@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप OFS में भाग लेना च�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Hindustan Copper's OFS has seen strong demand. If you are looking to add to your position, retail bidding opens on August 26."
-advisor_talking_point_hi: "Hindustan Copper के OFS में काफी मांग देखी गई है। यदि आप अपनी होल्डिंग बढ़ाना चाहते हैं, तो खुदरा निवेशकों के लिए बोली 26 अगस्त को खुलेगी।"
-advisor_opportunity_en:   "Assess if the OFS price offers a discount to the current market price and advise clients on participation."
-advisor_opportunity_hi:   "जांचें कि क्या OFS की कीमत मौजूदा बाजार भाव से कम है और क्लाइंट्स को इसमें भाग लेने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

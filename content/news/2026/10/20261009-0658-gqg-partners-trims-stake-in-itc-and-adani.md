@@ -32,10 +32,6 @@ action_command_hi:  "संस्थागत बिकवाली पर प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "You might see news about GQG Partners selling ITC and Adani shares. This is standard institutional rebalancing and doesn't change the long-term fundamentals of your holdings."
-advisor_talking_point_hi: "आप GQG Partners द्वारा ITC और Adani के शेयर बेचने की खबरें देख सकते हैं। यह एक सामान्य संस्थागत रीबैलेंसिंग है और इससे आपकी होल्डिंग्स के दीर्घकालिक फंडामेंटल्स नहीं बदलते हैं।"
-advisor_opportunity_en:   "Reassure clients that institutional churn is normal and use this to reinforce the importance of a long-term investment horizon."
-advisor_opportunity_hi:   "क्लाइंट्स को आश्वस्त करें कि संस्थागत बिकवाली सामान्य है और इसका उपयोग दीर्घकालिक निवेश क्षितिज के महत्व को सुदृढ़ करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

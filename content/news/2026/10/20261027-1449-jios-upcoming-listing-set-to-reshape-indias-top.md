@@ -33,10 +33,6 @@ action_command_hi:  "लिस्टिंग से पहले टेली�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Jio's listing on October 28 could significantly shift market weightages. We should review your current exposure to Reliance Industries to ensure your portfolio remains balanced."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 28 अक्टूबर को Jio की लिस्टिंग से मार्केट वेटेज में बड़ा बदलाव आ सकता है। हमें Reliance Industries में आपके मौजूदा एक्सपोजर की समीक्षा करनी चाहिए ताकि आपका पोर्टफोलियो संतुलित रहे।"
-advisor_opportunity_en:   "Use this event to discuss portfolio rebalancing with clients who have high concentration in Reliance Industries."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें जिनका Reliance Industries में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने निवेश के फैसले की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Q1 results for Kaynes Tech. While revenue growth remains strong, the margin compression is worth monitoring closely."
-advisor_talking_point_hi: "मैं Kaynes Tech के Q1 नतीजों पर आपका ध्यान आकर्षित करना चाहता था। रेवेन्यू में अच्छी ग्रोथ के बावजूद, मार्जिन में आई गिरावट पर नजर रखना जरूरी है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of fundamental analysis over momentum-based buying with your clients."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग क्लाइंट्स को मोमेंटम के बजाय फंडामेंटल एनालिसिस के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

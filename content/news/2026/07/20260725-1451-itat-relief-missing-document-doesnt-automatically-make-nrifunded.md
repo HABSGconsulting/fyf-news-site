@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य की टैक्स जांच स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that highlights the importance of maintaining clear documentation for family fund transfers, especially from NRIs."
-advisor_talking_point_hi: "मैं आपके साथ हाल ही में आया ITAT का एक फैसला साझा करना चाहता हूँ, जो परिवार के बीच फंड ट्रांसफर, विशेष रूप से NRI से, के लिए स्पष्ट दस्तावेज रखने के महत्व को रेखांकित करता है।"
-advisor_opportunity_en:   "Review your clients' cross-border financial arrangements and ensure they have proper gift deeds and bank trails to prevent tax disputes."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के क्रॉस-बॉर्डर वित्तीय व्यवस्थाओं की समीक्षा करें और सुनिश्चित करें कि टैक्स विवादों से बचने के लिए उनके पास उचित गिफ्ट डीड और बैंक ट्रेल मौजूद हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

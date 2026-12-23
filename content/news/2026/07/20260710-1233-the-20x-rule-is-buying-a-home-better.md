@@ -34,10 +34,6 @@ action_command_hi:  "अपनी संभावित प्रॉपर्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed many clients debating property purchases. The 20x rule is a great framework to objectively evaluate if buying makes sense for your specific situation."
-advisor_talking_point_hi: "मैंने देखा है कि कई क्लाइंट्स प्रॉपर्टी खरीदने को लेकर असमंजस में रहते हैं। 20x नियम एक बेहतरीन फ्रेमवर्क है जिससे आप निष्पक्ष रूप से यह देख सकते हैं कि क्या आपके लिए घर खरीदना सही निर्णय है।"
-advisor_opportunity_en:   "Use this to initiate a conversation about long-term debt management and asset allocation with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ लॉन्ग-टर्म डेट मैनेजमेंट और एसेट एलोकेशन के बारे में बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

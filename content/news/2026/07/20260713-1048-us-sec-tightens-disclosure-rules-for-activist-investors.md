@@ -32,10 +32,6 @@ action_command_hi:  "निगरानी रखें कि ये बदल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The US SEC has introduced stricter disclosure rules for activist investors. This is a positive step for corporate governance in the US markets."
-advisor_talking_point_hi: "US SEC ने एक्टिविस्ट निवेशकों के लिए सख्त डिस्क्लोजर नियम पेश किए हैं। यह US बाजारों में corporate governance के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this to educate clients on the importance of regulatory oversight in international equity investments."
-advisor_opportunity_hi:   "इसका उपयोग clients को international equity निवेश में regulatory oversight के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

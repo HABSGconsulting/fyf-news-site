@@ -33,10 +33,6 @@ action_command_hi:  "जब तक आपके लंबित मामले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the transition to the new Income Tax Act does not impact your pending refunds or ongoing assessments. Please ensure your documentation is ready."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता था कि नए Income Tax Act में बदलाव से आपके लंबित रिफंड या असेसमेंट पर कोई असर नहीं पड़ेगा। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं।"
-advisor_opportunity_en:   "Offer a tax audit or documentation review service to clients worried about their transition status."
-advisor_opportunity_hi:   "जो क्लाइंट्स अपनी टैक्स स्थिति को लेकर चिंतित हैं, उन्हें टैक्स ऑडिट या डॉक्यूमेंटेशन रिव्यू की सेवा प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

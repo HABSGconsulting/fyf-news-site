@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इन डिविडेंड्स क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that several stocks in your watchlist have upcoming dividend record dates. If you were planning to add these, today is the last day to buy to qualify."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके वॉचलिस्ट के कुछ शेयरों में जल्द ही डिविडेंड रिकॉर्ड डेट है। यदि आप इन्हें खरीदने की योजना बना रहे थे, तो आज खरीदारी का आखिरी दिन है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios and discuss cash flow strategies through dividend-yielding stocks."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो की समीक्षा करने और डिविडेंड देने वाले शेयरों के माध्यम से कैश फ्लो रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

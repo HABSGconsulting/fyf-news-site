@@ -34,10 +34,6 @@ action_command_hi:  "अपने investment thesis की समीक्षा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Tata group stocks due to news regarding Tata Sons' listing plans. It is a good time to revisit your portfolio to ensure your holdings align with long-term business growth rather than short-term event-based expectations."
-advisor_talking_point_hi: "Tata Sons की लिस्टिंग योजनाओं को लेकर आई खबरों के कारण Tata ग्रुप के शेयरों में जो उतार-चढ़ाव दिख रहा है, उस पर मैं आपका ध्यान आकर्षित करना चाहता हूँ। यह अपने portfolio की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि आपका निवेश short-term अटकलों के बजाय long-term business growth पर आधारित है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of fundamental analysis over 'event-based' investing with your clients. It is a perfect opportunity to rebalance portfolios if clients were over-exposed to Tata stocks purely for the IPO narrative."
-advisor_opportunity_hi:   "इस volatility का उपयोग अपने क्लाइंट्स के साथ 'event-based' निवेश के बजाय fundamental analysis के महत्व पर चर्चा करने के लिए करें। यदि क्लाइंट्स ने केवल IPO की उम्मीद में Tata के शेयरों में बहुत अधिक निवेश किया था, तो portfolio को rebalance करने का यह एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

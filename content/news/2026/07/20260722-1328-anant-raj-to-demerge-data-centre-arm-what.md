@@ -33,10 +33,6 @@ action_command_hi:  "लिस्टिंग के बाद नए शेय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Anant Raj has announced a demerger of its data centre business. If you hold this stock, you will receive shares in the new entity, Ashok Cloud, once the process is complete."
-advisor_talking_point_hi: "Anant Raj ने अपने डेटा सेंटर कारोबार को अलग करने की घोषणा की है। यदि आपके पास यह स्टॉक है, तो प्रक्रिया पूरी होने पर आपको नई कंपनी, Ashok Cloud के शेयर मिलेंगे।"
-advisor_opportunity_en:   "Proactively reach out to clients holding this stock to explain the value unlocking potential of the demerger."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और उन्हें इस डिमर्जर से वैल्यू अनलॉक होने की संभावना के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

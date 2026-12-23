@@ -32,10 +32,6 @@ action_command_hi:  "कंपनी की निष्पादन क्ष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          ""
-advisor_talking_point_en: ""
-advisor_talking_point_hi: ""
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

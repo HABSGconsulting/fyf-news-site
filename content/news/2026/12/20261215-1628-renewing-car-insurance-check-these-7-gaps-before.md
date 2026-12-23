@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिन्यूअल को अंति�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As you approach your year-end car insurance renewal, ensure your IDV is updated to current market value to avoid claim settlement issues."
-advisor_talking_point_hi: "जैसे-जैसे आप साल के अंत में कार इंश्योरेंस रिन्यूअल के करीब पहुँच रहे हैं, सुनिश्चित करें कि आपका IDV वर्तमान बाजार मूल्य के अनुसार अपडेट हो ताकि क्लेम सेटलमेंट में कोई समस्या न आए।"
-advisor_opportunity_en:   "Offer a complimentary policy audit for clients to build trust and highlight the importance of comprehensive risk management."
-advisor_opportunity_hi:   "क्लाइंट्स को एक कॉम्प्लिमेंट्री पॉलिसी ऑडिट ऑफर करें ताकि विश्वास बढ़े और व्यापक रिस्क मैनेजमेंट के महत्व को समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

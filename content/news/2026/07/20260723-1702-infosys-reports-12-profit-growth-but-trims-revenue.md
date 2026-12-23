@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में IT sector के निव
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Infosys results; while profit growth is solid, the trimmed revenue guidance suggests some caution in the IT sector. It's a good time to check if your portfolio's sector allocation remains balanced."
-advisor_talking_point_hi: "मैं आपको Infosys के नतीजों के बारे में बताना चाहता था; मुनाफा तो अच्छा है, लेकिन रेवेन्यू गाइडेंस में कटौती से IT sector को लेकर थोड़ी सावधानी बरतने की जरूरत है। यह सही समय है कि हम आपके portfolio के sector allocation की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as a trigger to rebalance portfolios that may be overweight on IT stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन portfolios को rebalance करने के लिए करें जिनमें IT stocks का हिस्सा बहुत अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "विश्लेषण करें कि क्या �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent movement in Nestle India. Market reactions to earnings can be volatile, but it's important to focus on the company's long-term fundamentals rather than short-term price swings."
-advisor_talking_point_hi: "मैं Nestle India में हालिया हलचल के बारे में बताना चाहता था। नतीजों पर बाजार की प्रतिक्रिया अस्थिर हो सकती है, लेकिन अल्पकालिक उतार-चढ़ाव के बजाय कंपनी के लॉन्ग-टर्म फंडामेंटल्स पर ध्यान देना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Reach out to clients concerned about the dip to reinforce the importance of holding quality stocks through temporary volatility."
-advisor_opportunity_hi:   "गिरावट को लेकर चिंतित क्लाइंट्स से संपर्क करें और उन्हें याद दिलाएं कि अस्थायी अस्थिरता के दौरान क्वालिटी शेयरों को होल्ड करना क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने रेंट एग्रीमेंट औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed you are claiming both HRA and home loan interest. Let's ensure your documentation is robust to avoid any unnecessary tax notices."
-advisor_talking_point_hi: "मैंने देखा कि आप HRA और होम लोन ब्याज दोनों का दावा कर रहे हैं। आइए सुनिश्चित करें कि आपके दस्तावेज पूरी तरह सही हैं ताकि किसी भी अनावश्यक टैक्स नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Use this to offer a 'Tax Audit' service for your clients to ensure their declarations match their actual living and property status."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के लिए 'टैक्स ऑडिट' सेवा प्रदान करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनकी घोषणाएं उनकी वास्तविक रहने की स्थिति और संपत्ति की स्थिति से मेल खाती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "जैसे-जैसे डिजिटल बॉन्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm keeping an eye on the new tokenized bond developments; it's an exciting shift toward faster and more secure bond trading for our portfolios."
-advisor_talking_point_hi: "मैं टोकनाइज्ड बॉन्ड के नए घटनाक्रमों पर नजर रख रहा हूं; यह हमारे पोर्टफोलियो के लिए तेज और अधिक सुरक्षित बॉन्ड ट्रेडिंग की दिशा में एक रोमांचक बदलाव है।"
-advisor_opportunity_en:   "Position yourself as a tech-forward advisor by explaining these infrastructure changes to clients interested in fixed income innovation."
-advisor_opportunity_hi:   "फिक्स्ड इनकम इनोवेशन में रुचि रखने वाले क्लाइंट्स को इन इंफ्रास्ट्रक्चर बदलावों के बारे में समझाकर खुद को एक टेक-फॉरवर्ड एडवाइजर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

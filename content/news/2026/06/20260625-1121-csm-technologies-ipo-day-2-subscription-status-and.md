@@ -34,10 +34,6 @@ action_command_hi:  "29 जून की समय सीमा से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed interest in the CSM Technologies IPO. Given the current 26% subscription, I suggest we review the fundamentals together before you commit capital."
-advisor_talking_point_hi: "मैंने देखा कि आप CSM Technologies IPO में रुचि ले रहे हैं। वर्तमान 26% सब्सक्रिप्शन को देखते हुए, मेरा सुझाव है कि पूंजी लगाने से पहले हम एक साथ फंडामेंटल्स की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the risks of IPO investing versus long-term mutual fund SIPs."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को IPO निवेश के जोखिमों बनाम दीर्घकालिक mutual fund SIP के बारे में शिक्षित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान debt allocation की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that the RBI has opened up the corporate bond market for NRIs without limits. This is a great opportunity to explore higher-yielding debt instruments for your Indian portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI ने NRIs के लिए corporate bond market को बिना किसी सीमा के खोल दिया है। यह आपके भारतीय portfolio के लिए बेहतर yield वाले debt instruments तलाशने का एक शानदार अवसर है।"
-advisor_opportunity_en:   "Reach out to your NRI clients to discuss how this policy shift allows for better yield enhancement in their debt portfolios compared to traditional NRE FDs."
-advisor_opportunity_hi:   "अपने NRI clients से संपर्क करें और चर्चा करें कि कैसे यह नीतिगत बदलाव उन्हें पारंपरिक NRE FDs की तुलना में अपने debt portfolio में बेहतर yield प्राप्त करने का अवसर देता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

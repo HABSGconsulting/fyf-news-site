@@ -33,10 +33,6 @@ action_command_hi:  "EPFO पोर्टल पर अपने क्लेम
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that EPFO has streamlined the claim process to a 20-day window. If you are planning to withdraw your PF, ensure your KYC is updated to avoid any unnecessary delays."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि EPFO ने क्लेम प्रोसेस को 20 दिनों की समय सीमा में बाँध दिया है। यदि आप अपना PF निकालने की योजना बना रहे हैं, तो सुनिश्चित करें कि आपका KYC अपडेटेड है ताकि कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' retirement planning and ensure their KYC and nomination details are current for seamless future withdrawals."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के रिटायरमेंट प्लानिंग को रिव्यू करने के एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि भविष्य में निकासी के लिए उनका KYC और नॉमिनेशन डिटेल्स अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

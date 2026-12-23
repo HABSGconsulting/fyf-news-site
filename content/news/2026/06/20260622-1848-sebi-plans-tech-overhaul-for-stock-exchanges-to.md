@@ -34,10 +34,6 @@ action_command_hi:  "SEBI के आधिकारिक सर्कुलर 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing a tech overhaul for exchanges to strengthen cyber resilience. It won't impact your current holdings, but it's a positive step for market stability."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने एक्सचेंजों के लिए नई तकनीक और साइबर सुरक्षा के नियम प्रस्तावित किए हैं। इससे आपके मौजूदा निवेश पर कोई असर नहीं पड़ेगा, लेकिन यह बाजार की स्थिरता के लिए एक अच्छा कदम है।"
-advisor_opportunity_en:   "Use this to reassure clients about the robustness of Indian market infrastructure compared to global peers."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को यह भरोसा दिलाने के लिए करें कि भारतीय बाजार का इंफ्रास्ट्रक्चर वैश्विक स्तर पर कितना मजबूत है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

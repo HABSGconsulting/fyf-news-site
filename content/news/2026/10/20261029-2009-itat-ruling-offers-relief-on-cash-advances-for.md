@@ -34,10 +34,6 @@ action_command_hi:  "अपने होम लोन के रीपेमे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding cash advances in property sales. While it offers relief, please ensure all your property transactions are well-documented to avoid any scrutiny."
-advisor_talking_point_hi: "मैं प्रॉपर्टी बिक्री में कैश एडवांस से जुड़े ITAT के हालिया फैसले के बारे में बताना चाहता था। हालांकि यह राहत देता है, लेकिन कृपया सुनिश्चित करें कि आपके सभी प्रॉपर्टी ट्रांजैक्शन के दस्तावेज़ सही हों ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of maintaining a paper trail for all property-related financial activities, even when the intent is genuine."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि प्रॉपर्टी से संबंधित सभी वित्तीय गतिविधियों के लिए पेपर ट्रेल बनाए रखना कितना महत्वपूर्ण है, भले ही उनका इरादा सही हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

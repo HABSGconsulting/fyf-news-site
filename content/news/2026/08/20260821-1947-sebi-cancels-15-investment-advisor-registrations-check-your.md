@@ -33,10 +33,6 @@ action_command_hi:  "SEBI की वेबसाइट पर जाकर च�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With SEBI cracking down on non-compliant advisors, I want to reassure you that our firm remains fully compliant and registered. Transparency is our priority."
-advisor_talking_point_hi: "SEBI द्वारा नियमों का पालन न करने वाले सलाहकारों पर कार्रवाई के बीच, मैं आपको आश्वस्त करना चाहता हूँ कि हमारी फर्म पूरी तरह से compliant और रजिस्टर्ड है। पारदर्शिता हमारी प्राथमिकता है।"
-advisor_opportunity_en:   "Use this as a trust-building exercise to showcase your own compliance and regulatory standing to clients."
-advisor_opportunity_hi:   "इसे एक विश्वास बनाने वाले अवसर के रूप में उपयोग करें और क्लाइंट्स को अपनी फर्म की compliance और regulatory स्थिति के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

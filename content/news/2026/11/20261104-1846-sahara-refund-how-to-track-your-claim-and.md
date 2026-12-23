@@ -33,10 +33,6 @@ action_command_hi:  "अपने एप्लीकेशन स्टेटस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing this guide for those who may have pending Sahara refund claims. It provides a clear path to check your status and resolve any documentation issues."
-advisor_talking_point_hi: "मैं उन लोगों के लिए यह गाइड साझा कर रहा हूं जिनके Sahara रिफंड क्लेम पेंडिंग हो सकते हैं। यह आपके स्टेटस को चेक करने और किसी भी डॉक्यूमेंटेशन संबंधी समस्या को हल करने का स्पष्ट रास्ता प्रदान करता है।"
-advisor_opportunity_en:   "This is a great opportunity to offer help to clients or their families who are struggling with legacy financial issues."
-advisor_opportunity_hi:   "यह उन क्लाइंट्स या उनके परिवारों की मदद करने का एक शानदार अवसर है जो पुरानी वित्तीय समस्याओं से जूझ रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

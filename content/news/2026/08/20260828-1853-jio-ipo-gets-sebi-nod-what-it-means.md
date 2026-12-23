@@ -33,10 +33,6 @@ action_command_hi:  "नए IPO में निवेश का फैसला
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Jio IPO is moving forward. It's a significant event, and we should discuss how this might impact your existing RIL holdings or new investment plans."
-advisor_talking_point_hi: "Jio IPO की प्रक्रिया आगे बढ़ रही है। यह एक बड़ा इवेंट है, और हमें चर्चा करनी चाहिए कि यह आपकी मौजूदा RIL होल्डिंग्स या नई निवेश योजनाओं को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Proactively reach out to clients holding RIL to discuss the potential impact of the spin-off or IPO on their portfolio concentration."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास RIL के शेयर हैं, उनसे संपर्क करें और पोर्टफोलियो कंसंट्रेशन पर इस IPO के संभावित प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपने डायरेक्ट स्टॉक प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that AMFI has updated its market-cap classification, which may impact some of your holdings. It is a standard process, so no immediate action is required, but we will monitor how your funds adjust their portfolios."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि AMFI ने अपनी market capitalisation क्लासिफिकेशन अपडेट की है, जिसका असर आपकी कुछ होल्डिंग्स पर पड़ सकता है। यह एक सामान्य प्रक्रिया है, इसलिए अभी कोई घबराने की बात नहीं है, हम आपके पोर्टफोलियो पर नज़र रखे हुए हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a portfolio review and explain the importance of market-cap diversification to clients."
-advisor_opportunity_hi:   "इसे एक पोर्टफोलियो रिव्यू करने के अवसर के रूप में उपयोग करें और क्लाइंट्स को market-cap डाइवर्सिफिकेशन का महत्व समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

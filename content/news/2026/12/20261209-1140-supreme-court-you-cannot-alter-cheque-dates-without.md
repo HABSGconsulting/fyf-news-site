@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि जार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight this recent Supreme Court ruling regarding cheque validity to ensure your business documentation remains robust. Always ensure dates are correct at the time of issuance to avoid legal complications."
-advisor_talking_point_hi: "मैं आपको चेक की वैधता से जुड़े सुप्रीम कोर्ट के हालिया फैसले के बारे में बताना चाहता था ताकि आपके व्यावसायिक दस्तावेज सुरक्षित रहें। कानूनी जटिलताओं से बचने के लिए हमेशा चेक जारी करते समय तारीख की जांच करें।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' business processes and suggest digital payment alternatives to reduce reliance on physical cheques."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की व्यावसायिक प्रक्रियाओं की समीक्षा करने और फिजिकल चेक पर निर्भरता कम करने के लिए डिजिटल भुगतान विकल्पों का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

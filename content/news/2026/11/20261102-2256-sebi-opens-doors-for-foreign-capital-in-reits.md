@@ -34,10 +34,6 @@ action_command_hi:  "इस बात पर नजर रखें कि व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI has introduced a framework for depositary receipts in REITs and InvITs, which is a positive structural move to attract global capital. This could lead to better liquidity and price discovery for these instruments over the medium term."
-advisor_talking_point_hi: "SEBI ने REITs और InvITs में डिपॉजिटरी रसीदों के लिए एक फ्रेमवर्क पेश किया है, जो वैश्विक पूंजी को आकर्षित करने के लिए एक सकारात्मक संरचनात्मक कदम है। इससे मध्यम अवधि में इन इंस्ट्रूमेंट्स के लिए बेहतर लिक्विडिटी और प्राइस डिस्कवरी हो सकती है।"
-advisor_opportunity_en:   "Use this news to reinforce the long-term value proposition of REITs/InvITs to clients seeking yield-generating assets."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स को REITs/InvITs के लॉन्ग-टर्म वैल्यू प्रपोजिशन को समझाने के लिए करें जो यील्ड-जनरेटिंग एसेट्स की तलाश में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

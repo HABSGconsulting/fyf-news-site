@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the HD Fire Protect IPO is open today. While GMP suggests potential gains, please ensure this aligns with your risk appetite before applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि HD Fire Protect IPO आज खुल गया है। हालांकि GMP में अच्छे मुनाफे के संकेत हैं, लेकिन आवेदन करने से पहले यह सुनिश्चित कर लें कि यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this IPO event to initiate a conversation with clients about their IPO allocation strategy and overall portfolio risk."
-advisor_opportunity_hi:   "इस IPO इवेंट का उपयोग अपने क्लाइंट्स के साथ उनकी IPO एलोकेशन रणनीति और पोर्टफोलियो रिस्क पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

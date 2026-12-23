@@ -33,10 +33,6 @@ action_command_hi:  "भुगतान करने से पहले e-filin
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that while paying taxes via credit card is an option, please factor in the convenience fees which can impact your net cost."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि हालांकि क्रेडिट कार्ड से टैक्स भरना एक विकल्प है, लेकिन कृपया सुविधा शुल्क का ध्यान रखें जो आपकी कुल लागत को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss cash flow management with clients who are struggling with advance tax payments."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ कैश फ्लो प्रबंधन पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें जो एडवांस टैक्स भुगतान को लेकर संघर्ष कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

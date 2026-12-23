@@ -35,10 +35,6 @@ action_command_hi:  "अपने वर्तमान इंश्योरे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that significant insurance reforms are rolling out through 2026. These changes are designed to increase transparency and protect your interests as a policyholder."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 2026 तक इंश्योरेंस के नियमों में बड़े बदलाव हो रहे हैं। ये बदलाव पारदर्शिता बढ़ाने और एक पॉलिसीधारक के रूप में आपके हितों की रक्षा के लिए लाए गए हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a 'Policy Audit' for your clients to ensure their coverage is adequate and compliant with the upcoming standards."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'पॉलिसी ऑडिट' करने के अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि उनका कवरेज पर्याप्त है और आगामी मानकों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

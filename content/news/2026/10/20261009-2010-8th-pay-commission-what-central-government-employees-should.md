@@ -33,10 +33,6 @@ action_command_hi:  "अपने दीर्घकालिक SIP लक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the 8th Pay Commission timeline for your long-term planning. It is a good time to revisit your SIP contributions to ensure they align with your future income growth expectations."
-advisor_talking_point_hi: "मैं आपकी दीर्घकालिक योजना के लिए 8th Pay Commission की समय-सीमा के बारे में बताना चाहता था। यह आपके SIP योगदान की समीक्षा करने का एक अच्छा समय है ताकि वे आपकी भविष्य की आय वृद्धि की उम्मीदों के अनुरूप हों।"
-advisor_opportunity_en:   "Use this news to initiate a 'financial health check' with your government-employed clients to optimize their asset allocation for future salary hikes."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने सरकारी नौकरी वाले ग्राहकों के साथ 'वित्तीय स्वास्थ्य जांच' शुरू करने के लिए करें, ताकि भविष्य में होने वाली वेतन वृद्धि के लिए उनके asset allocation को अनुकूलित किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

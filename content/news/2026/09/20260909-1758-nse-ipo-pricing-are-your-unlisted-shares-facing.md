@@ -33,10 +33,6 @@ action_command_hi:  "सितंबर में लिस्टिंग स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the upcoming NSE IPO pricing might impact the valuation of your unlisted holdings. Please review your entry price relative to the expected IPO range."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आने वाली NSE IPO प्राइसिंग आपकी अनलिस्टेड होल्डिंग्स की वैल्यूएशन को प्रभावित कर सकती है। कृपया अपनी एंट्री प्राइस की तुलना अपेक्षित IPO रेंज से करें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss valuation discipline with clients who are active in the unlisted space."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ वैल्यूएशन अनुशासन पर चर्चा करने के अवसर के रूप में उपयोग करें जो अनलिस्टेड स्पेस में सक्रिय हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी फाइलिंग प्रक्रिय
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the ITR-4 form has seen updates for this tax year; please ensure your documentation is aligned before we proceed with your filing."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि इस कर वर्ष के लिए ITR-4 फॉर्म में कुछ बदलाव हुए हैं; कृपया सुनिश्चित करें कि फाइलिंग से पहले आपके दस्तावेज अपडेटेड नियमों के अनुरूप हों।"
-advisor_opportunity_en:   "Proactively reach out to clients filing ITR-4 to offer a pre-filing document review, ensuring compliance and reducing the risk of notices."
-advisor_opportunity_hi:   "ITR-4 फाइल करने वाले ग्राहकों से सक्रिय रूप से संपर्क करें और उन्हें प्री-फाइलिंग डॉक्यूमेंट रिव्यू की पेशकश करें, ताकि अनुपालन सुनिश्चित हो और नोटिस का जोखिम कम हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

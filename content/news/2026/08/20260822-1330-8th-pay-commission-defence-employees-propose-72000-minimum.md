@@ -32,10 +32,6 @@ action_command_hi:  "8th Pay Commission के गठन और वेतन स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent news regarding the 8th Pay Commission proposals. While these are currently just suggestions from a federation, any future salary revisions will significantly impact your long-term financial planning and investment capacity."
-advisor_talking_point_hi: "मैं आपको 8th Pay Commission के प्रस्तावों के बारे में हालिया खबरों से अवगत कराना चाहता था। हालांकि ये अभी केवल एक संघ के सुझाव हैं, भविष्य में वेतन में कोई भी बदलाव आपकी लंबी अवधि की वित्तीय योजना और निवेश क्षमता को काफी प्रभावित करेगा।"
-advisor_opportunity_en:   "Use this as a trigger to review the cash-flow projections and SIP capacity of your government-employed clients."
-advisor_opportunity_hi:   "अपने सरकारी नौकरी वाले ग्राहकों के कैश-फ्लो अनुमानों और SIP क्षमता की समीक्षा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

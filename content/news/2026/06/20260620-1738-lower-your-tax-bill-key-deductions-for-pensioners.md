@@ -34,10 +34,6 @@ action_command_hi:  "ITR फाइल करने की प्रक्रि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these tax-saving tips for your upcoming ITR filing. Ensuring you claim these deductions can significantly improve your post-tax retirement income."
-advisor_talking_point_hi: "मैं आपके आगामी ITR फाइलिंग के लिए ये टैक्स-बचत टिप्स साझा करना चाहता था। इन कटौतियों का लाभ उठाकर आप अपनी सेवानिवृत्ति के बाद की आय को बेहतर बना सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review the portfolio efficiency of your retired clients."
-advisor_opportunity_hi:   "इसे अपने सेवानिवृत्त ग्राहकों को टैक्स फाइलिंग में सहायता प्रदान करने या उनके पोर्टफोलियो की दक्षता की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

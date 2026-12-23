@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the RBI's recent hawkish tone might cause some volatility in your debt holdings. It is a good time to ensure your portfolio duration aligns with your original investment horizon."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि RBI के हालिया सख्त रुख से आपके डेट निवेश में कुछ उतार-चढ़ाव आ सकता है। यह सुनिश्चित करने का सही समय है कि आपके पोर्टफोलियो की ड्यूरेशन आपके निवेश लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of accrual-based debt funds versus duration-heavy funds with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग करके अपने क्लाइंट्स के साथ एक्रूअल-आधारित डेट फंड्स और ड्यूरेशन-आधारित फंड्स के अंतर पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

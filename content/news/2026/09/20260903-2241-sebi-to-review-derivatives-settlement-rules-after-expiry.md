@@ -33,10 +33,6 @@ action_command_hi:  "SEBI के आगामी कंसल्टेशन प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is reviewing derivatives settlement rules. If you are active in F&O, we should watch for the upcoming consultation paper to see if it impacts your expiry-day execution."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI डेरिवेटिव्स सेटलमेंट नियमों की समीक्षा कर रहा है। यदि आप F&O में सक्रिय हैं, तो हमें आगामी कंसल्टेशन पेपर पर नजर रखनी चाहिए ताकि यह देख सकें कि क्या यह आपकी एक्सपायरी-डे ट्रेडिंग को प्रभावित करेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and hedging strategies with active trading clients."
-advisor_opportunity_hi:   "इसे अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और हेजिंग रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

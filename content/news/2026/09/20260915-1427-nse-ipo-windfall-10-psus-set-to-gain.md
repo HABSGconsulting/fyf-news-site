@@ -34,10 +34,6 @@ action_command_hi:  "इन PSU स्टॉक्स में अपनी म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the upcoming NSE IPO could significantly boost the balance sheets of 10 PSUs. It is a positive development for these specific holdings in your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आने वाला NSE IPO 10 PSUs की बैलेंस शीट को काफी मजबूत कर सकता है। यह आपके पोर्टफोलियो में मौजूद इन स्टॉक्स के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this news to discuss the value unlocking potential of PSU stocks with your clients and review their overall allocation to the sector."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ PSU स्टॉक्स में वैल्यू अनलॉकिंग की संभावना पर चर्चा करने और सेक्टर में उनके एलोकेशन की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

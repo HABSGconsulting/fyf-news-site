@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले प्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am monitoring the upcoming SME IPOs opening on October 30. If you are considering these, let's review the risk profile together."
-advisor_talking_point_hi: "मैं 30 अक्टूबर को खुलने वाले आगामी SME IPO पर नजर रख रहा हूँ। यदि आप इनमें निवेश करने पर विचार कर रहे हैं, तो आइए एक साथ इनके रिस्क प्रोफाइल की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to educate clients on the higher risks associated with SME IPOs compared to mainboard listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को मेनबोर्ड लिस्टिंग की तुलना में SME IPO से जुड़े उच्च जोखिमों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

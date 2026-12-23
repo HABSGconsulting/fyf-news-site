@@ -34,10 +34,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT Chennai ruling regarding Section 50C. If you or your contacts have sold property below stamp duty value, this precedent could be crucial for your tax planning."
-advisor_talking_point_hi: "मैं आपको Section 50C पर आए ITAT Chennai के हालिया फैसले के बारे में बताना चाहता था। यदि आपने या आपके किसी परिचित ने स्टैम्प ड्यूटी वैल्यू से कम पर प्रॉपर्टी बेची है, तो यह फैसला आपके टैक्स प्लानिंग के लिए बहुत महत्वपूर्ण हो सकता है।"
-advisor_opportunity_en:   "Use this case study to reach out to clients who have recently sold real estate. It positions you as a proactive advisor who stays updated on tax litigation."
-advisor_opportunity_hi:   "इस केस स्टडी का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने हाल ही में रियल एस्टेट बेचा है। यह आपको एक ऐसे प्रोएक्टिव सलाहकार के रूप में स्थापित करता है जो टैक्स लिटिगेशन पर अपडेट रहता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Awfis reported strong Q1 numbers with profit doubling. It's a positive sign for their business model, and we should keep an eye on their occupancy trends."
-advisor_talking_point_hi: "Awfis ने Q1 के मजबूत नतीजे पेश किए हैं और मुनाफा दोगुना हो गया है। यह उनके बिजनेस मॉडल के लिए एक सकारात्मक संकेत है, हमें उनकी ऑक्यूपेंसी ट्रेंड्स पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this performance to highlight the growth potential in the commercial real estate/coworking space for growth-oriented portfolios."
-advisor_opportunity_hi:   "ग्रोथ-ओरिएंटेड पोर्टफोलियो के लिए कमर्शियल रियल एस्टेट/को-वर्किंग स्पेस में विकास की संभावनाओं को उजागर करने के लिए इस प्रदर्शन का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

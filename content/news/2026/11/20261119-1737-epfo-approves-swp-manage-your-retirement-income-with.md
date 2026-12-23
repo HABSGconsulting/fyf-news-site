@@ -34,10 +34,6 @@ action_command_hi:  "अपनी रिटायरमेंट कैश फ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The EPFO's move toward an SWP facility is a positive step for retirement planning. It will help in creating a more predictable cash flow for our retired clients."
-advisor_talking_point_hi: "EPFO का SWP सुविधा की ओर कदम रिटायरमेंट प्लानिंग के लिए एक सकारात्मक बदलाव है। यह हमारे सेवानिवृत्त क्लाइंट्स के लिए एक अनुमानित कैश फ्लो बनाने में मदद करेगा।"
-advisor_opportunity_en:   "Proactively reach out to clients approaching retirement to discuss how this SWP option compares to existing annuity or debt fund withdrawal strategies."
-advisor_opportunity_hi:   "सेवानिवृत्ति के करीब पहुंच रहे क्लाइंट्स से संपर्क करें और चर्चा करें कि यह SWP विकल्प मौजूदा एन्युटी या डेट फंड निकासी रणनीतियों की तुलना में कैसा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

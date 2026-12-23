@@ -34,10 +34,6 @@ action_command_hi:  "अपने लक्ष्य—बच्चे की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning for your child's future or long-term retirement, I recommend we compare the current benefits of SSY and PPF to optimize your tax-saving strategy."
-advisor_talking_point_hi: "यदि आप अपने बच्चे के भविष्य या रिटायरमेंट की योजना बना रहे हैं, तो मैं सुझाव देता हूँ कि हम अपनी टैक्स-सेविंग रणनीति को बेहतर बनाने के लिए SSY और PPF के लाभों की तुलना करें।"
-advisor_opportunity_en:   "Use this comparison to initiate financial planning conversations with clients who have young children."
-advisor_opportunity_hi:   "छोटे बच्चों वाले क्लाइंट्स के साथ फाइनेंशियल प्लानिंग पर चर्चा शुरू करने के लिए इस तुलना का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

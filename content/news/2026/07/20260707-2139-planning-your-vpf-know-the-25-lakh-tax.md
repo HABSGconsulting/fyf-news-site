@@ -34,10 +34,6 @@ action_command_hi:  "अपने कुल वार्षिक EPF और VPF
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you about the ₹2.5 lakh threshold for VPF interest taxability. Let's review your current contribution levels to optimize your tax liability."
-advisor_talking_point_hi: "मैं आपको VPF ब्याज पर टैक्स के लिए ₹2.5 लाख की सीमा के बारे में याद दिलाना चाहता था। आइए आपकी टैक्स देनदारी को अनुकूलित करने के लिए आपके वर्तमान योगदान स्तरों की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to discuss overall retirement portfolio allocation and suggest tax-efficient alternatives like ELSS or NPS for excess savings."
-advisor_opportunity_hi:   "इसका उपयोग कुल रिटायरमेंट पोर्टफोलियो आवंटन पर चर्चा करने और अतिरिक्त बचत के लिए ELSS या NPS जैसे टैक्स-कुशल विकल्पों का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

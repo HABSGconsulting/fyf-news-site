@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in insurance stocks due to IRDAI's proposed reforms. While this is a regulatory headwind, we should review your long-term thesis for these holdings."
-advisor_talking_point_hi: "मैं आपको इंश्योरेंस स्टॉक्स में हालिया अस्थिरता के बारे में बताना चाहता था, जो IRDAI के प्रस्तावित सुधारों के कारण है। हालांकि यह एक रेगुलेटरी चुनौती है, हमें इन होल्डिंग्स के लिए आपके लॉन्ग-टर्म नजरिए की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this volatility to conduct portfolio reviews and rebalance sector-heavy portfolios for clients concerned about regulatory risks."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग पोर्टफोलियो रिव्यू करने और उन क्लाइंट्स के लिए सेक्टर-हेवी पोर्टफोलियो को रीबैलेंस करने के लिए करें जो रेगुलेटरी जोखिमों को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

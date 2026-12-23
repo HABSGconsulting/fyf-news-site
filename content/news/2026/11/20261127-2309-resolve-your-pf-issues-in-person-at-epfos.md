@@ -32,10 +32,6 @@ action_command_hi:  "अपने नजदीकी कैंप का पत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have any pending PF grievances, these Nidhi Aapke Nikat camps are a great way to get them resolved quickly without online delays."
-advisor_talking_point_hi: "यदि आपकी कोई PF शिकायत लंबित है, तो ये Nidhi Aapke Nikat कैंप ऑनलाइन देरी के बिना उन्हें जल्दी सुलझाने का एक शानदार तरीका हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to check if your clients have updated their KYC and UAN details, ensuring their retirement corpus is accessible."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और जांचें कि क्या आपके क्लाइंट्स ने अपना KYC और UAN विवरण अपडेट किया है, ताकि उनका रिटायरमेंट फंड सुरक्षित रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

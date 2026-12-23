@@ -33,10 +33,6 @@ action_command_hi:  "स्कीम डॉक्यूमेंट देखे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the first REIT mutual fund NFO is opening soon. It is an interesting way to get exposure to real estate without buying physical property."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि पहला REIT mutual fund NFO जल्द ही आ रहा है। यह फिजिकल प्रॉपर्टी खरीदे बिना रियल एस्टेट में निवेश करने का एक अच्छा तरीका है।"
-advisor_opportunity_en:   "Use this launch to educate clients on the benefits of REITs for portfolio diversification."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग क्लाइंट्स को पोर्टफोलियो डाइवर्सिफिकेशन के लिए REITs के फायदों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

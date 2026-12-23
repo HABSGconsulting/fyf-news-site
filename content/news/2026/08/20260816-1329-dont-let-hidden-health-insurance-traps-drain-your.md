@@ -35,10 +35,6 @@ action_command_hi:  "किसी भी मेडिकल इमरजें�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that many clients overlook sub-limits in their health insurance. It is worth a quick review of your policy to ensure there are no surprises during a claim."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि कई क्लाइंट्स अपनी हेल्थ इंश्योरेंस में सब-लिमिट्स को नजरअंदाज कर देते हैं। क्लेम के समय कोई परेशानी न हो, इसके लिए अपनी पॉलिसी को एक बार चेक करना सही रहेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Portfolio Health Check' which includes reviewing insurance adequacy for your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ 'पोर्टफोलियो हेल्थ चेक' करने के बहाने के रूप में इस्तेमाल करें, जिसमें उनकी इंश्योरेंस कवरेज की पर्याप्तता की समीक्षा भी शामिल हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

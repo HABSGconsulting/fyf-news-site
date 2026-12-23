@@ -32,10 +32,6 @@ action_command_hi:  "अपनी वर्तमान होल्डिंग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Choice International has announced a 1:1 bonus issue. This is a positive development for your portfolio, though it does not change the fundamental value of your investment."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Choice International ने 1:1 बोनस इश्यू की घोषणा की है। यह आपके portfolio के लिए एक सकारात्मक खबर है, हालांकि इससे आपके निवेश का बुनियादी मूल्य नहीं बदलता है।"
-advisor_opportunity_en:   "Use this corporate action to review the client's overall portfolio concentration in mid-cap stocks."
-advisor_opportunity_hi:   "इस corporate action का उपयोग क्लाइंट के mid-cap स्टॉक्स में निवेश के एकाग्रता (concentration) की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

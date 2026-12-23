@@ -32,10 +32,6 @@ action_command_hi:  "अपने मूल निवेश thesis की सम
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Zaggle. If you hold this, let's review if the current earnings trend impacts your long-term allocation."
-advisor_talking_point_hi: "मैं Zaggle में हालिया गिरावट की ओर आपका ध्यान आकर्षित करना चाहता था। यदि आपके पास यह शेयर है, तो आइए समीक्षा करें कि क्या वर्तमान नतीजे आपके long-term लक्ष्यों को प्रभावित करते हैं।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a portfolio health check for clients holding high-beta or mid-cap stocks."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के लिए portfolio health check करने के अवसर के रूप में उपयोग करें जिनके पास high-beta या mid-cap स्टॉक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

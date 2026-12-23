@@ -34,10 +34,6 @@ action_command_hi:  "कार खरीदने से पहले ऑनल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that IRDAI is scrutinizing high dealer commissions on motor insurance. If you are planning a car purchase, it is worth comparing premiums independently rather than accepting the dealer's default policy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि IRDAI मोटर इंश्योरेंस पर डीलर कमीशन की जांच कर रहा है। यदि आप कार खरीदने की योजना बना रहे हैं, तो डीलर के डिफ़ॉल्ट बीमा को लेने के बजाय स्वतंत्र रूप से प्रीमियम की तुलना करना बेहतर होगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss overall insurance portfolio health with clients, emphasizing the importance of unbundling financial products."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ इंश्योरेंस पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें और उन्हें वित्तीय उत्पादों को अलग-अलग समझने का महत्व समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

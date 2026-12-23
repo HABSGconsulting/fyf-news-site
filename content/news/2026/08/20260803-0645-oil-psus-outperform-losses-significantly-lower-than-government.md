@@ -33,10 +33,6 @@ action_command_hi:  "एनर्जी सेक्टर में अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your energy holdings: Oil PSUs reported much lower losses than the government's initial projections, signaling better margin management."
-advisor_talking_point_hi: "आपके एनर्जी होल्डिंग्स के लिए अच्छी खबर है: ऑयल PSU ने सरकार के शुरुआती अनुमानों की तुलना में काफी कम नुकसान दर्ज किया है, जो बेहतर मार्जिन मैनेजमेंट का संकेत है।"
-advisor_opportunity_en:   "Revisit your client's energy sector allocation and discuss the impact of improved PSU profitability on their long-term portfolio growth."
-advisor_opportunity_hi:   "अपने क्लाइंट के एनर्जी सेक्टर एलोकेशन पर फिर से विचार करें और उनके लॉन्ग-टर्म पोर्टफोलियो ग्रोथ पर PSU की बेहतर लाभप्रदता के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

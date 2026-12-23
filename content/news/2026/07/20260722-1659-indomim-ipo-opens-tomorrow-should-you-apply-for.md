@@ -33,10 +33,6 @@ action_command_hi:  "रेड हेरिंग प्रॉस्पेक्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Indo-MIM IPO opening tomorrow. While the GMP looks attractive, please ensure your decision aligns with your risk appetite and long-term portfolio goals."
-advisor_talking_point_hi: "मैं आपको कल खुलने वाले Indo-MIM IPO के बारे में सूचित करना चाहता था। हालांकि GMP आकर्षक दिख रहा है, कृपया सुनिश्चित करें कि आपका निर्णय आपके जोखिम लेने की क्षमता और लॉन्ग-टर्म पोर्टफोलियो लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this IPO event to engage with clients on their IPO strategy and ensure they are not over-leveraging for short-term gains."
-advisor_opportunity_hi:   "इस IPO इवेंट का उपयोग क्लाइंट्स के साथ उनकी IPO रणनीति पर चर्चा करने के लिए करें और सुनिश्चित करें कि वे शॉर्ट-टर्म गेन के लिए जरूरत से ज्यादा जोखिम न लें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

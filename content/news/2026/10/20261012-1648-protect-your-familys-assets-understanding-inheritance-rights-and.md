@@ -33,10 +33,6 @@ action_command_hi:  "एक वैध वसीयत तैयार करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the importance of estate planning. Have you updated your Will recently to ensure your assets go exactly where you intend?"
-advisor_talking_point_hi: "मैं एस्टेट प्लानिंग के महत्व पर जोर देना चाहता था। क्या आपने हाल ही में अपनी वसीयत अपडेट की है ताकि आपकी संपत्ति सही वारिसों को मिले?"
-advisor_opportunity_en:   "Use this as a trigger to offer estate planning services or refer clients to legal experts for Will drafting."
-advisor_opportunity_hi:   "इसे एस्टेट प्लानिंग सेवाओं की पेशकश करने या वसीयत तैयार करने के लिए कानूनी विशेषज्ञों से क्लाइंट्स को जोड़ने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "बाजार बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Tempsens Instruments IPO is closing today. If you are considering it, ensure your application is submitted before the deadline."
-advisor_talking_point_hi: "Tempsens Instruments IPO आज बंद हो रहा है। यदि आप इसमें भाग लेने पर विचार कर रहे हैं, तो सुनिश्चित करें कि आपका आवेदन समय सीमा से पहले जमा हो जाए।"
-advisor_opportunity_en:   "Discuss the risks of chasing high GMP listings versus long-term wealth creation."
-advisor_opportunity_hi:   "हाई GMP वाली लिस्टिंग के पीछे भागने बनाम लॉन्ग-टर्म वेल्थ क्रिएशन के जोखिमों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

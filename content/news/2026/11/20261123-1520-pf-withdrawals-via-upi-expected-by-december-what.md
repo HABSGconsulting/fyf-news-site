@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share that EPFO is likely to enable UPI withdrawals soon. It's a great move for liquidity, but remember that PF is meant for retirement, so avoid using this for non-essential expenses."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO जल्द ही UPI निकासी की सुविधा शुरू कर सकता है। लिक्विडिटी के लिए यह एक अच्छा कदम है, लेकिन याद रखें कि PF रिटायरमेंट के लिए है, इसलिए इसका उपयोग गैर-जरूरी खर्चों के लिए करने से बचें।"
-advisor_opportunity_en:   "Use this update to review your clients' retirement planning and ensure they aren't treating their PF as a short-term savings account."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स की रिटायरमेंट प्लानिंग की समीक्षा करने के लिए करें और सुनिश्चित करें कि वे अपने PF को शॉर्ट-टर्म सेविंग्स अकाउंट की तरह न देखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

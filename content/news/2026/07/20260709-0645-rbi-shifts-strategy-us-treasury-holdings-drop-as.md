@@ -34,10 +34,6 @@ action_command_hi:  "भू-राजनीतिक जोखिमों औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI's move to increase gold reserves highlights the importance of diversification. It is a good time to ensure your portfolio has a balanced exposure to gold as a hedge."
-advisor_talking_point_hi: "RBI द्वारा गोल्ड रिजर्व बढ़ाने का निर्णय डायवर्सिफिकेशन के महत्व को दर्शाता है। यह सुनिश्चित करने का अच्छा समय है कि आपके पोर्टफोलियो में हेज के रूप में गोल्ड का संतुलित एक्सपोजर हो।"
-advisor_opportunity_en:   "Use this as a talking point to re-evaluate the gold allocation in client portfolios, suggesting Sovereign Gold Bonds (SGBs) or Gold ETFs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में गोल्ड एलोकेशन का पुनर्मूल्यांकन करने के लिए करें और उन्हें Sovereign Gold Bonds (SGBs) या Gold ETFs का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

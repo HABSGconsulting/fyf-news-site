@@ -34,10 +34,6 @@ action_command_hi:  "IPO में आवेदन करने का निर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Kusumgar IPO opens next week. It's a niche player in engineered fabrics, so let's review if it fits your current risk profile before you consider applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि अगले हफ्ते Kusumgar का IPO आ रहा है। यह कंपनी इंजीनियर फैब्रिक्स के क्षेत्र में काम करती है, इसलिए आवेदन करने से पहले हम यह देख सकते हैं कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the risks of IPO investing versus long-term mutual fund SIPs."
-advisor_opportunity_hi:   "इस मौके का उपयोग क्लाइंट्स को IPO में निवेश करने के जोखिमों और लॉन्ग-टर्म mutual fund SIP के फायदों के बीच अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

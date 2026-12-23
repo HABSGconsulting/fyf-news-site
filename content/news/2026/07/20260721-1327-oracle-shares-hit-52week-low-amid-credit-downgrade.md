@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपका US टेक में अधिक 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Oracle. It's a reminder of the risks associated with high debt in tech companies."
-advisor_talking_point_hi: "मैं Oracle में हालिया वोलैटिलिटी के बारे में आपको बताना चाहता था। यह टेक कंपनियों में अधिक कर्ज से जुड़े जोखिमों की याद दिलाता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of diversification in international portfolios to mitigate single-stock risk."
-advisor_opportunity_hi:   "इसका उपयोग इंटरनेशनल पोर्टफोलियो में डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें ताकि सिंगल-स्टॉक जोखिम को कम किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

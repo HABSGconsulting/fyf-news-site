@@ -34,10 +34,6 @@ action_command_hi:  "अपनी अगली FD रिन्यू करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that FD rates have moved up to 8.25% in certain banks. It is a good time to review your idle cash and see if a short-term FD aligns with your liquidity needs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कुछ बैंकों में FD दरें 8.25% तक पहुंच गई हैं। अपने खाली पड़े कैश की समीक्षा करने और यह देखने का यह सही समय है कि क्या शॉर्ट-टर्म FD आपकी लिक्विडिटी जरूरतों के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Use this rate environment to discuss 'FD laddering' strategies with clients to optimize their yield while maintaining liquidity."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ 'FD लैडरिंग' रणनीतियों पर चर्चा करने के लिए इस दर के माहौल का उपयोग करें ताकि लिक्विडिटी बनाए रखते हुए उनके रिटर्न को बेहतर बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

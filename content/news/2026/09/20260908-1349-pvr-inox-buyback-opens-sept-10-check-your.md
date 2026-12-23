@@ -31,10 +31,6 @@ action_command_hi:  "अपने ब्रोकर के माध्यम �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you hold PVR Inox, the buyback window opens tomorrow at a significant premium. I recommend we review your entitlement ratio to decide how many shares to tender."
-advisor_talking_point_hi: "यदि आपके पास PVR Inox के शेयर हैं, तो बायबैक विंडो कल एक अच्छे प्रीमियम पर खुल रही है। मेरा सुझाव है कि हम आपके एंटाइटेलमेंट अनुपात की समीक्षा करें ताकि यह तय किया जा सके कि कितने शेयर टेंडर करने हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients holding PVR Inox to help them calculate their tender eligibility and optimize their exit strategy."
-advisor_opportunity_hi:   "PVR Inox रखने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें उनकी टेंडर पात्रता की गणना करने और उनकी एग्जिट रणनीति को अनुकूलित करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

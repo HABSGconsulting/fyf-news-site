@@ -33,10 +33,6 @@ action_command_hi:  "अपने पुराने ITR फाइलिंग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that clarifies the difference between 'omission' and 'misreporting' in ITRs. It highlights why accurate disclosure of all income sources is critical to avoid unnecessary litigation."
-advisor_talking_point_hi: "मैं आपके साथ ITAT का एक हालिया फैसला साझा करना चाहता था जो ITR में 'omission' और 'misreporting' के बीच अंतर को स्पष्ट करता है। यह बताता है कि अनावश्यक कानूनी विवादों से बचने के लिए सभी आय स्रोतों का सही खुलासा करना कितना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this case to remind NRI clients to conduct a 'tax health check' on their Indian income sources to ensure full compliance."
-advisor_opportunity_hi:   "इस केस का उपयोग NRI क्लाइंट्स को उनकी भारतीय आय के स्रोतों पर 'tax health check' करने के लिए प्रोत्साहित करने हेतु करें ताकि पूरी तरह से compliance सुनिश्चित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

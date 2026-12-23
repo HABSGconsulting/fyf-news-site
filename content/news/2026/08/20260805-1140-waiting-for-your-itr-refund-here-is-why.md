@@ -32,10 +32,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल पर ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are checking on your tax refund, remember that the Income Tax department usually processes these within 45 days. Ensure your bank account is pre-validated on the portal."
-advisor_talking_point_hi: "यदि आप अपने टैक्स रिफंड की स्थिति देख रहे हैं, तो याद रखें कि इनकम टैक्स विभाग आमतौर पर इसे 45 दिनों के भीतर प्रोसेस करता है। सुनिश्चित करें कि आपका बैंक अकाउंट पोर्टल पर प्री-वैलिडेटेड है।"
-advisor_opportunity_en:   "This is a great time to offer a 'Tax Health Check' to clients to ensure their financial data is synced with their tax filings."
-advisor_opportunity_hi:   "यह क्लाइंट्स को 'टैक्स हेल्थ चेक' ऑफर करने का सही समय है ताकि यह सुनिश्चित हो सके कि उनका वित्तीय डेटा उनके टैक्स फाइलिंग के साथ सिंक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

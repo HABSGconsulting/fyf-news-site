@@ -32,10 +32,6 @@ action_command_hi:  "आधिकारिक घोषणा से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been tracking the 8th Pay Commission projections. If you are expecting arrears, let's look at how to allocate that capital to meet your long-term goals rather than just spending it."
-advisor_talking_point_hi: "मैं 8th Pay Commission के अनुमानों पर नज़र रख रहा हूँ। यदि आप एरियर की उम्मीद कर रहे हैं, तो आइए देखें कि उस पूंजी को केवल खर्च करने के बजाय अपने दीर्घकालिक लक्ष्यों को पूरा करने के लिए कैसे आवंटित किया जाए।"
-advisor_opportunity_en:   "Use these calculations to offer a 'Windfall Planning' session for clients, focusing on debt reduction and SIP top-ups."
-advisor_opportunity_hi:   "इन गणनाओं का उपयोग क्लाइंट्स के लिए 'विंडफॉल प्लानिंग' सत्र की पेशकश करने के लिए करें, जिसमें कर्ज कम करने और SIP टॉप-अप पर ध्यान केंद्रित किया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

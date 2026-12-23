@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करें कि आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Q1 TDS/TCS filing deadline is July 31, and there are new forms and section codes to navigate. Please ensure your accounts team is updated to avoid any late filing penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि Q1 TDS/TCS फाइलिंग की समय सीमा 31 जुलाई है, और इस बार नए फॉर्म और सेक्शन कोड लागू किए गए हैं। कृपया सुनिश्चित करें कि आपकी अकाउंट्स टीम अपडेटेड है ताकि किसी भी तरह की पेनल्टी से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your business clients' compliance health and offer assistance in coordinating with their tax consultants."
-advisor_opportunity_hi:   "इसे अपने बिजनेस क्लाइंट्स की कंप्लायंस स्थिति की समीक्षा करने और उनके टैक्स कंसल्टेंट्स के साथ समन्वय में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

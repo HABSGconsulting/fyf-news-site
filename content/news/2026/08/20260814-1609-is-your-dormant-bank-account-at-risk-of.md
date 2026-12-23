@@ -34,10 +34,6 @@ action_command_hi:  "नेट बैंकिंग के जरिए अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to check any old bank accounts you might have, as RBI rules on inoperative accounts are strictly enforced."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप अपने पुराने बैंक अकाउंट्स को चेक कर लें, क्योंकि इनऑपरेटिव अकाउंट्स पर RBI के नियम अब सख्ती से लागू होते हैं।"
-advisor_opportunity_en:   "Help clients consolidate dormant accounts to simplify their financial life and improve KYC compliance."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके इनऑपरेटिव अकाउंट्स को बंद करने या कंसोलिडेट करने में मदद करें ताकि उनकी फाइनेंशियल लाइफ आसान हो सके और KYC कंप्लायंस बेहतर हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा फॉरेक्स ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new RBI forex derivative rules. If your business holds open hedging contracts, we should review them to ensure compliance with the new $5 million threshold."
-advisor_talking_point_hi: "मैं आपको RBI के नए फॉरेक्स डेरिवेटिव नियमों के बारे में सूचित करना चाहता था। यदि आपके व्यवसाय के पास ओपन हेजिंग अनुबंध हैं, तो हमें यह सुनिश्चित करने के लिए उनकी समीक्षा करनी चाहिए कि वे $5 मिलियन की नई सीमा के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your corporate clients' treasury management and risk hedging strategies."
-advisor_opportunity_hi:   "इसे अपने कॉर्पोरेट ग्राहकों के ट्रेजरी प्रबंधन और जोखिम हेजिंग रणनीतियों की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

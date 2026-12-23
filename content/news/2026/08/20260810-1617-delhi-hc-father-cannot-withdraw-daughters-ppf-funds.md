@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि PPF से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent court ruling regarding PPF withdrawals. It's a good reminder that minor accounts must be managed strictly for their intended purpose."
-advisor_talking_point_hi: "मैं आपको PPF निकासी से जुड़े इस हालिया अदालती फैसले के बारे में बताना चाहता हूँ। यह याद दिलाता है कि माइनर अकाउंट्स का प्रबंधन केवल उनके निर्धारित उद्देश्य के लिए ही किया जाना चाहिए।"
-advisor_opportunity_en:   "Use this to discuss estate planning and the importance of clear financial boundaries within families."
-advisor_opportunity_hi:   "इसका उपयोग एस्टेट प्लानिंग और परिवारों के भीतर स्पष्ट वित्तीय सीमाओं के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "कंपनी के कर्ज कम करने क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Sonaselection India IPO is opening on September 17. If you are interested in the textile space, let's review the prospectus together."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Sonaselection India का IPO 17 सितंबर से खुल रहा है। यदि आप टेक्सटाइल सेक्टर में रुचि रखते हैं, तो आइए साथ मिलकर इसके प्रोस्पेक्टस की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss asset allocation and the role of primary market investments in a diversified portfolio."
-advisor_opportunity_hi:   "इस IPO का उपयोग एसेट एलोकेशन और डाइवर्सिफाइड पोर्टफोलियो में प्राइमरी मार्केट निवेश की भूमिका पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

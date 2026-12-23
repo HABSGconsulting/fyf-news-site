@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN का उपयोग करके EPFO �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that there is a massive amount of unclaimed EPF money in the system. It is a good practice to ensure all your previous EPF accounts are merged into your current UAN for better retirement tracking."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि सिस्टम में बहुत सारा EPF का पैसा लावारिस पड़ा है। बेहतर रिटायरमेंट प्लानिंग के लिए यह सुनिश्चित करना अच्छा है कि आपके सभी पुराने EPF अकाउंट आपके वर्तमान UAN में मर्ज हो गए हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their financial life by assisting them with UAN-based EPF transfers and KYC updates."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को उनके UAN-आधारित EPF ट्रांसफर और KYC अपडेट में मदद करके उनके फाइनेंशियल जीवन को व्यवस्थित करने में सहायता करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

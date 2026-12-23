@@ -34,10 +34,6 @@ action_command_hi:  "आगामी AIF के ऑफर दस्तावे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI has introduced the GARUDA framework to streamline AIF launches. This is a positive step for market efficiency and allows for quicker access to new investment opportunities."
-advisor_talking_point_hi: "SEBI ने AIF लॉन्च को सुव्यवस्थित करने के लिए GARUDA फ्रेमवर्क पेश किया है। यह बाजार की दक्षता के लिए एक सकारात्मक कदम है और नए निवेश अवसरों तक त्वरित पहुंच की अनुमति देता है।"
-advisor_opportunity_en:   "Reach out to HNI clients to discuss how this regulatory efficiency might lead to more diverse and timely AIF product offerings in their portfolio."
-advisor_opportunity_hi:   "HNI ग्राहकों से संपर्क करें और चर्चा करें कि यह नियामक दक्षता कैसे उनके पोर्टफोलियो में अधिक विविध और समय पर AIF उत्पाद पेश करने में मदद कर सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

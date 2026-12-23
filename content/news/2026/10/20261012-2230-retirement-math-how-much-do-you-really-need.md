@@ -34,10 +34,6 @@ action_command_hi:  "अपने महंगाई-समायोजित �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this perspective on retirement planning. Given the impact of inflation, let's review your current SIPs to ensure we are on track for your long-term goals."
-advisor_talking_point_hi: "मैं रिटायरमेंट प्लानिंग पर यह जानकारी साझा करना चाहता था। महंगाई के प्रभाव को देखते हुए, आइए आपके वर्तमान SIP की समीक्षा करें ताकि यह सुनिश्चित हो सके कि हम आपके दीर्घकालिक लक्ष्यों की ओर सही दिशा में हैं।"
-advisor_opportunity_en:   "Conduct retirement readiness workshops or 1-on-1 reviews to upsell SIP top-ups based on inflation-adjusted targets."
-advisor_opportunity_hi:   "रिटायरमेंट तैयारी कार्यशालाएं आयोजित करें या 1-ऑन-1 समीक्षा करें ताकि महंगाई-समायोजित लक्ष्यों के आधार पर SIP टॉप-अप को बढ़ावा दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

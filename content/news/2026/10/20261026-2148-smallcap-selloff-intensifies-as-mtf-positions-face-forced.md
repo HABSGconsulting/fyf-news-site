@@ -35,10 +35,6 @@ action_command_hi:  "अपने वर्तमान लेवरेज स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the current smallcap volatility is being amplified by MTF unwinding. If you have any leveraged positions, let's review your margin buffers to ensure we avoid any forced liquidations."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि स्मॉलकैप में मौजूदा अस्थिरता MTF अनवाइंडिंग के कारण बढ़ रही है। यदि आपकी कोई लेवरेज्ड पोजीशन है, तो आइए आपके मार्जिन बफर की समीक्षा करें ताकि हम किसी भी जबरन लिक्विडेशन से बच सकें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the dangers of over-leverage. Proactively reach out to clients with high-risk portfolios to shift them toward more stable, diversified mutual fund holdings."
-advisor_opportunity_hi:   "इसे क्लाइंट्स को ओवर-लेवरेज के खतरों के बारे में शिक्षित करने के अवसर के रूप में उपयोग करें। उच्च-जोखिम वाले पोर्टफोलियो वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें और उन्हें अधिक स्थिर, डाइवर्सिफाइड mutual fund होल्डिंग्स की ओर शिफ्ट करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

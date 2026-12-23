@@ -34,10 +34,6 @@ action_command_hi:  "अपनी F&O हेजिंग या ट्रेड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI might revisit the recent F&O settlement rules. This could reduce current market friction for active traders."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI हाल ही में लागू F&O सेटलमेंट नियमों पर पुनर्विचार कर सकता है। इससे एक्टिव ट्रेडर्स के लिए मार्केट में काम करना आसान हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management with active trading clients who were concerned about the recent liquidity crunch."
-advisor_opportunity_hi:   "इसे उन एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें जो हालिया लिक्विडिटी की कमी को लेकर चिंतित थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

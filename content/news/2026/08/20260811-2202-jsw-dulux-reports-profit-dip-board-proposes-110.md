@@ -31,10 +31,6 @@ action_command_hi:  "स्टॉक स्प्लिट की रिकॉ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that JSW Dulux has announced a 1:10 stock split alongside their Q1 results. This is a cosmetic change and does not alter your fundamental investment thesis."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि JSW Dulux ने अपने Q1 नतीजों के साथ 1:10 के स्टॉक स्प्लिट की घोषणा की है। यह केवल एक तकनीकी बदलाव है और इससे आपके निवेश के मूल सिद्धांतों पर कोई असर नहीं पड़ेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's portfolio concentration in mid-cap stocks and rebalance if necessary."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के पोर्टफोलियो में मिड-कैप शेयरों की एकाग्रता की समीक्षा करने और आवश्यकतानुसार रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI has streamlined card regulations to improve security. It's a good time to remind clients to keep their card data secure and stay updated on bank notifications."
-advisor_talking_point_hi: "RBI ने सुरक्षा बढ़ाने के लिए कार्ड नियमों को सरल बनाया है। यह ग्राहकों को अपने कार्ड डेटा को सुरक्षित रखने और बैंक की सूचनाओं से अपडेट रहने के लिए याद दिलाने का अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss digital security and financial hygiene with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने ग्राहकों के साथ डिजिटल सुरक्षा और वित्तीय स्वच्छता पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

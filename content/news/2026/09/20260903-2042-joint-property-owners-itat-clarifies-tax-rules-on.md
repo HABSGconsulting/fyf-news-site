@@ -34,10 +34,6 @@ action_command_hi:  "अपने संपत्ति खरीद समझ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding joint property ownership and stamp duty valuation. If you hold property jointly, this clarifies that tax liabilities on valuation gaps should be shared proportionally, not loaded onto one person."
-advisor_talking_point_hi: "मैं आपको संयुक्त संपत्ति स्वामित्व और स्टैम्प ड्यूटी वैल्यूएशन पर हाल ही में आए ITAT के एक फैसले के बारे में बताना चाहता था। यदि आप संयुक्त रूप से संपत्ति रखते हैं, तो यह स्पष्ट करता है कि वैल्यूएशन अंतर पर टैक्स देनदारी को आनुपातिक रूप से साझा किया जाना चाहिए, न कि केवल एक व्यक्ति पर डाला जाना चाहिए।"
-advisor_opportunity_en:   "Use this to review the tax filings of your HNI clients who have recently purchased joint properties to ensure they are not overpaying or misreporting their tax liabilities."
-advisor_opportunity_hi:   "इसका उपयोग अपने उन HNI क्लाइंट्स की टैक्स फाइलिंग की समीक्षा करने के लिए करें जिन्होंने हाल ही में संयुक्त संपत्ति खरीदी है, ताकि यह सुनिश्चित हो सके कि वे अपनी टैक्स देनदारियों का अधिक भुगतान या गलत रिपोर्टिंग नहीं कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

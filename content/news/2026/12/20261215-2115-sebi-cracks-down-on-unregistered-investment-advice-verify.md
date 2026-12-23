@@ -32,10 +32,6 @@ action_command_hi:  "वित्तीय सलाह लेने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent SEBI action against an unregistered academy. It is a good time to remind you that I am a SEBI-registered professional, and your investments are handled with full regulatory compliance."
-advisor_talking_point_hi: "मैं आपको SEBI द्वारा एक अनरजिस्टर्ड एकेडमी पर की गई हालिया कार्रवाई के बारे में बताना चाहता था। यह आपको याद दिलाने का सही समय है कि मैं एक SEBI-रजिस्टर्ड प्रोफेशनल हूं और आपके निवेश पूरी तरह से नियमों के दायरे में हैं।"
-advisor_opportunity_en:   "Use this news to reinforce your value proposition as a SEBI-registered advisor and build trust with clients who may be wary of 'finfluencers'."
-advisor_opportunity_hi:   "इस खबर का उपयोग एक SEBI-रजिस्टर्ड एडवाइजर के रूप में अपनी विश्वसनीयता बढ़ाने के लिए करें, खासकर उन क्लाइंट्स के साथ जो 'फिनफ्लुएंसर्स' से सावधान रहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

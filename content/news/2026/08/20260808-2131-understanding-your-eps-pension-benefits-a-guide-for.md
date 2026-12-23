@@ -34,10 +34,6 @@ action_command_hi:  "अपने UAN पोर्टल पर जाकर अ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on EPS benefits, as many clients often overlook their pension eligibility when planning their retirement corpus."
-advisor_talking_point_hi: "मैं आपके साथ EPS लाभों पर यह गाइड साझा करना चाहता था, क्योंकि कई क्लाइंट रिटायरमेंट कॉर्पस की योजना बनाते समय अपनी पेंशन पात्रता को नजरअंदाज कर देते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review a client's overall retirement readiness, including their NPS and EPF contributions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की रिटायरमेंट तैयारी की समीक्षा करने के लिए करें, जिसमें उनके NPS और EPF योगदान भी शामिल हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

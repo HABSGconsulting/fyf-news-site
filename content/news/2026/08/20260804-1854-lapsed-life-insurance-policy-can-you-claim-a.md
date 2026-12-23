@@ -33,10 +33,6 @@ action_command_hi:  "अपनी इंश्योरेंस पॉलिस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am reaching out to remind you to check your insurance premium due dates, as keeping your policies active is critical for your family's protection."
-advisor_talking_point_hi: "मैं आपको अपने इंश्योरेंस प्रीमियम की देय तिथियों की याद दिलाने के लिए संपर्क कर रहा हूँ, क्योंकि अपने परिवार की सुरक्षा के लिए पॉलिसी को सक्रिय रखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this news to conduct a 'policy health check' for your clients to ensure no policies are at risk of lapsing."
-advisor_opportunity_hi:   "अपने ग्राहकों के लिए 'पॉलिसी हेल्थ चेक' करने के लिए इस खबर का उपयोग करें ताकि यह सुनिश्चित हो सके कि कोई भी पॉलिसी लैप्स होने के जोखिम में नहीं है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

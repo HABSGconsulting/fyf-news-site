@@ -34,10 +34,6 @@ action_command_hi:  "प्राप्त सभी उपहारों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed you received some gifts this year. We need to ensure these are correctly reported in your ITR to avoid any scrutiny."
-advisor_talking_point_hi: "मैंने देखा कि आपको इस साल कुछ उपहार मिले हैं। हमें यह सुनिश्चित करना होगा कि इनका ITR में सही ढंग से खुलासा किया जाए ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "This is a great opportunity to review a client's total income profile and ensure all non-salary income is captured accurately."
-advisor_opportunity_hi:   "यह क्लाइंट की कुल आय प्रोफाइल की समीक्षा करने और यह सुनिश्चित करने का एक शानदार अवसर है कि वेतन के अलावा अन्य सभी आय सही ढंग से दर्ज की गई है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

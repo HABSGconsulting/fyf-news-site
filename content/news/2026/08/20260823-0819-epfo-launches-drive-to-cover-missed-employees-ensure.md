@@ -34,10 +34,6 @@ action_command_hi:  "नियोक्ता अपने पेरोल र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this EPFO drive as it is a great opportunity to ensure your firm's compliance and secure your employees' future. Please verify if all your staff are correctly enrolled to avoid future liabilities."
-advisor_talking_point_hi: "मैं आपको इस EPFO अभियान के बारे में बताना चाहता था, क्योंकि यह आपकी फर्म की अनुपालन सुनिश्चित करने और कर्मचारियों के भविष्य को सुरक्षित करने का एक अच्छा अवसर है। कृपया सुनिश्चित करें कि आपके सभी कर्मचारी सही ढंग से नामांकित हैं ताकि भविष्य में कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer payroll audit services or HR compliance consulting to your MSME clients."
-advisor_opportunity_hi:   "इसे अपने MSME क्लाइंट्स को पेरोल ऑडिट सेवाएं या HR अनुपालन परामर्श प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

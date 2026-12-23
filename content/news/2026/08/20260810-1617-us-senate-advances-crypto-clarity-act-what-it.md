@@ -32,10 +32,6 @@ action_command_hi:  "डिजिटल एसेट्स के प्रत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that US crypto regulation is moving forward. While it doesn't change your current portfolio, it's a space to watch for sentiment shifts."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि अमेरिका में क्रिप्टो रेगुलेशन की दिशा में काम आगे बढ़ रहा है। हालाँकि यह आपके मौजूदा पोर्टफोलियो को प्रभावित नहीं करता, पर इस पर नज़र रखना ज़रूरी है।"
-advisor_opportunity_en:   "Use this to discuss the role of alternative assets in a diversified portfolio with tech-savvy clients."
-advisor_opportunity_hi:   "इसका उपयोग तकनीक-प्रेमी क्लाइंट्स के साथ डाइवर्सिफाइड पोर्टफोलियो में वैकल्पिक एसेट्स की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

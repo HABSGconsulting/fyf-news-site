@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that AU Small Finance Bank delivered strong Q1 numbers with a 37% PAT growth. It is a positive sign for the bank's operational health within your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि AU Small Finance Bank ने Q1 में 37% PAT ग्रोथ के साथ मजबूत नतीजे दिए हैं। यह आपके पोर्टफोलियो में बैंक के बेहतर प्रदर्शन का संकेत है।"
-advisor_opportunity_en:   "Use this performance to discuss the bank's credit growth strategy with clients who are overweight on private sector banks."
-advisor_opportunity_hi:   "इस प्रदर्शन का उपयोग उन क्लाइंट्स के साथ बैंक की क्रेडिट ग्रोथ रणनीति पर चर्चा करने के लिए करें, जिनका प्राइवेट सेक्टर बैंकों में निवेश अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

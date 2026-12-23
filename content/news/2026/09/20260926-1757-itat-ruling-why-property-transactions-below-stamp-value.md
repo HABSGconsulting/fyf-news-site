@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपकी प्रॉपर्टी की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling regarding property transactions. If you are planning any real estate deals, please ensure we document the valuation logic clearly to avoid unnecessary tax scrutiny."
-advisor_talking_point_hi: "मैं प्रॉपर्टी लेनदेन से संबंधित ITAT का एक हालिया फैसला साझा करना चाहता था। यदि आप कोई रियल एस्टेट डील करने की योजना बना रहे हैं, तो कृपया सुनिश्चित करें कि हम वैल्यूएशन के तर्क को स्पष्ट रूप से डॉक्यूमेंट करें ताकि अनावश्यक टैक्स जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning advice to clients currently engaged in real estate transactions."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों को टैक्स-प्लानिंग सलाह देने के लिए करें जो वर्तमान में रियल एस्टेट लेनदेन में शामिल हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

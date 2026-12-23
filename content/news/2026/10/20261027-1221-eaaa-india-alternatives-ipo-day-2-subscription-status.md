@@ -32,10 +32,6 @@ action_command_hi:  "आवेदन करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are considering the EAAA India Alternatives IPO, keep in mind the current 1% GMP and subscription levels. It's important to look beyond the hype."
-advisor_talking_point_hi: "यदि आप EAAA India Alternatives IPO पर विचार कर रहे हैं, तो मौजूदा 1% GMP और सब्सक्रिप्शन स्तरों को ध्यान में रखें। प्रचार से परे जाकर देखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as an educational opportunity to explain how GMP and subscription data should be interpreted by retail investors."
-advisor_opportunity_hi:   "इसका उपयोग एक शैक्षिक अवसर के रूप में करें ताकि यह समझाया जा सके कि खुदरा निवेशकों को GMP और सब्सक्रिप्शन डेटा की व्याख्या कैसे करनी चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

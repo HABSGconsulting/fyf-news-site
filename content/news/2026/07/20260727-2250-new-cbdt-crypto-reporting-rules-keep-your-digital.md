@@ -34,10 +34,6 @@ action_command_hi:  "टैक्स अनुपालन सुनिश्च
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new CBDT guidance on crypto reporting. While tax rates haven't changed, the reporting is now more structured, so please ensure your transaction logs are up to date."
-advisor_talking_point_hi: "मैं आपको CBDT की क्रिप्टो रिपोर्टिंग संबंधी नई गाइडेंस के बारे में बताना चाहता था। हालांकि टैक्स दरों में कोई बदलाव नहीं हुआ है, लेकिन रिपोर्टिंग अब अधिक व्यवस्थित हो गई है, इसलिए कृपया अपने ट्रांजेक्शन लॉग को अपडेट रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of clean financial records and offer tax-filing assistance to your clients."
-advisor_opportunity_hi:   "इसे साफ-सुथरे वित्तीय रिकॉर्ड के महत्व पर चर्चा करने और अपने क्लाइंट्स को टैक्स फाइलिंग में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

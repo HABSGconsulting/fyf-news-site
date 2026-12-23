@@ -33,10 +33,6 @@ action_command_hi:  "बोनस अनुपात के संबंध म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Paytm is considering its first-ever bonus issue on July 20. This is a significant corporate action that could impact stock liquidity."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Paytm 20 जुलाई को अपने पहले बोनस इश्यू पर विचार कर रहा है। यह एक महत्वपूर्ण कॉर्पोरेट एक्शन है जो स्टॉक की लिक्विडिटी को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios for exposure to fintech stocks and discuss the impact of corporate actions on long-term holdings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में फिनटेक शेयरों के एक्सपोजर की समीक्षा करने और लॉन्ग-टर्म होल्डिंग्स पर कॉर्पोरेट एक्शन के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

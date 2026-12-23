@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Karamtara Engineering IPO is opening on September 9. Please review the offer document if you are considering participating in this renewable energy play."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Karamtara Engineering का IPO 9 सितंबर से खुल रहा है। यदि आप इस रिन्यूएबल एनर्जी कंपनी में निवेश करने पर विचार कर रहे हैं, तो कृपया इसके ऑफर डॉक्यूमेंट को ध्यान से देख लें।"
-advisor_opportunity_en:   "Use this IPO launch to discuss the client's current allocation to the renewable energy sector and whether this fits their risk profile."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग क्लाइंट के रिन्यूएबल एनर्जी सेक्टर में मौजूदा एलोकेशन पर चर्चा करने और यह समझने के लिए करें कि क्या यह उनके रिस्क प्रोफाइल के अनुकूल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

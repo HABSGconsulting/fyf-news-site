@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपका गोल्ड लोन बका�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have any gold loans with City Union Bank, please ensure your payments are up to date to avoid any risk of auction this month."
-advisor_talking_point_hi: "यदि आपका City Union Bank में कोई गोल्ड लोन है, तो कृपया सुनिश्चित करें कि आपके भुगतान समय पर हैं ताकि इस महीने नीलामी का कोई जोखिम न हो।"
-advisor_opportunity_en:   "Use this to discuss the importance of maintaining an emergency fund to avoid high-interest gold loan defaults."
-advisor_opportunity_hi:   "इसका उपयोग इमरजेंसी फंड बनाए रखने के महत्व पर चर्चा करने के लिए करें ताकि हाई-इंटरेस्ट गोल्ड लोन डिफॉल्ट से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

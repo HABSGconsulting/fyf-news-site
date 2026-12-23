@@ -33,10 +33,6 @@ action_command_hi:  "अपने Form 16 और Form 12BA की जांच �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have exercised ESOPs this year, ensure your tax consultant reports the perquisite value correctly to avoid mismatch notices. It is a common area where the tax department sends automated queries."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आपने इस वर्ष ESOPs का उपयोग किया है, तो सुनिश्चित करें कि आपके टैक्स सलाहकार ने perquisite वैल्यू को सही ढंग से रिपोर्ट किया है ताकि नोटिस से बचा जा सके। यह एक सामान्य क्षेत्र है जहाँ टैक्स विभाग अक्सर सवाल भेजता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a comprehensive tax-filing review for your clients, ensuring their stock-based compensation is correctly integrated into their overall wealth plan."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए एक व्यापक टैक्स-फाइलिंग समीक्षा की पेशकश करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनका स्टॉक-आधारित मुआवजा उनकी कुल संपत्ति योजना में सही ढंग से एकीकृत है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

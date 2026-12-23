@@ -35,10 +35,6 @@ action_command_hi:  "अपने क्रेडिट कार्ड सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick tip on credit card overlimit facilities. It is generally better to avoid these to keep your debt cycle healthy and avoid high-interest traps."
-advisor_talking_point_hi: "मैं क्रेडिट कार्ड ओवरलिमिट सुविधाओं पर एक त्वरित सुझाव साझा करना चाहता था। अपने ऋण चक्र को स्वस्थ रखने और उच्च-ब्याज के जाल से बचने के लिए इनसे बचना आमतौर पर बेहतर होता है।"
-advisor_opportunity_en:   "Use this to educate clients on debt management and the importance of maintaining a healthy credit score as part of their overall financial plan."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को ऋण प्रबंधन और उनकी समग्र वित्तीय योजना के हिस्से के रूप में एक स्वस्थ क्रेडिट स्कोर बनाए रखने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

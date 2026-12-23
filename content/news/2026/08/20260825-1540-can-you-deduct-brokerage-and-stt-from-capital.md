@@ -35,10 +35,6 @@ action_command_hi:  "अपने टैक्स स्टेटमेंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach tax filing, I wanted to share this clarification on what expenses can be offset against capital gains."
-advisor_talking_point_hi: "जैसे-जैसे टैक्स फाइलिंग का समय नजदीक आ रहा है, मैं यह स्पष्ट करना चाहता था कि कैपिटल गेन्स के खिलाफ किन खर्चों को घटाया जा सकता है।"
-advisor_opportunity_en:   "Use this to offer value-added tax planning services to your clients during the ITR filing season."
-advisor_opportunity_hi:   "ITR फाइलिंग सीजन के दौरान अपने ग्राहकों को वैल्यू-एडेड टैक्स प्लानिंग सेवाएं देने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

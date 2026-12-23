@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the recent 59% surge in sugar stocks, it is a good time to review your sector allocation. Let's ensure your portfolio remains balanced."
-advisor_talking_point_hi: "शुगर स्टॉक्स में हालिया 59% की तेजी को देखते हुए, यह आपके सेक्टर एलोकेशन की समीक्षा करने का सही समय है। आइए सुनिश्चित करें कि आपका पोर्टफोलियो संतुलित रहे।"
-advisor_opportunity_en:   "Use this to rebalance portfolios for clients who are overweight in cyclical commodities."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के लिए करें जो साइक्लिकल कमोडिटीज में ओवरवेट हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

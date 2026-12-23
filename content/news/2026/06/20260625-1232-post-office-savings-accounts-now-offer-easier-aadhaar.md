@@ -35,10 +35,6 @@ action_command_hi:  "अपने नजदीकी पोस्ट ऑफि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Post Office savings accounts now support Aadhaar e-KYC, which significantly simplifies your transaction process. It is a great step toward making your small savings management more efficient."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि पोस्ट ऑफिस बचत खातों में अब आधार e-KYC की सुविधा शुरू हो गई है, जिससे आपके ट्रांजेक्शन काफी आसान हो जाएंगे। यह आपकी छोटी बचत को मैनेज करने की दिशा में एक अच्छा कदम है।"
-advisor_opportunity_en:   "Use this update to reach out to clients who hold traditional Post Office instruments and discuss consolidating their KYC for better portfolio management."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनके पास पोस्ट ऑफिस की पारंपरिक योजनाएं हैं, और बेहतर पोर्टफोलियो मैनेजमेंट के लिए उनके KYC को अपडेट करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

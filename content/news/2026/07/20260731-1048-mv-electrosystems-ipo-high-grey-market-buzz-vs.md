@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that while the MV Electrosystems IPO shows high grey market interest, the underlying financials show potential losses. Please exercise caution and focus on long-term value rather than short-term listing gains."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि MV Electrosystems IPO में ग्रे मार्केट का उत्साह तो है, लेकिन कंपनी के वित्तीय नतीजे कमजोर दिख रहे हैं। शॉर्ट-टर्म लिस्टिंग गेन के बजाय लॉन्ग-टर्म वैल्यू पर ध्यान देना बेहतर होगा।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between speculative IPO demand and fundamental business health."
-advisor_opportunity_hi:   "इस मौके का उपयोग क्लाइंट्स को सट्टा आधारित IPO डिमांड और बिजनेस के फंडामेंटल स्वास्थ्य के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

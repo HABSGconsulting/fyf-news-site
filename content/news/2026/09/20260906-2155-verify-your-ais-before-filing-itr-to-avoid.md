@@ -34,10 +34,6 @@ action_command_hi:  "Income Tax पोर्टल पर लॉग इन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to check your AIS on the Income Tax portal before we finalize your ITR. It is crucial to ensure all TDS and income entries match to avoid any automated notices from the department."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि ITR फाइनल करने से पहले Income Tax पोर्टल पर अपना AIS जरूर चेक कर लें। यह सुनिश्चित करना बहुत जरूरी है कि सभी TDS और आय की एंट्रीज सही हैं ताकि विभाग से कोई नोटिस न आए।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance to your clients, positioning yourself as a comprehensive wealth partner rather than just an investment advisor."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को टैक्स फाइलिंग में सहायता देने के एक अवसर के रूप में उपयोग करें, ताकि आप केवल एक investment advisor के बजाय एक व्यापक wealth partner के रूप में अपनी पहचान बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

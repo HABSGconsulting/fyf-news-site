@@ -34,10 +34,6 @@ action_command_hi:  "अपने 'Pending Actions' टैब के तहत �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are seeing a delay in your ITR refund, please check your portal for any communication from the tax department; I can help you review the notice."
-advisor_talking_point_hi: "यदि आपको अपने ITR रिफंड में देरी दिख रही है, तो कृपया इनकम टैक्स पोर्टल पर विभाग की ओर से आए किसी भी संदेश की जांच करें; मैं नोटिस को समझने में आपकी मदद कर सकता हूँ।"
-advisor_opportunity_en:   "Offer a tax-filing review service to clients who are struggling with compliance notices."
-advisor_opportunity_hi:   "उन क्लाइंट्स को टैक्स-फाइलिंग रिव्यू सर्विस ऑफर करें जो अनुपालन नोटिस (compliance notices) को लेकर परेशान हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

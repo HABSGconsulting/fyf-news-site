@@ -34,10 +34,6 @@ action_command_hi:  "रिडेम्पशन या पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing your portfolio's tax efficiency. It's important to remember that different ETFs have different tax implications, which we should consider before any rebalancing."
-advisor_talking_point_hi: "मैं आपके पोर्टफोलियो की टैक्स दक्षता की समीक्षा कर रहा था। यह याद रखना महत्वपूर्ण है कि अलग-अलग ETF के टैक्स नियम अलग होते हैं, जिसे हमें किसी भी रीबैलेंसिंग से पहले ध्यान में रखना चाहिए।"
-advisor_opportunity_en:   "Proactively offer a tax-efficiency audit for clients holding multiple ETFs to demonstrate value beyond just fund selection."
-advisor_opportunity_hi:   "कई ETF रखने वाले क्लाइंट्स को टैक्स-एफिशिएंसी ऑडिट की पेशकश करें, ताकि आप केवल फंड सिलेक्शन से आगे बढ़कर वैल्यू प्रदान कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

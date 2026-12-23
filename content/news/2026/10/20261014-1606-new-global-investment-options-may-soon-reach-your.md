@@ -34,10 +34,6 @@ action_command_hi:  "GIFT City में भविष्य में आने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the new NSE IX-LSE partnership could eventually simplify how we access global markets. It's a positive step for long-term diversification, and I'll keep you updated as specific products become available."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि NSE IX और LSE की नई साझेदारी भविष्य में वैश्विक बाजारों तक हमारी पहुंच को आसान बना सकती है। यह दीर्घकालिक विविधता (diversification) के लिए एक सकारात्मक कदम है, और जैसे ही विशिष्ट उत्पाद उपलब्ध होंगे, मैं आपको सूचित करूँगा।"
-advisor_opportunity_en:   "Use this news to initiate conversations with HNI clients about the importance of geographic diversification and the evolving role of GIFT City in their investment journey."
-advisor_opportunity_hi:   "इस खबर का उपयोग HNI ग्राहकों के साथ भौगोलिक विविधता (geographic diversification) के महत्व और उनके निवेश सफर में GIFT City की बदलती भूमिका पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

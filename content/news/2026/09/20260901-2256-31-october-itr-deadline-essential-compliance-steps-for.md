@@ -33,10 +33,6 @@ action_command_hi:  "समय पर फाइलिंग सुनिश्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a reminder that the 31 October ITR deadline is approaching for your audit-eligible returns. Let's ensure all documents are ready."
-advisor_talking_point_hi: "बस एक रिमाइंडर कि आपके ऑडिट-योग्य रिटर्न के लिए 31 अक्टूबर की ITR डेडलाइन नजदीक है। आइए सुनिश्चित करें कि सभी दस्तावेज तैयार हैं।"
-advisor_opportunity_en:   "Offer a 'pre-deadline' audit check-up to your business clients to strengthen your role as their trusted financial partner."
-advisor_opportunity_hi:   "अपने बिजनेस क्लाइंट्स को 'प्री-डेडलाइन' ऑडिट चेक-अप की पेशकश करें ताकि एक विश्वसनीय वित्तीय भागीदार के रूप में अपनी भूमिका को मजबूत किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

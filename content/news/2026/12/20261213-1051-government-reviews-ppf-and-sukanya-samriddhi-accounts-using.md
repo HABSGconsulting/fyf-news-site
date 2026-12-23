@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government is currently reviewing income profiles for small savings schemes like PPF and Sukanya Samriddhi. There are no changes to your interest rates or tax benefits, but it is a good time to ensure your PAN and KYC details are fully updated."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार वर्तमान में PPF और Sukanya Samriddhi जैसी small savings योजनाओं के लिए आय प्रोफाइल की समीक्षा कर रही है। आपकी ब्याज दरों या टैक्स लाभों में कोई बदलाव नहीं है, लेकिन यह सुनिश्चित करने का सही समय है कि आपका PAN और KYC विवरण पूरी तरह से अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a KYC audit for your clients and discuss broader tax-efficient investment strategies beyond small savings."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए KYC ऑडिट करने और small savings के अलावा अन्य टैक्स-कुशल निवेश रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

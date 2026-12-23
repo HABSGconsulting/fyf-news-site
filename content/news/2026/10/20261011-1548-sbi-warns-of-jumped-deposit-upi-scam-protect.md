@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप पैसे प्राप्त कर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I am flagging this urgent SBI alert regarding a new UPI scam. Please be extremely cautious with any unexpected 'collect' requests on your UPI apps."
-advisor_talking_point_hi: "मैं एक नए UPI स्कैम के बारे में SBI की इस जरूरी चेतावनी को साझा कर रहा हूँ। कृपया अपने UPI ऐप्स पर किसी भी अप्रत्याशित 'collect' रिक्वेस्ट के प्रति बेहद सतर्क रहें।"
-advisor_opportunity_en:   "Use this to build trust by acting as a proactive guardian of your clients' financial security."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की वित्तीय सुरक्षा के सक्रिय संरक्षक के रूप में कार्य करके विश्वास बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

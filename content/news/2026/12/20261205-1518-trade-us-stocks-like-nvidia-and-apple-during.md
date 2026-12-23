@@ -32,10 +32,6 @@ action_command_hi:  "अपने इंटरनेशनल पोर्टफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that US market access is becoming more convenient for your schedule. This shift makes managing your international exposure much easier without impacting your sleep cycle."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि अब US मार्केट में निवेश करना आपके समय के अनुसार और भी सुविधाजनक हो गया है। इससे आपकी नींद खराब किए बिना इंटरनेशनल पोर्टफोलियो को मैनेज करना आसान हो जाएगा।"
-advisor_opportunity_en:   "Use this to re-engage clients who were previously hesitant to invest in US tech stocks due to the inconvenient trading hours."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ दोबारा जुड़ने के लिए करें जो पहले ट्रेडिंग के समय के कारण US स्टॉक्स में निवेश करने से हिचकिचा रहे थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

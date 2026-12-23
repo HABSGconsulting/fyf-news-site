@@ -33,10 +33,6 @@ action_command_hi:  "सरकारी मुफ्त उपहारों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am flagging a viral scam regarding a 'free gold' scheme. Please be cautious and never share your KYC documents based on social media claims."
-advisor_talking_point_hi: "मैं 'मुफ्त सोने' की स्कीम से संबंधित एक वायरल घोटाले के बारे में आपको सचेत कर रहा हूं। कृपया सावधान रहें और सोशल मीडिया के दावों के आधार पर कभी भी अपने KYC दस्तावेज साझा न करें।"
-advisor_opportunity_en:   "Use this as an educational moment to reinforce the importance of only using official government portals for financial benefits."
-advisor_opportunity_hi:   "इसका उपयोग एक शैक्षिक अवसर के रूप में करें ताकि वित्तीय लाभों के लिए केवल आधिकारिक सरकारी पोर्टलों का उपयोग करने के महत्व पर जोर दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

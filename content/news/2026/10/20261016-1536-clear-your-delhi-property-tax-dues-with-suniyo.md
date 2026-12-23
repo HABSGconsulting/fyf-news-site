@@ -33,10 +33,6 @@ action_command_hi:  "अपने बकाया टैक्स की जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the MCD has launched the SUNIYO 2.0 scheme. If you have any outstanding property tax dues in Delhi, this is a good opportunity to clear them with penalty relief before the year-end."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि MCD ने SUNIYO 2.0 योजना शुरू की है। यदि दिल्ली में आपकी प्रॉपर्टी का कोई टैक्स बकाया है, तो यह साल के अंत से पहले जुर्माने में छूट के साथ उसे चुकाने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss tax planning and liability management with your Delhi-based HNI clients."
-advisor_opportunity_hi:   "इसे दिल्ली स्थित अपने HNI क्लाइंट्स के साथ टैक्स प्लानिंग और लायबिलिटी मैनेजमेंट पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

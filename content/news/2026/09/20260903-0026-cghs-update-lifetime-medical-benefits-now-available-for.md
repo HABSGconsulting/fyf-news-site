@@ -33,10 +33,6 @@ action_command_hi:  "अपने CGHS लाभार्थी सूची क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a positive change in CGHS rules regarding lifetime medical benefits for dependents with critical illnesses. If this applies to your family, please ensure your records are updated."
-advisor_talking_point_hi: "मैं आपको CGHS नियमों में हुए एक सकारात्मक बदलाव के बारे में बताना चाहता था, जो गंभीर बीमारी से पीड़ित आश्रितों के लिए आजीवन चिकित्सा लाभ से संबंधित है। यदि यह आपके परिवार पर लागू होता है, तो कृपया सुनिश्चित करें कि आपके रिकॉर्ड अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this to build goodwill with government-sector clients by proactively identifying those who might benefit from this policy shift."
-advisor_opportunity_hi:   "सरकारी क्षेत्र के अपने क्लाइंट्स के साथ संबंध मजबूत करने के लिए इसका उपयोग करें और उन लोगों की पहचान करें जिन्हें इस नीतिगत बदलाव से लाभ हो सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

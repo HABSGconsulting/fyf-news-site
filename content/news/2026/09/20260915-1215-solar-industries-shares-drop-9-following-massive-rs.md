@@ -31,10 +31,6 @@ action_command_hi:  "अपने निवेश के नजरिए की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the volatility in Solar Industries today due to their large acquisition. It is a good time to review if this aligns with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Solar Industries के शेयर में आज बड़ी खरीदारी के कारण उतार-चढ़ाव है। यह सही समय है कि हम देखें कि क्या यह आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of portfolio diversification and risk management during large corporate acquisitions."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और बड़े कॉर्पोरेट अधिग्रहण के दौरान रिस्क मैनेजमेंट पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

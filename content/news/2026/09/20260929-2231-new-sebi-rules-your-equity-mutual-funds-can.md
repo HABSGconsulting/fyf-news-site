@@ -36,10 +36,6 @@ action_command_hi:  "अपने फंड के SID को चेक कर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new SEBI guidelines allowing equity funds to hold up to 35% in gold, silver, and InvITs. This is a positive move for risk-adjusted returns through better diversification."
-advisor_talking_point_hi: "मैं आपको SEBI के नए नियमों के बारे में बताना चाहता था, जिसके तहत equity funds अब 35% तक gold, silver और InvIT में निवेश कर सकते हैं। यह बेहतर डाइवर्सिफिकेशन के जरिए रिस्क-एडजस्टेड रिटर्न के लिए एक अच्छा कदम है।"
-advisor_opportunity_en:   "Use this update to discuss portfolio rebalancing with clients who have high equity concentration. It's a great time to explain how multi-asset exposure can lower volatility."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें जिनका equity में ज्यादा एक्सपोजर है। यह समझाने का सही समय है कि कैसे मल्टी-एसेट एक्सपोजर वोलेटिलिटी को कम कर सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

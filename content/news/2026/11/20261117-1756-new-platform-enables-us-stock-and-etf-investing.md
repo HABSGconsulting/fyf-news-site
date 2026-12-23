@@ -33,10 +33,6 @@ action_command_hi:  "नया अकाउंट खोलने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed new platforms making US investing easier. While it's a good development, let's ensure we stick to your core asset allocation strategy before exploring these new avenues."
-advisor_talking_point_hi: "मैंने देखा है कि नए प्लेटफॉर्म US मार्केट में निवेश को आसान बना रहे हैं। हालांकि यह एक अच्छा विकास है, लेकिन इन नए रास्तों को आजमाने से पहले यह सुनिश्चित करें कि हम आपकी मुख्य एसेट एलोकेशन रणनीति पर टिके रहें।"
-advisor_opportunity_en:   "Discuss the pros and cons of direct US stock investing versus existing mutual fund feeder routes with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ सीधे US स्टॉक में निवेश करने और मौजूदा म्यूचुअल फंड फीडर रूट के फायदे और नुकसान पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

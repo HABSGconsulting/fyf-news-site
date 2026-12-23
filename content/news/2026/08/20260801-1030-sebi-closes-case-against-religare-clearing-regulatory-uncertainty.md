@@ -32,10 +32,6 @@ action_command_hi:  "बेहतर गवर्नेंस स्पष्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has closed the case against Religare Enterprises, which removes a key layer of regulatory uncertainty for the stock."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने Religare Enterprises के खिलाफ मामला बंद कर दिया है, जिससे स्टॉक के लिए नियामक अनिश्चितता का एक बड़ा स्तर खत्म हो गया है।"
-advisor_opportunity_en:   "Use this update to reassure clients concerned about corporate governance risks in their holdings."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स को आश्वस्त करने के लिए करें जो अपनी होल्डिंग्स में कॉर्पोरेट गवर्नेंस जोखिमों को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

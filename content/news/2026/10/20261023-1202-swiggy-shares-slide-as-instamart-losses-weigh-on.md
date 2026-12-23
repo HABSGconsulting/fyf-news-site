@@ -34,10 +34,6 @@ action_command_hi:  "नई तकनीक वाली कंपनियो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Swiggy shares following their Q2 results. It is a reminder that quick-commerce business models are still in a high-burn phase, and we should monitor their path to profitability closely."
-advisor_talking_point_hi: "मैं Swiggy के Q2 नतीजों के बाद उनके शेयरों में आई हालिया अस्थिरता की ओर आपका ध्यान दिलाना चाहता था। यह याद रखने वाली बात है कि क्विक-कॉमर्स बिजनेस मॉडल अभी भी अधिक खर्च वाले चरण में हैं, और हमें उनकी लाभप्रदता की राह पर बारीकी से नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this to discuss the importance of fundamental analysis over market hype for new-age stocks with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ नई तकनीक वाली कंपनियों के लिए मार्केट के शोर के बजाय फंडामेंटल एनालिसिस के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

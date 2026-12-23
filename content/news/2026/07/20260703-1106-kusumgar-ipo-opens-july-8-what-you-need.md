@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Kusumgar IPO is opening on July 8. It is an OFS, so please review the offer documents carefully if you are considering an application."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Kusumgar का IPO 8 जुलाई से खुल रहा है। यह पूरी तरह से OFS है, इसलिए यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो कृपया ऑफर दस्तावेजों को ध्यान से देखें।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss the client's current allocation to manufacturing and industrial stocks."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट के साथ मैन्युफैक्चरिंग और इंडस्ट्रियल स्टॉक्स में उनके मौजूदा एलोकेशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

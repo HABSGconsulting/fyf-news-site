@@ -34,10 +34,6 @@ action_command_hi:  "अंतिम तिथि का इंतजार न 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The tax audit deadline has been extended to 21 October. If your documents are ready, I recommend filing early to stay ahead of the rush."
-advisor_talking_point_hi: "Tax audit की समय सीमा 21 अक्टूबर तक बढ़ा दी गई है। यदि आपके दस्तावेज तैयार हैं, तो मैं सलाह दूंगा कि आप जल्दी फाइल करें ताकि अंतिम समय की भीड़ से बचा जा सके।"
-advisor_opportunity_en:   "Use this extension to offer a 'Tax Compliance Review' service to your clients to ensure all their filings are error-free."
-advisor_opportunity_hi:   "इस विस्तार का उपयोग अपने क्लाइंट्स को 'Tax Compliance Review' सेवा प्रदान करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनकी सभी फाइलिंग त्रुटिहीन हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

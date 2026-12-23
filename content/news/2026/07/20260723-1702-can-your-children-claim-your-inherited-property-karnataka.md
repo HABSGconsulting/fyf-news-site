@@ -33,10 +33,6 @@ action_command_hi:  "अपनी संपत्ति की स्थित�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent Karnataka HC ruling regarding property inheritance. It is a good reminder to ensure your Will is updated to clearly distinguish between self-acquired and ancestral assets."
-advisor_talking_point_hi: "मैं आपको कर्नाटक HC के संपत्ति विरासत पर हालिया फैसले के बारे में बताना चाहता था। यह एक अच्छा रिमाइंडर है कि आप अपनी Will को अपडेट करें ताकि स्व-अर्जित और पैतृक संपत्ति के बीच स्पष्ट अंतर बना रहे।"
-advisor_opportunity_en:   "Use this as a trigger to initiate estate planning conversations with HNI clients who have complex family property structures."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स के साथ एस्टेट प्लानिंग पर बातचीत शुरू करने के लिए करें जिनकी पारिवारिक संपत्ति संरचना जटिल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

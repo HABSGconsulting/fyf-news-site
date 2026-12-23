@@ -33,10 +33,6 @@ action_command_hi:  "एनर्जी सेक्टर में अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that BPCL's latest results show a significant impact from rising input costs. It is a good time to review your exposure to oil marketing companies in your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि BPCL के हालिया नतीजों में बढ़ती लागत का असर साफ दिख रहा है। यह आपके पोर्टफोलियो में ऑयल मार्केटिंग कंपनियों के एक्सपोजर की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance sector-specific exposure for clients who are over-indexed in PSU stocks."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का PSU स्टॉक्स में ज्यादा निवेश है, उनके पोर्टफोलियो को रीबैलेंस करने के लिए इस मौके का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपनी लॉन्ग-टर्म निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing a tax relief for FPIs. While this is currently just a proposal, it signals a positive intent to improve market liquidity."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने FPIs के लिए टैक्स राहत का प्रस्ताव रखा है। हालांकि यह अभी सिर्फ एक प्रस्ताव है, लेकिन यह मार्केट लिक्विडिटी को बेहतर बनाने की सकारात्मक दिशा में एक कदम है।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the importance of regulatory stability and its impact on long-term equity valuations with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ रेगुलेटरी स्थिरता के महत्व और लॉन्ग-टर्म इक्विटी वैल्यूएशन पर इसके प्रभाव पर चर्चा करने के लिए एक विषय के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

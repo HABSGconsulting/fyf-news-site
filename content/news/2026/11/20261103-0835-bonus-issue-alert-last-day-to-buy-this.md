@@ -34,10 +34,6 @@ action_command_hi:  "बोनस के लिए शेयर खरीदन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am flagging this bonus issue for your attention. If you are already invested or tracking this stock, ensure your position is settled by the record date."
-advisor_talking_point_hi: "मैं आपका ध्यान इस बोनस इश्यू की ओर दिलाना चाहता हूँ। यदि आप पहले से ही इसमें निवेशित हैं या इस स्टॉक को ट्रैक कर रहे हैं, तो सुनिश्चित करें कि आपकी पोजीशन रिकॉर्ड डेट तक सेटल हो जाए।"
-advisor_opportunity_en:   "Use this to discuss the impact of bonus issues on stock liquidity and price adjustments with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ स्टॉक लिक्विडिटी और प्राइस एडजस्टमेंट पर बोनस इश्यू के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

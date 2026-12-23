@@ -32,10 +32,6 @@ action_command_hi:  "क्रेडिट की पुष्टि करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are a UP government employee, please note the new bonus guidelines; it is a good time to review your savings allocation."
-advisor_talking_point_hi: "यदि आप यूपी सरकार के कर्मचारी हैं, तो कृपया नए बोनस दिशानिर्देशों पर ध्यान दें; यह आपकी बचत आवंटन की समीक्षा करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Reach out to government employee clients to help them invest the 25% cash portion into tax-efficient instruments like ELSS or NPS."
-advisor_opportunity_hi:   "सरकारी कर्मचारी ग्राहकों से संपर्क करें और उन्हें 25% नकद राशि को ELSS या NPS जैसे कर-कुशल साधनों में निवेश करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

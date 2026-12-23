@@ -32,10 +32,6 @@ action_command_hi:  "अपनी कुल ग्रेच्युटी र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are expecting a gratuity payout, remember that the tax-free limit is ₹20 lakh. Let's plan your tax filing accordingly."
-advisor_talking_point_hi: "यदि आप ग्रेच्युटी भुगतान की उम्मीद कर रहे हैं, तो याद रखें कि टैक्स-फ्री सीमा ₹20 लाख है। आइए उसी के अनुसार आपकी टैक्स फाइलिंग की योजना बनाएं।"
-advisor_opportunity_en:   "Use this to initiate a broader discussion on retirement planning and tax-efficient withdrawal strategies for terminal benefits."
-advisor_opportunity_hi:   "इसका उपयोग रिटायरमेंट प्लानिंग और टर्मिनल बेनिफिट्स के लिए टैक्स-एफिशिएंट निकासी रणनीतियों पर व्यापक चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

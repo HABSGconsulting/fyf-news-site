@@ -34,10 +34,6 @@ action_command_hi:  "परिवार के भीतर संपत्त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this recent ITAT ruling regarding Section 54F. It provides more clarity on tax-efficient ways to manage your capital gains when dealing with family property transactions."
-advisor_talking_point_hi: "मैं आपके साथ Section 54F के संबंध में ITAT का यह हालिया फैसला साझा करना चाहता हूँ। यह पारिवारिक संपत्ति लेनदेन के दौरान आपके capital gains को मैनेज करने के टैक्स-कुशल तरीकों पर अधिक स्पष्टता प्रदान करता है।"
-advisor_opportunity_en:   "Use this to advise HNI clients on structuring their real estate investments and tax planning strategies."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स को उनके रियल एस्टेट निवेश और टैक्स प्लानिंग रणनीतियों को व्यवस्थित करने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that income level isn't the only criteria for ITR filing. Please check if you've made any high-value transactions this year."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि ITR फाइलिंग के लिए केवल आय का स्तर ही एकमात्र पैमाना नहीं है। कृपया जांच लें कि क्या आपने इस वर्ष कोई हाई-वैल्यू ट्रांजेक्शन किया है।"
-advisor_opportunity_en:   "Proactively reach out to clients to review their transaction history and ensure they are tax-compliant."
-advisor_opportunity_hi:   "क्लाइंट्स के ट्रांजेक्शन हिस्ट्री की समीक्षा करने के लिए उनसे सक्रिय रूप से संपर्क करें और सुनिश्चित करें कि वे टैक्स नियमों का पालन कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

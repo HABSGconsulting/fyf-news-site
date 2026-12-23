@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी निर्णय लेने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Suzlon Energy following their Q1 results. It is a good time to revisit your allocation to this stock to ensure it still aligns with your risk appetite."
-advisor_talking_point_hi: "मैं Suzlon Energy के Q1 नतीजों के बाद आई हालिया गिरावट के बारे में बताना चाहता था। यह सही समय है कि आप इस स्टॉक में अपने एलोकेशन की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह अभी भी आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss portfolio diversification and the importance of monitoring quarterly margin trends with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और तिमाही मार्जिन ट्रेंड्स की निगरानी के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

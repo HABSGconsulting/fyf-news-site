@@ -33,10 +33,6 @@ action_command_hi:  "IPO में आवेदन करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Paras Healthcare has successfully closed its anchor book. This indicates strong institutional confidence ahead of the public opening."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Paras Healthcare ने अपना एंकर बुक सफलतापूर्वक बंद कर लिया है। यह पब्लिक ओपनिंग से पहले मजबूत संस्थागत विश्वास को दर्शाता है।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in healthcare sector exposure to discuss IPO allocation strategies."
-advisor_opportunity_hi:   "हेल्थकेयर सेक्टर में रुचि रखने वाले क्लाइंट्स के साथ IPO एलोकेशन रणनीतियों पर चर्चा करने के लिए इसे एक बातचीत की शुरुआत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने विदेशी मुद्रा हो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new high-leverage FCNR(B) facility in GIFT City. If you are an NRI looking to optimize your dollar holdings, let's discuss if this fits your strategy."
-advisor_talking_point_hi: "मैं GIFT City में नई हाई-लेवरेज FCNR(B) सुविधा के बारे में बताना चाहता था। यदि आप एक NRI हैं और अपनी डॉलर होल्डिंग्स को ऑप्टिमाइज़ करना चाहते हैं, तो आइए चर्चा करें कि क्या यह आपकी रणनीति के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Proactively reach out to NRI clients to discuss how this leverage impacts their overall currency and liquidity management strategy."
-advisor_opportunity_hi:   "NRI क्लाइंट्स से संपर्क करें और चर्चा करें कि यह लेवरेज उनकी समग्र करेंसी और लिक्विडिटी मैनेजमेंट रणनीति को कैसे प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

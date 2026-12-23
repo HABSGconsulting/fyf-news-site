@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वार्षिक बचत बढ़ाए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are starting your retirement planning now, it is important to focus on consistency rather than chasing high-risk products. Let’s review your current savings rate to ensure we are on track."
-advisor_talking_point_hi: "यदि आप अभी अपनी रिटायरमेंट प्लानिंग शुरू कर रहे हैं, तो हाई-रिस्क प्रोडक्ट्स के पीछे भागने के बजाय निरंतरता पर ध्यान देना महत्वपूर्ण है। आइए आपकी वर्तमान बचत दर की समीक्षा करें ताकि हम सही रास्ते पर रहें।"
-advisor_opportunity_en:   "Use this as an opening to conduct 'Retirement Gap Analysis' for clients in the 40-45 age bracket to upsell SIP step-ups."
-advisor_opportunity_hi:   "इसका उपयोग 40-45 वर्ष के आयु वर्ग के क्लाइंट्स के लिए 'रिटायरमेंट गैप एनालिसिस' करने और SIP स्टेप-अप को बढ़ावा देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

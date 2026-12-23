@@ -34,10 +34,6 @@ action_command_hi:  "अपने लोन-टू-वैल्यू (LTV) अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have clients with gold loans, remind them to keep an eye on gold price volatility. It is a good time to ensure their contact information is current with the bank."
-advisor_talking_point_hi: "यदि आपके क्लाइंट्स ने गोल्ड लोन लिया है, तो उन्हें सोने की कीमतों में उतार-चढ़ाव पर नजर रखने की सलाह दें। यह सुनिश्चित करने का अच्छा समय है कि बैंक के पास उनका वर्तमान संपर्क विवरण मौजूद है।"
-advisor_opportunity_en:   "Proactively reach out to clients with high-LTV gold loans to discuss refinancing or partial repayment options to avoid potential auction risks."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का गोल्ड लोन LTV बहुत अधिक है, उनसे संपर्क करें और नीलामी के जोखिम से बचने के लिए रिफाइनेंसिंग या आंशिक भुगतान के विकल्पों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

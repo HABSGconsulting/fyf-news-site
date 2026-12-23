@@ -32,10 +32,6 @@ action_command_hi:  "IPO की उम्मीदों के चलते ब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The news regarding Tata Sons' IPO plans is creating positive sentiment. It's a good time to review your exposure to Tata group companies to ensure it aligns with your risk profile."
-advisor_talking_point_hi: "Tata Sons के IPO की खबरों से बाजार में सकारात्मक माहौल है। यह आपके Tata ग्रुप के निवेशों की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि वे आपके रिस्क प्रोफाइल के अनुरूप हैं।"
-advisor_opportunity_en:   "Engage clients with significant Tata group holdings to discuss long-term value creation."
-advisor_opportunity_hi:   "Tata ग्रुप के बड़े निवेश वाले क्लाइंट्स से लॉन्ग-टर्म वैल्यू क्रिएशन पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

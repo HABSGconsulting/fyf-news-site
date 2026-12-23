@@ -32,10 +32,6 @@ action_command_hi:  "जांचें कि क्या आपका ई-क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning to scale your online sales, the new Rule 14B makes it much easier to register in new states. Let's discuss how this impacts your expansion strategy."
-advisor_talking_point_hi: "यदि आप अपनी ऑनलाइन बिक्री को बढ़ाने की योजना बना रहे हैं, तो नया नियम 14B नए राज्यों में रजिस्ट्रेशन करना बहुत आसान बनाता है। आइए चर्चा करें कि यह आपकी विस्तार रणनीति को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Reach out to your e-commerce clients to help them assess the feasibility of using this rule to enter new markets without physical infrastructure."
-advisor_opportunity_hi:   "अपने ई-कॉमर्स क्लाइंट्स से संपर्क करें और उन्हें बिना भौतिक बुनियादी ढांचे के नए बाजारों में प्रवेश करने के लिए इस नियम की व्यवहार्यता का आकलन करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

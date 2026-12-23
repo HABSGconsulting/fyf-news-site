@@ -34,10 +34,6 @@ action_command_hi:  "अपने IRFC पोर्टफोलियो की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the volatility in IRFC due to the government's OFS. This is a supply-side event and does not change the company's fundamental business outlook."
-advisor_talking_point_hi: "मैं आपको IRFC में सरकार के OFS के कारण आई अस्थिरता के बारे में बताना चाहता था। यह आपूर्ति से जुड़ी एक घटना है और कंपनी के बुनियादी व्यावसायिक दृष्टिकोण में कोई बदलाव नहीं लाती है।"
-advisor_opportunity_en:   "Use this dip to discuss the importance of portfolio diversification with clients heavily concentrated in PSU stocks."
-advisor_opportunity_hi:   "इस गिरावट का उपयोग उन ग्राहकों के साथ पोर्टफोलियो विविधीकरण के महत्व पर चर्चा करने के लिए करें, जिनका निवेश मुख्य रूप से PSU शेयरों में केंद्रित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने निवेश के फैसले की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I am monitoring the sudden leadership change at Godrej Consumer Products. While the stock has reacted negatively, it is important to stay calm and wait for the company's transition plan."
-advisor_talking_point_hi: "मैं Godrej Consumer Products में हुए अचानक नेतृत्व परिवर्तन पर नजर रख रहा हूँ। हालांकि शेयर ने नकारात्मक प्रतिक्रिया दी है, लेकिन शांत रहना और कंपनी की ट्रांजिशन योजना का इंतजार करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to provide a calm perspective on corporate governance and leadership transitions."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और उन्हें कॉर्पोरेट गवर्नेंस और नेतृत्व परिवर्तन पर एक शांत और संतुलित नजरिया प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

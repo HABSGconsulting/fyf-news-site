@@ -33,10 +33,6 @@ action_command_hi:  "पावर एक्सचेंज सेक्टर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the regulatory situation regarding IEX. While the recent court decision has caused some volatility, we should wait for more clarity before taking any action."
-advisor_talking_point_hi: "मैं IEX से जुड़ी रेगुलेटरी स्थिति पर नजर रख रहा हूँ। हालांकि हालिया कोर्ट के फैसले से थोड़ी अस्थिरता आई है, लेकिन हमें कोई भी कदम उठाने से पहले और स्पष्टता का इंतजार करना चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with high exposure to IEX to reassure them about the long-term regulatory process."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का IEX में अधिक एक्सपोजर है, उनसे संपर्क करें और उन्हें लॉन्ग-टर्म रेगुलेटरी प्रक्रिया के बारे में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

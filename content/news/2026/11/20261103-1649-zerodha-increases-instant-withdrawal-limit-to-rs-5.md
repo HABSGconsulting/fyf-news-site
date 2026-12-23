@@ -34,10 +34,6 @@ action_command_hi:  "अपने ट्रेडिंग ऐप को अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that Zerodha has increased the instant withdrawal limit to Rs 5 lakh. This is a helpful operational improvement for managing your liquidity."
-advisor_talking_point_hi: "एक छोटी सी जानकारी कि Zerodha ने इंस्टेंट विड्रॉल लिमिट बढ़ाकर 5 लाख रुपये कर दी है। यह आपकी लिक्विडिटी को मैनेज करने के लिए एक उपयोगी सुधार है।"
-advisor_opportunity_en:   "Use this update to educate clients on the importance of maintaining emergency cash buffers outside of trading accounts."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स को ट्रेडिंग अकाउंट के बाहर इमरजेंसी कैश बफर बनाए रखने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

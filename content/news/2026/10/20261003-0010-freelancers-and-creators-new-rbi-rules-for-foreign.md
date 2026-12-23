@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक के फॉरेक्स व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new RBI compliance rules for your foreign income starting October 1. Please ensure you check with your bank to avoid any issues with your incoming remittances."
-advisor_talking_point_hi: "मैं आपको 1 अक्टूबर से विदेशी आय के लिए RBI के नए नियमों के बारे में बताना चाहता था। कृपया अपने बैंक से संपर्क करें ताकि आपके आने वाले पेमेंट में कोई रुकावट न आए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the business structure of your freelance clients and ensure their banking KYC and compliance documentation is up to date."
-advisor_opportunity_hi:   "इसे अपने फ्रीलांसर क्लाइंट्स के साथ जुड़ने के एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनकी बैंकिंग KYC और अनुपालन संबंधी दस्तावेज अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी फर्म की ट्रेनिंग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your operational team—SEBI has introduced a more streamlined certification path for your support staff."
-advisor_talking_point_hi: "आपकी ऑपरेशनल टीम के लिए अच्छी खबर है—SEBI ने आपके सपोर्ट स्टाफ के लिए एक सरल सर्टिफिकेशन प्रक्रिया शुरू की है।"
-advisor_opportunity_en:   "Use this to discuss operational efficiency with your B2B advisory partners or to streamline your own firm's hiring process."
-advisor_opportunity_hi:   "इसका उपयोग अपने B2B एडवाइजरी पार्टनर्स के साथ ऑपरेशनल दक्षता पर चर्चा करने या अपनी फर्म की हायरिंग प्रक्रिया को सुव्यवस्थित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

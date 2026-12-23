@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपकी कोई टैक्स शिक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are currently facing any issues with your tax refunds or TDS credits, please let me know. We can use the e-Nivaran portal to track the status and resolve these discrepancies efficiently."
-advisor_talking_point_hi: "यदि आप वर्तमान में अपने टैक्स रिफंड या TDS क्रेडिट के साथ किसी भी समस्या का सामना कर रहे हैं, तो कृपया मुझे बताएं। हम स्थिति को ट्रैक करने और इन विसंगतियों को कुशलतापूर्वक हल करने के लिए e-Nivaran पोर्टल का उपयोग कर सकते हैं।"
-advisor_opportunity_en:   "Proactively offer to check client tax portals for pending grievances to add value beyond investment management."
-advisor_opportunity_hi:   "निवेश प्रबंधन से परे मूल्य जोड़ने के लिए क्लाइंट्स के टैक्स पोर्टल पर लंबित शिकायतों की जांच करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

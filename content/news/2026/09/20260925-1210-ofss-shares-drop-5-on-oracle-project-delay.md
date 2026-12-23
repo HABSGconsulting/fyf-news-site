@@ -33,10 +33,6 @@ action_command_hi:  "अपने IT सेक्टर के पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in OFSS following the Oracle project delay. It is a good time to re-evaluate your IT exposure to ensure it aligns with your risk appetite."
-advisor_talking_point_hi: "मैं आपको OFSS में आई हालिया गिरावट के बारे में बताना चाहता था। यह आपके IT सेक्टर के निवेश की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि यह आपके जोखिम लेने की क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification with your clients, moving from concentrated IT bets to broader index funds."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें, और उन्हें केंद्रित IT दांव से हटाकर व्यापक इंडेक्स फंड्स की ओर ले जाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

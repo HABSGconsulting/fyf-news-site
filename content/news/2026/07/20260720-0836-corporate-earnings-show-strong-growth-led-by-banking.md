@@ -33,10 +33,6 @@ action_command_hi:  "अपने SIP और लॉन्ग-टर्म इक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The latest Q1 earnings data is encouraging, with broad-based growth led by banks. It reinforces our long-term positive outlook on your equity portfolio."
-advisor_talking_point_hi: "नवीनतम Q1 अर्निंग्स डेटा उत्साहजनक है, जिसमें बैंकों के नेतृत्व में व्यापक वृद्धि देखी गई है। यह आपके इक्विटी पोर्टफोलियो पर हमारे लॉन्ग-टर्म सकारात्मक दृष्टिकोण को और मजबूत करता है।"
-advisor_opportunity_en:   "Use this data to reassure clients during market volatility and highlight the importance of staying invested in quality companies."
-advisor_opportunity_hi:   "मार्केट में उतार-चढ़ाव के दौरान क्लाइंट्स को आश्वस्त करने के लिए इस डेटा का उपयोग करें और गुणवत्तापूर्ण कंपनियों में निवेशित रहने के महत्व पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

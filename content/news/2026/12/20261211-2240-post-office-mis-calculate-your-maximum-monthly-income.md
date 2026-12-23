@@ -33,10 +33,6 @@ action_command_hi:  "अपना निवेश तय करने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share the latest payout details for the Post Office MIS, as many clients often ask about the ₹10,000 monthly target. It is a safe option, but do keep in mind that the current maximum payout for a joint account is ₹9,250."
-advisor_talking_point_hi: "मैं आपके साथ Post Office MIS की नवीनतम जानकारी साझा करना चाहता था, क्योंकि कई क्लाइंट अक्सर ₹10,000 की मासिक आय के बारे में पूछते हैं। यह एक सुरक्षित विकल्प है, लेकिन ध्यान रखें कि जॉइंट अकाउंट के लिए अधिकतम मासिक भुगतान ₹9,250 है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss tax-efficient alternatives like Arbitrage Funds or SWP from debt funds for clients seeking higher post-tax monthly income."
-advisor_opportunity_hi:   "इसे एक चर्चा के अवसर के रूप में उपयोग करें ताकि उन क्लाइंट्स के साथ Arbitrage Funds या डेट mutual fund से SWP जैसे टैक्स-एफिशिएंट विकल्पों पर बात की जा सके, जो अधिक पोस्ट-टैक्स मासिक आय चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

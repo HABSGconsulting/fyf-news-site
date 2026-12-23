@@ -34,10 +34,6 @@ action_command_hi:  "अपने रेजिडेंशियल स्टे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that holding domestic savings accounts as an NRI can create tax compliance issues. Please review your current accounts to ensure they are correctly classified as NRE or NRO."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि NRI के रूप में घरेलू बचत खाते रखना टैक्स अनुपालन की समस्या पैदा कर सकता है। कृपया अपने खातों की जांच करें कि वे सही तरीके से NRE या NRO के रूप में वर्गीकृत हैं या नहीं।"
-advisor_opportunity_en:   "Use this as a touchpoint to audit your NRI clients' financial structures and offer assistance in coordinating with their banks."
-advisor_opportunity_hi:   "इसे अपने NRI क्लाइंट्स के फाइनेंशियल स्ट्रक्चर का ऑडिट करने और उनके बैंकों के साथ समन्वय करने में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

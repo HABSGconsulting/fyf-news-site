@@ -33,10 +33,6 @@ action_command_hi:  "जांचें कि क्या ये 11 शेय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed some major shifts in the portfolios of well-known investors. While we don't blindly follow them, it's a good reminder to review our own small-cap holdings."
-advisor_talking_point_hi: "मैंने देखा कि कुछ दिग्गज निवेशकों ने अपने पोर्टफोलियो में बदलाव किए हैं। हालांकि हम उनका अंधानुकरण नहीं करते, लेकिन यह हमारे अपने स्मॉल-कैप होल्डिंग्स की समीक्षा करने का एक अच्छा मौका है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review meeting with clients who have high exposure to small-cap stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो समीक्षा बैठक शुरू करने के लिए करें जिनका स्मॉल-कैप स्टॉक्स में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

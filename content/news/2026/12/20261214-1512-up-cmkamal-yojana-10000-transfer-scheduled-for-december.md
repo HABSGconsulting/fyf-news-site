@@ -32,10 +32,6 @@ action_command_hi:  "लाभ प्राप्त करने के लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have family members in UP, ensure they check their eligibility for the CM-KAMAL Yojana. It's a significant benefit being rolled out this December."
-advisor_talking_point_hi: "यदि आपके परिवार के सदस्य UP में हैं, तो सुनिश्चित करें कि वे CM-KAMAL योजना के लिए अपनी पात्रता की जांच करें। यह इस दिसंबर में शुरू होने वाला एक महत्वपूर्ण लाभ है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss financial planning and the importance of KYC-compliant bank accounts with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने ग्राहकों के साथ वित्तीय नियोजन और KYC-अनुपालन बैंक खातों के महत्व पर चर्चा करने के लिए एक बातचीत की शुरुआत के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

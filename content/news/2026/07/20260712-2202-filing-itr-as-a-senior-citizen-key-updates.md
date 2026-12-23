@@ -34,10 +34,6 @@ action_command_hi:  "अपनी आय के स्रोतों और ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the ITR forms for AY27 are now live. If you or your parents are senior citizens, let's review your tax liability early to ensure we choose the most efficient regime."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि AY27 के लिए ITR फॉर्म अब उपलब्ध हैं। यदि आप या आपके माता-पिता सीनियर सिटीजन हैं, तो आइए समय रहते आपकी टैक्स देनदारी की समीक्षा करें ताकि हम सबसे बेहतर टैक्स व्यवस्था चुन सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review the portfolio for tax-efficient withdrawals for your senior clients."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने सीनियर क्लाइंट्स को टैक्स फाइलिंग में सहायता प्रदान करें या उनके पोर्टफोलियो की समीक्षा करें ताकि वे टैक्स-एफिशिएंट तरीके से निकासी कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

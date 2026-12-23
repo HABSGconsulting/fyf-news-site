@@ -34,10 +34,6 @@ action_command_hi:  "अपने KYC दस्तावेजों को अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Jio IPO is gaining momentum with SEBI approval. We should evaluate if this fits into your long-term equity allocation once the price band is announced."
-advisor_talking_point_hi: "SEBI की मंजूरी के साथ Jio IPO ने गति पकड़ ली है। प्राइस बैंड घोषित होने के बाद हमें यह मूल्यांकन करना चाहिए कि क्या यह आपके लॉन्ग-टर्म इक्विटी एलोकेशन में फिट बैठता है।"
-advisor_opportunity_en:   "Proactively reach out to clients to gauge interest in the IPO and ensure their demat/trading accounts are ready."
-advisor_opportunity_hi:   "IPO में रुचि जानने के लिए क्लाइंट्स से सक्रिय रूप से संपर्क करें और सुनिश्चित करें कि उनके डीमैट/ट्रेडिंग अकाउंट तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

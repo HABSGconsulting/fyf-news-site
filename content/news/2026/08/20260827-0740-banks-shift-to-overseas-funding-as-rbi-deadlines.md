@@ -33,10 +33,6 @@ action_command_hi:  "बैंकों के तिमाही नतीज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that banks are adjusting their fundraising strategies due to recent RBI timeline changes. This is a strategic shift to watch for in upcoming bank earnings."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि RBI की समय सीमा में बदलाव के कारण बैंक अपनी फंडिंग रणनीति बदल रहे हैं। आने वाले बैंक नतीजों में इस बदलाव पर नजर रखना जरूरी होगा।"
-advisor_opportunity_en:   "Discuss the impact of cost of funds on net interest margins with clients holding significant banking sector exposure."
-advisor_opportunity_hi:   "बैंकिंग सेक्टर में निवेश रखने वाले क्लाइंट्स के साथ net interest margins पर फंड की लागत के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

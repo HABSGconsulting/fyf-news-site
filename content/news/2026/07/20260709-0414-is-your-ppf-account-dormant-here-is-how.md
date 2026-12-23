@@ -33,10 +33,6 @@ action_command_hi:  "आज ही अपनी पासबुक या ऑन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some clients have missed their annual PPF contributions. Please ensure you deposit at least ₹500 to keep your account active and continue earning tax-free interest."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ क्लाइंट्स ने अपना सालाना PPF कंट्रीब्यूशन नहीं किया है। कृपया सुनिश्चित करें कि आप कम से कम ₹500 जमा करें ताकि आपका अकाउंट एक्टिव रहे और आपको टैक्स-फ्री ब्याज मिलता रहे।"
-advisor_opportunity_en:   "Run a report on your client base to identify those with inactive PPF accounts and offer to assist with the revival process as a value-added service."
-advisor_opportunity_hi:   "अपने क्लाइंट्स का डेटा चेक करें और उन लोगों की पहचान करें जिनके PPF अकाउंट इनएक्टिव हैं। उन्हें रिवाइवल प्रोसेस में मदद करने का ऑफर दें, यह एक बेहतरीन वैल्यू-एडेड सर्विस है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

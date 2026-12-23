@@ -32,10 +32,6 @@ action_command_hi:  "अपनी पात्रता की पुष्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio—the SGB 2021-22 Series V has delivered excellent returns. Let's discuss if you want to redeem now or continue holding for the interest payments."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—SGB 2021-22 सीरीज V ने बेहतरीन रिटर्न दिया है। आइए चर्चा करें कि क्या आप अभी रिडीम करना चाहते हैं या ब्याज भुगतान के लिए इसे होल्ड करना जारी रखना चाहते हैं।"
-advisor_opportunity_en:   "Use this success story to demonstrate the benefits of long-term gold investing via SGBs to your other clients."
-advisor_opportunity_hi:   "इस सफलता की कहानी का उपयोग अपने अन्य क्लाइंट्स को SGB के माध्यम से लंबी अवधि के गोल्ड निवेश के लाभ समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

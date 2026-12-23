@@ -33,10 +33,6 @@ action_command_hi:  "IPO के लिए आवेदन करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Sunshine Pictures IPO is opening soon. If you are considering an application, let's review the company's fundamentals against your current portfolio goals."
-advisor_talking_point_hi: "Sunshine Pictures का IPO जल्द ही खुल रहा है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो आइए कंपनी के फंडामेंटल्स की तुलना आपके वर्तमान पोर्टफोलियो लक्ष्यों से करें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the client's asset allocation and whether an IPO fits their risk profile."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के एसेट एलोकेशन पर चर्चा करने के लिए करें कि क्या IPO उनके रिस्क प्रोफाइल के अनुकूल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने स्मार्टफोन पर Jeevan P
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that the annual life certificate submission is now easier with Aadhaar face ID. Please ensure this is completed to avoid any pension delays."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि Aadhaar face ID के साथ वार्षिक जीवन प्रमाण पत्र जमा करना अब आसान हो गया है। कृपया सुनिश्चित करें कि इसे समय पर पूरा कर लिया जाए ताकि पेंशन में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to check in on your retired clients' financial well-being and offer assistance with digital compliance."
-advisor_opportunity_hi:   "इसे अपने सेवानिवृत्त क्लाइंट्स के साथ जुड़ने और डिजिटल अनुपालन में उनकी सहायता करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

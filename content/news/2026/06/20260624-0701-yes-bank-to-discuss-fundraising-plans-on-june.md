@@ -32,10 +32,6 @@ action_command_hi:  "बैठक के बाद एक्सचेंज फ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Yes Bank is planning to raise capital. We will monitor the board's decision on June 29 to see how it affects your holding."
-advisor_talking_point_hi: "Yes Bank पूंजी जुटाने की योजना बना रहा है। हम 29 जून को बोर्ड के फैसले पर नजर रखेंगे ताकि यह देख सकें कि यह आपकी होल्डिंग को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Proactively update clients holding Yes Bank about potential dilution risks before the board meeting."
-advisor_opportunity_hi:   "बोर्ड बैठक से पहले Yes Bank रखने वाले ग्राहकों को संभावित डाइल्यूशन जोखिमों के बारे में सक्रिय रूप से सूचित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

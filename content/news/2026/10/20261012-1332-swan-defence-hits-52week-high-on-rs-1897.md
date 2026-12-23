@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के लॉन्ग-टर्म रे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Swan Defence has hit a 52-week high following a major order prospect. It reinforces the growth potential we've been discussing in the defence manufacturing theme."
-advisor_talking_point_hi: "एक बड़े ऑर्डर की संभावना के बाद Swan Defence ने 52-week high छुआ है। यह उस ग्रोथ पोटेंशियल को पुख्ता करता है जिस पर हम डिफेंस मैन्युफैक्चरिंग थीम के तहत चर्चा कर रहे थे।"
-advisor_opportunity_en:   "Discuss the broader defence sector tailwinds with clients to identify if they are under-allocated to this theme."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ डिफेंस सेक्टर के सकारात्मक पहलुओं पर चर्चा करें ताकि यह पता चल सके कि क्या उनका इस थीम में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

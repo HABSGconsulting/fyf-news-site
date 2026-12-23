@@ -33,10 +33,6 @@ action_command_hi:  "अपने वित्तीय लक्ष्यों
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission discussions underway, it's a great time to revisit your long-term financial plan. If you are a government employee, we can discuss how to optimize any future salary increases."
-advisor_talking_point_hi: "8th Pay Commission पर चर्चा चल रही है, तो यह आपके लॉन्ग-टर्म फाइनेंशियल प्लान को फिर से देखने का सही समय है। यदि आप सरकारी कर्मचारी हैं, तो हम भविष्य में होने वाली वेतन वृद्धि को बेहतर तरीके से मैनेज करने पर बात कर सकते हैं।"
-advisor_opportunity_en:   "Reach out to government employee clients to discuss tax-efficient investment strategies for their future salary increments."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और उनकी भविष्य की वेतन वृद्धि के लिए टैक्स-एफिशिएंट निवेश रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

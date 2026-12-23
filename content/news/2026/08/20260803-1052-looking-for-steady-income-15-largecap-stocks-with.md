@@ -33,10 +33,6 @@ action_command_hi:  "जांचें कि क्या आपके मौ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag these high dividend yield large-cap stocks. They could be a good addition if you are looking to increase the passive income component of your portfolio."
-advisor_talking_point_hi: "मैं आपको इन हाई डिविडेंड यील्ड वाले लार्ज-कैप स्टॉक्स के बारे में बताना चाहता था। यदि आप अपने पोर्टफोलियो में पैसिव इनकम बढ़ाना चाहते हैं, तो ये एक अच्छा विकल्प हो सकते हैं।"
-advisor_opportunity_en:   "Use this list to initiate portfolio reviews for retired clients who need to shift from pure growth to income-generating assets."
-advisor_opportunity_hi:   "इस लिस्ट का उपयोग उन रिटायर्ड क्लाइंट्स के पोर्टफोलियो रिव्यू के लिए करें जिन्हें ग्रोथ से इनकम-जेनरेटिंग एसेट्स की ओर शिफ्ट होने की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "यदि SEBI के साथ आपके सेटल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI has introduced a more efficient settlement framework. If you are currently navigating any regulatory matter, this new formula might significantly reduce your settlement liability."
-advisor_talking_point_hi: "SEBI ने एक अधिक कुशल सेटलमेंट ढांचा पेश किया है। यदि आप वर्तमान में किसी नियामक मामले से निपट रहे हैं, तो यह नया फॉर्मूला आपकी सेटलमेंट देनदारी को काफी कम कर सकता है।"
-advisor_opportunity_en:   "Proactively reach out to clients who have had past regulatory hurdles to discuss how these new rules might benefit their current standing."
-advisor_opportunity_hi:   "उन ग्राहकों से सक्रिय रूप से संपर्क करें जिन्हें अतीत में नियामक बाधाओं का सामना करना पड़ा है, ताकि यह चर्चा की जा सके कि ये नए नियम उनकी वर्तमान स्थिति को कैसे लाभ पहुंचा सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

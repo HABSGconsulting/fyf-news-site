@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में Sw
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming MSCI rebalancing news regarding Swiggy. While this will cause short-term volatility due to passive outflows, it is a technical event rather than a fundamental change in the company's business."
-advisor_talking_point_hi: "मैं आपको Swiggy से जुड़ी MSCI रीबैलेंसिंग की खबर के बारे में बताना चाहता था। पैसिव आउटफ्लो के कारण इसमें अल्पकालिक उतार-चढ़ाव हो सकता है, लेकिन यह कंपनी के बिजनेस में किसी मौलिक बदलाव के बजाय एक तकनीकी घटना है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the impact of index rebalancing on portfolio volatility with clients. It's a great time to reinforce the importance of long-term conviction over short-term technical noise."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ इंडेक्स रीबैलेंसिंग के पोर्टफोलियो पर प्रभाव पर चर्चा करने के अवसर के रूप में उपयोग करें। यह अल्पकालिक तकनीकी शोर के बजाय लॉन्ग-टर्म कनविक्शन के महत्व को समझाने का सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

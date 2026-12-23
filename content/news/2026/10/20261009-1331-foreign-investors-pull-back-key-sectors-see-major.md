@@ -33,10 +33,6 @@ action_command_hi:  "FII की अल्पकालिक बिकवाल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent FII selling in financials and energy. This is part of routine sectoral rotation and doesn't change the long-term fundamentals of your holdings."
-advisor_talking_point_hi: "मैं आपको हाल ही में फाइनेंशियल और एनर्जी सेक्टर में हुई FII बिकवाली के बारे में बताना चाहता था। यह एक सामान्य सेक्टर रोटेशन है और इससे आपके पोर्टफोलियो के लॉन्ग-टर्म फंडामेंटल्स पर कोई असर नहीं पड़ता है।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance client portfolios into sectors that are currently undervalued due to this FII exit."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के पोर्टफोलियो को उन सेक्टर्स में रीबैलेंस करने के लिए करें जो FII की बिकवाली के कारण फिलहाल अंडरवैल्यूड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

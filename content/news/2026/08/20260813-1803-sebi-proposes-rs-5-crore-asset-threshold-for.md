@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान securities पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing to broaden the accredited investor definition, which could open up new AIF investment avenues for your portfolio. Let's keep an eye on this as it could offer more sophisticated diversification options soon."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि SEBI accredited investor की परिभाषा को व्यापक बनाने का प्रस्ताव दे रहा है, जो आपके पोर्टफोलियो के लिए नए AIF निवेश के रास्ते खोल सकता है। आइए इस पर नज़र रखें क्योंकि यह जल्द ही अधिक परिष्कृत विविधीकरण विकल्प प्रदान कर सकता है।"
-advisor_opportunity_en:   "Use this to initiate conversations with HNI clients about their eligibility for private market products and AIFs once the regulation is finalized."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ उनके private market प्रोडक्ट्स और AIFs के लिए पात्रता पर चर्चा शुरू करने के लिए करें, एक बार जब यह नियम अंतिम रूप ले ले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

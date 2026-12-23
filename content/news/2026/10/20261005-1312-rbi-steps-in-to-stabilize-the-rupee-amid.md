@@ -33,10 +33,6 @@ action_command_hi:  "अपने विदेशी मुद्रा भु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the recent volatility in the rupee and RBI's intervention, I wanted to ensure your business cash flows are protected against currency fluctuations."
-advisor_talking_point_hi: "रुपये में हालिया उतार-चढ़ाव और RBI के हस्तक्षेप को देखते हुए, मैं यह सुनिश्चित करना चाहता था कि आपके बिजनेस का कैश फ्लो करेंसी में होने वाले बदलावों से सुरक्षित रहे।"
-advisor_opportunity_en:   "Proactively reach out to SME clients with import/export businesses to discuss currency hedging tools."
-advisor_opportunity_hi:   "इंपोर्ट/एक्सपोर्ट बिजनेस वाले SME क्लाइंट्स से संपर्क करें और करेंसी हेजिंग टूल्स पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

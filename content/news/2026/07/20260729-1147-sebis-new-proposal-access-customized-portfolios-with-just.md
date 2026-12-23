@@ -33,10 +33,6 @@ action_command_hi:  "अंतिम रेगुलेटरी गाइडल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI's proposal to lower the PMS threshold to ₹25 lakh is a game-changer. I am tracking this closely to see how it could benefit your portfolio strategy."
-advisor_talking_point_hi: "SEBI का PMS सीमा को ₹25 लाख तक कम करने का प्रस्ताव एक बड़ा बदलाव है। मैं इस पर बारीकी से नज़र रख रहा हूँ कि यह आपकी पोर्टफोलियो रणनीति को कैसे लाभ पहुँचा सकता है।"
-advisor_opportunity_en:   "Use this to initiate conversations with HNI clients about the potential for more personalized investment strategies."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ अधिक व्यक्तिगत निवेश रणनीतियों की संभावनाओं पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

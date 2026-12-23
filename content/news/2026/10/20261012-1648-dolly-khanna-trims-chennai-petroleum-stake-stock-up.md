@@ -31,10 +31,6 @@ action_command_hi:  "सार्वजनिक खुलासों के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Dolly Khanna has trimmed her position in Chennai Petroleum. It is a good reminder to focus on your own portfolio goals rather than following celebrity trades."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Dolly Khanna ने Chennai Petroleum में अपनी हिस्सेदारी कम की है। यह याद रखने का एक अच्छा मौका है कि सेलिब्रिटी ट्रेडों का अनुसरण करने के बजाय अपने स्वयं के पोर्टफोलियो लक्ष्यों पर ध्यान केंद्रित करना बेहतर है।"
-advisor_opportunity_en:   "Use this to discuss the importance of independent research vs. 'copycat' investing with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ स्वतंत्र शोध बनाम 'कॉपीकैट' निवेश के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने सर्विस रिकॉर्ड क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight this Supreme Court ruling as it may significantly impact the retirement corpus of our clients who are UP government employees. Please keep an eye out for official government circulars regarding your pension recalculation."
-advisor_talking_point_hi: "मैं इस सुप्रीम कोर्ट के फैसले के बारे में बताना चाहता था, क्योंकि यह UP सरकारी कर्मचारियों के रिटायरमेंट कॉर्पस पर बड़ा असर डाल सकता है। कृपया अपनी पेंशन पुनर्गणना के संबंध में आधिकारिक सरकारी सर्कुलर पर नजर रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the retirement planning of clients affected by this ruling, as their revised pension expectations may change their investment needs."
-advisor_opportunity_hi:   "इस फैसले से प्रभावित ग्राहकों की रिटायरमेंट प्लानिंग की समीक्षा करने का यह एक अच्छा अवसर है, क्योंकि उनकी संशोधित पेंशन उम्मीदें उनके निवेश की जरूरतों को बदल सकती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "नई NRE FD खोलने या पुरानी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that NRE FD rates have become quite attractive at 7.50%. If you have idle funds in your NRE account, this is a good time to lock in these yields."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NRE FD की दरें अब 7.50% तक पहुंच गई हैं, जो काफी आकर्षक हैं। यदि आपके NRE अकाउंट में अतिरिक्त फंड है, तो यह इन दरों को लॉक करने का अच्छा समय है।"
-advisor_opportunity_en:   "Use this to reach out to NRI clients with idle cash and suggest laddering their NRE FDs to capture current high rates."
-advisor_opportunity_hi:   "इसका उपयोग उन NRI क्लाइंट्स से संपर्क करने के लिए करें जिनके पास खाली कैश है, और उन्हें वर्तमान उच्च दरों का लाभ उठाने के लिए NRE FD लैडरिंग का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

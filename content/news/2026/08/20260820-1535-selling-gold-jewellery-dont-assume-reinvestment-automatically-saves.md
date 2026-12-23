@@ -34,10 +34,6 @@ action_command_hi:  "सोना बेचने का अंतिम नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify a common misconception: reinvesting gold sale proceeds into new jewellery does not qualify for capital gains tax exemption. Please check with me before making any major asset liquidations."
-advisor_talking_point_hi: "मैं एक आम गलतफहमी को स्पष्ट करना चाहता था: सोने की बिक्री से मिले पैसे को नए आभूषणों में निवेश करने पर capital gains टैक्स में कोई छूट नहीं मिलती है। कृपया कोई भी बड़ी संपत्ति बेचने से पहले मुझसे चर्चा जरूर करें।"
-advisor_opportunity_en:   "Use this to educate clients on tax-efficient asset allocation and the importance of planning liquidity events with a tax professional."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को टैक्स-कुशल एसेट एलोकेशन और टैक्स पेशेवर के साथ लिक्विडिटी इवेंट्स की योजना बनाने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "आवेदन करने से पहले प्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that there are 12 IPOs opening this week. If you are considering applying, let's review the valuations together to ensure they align with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस हफ्ते 12 IPO आ रहे हैं। यदि आप इनमें निवेश करने पर विचार कर रहे हैं, तो आइए एक बार इनके वैल्यूएशन की समीक्षा कर लें ताकि यह सुनिश्चित हो सके कि वे आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this surge in IPO activity to initiate conversations with clients about their asset allocation and risk appetite regarding high-growth, unlisted-to-listed transitions."
-advisor_opportunity_hi:   "IPO की इस हलचल का उपयोग अपने क्लाइंट्स के साथ उनके एसेट एलोकेशन और रिस्क लेने की क्षमता पर चर्चा करने के लिए करें, खासकर हाई-ग्रोथ वाली कंपनियों के संदर्भ में।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

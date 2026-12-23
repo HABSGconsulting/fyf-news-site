@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले टैक्स फाइल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling regarding F&O loss classification. It may be relevant if you have been filing your trading losses as speculative."
-advisor_talking_point_hi: "मैं इस हालिया ITAT फैसले के बारे में बताना चाहता था जो F&O नुकसान के वर्गीकरण से संबंधित है। यदि आप अपने ट्रेडिंग नुकसान को speculative के रूप में फाइल कर रहे थे, तो यह आपके लिए प्रासंगिक हो सकता है।"
-advisor_opportunity_en:   "Use this to reach out to your trading clients and offer a review of their tax filing strategy."
-advisor_opportunity_hi:   "इसका उपयोग अपने ट्रेडिंग क्लाइंट्स से संपर्क करने और उनकी टैक्स फाइलिंग रणनीति की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

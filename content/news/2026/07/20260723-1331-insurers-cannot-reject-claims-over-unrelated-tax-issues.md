@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This is a positive development for policyholders; it reinforces that your insurance coverage remains robust even if there are minor administrative or tax-related errors."
-advisor_talking_point_hi: "यह पॉलिसीधारकों के लिए एक सकारात्मक खबर है; यह सुनिश्चित करता है कि आपकी बीमा सुरक्षा मजबूत बनी रहे, भले ही कोई मामूली प्रशासनिक या टैक्स संबंधी गलती हो।"
-advisor_opportunity_en:   "Share this with clients to build trust and offer a review of their existing insurance documentation to ensure everything is in order."
-advisor_opportunity_hi:   "इसे अपने ग्राहकों के साथ साझा करें ताकि विश्वास बढ़े और आप उनके मौजूदा बीमा दस्तावेजों की समीक्षा कर सकें ताकि सब कुछ सही रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

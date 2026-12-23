@@ -34,10 +34,6 @@ action_command_hi:  "अपने जरूरी बैंकिंग का�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that bank branches will be closed in several regions this week. Please ensure any time-sensitive documentation or cheque clearances are handled via digital channels."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि इस सप्ताह कई क्षेत्रों में बैंक शाखाएं बंद रहेंगी। कृपया सुनिश्चित करें कि कोई भी जरूरी कागजी काम या चेक क्लियरेंस डिजिटल माध्यमों से समय पर हो जाए।"
-advisor_opportunity_en:   "Use this as a touchpoint to encourage clients to shift from physical branch visits to your firm's digital investment platform for a seamless experience."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को फिजिकल ब्रांच विजिट के बजाय आपके डिजिटल इन्वेस्टमेंट प्लेटफॉर्म का उपयोग करने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

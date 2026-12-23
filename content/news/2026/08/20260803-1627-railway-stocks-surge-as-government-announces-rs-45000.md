@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the government's new Rs 45,000 crore push for border rail infrastructure. This is a positive development for our existing infrastructure-themed holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि सरकार ने बॉर्डर रेलवे इंफ्रास्ट्रक्चर के लिए 45,000 करोड़ रुपये के निवेश की घोषणा की है। यह हमारे इंफ्रास्ट्रक्चर-थीम वाले निवेशों के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this news to discuss the structural growth story of the Indian railway sector with clients interested in thematic equity."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ भारतीय रेलवे सेक्टर की ग्रोथ स्टोरी पर चर्चा करने के लिए करें जो थीमेटिक इक्विटी में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

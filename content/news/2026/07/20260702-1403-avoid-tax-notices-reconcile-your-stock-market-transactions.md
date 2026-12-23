@@ -35,10 +35,6 @@ action_command_hi:  "अपने ब्रोकर से वार्षि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the tax department is strictly monitoring AIS data this year. Please ensure your broker's capital gains statement matches your AIS before we finalize your ITR."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि इस साल इनकम टैक्स विभाग AIS डेटा की बारीकी से जांच कर रहा है। कृपया ITR फाइल करने से पहले अपने ब्रोकर के capital gains स्टेटमेंट का AIS से मिलान जरूर कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer ITR filing assistance or tax-harvesting reviews for your clients."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स को ITR फाइलिंग में सहायता देने या उनके टैक्स-हार्वेस्टिंग पोर्टफोलियो की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

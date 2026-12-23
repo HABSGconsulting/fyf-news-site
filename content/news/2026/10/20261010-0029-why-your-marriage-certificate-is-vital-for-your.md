@@ -35,10 +35,6 @@ action_command_hi:  "जांचें कि क्या आपकी शा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the importance of having a registered marriage certificate. It is a crucial document for estate planning and ensuring your spouse has seamless access to your financial assets."
-advisor_talking_point_hi: "मैं आपको मैरिज सर्टिफिकेट के महत्व के बारे में याद दिलाना चाहता था। यह एस्टेट प्लानिंग के लिए एक महत्वपूर्ण दस्तावेज है और यह सुनिश्चित करता है कि आपके जीवनसाथी को आपकी वित्तीय संपत्तियों तक आसानी से पहुंच प्राप्त हो।"
-advisor_opportunity_en:   "Use this as a trigger to review your clients' nomination details and estate planning documents. It's a great way to show you care about their holistic financial well-being."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के नॉमिनेशन विवरण और एस्टेट प्लानिंग दस्तावेजों की समीक्षा करने के लिए एक अवसर के रूप में उपयोग करें। यह दिखाने का एक शानदार तरीका है कि आप उनकी समग्र वित्तीय भलाई की परवाह करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "एनरोलमेंट सेंटर जाने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this UIDAI guide in case you have any pending KYC updates for your investment accounts."
-advisor_talking_point_hi: "अगर आपको अपने निवेश खातों के लिए KYC अपडेट करना है, तो यह UIDAI गाइड आपके काम आ सकती है।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients ensure their KYC is up-to-date for seamless investment transactions."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि आपके क्लाइंट्स का KYC अपडेटेड है और निवेश में कोई बाधा न आए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

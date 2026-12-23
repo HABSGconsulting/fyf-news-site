@@ -32,10 +32,6 @@ action_command_hi:  "EPFO मेंबर पोर्टल पर लॉग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "It is a good practice to ensure your EPF records are aligned with your Aadhaar to prevent any issues during future withdrawals or claims."
-advisor_talking_point_hi: "यह सुनिश्चित करना एक अच्छी आदत है कि आपके EPF रिकॉर्ड आपके Aadhaar के साथ मेल खाते हों, ताकि भविष्य में निकासी या क्लेम के दौरान कोई समस्या न हो।"
-advisor_opportunity_en:   "Proactively help your clients audit their KYC documents to ensure seamless retirement planning and claim processing."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को उनके KYC दस्तावेजों की जांच करने में सक्रिय रूप से मदद करें ताकि रिटायरमेंट प्लानिंग और क्लेम प्रोसेसिंग सुचारू रूप से हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

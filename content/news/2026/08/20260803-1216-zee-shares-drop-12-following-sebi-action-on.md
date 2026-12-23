@@ -33,10 +33,6 @@ action_command_hi:  "इस स्टॉक को रखने के अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI action regarding Zee Entertainment. If you hold this stock, let's discuss the impact on your portfolio governance and risk profile."
-advisor_talking_point_hi: "मैं आपको Zee Entertainment के संबंध में SEBI की हालिया कार्रवाई के बारे में बताना चाहता हूँ। यदि आपके पास यह स्टॉक है, तो आइए आपके पोर्टफोलियो गवर्नेंस और जोखिम प्रोफाइल पर इसके प्रभाव पर चर्चा करें।"
-advisor_opportunity_en:   "Proactively reach out to clients holding this stock to discuss risk management and potential portfolio rebalancing."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले ग्राहकों से जोखिम प्रबंधन और पोर्टफोलियो को पुनर्संतुलित करने के लिए सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

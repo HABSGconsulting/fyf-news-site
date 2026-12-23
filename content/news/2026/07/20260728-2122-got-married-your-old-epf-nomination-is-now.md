@@ -33,10 +33,6 @@ action_command_hi:  "नया नॉमिनेशन फाइल करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a critical update regarding your EPF. If you have married recently, your previous nomination is no longer valid; please update it on the EPFO portal to avoid any future delays for your family."
-advisor_talking_point_hi: "मैं आपके EPF के संबंध में एक महत्वपूर्ण अपडेट देना चाहता हूँ। यदि आपने हाल ही में शादी की है, तो आपका पिछला नॉमिनेशन अब मान्य नहीं है; कृपया भविष्य में परिवार को किसी भी परेशानी से बचाने के लिए इसे EPFO पोर्टल पर अपडेट करें।"
-advisor_opportunity_en:   "This is a great opportunity to offer a 'financial health check' to your salaried clients, including reviewing their insurance and nominee details."
-advisor_opportunity_hi:   "यह अपने वेतनभोगी क्लाइंट्स को 'फाइनेंशियल हेल्थ चेक' देने का एक शानदार अवसर है, जिसमें उनके इंश्योरेंस और नॉमिनी डिटेल्स की समीक्षा भी शामिल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने रिटायरमेंट फंड प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick update that EPFO is now on WhatsApp. It's a great way to keep a regular check on your retirement savings without the hassle of logging into the portal."
-advisor_talking_point_hi: "मैं आपको एक त्वरित अपडेट देना चाहता था कि EPFO अब WhatsApp पर उपलब्ध है। यह पोर्टल पर लॉग इन करने की परेशानी के बिना अपनी रिटायरमेंट बचत पर नियमित नजर रखने का एक शानदार तरीका है।"
-advisor_opportunity_en:   "Use this to engage with younger salaried clients who value digital convenience and help them stay connected to their long-term retirement planning."
-advisor_opportunity_hi:   "इसका उपयोग युवा वेतनभोगी क्लाइंट्स के साथ जुड़ने के लिए करें जो डिजिटल सुविधा को महत्व देते हैं और उन्हें अपनी दीर्घकालिक रिटायरमेंट प्लानिंग से जुड़े रहने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

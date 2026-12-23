@@ -34,10 +34,6 @@ action_command_hi:  "जांचें कि क्या आपके शे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several companies in your portfolio have upcoming record dates for dividends and splits this week. No action is required, but it's a good time to review your holdings for these corporate benefits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो की कुछ कंपनियों की इस हफ्ते डिविडेंड और स्टॉक स्प्लिट के लिए रिकॉर्ड डेट है। आपको कोई कार्रवाई करने की आवश्यकता नहीं है, लेकिन यह कॉर्पोरेट लाभों के लिए अपनी होल्डिंग्स की समीक्षा करने का अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's portfolio performance and discuss reinvestment strategies for the dividend payouts."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो प्रदर्शन की समीक्षा करने और डिविडेंड भुगतान के लिए पुनर्निवेश रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

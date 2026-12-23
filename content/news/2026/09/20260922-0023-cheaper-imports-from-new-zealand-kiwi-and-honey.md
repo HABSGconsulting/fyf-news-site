@@ -33,10 +33,6 @@ action_command_hi:  "20 अक्टूबर के बाद अपने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming India-New Zealand FTA might lead to a slight reduction in prices for certain imported food items, which is a positive sign for household expenses."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि आगामी भारत-न्यूजीलैंड FTA से कुछ आयातित खाद्य वस्तुओं की कीमतों में थोड़ी कमी आ सकती है, जो घरेलू खर्चों के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss how trade policies impact inflation and personal budgeting with your clients."
-advisor_opportunity_hi:   "इसका उपयोग बातचीत शुरू करने के लिए करें कि कैसे व्यापार नीतियां महंगाई और व्यक्तिगत बजट को प्रभावित करती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

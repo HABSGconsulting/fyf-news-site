@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा निवेश को अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q1 performance from Info Edge. With recruitment billings up 17.5%, the core business remains robust."
-advisor_talking_point_hi: "मैं आपको Info Edge के मजबूत Q1 प्रदर्शन के बारे में बताना चाहता था। रिक्रूटमेंट बिलिंग में 17.5% की वृद्धि के साथ, कंपनी का मुख्य व्यवसाय काफी मजबूत बना हुआ है।"
-advisor_opportunity_en:   "Use this momentum to discuss portfolio rebalancing with clients who have high exposure to the tech/internet sector."
-advisor_opportunity_hi:   "इस तेजी का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें जिनका टेक या इंटरनेट सेक्टर में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

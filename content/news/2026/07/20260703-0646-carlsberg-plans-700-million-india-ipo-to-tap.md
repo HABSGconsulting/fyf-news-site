@@ -33,10 +33,6 @@ action_command_hi:  "IPO खुलने से पहले वैल्यू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Carlsberg has filed for a $700 million IPO, which could be an interesting addition to your consumer-focused equity bucket once the valuation is out."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Carlsberg ने 700 मिलियन डॉलर के IPO के लिए फाइलिंग की है। वैल्यूएशन आने के बाद, यह आपके कंज्यूमर-फोकस्ड पोर्टफोलियो के लिए एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of sector diversification in equity portfolios with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ इक्विटी पोर्टफोलियो में सेक्टर डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा पेमेंट गे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming UPI MDR changes as they may impact your business cash flow. Let's review your digital payment setup to ensure your margins remain protected."
-advisor_talking_point_hi: "मैं आपको UPI पर आने वाले MDR शुल्क के बारे में बताना चाहता था, क्योंकि यह आपके बिजनेस के कैश फ्लो को प्रभावित कर सकता है। आइए आपके डिजिटल पेमेंट सेटअप की समीक्षा करें ताकि आपका मुनाफा सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this as an opportunity to help business clients optimize their payment collection processes and reconcile their digital accounting."
-advisor_opportunity_hi:   "इसे अपने बिजनेस क्लाइंट्स की पेमेंट कलेक्शन प्रोसेस को ऑप्टिमाइज़ करने और उनके डिजिटल अकाउंटिंग को व्यवस्थित करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

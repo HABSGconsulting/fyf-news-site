@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप पुनर्भुगतान मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the RBI has issued a directive urging lenders to be empathetic with gold loan borrowers. If you or your contacts are facing repayment pressure, this is the right time to initiate a dialogue with the lender."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI ने उधारदाताओं को गोल्ड लोन उधारकर्ताओं के प्रति सहानुभूति रखने का निर्देश दिया है। यदि आप या आपके परिचित पुनर्भुगतान के दबाव में हैं, तो लेंडर के साथ बातचीत शुरू करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this update to build trust with clients who may be worried about their gold collateral, positioning yourself as a proactive advisor."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ विश्वास बनाने के लिए करें जो अपने गिरवी रखे सोने को लेकर चिंतित हो सकते हैं, और खुद को एक सक्रिय सलाहकार के रूप में पेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी नकदी की जरूरतों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the PPF withdrawal rules for your financial planning. Remember that while partial withdrawals are allowed after 5 years, they are capped to preserve your long-term corpus."
-advisor_talking_point_hi: "मैं आपके फाइनेंशियल प्लानिंग के लिए PPF निकासी के नियमों को स्पष्ट करना चाहता था। ध्यान रखें कि 5 साल बाद आंशिक निकासी की अनुमति है, लेकिन आपके लॉन्ग-टर्म कॉर्पस को सुरक्षित रखने के लिए इसकी एक सीमा तय है।"
-advisor_opportunity_en:   "Use this to review your client's emergency fund allocation. If they are relying on PPF, suggest liquid funds for better short-term access."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के इमरजेंसी फंड एलोकेशन की समीक्षा करने के लिए करें। यदि वे PPF पर निर्भर हैं, तो बेहतर शॉर्ट-टर्म एक्सेस के लिए उन्हें लिक्विड फंड्स का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

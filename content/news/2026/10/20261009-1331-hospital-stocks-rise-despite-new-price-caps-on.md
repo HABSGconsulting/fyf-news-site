@@ -33,10 +33,6 @@ action_command_hi:  "अपने हेल्थकेयर सेक्टर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that despite the new price caps on cancer drugs, hospital stocks are showing resilience. It suggests the market has already priced in the regulatory impact."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कैंसर दवाओं पर नई price caps के बावजूद हॉस्पिटल शेयरों में मजबूती दिख रही है। इससे संकेत मिलता है कि बाजार ने regulatory प्रभाव को पहले ही पचा लिया है।"
-advisor_opportunity_en:   "Use this news to discuss the defensive nature of the healthcare sector with clients who are worried about market volatility."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ हेल्थकेयर सेक्टर की defensive प्रकृति पर चर्चा करने के लिए करें जो बाजार की अस्थिरता को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the technical issues at BSE today. If you faced any execution delays, please document them for your records."
-advisor_talking_point_hi: "मैं आपको आज BSE में आई तकनीकी समस्याओं के बारे में सूचित करना चाहता हूँ। यदि आपको निष्पादन में कोई देरी हुई है, तो कृपया अपने रिकॉर्ड के लिए उसे नोट कर लें।"
-advisor_opportunity_en:   "Advise active trading clients on the importance of having a secondary broker account to mitigate platform-specific operational risks."
-advisor_opportunity_hi:   "सक्रिय ट्रेडिंग करने वाले क्लाइंट्स को प्लेटफॉर्म-विशिष्ट परिचालन जोखिमों को कम करने के लिए दूसरे ब्रोकर अकाउंट रखने के महत्व पर सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

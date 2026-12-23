@@ -33,10 +33,6 @@ action_command_hi:  "अपने दीर्घकालिक वित्त
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the 8th Pay Commission is expected in 2026. It's a good time to revisit your long-term financial plan to account for potential salary and pension hikes."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि 2026 में 8th Pay Commission आने की उम्मीद है। यह आपके दीर्घकालिक वित्तीय योजना की समीक्षा करने का सही समय है ताकि संभावित वेतन और पेंशन वृद्धि को शामिल किया जा सके।"
-advisor_opportunity_en:   "Use this to initiate conversations about increasing SIP contributions for clients expecting a salary hike in 2026."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ SIP योगदान बढ़ाने के बारे में बातचीत शुरू करने के लिए करें, जिन्हें 2026 में वेतन वृद्धि की उम्मीद है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

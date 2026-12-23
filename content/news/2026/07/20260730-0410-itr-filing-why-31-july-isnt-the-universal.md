@@ -34,10 +34,6 @@ action_command_hi:  "अपनी फाइलिंग की सही ता�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the 31 July deadline isn't universal; if your business income requires an audit, you have until October. Let's review your tax profile this week to ensure we don't miss your specific filing date."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि 31 जुलाई की डेडलाइन सभी के लिए नहीं है; यदि आपके व्यावसायिक आय के लिए ऑडिट आवश्यक है, तो आपके पास अक्टूबर तक का समय है। आइए इस सप्ताह आपके टैक्स प्रोफाइल की समीक्षा करें ताकि हम आपकी सही फाइलिंग तारीख सुनिश्चित कर सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to business-owner clients to offer tax audit assistance and ensure their compliance is on track."
-advisor_opportunity_hi:   "इसे अपने व्यावसायिक ग्राहकों से संपर्क करने के अवसर के रूप में उपयोग करें, उन्हें टैक्स ऑडिट में सहायता की पेशकश करें और सुनिश्चित करें कि उनकी अनुपालन प्रक्रिया सही चल रही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

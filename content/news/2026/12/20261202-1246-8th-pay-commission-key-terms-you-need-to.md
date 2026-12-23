@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान वेतन ढां�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on the 8th Pay Commission terms. It is a good time to review your financial plan so we are ready to optimize your investments once the salary revision kicks in."
-advisor_talking_point_hi: "मैं 8th Pay Commission से जुड़े इन महत्वपूर्ण शब्दों की जानकारी साझा कर रहा हूँ। यह अपने वित्तीय लक्ष्यों की समीक्षा करने का सही समय है ताकि वेतन वृद्धि होते ही हम आपके निवेश को बेहतर ढंग से व्यवस्थित कर सकें।"
-advisor_opportunity_en:   "Use this to initiate a financial planning review with government employee clients, focusing on increasing their monthly SIP contributions."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स के साथ वित्तीय योजना की समीक्षा शुरू करने के लिए इसका उपयोग करें, और उनके मासिक SIP योगदान को बढ़ाने पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

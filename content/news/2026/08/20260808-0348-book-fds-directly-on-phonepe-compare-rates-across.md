@@ -35,10 +35,6 @@ action_command_hi:  "FD बुक करने से पहले प्ले�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that PhonePe has launched FD distribution. While it offers convenience, ensure you check the credit rating of the NBFCs before locking in your capital."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि PhonePe ने अब FD वितरण शुरू कर दिया है। हालांकि यह सुविधाजनक है, लेकिन अपना पैसा निवेश करने से पहले NBFCs की क्रेडिट रेटिंग जरूर जांच लें।"
-advisor_opportunity_en:   "Use this to discuss the importance of asset allocation beyond just FDs. Position your services as a comprehensive wealth management solution compared to simple digital FD booking."
-advisor_opportunity_hi:   "इसका उपयोग केवल FD से परे एसेट एलोकेशन के महत्व पर चर्चा करने के लिए करें। अपनी सेवाओं को साधारण डिजिटल FD बुकिंग की तुलना में एक व्यापक वेल्थ मैनेजमेंट समाधान के रूप में पेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

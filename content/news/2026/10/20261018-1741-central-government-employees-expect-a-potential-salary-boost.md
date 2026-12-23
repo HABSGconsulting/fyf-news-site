@@ -31,10 +31,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that a potential DA hike is expected before Diwali. If you are a government employee, this is a good time to review your SIPs to see if you can increase your monthly contribution."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि दिवाली से पहले DA में संभावित बढ़ोतरी की उम्मीद है। यदि आप सरकारी कर्मचारी हैं, तो यह अपनी SIP की समीक्षा करने और मासिक निवेश बढ़ाने पर विचार करने का सही समय है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss increasing SIP amounts with your government-employed clients."
-advisor_opportunity_hi:   "अपने सरकारी कर्मचारी क्लाइंट्स के साथ SIP राशि बढ़ाने पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

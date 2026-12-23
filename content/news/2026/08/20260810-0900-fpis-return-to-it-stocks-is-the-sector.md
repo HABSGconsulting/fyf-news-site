@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your IT holdings; FPIs have started buying into the sector again after a long gap."
-advisor_talking_point_hi: "आपके IT होल्डिंग्स के लिए अच्छी खबर है; लंबे अंतराल के बाद FPIs ने फिर से इस सेक्टर में खरीदारी शुरू कर दी है।"
-advisor_opportunity_en:   "Use this data to validate the resilience of IT stocks for clients concerned about recent underperformance."
-advisor_opportunity_hi:   "हालिया अंडरपरफॉर्मेंस को लेकर चिंतित क्लाइंट्स के लिए IT स्टॉक्स की मजबूती को समझाने के लिए इस डेटा का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

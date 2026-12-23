@@ -33,10 +33,6 @@ action_command_hi:  "तुरंत 2FA इनेबल करें, अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I am writing to ensure your account security is robust following the recent news about Stockal Securities. Please let me know if you need help reviewing your security settings."
-advisor_talking_point_hi: "Stockal Securities के बारे में हालिया खबरों के बाद मैं यह सुनिश्चित करना चाहता हूं कि आपका अकाउंट सुरक्षित है। यदि आपको अपनी सुरक्षा सेटिंग्स की समीक्षा करने में मदद चाहिए, तो कृपया मुझे बताएं।"
-advisor_opportunity_en:   "Use this to conduct a 'security audit' for all your clients, positioning yourself as a proactive risk manager."
-advisor_opportunity_hi:   "इसका उपयोग अपने सभी ग्राहकों के लिए 'सुरक्षा ऑडिट' करने के लिए करें, जिससे आप एक सक्रिय जोखिम प्रबंधक के रूप में स्थापित होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

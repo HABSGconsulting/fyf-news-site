@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप तेजी से होने वाल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've noticed increased interest in leveraged AI chip ETFs. Please be aware that these are highly volatile and not suitable for long-term wealth creation."
-advisor_talking_point_hi: "मैंने देखा है कि लेवरेज्ड AI चिप ETF में रुचि बढ़ रही है। कृपया ध्यान रखें कि ये अत्यधिक अस्थिर होते हैं और लॉन्ग-टर्म वेल्थ क्रिएशन के लिए उपयुक्त नहीं हैं।"
-advisor_opportunity_en:   "Educate clients on the difference between long-term equity investing and speculative leveraged trading to deepen trust."
-advisor_opportunity_hi:   "क्लाइंट्स को लॉन्ग-टर्म इक्विटी निवेश और सट्टा लेवरेज्ड ट्रेडिंग के बीच का अंतर समझाएं ताकि भरोसा और गहरा हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

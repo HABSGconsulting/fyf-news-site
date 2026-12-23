@@ -33,10 +33,6 @@ action_command_hi:  "देखें कि आपके पास मौजू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent RBI meeting highlights a proactive approach to managing modern risks like AI and credit losses, which supports the long-term resilience of the banking sector."
-advisor_talking_point_hi: "RBI की हालिया बैठक AI और क्रेडिट लॉस जैसे आधुनिक जोखिमों को प्रबंधित करने के लिए एक सक्रिय दृष्टिकोण को दर्शाती है, जो बैंकिंग सेक्टर की लॉन्ग-टर्म मजबूती का समर्थन करती है।"
-advisor_opportunity_en:   "Discuss the sector's digital transformation and risk management maturity with clients holding significant bank stocks."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास बैंक शेयर हैं, उनके साथ सेक्टर के डिजिटल ट्रांसफॉर्मेशन और रिस्क मैनेजमेंट मैच्योरिटी पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

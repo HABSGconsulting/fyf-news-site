@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent trend of retail investors shifting capital from stocks to IPOs. It is a good time to remind clients that IPOs should be part of a disciplined asset allocation, not just a chase for listing gains."
-advisor_talking_point_hi: "मैं हाल ही में रिटेल निवेशकों द्वारा स्टॉक से IPO की ओर पूंजी स्थानांतरित करने के ट्रेंड पर आपका ध्यान आकर्षित करना चाहता था। यह ग्राहकों को याद दिलाने का अच्छा समय है कि IPO को एक अनुशासित एसेट एलोकेशन का हिस्सा होना चाहिए, न कि केवल लिस्टिंग गेन्स के पीछे भागने का जरिया।"
-advisor_opportunity_en:   "Use this trend to discuss the risks of IPO investing versus the stability of a diversified mutual fund portfolio."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग IPO निवेश के जोखिमों और डायवर्सिफाइड mutual fund पोर्टफोलियो की स्थिरता के बीच चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

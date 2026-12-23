@@ -33,10 +33,6 @@ action_command_hi:  "यदि रिकवरी एजेंट आपको �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are facing any stress with your loan repayments, please let me know. It is important to handle these situations legally and proactively before they escalate."
-advisor_talking_point_hi: "यदि आप अपने लोन रिपेमेंट को लेकर किसी तनाव का सामना कर रहे हैं, तो कृपया मुझे बताएं। इन स्थितियों को कानूनी रूप से और समय रहते संभालना महत्वपूर्ण है, इससे पहले कि वे गंभीर हो जाएं।"
-advisor_opportunity_en:   "Use this to offer debt restructuring advice or financial planning to clients who are over-leveraged."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को डेट रीस्ट्रक्चरिंग सलाह या फाइनेंशियल प्लानिंग देने के लिए करें जो अत्यधिक कर्ज में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

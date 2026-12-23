@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप अपनी वार्षिक इं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are a government employee planning your exit, please note this clarification on pension benefits. It is a small but important detail for your retirement corpus calculation."
-advisor_talking_point_hi: "यदि आप एक सरकारी कर्मचारी हैं और अपनी रिटायरमेंट की योजना बना रहे हैं, तो कृपया पेंशन लाभों पर इस स्पष्टीकरण को नोट करें। यह आपके रिटायरमेंट कॉर्पस की गणना के लिए एक छोटा लेकिन महत्वपूर्ण विवरण है।"
-advisor_opportunity_en:   "Reach out to government employee clients to help them optimize their retirement date for maximum pension benefits."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें ताकि उन्हें अधिकतम पेंशन लाभ के लिए अपनी रिटायरमेंट की तारीख को अनुकूलित करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have children or young clients starting their first jobs, remind them to check their eligibility for the PM-VBRY scheme to claim the ₹15,000 benefit."
-advisor_talking_point_hi: "यदि आपके बच्चे या युवा क्लाइंट अपनी पहली नौकरी शुरू कर रहे हैं, तो उन्हें PM-VBRY योजना के तहत ₹15,000 का लाभ उठाने के लिए अपनी पात्रता जांचने की सलाह दें।"
-advisor_opportunity_en:   "Use this to build rapport with young professionals and their parents by providing value-add information."
-advisor_opportunity_hi:   "युवा पेशेवरों और उनके माता-पिता को यह मूल्यवान जानकारी देकर उनके साथ बेहतर संबंध बनाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

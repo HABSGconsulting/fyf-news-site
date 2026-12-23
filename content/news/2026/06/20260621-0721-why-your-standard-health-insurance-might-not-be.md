@@ -35,10 +35,6 @@ action_command_hi:  "अपनी वर्तमान health insurance पॉ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the importance of critical illness cover as a supplement to your health insurance. It provides a necessary financial cushion for income replacement during recovery."
-advisor_talking_point_hi: "मैं आपको health insurance के साथ critical illness कवर के महत्व के बारे में बताना चाहता था। यह रिकवरी के दौरान आय के नुकसान की भरपाई के लिए एक जरूरी वित्तीय सुरक्षा प्रदान करता है।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive risk-management review with clients, ensuring their insurance portfolio is as robust as their investment portfolio."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ व्यापक जोखिम-प्रबंधन समीक्षा शुरू करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनका बीमा पोर्टफोलियो उनके निवेश पोर्टफोलियो जितना ही मजबूत है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

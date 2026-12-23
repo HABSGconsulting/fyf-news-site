@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा debt-to-income ratio की
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the ongoing discussions around the 8th Pay Commission. If the 2.57 fitment factor is adopted, we should review your financial plan to optimize the surplus for your long-term goals."
-advisor_talking_point_hi: "मैं 8th Pay Commission को लेकर चल रही चर्चाओं की ओर आपका ध्यान आकर्षित करना चाहता था। यदि 2.57 का fitment factor लागू होता है, तो हमें आपके financial plan की समीक्षा करनी चाहिए ताकि आप अपनी अतिरिक्त आय को बेहतर निवेश लक्ष्यों के लिए उपयोग कर सकें।"
-advisor_opportunity_en:   "Use this as an opportunity to initiate a 'financial health check' with government-employed clients to increase their SIP contributions."
-advisor_opportunity_hi:   "सरकारी नौकरी वाले ग्राहकों के साथ 'financial health check' शुरू करने के लिए इस अवसर का उपयोग करें, ताकि उनके SIP योगदान को बढ़ाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

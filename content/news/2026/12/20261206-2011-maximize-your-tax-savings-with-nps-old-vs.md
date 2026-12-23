@@ -34,10 +34,6 @@ action_command_hi:  "अपने वेतन ढांचे और टैक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the specific NPS tax benefits available for the upcoming year. It is a great time to review your tax-saving investments to ensure they align with your chosen tax regime."
-advisor_talking_point_hi: "मैं आपको आगामी वर्ष के लिए NPS के टैक्स लाभों के बारे में याद दिलाना चाहता था। यह अपनी टैक्स-बचत निवेशों की समीक्षा करने का सही समय है ताकि वे आपके टैक्स रिजीम के साथ मेल खा सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss retirement planning with salaried clients who are currently only focused on tax saving."
-advisor_opportunity_hi:   "इसे उन वेतनभोगी ग्राहकों के साथ रिटायरमेंट प्लानिंग पर चर्चा करने के अवसर के रूप में उपयोग करें जो अभी केवल टैक्स बचाने पर ध्यान केंद्रित कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

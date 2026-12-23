@@ -34,10 +34,6 @@ action_command_hi:  "अपने दूसरे दावे के लिए 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick tip: if you ever face a large medical bill, remember that you can coordinate between your personal and employer health insurance to cover the costs."
-advisor_talking_point_hi: "एक छोटी सी सलाह: यदि आपको कभी बड़े मेडिकल बिल का सामना करना पड़े, तो याद रखें कि आप खर्चों को कवर करने के लिए अपने व्यक्तिगत और नियोक्ता हेल्थ इंश्योरेंस के बीच समन्वय कर सकते हैं।"
-advisor_opportunity_en:   "Use this to educate clients on the importance of having a personal top-up policy alongside employer cover."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को नियोक्ता कवर के साथ-साथ व्यक्तिगत टॉप-अप पॉलिसी रखने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

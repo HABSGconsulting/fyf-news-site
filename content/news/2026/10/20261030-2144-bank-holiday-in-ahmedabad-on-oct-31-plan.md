@@ -32,10 +32,6 @@ action_command_hi:  "किसी भी जरूरी चेक क्लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a reminder that banks in Ahmedabad are closed tomorrow, so please plan your payments accordingly."
-advisor_talking_point_hi: "बस एक रिमाइंडर कि कल अहमदाबाद में बैंक बंद रहेंगे, इसलिए कृपया अपने भुगतान की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "Use this to remind clients to set up auto-pay for EMIs to avoid late fees during holidays."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को छुट्टियों के दौरान लेट फीस से बचने के लिए EMI के लिए ऑटो-पे सेट करने की याद दिलाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

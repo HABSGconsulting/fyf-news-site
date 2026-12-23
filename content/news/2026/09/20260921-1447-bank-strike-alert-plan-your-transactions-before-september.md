@@ -33,10 +33,6 @@ action_command_hi:  "चेक क्लियरिंग या लोन ड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a heads-up that bank branches might be closed from Sept 28-30 due to a strike. Please plan any urgent transfers or documentation accordingly."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि हड़ताल के कारण 28 से 30 सितंबर तक बैंक शाखाएं बंद रह सकती हैं। कृपया अपने जरूरी ट्रांसफर या डॉक्यूमेंटेशन की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "Remind clients to use digital banking channels to avoid service disruptions during the strike."
-advisor_opportunity_hi:   "क्लाइंट्स को याद दिलाएं कि वे हड़ताल के दौरान बैंकिंग सेवाओं में रुकावट से बचने के लिए डिजिटल बैंकिंग चैनलों का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

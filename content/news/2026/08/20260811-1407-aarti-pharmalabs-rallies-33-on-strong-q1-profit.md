@@ -33,10 +33,6 @@ action_command_hi:  "इस तेज रैली के बाद जांच
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Aarti Pharmalabs has seen a significant rally following their Q1 results. I recommend we review your pharma exposure to ensure we aren't over-concentrated after this price movement."
-advisor_talking_point_hi: "Aarti Pharmalabs के Q1 नतीजों के बाद इसमें काफी तेजी देखी गई है। मैं सलाह दूँगा कि हम आपके फार्मा एक्सपोजर की समीक्षा करें ताकि यह सुनिश्चित हो सके कि इस प्राइस मूवमेंट के बाद पोर्टफोलियो ओवर-कॉन्सेंट्रेटेड न हो जाए।"
-advisor_opportunity_en:   "Proactively reach out to clients holding pharma stocks to discuss profit booking or rebalancing strategies."
-advisor_opportunity_hi:   "फार्मा स्टॉक्स रखने वाले क्लाइंट्स से संपर्क करें और प्रॉफिट बुकिंग या रीबैलेंसिंग स्ट्रैटेजी पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

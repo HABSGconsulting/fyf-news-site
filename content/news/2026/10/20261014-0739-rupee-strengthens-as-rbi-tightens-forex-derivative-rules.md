@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वर्तमान करेंसी ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the recent RBI forex rules are helping stabilize the rupee, which may impact your import-export hedging costs. It is a good time to review your currency exposure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI के हालिया फॉरेक्स नियमों से रुपया स्थिर हो रहा है, जिसका असर आपकी इंपोर्ट-एक्सपोर्ट हेजिंग लागत पर पड़ सकता है। अपनी करेंसी एक्सपोजर की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss risk management with your business-owner clients who have international trade exposure."
-advisor_opportunity_hi:   "अपने उन बिजनेस ओनर क्लाइंट्स के साथ रिस्क मैनेजमेंट पर चर्चा करने के लिए इस अवसर का उपयोग करें जिनका इंटरनेशनल ट्रेड एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

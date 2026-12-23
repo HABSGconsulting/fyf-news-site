@@ -32,10 +32,6 @@ action_command_hi:  "अपने ट्रेड लॉग्स का एक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent MCX technical glitch. If you are trading commodities, please double-check your position statements against the exchange portal to ensure accuracy."
-advisor_talking_point_hi: "मैं आपको MCX की हालिया तकनीकी खराबी के बारे में बताना चाहता था। यदि आप कमोडिटी में ट्रेड कर रहे हैं, तो कृपया अपनी पोजीशन का एक्सचेंज पोर्टल से मिलान कर लें ताकि कोई गलती न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and the importance of multi-platform diversification for active traders."
-advisor_opportunity_hi:   "इसे रिस्क मैनेजमेंट पर चर्चा करने और सक्रिय ट्रेडर्स के लिए मल्टी-प्लेटफॉर्म विविधीकरण के महत्व को समझाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी सेवा शर्तों और भु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are a government employee, ensure you check the latest circular regarding the Rs 6,908 bonus to confirm your eligibility."
-advisor_talking_point_hi: "यदि आप एक सरकारी कर्मचारी हैं, तो सुनिश्चित करें कि आप 6,908 रुपये के बोनस के संबंध में नवीनतम सर्कुलर देखें ताकि अपनी पात्रता की पुष्टि कर सकें।"
-advisor_opportunity_en:   "Advise clients receiving this bonus to allocate a portion toward their SIPs or emergency fund rather than discretionary spending."
-advisor_opportunity_hi:   "इस बोनस को प्राप्त करने वाले क्लाइंट्स को सलाह दें कि वे इसे खर्च करने के बजाय अपने SIP या इमरजेंसी फंड में निवेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

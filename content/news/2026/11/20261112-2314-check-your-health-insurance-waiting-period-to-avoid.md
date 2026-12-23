@@ -35,10 +35,6 @@ action_command_hi:  "अपने पॉलिसी डॉक्यूमें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the importance of reviewing your health insurance policy's waiting period for pre-existing diseases. It is a critical detail that ensures your financial protection remains intact during a medical emergency."
-advisor_talking_point_hi: "मैं आपको आपकी हेल्थ इंश्योरेंस पॉलिसी में प्री-एग्जिस्टिंग बीमारियों के लिए वेटिंग पीरियड की जांच करने की सलाह देना चाहता था। यह एक महत्वपूर्ण जानकारी है जो यह सुनिश्चित करती है कि मेडिकल इमरजेंसी के समय आपकी फाइनेंशियल सुरक्षा बनी रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' overall insurance coverage and ensure their health plans are aligned with their current medical history."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ उनके पूरे इंश्योरेंस कवरेज की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनकी हेल्थ प्लान उनके वर्तमान मेडिकल हिस्ट्री के अनुसार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "कम ब्याज दर वाले खातों 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that some small finance banks are currently offering up to 8.50% on FD for senior citizens. It might be worth reviewing your current cash allocations to see if these rates align with your liquidity needs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कुछ स्मॉल फाइनेंस बैंक वरिष्ठ नागरिकों की FD पर 8.50% तक ब्याज दे रहे हैं। यदि आपको अपनी लिक्विडिटी जरूरतों के हिसाब से बेहतर रिटर्न चाहिए, तो हम आपके मौजूदा निवेशों की समीक्षा कर सकते हैं।"
-advisor_opportunity_en:   "Use this data to initiate a portfolio review for retired clients who are currently sitting on idle cash in low-interest savings accounts."
-advisor_opportunity_hi:   "इस जानकारी का उपयोग उन सेवानिवृत्त ग्राहकों के पोर्टफोलियो की समीक्षा करने के लिए करें, जिनका पैसा कम ब्याज वाले बचत खातों में पड़ा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

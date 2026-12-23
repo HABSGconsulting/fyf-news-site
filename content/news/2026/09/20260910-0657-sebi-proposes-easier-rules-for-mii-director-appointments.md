@@ -33,10 +33,6 @@ action_command_hi:  "SEBI की अंतिम अधिसूचना पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is looking to simplify director eligibility for MIIs. It's a positive step toward better governance and talent acquisition in our market infrastructure."
-advisor_talking_point_hi: "SEBI, MIIs के लिए निदेशक पात्रता को सरल बनाने पर विचार कर रहा है। यह हमारे मार्केट इंफ्रास्ट्रक्चर में बेहतर गवर्नेंस और प्रतिभाओं को आकर्षित करने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this to demonstrate your deep understanding of market regulations to HNI and corporate clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI और कॉर्पोरेट क्लाइंट्स के सामने बाजार के नियमों की अपनी गहरी समझ प्रदर्शित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

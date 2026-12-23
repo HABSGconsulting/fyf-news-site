@@ -33,10 +33,6 @@ action_command_hi:  "मुद्रा में होने वाली स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Bank of Japan is signaling a potential rate hike. While this is a global macro event, we are monitoring how it might impact currency volatility in your international holdings."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Bank of Japan ने दरें बढ़ाने के संकेत दिए हैं। हालाँकि यह एक वैश्विक macro घटना है, हम इस पर नजर रख रहे हैं कि यह आपके अंतरराष्ट्रीय निवेशों में मुद्रा अस्थिरता को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of geographic diversification in a volatile global environment."
-advisor_opportunity_hi:   "इसे एक अस्थिर वैश्विक वातावरण में भौगोलिक विविधीकरण (geographic diversification) के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

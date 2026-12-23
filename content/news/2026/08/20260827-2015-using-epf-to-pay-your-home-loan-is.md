@@ -34,10 +34,6 @@ action_command_hi:  "EPF पर मिलने वाले टैक्स-फ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed you might be considering using your EPF for home loan prepayment. While it reduces debt, I suggest we review the impact on your long-term retirement goals first."
-advisor_talking_point_hi: "मैंने गौर किया कि आप शायद होम लोन प्री-पेमेंट के लिए अपने EPF का उपयोग करने पर विचार कर रहे हैं। हालांकि इससे कर्ज कम होता है, लेकिन मेरा सुझाव है कि पहले हम आपके रिटायरमेंट लक्ष्यों पर पड़ने वाले असर की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a comprehensive debt-versus-investment review for your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए डेट-बनाम-इन्वेस्टमेंट की व्यापक समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

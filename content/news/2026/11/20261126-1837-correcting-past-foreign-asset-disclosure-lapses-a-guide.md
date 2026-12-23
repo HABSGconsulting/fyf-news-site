@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले ITR फाइलिंग क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of reporting foreign assets like ESOPs in your ITR. If you have any past disclosures that were missed, it is better to address them proactively with a revised return."
-advisor_talking_point_hi: "मैं आपको ITR में ESOP जैसे विदेशी संपत्तियों की रिपोर्टिंग के महत्व के बारे में याद दिलाना चाहता था। यदि पिछले वर्षों में कोई खुलासा छूट गया है, तो संशोधित रिटर्न के साथ उसे समय रहते ठीक करना बेहतर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or audit services to your HNI clients who hold global equity portfolios."
-advisor_opportunity_hi:   "इसे अपने उन HNI क्लाइंट्स को टैक्स फाइलिंग सहायता या ऑडिट सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें जिनके पास ग्लोबल इक्विटी पोर्टफोलियो है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

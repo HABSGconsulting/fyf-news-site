@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा NPS ऑनबोर्ड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the upcoming changes to NPS fee structures scheduled for 2026. While it is a long-term change, it is important to factor these costs into your retirement planning projections now."
-advisor_talking_point_hi: "मैं आपको 2026 से लागू होने वाले NPS शुल्क ढांचे में बदलाव के बारे में बताना चाहता था। हालांकि यह बदलाव भविष्य में है, लेकिन अभी से अपनी रिटायरमेंट प्लानिंग में इन शुल्कों को शामिल करना समझदारी होगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to conduct a comprehensive retirement review with your clients, ensuring their NPS contributions are aligned with their long-term goals despite the fee adjustments."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ एक विस्तृत रिटायरमेंट समीक्षा करने के लिए करें, ताकि यह सुनिश्चित हो सके कि शुल्क बदलाव के बावजूद उनका NPS निवेश उनके लक्ष्यों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

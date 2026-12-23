@@ -34,10 +34,6 @@ action_command_hi:  "अपने पुराने टैक्स नोट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling for you. If you ever receive a tax demand due to a discrepancy in your Form 16, remember that statutory exemptions are protected by law, not just your employer's paperwork."
-advisor_talking_point_hi: "मैं आपको ITAT के इस हालिया फैसले के बारे में बताना चाहता था। यदि आपको कभी अपने Form 16 में विसंगति के कारण टैक्स नोटिस मिले, तो याद रखें कि वैधानिक छूट कानून द्वारा संरक्षित हैं, न कि केवल आपके नियोक्ता के कागजी काम से।"
-advisor_opportunity_en:   "Use this to build trust with retired clients by offering to review their past tax assessments for similar discrepancies."
-advisor_opportunity_hi:   "इसका उपयोग सेवानिवृत्त ग्राहकों के साथ विश्वास बनाने के लिए करें और उनके पिछले टैक्स असेसमेंट की जांच करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

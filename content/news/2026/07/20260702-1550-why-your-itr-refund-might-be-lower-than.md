@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you notice a discrepancy in your tax refund, don't panic. It is often due to a mismatch in TDS records which can be rectified."
-advisor_talking_point_hi: "यदि आप अपने tax रिफंड में कोई विसंगति देखते हैं, तो घबराएं नहीं। यह अक्सर TDS रिकॉर्ड में बेमेल होने के कारण होता है जिसे सुधारा जा सकता है।"
-advisor_opportunity_en:   "Offer to help clients reconcile their Form 26AS and AIS to ensure smooth tax processing."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके Form 26AS और AIS का मिलान करने में मदद करें ताकि tax processing सुचारू रूप से हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

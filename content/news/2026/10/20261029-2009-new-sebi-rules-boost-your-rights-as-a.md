@@ -34,10 +34,6 @@ action_command_hi:  "अपने REIT पोर्टफोलियो के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has strengthened REIT regulations, which is a positive step for your long-term investment security. These changes provide better protection if there is a change in sponsorship."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने REIT नियमों को और मजबूत किया है, जो आपके लॉन्ग-टर्म निवेश की सुरक्षा के लिए एक सकारात्मक कदम है। स्पॉन्सरशिप में बदलाव होने पर ये नियम आपको बेहतर सुरक्षा प्रदान करेंगे।"
-advisor_opportunity_en:   "Use this update to re-engage HNI clients who were previously hesitant about REIT governance standards."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स के साथ दोबारा जुड़ने के लिए करें जो पहले REIT गवर्नेंस मानकों को लेकर आशंकित थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

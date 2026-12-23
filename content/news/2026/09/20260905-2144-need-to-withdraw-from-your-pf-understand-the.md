@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी क्लेम शुरू करने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that EPFO has specific conditions for partial withdrawals. If you are planning a major expense, let's review your liquidity options before touching your retirement corpus."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO में आंशिक निकासी के लिए विशिष्ट शर्तें हैं। यदि आप किसी बड़े खर्च की योजना बना रहे हैं, तो अपने रिटायरमेंट फंड को निकालने से पहले आइए हम आपकी लिक्विडिटी विकल्पों की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of maintaining retirement corpus and offer alternative liquid investment solutions for short-term needs."
-advisor_opportunity_hi:   "इसे रिटायरमेंट कॉर्पस को बनाए रखने के महत्व पर चर्चा करने और अल्पकालिक जरूरतों के लिए वैकल्पिक लिक्विड निवेश समाधान पेश करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

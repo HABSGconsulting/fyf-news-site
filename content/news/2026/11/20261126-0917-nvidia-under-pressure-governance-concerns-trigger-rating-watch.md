@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंटरनेशनल टेक फं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the governance situation at Nvidia. While it is a significant company, it is important to maintain a diversified approach to your international tech exposure."
-advisor_talking_point_hi: "मैं Nvidia की गवर्नेंस स्थिति पर नजर रख रहा हूँ। हालांकि यह एक महत्वपूर्ण कंपनी है, लेकिन अपने इंटरनेशनल टेक एक्सपोजर में डायवर्सिफाइड दृष्टिकोण बनाए रखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the importance of diversification in international equity portfolios."
-advisor_opportunity_hi:   "इसे इंटरनेशनल इक्विटी पोर्टफोलियो में डायवर्सिफिकेशन के महत्व पर चर्चा शुरू करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

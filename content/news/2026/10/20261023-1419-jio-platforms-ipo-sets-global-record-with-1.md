@@ -34,10 +34,6 @@ action_command_hi:  "अपने आवेदन की स्थिति क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The massive response to the Jio IPO highlights strong market sentiment. If you have applied, we will track the allotment process closely."
-advisor_talking_point_hi: "Jio IPO के प्रति जबरदस्त प्रतिक्रिया बाजार के सकारात्मक रुख को दर्शाती है। यदि आपने आवेदन किया है, तो हम अलॉटमेंट प्रक्रिया पर बारीकी से नजर रखेंगे।"
-advisor_opportunity_en:   "Use this high-profile IPO as a conversation starter to discuss asset allocation and the role of IPOs in a diversified portfolio."
-advisor_opportunity_hi:   "इस चर्चित IPO का उपयोग एसेट एलोकेशन और डायवर्सिफाइड पोर्टफोलियो में IPO की भूमिका पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in hospital stocks due to Supreme Court comments on drug pricing. It is a good time to review if your current allocation to the sector aligns with your risk appetite."
-advisor_talking_point_hi: "मैं आपको अस्पताल शेयरों में हालिया उतार-चढ़ाव के बारे में बताना चाहता था, जो दवा की कीमतों पर सुप्रीम कोर्ट की टिप्पणी के कारण है। यह सही समय है कि हम यह समीक्षा करें कि क्या इस सेक्टर में आपका मौजूदा एलोकेशन आपके रिस्क लेने की क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss sector-specific risks with clients and rebalance portfolios if they are over-exposed to healthcare."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग क्लाइंट्स के साथ सेक्टर-विशिष्ट जोखिमों पर चर्चा करने और यदि वे हेल्थकेयर में ओवर-एक्सपोज्ड हैं, तो पोर्टफोलियो को रिबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

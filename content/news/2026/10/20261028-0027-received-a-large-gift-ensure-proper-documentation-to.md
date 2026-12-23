@@ -34,10 +34,6 @@ action_command_hi:  "परिवार के बीच किसी भी ब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the importance of documentation for family gifts. Always ensure your clients execute a formal gift deed for any significant transfers to avoid unnecessary scrutiny from the Income Tax Department."
-advisor_talking_point_hi: "मैं परिवार से मिलने वाले उपहारों के लिए दस्तावेज़ीकरण के महत्व पर जोर देना चाहता था। अपने क्लाइंट्स को सलाह दें कि किसी भी बड़े ट्रांसफर के लिए हमेशा एक औपचारिक गिफ्ट डीड बनवाएं ताकि Income Tax Department की अनावश्यक जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this case study to educate clients on estate planning and the necessity of maintaining a 'paper trail' for all inter-family financial transactions."
-advisor_opportunity_hi:   "इस केस स्टडी का उपयोग क्लाइंट्स को एस्टेट प्लानिंग और परिवार के भीतर सभी वित्तीय लेनदेन के लिए 'पेपर ट्रेल' बनाए रखने की आवश्यकता के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने वॉलेट में बचे हुए 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to flag the Delhi HC order regarding Paytm Payments Bank. Please ensure you have migrated your UPI and moved any funds to a standard bank account to avoid service disruption."
-advisor_talking_point_hi: "मैं Paytm Payments Bank के संबंध में Delhi HC के आदेश के बारे में आपको सूचित करना चाहता था। कृपया सुनिश्चित करें कि आपने अपना UPI माइग्रेट कर लिया है और किसी भी असुविधा से बचने के लिए अपने फंड को किसी स्टैंडर्ड बैंक खाते में स्थानांतरित कर दिया है।"
-advisor_opportunity_en:   "Use this as an opportunity to help clients consolidate their finances into a single, reliable primary bank account for better tracking."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को बेहतर ट्रैकिंग के लिए अपने वित्त को एक विश्वसनीय मुख्य बैंक खाते में समेकित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने इमरजेंसी फंड का प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the new EPF rules, specifically the 12-month wait for withdrawals. It is crucial we review your liquid savings to ensure you aren't caught off guard during job transitions."
-advisor_talking_point_hi: "मैं नए EPF नियमों, विशेष रूप से निकासी के लिए 12 महीने के इंतजार के बारे में बताना चाहता था। यह महत्वपूर्ण है कि हम आपकी लिक्विड सेविंग्स की समीक्षा करें ताकि नौकरी बदलने के दौरान आपको कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a comprehensive financial health check for salaried clients, focusing on emergency fund adequacy."
-advisor_opportunity_hi:   "इसे वेतनभोगी क्लाइंट्स के लिए एक व्यापक फाइनेंशियल हेल्थ चेक करने के अवसर के रूप में उपयोग करें, जिसमें इमरजेंसी फंड की पर्याप्तता पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

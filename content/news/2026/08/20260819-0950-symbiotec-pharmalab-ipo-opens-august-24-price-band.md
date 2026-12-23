@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Symbiotec Pharmalab IPO is opening on August 24. Please review the valuation metrics before considering an application."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Symbiotec Pharmalab का IPO 24 अगस्त से खुल रहा है। आवेदन करने से पहले कृपया इसके वैल्यूएशन मेट्रिक्स की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this IPO launch to discuss portfolio diversification and the risks associated with high-valuation pharmaceutical listings with your clients."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और हाई-वैल्यूएशन फार्मास्युटिकल लिस्टिंग से जुड़े जोखिमों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

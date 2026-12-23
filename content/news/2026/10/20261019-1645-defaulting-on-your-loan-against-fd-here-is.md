@@ -34,10 +34,6 @@ action_command_hi:  "अपने लोन एग्रीमेंट की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the risks of taking a loan against your FD. If you miss repayments, the bank has the right to liquidate your deposit, which could disrupt your financial planning."
-advisor_talking_point_hi: "मैं आपको FD के बदले लोन लेने से जुड़े जोखिमों के बारे में सचेत करना चाहता था। यदि आप EMI चुकाने में चूक करते हैं, तो बैंक आपकी FD को लिक्विडेट कर सकता है, जिससे आपकी वित्तीय योजना प्रभावित हो सकती है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' debt-to-asset ratio and suggest more efficient liquidity management strategies instead of pledging core FD assets."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के डेट-टू-एसेट रेशियो की समीक्षा करने और FD को गिरवी रखने के बजाय बेहतर लिक्विडिटी मैनेजमेंट रणनीतियों का सुझाव देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

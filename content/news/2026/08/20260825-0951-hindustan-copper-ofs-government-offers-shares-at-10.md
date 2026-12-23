@@ -32,10 +32,6 @@ action_command_hi:  "Hindustan Copper में अपने पोर्टफ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the Hindustan Copper OFS announcement. If you hold this stock, expect some short-term price pressure due to the discounted supply."
-advisor_talking_point_hi: "मैं Hindustan Copper के OFS की घोषणा के बारे में बताना चाहता था। यदि आपके पास यह स्टॉक है, तो डिस्काउंटेड सप्लाई के कारण अल्पकालिक दबाव की उम्मीद रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's sector allocation in metals and ensure their portfolio remains aligned with their risk profile."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के मेटल सेक्टर एलोकेशन की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनका पोर्टफोलियो उनके रिस्क प्रोफाइल के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

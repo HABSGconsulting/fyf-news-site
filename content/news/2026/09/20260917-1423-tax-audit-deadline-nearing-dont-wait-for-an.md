@@ -33,10 +33,6 @@ action_command_hi:  "अपने financial statement और audit report को
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the tax audit deadline is September 30. Please ensure your documentation is ready to avoid last-minute penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि tax audit की deadline 30 सितंबर है। कृपया सुनिश्चित करें कि आपके दस्तावेज़ तैयार हैं ताकि आखिरी समय में कोई penalty न लगे।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's tax compliance status and offer assistance with documentation."
-advisor_opportunity_hi:   "इसे अपने client की tax compliance स्थिति की समीक्षा करने और दस्तावेज़ीकरण में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

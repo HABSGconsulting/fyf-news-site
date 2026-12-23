@@ -34,10 +34,6 @@ action_command_hi:  "रिटर्न फाइल करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the ₹12 lakh rebate under the new tax regime isn't a blanket exemption. If you have significant equity LTCG or other special income, we should review your tax projection to avoid surprises."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि नई टैक्स व्यवस्था के तहत ₹12 लाख की छूट एक सामान्य छूट नहीं है। यदि आपको इक्विटी LTCG या अन्य विशेष आय से लाभ हुआ है, तो हमें सरप्राइज से बचने के लिए आपके टैक्स प्रोजेक्शन की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a mid-year tax review for your clients, ensuring they are aware of the tax treatment of their equity portfolio."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए मिड-ईयर टैक्स रिव्यू करने के एक अवसर के रूप में उपयोग करें, ताकि वे अपने इक्विटी पोर्टफोलियो पर लगने वाले टैक्स के प्रति जागरूक रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "Paytm के लिए अपनी निवेश रण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Paytm has called off its bonus issue. This signals a shift in management priorities toward core business profitability."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Paytm ने अपना बोनस इश्यू रद्द कर दिया है। यह मैनेजमेंट की प्राथमिकताओं में बदलाव और कोर बिजनेस के मुनाफे पर ध्यान केंद्रित करने का संकेत है।"
-advisor_opportunity_en:   "Use this to discuss the importance of fundamental business health over corporate actions with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ कॉर्पोरेट एक्शन की तुलना में फंडामेंटल बिजनेस हेल्थ के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

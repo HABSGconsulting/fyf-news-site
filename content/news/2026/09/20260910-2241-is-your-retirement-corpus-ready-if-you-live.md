@@ -34,10 +34,6 @@ action_command_hi:  "अपनी रिटायरमेंट योजना
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that recent data suggests we should stress-test your retirement plan for a longer lifespan. Let's review your withdrawal strategy to ensure your portfolio remains sustainable."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि हालिया आंकड़ों के अनुसार हमें आपकी रिटायरमेंट योजना को लंबी उम्र के हिसाब से टेस्ट करना चाहिए। आइए आपकी विड्रॉल रणनीति की समीक्षा करें ताकि आपका पोर्टफोलियो सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this as a trigger to conduct 'Retirement Health Checks' for clients, potentially shifting them toward more growth-oriented assets to combat inflation over a longer horizon."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के 'रिटायरमेंट हेल्थ चेक' के लिए एक अवसर के रूप में उपयोग करें, और लंबी अवधि में महंगाई से निपटने के लिए उन्हें अधिक ग्रोथ-ओरिएंटेड एसेट्स की ओर शिफ्ट करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

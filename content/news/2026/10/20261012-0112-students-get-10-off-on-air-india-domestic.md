@@ -32,10 +32,6 @@ action_command_hi:  "अपनी अगली फ्लाइट बुक क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick update that might help with your travel planning—Air India has introduced a 10% discount for students on domestic base fares."
-advisor_talking_point_hi: "मैं आपके साथ एक छोटी सी जानकारी साझा करना चाहता था जो आपकी यात्रा की योजना में काम आ सकती है—Air India ने छात्रों के लिए घरेलू बेस फेयर पर 10% की छूट शुरू की है।"
-advisor_opportunity_en:   "Use this as a casual touchpoint to engage with younger clients or parents of students, demonstrating that you track value-add information beyond just investments."
-advisor_opportunity_hi:   "इसे अपने युवा क्लाइंट्स या छात्रों के माता-पिता के साथ जुड़ने के लिए एक अनौपचारिक माध्यम के रूप में उपयोग करें, यह दिखाते हुए कि आप निवेश के अलावा अन्य उपयोगी जानकारी पर भी नज़र रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

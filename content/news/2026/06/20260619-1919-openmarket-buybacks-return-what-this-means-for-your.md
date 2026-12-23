@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The reintroduction of open-market buybacks is a positive move for capital allocation. I am reviewing your portfolio to see which companies might leverage this to enhance shareholder value."
-advisor_talking_point_hi: "ओपन-मार्केट buyback की वापसी पूंजी आवंटन के लिए एक सकारात्मक कदम है। मैं आपके पोर्टफोलियो की समीक्षा कर रहा हूँ ताकि देख सकूँ कि कौन सी कंपनियां shareholder value बढ़ाने के लिए इसका लाभ उठा सकती हैं।"
-advisor_opportunity_en:   "Use this to discuss capital allocation efficiency with clients who hold cash-rich, low-growth stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ पूंजी आवंटन दक्षता पर चर्चा करने के लिए करें जिनके पास नकदी-समृद्ध, कम विकास वाले शेयर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

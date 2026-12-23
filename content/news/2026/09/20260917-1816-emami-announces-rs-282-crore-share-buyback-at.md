@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप अपने शेयर टेंडर 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Emami has announced a buyback at a significant premium. If you hold this stock, we should discuss whether to tender your shares or hold for the long term."
-advisor_talking_point_hi: "Emami ने एक अच्छे प्रीमियम पर बायबैक की घोषणा की है। यदि आपके पास यह स्टॉक है, तो हमें चर्चा करनी चाहिए कि क्या आपको शेयर टेंडर करने चाहिए या लॉन्ग-टर्म के लिए होल्ड करने चाहिए।"
-advisor_opportunity_en:   "Reach out to clients holding Emami to discuss tax implications of tendering shares versus long-term holding."
-advisor_opportunity_hi:   "Emami होल्ड करने वाले क्लाइंट्स से संपर्क करें और शेयर टेंडर करने बनाम लॉन्ग-टर्म होल्डिंग के टैक्स प्रभावों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

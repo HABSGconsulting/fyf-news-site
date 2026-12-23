@@ -35,10 +35,6 @@ action_command_hi:  "अपने लंबित टैक्स मामल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reviewing the new CBDT FAQs regarding the transition to the 2026 Income-tax Act. If you have any pending tax assessments, let's ensure we are prepared for the transition."
-advisor_talking_point_hi: "मैं 2026 के Income-tax Act में ट्रांजिशन को लेकर CBDT के नए FAQs की समीक्षा कर रहा हूँ। यदि आपके कोई टैक्स असेसमेंट लंबित हैं, तो आइए सुनिश्चित करें कि हम इस बदलाव के लिए तैयार हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients with complex tax situations to offer guidance on the transition, reinforcing your role as a trusted advisor."
-advisor_opportunity_hi:   "जटिल टैक्स स्थितियों वाले क्लाइंट्स से संपर्क करें और उन्हें इस बदलाव पर मार्गदर्शन दें, जिससे एक भरोसेमंद सलाहकार के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

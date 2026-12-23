@@ -33,10 +33,6 @@ action_command_hi:  "गणना करें कि क्या आपको 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The new EPF cap might increase your monthly take-home pay. Let's review if we should redirect that extra cash into a SIP to keep your retirement plan on track."
-advisor_talking_point_hi: "नई EPF कैप से आपकी मासिक टेक-होम सैलरी बढ़ सकती है। आइए समीक्षा करें कि क्या हमें उस अतिरिक्त राशि को SIP में निवेश करना चाहिए ताकि आपका रिटायरमेंट प्लान सही दिशा में रहे।"
-advisor_opportunity_en:   "Proactively reach out to salaried clients to help them re-invest the 'extra' take-home pay into tax-efficient mutual funds."
-advisor_opportunity_hi:   "वेतनभोगी ग्राहकों से सक्रिय रूप से संपर्क करें और उन्हें 'अतिरिक्त' टेक-होम सैलरी को टैक्स-एफिशिएंट mutual fund में फिर से निवेश करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

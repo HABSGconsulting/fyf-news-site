@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी दस्तावेज पर हस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent RBI commentary on mis-selling. It is a good reminder to always review your portfolio's suitability, and I am here to ensure your investments align strictly with your goals, not sales targets."
-advisor_talking_point_hi: "मैं मिस-सेलिंग पर RBI की हालिया टिप्पणी के बारे में बताना चाहता था। यह हमेशा याद दिलाने का एक अच्छा मौका है कि अपने पोर्टफोलियो की उपयुक्तता की समीक्षा करें, और मैं यह सुनिश्चित करने के लिए यहाँ हूँ कि आपके निवेश पूरी तरह से आपके लक्ष्यों के अनुरूप हों, न कि सेल्स टारगेट के।"
-advisor_opportunity_en:   "Position yourself as a fiduciary advisor who prioritizes client interest over product commissions to build long-term trust."
-advisor_opportunity_hi:   "खुद को एक ऐसे सलाहकार के रूप में पेश करें जो प्रोडक्ट कमीशन के बजाय क्लाइंट के हितों को प्राथमिकता देता है, ताकि लॉन्ग-टर्म भरोसा कायम हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

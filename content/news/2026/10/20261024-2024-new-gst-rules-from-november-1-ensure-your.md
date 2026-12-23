@@ -33,10 +33,6 @@ action_command_hi:  "अपने वेंडर भुगतान की प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming GST changes effective November 1. Please ensure your accounting team is verifying that your suppliers have paid their taxes, as this will directly impact your ITC eligibility."
-advisor_talking_point_hi: "मैं आपको 1 नवंबर से लागू होने वाले GST बदलावों के बारे में सचेत करना चाहता था। कृपया सुनिश्चित करें कि आपकी अकाउंटिंग टीम यह जांच रही है कि आपके सप्लायर ने अपना टैक्स चुका दिया है, क्योंकि इसका सीधा असर आपके ITC पर पड़ेगा।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a 'GST Compliance Audit' service to your business owner clients to prevent future tax notices."
-advisor_opportunity_hi:   "इसे अपने business owner क्लाइंट्स को 'GST Compliance Audit' सेवा प्रदान करने के अवसर के रूप में उपयोग करें ताकि भविष्य में किसी भी टैक्स नोटिस से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

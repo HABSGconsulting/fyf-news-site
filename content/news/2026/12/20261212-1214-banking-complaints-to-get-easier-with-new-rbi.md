@@ -35,10 +35,6 @@ action_command_hi:  "अपने बैंक के शिकायत पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the RBI is moving toward a more customer-centric grievance framework. This will make it much easier for you to track and resolve any banking issues in the future."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI अब ग्राहकों के लिए शिकायत निवारण को और अधिक सरल बनाने की दिशा में काम कर रहा है। इससे भविष्य में बैंकिंग समस्याओं को ट्रैक करना और सुलझाना काफी आसान हो जाएगा।"
-advisor_opportunity_en:   "Use this update to reinforce your role as a client advocate, helping them navigate banking hurdles if they arise."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स के साथ संबंध मजबूत करने के लिए करें, ताकि वे किसी भी बैंकिंग समस्या के समय आपसे सलाह ले सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

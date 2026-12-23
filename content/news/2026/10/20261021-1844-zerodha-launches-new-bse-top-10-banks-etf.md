@@ -35,10 +35,6 @@ action_command_hi:  "इस thematic ETF में निवेश करने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Zerodha has launched a new banking sector ETF. If you are looking to increase your exposure to the financial sector, this could be a low-cost option to consider."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Zerodha ने एक नया बैंकिंग सेक्टर ETF लॉन्च किया है। यदि आप फाइनेंशियल सेक्टर में अपना एक्सपोजर बढ़ाना चाहते हैं, तो यह एक कम लागत वाला विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this launch to discuss sectoral allocation with clients who are currently underweight on financials."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग उन क्लाइंट्स के साथ सेक्टर एलोकेशन पर चर्चा करने के लिए करें जिनका फाइनेंशियल स्टॉक्स में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

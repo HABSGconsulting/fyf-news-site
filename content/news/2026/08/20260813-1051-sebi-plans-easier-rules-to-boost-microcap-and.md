@@ -34,10 +34,6 @@ action_command_hi:  "यह समझने के लिए कि ये ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is looking to streamline SME listings, which could open up more opportunities in the micro-cap space. We should monitor how these rules affect the quality of upcoming IPOs."
-advisor_talking_point_hi: "SEBI SME लिस्टिंग को सरल बनाने पर विचार कर रहा है, जिससे माइक्रो-कैप स्पेस में और अवसर खुल सकते हैं। हमें यह देखना होगा कि ये नियम आने वाले IPO की क्वालिटी को कैसे प्रभावित करते हैं।"
-advisor_opportunity_en:   "Educate clients on the risks of SME stocks before the market becomes more accessible, positioning yourself as a risk-aware guide."
-advisor_opportunity_hi:   "बाजार के और अधिक सुलभ होने से पहले क्लाइंट्स को SME स्टॉक्स के जोखिमों के बारे में शिक्षित करें, और खुद को एक रिस्क-अवेयर गाइड के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

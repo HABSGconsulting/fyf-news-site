@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य की पेंशन आय में 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "There is a lot of talk about the 8th Pay Commission. While these are just projections, it's a good time to ensure your retirement corpus is robust regardless of these changes."
-advisor_talking_point_hi: "8th Pay Commission को लेकर काफी चर्चा है। हालांकि ये केवल अनुमान हैं, लेकिन यह सुनिश्चित करने का अच्छा समय है कि आपका रिटायरमेंट कॉर्पस इन बदलावों के बावजूद मजबूत बना रहे।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive retirement planning review for government employee clients to ensure their financial goals remain on track."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी कर्मचारी क्लाइंट्स के लिए एक व्यापक रिटायरमेंट प्लानिंग समीक्षा शुरू करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनके वित्तीय लक्ष्य सही दिशा में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

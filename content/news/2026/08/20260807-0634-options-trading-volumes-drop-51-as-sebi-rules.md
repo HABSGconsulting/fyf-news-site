@@ -33,10 +33,6 @@ action_command_hi:  "नए रेगुलेटरी फ्रेमवर्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent drop in F&O volumes highlights the impact of SEBI's new rules. It is a good time to ensure your trading capital is managed with these higher costs in mind."
-advisor_talking_point_hi: "F&O वॉल्यूम में हालिया गिरावट SEBI के नए नियमों के प्रभाव को दर्शाती है। यह सुनिश्चित करने का अच्छा समय है कि आपकी ट्रेडिंग कैपिटल इन बढ़ी हुई लागतों को ध्यान में रखकर मैनेज की जा रही है।"
-advisor_opportunity_en:   "Use this as an opportunity to pivot active traders toward more disciplined, fundamental-based investment strategies."
-advisor_opportunity_hi:   "इसका उपयोग एक्टिव ट्रेडर्स को अधिक अनुशासित और फंडामेंटल-आधारित निवेश रणनीतियों की ओर मोड़ने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

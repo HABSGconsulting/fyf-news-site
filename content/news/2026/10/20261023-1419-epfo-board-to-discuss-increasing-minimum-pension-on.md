@@ -33,10 +33,6 @@ action_command_hi:  "बैठक के बाद EPFO की आधिका�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "We are monitoring the upcoming EPFO board meeting; any increase in the minimum pension will be a positive development for retirement security."
-advisor_talking_point_hi: "हम आगामी EPFO बोर्ड बैठक पर नजर रख रहे हैं; न्यूनतम पेंशन में कोई भी वृद्धि रिटायरमेंट सुरक्षा के लिए एक सकारात्मक कदम होगा।"
-advisor_opportunity_en:   "Use this as an opportunity to review retirement plans with clients, emphasizing the need for supplementary income beyond EPS."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ रिटायरमेंट योजनाओं की समीक्षा करने के लिए करें, और EPS से परे अतिरिक्त आय की आवश्यकता पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

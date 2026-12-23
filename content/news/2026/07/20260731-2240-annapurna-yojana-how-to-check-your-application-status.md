@@ -32,10 +32,6 @@ action_command_hi:  "अपना application status चेक करने क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your family members have applied for the Annapurna Yojana, please ensure your KYC and bank details are correctly linked to avoid payment delays."
-advisor_talking_point_hi: "यदि आपने या आपके परिवार के सदस्यों ने Annapurna Yojana के लिए आवेदन किया है, तो कृपया सुनिश्चित करें कि आपकी KYC और bank details सही ढंग से लिंक हैं ताकि भुगतान में देरी न हो।"
-advisor_opportunity_en:   "Help clients ensure their financial documentation is accurate, which builds trust and reinforces your role as a comprehensive financial guide."
-advisor_opportunity_hi:   "clients को उनके financial documentation को सटीक रखने में मदद करें, जिससे भरोसा बढ़ता है और एक व्यापक financial guide के रूप में आपकी भूमिका मजबूत होती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

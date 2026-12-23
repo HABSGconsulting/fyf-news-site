@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Augmont Enterprises has completed its anchor round. If you are considering this IPO, let's review the valuation together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Augmont Enterprises ने अपना एंकर राउंड पूरा कर लिया है। यदि आप इस IPO में निवेश करने पर विचार कर रहे हैं, तो आइए साथ मिलकर इसके वैल्युएशन की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss IPO allocation strategies with clients interested in primary market listings."
-advisor_opportunity_hi:   "इसे प्राइमरी मार्केट लिस्टिंग में रुचि रखने वाले ग्राहकों के साथ IPO आवंटन रणनीतियों पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

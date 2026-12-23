@@ -33,10 +33,6 @@ action_command_hi:  "घबराकर बिकवाली न करें; 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The power sector is reacting to news of a policy exemption for foreign firms. This is a short-term sentiment shift, and we should wait for more clarity before making any changes."
-advisor_talking_point_hi: "पावर सेक्टर विदेशी कंपनियों के लिए नीतिगत छूट की खबर पर प्रतिक्रिया दे रहा है। यह अल्पकालिक सेंटिमेंट में बदलाव है, और हमें कोई भी बदलाव करने से पहले अधिक स्पष्टता का इंतजार करना चाहिए।"
-advisor_opportunity_en:   "Use this volatility to identify high-quality power stocks that may be oversold for long-term accumulation."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन उच्च-गुणवत्ता वाले पावर स्टॉक्स की पहचान करने के लिए करें जो लॉन्ग-टर्म एक्युमुलेशन के लिए ओवरसोल्ड हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

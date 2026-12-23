@@ -33,10 +33,6 @@ action_command_hi:  "यदि डिजिटल तरीके काम न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I know the annual life certificate process can be frustrating. If you are facing issues, please let me know so we can explore these alternative submission methods together."
-advisor_talking_point_hi: "मैं जानता हूं कि वार्षिक लाइफ सर्टिफिकेट की प्रक्रिया परेशान करने वाली हो सकती है। यदि आपको कोई समस्या आ रही है, तो कृपया मुझे बताएं ताकि हम इन वैकल्पिक तरीकों पर एक साथ काम कर सकें।"
-advisor_opportunity_en:   "Assist NRI clients with administrative hurdles to build long-term trust and loyalty."
-advisor_opportunity_hi:   "NRI ग्राहकों को प्रशासनिक बाधाओं को दूर करने में सहायता करें ताकि लंबे समय तक विश्वास और निष्ठा बनी रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

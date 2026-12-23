@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी भविष्य के लेनद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing a quick guide on credit card disputes. It's a useful reference for your personal finance hygiene."
-advisor_talking_point_hi: "मैं क्रेडिट कार्ड विवादों पर एक छोटी गाइड साझा कर रहा हूँ। यह आपकी पर्सनल फाइनेंस स्वच्छता के लिए एक उपयोगी संदर्भ है।"
-advisor_opportunity_en:   "This is a great piece to share with clients to build trust as a comprehensive financial partner."
-advisor_opportunity_hi:   "एक व्यापक वित्तीय सलाहकार के रूप में विश्वास बनाने के लिए क्लाइंट्स के साथ साझा करने के लिए यह एक बेहतरीन जानकारी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

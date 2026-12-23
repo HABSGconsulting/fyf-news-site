@@ -32,10 +32,6 @@ action_command_hi:  "अपने लोन रीपेमेंट शेड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that falling gold prices are increasing the risk of collateral liquidation for gold loan borrowers. If you have any such debt, please ensure your EMIs are up to date to avoid any distress."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सोने की गिरती कीमतों के कारण गोल्ड लोन लेने वालों के लिए कोलेटरल लिक्विडेशन का जोखिम बढ़ गया है। यदि आपका कोई ऐसा लोन है, तो कृपया सुनिश्चित करें कि आपकी EMI समय पर जा रही है ताकि किसी भी तरह की परेशानी से बचा जा सके।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss debt consolidation or moving high-cost gold loans into more structured personal loan products."
-advisor_opportunity_hi:   "इसे डेट कंसोलिडेशन पर चर्चा करने या महंगे गोल्ड लोन को अधिक स्ट्रक्चर्ड पर्सनल लोन में बदलने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

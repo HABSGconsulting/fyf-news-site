@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड के ड्यूरे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in bond yields caused by the RBI's policy shift. We are monitoring your debt portfolio to ensure it remains aligned with our risk strategy."
-advisor_talking_point_hi: "मैं आपको RBI के पॉलिसी बदलाव के कारण बॉन्ड यील्ड में आई हालिया अस्थिरता के बारे में बताना चाहता हूँ। हम आपके डेट पोर्टफोलियो पर नजर रख रहे हैं ताकि यह सुनिश्चित हो सके कि यह हमारी रिस्क स्ट्रैटेजी के अनुरूप बना रहे।"
-advisor_opportunity_en:   "This is a good time to explain the impact of liquidity on debt funds to clients and rebalance portfolios toward higher-quality accrual funds."
-advisor_opportunity_hi:   "यह क्लाइंट्स को डेट फंड्स पर लिक्विडिटी के प्रभाव को समझाने और पोर्टफोलियो को बेहतर क्वालिटी वाले एक्रूअल फंड्स की ओर रीबैलेंस करने का सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

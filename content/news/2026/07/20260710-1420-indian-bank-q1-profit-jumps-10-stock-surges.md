@@ -32,10 +32,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Indian Bank's Q1 results show strong operational performance. It is a good time to check if your banking sector exposure is still within your target limits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Indian Bank के Q1 नतीजे काफी मजबूत रहे हैं। यह सही समय है कि आप अपने पोर्टफोलियो में बैंकिंग सेक्टर के एक्सपोजर की जांच कर लें।"
-advisor_opportunity_en:   "Use this momentum to discuss the broader recovery in PSU banks with clients who have been underweight on the sector."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के साथ PSU बैंकों में रिकवरी पर चर्चा करने के लिए करें जिनका इस सेक्टर में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

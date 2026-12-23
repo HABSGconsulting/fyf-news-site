@@ -32,10 +32,6 @@ action_command_hi:  "आधिकारिक वेबसाइट पर ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PPFAS has updated their allocation strategy. These are standard adjustments, but I'm monitoring them to ensure they still fit your long-term plan."
-advisor_talking_point_hi: "PPFAS ने अपनी आवंटन रणनीति अपडेट की है। ये सामान्य बदलाव हैं, लेकिन मैं यह सुनिश्चित करने के लिए इनकी निगरानी कर रहा हूँ कि ये अभी भी आपकी लंबी अवधि की योजना के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's entire portfolio and reaffirm the long-term investment thesis."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के पूरे पोर्टफोलियो की समीक्षा करने और उनके लॉन्ग-टर्म निवेश लक्ष्यों को फिर से स्पष्ट करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

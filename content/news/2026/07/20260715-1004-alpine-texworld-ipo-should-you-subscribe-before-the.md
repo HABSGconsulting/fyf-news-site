@@ -34,10 +34,6 @@ action_command_hi:  "16 जुलाई को सब्सक्रिप्श
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Alpine Texworld IPO is closing on July 16. While the 10% GMP looks attractive, please ensure it aligns with your risk profile before applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Alpine Texworld IPO 16 जुलाई को बंद हो रहा है। हालांकि 10% GMP आकर्षक लग रहा है, लेकिन आवेदन करने से पहले सुनिश्चित करें कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this to educate new clients on the difference between long-term fundamental investing and short-term IPO flipping."
-advisor_opportunity_hi:   "इसका उपयोग नए क्लाइंट्स को लॉन्ग-टर्म फंडामेंटल इन्वेस्टिंग और शॉर्ट-टर्म IPO फ्लिपिंग के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

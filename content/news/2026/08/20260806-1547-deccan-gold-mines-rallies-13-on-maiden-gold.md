@@ -34,10 +34,6 @@ action_command_hi:  "स्मॉल-कैप स्टॉक्स में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to mention the recent rally in Deccan Gold Mines. While the production milestone is positive, please remember that small-cap mining stocks are highly volatile and news-driven."
-advisor_talking_point_hi: "मैं डेक्कन गोल्ड माइन्स में हालिया तेजी के बारे में बताना चाहता था। हालांकि प्रोडक्शन का यह माइलस्टोन सकारात्मक है, लेकिन कृपया ध्यान रखें कि स्मॉल-कैप माइनिंग स्टॉक्स काफी वोलेटाइल होते हैं और खबरों पर तेजी से रिएक्ट करते हैं।"
-advisor_opportunity_en:   "Use this as a case study to educate clients on the risks of trading news-driven small-cap stocks versus long-term fundamental investing."
-advisor_opportunity_hi:   "इसे एक केस स्टडी के रूप में उपयोग करें ताकि क्लाइंट्स को खबरों पर आधारित स्मॉल-कैप ट्रेडिंग के जोखिमों और लॉन्ग-टर्म फंडामेंटल इन्वेस्टिंग के बीच का अंतर समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "नई ऑटो-सेटलमेंट सुविध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your liquidity management—EPFO has reduced the claim settlement timeline to 3 days. Please ensure your KYC is updated on the portal to take advantage of this."
-advisor_talking_point_hi: "आपके लिक्विडिटी मैनेजमेंट के लिए अच्छी खबर है—EPFO ने क्लेम सेटलमेंट का समय घटाकर 3 दिन कर दिया है। इस सुविधा का लाभ उठाने के लिए कृपया सुनिश्चित करें कि आपका KYC पोर्टल पर अपडेटेड है।"
-advisor_opportunity_en:   "Use this update to help clients perform a 'digital health check' on their financial accounts, ensuring all KYC is current across platforms."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स के वित्तीय खातों का 'डिजिटल हेल्थ चेक' करने के लिए करें, ताकि यह सुनिश्चित हो सके कि सभी प्लेटफॉर्म्स पर उनका KYC अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

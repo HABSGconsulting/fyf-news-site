@@ -33,10 +33,6 @@ action_command_hi:  "स्थानीय बाजार के रुझा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With gold prices seeing a 5% correction, it might be a good time to review your allocation if you have upcoming wedding expenses or are looking to add to your gold holdings."
-advisor_talking_point_hi: "सोने की कीमतों में 5% की गिरावट के साथ, यदि आपके पास शादी के आगामी खर्च हैं या आप अपने सोने के निवेश को बढ़ाना चाहते हैं, तो यह आपके allocation की समीक्षा करने का अच्छा समय हो सकता है।"
-advisor_opportunity_en:   "Use this market dip to discuss gold ETFs or Sovereign Gold Bonds as a more efficient alternative to physical jewellery for investment purposes."
-advisor_opportunity_hi:   "इस बाजार गिरावट का उपयोग निवेश के उद्देश्यों के लिए भौतिक आभूषणों के अधिक कुशल विकल्प के रूप में Gold ETF या Sovereign Gold Bonds पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

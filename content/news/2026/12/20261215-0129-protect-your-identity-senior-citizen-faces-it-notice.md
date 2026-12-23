@@ -33,10 +33,6 @@ action_command_hi:  "नियमित रूप से इनकम टैक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am sharing this cautionary case to remind you to periodically check your AIS and Form 26AS. It is a simple step to ensure your PAN is not being misused by third parties."
-advisor_talking_point_hi: "मैं यह सतर्क करने वाला मामला इसलिए साझा कर रहा हूँ ताकि आप समय-समय पर अपना AIS और Form 26AS चेक करते रहें। यह सुनिश्चित करने का एक सरल तरीका है कि आपके PAN का गलत इस्तेमाल नहीं हो रहा है।"
-advisor_opportunity_en:   "Offer to help your clients navigate the IT portal to check their AIS, strengthening your role as a trusted financial guardian."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को IT पोर्टल पर अपना AIS चेक करने में मदद करने का प्रस्ताव दें, इससे एक भरोसेमंद वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

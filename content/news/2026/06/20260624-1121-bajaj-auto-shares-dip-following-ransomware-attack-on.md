@@ -33,10 +33,6 @@ action_command_hi:  "खरीद या बिक्री का कोई भ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the situation at Bajaj Auto regarding the cyber attack. While the stock is reacting, the buyback process remains a key event to watch."
-advisor_talking_point_hi: "मैं साइबर हमले के संबंध में Bajaj Auto की स्थिति पर नज़र रख रहा हूँ। हालाँकि शेयर प्रतिक्रिया दे रहा है, लेकिन बायबैक प्रक्रिया पर नज़र रखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Reach out to clients holding Bajaj Auto to reassure them about the distinction between temporary operational glitches and long-term value."
-advisor_opportunity_hi:   "Bajaj Auto के शेयर रखने वाले ग्राहकों से संपर्क करें और उन्हें अस्थायी परिचालन संबंधी समस्याओं और दीर्घकालिक मूल्य के बीच के अंतर के बारे में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

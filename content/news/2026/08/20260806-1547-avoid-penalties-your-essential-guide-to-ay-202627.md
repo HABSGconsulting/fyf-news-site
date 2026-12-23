@@ -34,10 +34,6 @@ action_command_hi:  "अपना Form 16, AIS और निवेश के प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this reminder about the upcoming tax filing deadlines for AY 2026-27. It is best to start organizing your financial documents now to avoid any last-minute stress or penalties."
-advisor_talking_point_hi: "मैं आपको AY 2026-27 की टैक्स फाइलिंग डेडलाइन के बारे में याद दिलाना चाहता था। अंतिम समय की हड़बड़ी और जुर्माने से बचने के लिए अभी से अपने वित्तीय दस्तावेजों को व्यवस्थित करना शुरू करना बेहतर है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's tax-saving investments and ensure their portfolio is optimized for the current financial year."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के टैक्स-बचत निवेशों की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनका पोर्टफोलियो चालू वित्तीय वर्ष के लिए अनुकूलित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

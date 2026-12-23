@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "TCS reports Q1 results today. We are monitoring the commentary closely to ensure it aligns with our long-term thesis for your IT portfolio allocation."
-advisor_talking_point_hi: "TCS आज अपने Q1 नतीजे घोषित कर रहा है। हम मैनेजमेंट की कमेंट्री पर बारीकी से नजर रख रहे हैं ताकि यह सुनिश्चित हो सके कि यह आपके IT पोर्टफोलियो के लिए हमारे लॉन्ग-टर्म नजरिए के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the IT sector weightage in your clients' portfolios."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के पोर्टफोलियो में IT सेक्टर के वेटेज की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

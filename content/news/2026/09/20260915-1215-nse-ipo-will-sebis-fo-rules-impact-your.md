@@ -34,10 +34,6 @@ action_command_hi:  "आगामी NSE IPO में भाग लेने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am monitoring the regulatory developments regarding NSE's revenue model. It is important to consider these risks when evaluating the upcoming IPO."
-advisor_talking_point_hi: "मैं NSE के रेवेन्यू मॉडल से संबंधित नियामक घटनाक्रमों पर नजर रख रहा हूँ। आगामी IPO का मूल्यांकन करते समय इन जोखिमों पर विचार करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Educate clients on the risks associated with regulatory concentration in financial services companies."
-advisor_opportunity_hi:   "फाइनेंशियल सर्विसेज कंपनियों में नियामक एकाग्रता से जुड़े जोखिमों के बारे में क्लाइंट्स को शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

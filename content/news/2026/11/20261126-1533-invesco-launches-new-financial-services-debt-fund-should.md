@@ -33,10 +33,6 @@ action_command_hi:  "यह तय करने से पहले कि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed a new NFO in the financial services debt space; I'd recommend we stick to your core debt strategy rather than chasing sectoral NFOs."
-advisor_talking_point_hi: "मैंने financial services debt स्पेस में एक नया NFO देखा है; मेरी सलाह होगी कि हम सेक्टर-विशिष्ट NFO के पीछे भागने के बजाय अपनी मुख्य debt रणनीति पर टिके रहें।"
-advisor_opportunity_en:   "Use this to reinforce the importance of core, diversified debt funds over thematic debt products."
-advisor_opportunity_hi:   "इसका उपयोग thematic debt उत्पादों के बजाय मुख्य, विविध debt फंडों के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

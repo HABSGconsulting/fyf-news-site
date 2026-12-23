@@ -32,10 +32,6 @@ action_command_hi:  "अपना पूरा EPF बैलेंस निक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the implications of full EPF withdrawal. It's crucial to preserve your retirement corpus whenever possible to benefit from long-term compounding."
-advisor_talking_point_hi: "मैं पूरा EPF निकालने के परिणामों पर प्रकाश डालना चाहता था। जब भी संभव हो अपने रिटायरमेंट कॉर्पस को सुरक्षित रखना महत्वपूर्ण है ताकि आप लॉन्ग-टर्म कंपाउंडिंग का लाभ उठा सकें।"
-advisor_opportunity_en:   "Use this to discuss emergency fund planning with clients to prevent them from dipping into their retirement savings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ इमरजेंसी फंड प्लानिंग पर चर्चा करने के लिए करें ताकि उन्हें अपनी रिटायरमेंट बचत को खर्च करने से रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

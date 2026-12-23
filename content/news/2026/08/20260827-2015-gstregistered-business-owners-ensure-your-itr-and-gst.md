@@ -34,10 +34,6 @@ action_command_hi:  "फाइनल सबमिशन से पहले अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of reconciling your GST turnover with your ITR filings for this assessment year. Ensuring these match now will prevent unnecessary scrutiny from the tax department later."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि इस असेसमेंट ईयर के लिए अपने GST टर्नओवर और ITR फाइलिंग का मिलान करना बहुत जरूरी है। अगर ये आंकड़े अभी सही रहेंगे, तो भविष्य में टैक्स डिपार्टमेंट की ओर से किसी भी तरह की पूछताछ से बचा जा सकेगा।"
-advisor_opportunity_en:   "Offer a tax-reconciliation audit service to your business owner clients to ensure compliance and build trust."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स को टैक्स-रिकॉन्सिलिएशन ऑडिट सर्विस ऑफर करें ताकि वे कंप्लायंस सुनिश्चित कर सकें और आप अपना विश्वास बढ़ा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

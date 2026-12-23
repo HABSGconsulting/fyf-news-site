@@ -33,10 +33,6 @@ action_command_hi:  "अपने रजिस्टर्ड बैंक अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that if you are eligible for the state government's pending retirement dues, the payments are expected in January. Let me know if you would like to discuss how to deploy these funds into your existing portfolio."
-advisor_talking_point_hi: "मैं यह साझा करना चाहता था कि यदि आप राज्य सरकार के बकाया रिटायरमेंट भुगतान के लिए पात्र हैं, तो भुगतान जनवरी में अपेक्षित है। यदि आप यह चर्चा करना चाहते हैं कि इन फंड्स को अपने मौजूदा पोर्टफोलियो में कैसे निवेश करें, तो मुझे बताएं।"
-advisor_opportunity_en:   "Reach out to retired clients to assist with tax-efficient reinvestment of these lump-sum inflows."
-advisor_opportunity_hi:   "रिटायर हो चुके क्लाइंट्स से संपर्क करें ताकि उन्हें इस लम्प-सम राशि के टैक्स-एफिशिएंट री-इन्वेस्टमेंट में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

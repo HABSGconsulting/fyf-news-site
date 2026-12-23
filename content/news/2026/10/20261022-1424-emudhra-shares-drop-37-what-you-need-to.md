@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी जल्दबाजी में नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in eMudhra shares due to a security incident. While the revenue impact is limited, it is a good time to review your position in this stock."
-advisor_talking_point_hi: "मैं eMudhra के शेयरों में हालिया उतार-चढ़ाव के बारे में बताना चाहता था जो एक सुरक्षा घटना के कारण हुआ है। हालांकि राजस्व पर असर सीमित है, लेकिन यह आपके पोर्टफोलियो में इस स्टॉक की स्थिति की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss risk management and portfolio diversification with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ रिस्क मैनेजमेंट और पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

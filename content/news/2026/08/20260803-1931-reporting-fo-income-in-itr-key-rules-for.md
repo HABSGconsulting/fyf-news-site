@@ -34,10 +34,6 @@ action_command_hi:  "अपने ट्रेड्स का विस्त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With tax season approaching, I want to ensure your F&O income reporting is compliant. Let's review your turnover calculations to avoid any issues with the tax authorities."
-advisor_talking_point_hi: "टैक्स सीजन नजदीक है, मैं यह सुनिश्चित करना चाहता हूँ कि आपकी F&O इनकम की रिपोर्टिंग नियमों के अनुसार हो। टैक्स अधिकारियों से किसी भी समस्या से बचने के लिए आइए आपके टर्नओवर की गणना की समीक्षा करें।"
-advisor_opportunity_en:   "Offer a tax-filing assistance service or a checklist for F&O traders to deepen client trust and prevent compliance errors."
-advisor_opportunity_hi:   "F&O ट्रेडर्स के लिए टैक्स फाइलिंग सहायता सेवा या चेकलिस्ट प्रदान करें, ताकि क्लाइंट का भरोसा बढ़े और अनुपालन संबंधी गलतियों को रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

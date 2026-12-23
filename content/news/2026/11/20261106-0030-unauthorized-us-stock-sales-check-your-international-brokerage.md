@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंटरनेशनल ब्रोकर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag recent reports regarding unauthorized liquidations on international platforms. Please take a moment to review your US stock portfolio to ensure everything is in order."
-advisor_talking_point_hi: "मैं आपको इंटरनेशनल प्लेटफॉर्म्स पर अनधिकृत लिक्विडेशन की हालिया खबरों के बारे में सचेत करना चाहता था। कृपया अपने US स्टॉक पोर्टफोलियो की जांच करें ताकि यह सुनिश्चित हो सके कि सब कुछ सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of platform security and the benefits of holding assets through regulated, transparent structures."
-advisor_opportunity_hi:   "इसे प्लेटफॉर्म सुरक्षा के महत्व और विनियमित, पारदर्शी संरचनाओं के माध्यम से संपत्ति रखने के लाभों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

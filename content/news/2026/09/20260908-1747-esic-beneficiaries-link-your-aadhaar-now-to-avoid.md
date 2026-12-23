@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक ESIC पोर्टल पर ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Labour Ministry has made Aadhaar authentication mandatory for all ESIC beneficiaries. Please ensure your clients are aware of this to prevent any issues with their social security claims."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि श्रम मंत्रालय ने सभी ESIC लाभार्थियों के लिए Aadhaar प्रमाणीकरण अनिवार्य कर दिया है। कृपया सुनिश्चित करें कि आपके क्लाइंट्स को इसकी जानकारी हो ताकि उनके सोशल सिक्योरिटी दावों में कोई समस्या न आए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your salaried clients' KYC status and ensure their social security documentation is up to date."
-advisor_opportunity_hi:   "इसे अपने वेतनभोगी क्लाइंट्स के KYC स्टेटस की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके सोशल सिक्योरिटी दस्तावेज़ अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

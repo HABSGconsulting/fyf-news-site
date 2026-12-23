@@ -35,10 +35,6 @@ action_command_hi:  "अपने बैंक स्टेटमेंट क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new RBI guidelines regarding bank sales practices. It's a great time to review your existing banking products to ensure you aren't paying for any unnecessary bundled services."
-advisor_talking_point_hi: "मैं आपको RBI की नई गाइडलाइन्स के बारे में बताना चाहता था जो बैंकों की सेल्स प्रैक्टिस से जुड़ी हैं। यह सही समय है कि आप अपने मौजूदा बैंकिंग प्रोडक्ट्स की समीक्षा कर लें ताकि आप किसी भी अनावश्यक सर्विस के लिए भुगतान न कर रहे हों।"
-advisor_opportunity_en:   "Use this as a trust-building exercise by helping clients audit their bank statements for 'junk' products, positioning yourself as their primary financial advocate."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ विश्वास बढ़ाने के लिए करें। उनके बैंक स्टेटमेंट से 'बेकार' प्रोडक्ट्स को हटाने में उनकी मदद करें, जिससे आप उनके मुख्य वित्तीय सलाहकार के रूप में अपनी स्थिति मजबूत कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपके पास लॉन्ग-ड्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With bond yields hardening, I recommend we review your debt portfolio. We may want to reduce duration risk to protect your capital from further volatility."
-advisor_talking_point_hi: "Bond yields के बढ़ने के साथ, मैं सलाह देता हूँ कि हम आपके डेट पोर्टफोलियो की समीक्षा करें। हम और अधिक उतार-चढ़ाव से आपकी पूंजी को बचाने के लिए ड्यूरेशन रिस्क को कम करना चाह सकते हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients in long-duration debt funds to discuss switching to liquid or ultra-short-term funds to mitigate interest rate risk."
-advisor_opportunity_hi:   "इंटरेस्ट रेट रिस्क को कम करने के लिए लिक्विड या अल्ट्रा-शॉर्ट-टर्म फंड में स्विच करने पर चर्चा करने के लिए लॉन्ग-ड्यूरेशन डेट फंड वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

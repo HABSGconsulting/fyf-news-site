@@ -34,10 +34,6 @@ action_command_hi:  "अपने मासिक बजट और बचत य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm keeping an eye on the DA hike discussions. If your take-home pay increases, we should discuss how to optimize that surplus for your long-term goals."
-advisor_talking_point_hi: "मैं DA बढ़ोतरी की चर्चाओं पर नजर रख रहा हूँ। यदि आपकी टेक-होम सैलरी बढ़ती है, तो हमें उस अतिरिक्त राशि को आपके दीर्घकालिक लक्ष्यों के लिए बेहतर तरीके से निवेश करने पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to salaried clients to plan for potential surplus allocation into SIPs if DA is hiked."
-advisor_opportunity_hi:   "DA बढ़ने की स्थिति में, वेतनभोगी क्लाइंट्स से संपर्क करें ताकि अतिरिक्त राशि को SIP में निवेश करने की योजना बनाई जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

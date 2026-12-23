@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप यह डिविडेंड प्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a reminder that today is the record date cutoff for the LIC dividend. If you have been planning to add to your position, today is the day."
-advisor_talking_point_hi: "बस याद दिलाना चाहता था कि आज LIC डिविडेंड के लिए रिकॉर्ड डेट कट-ऑफ है। यदि आप अपनी होल्डिंग बढ़ाने की योजना बना रहे थे, तो आज का दिन सही है।"
-advisor_opportunity_en:   "Use this as an opportunity to review dividend-paying stocks in your clients' portfolios and discuss reinvestment strategies."
-advisor_opportunity_hi:   "इसका उपयोग अपने ग्राहकों के पोर्टफोलियो में डिविडेंड देने वाले शेयरों की समीक्षा करने और पुनर्निवेश रणनीतियों पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

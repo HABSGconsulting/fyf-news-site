@@ -34,10 +34,6 @@ action_command_hi:  "आगामी IPO प्रक्रिया में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The upcoming Jio IPO is a major event. I am tracking the filing details to assess if it fits your long-term growth strategy."
-advisor_talking_point_hi: "आगामी Jio IPO एक बड़ा इवेंट है। मैं फाइलिंग विवरणों पर नज़र रख रहा हूँ ताकि यह देख सकूँ कि क्या यह आपकी लॉन्ग-टर्म ग्रोथ रणनीति के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Educate clients on the difference between IPO investing and secondary market buying to manage expectations for the Jio launch."
-advisor_opportunity_hi:   "Jio लॉन्च के लिए अपेक्षाओं को प्रबंधित करने हेतु क्लाइंट्स को IPO निवेश और सेकेंडरी मार्केट खरीदारी के बीच के अंतर के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

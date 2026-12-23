@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन का निर्ण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Karamtara Engineering has seen strong anchor interest, which is a positive signal for the upcoming IPO. Please review the offer documents if you are considering an application."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Karamtara Engineering के IPO में एंकर निवेशकों ने काफी रुचि दिखाई है, जो एक सकारात्मक संकेत है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो कृपया ऑफर डॉक्यूमेंट्स को एक बार देख लें।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in primary market opportunities to discuss their risk appetite."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें जो प्राइमरी मार्केट के अवसरों में रुचि रखते हैं, ताकि उनके रिस्क प्रोफाइल पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉकर एग्रीमेंट क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent news regarding bank locker thefts. It is a good time to review your own locker agreements and ensure you have adequate insurance for your valuables."
-advisor_talking_point_hi: "मैं आपको बैंक लॉकर चोरी की हालिया खबरों के बारे में सचेत करना चाहता हूँ। यह सही समय है कि आप अपने लॉकर एग्रीमेंट की समीक्षा करें और सुनिश्चित करें कि आपके कीमती सामान के लिए पर्याप्त इंश्योरेंस है।"
-advisor_opportunity_en:   "Advise clients to maintain an updated inventory of locker contents and suggest general insurance policies for high-value assets."
-advisor_opportunity_hi:   "क्लाइंट्स को लॉकर में रखे सामान की अपडेटेड लिस्ट रखने की सलाह दें और कीमती संपत्ति के लिए जनरल इंश्योरेंस पॉलिसी का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

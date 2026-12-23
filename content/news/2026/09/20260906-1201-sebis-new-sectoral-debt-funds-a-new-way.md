@@ -33,10 +33,6 @@ action_command_hi:  "इन नए और फोकस्ड निवेश व
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new SEBI guidelines on sectoral debt funds. While they offer higher yield potential, they come with higher concentration risks compared to diversified funds."
-advisor_talking_point_hi: "मैं आपको SEBI के सेक्टरल डेट फंड्स पर आए नए नियमों के बारे में बताना चाहता था। हालांकि इनमें अधिक यील्ड की संभावना है, लेकिन डायवर्सिफाइड फंड्स की तुलना में इनमें कंसंट्रेशन रिस्क अधिक होता है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review for clients seeking higher yields, highlighting the trade-off between sector-specific risk and potential returns."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के पोर्टफोलियो रिव्यू के लिए करें जो अधिक यील्ड चाहते हैं, और उन्हें सेक्टर-स्पेसिफिक रिस्क और संभावित रिटर्न के बीच के अंतर को समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

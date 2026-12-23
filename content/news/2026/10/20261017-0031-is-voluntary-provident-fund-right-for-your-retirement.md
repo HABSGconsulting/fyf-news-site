@@ -34,10 +34,6 @@ action_command_hi:  "अपने कुल वार्षिक EPF और VPF
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that while VPF is a safe debt instrument, interest on total contributions exceeding ₹2.5 lakh is now taxable. Let's review your portfolio to see if this fits your tax strategy."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि हालांकि VPF एक सुरक्षित debt instrument है, लेकिन ₹2.5 लाख से अधिक के कुल योगदान पर मिलने वाला ब्याज अब taxable है। आइए आपके पोर्टफोलियो की समीक्षा करें कि क्या यह आपकी tax strategy के अनुरूप है।"
-advisor_opportunity_en:   "Use this to discuss tax-efficient alternatives like ELSS or debt mutual funds for clients exceeding the ₹2.5 lakh threshold."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ ELSS या debt mutual funds जैसे tax-efficient विकल्पों पर चर्चा करने के लिए करें जिनका योगदान ₹2.5 लाख की सीमा से अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

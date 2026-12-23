@@ -34,10 +34,6 @@ action_command_hi:  "अपने हालिया NCD ट्रांजे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding NCDs. If you have sold debentures recently, we should review the tax treatment to avoid any scrutiny."
-advisor_talking_point_hi: "मैं NCDs से जुड़े ITAT के हालिया फैसले के बारे में बताना चाहता था। यदि आपने हाल ही में डिबेंचर बेचे हैं, तो हमें टैक्स रिपोर्टिंग की समीक्षा कर लेनी चाहिए ताकि भविष्य में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to reach out to HNI clients holding debt portfolios to offer tax-filing assistance."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ जुड़ने के अवसर के रूप में उपयोग करें, जिनके पोर्टफोलियो में डेट इंस्ट्रूमेंट्स हैं, और उन्हें टैक्स फाइलिंग में मदद का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

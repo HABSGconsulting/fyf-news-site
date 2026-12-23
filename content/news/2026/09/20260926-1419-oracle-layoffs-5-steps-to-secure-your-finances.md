@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वर्तमान लिक्विड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these tips on financial preparedness given the recent news about tech layoffs. It's a good time to ensure your emergency fund is adequately funded."
-advisor_talking_point_hi: "टेक सेक्टर में हालिया छंटनी की खबरों को देखते हुए, मैं आपके साथ वित्तीय तैयारी के लिए कुछ सुझाव साझा करना चाहता था। यह सुनिश्चित करने का सही समय है कि आपका इमरजेंसी फंड पर्याप्त है।"
-advisor_opportunity_en:   "Use this as a trigger to review your clients' insurance coverage and emergency liquidity buffers."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के इंश्योरेंस कवरेज और इमरजेंसी लिक्विडिटी बफर की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

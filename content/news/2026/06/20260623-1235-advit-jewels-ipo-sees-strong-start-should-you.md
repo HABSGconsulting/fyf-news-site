@@ -34,10 +34,6 @@ action_command_hi:  "इश्यू बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong retail interest in the Advit Jewels IPO. If you are considering applying, ensure it aligns with your allocation for high-risk IPO bets."
-advisor_talking_point_hi: "मैं Advit Jewels IPO में खुदरा निवेशकों की मजबूत रुचि के बारे में बताना चाहता था। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि यह आपके उच्च-जोखिम वाले IPO निवेशों के पोर्टफोलियो के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between listing gains and long-term fundamental value in IPOs."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को IPO में लिस्टिंग गेन और दीर्घकालिक फंडामेंटल वैल्यू के बीच के अंतर को समझाने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "उत्पीड़न की सभी घटनाओ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this guide on dealing with recovery agents. If you or anyone you know is facing harassment, please follow these steps to report it to the RBI Ombudsman."
-advisor_talking_point_hi: "मैं रिकवरी एजेंटों से निपटने के लिए यह गाइड साझा करना चाहता हूँ। यदि आप या आपका कोई परिचित उत्पीड़न का सामना कर रहा है, तो कृपया RBI लोकपाल को इसकी रिपोर्ट करने के लिए इन चरणों का पालन करें।"
-advisor_opportunity_en:   "Position yourself as a trusted advocate for your clients by providing guidance on navigating financial disputes and regulatory protections."
-advisor_opportunity_hi:   "वित्तीय विवादों और नियामक सुरक्षाओं को समझने के लिए मार्गदर्शन प्रदान करके अपने क्लाइंट्स के लिए एक विश्वसनीय सलाहकार के रूप में अपनी पहचान बनाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

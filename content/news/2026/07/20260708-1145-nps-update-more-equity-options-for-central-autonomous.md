@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान एसेट एलो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The government has expanded NPS equity options. If you are an employee of a central autonomous body, we should review your current allocation to see if shifting to a higher equity mix benefits your long-term goals."
-advisor_talking_point_hi: "सरकार ने NPS इक्विटी विकल्पों का विस्तार किया है। यदि आप एक केंद्रीय स्वायत्त निकाय के कर्मचारी हैं, तो हमें आपके वर्तमान एलोकेशन की समीक्षा करनी चाहिए ताकि यह देखा जा सके कि क्या उच्च इक्विटी मिक्स में शिफ्ट होना आपके दीर्घकालिक लक्ष्यों के लिए फायदेमंद है।"
-advisor_opportunity_en:   "Reach out to clients in central autonomous bodies to conduct an NPS portfolio review and align their asset allocation with their risk appetite."
-advisor_opportunity_hi:   "केंद्रीय स्वायत्त निकायों में कार्यरत क्लाइंट्स से संपर्क करें और NPS पोर्टफोलियो की समीक्षा करें ताकि उनके एसेट एलोकेशन को उनके रिस्क प्रोफाइल के अनुरूप बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

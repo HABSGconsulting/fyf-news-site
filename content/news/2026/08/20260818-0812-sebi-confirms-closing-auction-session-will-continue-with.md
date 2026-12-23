@@ -32,10 +32,6 @@ action_command_hi:  "Closing session के दौरान होने वा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that the Closing Auction Session is here to stay. If you trade actively, ensure your systems are optimized for this."
-advisor_talking_point_hi: "एक छोटी सी अपडेट कि Closing Auction Session जारी रहेगा। यदि आप active trading करते हैं, तो सुनिश्चित करें कि आपकी रणनीति इसके अनुकूल है।"
-advisor_opportunity_en:   "Use this to engage with active trader clients on their execution challenges and provide value-added insights on market structure."
-advisor_opportunity_hi:   "इसका उपयोग active trader क्लाइंट्स के साथ उनके execution की चुनौतियों पर चर्चा करने और बाजार संरचना पर बेहतर जानकारी देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

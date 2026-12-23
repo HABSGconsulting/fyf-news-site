@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the rupee sliding to 95.18, I am monitoring your international holdings. No immediate action is needed, but it's a good time to review your currency hedging strategy."
-advisor_talking_point_hi: "रुपये के 95.18 के स्तर पर आने के साथ, मैं आपकी इंटरनेशनल होल्डिंग्स पर नजर रख रहा हूँ। अभी किसी तत्काल कार्रवाई की आवश्यकता नहीं है, लेकिन यह आपकी करेंसी हेजिंग रणनीति की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Discuss the benefits of international diversification and the role of currency hedging in protecting returns during rupee volatility."
-advisor_opportunity_hi:   "इंटरनेशनल डाइवर्सिफिकेशन के लाभों और रुपये की अस्थिरता के दौरान रिटर्न की सुरक्षा में करेंसी हेजिंग की भूमिका पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

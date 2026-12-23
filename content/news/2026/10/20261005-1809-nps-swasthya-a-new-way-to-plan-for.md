@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा हेल्थ इंश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the launch of NPS Swasthya. It is an interesting integration of savings and insurance that could be a useful component of your retirement plan."
-advisor_talking_point_hi: "मैं आपको NPS Swasthya के लॉन्च के बारे में बताना चाहता हूँ। यह बचत और बीमा का एक दिलचस्प एकीकरण है जो आपके रिटायरमेंट प्लान का एक उपयोगी हिस्सा हो सकता है।"
-advisor_opportunity_en:   "Use this to conduct a 'Health-Wealth' review for your clients, identifying if they need to supplement their current insurance with this NPS feature."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के लिए 'हेल्थ-वेल्थ' समीक्षा करने के लिए करें, यह पहचानते हुए कि क्या उन्हें अपने मौजूदा बीमा को इस NPS फीचर के साथ पूरक करने की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

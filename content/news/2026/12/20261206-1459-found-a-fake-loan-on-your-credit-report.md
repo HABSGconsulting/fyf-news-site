@@ -33,10 +33,6 @@ action_command_hi:  "तुरंत अपनी क्रेडिट रि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this guide on handling identity theft. It's a good practice to check your credit report periodically to ensure no fraudulent loans are linked to your PAN."
-advisor_talking_point_hi: "मैं पहचान की चोरी (identity theft) से निपटने के लिए यह गाइड साझा करना चाहता था। समय-समय पर अपनी क्रेडिट रिपोर्ट चेक करना एक अच्छी आदत है ताकि यह सुनिश्चित हो सके कि आपके PAN से कोई फर्जी लोन नहीं जुड़ा है।"
-advisor_opportunity_en:   "Offer a 'Financial Health Check' to clients, helping them pull their credit reports and review them for errors as a value-add service."
-advisor_opportunity_hi:   "क्लाइंट्स को 'फाइनेंशियल हेल्थ चेक' की पेशकश करें, जिसमें आप उनकी क्रेडिट रिपोर्ट निकलवाने और गलतियों की समीक्षा करने में मदद करें, यह एक बेहतरीन वैल्यू-ऐड सर्विस है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

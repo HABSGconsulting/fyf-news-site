@@ -34,10 +34,6 @@ action_command_hi:  "ग्लोबल क्रिप्टो मार्क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the US Senate is moving forward with a revised crypto bill. While it's a US-specific development, it may influence global sentiment on digital assets."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि US सीनेट एक संशोधित क्रिप्टो बिल पर आगे बढ़ रही है। हालाँकि यह US-विशिष्ट घटनाक्रम है, लेकिन यह डिजिटल एसेट्स पर ग्लोबल सेंटीमेंट को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the risks of unregulated digital assets with clients who have shown interest in crypto."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ अनरेगुलेटेड डिजिटल एसेट्स के जोखिमों पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें जिन्होंने क्रिप्टो में रुचि दिखाई है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

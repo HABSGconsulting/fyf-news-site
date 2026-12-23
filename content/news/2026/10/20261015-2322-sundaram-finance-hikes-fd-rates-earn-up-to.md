@@ -33,10 +33,6 @@ action_command_hi:  "अपने फंड को लंबे समय के
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Sundaram Finance has increased their FD rates to 8%. If you have idle cash or are looking for a safe, fixed-income bucket, this is a good option to consider."
-advisor_talking_point_hi: "Sundaram Finance ने अपनी FD दरों को बढ़ाकर 8% कर दिया है। यदि आपके पास अतिरिक्त नकदी है या आप सुरक्षित और निश्चित आय वाला विकल्प देख रहे हैं, तो यह एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this to help clients optimize their cash allocation by moving idle savings into higher-yielding instruments."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनकी अतिरिक्त बचत को बेहतर रिटर्न वाले साधनों में निवेश करने के लिए प्रोत्साहित करने हेतु करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

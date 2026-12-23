@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक की FD दरों पर न
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed that bank credit growth is currently outpacing deposits. This suggests that banks will likely keep FD rates competitive to attract funds, which is good news for your fixed income allocation."
-advisor_talking_point_hi: "मैंने गौर किया है कि बैंकों में क्रेडिट ग्रोथ डिपॉजिट से अधिक है। इससे संकेत मिलता है कि बैंक फंड जुटाने के लिए FD दरों को प्रतिस्पर्धी बनाए रखेंगे, जो आपके फिक्स्ड इनकम एलोकेशन के लिए अच्छी खबर है।"
-advisor_opportunity_en:   "Use this to advise clients to lock in current FD rates if they have idle cash, as rates might peak soon."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सलाह देने के लिए करें कि यदि उनके पास खाली कैश है तो वे वर्तमान FD दरों को लॉक कर लें, क्योंकि दरें जल्द ही अपने उच्चतम स्तर पर हो सकती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

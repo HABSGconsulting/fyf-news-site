@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन विंडो बं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Juniper Green Energy IPO closes today. Given the 1% GMP, I suggest focusing on the company's long-term fundamentals rather than expecting quick listing gains."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Juniper Green Energy IPO आज बंद हो रहा है। 1% के GMP को देखते हुए, मेरा सुझाव है कि आप क्विक लिस्टिंग गेन की उम्मीद करने के बजाय कंपनी के लॉन्ग-टर्म फंडामेंटल्स पर ध्यान दें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between 'listing gains' and 'long-term value' in the renewable energy space."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को रिन्यूएबल एनर्जी स्पेस में 'लिस्टिंग गेन' और 'लॉन्ग-टर्म वैल्यू' के बीच का अंतर समझाने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

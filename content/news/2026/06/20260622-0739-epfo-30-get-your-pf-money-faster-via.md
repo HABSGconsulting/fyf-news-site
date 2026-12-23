@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your liquidity management—EPFO 3.0 will soon make PF withdrawals much faster via UPI."
-advisor_talking_point_hi: "आपकी लिक्विडिटी मैनेजमेंट के लिए अच्छी खबर है—EPFO 3.0 के आने से UPI के जरिए PF निकालना बहुत तेज हो जाएगा।"
-advisor_opportunity_en:   "Help your clients update their KYC on the EPFO portal to ensure they are ready for the new system."
-advisor_opportunity_hi:   "अपने क्लाइंट्स की EPFO पोर्टल पर KYC अपडेट करने में मदद करें ताकि वे नई प्रणाली के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

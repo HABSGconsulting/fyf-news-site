@@ -35,10 +35,6 @@ action_command_hi:  "पहली इंश्योरेंस कंपनी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a common pitfall with dual health insurance coverage. Ensure you coordinate your claims properly to avoid rejection during a medical emergency."
-advisor_talking_point_hi: "मैं आपको दो हेल्थ इंश्योरेंस पॉलिसी होने पर आने वाली एक आम समस्या के बारे में बताना चाहता था। मेडिकल इमरजेंसी के दौरान क्लेम रिजेक्शन से बचने के लिए सही तरीके से क्लेम कोऑर्डिनेट करना सुनिश्चित करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' health insurance coverage and ensure they have adequate, non-overlapping protection."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की हेल्थ इंश्योरेंस कवरेज की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके पास पर्याप्त और सही सुरक्षा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

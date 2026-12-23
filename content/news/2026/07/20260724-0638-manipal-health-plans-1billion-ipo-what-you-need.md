@@ -33,10 +33,6 @@ action_command_hi:  "प्राइस बैंड आने से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Manipal Health is planning a $1-billion IPO this month. We will review the DRHP once available to see if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Manipal Health इस महीने $1-billion का IPO लाने की तैयारी में है। हम DRHP आने के बाद इसकी समीक्षा करेंगे कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this upcoming IPO to discuss portfolio diversification into the healthcare sector with your clients."
-advisor_opportunity_hi:   "इस आने वाले IPO का उपयोग अपने क्लाइंट्स के साथ हेल्थकेयर सेक्टर में पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

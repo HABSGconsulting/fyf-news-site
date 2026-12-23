@@ -34,10 +34,6 @@ action_command_hi:  "कार्ड स्वाइप करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As you plan your festive shopping, please be cautious with 'No-Cost EMI' offers. They often carry hidden costs that can impact your monthly budget."
-advisor_talking_point_hi: "त्योहारी खरीदारी की योजना बनाते समय, 'नो-कॉस्ट EMI' ऑफर्स के प्रति सावधान रहें। इनमें अक्सर छिपे हुए खर्च होते हैं जो आपके मासिक बजट को प्रभावित कर सकते हैं।"
-advisor_opportunity_en:   "Educate clients on the importance of liquidity and avoiding high-interest debt for depreciating assets."
-advisor_opportunity_hi:   "ग्राहकों को लिक्विडिटी के महत्व और मूल्यह्रास वाली संपत्तियों के लिए उच्च-ब्याज वाले कर्ज से बचने के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

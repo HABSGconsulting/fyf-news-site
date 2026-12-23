@@ -35,10 +35,6 @@ action_command_hi:  "क्रमशः 15 और 31 दिसंबर की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we approach the end of the year, I want to ensure you are on track with your advance tax and filing obligations. Let's review your checklist this week."
-advisor_talking_point_hi: "जैसे-जैसे साल का अंत नजदीक आ रहा है, मैं यह सुनिश्चित करना चाहता हूँ कि आप अपने एडवांस टैक्स और फाइलिंग दायित्वों के साथ सही रास्ते पर हैं। आइए इस सप्ताह आपकी चेकलिस्ट की समीक्षा करें।"
-advisor_opportunity_en:   "Use this checklist to engage clients in a year-end financial review, which often leads to identifying new investment opportunities for the next quarter."
-advisor_opportunity_hi:   "इस चेकलिस्ट का उपयोग क्लाइंट्स के साथ साल के अंत की वित्तीय समीक्षा करने के लिए करें, जिससे अक्सर अगली तिमाही के लिए नए निवेश के अवसर मिलते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

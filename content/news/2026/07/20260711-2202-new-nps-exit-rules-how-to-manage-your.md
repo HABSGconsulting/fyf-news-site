@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा NPS विड्रॉल �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new NPS drawdown options which allow for more flexibility in your retirement income. It is a great way to balance immediate cash flow needs with long-term corpus growth."
-advisor_talking_point_hi: "मैं आपको NPS के नए drawdown विकल्पों के बारे में बताना चाहता था, जो आपकी रिटायरमेंट इनकम में अधिक लचीलापन देते हैं। यह आपकी तात्कालिक जरूरतों और लंबे समय के लिए corpus बढ़ाने के बीच संतुलन बनाने का एक अच्छा तरीका है।"
-advisor_opportunity_en:   "Use this update to initiate portfolio reviews for clients nearing retirement, helping them structure their NPS exit strategy alongside other fixed income assets."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रिव्यू शुरू करने के लिए करें जो रिटायरमेंट के करीब हैं, ताकि उन्हें अन्य fixed income एसेट्स के साथ अपनी NPS निकास रणनीति बनाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

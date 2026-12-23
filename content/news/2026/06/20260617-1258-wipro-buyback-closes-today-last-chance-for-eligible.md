@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपके पास Wipro के शेयर 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Wipro buyback window closes today. Eligible clients should decide promptly if they want to participate."
-advisor_talking_point_hi: "Wipro बायबैक विंडो आज बंद हो रही है। पात्र ग्राहकों को तुरंत निर्णय लेना चाहिए कि वे भाग लेना चाहते हैं या नहीं।"
-advisor_opportunity_en:   "Reach out to clients holding Wipro to ensure they are aware of the buyback deadline and have made an informed decision."
-advisor_opportunity_hi:   "Wipro रखने वाले ग्राहकों से संपर्क करें ताकि यह सुनिश्चित हो सके कि वे बायबैक की समय सीमा से अवगत हैं और एक सूचित निर्णय लिया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

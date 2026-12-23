@@ -33,10 +33,6 @@ action_command_hi:  "1 अगस्त को लॉन्च होने व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the new Lakshmi Yojana for your family members in Delhi. It is a good opportunity to ensure their KYC documents are updated for government benefit transfers."
-advisor_talking_point_hi: "मैं दिल्ली में रहने वाले आपके परिवार के सदस्यों के लिए नई लक्ष्मी योजना के बारे में बताना चाहता था। यह सुनिश्चित करने का एक अच्छा अवसर है कि सरकारी लाभ प्राप्त करने के लिए उनके KYC दस्तावेज अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients organize their family's financial documentation, which often leads to deeper discussions about household financial planning."
-advisor_opportunity_hi:   "इसे एक ऐसे अवसर के रूप में उपयोग करें जिससे आप ग्राहकों को उनके परिवार के वित्तीय दस्तावेजों को व्यवस्थित करने में मदद कर सकें, जिससे अक्सर घरेलू वित्तीय योजना पर गहरी चर्चा होती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

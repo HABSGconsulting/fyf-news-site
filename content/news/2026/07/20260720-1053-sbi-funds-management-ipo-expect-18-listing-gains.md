@@ -34,10 +34,6 @@ action_command_hi:  "अपने मूल निवेश लक्ष्य �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the SBI Funds Management listing tomorrow, if you were allotted shares, consider if this fits your long-term portfolio or if you prefer to book the listing gains."
-advisor_talking_point_hi: "कल SBI Funds Management की लिस्टिंग के साथ, यदि आपको शेयर अलॉट हुए हैं, तो विचार करें कि क्या यह आपके लॉन्ग-टर्म पोर्टफोलियो में फिट बैठता है या आप लिस्टिंग गेन बुक करना पसंद करेंगे।"
-advisor_opportunity_en:   "Contact IPO allottees to discuss re-investing listing gains into systematic SIPs for long-term wealth creation."
-advisor_opportunity_hi:   "IPO अलॉटीज़ से संपर्क करें और लिस्टिंग गेन को लॉन्ग-टर्म वेल्थ क्रिएशन के लिए सिस्टमैटिक SIP में फिर से निवेश करने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

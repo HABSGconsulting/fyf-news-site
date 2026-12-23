@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this case study on tax penalties. It highlights why maintaining clean, timely tax records is essential to avoid unnecessary legal hassles."
-advisor_talking_point_hi: "मैं टैक्स जुर्माने पर यह केस स्टडी आपके साथ साझा करना चाहता हूँ। यह बताता है कि अनावश्यक कानूनी परेशानियों से बचने के लिए साफ और समय पर टैक्स रिकॉर्ड रखना कितना जरूरी है।"
-advisor_opportunity_en:   "Use this to remind clients to share their Form 16 and investment proofs early to ensure timely ITR filing."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को याद दिलाने के लिए करें कि वे समय पर ITR फाइलिंग सुनिश्चित करने के लिए अपना Form 16 और निवेश के प्रमाण जल्दी साझा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

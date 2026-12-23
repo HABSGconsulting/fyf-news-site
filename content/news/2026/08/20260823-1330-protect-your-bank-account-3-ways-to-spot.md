@@ -34,10 +34,6 @@ action_command_hi:  "अपने फोन सेटिंग्स में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this quick guide on identifying SMS scams to ensure your digital banking remains secure."
-advisor_talking_point_hi: "मैं आपके साथ SMS स्कैम को पहचानने के लिए यह गाइड साझा करना चाहता था ताकि आपकी डिजिटल बैंकिंग सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to educate clients on digital hygiene."
-advisor_opportunity_hi:   "इसे डिजिटल सुरक्षा के प्रति ग्राहकों को जागरूक करने और विश्वास बढ़ाने के लिए एक माध्यम के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

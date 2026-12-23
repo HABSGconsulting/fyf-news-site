@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में fi
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Bajaj Finserv's Q1 results highlight the continued strength of the consumer finance segment. It remains a key component for portfolios focused on domestic consumption."
-advisor_talking_point_hi: "Bajaj Finserv के Q1 नतीजे consumer finance सेगमेंट की निरंतर मजबूती को दर्शाते हैं। यह घरेलू खपत पर केंद्रित पोर्टफोलियो के लिए एक महत्वपूर्ण घटक बना हुआ है।"
-advisor_opportunity_en:   "Use this to discuss the resilience of well-capitalized NBFCs with clients concerned about credit growth."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ well-capitalized NBFCs के लचीलेपन पर चर्चा करने के लिए करें जो credit growth को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

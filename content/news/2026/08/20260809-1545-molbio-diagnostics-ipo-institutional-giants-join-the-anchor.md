@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन का निर्ण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that institutional interest in the Molbio Diagnostics IPO is strong, which is a positive signal for the issue. If you are considering this for your portfolio, let's review the valuation metrics together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Molbio Diagnostics IPO में संस्थागत निवेशकों की रुचि काफी मजबूत है, जो एक सकारात्मक संकेत है। यदि आप इसे अपने पोर्टफोलियो में शामिल करने पर विचार कर रहे हैं, तो आइए इसके वैल्यूएशन मेट्रिक्स पर चर्चा करें।"
-advisor_opportunity_en:   "Use this institutional backing to initiate a conversation with clients about the importance of anchor investor confidence in IPO selection."
-advisor_opportunity_hi:   "इस संस्थागत समर्थन का उपयोग अपने क्लाइंट्स के साथ IPO चयन में एंकर निवेशकों के भरोसे के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

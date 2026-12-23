@@ -33,10 +33,6 @@ action_command_hi:  "खरीदने से पहले अपने नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to mention the bonus issue for Fredun Pharma. Please remember that bonus shares are a corporate action and not a source of additional wealth."
-advisor_talking_point_hi: "मैं फ्रेडुन फार्मा के बोनस इश्यू के बारे में बताना चाहता था। कृपया याद रखें कि बोनस शेयर एक कॉर्पोरेट एक्शन है, न कि अतिरिक्त संपत्ति का स्रोत।"
-advisor_opportunity_en:   "Educate clients on how bonus issues work to prevent them from chasing stocks purely for corporate actions."
-advisor_opportunity_hi:   "क्लाइंट्स को शिक्षित करें कि बोनस इश्यू कैसे काम करते हैं ताकि वे केवल कॉर्पोरेट एक्शन के लिए स्टॉक्स के पीछे न भागें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

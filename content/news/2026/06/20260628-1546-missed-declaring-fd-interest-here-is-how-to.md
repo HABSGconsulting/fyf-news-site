@@ -34,10 +34,6 @@ action_command_hi:  "अपने Form 26AS और AIS की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you missed declaring FD interest in your previous returns, you can rectify it via ITR-U. It is better to self-correct now to avoid potential scrutiny or penalties later."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आप अपने पिछले रिटर्न में FD पर मिले ब्याज को दिखाना भूल गए हैं, तो आप ITR-U के माध्यम से इसे ठीक कर सकते हैं। भविष्य में किसी भी जांच या जुर्माने से बचने के लिए अभी इसे ठीक करना बेहतर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's AIS/TIS and ensure their tax filings are accurate, building trust through proactive compliance support."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के AIS/TIS की समीक्षा करने के लिए एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनका टैक्स फाइलिंग सटीक है, जिससे सक्रिय अनुपालन सहायता के माध्यम से विश्वास बढ़ेगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

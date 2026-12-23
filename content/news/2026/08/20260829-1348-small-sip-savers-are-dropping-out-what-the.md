@@ -32,10 +32,6 @@ action_command_hi:  "बाजार के उतार-चढ़ाव की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed data showing a decline in small SIP accounts; it is a good reminder to stay focused on your long-term goals despite broader market trends."
-advisor_talking_point_hi: "मैंने देखा कि डेटा छोटे SIP खातों में गिरावट दिखा रहा है; यह आपके दीर्घकालिक लक्ष्यों पर ध्यान केंद्रित रखने की याद दिलाने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this to educate clients on the power of compounding and the importance of not stopping SIPs during minor financial stress."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को कंपाउंडिंग की शक्ति और मामूली वित्तीय तनाव के दौरान SIP न रोकने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

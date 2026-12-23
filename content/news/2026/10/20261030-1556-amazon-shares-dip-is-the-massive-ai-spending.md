@@ -33,10 +33,6 @@ action_command_hi:  "अपने international portfolio allocation की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Amazon shares due to their heavy AI investment plans. While the short-term dip is concerning, it is important to focus on the long-term growth potential of their AWS division."
-advisor_talking_point_hi: "मैं Amazon के शेयरों में हालिया अस्थिरता के बारे में बताना चाहता था, जो उनके भारी AI निवेश प्लान के कारण है। हालांकि अल्पकालिक गिरावट चिंताजनक है, लेकिन उनके AWS डिवीजन की दीर्घकालिक विकास क्षमता पर ध्यान केंद्रित करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of geographic diversification and the role of international funds in a balanced portfolio."
-advisor_opportunity_hi:   "इसे एक संतुलित portfolio में भौगोलिक विविधीकरण (geographic diversification) और international fund की भूमिका पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

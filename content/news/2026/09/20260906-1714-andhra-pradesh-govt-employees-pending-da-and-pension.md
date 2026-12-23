@@ -33,10 +33,6 @@ action_command_hi:  "अपनी आने वाली DA एरियर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our clients in the Andhra Pradesh state sector; the release of DA arrears is a great opportunity to top up your SIPs or clear high-interest debt."
-advisor_talking_point_hi: "आंध्र प्रदेश राज्य क्षेत्र के हमारे क्लाइंट्स के लिए अच्छी खबर है; DA एरियर का भुगतान आपके SIP को बढ़ाने या महंगे कर्ज को चुकाने का एक शानदार अवसर है।"
-advisor_opportunity_en:   "Reach out to state employee clients to help them allocate their DA arrears into tax-efficient investment vehicles."
-advisor_opportunity_hi:   "राज्य सरकार के कर्मचारी क्लाइंट्स से संपर्क करें और उन्हें उनके DA एरियर को टैक्स-एफिशिएंट निवेश विकल्पों में लगाने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

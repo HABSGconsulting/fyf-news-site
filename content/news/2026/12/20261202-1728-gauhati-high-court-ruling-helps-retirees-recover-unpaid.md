@@ -32,10 +32,6 @@ action_command_hi:  "अपने कानूनी सलाहकार स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent legal development regarding pension dues. If you or someone in your family is facing issues with withheld pension payments, this Gauhati High Court ruling provides a clearer legal path for recovery."
-advisor_talking_point_hi: "मैं पेंशन बकाया से जुड़ा एक महत्वपूर्ण कानूनी अपडेट साझा करना चाहता था। यदि आप या आपके परिवार में कोई रुकी हुई पेंशन को लेकर परेशान है, तो गुवाहाटी हाई कोर्ट का यह फैसला रिकवरी के लिए एक स्पष्ट कानूनी रास्ता प्रदान करता है।"
-advisor_opportunity_en:   "Use this update to build trust with retired clients by proactively identifying those with pension grievances and guiding them toward appropriate legal counsel."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग रिटायर्ड क्लाइंट्स के साथ विश्वास बनाने के लिए करें। उन क्लाइंट्स की पहचान करें जिन्हें पेंशन संबंधी शिकायतें हैं और उन्हें सही कानूनी सलाह की दिशा में मार्गदर्शन करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

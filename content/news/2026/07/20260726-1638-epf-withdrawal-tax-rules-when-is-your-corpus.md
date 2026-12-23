@@ -33,10 +33,6 @@ action_command_hi:  "अनावश्यक टैक्स कटौती �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are considering an EPF withdrawal, please check your service tenure first. Withdrawing before 5 years can lead to TDS and tax complications."
-advisor_talking_point_hi: "यदि आप EPF निकासी पर विचार कर रहे हैं, तो कृपया पहले अपनी सेवा अवधि की जांच कर लें। 5 साल से पहले निकासी करने पर TDS और टैक्स संबंधी जटिलताएं हो सकती हैं।"
-advisor_opportunity_en:   "Advise clients to avoid premature EPF withdrawals to preserve their retirement corpus and suggest liquid funds for short-term cash needs instead."
-advisor_opportunity_hi:   "क्लाइंट्स को रिटायरमेंट कॉर्पस सुरक्षित रखने के लिए समय से पहले EPF निकासी से बचने की सलाह दें और अल्पकालिक नकदी जरूरतों के लिए लिक्विड फंड का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

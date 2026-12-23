@@ -32,10 +32,6 @@ action_command_hi:  "अपने ITR फाइलिंग के दौरा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the tax department is strictly scrutinizing Section 10(14)(i) claims. Please ensure you have all your expense documentation ready before we finalize your ITR."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आयकर विभाग Section 10(14)(i) के दावों की सख्ती से जांच कर रहा है। कृपया सुनिश्चित करें कि आपके पास अपने सभी खर्चों के दस्तावेज तैयार हैं, ताकि हम आपका ITR अंतिम रूप दे सकें।"
-advisor_opportunity_en:   "Offer a tax-filing review service to clients to ensure they are claiming all eligible exemptions correctly and avoiding potential audit risks."
-advisor_opportunity_hi:   "ग्राहकों को टैक्स-फाइलिंग समीक्षा सेवा प्रदान करें ताकि यह सुनिश्चित हो सके कि वे सभी पात्र छूटों का सही दावा कर रहे हैं और संभावित ऑडिट जोखिमों से बच रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "बोली लगाने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Deepa Jewellers has successfully raised anchor capital, which is a positive signal for the upcoming IPO."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Deepa Jewellers ने सफलतापूर्वक एंकर कैपिटल जुटा लिया है, जो आगामी IPO के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss IPO allocation strategies with clients interested in primary market listings."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ IPO आवंटन रणनीतियों पर चर्चा करने के लिए करें जो प्राइमरी मार्केट लिस्टिंग में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

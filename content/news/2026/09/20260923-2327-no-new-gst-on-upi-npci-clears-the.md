@@ -34,10 +34,6 @@ action_command_hi:  "बिना किसी अतिरिक्त टै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing this update to clarify that there is no GST on UPI transactions for merchants, putting to rest any concerns about digital payment costs."
-advisor_talking_point_hi: "मैं यह अपडेट साझा कर रहा हूँ ताकि यह स्पष्ट हो सके कि व्यापारियों के लिए UPI लेनदेन पर कोई GST नहीं है, जिससे डिजिटल भुगतान की लागत को लेकर सभी चिंताएं दूर हो जाएं।"
-advisor_opportunity_en:   "Use this to build trust with your MSME clients by proactively providing accurate regulatory updates."
-advisor_opportunity_hi:   "अपने MSME क्लाइंट्स के साथ विश्वास बनाने के लिए इसका उपयोग करें और उन्हें समय रहते सटीक रेगुलेटरी अपडेट्स प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

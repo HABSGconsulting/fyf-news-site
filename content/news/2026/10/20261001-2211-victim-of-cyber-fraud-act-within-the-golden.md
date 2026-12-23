@@ -36,10 +36,6 @@ action_command_hi:  "तुरंत नेशनल साइबर क्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this critical update on cyber fraud. Please ensure you have the 1930 helpline saved, as acting within the 'golden hour' is the best defense for your capital."
-advisor_talking_point_hi: "मैं साइबर फ्रॉड से जुड़ी यह महत्वपूर्ण जानकारी साझा करना चाहता था। कृपया 1930 हेल्पलाइन नंबर सेव रखें, क्योंकि 'गोल्डन आवर' में की गई कार्रवाई ही आपकी पूंजी को बचाने का सबसे प्रभावी तरीका है।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to educate clients on digital hygiene and secure banking practices, reinforcing your role as a holistic financial guardian."
-advisor_opportunity_hi:   "इसे एक ट्रस्ट-बिल्डिंग टूल के रूप में उपयोग करें। ग्राहकों को डिजिटल सुरक्षा और बैंकिंग सावधानियों के बारे में शिक्षित करें, जिससे एक भरोसेमंद वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

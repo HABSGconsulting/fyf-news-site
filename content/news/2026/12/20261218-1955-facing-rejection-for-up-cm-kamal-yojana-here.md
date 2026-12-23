@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक पोर्टल पर जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your family members are applying for the UP CM Kamal Yojana, please ensure all documents are verified to avoid rejection. Let me know if you need help navigating the portal."
-advisor_talking_point_hi: "यदि आप या आपके परिवार के सदस्य UP CM कमल योजना के लिए आवेदन कर रहे हैं, तो कृपया सुनिश्चित करें कि सभी दस्तावेज सही हैं ताकि रिजेक्शन से बचा जा सके। यदि आपको पोर्टल का उपयोग करने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "This is a great touchpoint to build trust with clients by assisting them with administrative and government-related financial tasks."
-advisor_opportunity_hi:   "यह क्लाइंट्स के साथ प्रशासनिक और सरकारी वित्तीय कार्यों में सहायता करके विश्वास बनाने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

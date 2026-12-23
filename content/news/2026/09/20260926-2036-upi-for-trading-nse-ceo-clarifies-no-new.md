@@ -35,10 +35,6 @@ action_command_hi:  "अपने ब्रोकर का लेटेस्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify the recent news regarding UPI MDR. It is not a government-mandated cost, so watch out for any individual broker announcements regarding transaction fees."
-advisor_talking_point_hi: "मैं UPI MDR से जुड़ी हालिया खबरों पर स्पष्टता देना चाहता था। यह सरकार द्वारा अनिवार्य किया गया कोई खर्च नहीं है, इसलिए अपने ब्रोकर द्वारा ट्रांजैक्शन फीस को लेकर की जाने वाली किसी भी घोषणा पर नजर रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's current brokerage plan and ensure they are on the most cost-effective platform."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के मौजूदा ब्रोकरेज प्लान की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि वे सबसे किफायती प्लेटफॉर्म का उपयोग कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

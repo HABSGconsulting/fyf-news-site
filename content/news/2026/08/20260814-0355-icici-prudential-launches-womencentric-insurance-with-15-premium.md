@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी निर्णय लेने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a new women-centric insurance plan from ICICI Prudential that offers a 15% premium discount and flexibility during pregnancy. It might be worth reviewing if this aligns better with your current protection needs."
-advisor_talking_point_hi: "मैं आपको ICICI Prudential के नए महिला-केंद्रित इंश्योरेंस प्लान के बारे में बताना चाहता था, जिसमें 15% प्रीमियम डिस्काउंट और प्रेगनेंसी के दौरान भुगतान में लचीलापन मिलता है। यदि आप अपनी इंश्योरेंस जरूरतों की समीक्षा कर रही हैं, तो यह एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this product launch to initiate a conversation with female clients about their life-stage insurance requirements and potential gaps in their current coverage."
-advisor_opportunity_hi:   "इस प्रोडक्ट लॉन्च का उपयोग अपनी महिला क्लाइंट्स के साथ उनके जीवन के विभिन्न चरणों की इंश्योरेंस जरूरतों और वर्तमान कवर में किसी भी कमी पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

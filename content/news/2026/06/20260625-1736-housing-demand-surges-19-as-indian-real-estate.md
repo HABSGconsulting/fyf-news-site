@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the strong momentum in the housing sector, which grew by 19% last quarter. This reflects solid domestic demand that could benefit your real estate-linked holdings."
-advisor_talking_point_hi: "मैं आपका ध्यान हाउसिंग सेक्टर की मजबूती की ओर दिलाना चाहता हूं, जिसमें पिछली तिमाही में 19% की वृद्धि हुई है। यह मजबूत घरेलू मांग को दर्शाता है, जो आपके रियल एस्टेट से जुड़े निवेशों के लिए सकारात्मक हो सकती है।"
-advisor_opportunity_en:   "Use this data to discuss the resilience of the Indian economy with clients and review their sector-specific exposure in equity portfolios."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स के साथ भारतीय अर्थव्यवस्था की मजबूती पर चर्चा करने और उनके इक्विटी पोर्टफोलियो में सेक्टर-विशिष्ट एक्सपोजर की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

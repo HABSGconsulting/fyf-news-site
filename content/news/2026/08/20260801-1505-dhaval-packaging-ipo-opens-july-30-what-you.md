@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Dhaval Packaging is launching its IPO on July 30. If you are tracking SME listings, please review the RHP details carefully."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Dhaval Packaging का IPO 30 जुलाई को आ रहा है। यदि आप SME लिस्टिंग पर नज़र रख रहे हैं, तो कृपया इसके RHP विवरणों को ध्यान से देखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk-adjusted returns in the SME IPO space with your HNI clients."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ SME IPO स्पेस में रिस्क-एडजस्टेड रिटर्न पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

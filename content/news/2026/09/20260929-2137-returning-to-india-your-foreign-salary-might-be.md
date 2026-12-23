@@ -32,10 +32,6 @@ action_command_hi:  "भारत लौटने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are planning to move back to India, your foreign salary may become taxable here. Let's review your tax residency status to ensure you are prepared."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आप भारत वापस आने की योजना बना रहे हैं, तो आपकी विदेशी सैलरी पर यहाँ टैक्स लग सकता है। आइए आपके टैक्स रेजिडेंसी स्टेटस की समीक्षा करें ताकि आप पूरी तरह तैयार रहें।"
-advisor_opportunity_en:   "Use this to offer tax planning services for returning NRIs, focusing on DTAA optimization and asset restructuring."
-advisor_opportunity_hi:   "इसका उपयोग भारत लौट रहे NRI के लिए टैक्स प्लानिंग सेवाएं देने के लिए करें, जिसमें DTAA ऑप्टिमाइजेशन और एसेट रीस्ट्रक्चरिंग पर ध्यान दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

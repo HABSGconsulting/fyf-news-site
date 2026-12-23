@@ -33,10 +33,6 @@ action_command_hi:  "रिटर्न जमा करने से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the ITR filing deadline approaching, I wanted to remind you to double-check your ITR-3/4 schedules. Please ensure your TDS credits match your AIS to avoid any scrutiny."
-advisor_talking_point_hi: "ITR फाइल करने की समय सीमा नजदीक है, मैं आपको याद दिलाना चाहता था कि आप अपने ITR-3/4 शेड्यूल को दोबारा जांच लें। कृपया सुनिश्चित करें कि आपका TDS क्रेडिट आपके AIS से मेल खाता है ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Offer a tax-filing review service to your clients to ensure compliance and build trust during the tax season."
-advisor_opportunity_hi:   "टैक्स सीजन के दौरान क्लाइंट्स को कंप्लायंस सुनिश्चित करने और विश्वास बनाने के लिए टैक्स-फाइलिंग रिव्यू सर्विस प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

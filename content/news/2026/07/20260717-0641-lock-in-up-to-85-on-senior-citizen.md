@@ -34,10 +34,6 @@ action_command_hi:  "नई FD खोलने या पुरानी को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that even with the current rate environment, there are still banks offering attractive FD rates for senior citizens. It is a good time to review your fixed income allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि वर्तमान ब्याज दर के माहौल के बावजूद, अभी भी कई बैंक सीनियर सिटीजन्स के लिए आकर्षक FD दरें दे रहे हैं। अपने फिक्स्ड इनकम एलोकेशन की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this to help senior clients optimize their cash reserves and ensure they are not settling for lower rates at their primary bank."
-advisor_opportunity_hi:   "इसका उपयोग सीनियर क्लाइंट्स को उनके कैश रिजर्व को ऑप्टिमाइज़ करने में मदद करने के लिए करें, ताकि वे अपने प्राइमरी बैंक में कम ब्याज दर पर समझौता न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

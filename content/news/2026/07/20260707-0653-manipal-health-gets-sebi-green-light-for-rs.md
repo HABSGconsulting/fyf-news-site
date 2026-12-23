@@ -34,10 +34,6 @@ action_command_hi:  "IPO की आधिकारिक लॉन्च ता�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Manipal Health has received SEBI approval for its upcoming IPO. It's a significant development in the healthcare space that we should keep on our radar for potential allocation."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Manipal Health को अपने आगामी IPO के लिए SEBI से मंजूरी मिल गई है। यह हेल्थकेयर सेक्टर में एक महत्वपूर्ण घटना है, जिस पर हमें संभावित निवेश के लिए नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this news to initiate discussions with clients about their healthcare sector exposure and prepare them for upcoming IPO opportunities."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ हेल्थकेयर सेक्टर में उनके एक्सपोजर पर चर्चा शुरू करने और उन्हें आगामी IPO अवसरों के लिए तैयार करने में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

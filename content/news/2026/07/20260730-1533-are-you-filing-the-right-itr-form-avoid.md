@@ -32,10 +32,6 @@ action_command_hi:  "अपना ITR फॉर्म चुनने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that choosing the wrong ITR form is a common cause for tax notices. Let's review your income sources together to ensure we pick the correct form this year."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि गलत ITR फॉर्म चुनना टैक्स नोटिस मिलने का एक सामान्य कारण है। आइए आपकी आय के स्रोतों की समीक्षा करें ताकि हम इस साल सही फॉर्म चुन सकें।"
-advisor_opportunity_en:   "Use this as an opportunity to provide a 'Tax Health Check' for clients, ensuring their ITR filing is error-free and tax-efficient."
-advisor_opportunity_hi:   "इसे ग्राहकों के लिए 'टैक्स हेल्थ चेक' प्रदान करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनकी ITR फाइलिंग त्रुटि-मुक्त और कर-कुशल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

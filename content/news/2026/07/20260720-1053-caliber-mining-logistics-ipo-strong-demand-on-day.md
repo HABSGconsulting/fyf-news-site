@@ -34,10 +34,6 @@ action_command_hi:  "21 जुलाई को इश्यू बंद हो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Caliber Mining & Logistics IPO is seeing strong interest. If you are tracking this for a potential listing gain, ensure you have completed your application before the deadline."
-advisor_talking_point_hi: "Caliber Mining & Logistics IPO में काफी दिलचस्पी देखी जा रही है। यदि आप संभावित लिस्टिंग गेन के लिए इस पर नजर रख रहे हैं, तो सुनिश्चित करें कि आपने समय सीमा से पहले अपना आवेदन पूरा कर लिया है।"
-advisor_opportunity_en:   "Advise clients on the risks of chasing listing gains based solely on GMP trends."
-advisor_opportunity_hi:   "क्लाइंट्स को केवल GMP ट्रेंड्स के आधार पर लिस्टिंग गेन के पीछे भागने के जोखिमों के बारे में सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

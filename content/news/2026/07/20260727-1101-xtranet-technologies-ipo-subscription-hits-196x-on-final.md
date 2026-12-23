@@ -33,10 +33,6 @@ action_command_hi:  "अपने आवेदन की स्थिति ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Xtranet Technologies IPO has seen decent interest. If you have applied, we will monitor the allotment status closely."
-advisor_talking_point_hi: "Xtranet Technologies IPO में ठीक-ठाक रुचि देखी गई है। यदि आपने आवेदन किया है, तो हम अलॉटमेंट स्टेटस पर बारीकी से नजर रखेंगे।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between subscription numbers and long-term business value."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सब्सक्राइबशन नंबर और लॉन्ग-टर्म बिजनेस वैल्यू के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्रिप्शन के लिए ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Horizon Industrial Parks IPO is currently in its second day. It is a large issue focused on debt reduction, which may appeal to your long-term infrastructure allocation."
-advisor_talking_point_hi: "Horizon Industrial Parks का IPO अभी दूसरे दिन में है। यह कर्ज कम करने पर केंद्रित एक बड़ा इश्यू है, जो आपके दीर्घकालिक इंफ्रास्ट्रक्चर आवंटन के लिए उपयुक्त हो सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the role of industrial real estate in a diversified long-term portfolio."
-advisor_opportunity_hi:   "इसका उपयोग एक विविध दीर्घकालिक पोर्टफोलियो में औद्योगिक रियल एस्टेट की भूमिका पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

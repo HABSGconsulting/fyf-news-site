@@ -34,10 +34,6 @@ action_command_hi:  "अपनी संभावित टैक्स दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reaching out regarding the new FAST-DS scheme. If you have any foreign assets that were previously undisclosed, we should review your tax position to avoid future penalties."
-advisor_talking_point_hi: "मैं नई FAST-DS स्कीम के संबंध में आपसे संपर्क कर रहा हूँ। यदि आपके पास कोई ऐसी विदेशी संपत्ति है जिसका पहले खुलासा नहीं किया गया था, तो हमें भविष्य के दंड से बचने के लिए आपकी टैक्स स्थिति की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients to offer tax planning services and ensure their foreign asset disclosures are compliant with the new scheme."
-advisor_opportunity_hi:   "HNI क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें टैक्स प्लानिंग सेवाएं प्रदान की जा सकें और यह सुनिश्चित किया जा सके कि उनकी विदेशी संपत्ति का खुलासा नई स्कीम के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "ऑर्डर देने से पहले हमे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that some US-focused ETFs are trading at high premiums. Please check the NAV before making any fresh purchases to avoid unnecessary costs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कुछ US-फोकस्ड ETFs अभी ऊंचे प्रीमियम पर ट्रेड कर रहे हैं। अनावश्यक लागत से बचने के लिए कोई भी नई खरीदारी करने से पहले कृपया NAV जरूर चेक कर लें।"
-advisor_opportunity_en:   "Use this as an educational touchpoint to explain the difference between NAV and market price to your clients, reinforcing your role as a prudent advisor."
-advisor_opportunity_hi:   "इसे एक शैक्षिक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को NAV और मार्केट प्राइस के बीच का अंतर समझाएं, जिससे एक समझदार सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

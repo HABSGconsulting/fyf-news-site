@@ -34,10 +34,6 @@ action_command_hi:  "अपने रिस्क लेने की क्ष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm flagging the Shree Balaji Textiles SME IPO for your awareness. Please note the high minimum investment of Rs 2.8 lakh and the inherent risks of the SME segment."
-advisor_talking_point_hi: "मैं आपको Shree Balaji Textiles SME IPO के बारे में सूचित करना चाहता था। कृपया ध्यान दें कि इसमें 2.8 लाख रुपये का न्यूनतम निवेश है और SME सेगमेंट में जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between SME and mainboard IPO risks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME और मेनबोर्ड IPO के जोखिमों के बीच अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

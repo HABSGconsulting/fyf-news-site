@@ -32,10 +32,6 @@ action_command_hi:  "अपने पेंशन खाते में क्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our retired clients in Kolkata; the state government is releasing 50% of your DR arrears. Please check your bank statements to confirm the receipt of funds."
-advisor_talking_point_hi: "कोलकाता में हमारे सेवानिवृत्त क्लाइंट्स के लिए अच्छी खबर है; राज्य सरकार आपके DR एरियर का 50% जारी कर रही है। कृपया फंड प्राप्त होने की पुष्टि के लिए अपने बैंक स्टेटमेंट की जांच करें।"
-advisor_opportunity_en:   "Reach out to retired clients receiving this windfall to discuss reinvesting the surplus into safe, income-generating instruments like Senior Citizen Savings Schemes or debt mutual funds."
-advisor_opportunity_hi:   "इस अतिरिक्त राशि को प्राप्त करने वाले सेवानिवृत्त क्लाइंट्स से संपर्क करें और उन्हें इस सरप्लस को सीनियर सिटीजन सेविंग्स स्कीम या डेट mutual fund जैसे सुरक्षित आय-सृजन साधनों में निवेश करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

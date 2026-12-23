@@ -33,10 +33,6 @@ action_command_hi:  "रजिस्ट्रार की वेबसाइट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The allotment for Lumino Industries is expected today. I will keep you updated on the listing performance."
-advisor_talking_point_hi: "Lumino Industries का अलॉटमेंट आज आने की उम्मीद है। मैं आपको लिस्टिंग परफॉरमेंस के बारे में अपडेट देता रहूँगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss portfolio rebalancing if the client receives a significant allotment."
-advisor_opportunity_hi:   "यदि क्लाइंट को बड़ी मात्रा में अलॉटमेंट मिलता है, तो इसे पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

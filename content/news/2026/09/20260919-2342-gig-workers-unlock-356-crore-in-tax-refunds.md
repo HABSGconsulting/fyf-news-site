@@ -35,10 +35,6 @@ action_command_hi:  "अपना Form 26AS और AIS चेक करें �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight how gig platforms are helping partners with ITR filing. It is a great reminder for all our clients to ensure their TDS and tax filings are up to date to claim potential refunds."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कैसे गिग प्लेटफॉर्म्स अपने पार्टनर्स को ITR फाइल करने में मदद कर रहे हैं। यह हम सभी के लिए एक रिमाइंडर है कि अपने TDS और टैक्स फाइलिंग को अपडेट रखें ताकि रिफंड का लाभ मिल सके।"
-advisor_opportunity_en:   "Use this as a conversation starter with young professionals or gig-economy clients to emphasize the importance of tax compliance and financial planning."
-advisor_opportunity_hi:   "इसे युवा प्रोफेशनल्स या गिग-इकोनॉमी क्लाइंट्स के साथ बातचीत शुरू करने के लिए उपयोग करें ताकि उन्हें टैक्स अनुपालन और वित्तीय योजना के महत्व के बारे में समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to remind you that the ITR filing deadline for those under Section 92E is November 30. Please ensure your documentation is ready so we can file on time."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि Section 92E के अंतर्गत आने वाले करदाताओं के लिए ITR फाइल करने की अंतिम तिथि 30 नवंबर है। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि हम समय पर फाइलिंग कर सकें।"
-advisor_opportunity_en:   "Proactively reach out to your business owner clients to ensure their transfer pricing audits are completed, preventing last-minute filing stress."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि यह सुनिश्चित हो सके कि उनके ट्रांसफर प्राइसिंग ऑडिट पूरे हो गए हैं और अंतिम समय की भागदौड़ से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

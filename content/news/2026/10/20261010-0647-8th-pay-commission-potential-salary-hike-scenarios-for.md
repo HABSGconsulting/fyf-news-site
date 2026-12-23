@@ -33,10 +33,6 @@ action_command_hi:  "अपने वित्तीय लक्ष्यों
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the potential 8th Pay Commission developments. If this leads to a salary hike, it would be a great opportunity to step up your monthly SIPs to accelerate your long-term wealth creation."
-advisor_talking_point_hi: "मैं 8th Pay Commission से जुड़ी संभावित खबरों की ओर आपका ध्यान आकर्षित करना चाहता था। यदि इससे वेतन में वृद्धि होती है, तो यह आपके लिए अपनी मासिक SIP राशि बढ़ाने का एक अच्छा अवसर होगा ताकि आप अपने दीर्घकालिक लक्ष्यों को तेजी से पूरा कर सकें।"
-advisor_opportunity_en:   "Use this news to initiate a 'financial health check' with salaried clients. Discuss how a potential salary hike can be used to optimize their debt-to-income ratio or boost their retirement corpus via NPS."
-advisor_opportunity_hi:   "इस खबर का उपयोग वेतनभोगी ग्राहकों के साथ 'वित्तीय स्वास्थ्य जांच' शुरू करने के लिए करें। चर्चा करें कि कैसे संभावित वेतन वृद्धि का उपयोग उनके ऋण-आय अनुपात को अनुकूलित करने या NPS के माध्यम से उनके सेवानिवृत्ति कोष को बढ़ाने के लिए किया जा सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

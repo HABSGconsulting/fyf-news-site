@@ -32,10 +32,6 @@ action_command_hi:  "अपने निवेश के नजरिए की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Q1 results for Jubilant Pharmova. While revenue grew, the sharp drop in profitability warrants a closer look at their cost structure."
-advisor_talking_point_hi: "मैं Jubilant Pharmova के Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता हूँ। हालांकि रेवेन्यू बढ़ा है, लेकिन मुनाफे में भारी गिरावट के कारण हमें कंपनी के खर्चों और मार्जिन पर बारीकी से नजर रखनी होगी।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a portfolio health check for clients holding pharma stocks to ensure sector allocation remains balanced."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के लिए करें जिनके पास फार्मा स्टॉक्स हैं, ताकि सेक्टर एलोकेशन संतुलित बना रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

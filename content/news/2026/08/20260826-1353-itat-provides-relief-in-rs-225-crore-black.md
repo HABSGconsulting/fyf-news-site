@@ -33,10 +33,6 @@ action_command_hi:  "Black Money Act के तहत टैक्स संब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This recent ITAT ruling highlights how crucial it is to keep clear documentation for any foreign financial transactions. Let's ensure your records are up to date."
-advisor_talking_point_hi: "ITAT का यह हालिया फैसला बताता है कि किसी भी विदेशी वित्तीय लेनदेन के लिए स्पष्ट दस्तावेज़ रखना कितना महत्वपूर्ण है। आइए सुनिश्चित करें कि आपके रिकॉर्ड्स अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this to advise HNI clients on the importance of tax compliance and documentation for overseas investments."
-advisor_opportunity_hi:   "HNI क्लाइंट्स को विदेशी निवेश के लिए टैक्स अनुपालन और दस्तावेजीकरण के महत्व पर सलाह देने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

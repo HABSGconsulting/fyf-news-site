@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight how we can potentially optimize your tax liability by harvesting losses from your direct equity holdings against mutual fund gains. Let's review your portfolio to see if this strategy aligns with your current tax situation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कैसे हम आपके direct equity होल्डिंग्स के नुकसान का उपयोग करके म्यूचुअल फंड के मुनाफे पर टैक्स देनदारी को कम कर सकते हैं। आइए आपके पोर्टफोलियो की समीक्षा करें ताकि यह देखा जा सके कि क्या यह रणनीति आपकी वर्तमान टैक्स स्थिति के अनुकूल है।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a year-end portfolio review for your clients, strengthening your role as a tax-aware wealth manager."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए साल के अंत में पोर्टफोलियो समीक्षा करने के अवसर के रूप में उपयोग करें, जिससे एक टैक्स-जागरूक वेल्थ मैनेजर के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

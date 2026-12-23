@@ -32,10 +32,6 @@ action_command_hi:  "अपने UAN का उपयोग करके अप
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are a retired client who opted for higher pension contributions, please check your status on the EPFO portal today. Let me know if you need assistance navigating the site."
-advisor_talking_point_hi: "यदि आप एक सेवानिवृत्त क्लाइंट हैं जिन्होंने उच्च पेंशन योगदान का विकल्प चुना था, तो कृपया आज ही EPFO पोर्टल पर अपना स्टेटस चेक करें। यदि आपको वेबसाइट पर नेविगेट करने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "This is a great opportunity to reach out to retired clients, offer help with the portal, and discuss their overall retirement cash flow planning."
-advisor_opportunity_hi:   "यह सेवानिवृत्त क्लाइंट्स से संपर्क करने, पोर्टल के साथ सहायता प्रदान करने और उनकी समग्र रिटायरमेंट कैश फ्लो प्लानिंग पर चर्चा करने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

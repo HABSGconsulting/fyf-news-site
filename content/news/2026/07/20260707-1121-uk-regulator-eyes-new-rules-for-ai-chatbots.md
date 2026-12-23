@@ -34,10 +34,6 @@ action_command_hi:  "AI द्वारा दी गई वित्तीय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that global regulators are starting to scrutinize AI chatbots in finance. Please ensure you always consult with me before acting on any AI-generated investment tips."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि वैश्विक रेगुलेटर अब फाइनेंस में AI चैटबॉट्स की जांच कर रहे हैं। कृपया ध्यान रखें कि किसी भी AI-जनरेटेड निवेश टिप पर अमल करने से पहले मुझसे सलाह जरूर लें।"
-advisor_opportunity_en:   "Use this to reinforce the value of human-led, personalized financial planning over generic AI outputs."
-advisor_opportunity_hi:   "इसका उपयोग जेनेरिक AI आउटपुट की तुलना में मानवीय और व्यक्तिगत वित्तीय योजना के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

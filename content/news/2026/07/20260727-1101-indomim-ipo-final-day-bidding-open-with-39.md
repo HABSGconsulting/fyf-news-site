@@ -35,10 +35,6 @@ action_command_hi:  "अपनी जोखिम क्षमता और क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Indo-MIM IPO is closing today. While the GMP looks attractive, ensure it aligns with your long-term portfolio goals rather than just chasing listing gains."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Indo-MIM IPO आज बंद हो रहा है। हालांकि GMP आकर्षक दिख रहा है, लेकिन सुनिश्चित करें कि यह आपके दीर्घकालिक पोर्टफोलियो लक्ष्यों के अनुरूप हो, न कि केवल लिस्टिंग गेन के लिए।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between fundamental value and speculative GMP-driven IPO participation."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को फंडामेंटल वैल्यू और सट्टा आधारित GMP-संचालित IPO भागीदारी के बीच अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

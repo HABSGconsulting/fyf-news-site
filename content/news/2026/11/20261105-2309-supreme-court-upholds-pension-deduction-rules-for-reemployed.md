@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान रोजगार अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent Supreme Court ruling regarding pension deductions for re-employed government staff. It confirms that these deductions are legally sound, so please factor this into your cash flow planning."
-advisor_talking_point_hi: "मैं आपको हाल ही में आए सुप्रीम कोर्ट के फैसले के बारे में बताना चाहता था जो पुनर्नियुक्त सरकारी कर्मचारियों की पेंशन कटौती से संबंधित है। कोर्ट ने स्पष्ट किया है कि यह कटौती कानूनी रूप से सही है, इसलिए कृपया अपनी वित्तीय योजना बनाते समय इसे ध्यान में रखें।"
-advisor_opportunity_en:   "Use this clarity to help government retiree clients accurately forecast their post-retirement income and adjust their SIPs or debt investments accordingly."
-advisor_opportunity_hi:   "इस स्पष्टता का उपयोग सरकारी सेवानिवृत्त ग्राहकों को उनकी सेवानिवृत्ति के बाद की आय का सटीक अनुमान लगाने और तदनुसार उनके SIP या डेट निवेश को समायोजित करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

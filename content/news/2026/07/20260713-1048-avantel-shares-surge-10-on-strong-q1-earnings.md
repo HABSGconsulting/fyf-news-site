@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के मूल कारण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Avantel reported strong Q1 numbers today. It's a good time to review your position if this stock is a significant part of your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Avantel ने आज शानदार Q1 नतीजे पेश किए हैं। यदि यह स्टॉक आपके portfolio का एक बड़ा हिस्सा है, तो अपनी स्थिति की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this momentum to discuss portfolio rebalancing with clients holding high-growth small-cap stocks."
-advisor_opportunity_hi:   "इस तेजी का उपयोग उन clients के साथ portfolio rebalancing पर चर्चा करने के लिए करें जिनके पास high-growth small-cap स्टॉक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

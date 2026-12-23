@@ -33,10 +33,6 @@ action_command_hi:  "इस सुविधा का लाभ उठाने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that EPFO has automated PF transfers for KYC-compliant accounts. Please ensure your clients have their Aadhaar linked to their UAN to avoid any delays during job transitions."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि EPFO ने KYC-अनुपालन वाले खातों के लिए PF ट्रांसफर को ऑटोमेट कर दिया है। कृपया सुनिश्चित करें कि आपके क्लाइंट्स का आधार उनके UAN से लिंक है ताकि नौकरी बदलने के दौरान कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' retirement planning and ensure their EPFO records are consolidated and accurate."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की रिटायरमेंट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के लिए एक अवसर के रूप में उपयोग करें कि उनके EPFO रिकॉर्ड्स सही और समेकित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

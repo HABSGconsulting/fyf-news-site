@@ -33,10 +33,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to be diligent with your ITR filing. Even with moderate income, discrepancies in AIS or TDS can trigger notices, so let's ensure your documentation is perfect."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि अपना ITR फाइल करते समय सावधानी बरतें। मध्यम आय होने पर भी, AIS या TDS में विसंगतियां नोटिस का कारण बन सकती हैं, इसलिए सुनिश्चित करें कि आपके डॉक्यूमेंट्स एकदम सही हों।"
-advisor_opportunity_en:   "Use this to upsell tax filing and audit support services to your existing client base."
-advisor_opportunity_hi:   "इसका उपयोग अपने मौजूदा क्लाइंट्स को टैक्स फाइलिंग और ऑडिट सपोर्ट सेवाएं देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

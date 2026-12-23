@@ -33,10 +33,6 @@ action_command_hi:  "सभी बातचीत का रिकॉर्ड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are facing delays with your property, please ensure you have all your documents in order to explore RERA remedies."
-advisor_talking_point_hi: "यदि आप अपनी प्रॉपर्टी को लेकर देरी का सामना कर रहे हैं, तो कृपया सुनिश्चित करें कि आपके पास सभी दस्तावेज तैयार हैं ताकि आप RERA के तहत कानूनी उपाय तलाश सकें।"
-advisor_opportunity_en:   "Advise clients on the financial impact of delayed possession on their EMI burden and tax benefits."
-advisor_opportunity_hi:   "क्लाइंट्स को पजेशन में देरी के कारण उनकी EMI और टैक्स बेनिफिट्स पर पड़ने वाले असर के बारे में सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

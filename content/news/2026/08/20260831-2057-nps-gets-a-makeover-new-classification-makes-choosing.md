@@ -35,10 +35,6 @@ action_command_hi:  "अपने NPS अकाउंट में लॉग इ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new PFRDA classification for NPS. It makes it much clearer to see how much equity risk you are taking in your retirement corpus."
-advisor_talking_point_hi: "मैं आपको NPS के नए PFRDA वर्गीकरण के बारे में बताना चाहता था। इससे यह स्पष्ट हो गया है कि आपके रिटायरमेंट फंड में कितना इक्विटी रिस्क शामिल है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a portfolio review for your NPS clients, ensuring their equity exposure aligns with their current age and risk profile."
-advisor_opportunity_hi:   "इसका उपयोग अपने NPS क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनका इक्विटी एक्सपोजर उनकी वर्तमान उम्र और जोखिम क्षमता के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "संस्थागत प्रवाह (institutional 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "You might see headlines about debt fund outflows. Please note this is largely institutional movement and doesn't impact your long-term debt strategy."
-advisor_talking_point_hi: "आपने शायद डेट फंड से निकासी की खबरें देखी होंगी। कृपया ध्यान दें कि यह मुख्य रूप से संस्थागत गतिविधियों के कारण है और आपकी लॉन्ग-टर्म डेट रणनीति को प्रभावित नहीं करता है।"
-advisor_opportunity_en:   "Reassure clients about the stability of their debt holdings and use this to discuss the importance of asset allocation."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके डेट होल्डिंग्स की स्थिरता के बारे में आश्वस्त करें और इसका उपयोग एसेट एलोकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

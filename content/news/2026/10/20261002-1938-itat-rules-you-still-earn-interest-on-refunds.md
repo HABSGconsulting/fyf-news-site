@@ -33,10 +33,6 @@ action_command_hi:  "अपने पुराने रिफंड स्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling. If you've faced delays in receiving your tax refunds due to minor filing errors, you are legally entitled to interest on that amount."
-advisor_talking_point_hi: "मैं आपको ITAT के इस हालिया फैसले के बारे में बताना चाहता था। यदि आपको फाइलिंग में छोटी गलतियों के कारण रिफंड मिलने में देरी हुई है, तो आप उस राशि पर ब्याज पाने के कानूनी रूप से हकदार हैं।"
-advisor_opportunity_en:   "Use this to reach out to clients who have had pending refund issues, demonstrating your value in tax compliance and advocacy."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनके रिफंड के मामले लंबित हैं, ताकि आप टैक्स अनुपालन में अपनी विशेषज्ञता दिखा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

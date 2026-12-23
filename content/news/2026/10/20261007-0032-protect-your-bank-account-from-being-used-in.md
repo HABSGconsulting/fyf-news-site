@@ -35,10 +35,6 @@ action_command_hi:  "अपना PAN, Aadhaar या बैंक विवर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a growing risk regarding 'mule accounts' where fraudsters use your bank account for illegal transfers. Please ensure you never share your KYC documents or bank access with anyone promising easy money."
-advisor_talking_point_hi: "मैं आपको 'म्यूल अकाउंट' से जुड़े बढ़ते जोखिम के बारे में सचेत करना चाहता था, जहाँ अपराधी आपके बैंक खाते का उपयोग अवैध लेनदेन के लिए कर सकते हैं। कृपया सुनिश्चित करें कि आप अपना KYC विवरण या बैंक एक्सेस किसी ऐसे व्यक्ति के साथ साझा न करें जो आसान पैसे का वादा करता हो।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to educate clients on digital hygiene, reinforcing your role as a guardian of their financial well-being."
-advisor_opportunity_hi:   "इसे एक विश्वास-निर्माण के अवसर के रूप में उपयोग करें और ग्राहकों को डिजिटल सुरक्षा के बारे में शिक्षित करें, जिससे उनकी वित्तीय भलाई के संरक्षक के रूप में आपकी भूमिका और मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

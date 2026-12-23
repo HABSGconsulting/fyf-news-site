@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा बीमा पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Irdai is proposing significant changes to insurance distribution. This could lead to more transparent and cost-effective products in the future."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Irdai बीमा वितरण में बड़े बदलाव प्रस्तावित कर रहा है। इससे भविष्य में अधिक पारदर्शी और किफायती उत्पाद मिलने की संभावना है।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a 'policy audit' for your clients to ensure they aren't over-insured or paying unnecessary commissions."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के लिए 'पॉलिसी ऑडिट' करने के अवसर के रूप में करें ताकि यह सुनिश्चित हो सके कि वे अधिक बीमा नहीं ले रहे हैं या अनावश्यक कमीशन नहीं दे रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

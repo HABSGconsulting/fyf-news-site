@@ -33,10 +33,6 @@ action_command_hi:  "बीमा क्षेत्र के लिए अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent correction in ICICI Lombard. The profit dip is driven by specific claims and regulatory factors which we are monitoring closely."
-advisor_talking_point_hi: "मैं आपको ICICI Lombard में हालिया गिरावट के बारे में बताना चाहता हूँ। मुनाफे में कमी विशिष्ट क्लेम और रेगुलेटरी कारकों के कारण है, जिस पर हम बारीकी से नज़र रख रहे हैं।"
-advisor_opportunity_en:   "Use this to discuss risk management and the importance of sector diversification with clients holding concentrated insurance bets."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ रिस्क मैनेजमेंट और सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें, खासकर जिनके पास बीमा क्षेत्र में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

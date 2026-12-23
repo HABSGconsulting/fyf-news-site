@@ -31,10 +31,6 @@ action_command_hi:  "अपने बिल्डर-बायर एग्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have faced possession delays in your property purchase, a recent court ruling confirms you can still claim interest. Let me know if you need help evaluating your claim."
-advisor_talking_point_hi: "यदि आपने अपनी प्रॉपर्टी खरीद में पजेशन में देरी का सामना किया है, तो हालिया कोर्ट के फैसले से स्पष्ट है कि आप अभी भी ब्याज का दावा कर सकते हैं। यदि आपको अपने दावे का मूल्यांकन करने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "This is a great touchpoint to reach out to clients who have invested in real estate to offer guidance on their rights."
-advisor_opportunity_hi:   "यह उन ग्राहकों से संपर्क करने का एक शानदार अवसर है जिन्होंने रियल एस्टेट में निवेश किया है, ताकि उन्हें उनके अधिकारों पर मार्गदर्शन दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

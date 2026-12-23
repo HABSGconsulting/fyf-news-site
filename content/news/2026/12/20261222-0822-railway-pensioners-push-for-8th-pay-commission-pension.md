@@ -31,10 +31,6 @@ action_command_hi:  "अपने वर्तमान रिटायरमे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that railway pensioners are actively lobbying for pension revisions under the 8th Pay Commission. It is a good time to review your retirement income projections."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि रेलवे पेंशनभोगी 8th Pay Commission के तहत पेंशन संशोधन के लिए सक्रिय रूप से पैरवी कर रहे हैं। अपनी रिटायरमेंट आय के अनुमानों की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to retired clients and offer a comprehensive review of their retirement portfolio and cash flow needs."
-advisor_opportunity_hi:   "इसका उपयोग अपने सेवानिवृत्त ग्राहकों से संपर्क करने और उनके रिटायरमेंट पोर्टफोलियो और कैश फ्लो की जरूरतों की व्यापक समीक्षा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

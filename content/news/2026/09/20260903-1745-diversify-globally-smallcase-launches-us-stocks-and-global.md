@@ -33,10 +33,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm flagging this new option for global diversification. It's a low-entry-point way to add international exposure to your portfolio."
-advisor_talking_point_hi: "मैं आपको ग्लोबल डाइवर्सिफिकेशन के इस नए विकल्प के बारे में बताना चाहता था। यह आपके पोर्टफोलियो में इंटरनेशनल एक्सपोजर जोड़ने का एक आसान और कम लागत वाला तरीका है।"
-advisor_opportunity_en:   "Recommend this to clients who have been asking about international diversification but were deterred by high entry costs."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स को सुझाएं जो इंटरनेशनल डाइवर्सिफिकेशन के बारे में पूछ रहे थे, लेकिन अधिक लागत के कारण पीछे हट रहे थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

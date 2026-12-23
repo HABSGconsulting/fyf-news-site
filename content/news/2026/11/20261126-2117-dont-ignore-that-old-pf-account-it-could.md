@@ -34,10 +34,6 @@ action_command_hi:  "अपना बैलेंस चेक करने क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check your old PF accounts. Consolidating them into your current one makes tracking your retirement corpus much easier."
-advisor_talking_point_hi: "मैं आपको अपने पुराने PF अकाउंट्स को चेक करने की याद दिलाना चाहता था। उन्हें अपने वर्तमान अकाउंट के साथ मर्ज करने से आपके रिटायरमेंट कॉर्पस को ट्रैक करना बहुत आसान हो जाएगा।"
-advisor_opportunity_en:   "Offer to help clients with UAN consolidation as part of a comprehensive financial health check-up."
-advisor_opportunity_hi:   "एक व्यापक वित्तीय स्वास्थ्य जांच (financial health check-up) के हिस्से के रूप में क्लाइंट्स को UAN कंसोलिडेशन में मदद करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

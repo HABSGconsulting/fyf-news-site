@@ -33,10 +33,6 @@ action_command_hi:  "अपना ITR फॉर्म चुनने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the Income Tax portal now has a guided tool to help you select the correct ITR form, which should make your filing process much smoother this year."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इनकम टैक्स पोर्टल पर अब एक गाइडेड टूल है जो सही ITR फॉर्म चुनने में मदद करता है, जिससे इस साल आपकी फाइलिंग प्रक्रिया काफी आसान हो जाएगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to gather their documents early and offer assistance with their tax filing."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को अपने दस्तावेज जल्दी इकट्ठा करने की याद दिलाएं, साथ ही उन्हें टैक्स फाइलिंग में सहायता की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

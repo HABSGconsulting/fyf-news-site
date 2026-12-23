@@ -33,10 +33,6 @@ action_command_hi:  "आज ही अपने UAN पोर्टल पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent EPFO update regarding inoperative accounts. If you have old EPF accounts from previous employers, it is worth checking their status to ensure you aren't missing out on interest accrual."
-advisor_talking_point_hi: "मैं आपको EPFO के इनऑपरेटिव अकाउंट्स पर आए हालिया अपडेट के बारे में बताना चाहता था। यदि आपके पिछले नियोक्ताओं के पुराने EPF अकाउंट हैं, तो यह सुनिश्चित करने के लिए उनका स्टेटस चेक करना उचित है कि आपको ब्याज का नुकसान न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement planning and consolidate their scattered EPF assets into a single active account."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की रिटायरमेंट प्लानिंग की समीक्षा करने और उनके बिखरे हुए EPF एसेट्स को एक सक्रिय अकाउंट में समेकित (consolidate) करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

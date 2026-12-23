@@ -33,10 +33,6 @@ action_command_hi:  "अपने ऑटो सेक्टर के एलो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Tata Motors' CV segment has delivered strong numbers this quarter. It's a positive sign for the industrial recovery theme in your portfolio."
-advisor_talking_point_hi: "Tata Motors के CV सेगमेंट ने इस तिमाही में मजबूत नतीजे दिए हैं। यह आपके पोर्टफोलियो में इंडस्ट्रियल रिकवरी थीम के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this momentum to discuss the broader recovery in the commercial vehicle cycle with clients interested in cyclical stocks."
-advisor_opportunity_hi:   "साइक्लिकल शेयरों में रुचि रखने वाले क्लाइंट्स के साथ कमर्शियल व्हीकल साइकिल में व्यापक रिकवरी पर चर्चा करने के लिए इस मोमेंटम का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

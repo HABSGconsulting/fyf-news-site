@@ -34,10 +34,6 @@ action_command_hi:  "रिडीम करने या मैच्योर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the SGB redemption price now at ₹14,199, it is a great time to review your gold holdings and see if this fits your current asset allocation goals."
-advisor_talking_point_hi: "SGB का रिडेम्पशन प्राइस अब ₹14,199 है, यह आपके गोल्ड होल्डिंग्स की समीक्षा करने और यह देखने का एक अच्छा समय है कि क्या यह आपके वर्तमान एसेट एलोकेशन लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Reach out to clients holding these bonds to discuss rebalancing their portfolio or reinvesting the proceeds into other growth assets."
-advisor_opportunity_hi:   "इन बॉन्ड्स को रखने वाले क्लाइंट्स से संपर्क करें ताकि उनके पोर्टफोलियो को रिबैलेंस करने या प्राप्त राशि को अन्य ग्रोथ एसेट्स में निवेश करने पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

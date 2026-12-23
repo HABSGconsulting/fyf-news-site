@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा डेट पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Franklin Templeton has launched a new short-term debt fund NFO. It might be a suitable option if you have idle cash that you need to park for a short duration."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Franklin Templeton ने एक नया शॉर्ट टर्म डेट फंड NFO लॉन्च किया है। यदि आपके पास कुछ अतिरिक्त नकदी है जिसे आप कम समय के लिए निवेश करना चाहते हैं, तो यह एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this NFO to initiate a conversation with clients about their short-term liquidity needs and rebalance their cash holdings into more tax-efficient debt instruments."
-advisor_opportunity_hi:   "इस NFO का उपयोग अपने क्लाइंट्स के साथ उनकी अल्पकालिक नकदी जरूरतों पर चर्चा करने के लिए करें और उनके कैश होल्डिंग्स को अधिक टैक्स-कुशल डेट इंस्ट्रूमेंट्स में बदलने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

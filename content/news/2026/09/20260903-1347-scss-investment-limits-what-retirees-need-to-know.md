@@ -32,10 +32,6 @@ action_command_hi:  "अपने कुल रिटायरमेंट प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify the investment limits for SCSS for your retirement planning. Since the cap is ₹30 lakh, we should look at other tax-efficient debt instruments for any surplus funds."
-advisor_talking_point_hi: "मैं आपकी रिटायरमेंट प्लानिंग के लिए SCSS की निवेश सीमा स्पष्ट करना चाहता था। चूंकि इसकी सीमा ₹30 लाख है, इसलिए हमें अतिरिक्त फंड के लिए अन्य टैक्स-एफिशिएंट डेट विकल्पों पर विचार करना चाहिए।"
-advisor_opportunity_en:   "Use this to discuss comprehensive retirement planning with senior clients and suggest alternatives like debt mutual funds or RBI floating rate bonds."
-advisor_opportunity_hi:   "इसका उपयोग वरिष्ठ क्लाइंट्स के साथ व्यापक रिटायरमेंट प्लानिंग पर चर्चा करने के लिए करें और डेट म्यूचुअल फंड या RBI फ्लोटिंग रेट बॉन्ड जैसे विकल्पों का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

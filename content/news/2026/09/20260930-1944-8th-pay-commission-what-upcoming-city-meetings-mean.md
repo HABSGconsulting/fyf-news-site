@@ -33,10 +33,6 @@ action_command_hi:  "अपनी भविष्य की आय और रि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the 8th Pay Commission is now actively conducting its review meetings. If you are a government employee, we should keep these potential income revisions in mind when stress-testing your retirement plan."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि 8th Pay Commission अब सक्रिय रूप से अपनी समीक्षा बैठकें कर रहा है। यदि आप सरकारी कर्मचारी हैं, तो हमें आपके रिटायरमेंट प्लान की योजना बनाते समय इन संभावित वेतन संशोधनों को ध्यान में रखना चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'retirement readiness' review for your government-sector clients to adjust their SIPs or NPS contributions."
-advisor_opportunity_hi:   "इसका उपयोग अपने सरकारी क्षेत्र के क्लाइंट्स के लिए 'रिटायरमेंट रेडीनेस' समीक्षा करने के लिए करें, ताकि वे अपनी SIP या NPS कॉन्ट्रिब्यूशन को तदनुसार समायोजित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

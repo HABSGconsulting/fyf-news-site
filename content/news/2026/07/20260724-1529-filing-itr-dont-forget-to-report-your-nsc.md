@@ -34,10 +34,6 @@ action_command_hi:  "जुर्माने से बचने के लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we approach the ITR deadline, please ensure you have your interest certificates for NSC and KVP ready to avoid any tax reporting errors."
-advisor_talking_point_hi: "जैसे-जैसे ITR की समय सीमा नजदीक आ रही है, कृपया सुनिश्चित करें कि आपके पास NSC और KVP के ब्याज प्रमाण पत्र तैयार हैं ताकि टैक्स रिपोर्टिंग में कोई गलती न हो।"
-advisor_opportunity_en:   "Offer tax filing assistance or review services to clients to deepen the relationship during the busy season."
-advisor_opportunity_hi:   "इस व्यस्त सीजन के दौरान क्लाइंट्स को टैक्स फाइलिंग में सहायता या रिव्यू सर्विस ऑफर करें ताकि संबंध और मजबूत हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

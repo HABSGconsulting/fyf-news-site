@@ -33,10 +33,6 @@ action_command_hi:  "8.25% की टैक्स-एफिशिएंट ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your retirement planning: EPFO has retained the 8.25% interest rate for FY26. This stability helps in better long-term corpus projections."
-advisor_talking_point_hi: "आपकी रिटायरमेंट प्लानिंग के लिए अच्छी खबर है: EPFO ने FY26 के लिए 8.25% की ब्याज दर बरकरार रखी है। यह स्थिरता लॉन्ग-टर्म कॉर्पस प्रोजेक्शन में मदद करती है।"
-advisor_opportunity_en:   "Use this stability to reinforce the importance of consistent EPF contributions as a foundation for retirement planning."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग रिटायरमेंट प्लानिंग की नींव के रूप में लगातार EPF योगदान के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

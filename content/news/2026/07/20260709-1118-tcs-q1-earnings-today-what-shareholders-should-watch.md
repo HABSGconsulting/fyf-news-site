@@ -34,10 +34,6 @@ action_command_hi:  "इंट्राडे उतार-चढ़ाव प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With TCS earnings out today, we might see some market noise. I suggest we wait for the actual numbers and management commentary before evaluating our position in the IT sector."
-advisor_talking_point_hi: "आज TCS के नतीजे आने वाले हैं, इसलिए बाजार में कुछ हलचल हो सकती है। मेरा सुझाव है कि IT सेक्टर में अपनी स्थिति का मूल्यांकन करने से पहले हम वास्तविक आंकड़ों और मैनेजमेंट की टिप्पणी का इंतजार करें।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of long-term fundamentals over quarterly noise for your IT-heavy portfolios."
-advisor_opportunity_hi:   "इसे अपने IT-हैवी पोर्टफोलियो के लिए तिमाही शोर के बजाय लॉन्ग-टर्म फंडामेंटल्स के महत्व को दोहराने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that early retirement doesn't mean your EPF stops growing. It is a powerful tool for your long-term corpus if left untouched."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि जल्दी रिटायरमेंट का मतलब यह नहीं है कि आपका EPF बढ़ना बंद हो जाएगा। यदि इसे न निकाला जाए, तो यह आपके लॉन्ग-टर्म कॉर्पस के लिए एक बेहतरीन जरिया है।"
-advisor_opportunity_en:   "Use this to discuss retirement planning with clients who are considering career breaks or early retirement."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा करने के लिए करें जो करियर ब्रेक या जल्दी रिटायरमेंट पर विचार कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

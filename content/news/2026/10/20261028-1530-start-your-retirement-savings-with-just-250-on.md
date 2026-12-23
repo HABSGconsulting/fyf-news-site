@@ -33,10 +33,6 @@ action_command_hi:  "अपने NPS अकाउंट की स्थित�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that NPS is becoming more accessible. Even if you start small, the power of compounding over decades is significant for your retirement corpus."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि NPS में निवेश करना अब और भी आसान हो गया है। भले ही आप छोटी राशि से शुरुआत करें, दशकों तक कंपाउंडिंग का लाभ आपके रिटायरमेंट फंड के लिए बहुत महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this to initiate conversations about retirement planning with younger clients who feel they don't have enough capital to start investing."
-advisor_opportunity_hi:   "इसका उपयोग उन युवा क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के लिए करें, जिन्हें लगता है कि उनके पास निवेश शुरू करने के लिए पर्याप्त पूंजी नहीं है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

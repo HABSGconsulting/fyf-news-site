@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान EPF योगदान �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the potential increase in the EPFO wage ceiling to ₹25,000. It is a good time to review your retirement projections to see how this impacts your long-term corpus."
-advisor_talking_point_hi: "मैं EPFO वेतन सीमा के ₹25,000 तक बढ़ने की संभावना के बारे में बताना चाहता था। यह आपकी रिटायरमेंट प्लानिंग की समीक्षा करने का सही समय है ताकि आप समझ सकें कि यह आपके भविष्य के कॉर्पस को कैसे प्रभावित करेगा।"
-advisor_opportunity_en:   "Use this update to initiate a comprehensive retirement planning review with your salaried clients, focusing on the gap between EPF-based pensions and their actual lifestyle needs."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने वेतनभोगी ग्राहकों के साथ रिटायरमेंट प्लानिंग की समीक्षा शुरू करने के लिए करें, जिसमें EPF-आधारित पेंशन और उनकी वास्तविक जीवनशैली की जरूरतों के बीच के अंतर पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

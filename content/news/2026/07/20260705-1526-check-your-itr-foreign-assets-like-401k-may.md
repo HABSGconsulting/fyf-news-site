@@ -34,10 +34,6 @@ action_command_hi:  "अपने विदेशी निवेशों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that tax reporting for foreign assets is getting stricter. If you have any overseas retirement accounts or foreign income, please let me know so we can ensure your ITR filing is accurate."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि विदेशी एसेट्स की टैक्स रिपोर्टिंग के नियम सख्त हो रहे हैं। यदि आपके पास कोई विदेशी रिटायरमेंट अकाउंट या विदेशी आय है, तो कृपया मुझे बताएं ताकि हम आपकी ITR फाइलिंग को सही ढंग से पूरा कर सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' global asset portfolios and offer tax-filing assistance or referrals to specialized tax consultants."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के ग्लोबल एसेट पोर्टफोलियो की समीक्षा करने और उन्हें टैक्स फाइलिंग में सहायता या विशेष टैक्स सलाहकारों के पास रेफर करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

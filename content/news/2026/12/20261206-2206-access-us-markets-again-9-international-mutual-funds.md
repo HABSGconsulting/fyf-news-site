@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा asset allocation की स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that 9 international mutual funds have reopened for fresh investments. If you have been looking to add global diversification to your portfolio, this is a good time to review your options."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि 9 इंटरनेशनल mutual fund फिर से निवेश के लिए खुल गए हैं। यदि आप अपने portfolio में ग्लोबल डाइवर्सिफिकेशन जोड़ना चाह रहे थे, तो अपने विकल्पों की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this development to re-engage clients interested in global equity and discuss the benefits of geographic diversification for long-term wealth creation."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स से जुड़ने के लिए करें जो ग्लोबल इक्विटी में रुचि रखते हैं और उन्हें long-term वेल्थ क्रिएशन के लिए जियोग्राफिक डाइवर्सिफिकेशन के लाभ समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

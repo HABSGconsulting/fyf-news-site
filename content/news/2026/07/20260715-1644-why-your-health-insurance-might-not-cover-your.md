@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पॉलिसी में 'OPD कवर' �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to review your health insurance policy. Many policies don't cover OPD expenses, so it's wise to keep an emergency fund for these smaller costs."
-advisor_talking_point_hi: "मैं आपको अपनी हेल्थ इंश्योरेंस पॉलिसी की समीक्षा करने की याद दिलाना चाहता था। कई पॉलिसियों में OPD खर्च कवर नहीं होते, इसलिए इन छोटे खर्चों के लिए एक इमरजेंसी फंड रखना समझदारी है।"
-advisor_opportunity_en:   "Use this to initiate a conversation about comprehensive financial planning, including the need for adequate emergency corpus."
-advisor_opportunity_hi:   "इसका उपयोग व्यापक वित्तीय योजना पर बातचीत शुरू करने के लिए करें, जिसमें पर्याप्त इमरजेंसी कॉर्पस की आवश्यकता शामिल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

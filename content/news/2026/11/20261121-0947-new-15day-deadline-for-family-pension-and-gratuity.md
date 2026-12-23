@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the government's new 15-day timeline for family pension and gratuity payouts. It is a good time to review your nomination forms to ensure your family's financial security is seamless."
-advisor_talking_point_hi: "मैं आपको सरकार द्वारा फैमिली पेंशन और ग्रेच्युटी के भुगतान के लिए तय की गई 15 दिनों की नई समय-सीमा के बारे में बताना चाहता था। यह सही समय है कि आप अपने नॉमिनेशन फॉर्म को चेक कर लें ताकि आपके परिवार की वित्तीय सुरक्षा सुनिश्चित रहे।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'nomination audit' for all your salaried clients across their mutual fund, bank, and NPS accounts."
-advisor_opportunity_hi:   "इसे अपने सभी वेतनभोगी ग्राहकों के लिए उनके mutual fund, बैंक और NPS खातों में 'नॉमिनेशन ऑडिट' करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

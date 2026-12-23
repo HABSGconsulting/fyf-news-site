@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With bond yields rising due to oil prices, I'm keeping a close watch on your debt portfolio's duration. No immediate action is needed."
-advisor_talking_point_hi: "तेल की कीमतों के कारण बॉन्ड यील्ड बढ़ने से, मैं आपके डेट पोर्टफोलियो के ड्यूरेशन पर कड़ी नज़र रख रहा हूँ। अभी किसी तत्काल कार्रवाई की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Reach out to clients with high-duration debt exposure to explain the impact of macro volatility on their portfolios."
-advisor_opportunity_hi:   "उच्च ड्यूरेशन वाले डेट एक्सपोज़र वाले क्लाइंट्स से संपर्क करें और उन्हें उनके पोर्टफोलियो पर मैक्रो अस्थिरता के प्रभाव के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

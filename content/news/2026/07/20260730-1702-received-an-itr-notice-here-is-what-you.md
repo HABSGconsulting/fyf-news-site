@@ -34,10 +34,6 @@ action_command_hi:  "अपने रजिस्टर्ड ईमेल औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm sharing a guide on common ITR notices. If you receive any communication from the Income Tax Department, please forward it to me before taking action."
-advisor_talking_point_hi: "मैं ITR नोटिस पर एक गाइड साझा कर रहा हूँ। यदि आपको इनकम टैक्स विभाग से कोई भी सूचना मिलती है, तो कृपया कोई भी कदम उठाने से पहले उसे मुझे फॉरवर्ड कर दें।"
-advisor_opportunity_en:   "Position yourself as a tax-compliant partner by offering to review any notices for clients, deepening trust."
-advisor_opportunity_hi:   "क्लाइंट्स के नोटिस की समीक्षा करने की पेशकश करके खुद को एक टैक्स-अनुपालन भागीदार के रूप में स्थापित करें और विश्वास गहरा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

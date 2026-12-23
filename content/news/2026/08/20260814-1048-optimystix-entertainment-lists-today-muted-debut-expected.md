@@ -33,10 +33,6 @@ action_command_hi:  "ओपनिंग प्राइस पर नजर र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Optimystix Entertainment is listing today. If you were allotted shares, remember to stick to your exit strategy regardless of the initial price movement."
-advisor_talking_point_hi: "Optimystix Entertainment की आज लिस्टिंग है। यदि आपको शेयर अलॉट हुए हैं, तो याद रखें कि शुरुआती उतार-चढ़ाव के बावजूद अपनी एग्जिट स्ट्रैटेजी पर टिके रहें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the risks associated with SME IPOs and the importance of liquidity."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO से जुड़े जोखिमों और लिक्विडिटी के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

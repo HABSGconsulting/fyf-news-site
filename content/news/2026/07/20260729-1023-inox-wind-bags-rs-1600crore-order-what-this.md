@@ -33,10 +33,6 @@ action_command_hi:  "अगले 24 महीनों में कंपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for Inox Wind investors with the new 200 MW order. It strengthens their revenue visibility for the next two years."
-advisor_talking_point_hi: "Inox Wind के निवेशकों के लिए अच्छी खबर है कि उन्हें 200 MW का नया ऑर्डर मिला है। यह अगले दो वर्षों के लिए उनकी रेवेन्यू विजिबिलिटी को मजबूत करता है।"
-advisor_opportunity_en:   "Use this to discuss the growth potential of the renewable energy sector with clients interested in ESG or green energy themes."
-advisor_opportunity_hi:   "ESG या ग्रीन एनर्जी थीम में रुचि रखने वाले क्लाइंट्स के साथ रिन्यूएबल एनर्जी सेक्टर की विकास क्षमता पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

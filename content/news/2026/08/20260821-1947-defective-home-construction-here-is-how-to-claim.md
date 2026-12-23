@@ -34,10 +34,6 @@ action_command_hi:  "निर्माण संबंधी सभी कम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing this recent ruling as it highlights the importance of holding developers accountable for construction quality. If you are facing similar issues, do let me know so we can discuss the next steps."
-advisor_talking_point_hi: "मैं यह हालिया फैसला साझा कर रहा हूँ क्योंकि यह निर्माण गुणवत्ता के लिए डेवलपर्स को जवाबदेह ठहराने के महत्व को उजागर करता है। यदि आप ऐसी ही समस्याओं का सामना कर रहे हैं, तो मुझे बताएं ताकि हम अगले कदमों पर चर्चा कर सकें।"
-advisor_opportunity_en:   "Use this to build trust by offering guidance on legal resources for clients struggling with property issues."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के लिए कानूनी संसाधनों पर मार्गदर्शन देकर विश्वास बनाने के लिए करें जो प्रॉपर्टी संबंधी समस्याओं से जूझ रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

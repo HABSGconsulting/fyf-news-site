@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This recent court ruling reinforces the importance of having robust, legally sound rental agreements for your properties."
-advisor_talking_point_hi: "यह हालिया कोर्ट का फैसला इस बात पर जोर देता है कि आपकी संपत्तियों के लिए मजबूत और कानूनी रूप से सही रेंटल एग्रीमेंट होना कितना जरूरी है।"
-advisor_opportunity_en:   "Use this to advise clients on reviewing their property management contracts and ensuring legal compliance."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके प्रॉपर्टी मैनेजमेंट कॉन्ट्रैक्ट्स की समीक्षा करने और कानूनी अनुपालन सुनिश्चित करने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

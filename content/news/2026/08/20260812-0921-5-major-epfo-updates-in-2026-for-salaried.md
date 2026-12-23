@@ -33,10 +33,6 @@ action_command_hi:  "इन नई ऑटोमैटिक सुविधा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your retirement planning—EPFO has streamlined PF transfers and settlements for 2026. Please ensure your KYC is current to avoid any delays."
-advisor_talking_point_hi: "आपकी रिटायरमेंट प्लानिंग के लिए अच्छी खबर है—EPFO ने 2026 के लिए PF ट्रांसफर और सेटलमेंट को आसान बना दिया है। कृपया सुनिश्चित करें कि आपका KYC अपडेटेड है ताकि कोई देरी न हो।"
-advisor_opportunity_en:   "Help your salaried clients audit their EPFO accounts and consolidate old PF balances using these new tools."
-advisor_opportunity_hi:   "इन नए टूल्स का उपयोग करके अपने सैलरीड क्लाइंट्स को उनके EPFO अकाउंट्स को ऑडिट करने और पुराने PF बैलेंस को कंसोलिडेट करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

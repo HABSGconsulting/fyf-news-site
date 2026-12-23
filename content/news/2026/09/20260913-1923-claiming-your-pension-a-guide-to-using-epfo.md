@@ -34,10 +34,6 @@ action_command_hi:  "अपने सर्विस रिकॉर्ड क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on Form 10C, as it is a crucial step for clients managing their EPFO pension claims during job transitions or retirement."
-advisor_talking_point_hi: "मैं आपके साथ फॉर्म 10C पर यह गाइड साझा करना चाहता था, क्योंकि यह नौकरी बदलने या रिटायरमेंट के दौरान अपने EPFO पेंशन क्लेम को मैनेज करने वाले क्लाइंट्स के लिए एक महत्वपूर्ण कदम है।"
-advisor_opportunity_en:   "Use this to assist clients in consolidating their retirement assets and ensuring their EPFO records are up to date."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके रिटायरमेंट एसेट्स को समेकित करने और यह सुनिश्चित करने में मदद करने के लिए करें कि उनके EPFO रिकॉर्ड अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

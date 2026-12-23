@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की प्रॉफिटेबिलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Adani Enterprises Q1 results; while the revenue growth is strong, the one-time expense has impacted the bottom line. It is worth monitoring how this affects their upcoming quarterly margins."
-advisor_talking_point_hi: "मैं Adani Enterprises के Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता हूँ। राजस्व में अच्छी वृद्धि के बावजूद, वन-टाइम खर्चों ने मुनाफे को प्रभावित किया है। हमें यह देखना होगा कि इसका असर आने वाली तिमाहियों के मार्जिन पर कैसे पड़ता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of looking beyond top-line revenue growth when evaluating large conglomerate stocks."
-advisor_opportunity_hi:   "बड़े कॉरपोरेट स्टॉक्स का मूल्यांकन करते समय केवल रेवेन्यू ग्रोथ से आगे बढ़कर देखने के महत्व पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

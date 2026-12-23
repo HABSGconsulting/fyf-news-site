@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रोकर की वर्तमा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing stricter net-worth norms for brokers and changes to MTF. While this is currently a draft, it aims to make the trading ecosystem safer for you."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने ब्रोकर्स के लिए नेट-वर्थ के कड़े नियमों और MTF में बदलाव का प्रस्ताव रखा है। यह अभी एक ड्राफ्ट है, लेकिन इसका उद्देश्य आपके लिए ट्रेडिंग इकोसिस्टम को अधिक सुरक्षित बनाना है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management with active clients and ensure they are using well-capitalized, compliant brokerage platforms."
-advisor_opportunity_hi:   "इसे सक्रिय क्लाइंट्स के साथ रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि वे अच्छी तरह से पूंजीकृत और अनुपालन करने वाले ब्रोकरेज प्लेटफॉर्म का उपयोग कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म एसेट ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Tech Mahindra's Q1 results have exceeded expectations, showing strong margin expansion. This is a positive sign for your IT holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Tech Mahindra के Q1 नतीजे उम्मीद से बेहतर रहे हैं और कंपनी के मार्जिन में सुधार हुआ है। यह आपके IT पोर्टफोलियो के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this momentum to discuss rebalancing IT sector exposure for clients who are overweight in the sector."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का IT सेक्टर में निवेश अधिक है, उनके साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

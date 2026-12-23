@@ -35,10 +35,6 @@ action_command_hi:  "वैश्विक बाजार की धारण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent US jobs report is a positive development, as it eases pressure on the Federal Reserve to hike rates. This should provide a more stable environment for global equities."
-advisor_talking_point_hi: "हालिया US जॉब रिपोर्ट एक सकारात्मक घटना है, क्योंकि इससे Federal Reserve पर दरें बढ़ाने का दबाव कम हुआ है। यह वैश्विक इक्विटी के लिए अधिक स्थिर वातावरण प्रदान करेगा।"
-advisor_opportunity_en:   "Use this stability to reassure clients about the resilience of their portfolios and the importance of staying invested."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग क्लाइंट्स को उनके पोर्टफोलियो की मजबूती और निवेशित रहने के महत्व के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

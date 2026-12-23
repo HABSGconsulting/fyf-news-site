@@ -34,10 +34,6 @@ action_command_hi:  "भविष्य की जांच से बचने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that adding family members to property deeds can trigger tax scrutiny. Please keep all documentation ready if you are planning such transfers."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि प्रॉपर्टी डीड में परिवार के सदस्यों का नाम जोड़ने से टैक्स जांच हो सकती है। यदि आप ऐसे ट्रांसफर की योजना बना रहे हैं, तो कृपया सभी डॉक्यूमेंट्स तैयार रखें।"
-advisor_opportunity_en:   "Proactively reach out to clients who may be doing estate planning to offer guidance on compliant property transfers."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जो एस्टेट प्लानिंग कर रहे हैं ताकि उन्हें कंप्लायंट प्रॉपर्टी ट्रांसफर पर मार्गदर्शन दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "नई एकीकृत व्यावसायिक �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent merger announcement at Goodluck India has triggered a positive market reaction; let's evaluate if this fits your long-term growth strategy."
-advisor_talking_point_hi: "Goodluck India में हालिया मर्जर की घोषणा ने बाजार में सकारात्मक प्रतिक्रिया दी है; आइए मूल्यांकन करें कि क्या यह आपकी लॉन्ग-टर्म ग्रोथ रणनीति में फिट बैठता है।"
-advisor_opportunity_en:   "Use this to discuss the impact of corporate restructuring on stock valuation with clients holding the stock."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स के साथ कॉर्पोरेट पुनर्गठन का स्टॉक वैल्यूएशन पर पड़ने वाले प्रभाव पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

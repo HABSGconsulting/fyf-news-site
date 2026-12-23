@@ -34,10 +34,6 @@ action_command_hi:  "पांच साल के लिए पैसा लॉ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are looking for safe, government-backed options for your five-year goal, we should evaluate if NSC's tax benefits align better with your current tax slab than KVP."
-advisor_talking_point_hi: "यदि आप अपने पांच साल के लक्ष्य के लिए सुरक्षित और सरकारी गारंटी वाले विकल्प देख रहे हैं, तो हमें यह मूल्यांकन करना चाहिए कि क्या NSC का टैक्स लाभ आपके मौजूदा टैक्स स्लैब के हिसाब से KVP से बेहतर है।"
-advisor_opportunity_en:   "Use this comparison to initiate a broader conversation about tax-efficient debt allocation for conservative clients."
-advisor_opportunity_hi:   "इस तुलना का उपयोग रूढ़िवादी निवेशकों के लिए टैक्स-एफिशिएंट डेट एलोकेशन पर व्यापक चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

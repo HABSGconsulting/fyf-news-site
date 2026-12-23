@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent movement in Entero Healthcare. It's a good example of how institutional buying can impact short-term price discovery."
-advisor_talking_point_hi: "मैं Entero Healthcare में हालिया हलचल की ओर आपका ध्यान आकर्षित करना चाहता था। यह एक अच्छा उदाहरण है कि कैसे इंस्टीट्यूशनल बाइंग शॉर्ट-टर्म प्राइस डिस्कवरी को प्रभावित कर सकती है।"
-advisor_opportunity_en:   "Use this to discuss the importance of tracking institutional activity as part of a broader research strategy for stock selection."
-advisor_opportunity_hi:   "इसका उपयोग स्टॉक सिलेक्शन के लिए व्यापक रिसर्च रणनीति के हिस्से के रूप में इंस्टीट्यूशनल एक्टिविटी को ट्रैक करने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

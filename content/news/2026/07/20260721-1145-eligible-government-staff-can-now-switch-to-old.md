@@ -32,10 +32,6 @@ action_command_hi:  "अपनी मूल आवेदन तिथि और 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this update regarding the Old Pension Scheme for those in government service. If you or your family members fall into this category, please verify your application dates immediately."
-advisor_talking_point_hi: "मैं सरकारी सेवा में कार्यरत अपने क्लाइंट्स के लिए Old Pension Scheme से जुड़े इस अपडेट को साझा करना चाहता था। यदि आप या आपके परिवार के सदस्य इस श्रेणी में आते हैं, तो कृपया अपनी आवेदन तिथियों की तुरंत जांच करें।"
-advisor_opportunity_en:   "Use this to reach out to government employee clients to review their retirement corpus and assess if a shift from NPS to OPS changes their investment requirements."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी कर्मचारी क्लाइंट्स से संपर्क करने के लिए करें ताकि उनके रिटायरमेंट कॉर्पस की समीक्षा की जा सके और यह देखा जा सके कि NPS से OPS में बदलाव उनकी निवेश आवश्यकताओं को कैसे प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

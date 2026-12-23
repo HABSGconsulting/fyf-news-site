@@ -33,10 +33,6 @@ action_command_hi:  "अपनी लॉन्ग-टर्म इक्वि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The strong August premium data for life insurers is a positive indicator for the sector's long-term health. It reinforces the value in our current holdings."
-advisor_talking_point_hi: "लाइफ इंश्योरेंस कंपनियों के लिए अगस्त का मजबूत प्रीमियम डेटा सेक्टर के लॉन्ग-टर्म स्वास्थ्य के लिए एक सकारात्मक संकेत है। यह हमारी मौजूदा होल्डिंग्स की वैल्यू को और मजबूत करता है।"
-advisor_opportunity_en:   "Use this data to reinforce confidence in insurance holdings for clients concerned about recent market volatility."
-advisor_opportunity_hi:   "हालिया बाजार की अस्थिरता को लेकर चिंतित क्लाइंट्स के लिए इंश्योरेंस होल्डिंग्स में विश्वास बढ़ाने के लिए इस डेटा का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

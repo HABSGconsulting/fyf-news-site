@@ -34,10 +34,6 @@ action_command_hi:  "REIT/InvIT डिविडेंड आय के संब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a positive development regarding REIT and InvIT taxation. This ITAT ruling provides much-needed clarity on the tax-free status of certain dividends for your portfolio."
-advisor_talking_point_hi: "मैं REIT और InvIT टैक्सेशन से जुड़ी एक सकारात्मक खबर साझा करना चाहता हूँ। ITAT का यह फैसला आपके पोर्टफोलियो के लिए कुछ डिविडेंड की टैक्स-फ्री स्थिति पर स्पष्टता प्रदान करता है।"
-advisor_opportunity_en:   "Use this ruling to discuss the tax efficiency of REITs and InvITs with HNI clients looking for regular income alternatives to FDs."
-advisor_opportunity_hi:   "इस फैसले का उपयोग HNI क्लाइंट्स के साथ REITs और InvITs की टैक्स दक्षता पर चर्चा करने के लिए करें, जो FD के विकल्प के रूप में नियमित आय की तलाश में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

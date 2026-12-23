@@ -34,10 +34,6 @@ action_command_hi:  "अपनी सोने की ज्वेलरी क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With recent reports of purity issues in hallmarked gold, I recommend verifying your recent purchases using the BIS CARE app to ensure your assets are genuine."
-advisor_talking_point_hi: "हॉलमार्क वाले सोने में शुद्धता संबंधी समस्याओं की हालिया खबरों को देखते हुए, मैं आपको सलाह देता हूँ कि आप अपनी हालिया खरीदारी को BIS CARE ऐप का उपयोग करके सत्यापित करें ताकि यह सुनिश्चित हो सके कि आपका सोना असली है।"
-advisor_opportunity_en:   "Educate clients on the benefits of Gold ETFs or Sovereign Gold Bonds as a safer, purity-guaranteed alternative to physical gold."
-advisor_opportunity_hi:   "ग्राहकों को भौतिक सोने के सुरक्षित और शुद्धता की गारंटी वाले विकल्प के रूप में Gold ETF या Sovereign Gold Bonds के लाभों के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

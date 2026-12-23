@@ -35,10 +35,6 @@ action_command_hi:  "नई पॉलिसी खरीदने या नव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Irdai is pushing for more transparency in insurance products. It is a good time for us to review your existing health and life covers to ensure they still meet your needs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Irdai अब बीमा उत्पादों में पारदर्शिता पर जोर दे रहा है। यह सही समय है कि हम आपकी मौजूदा स्वास्थ्य और जीवन बीमा पॉलिसियों की समीक्षा करें ताकि यह सुनिश्चित हो सके कि वे आपकी जरूरतों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this regulatory shift to conduct a 'Portfolio Health Check' for clients, specifically auditing their existing insurance coverage for gaps."
-advisor_opportunity_hi:   "इस विनियामक बदलाव का उपयोग ग्राहकों के लिए 'पोर्टफोलियो हेल्थ चेक' करने के लिए करें, विशेष रूप से उनकी मौजूदा बीमा कवरेज में कमियों की जांच करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

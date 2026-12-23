@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि नाब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Delhi High Court ruling regarding minor PPF accounts. It is a good reminder to ensure that all investments made for your children are clearly documented and aligned with their long-term goals."
-advisor_talking_point_hi: "मैं नाबालिग PPF खातों के संबंध में दिल्ली उच्च न्यायालय के हालिया फैसले के बारे में आपको बताना चाहता था। यह सुनिश्चित करने के लिए एक अच्छा रिमाइंडर है कि आपके बच्चों के लिए किए गए सभी निवेश स्पष्ट रूप से प्रलेखित हैं और उनके दीर्घकालिक लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Reach out to clients with minor accounts to discuss formalizing their child's financial roadmap and estate planning."
-advisor_opportunity_hi:   "अपने उन ग्राहकों से संपर्क करें जिनके पास नाबालिग खाते हैं, ताकि उनके बच्चे के वित्तीय रोडमैप और एस्टेट प्लानिंग को औपचारिक रूप देने पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

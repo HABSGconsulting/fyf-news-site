@@ -35,10 +35,6 @@ action_command_hi:  "अपनी संपत्ति को अपनी इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've been reviewing estate planning for my clients lately. It's important to remember that while nominations are vital, a Will is the only way to ensure your assets go exactly where you want."
-advisor_talking_point_hi: "मैं हाल ही में अपने क्लाइंट्स के लिए एस्टेट प्लानिंग की समीक्षा कर रहा था। यह याद रखना महत्वपूर्ण है कि हालांकि नॉमिनेशन जरूरी है, लेकिन विल ही एकमात्र तरीका है जिससे यह सुनिश्चित हो सके कि आपकी संपत्ति बिल्कुल वहीं जाए जहां आप चाहते हैं।"
-advisor_opportunity_en:   "Offer estate planning services or partner with legal experts to help your clients draft Wills, deepening your relationship as a holistic wealth manager."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को विल तैयार करने में मदद करने के लिए एस्टेट प्लानिंग सेवाएं प्रदान करें या कानूनी विशेषज्ञों के साथ साझेदारी करें, जिससे एक होलिस्टिक वेल्थ मैनेजर के रूप में आपका रिश्ता और गहरा हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

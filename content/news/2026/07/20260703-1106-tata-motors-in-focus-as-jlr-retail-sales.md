@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी निर्णय लेने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent JLR volume dip for Tata Motors. While the geopolitical impact is a short-term hurdle, we should monitor the recovery in their luxury segment."
-advisor_talking_point_hi: "मैं Tata Motors के JLR वॉल्यूम में हालिया गिरावट के बारे में बताना चाहता था। हालांकि भू-राजनीतिक प्रभाव एक अल्पकालिक बाधा है, हमें उनके लग्जरी सेगमेंट में रिकवरी पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sectoral diversification within equity portfolios."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग इक्विटी पोर्टफोलियो में सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

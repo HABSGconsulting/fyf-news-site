@@ -33,10 +33,6 @@ action_command_hi:  "अपने ओवरड्राफ्ट उपयोग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed you've been using your overdraft facility frequently. Just a reminder that this can impact your credit score if not managed correctly."
-advisor_talking_point_hi: "मैंने देखा है कि आप अक्सर ओवरड्राफ्ट सुविधा का उपयोग कर रहे हैं। बस याद दिलाना चाहता हूँ कि यदि इसे सही तरीके से प्रबंधित न किया जाए, तो यह आपके क्रेडिट स्कोर को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's debt structure and suggest more efficient credit products if needed."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के डेट स्ट्रक्चर की समीक्षा करने और आवश्यकता पड़ने पर अधिक कुशल क्रेडिट उत्पादों का सुझाव देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

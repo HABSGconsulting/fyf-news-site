@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q2 performance from Trent, which has led to a 13% surge. It is a good time to review your retail sector exposure to ensure your portfolio remains balanced."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Trent के शानदार Q2 नतीजों के बाद इसके शेयर में 13% की तेजी आई है। यह आपके रिटेल सेक्टर के एक्सपोजर की समीक्षा करने का अच्छा समय है ताकि पोर्टफोलियो संतुलित रहे।"
-advisor_opportunity_en:   "Use this momentum to discuss sector-specific allocation strategies with clients who are overweight on retail."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का रिटेल सेक्टर में अधिक निवेश है, उनके साथ सेक्टर-स्पेसिफिक एलोकेशन रणनीतियों पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

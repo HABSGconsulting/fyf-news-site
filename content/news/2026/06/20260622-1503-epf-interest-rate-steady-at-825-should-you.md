@@ -34,10 +34,6 @@ action_command_hi:  "अपने VPF योगदान को बढ़ान�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With EPF rates steady at 8.25%, it remains a solid debt component. However, let's review if your current allocation to VPF is optimal compared to your tax slab and long-term goals."
-advisor_talking_point_hi: "EPF दरें 8.25% पर स्थिर हैं, यह एक अच्छा डेट कंपोनेंट बना हुआ है। हालांकि, आइए समीक्षा करें कि क्या आपका मौजूदा VPF आवंटन आपके टैक्स स्लैब और लॉन्ग-टर्म लक्ष्यों की तुलना में सही है।"
-advisor_opportunity_en:   "Conduct a retirement planning review for clients to see if they should shift from VPF to equity-linked instruments for better long-term inflation-adjusted returns."
-advisor_opportunity_hi:   "क्लाइंट्स के लिए रिटायरमेंट प्लानिंग रिव्यू करें ताकि यह देखा जा सके कि क्या उन्हें बेहतर लॉन्ग-टर्म इन्फ्लेशन-एडजस्टेड रिटर्न के लिए VPF से इक्विटी-लिंक्ड इंस्ट्रूमेंट्स में शिफ्ट होना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

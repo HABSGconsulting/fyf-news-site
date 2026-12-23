@@ -34,10 +34,6 @@ action_command_hi:  "कोई भी नया निवेश या एग्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Yes Bank is seeing some positive momentum due to potential UPI fee benefits. It is a good time to review your sector exposure if you hold banking stocks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि UPI शुल्क से संभावित लाभ के कारण Yes Bank में सकारात्मक हलचल है। यदि आपके पास बैंकिंग स्टॉक्स हैं, तो अपने सेक्टर एक्सपोजर की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the impact of digital payment monetization on banking profitability with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ बैंकिंग मुनाफे पर डिजिटल पेमेंट मोनेटाइजेशन के प्रभाव पर चर्चा करने के लिए एक शुरुआती बिंदु के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

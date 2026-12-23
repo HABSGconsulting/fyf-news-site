@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में FMCG सेक्टर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Tata Consumer's Q1 results show strong margin resilience. It is a good time to ensure your portfolio remains balanced across defensive sectors."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Tata Consumer के Q1 नतीजे काफी मजबूत हैं। यह सुनिश्चित करने का अच्छा समय है कि आपका portfolio defensive sectors में संतुलित बना रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss sector rotation strategies with clients who are overweight on defensive stocks."
-advisor_opportunity_hi:   "इसे उन clients के साथ sector rotation strategies पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें, जिनका portfolio defensive stocks में अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "जुलाई 2026 में अपने पेंशन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the government has announced a 3% hike in Dearness Relief for OPS and UPS pensioners. This is a positive development for your monthly cash flow starting July 2026."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि सरकार ने OPS और UPS पेंशनभोगियों के लिए Dearness Relief में 3% की बढ़ोतरी की घोषणा की है। यह जुलाई 2026 से आपके मासिक कैश फ्लो के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Reach out to retired clients to help them plan how to allocate this additional monthly surplus into safe, income-generating instruments."
-advisor_opportunity_hi:   "सेवानिवृत्त ग्राहकों से संपर्क करें और उन्हें इस अतिरिक्त मासिक अधिशेष (surplus) को सुरक्षित, आय उत्पन्न करने वाले साधनों में निवेश करने की योजना बनाने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

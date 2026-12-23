@@ -32,10 +32,6 @@ action_command_hi:  "1 दिसंबर से लागू होने व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has eased margin norms for agri-derivatives, which could improve your capital efficiency in this segment starting December."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने एग्री-डेरिवेटिव्स के लिए मार्जिन नियमों में ढील दी है, जिससे दिसंबर से इस सेगमेंट में आपकी कैपिटल एफिशिएंसी बेहतर हो सकती है।"
-advisor_opportunity_en:   "Use this update to discuss capital optimization strategies with clients who are active in the commodity derivatives space."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ कैपिटल ऑप्टिमाइजेशन रणनीतियों पर चर्चा करने के लिए करें जो कमोडिटी डेरिवेटिव्स स्पेस में एक्टिव हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

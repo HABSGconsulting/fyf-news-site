@@ -34,10 +34,6 @@ action_command_hi:  "अपने अकाउंटेंट के साथ �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a quick reminder regarding the upcoming tax audit deadline. Please ensure your documentation is ready to avoid any last-minute compliance issues."
-advisor_talking_point_hi: "आगामी टैक्स ऑडिट डेडलाइन के बारे में एक छोटा सा रिमाइंडर। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि अंतिम समय में कोई अनुपालन संबंधी समस्या न हो।"
-advisor_opportunity_en:   "Offer tax planning services or connect clients with reliable CAs to assist with their audit compliance."
-advisor_opportunity_hi:   "टैक्स प्लानिंग सेवाएं प्रदान करें या अपने क्लाइंट्स को ऑडिट अनुपालन में सहायता के लिए विश्वसनीय CAs से जोड़ें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

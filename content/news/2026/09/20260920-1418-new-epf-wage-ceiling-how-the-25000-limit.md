@@ -34,10 +34,6 @@ action_command_hi:  "अपनी अगली सैलरी स्लिप �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the new EPF wage ceiling of ₹25,000. It might slightly change your monthly take-home pay and long-term retirement projections."
-advisor_talking_point_hi: "मैं आपको ₹25,000 की नई EPF वेज सीलिंग के बारे में बताना चाहता हूँ। इससे आपकी मासिक टेक-होम सैलरी और लॉन्ग-टर्म रिटायरमेंट प्रोजेक्शन में थोड़ा बदलाव आ सकता है।"
-advisor_opportunity_en:   "Use this change to initiate a comprehensive retirement planning review for your salaried clients, focusing on the impact of higher mandatory PF contributions."
-advisor_opportunity_hi:   "इस बदलाव का उपयोग अपने वेतनभोगी क्लाइंट्स के लिए एक व्यापक रिटायरमेंट प्लानिंग समीक्षा शुरू करने के लिए करें, जिसमें अनिवार्य PF योगदान बढ़ने के प्रभाव पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

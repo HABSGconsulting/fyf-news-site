@@ -32,10 +32,6 @@ action_command_hi:  "भुनाने से पहले अपनी डे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Clients often overlook the tax impact of debt fund redemptions; ensure they understand how holding period changes their tax liability."
-advisor_talking_point_hi: "ग्राहक अक्सर डेट फंड रिडेम्पशन के कर प्रभाव को नजरअंदाज करते हैं; सुनिश्चित करें कि वे समझें कि होल्डिंग अवधि उनकी कर देनदारी को कैसे बदलती है।"
-advisor_opportunity_en:   "Use this to review clients' debt fund portfolios and plan redemptions in a tax-efficient manner."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के डेट फंड पोर्टफोलियो की समीक्षा करने और कर-कुशल तरीके से रिडेम्पशन की योजना बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

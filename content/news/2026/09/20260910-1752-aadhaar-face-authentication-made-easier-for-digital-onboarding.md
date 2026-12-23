@@ -35,10 +35,6 @@ action_command_hi:  "ऑनबोर्डिंग के दौरान त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your digital experience—UIDAI has simplified Aadhaar face authentication, making your future onboarding processes much faster."
-advisor_talking_point_hi: "आपके डिजिटल अनुभव के लिए अच्छी खबर है—UIDAI ने Aadhaar फेस ऑथेंटिकेशन को सरल बना दिया है, जिससे आपकी भविष्य की ऑनबोर्डिंग प्रक्रियाएं बहुत तेज हो जाएंगी।"
-advisor_opportunity_en:   "Use this update to encourage clients to complete pending KYC or open new accounts, highlighting the improved ease of use."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स को पेंडिंग KYC पूरा करने या नए खाते खोलने के लिए प्रोत्साहित करने हेतु करें, और उपयोग में आसानी पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

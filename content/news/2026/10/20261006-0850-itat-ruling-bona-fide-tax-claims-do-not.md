@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that clarifies that bona fide tax claims, even if debatable, do not attract the 200% penalty for misreporting. It reinforces the importance of full disclosure in your tax filings."
-advisor_talking_point_hi: "मैं आपके साथ ITAT का एक हालिया फैसला साझा करना चाहता हूँ, जो स्पष्ट करता है कि सही नीयत से किए गए टैक्स दावों पर, भले ही वे बहस योग्य हों, गलत रिपोर्टिंग के लिए 200% जुर्माना नहीं लगता। यह आपके टैक्स फाइलिंग में पूरी जानकारी देने के महत्व को पुख्ता करता है।"
-advisor_opportunity_en:   "Use this to reinforce the importance of professional tax filing and transparent documentation with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ प्रोफेशनल टैक्स फाइलिंग और पारदर्शी डॉक्यूमेंटेशन के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "दोनों कंपनियों में अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The ITC-Happiest Minds deal is a significant development. Let's review your exposure to these stocks to ensure it fits your risk profile."
-advisor_talking_point_hi: "ITC और Happiest Minds की डील एक महत्वपूर्ण घटना है। आइए इन शेयरों में आपके एक्सपोजर की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this event to discuss corporate governance and M&A impact with HNI clients holding these stocks."
-advisor_opportunity_hi:   "इन शेयरों को रखने वाले HNI क्लाइंट्स के साथ कॉर्पोरेट गवर्नेंस और M&A के प्रभाव पर चर्चा करने के लिए इस घटना का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

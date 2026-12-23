@@ -32,10 +32,6 @@ action_command_hi:  "अपने demat account की स्थिति जा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Mold-Tek Packaging has announced a 1:1 bonus issue and a Rs 3 dividend. If you hold this stock, ensure your KYC is updated to receive these benefits smoothly."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि Mold-Tek Packaging ने 1:1 बोनस इश्यू और 3 रुपये डिविडेंड की घोषणा की है। यदि आप इस स्टॉक में निवेशित हैं, तो सुनिश्चित करें कि आपका KYC अपडेटेड है ताकि आपको ये लाभ आसानी से मिल सकें।"
-advisor_opportunity_en:   "Use this event to review the client's portfolio concentration in mid-cap stocks and rebalance if the bonus issue shifts their asset allocation significantly."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के पोर्टफोलियो में mid-cap स्टॉक्स की एकाग्रता की समीक्षा करने और यदि बोनस इश्यू से उनका एसेट एलोकेशन काफी बदलता है, तो उसे rebalance करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

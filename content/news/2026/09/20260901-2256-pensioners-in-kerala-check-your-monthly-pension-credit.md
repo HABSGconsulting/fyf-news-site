@@ -33,10 +33,6 @@ action_command_hi:  "Umang app, आधिकारिक EPFO पोर्टल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to ensure you are aware that EPFO has released the monthly pension for Kerala subscribers. Please check your account to confirm receipt."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आपको पता हो कि EPFO ने केरल के सब्सक्राइबर्स के लिए मासिक पेंशन जारी कर दी है। कृपया अपने खाते में राशि की पुष्टि कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to help elderly clients navigate digital tools like the Umang app for better financial independence."
-advisor_opportunity_hi:   "इसे अपने बुजुर्ग क्लाइंट्स को Umang app जैसे डिजिटल टूल्स का उपयोग करने में मदद करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

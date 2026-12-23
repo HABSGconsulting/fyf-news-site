@@ -33,10 +33,6 @@ action_command_hi:  "अपनी रिपोर्ट डाउनलोड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the new Foreign Assets Information report on the IT portal. Please check this to ensure your tax filings remain accurate."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप IT पोर्टल पर नई फॉरेन एसेट्स इंफॉर्मेशन रिपोर्ट के बारे में जानते हैं। कृपया यह सुनिश्चित करने के लिए इसे चेक करें कि आपकी टैक्स फाइलिंग सटीक बनी रहे।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients to help them navigate this new compliance tool and avoid potential tax discrepancies."
-advisor_opportunity_hi:   "HNI क्लाइंट्स से संपर्क करें और इस नए कंप्लायंस टूल को समझने में उनकी मदद करें ताकि टैक्स से जुड़ी किसी भी विसंगति से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

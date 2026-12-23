@@ -34,10 +34,6 @@ action_command_hi:  "अपने इक्विटी निवेश मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "There is a lot of noise around the potential Tata Sons IPO. I advise staying focused on the fundamentals of your current holdings rather than reacting to speculative news."
-advisor_talking_point_hi: "Tata Sons IPO को लेकर बाजार में काफी चर्चा है। मेरी सलाह है कि आप सट्टा खबरों पर प्रतिक्रिया देने के बजाय अपने मौजूदा निवेश के फंडामेंटल्स पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Discuss the potential for value unlocking in group holding companies with clients who have a high risk appetite."
-advisor_opportunity_hi:   "उच्च जोखिम क्षमता वाले ग्राहकों के साथ ग्रुप होल्डिंग कंपनियों में वैल्यू अनलॉकिंग की संभावना पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "निवेश का निर्णय लेने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Pernod Ricard India has initiated its IPO process. It is a major name to watch for your portfolio once the formal papers are public."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि Pernod Ricard India ने अपने IPO की प्रक्रिया शुरू कर दी है। जब इसके औपचारिक कागजात सार्वजनिक होंगे, तो यह आपके पोर्टफोलियो के लिए एक बड़ा नाम हो सकता है।"
-advisor_opportunity_en:   "Use this news to discuss upcoming IPO pipeline opportunities with clients and assess their risk appetite for new listings."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ आगामी IPO पाइपलाइन पर चर्चा करने और नई लिस्टिंग के लिए उनकी रिस्क लेने की क्षमता का आकलन करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

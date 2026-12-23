@@ -33,10 +33,6 @@ action_command_hi:  "निवेश का कोई भी निर्णय 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that Inox Clean Energy is planning a large IPO. We will review the DRHP once it is public to see if it fits your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Inox Clean Energy एक बड़े IPO की योजना बना रही है। जब DRHP पब्लिक हो जाएगा, तो हम उसका विश्लेषण करेंगे कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this to educate clients on how to analyze DRHPs and the importance of sector-specific research in IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि DRHP का विश्लेषण कैसे किया जाता है और IPO में सेक्टर-स्पेसिफिक रिसर्च का क्या महत्व है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

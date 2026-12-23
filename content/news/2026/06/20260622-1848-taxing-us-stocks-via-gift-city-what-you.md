@@ -34,10 +34,6 @@ action_command_hi:  "ट्रेड करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are considering international exposure via GIFT City, let's review the tax implications together. It's important to align your portfolio with your tax efficiency goals."
-advisor_talking_point_hi: "यदि आप GIFT City के जरिए अंतरराष्ट्रीय निवेश पर विचार कर रहे हैं, तो आइए टैक्स के नियमों को विस्तार से समझें। अपने पोर्टफोलियो को टैक्स दक्षता के लक्ष्यों के साथ जोड़ना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Position yourself as an expert in cross-border taxation to attract HNI clients looking for global diversification."
-advisor_opportunity_hi:   "अंतरराष्ट्रीय टैक्स मामलों में अपनी विशेषज्ञता दिखाएं ताकि आप वैश्विक विविधीकरण चाहने वाले HNI क्लाइंट्स को आकर्षित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

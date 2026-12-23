@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी IPO में निवेश करन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the recent SEBI action against Trafiksol. It serves as a reminder to be cautious with small-cap IPOs and focus on fundamental research."
-advisor_talking_point_hi: "मैं Trafiksol के खिलाफ हालिया SEBI की कार्रवाई पर आपका ध्यान आकर्षित करना चाहता हूँ। यह याद दिलाता है कि स्मॉल-कैप IPO में सावधानी बरतें और फंडामेंटल रिसर्च पर ध्यान दें।"
-advisor_opportunity_en:   "Use this to reinforce your role as a filter for quality investments, protecting clients from speculative IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्वालिटी निवेश के लिए एक फिल्टर के रूप में अपनी भूमिका को मजबूत करने के लिए करें, ताकि क्लाइंट्स को सट्टा IPO से बचाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

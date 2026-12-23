@@ -33,10 +33,6 @@ action_command_hi:  "OFS में बोली लगाने का निर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Cochin Shipyard OFS is open for retail today. If you have been tracking this stock for your long-term portfolio, this might be an opportunity to evaluate entry at the offer price."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कोचीन शिपयार्ड का OFS आज खुदरा निवेशकों के लिए खुला है। यदि आप अपने लंबे समय के पोर्टफोलियो के लिए इस शेयर पर नजर रख रहे हैं, तो ऑफर प्राइस पर निवेश करने का यह एक अवसर हो सकता है।"
-advisor_opportunity_en:   "Use this OFS event to reach out to clients who hold shipbuilding or PSU stocks to discuss their portfolio rebalancing and risk appetite."
-advisor_opportunity_hi:   "इस OFS घटना का उपयोग उन ग्राहकों से संपर्क करने के लिए करें जिनके पास शिपबिल्डिंग या PSU शेयर हैं, ताकि उनके पोर्टफोलियो रीबैलेंसिंग और जोखिम क्षमता पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

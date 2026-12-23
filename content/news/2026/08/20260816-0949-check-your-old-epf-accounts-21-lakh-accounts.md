@@ -33,10 +33,6 @@ action_command_hi:  "अपने पिछले नियोक्ताओं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that many clients have forgotten old EPF accounts from previous jobs. It is worth checking your UAN portal to ensure your retirement corpus is consolidated."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि कई क्लाइंट्स अपनी पिछली नौकरियों के पुराने EPF अकाउंट्स भूल जाते हैं। अपने रिटायरमेंट कॉर्पस को सही रखने के लिए अपने UAN पोर्टल पर जाकर इसे चेक कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their financial assets and update their KYC across all retirement accounts."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को उनके वित्तीय एसेट्स को समेकित करने और सभी रिटायरमेंट अकाउंट्स में KYC अपडेट करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

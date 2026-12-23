@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the proposed US H-1B fee hike, which may cause some short-term volatility in our IT holdings. We are monitoring how companies plan to manage these potential cost increases."
-advisor_talking_point_hi: "मैं आपको US में प्रस्तावित H-1B वीजा फीस वृद्धि के बारे में सचेत करना चाहता था, जिससे हमारे IT स्टॉक्स में थोड़ी अस्थिरता आ सकती है। हम इस पर नज़र रख रहे हैं कि कंपनियां इस संभावित लागत वृद्धि को कैसे मैनेज करेंगी।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss sector diversification with clients who are over-indexed on IT, ensuring their portfolio remains resilient to geopolitical regulatory shifts."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ सेक्टर डायवर्सिफिकेशन पर चर्चा करने के अवसर के रूप में उपयोग करें जो IT सेक्टर में बहुत अधिक निवेशित हैं, ताकि उनका पोर्टफोलियो भू-राजनीतिक बदलावों के प्रति सुरक्षित रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

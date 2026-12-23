@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले Red Herrin
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Hy-Tech Engineers IPO is now open. While GMP signals a 47% premium, please ensure this aligns with your risk profile before applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Hy-Tech Engineers का IPO आज से खुल गया है। हालाँकि GMP 47% प्रीमियम का संकेत दे रहा है, लेकिन आवेदन करने से पहले सुनिश्चित करें कि यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this IPO event to discuss the difference between speculative listing gains and long-term fundamental investing with your clients."
-advisor_opportunity_hi:   "इस IPO इवेंट का उपयोग अपने क्लाइंट्स के साथ सट्टा लिस्टिंग गेन और लॉन्ग-टर्म फंडामेंटल इन्वेस्टिंग के बीच के अंतर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

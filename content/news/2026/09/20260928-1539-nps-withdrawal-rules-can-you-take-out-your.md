@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान NPS कॉर्पस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share clarity on NPS withdrawal rules, as many clients often ask about the annuity requirement. It is a key part of your long-term retirement planning."
-advisor_talking_point_hi: "मैं NPS निकासी नियमों पर स्पष्टता साझा करना चाहता था, क्योंकि कई क्लाइंट अक्सर एन्युटी की आवश्यकता के बारे में पूछते हैं। यह आपकी लंबी अवधि की रिटायरमेंट प्लानिंग का एक महत्वपूर्ण हिस्सा है।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive retirement planning review with clients nearing age 60."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ व्यापक रिटायरमेंट प्लानिंग समीक्षा शुरू करने के लिए करें जो 60 वर्ष की आयु के करीब हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

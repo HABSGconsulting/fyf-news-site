@@ -33,10 +33,6 @@ action_command_hi:  "समय सीमा से पहले अपना फ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reaching out to ensure you have filed your ITR. Please let me know if you need any capital gains statements from my end."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करने के लिए संपर्क कर रहा हूँ कि आपने अपना ITR फाइल कर दिया है। यदि आपको मेरी तरफ से कैपिटल गेन्स स्टेटमेंट की आवश्यकता हो, तो कृपया बताएं।"
-advisor_opportunity_en:   "Proactively offer tax statements to clients to build trust and ensure they meet compliance deadlines."
-advisor_opportunity_hi:   "क्लाइंट्स को टैक्स स्टेटमेंट ऑफर करें ताकि उनका भरोसा बढ़े और वे समय पर कंप्लायंस पूरा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

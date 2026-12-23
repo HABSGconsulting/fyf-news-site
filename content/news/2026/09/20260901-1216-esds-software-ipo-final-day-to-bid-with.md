@@ -34,10 +34,6 @@ action_command_hi:  "बोली लगाने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Many clients are asking about the ESDS IPO. Please remember that GMP is speculative; base your decision on the company's fundamentals rather than just the premium."
-advisor_talking_point_hi: "कई क्लाइंट्स ESDS IPO के बारे में पूछ रहे हैं। कृपया याद रखें कि GMP सट्टा आधारित है; अपना निर्णय केवल प्रीमियम के बजाय कंपनी के फंडामेंटल्स पर आधारित करें।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between speculative listing gains and long-term value investing."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सट्टा आधारित लिस्टिंग गेन्स और लॉन्ग-टर्म वैल्यू इन्वेस्टिंग के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

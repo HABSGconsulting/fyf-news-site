@@ -34,10 +34,6 @@ action_command_hi:  "रिटर्न फाइल करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update regarding Section 54F, as it could be relevant if you are planning to sell any inherited property. It is a useful way to optimize your tax liability on capital gains."
-advisor_talking_point_hi: "मैं Section 54F से जुड़ी यह जानकारी साझा करना चाहता था, जो आपके लिए उपयोगी हो सकती है यदि आप विरासत में मिली कोई संपत्ति बेचने की योजना बना रहे हैं। यह capital gains पर अपनी टैक्स देनदारी को कम करने का एक अच्छा तरीका है।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to clients who have recently inherited assets or are planning to consolidate their real estate portfolio."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिन्हें हाल ही में संपत्ति विरासत में मिली है या जो अपने real estate portfolio को व्यवस्थित करने की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

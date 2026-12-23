@@ -34,10 +34,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to verify your eligibility for Section 87A rebates while we prepare your ITR. It is a simple way to optimize your tax liability this year."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि ITR तैयार करते समय Section 87A रिबेट के लिए अपनी पात्रता की जांच जरूर कर लें। यह इस वर्ष आपकी टैक्स देनदारी को कम करने का एक सरल तरीका है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer ITR filing assistance to your clients, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे अपने ग्राहकों को ITR फाइलिंग में सहायता प्रदान करने के एक अवसर के रूप में उपयोग करें, जिससे एक व्यापक वित्तीय भागीदार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने portfolio के risk profile की समी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that investors are increasingly opting for balanced hybrid funds for better risk management. It's a good time to review if your current asset allocation still matches your risk appetite."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि निवेशक बेहतर risk management के लिए balanced hybrid funds को चुन रहे हैं। यह आपके portfolio की समीक्षा करने का सही समय है कि क्या आपका asset allocation अभी भी आपके risk appetite के अनुरूप है।"
-advisor_opportunity_en:   "Use this trend to discuss risk-adjusted returns with clients who are worried about market volatility. It is an excellent opportunity to rebalance portfolios towards hybrid categories."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग उन ग्राहकों के साथ risk-adjusted returns पर चर्चा करने के लिए करें जो बाजार की अस्थिरता को लेकर चिंतित हैं। यह portfolios को hybrid categories की ओर rebalance करने का एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

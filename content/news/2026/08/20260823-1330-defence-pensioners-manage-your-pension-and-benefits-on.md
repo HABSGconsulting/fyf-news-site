@@ -32,10 +32,6 @@ action_command_hi:  "अपने PPO विवरण और जीवन प्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are a defence pensioner, this guide will help you navigate the SPARSH portal for your records."
-advisor_talking_point_hi: "यदि आप एक रक्षा पेंशनभोगी हैं, तो यह गाइड आपको अपने रिकॉर्ड के लिए SPARSH पोर्टल को समझने में मदद करेगी।"
-advisor_opportunity_en:   "Help your retired clients navigate government portals to build deeper advisory relationships."
-advisor_opportunity_hi:   "अपने सेवानिवृत्त ग्राहकों को सरकारी पोर्टल्स का उपयोग करने में मदद करें ताकि आप उनके साथ गहरे संबंध बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

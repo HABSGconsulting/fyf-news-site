@@ -34,10 +34,6 @@ action_command_hi:  "अपनी कॉर्पोरेट ट्रेजर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed SBI has lowered bulk FD rates. If you have significant corporate liquidity parked in these instruments, we should review your treasury strategy."
-advisor_talking_point_hi: "मैंने देखा कि SBI ने बल्क FD दरें कम कर दी हैं। यदि आपके पास इन इंस्ट्रूमेंट्स में बड़ी कॉर्पोरेट लिक्विडिटी है, तो हमें आपकी ट्रेजरी रणनीति की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Reach out to business owner clients to offer a review of their liquid assets and explore higher-yielding alternatives like liquid funds."
-advisor_opportunity_hi:   "बिजनेस ओनर क्लाइंट्स से संपर्क करें और उनके लिक्विड एसेट्स की समीक्षा करने के साथ-साथ लिक्विड फंड जैसे बेहतर रिटर्न वाले विकल्पों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

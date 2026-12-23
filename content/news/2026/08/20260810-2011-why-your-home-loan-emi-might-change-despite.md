@@ -33,10 +33,6 @@ action_command_hi:  "अपने लोन एग्रीमेंट की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify that even with stable repo rates, your EMI might shift due to bank-specific MCLR adjustments. Let's review your current loan structure to ensure you aren't paying more than necessary."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता था कि स्थिर repo rate के बावजूद, बैंक-विशिष्ट MCLR समायोजन के कारण आपकी EMI बदल सकती है। आइए आपके वर्तमान लोन स्ट्रक्चर की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आप जरूरत से ज्यादा भुगतान नहीं कर रहे हैं।"
-advisor_opportunity_en:   "Proactively offer a 'loan health check' to clients to compare their current interest rates against prevailing market benchmarks."
-advisor_opportunity_hi:   "क्लाइंट्स को सक्रिय रूप से 'लोन हेल्थ चेक' की पेशकश करें ताकि वे अपने वर्तमान ब्याज दरों की तुलना प्रचलित मार्केट बेंचमार्क से कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

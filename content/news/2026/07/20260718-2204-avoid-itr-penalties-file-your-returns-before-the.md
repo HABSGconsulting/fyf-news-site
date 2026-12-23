@@ -33,10 +33,6 @@ action_command_hi:  "डेडलाइन से पहले अपना फ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the ITR deadline set for 31 August, I recommend we start compiling your documents this week to avoid any last-minute rush."
-advisor_talking_point_hi: "ITR की डेडलाइन 31 अगस्त है, इसलिए मेरा सुझाव है कि हम इस सप्ताह आपके दस्तावेज तैयार करना शुरू करें ताकि अंतिम समय की भागदौड़ से बचा जा सके।"
-advisor_opportunity_en:   "Offer tax filing assistance or review services to deepen client trust and gather updated financial data."
-advisor_opportunity_hi:   "क्लाइंट का भरोसा बढ़ाने और अपडेटेड फाइनेंशियल डेटा प्राप्त करने के लिए टैक्स फाइलिंग सहायता या रिव्यू सर्विस ऑफर करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

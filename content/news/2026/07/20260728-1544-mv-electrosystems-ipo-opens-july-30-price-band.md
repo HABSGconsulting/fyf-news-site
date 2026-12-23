@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "A new IPO, MV Electrosystems, is opening on July 30. If you are considering an application, let's review the RHP together to see if it fits your portfolio strategy."
-advisor_talking_point_hi: "30 जुलाई को MV Electrosystems का IPO आ रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए RHP की समीक्षा करें ताकि यह देख सकें कि क्या यह आपकी पोर्टफोलियो रणनीति के लिए सही है।"
-advisor_opportunity_en:   "Use this IPO to engage with clients about their primary market strategy and risk management in new listings."
-advisor_opportunity_hi:   "इस IPO का उपयोग अपने क्लाइंट्स के साथ उनकी प्राइमरी मार्केट रणनीति और नई लिस्टिंग में रिस्क मैनेजमेंट पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

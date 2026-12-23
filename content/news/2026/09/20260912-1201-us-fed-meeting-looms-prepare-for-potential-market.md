@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the upcoming Fed meeting may cause some market volatility. It is a good time to ensure your portfolio remains aligned with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आने वाली Fed की बैठक से बाजार में थोड़ी अस्थिरता हो सकती है। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of asset allocation and diversification to nervous clients."
-advisor_opportunity_hi:   "घबराए हुए क्लाइंट्स को एसेट एलोकेशन और डायवर्सिफिकेशन का महत्व समझाने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

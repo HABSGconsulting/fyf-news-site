@@ -34,10 +34,6 @@ action_command_hi:  "अपने बच्चे का NPS Vatsalya खात�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new NPS Vatsalya scheme, which offers a disciplined way to save for your child's future with specific withdrawal flexibility."
-advisor_talking_point_hi: "मैं आपको नई NPS Vatsalya स्कीम के बारे में बताना चाहता था, जो आपके बच्चे के भविष्य के लिए एक अनुशासित बचत का तरीका है और इसमें निकासी की सुविधा भी दी गई है।"
-advisor_opportunity_en:   "Use this as a conversation starter with young parents to discuss long-term asset allocation and the benefits of starting early compounding for children."
-advisor_opportunity_hi:   "युवा माता-पिता के साथ लंबी अवधि के एसेट एलोकेशन और बच्चों के लिए जल्दी निवेश शुरू करने के फायदों पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

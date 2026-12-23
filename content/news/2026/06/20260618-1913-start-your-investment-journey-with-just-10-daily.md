@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप लॉन्ग-टर्म निवे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that Axis Mutual Fund has launched a daily SIP option starting at ₹10. It's a great tool for younger clients or those just starting their investment journey."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Axis Mutual Fund ने ₹10 से शुरू होने वाला डेली SIP विकल्प लॉन्च किया है। यह युवा क्लाइंट्स या उन लोगों के लिए एक बेहतरीन टूल है जो अभी अपनी निवेश यात्रा शुरू कर रहे हैं।"
-advisor_opportunity_en:   "Use this to onboard first-time investors who are hesitant about large monthly commitments."
-advisor_opportunity_hi:   "इसका उपयोग उन पहली बार निवेश करने वाले क्लाइंट्स को जोड़ने के लिए करें जो बड़े मासिक निवेश को लेकर हिचकिचाते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

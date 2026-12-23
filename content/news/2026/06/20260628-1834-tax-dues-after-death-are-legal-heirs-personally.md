@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this clarification on tax liabilities for legal heirs. It is a vital part of estate planning to ensure your family is not burdened by confusion regarding tax dues after your passing."
-advisor_talking_point_hi: "मैं कानूनी वारिसों के लिए टैक्स देनदारियों पर यह स्पष्टीकरण साझा करना चाहता था। एस्टेट प्लानिंग का यह एक महत्वपूर्ण हिस्सा है ताकि यह सुनिश्चित हो सके कि आपके जाने के बाद परिवार पर टैक्स बकाया को लेकर कोई भ्रम न रहे।"
-advisor_opportunity_en:   "Use this as a trigger to discuss comprehensive estate planning, including Will creation and nomination updates, with your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स के साथ व्यापक एस्टेट प्लानिंग, जिसमें वसीयत बनाना और नॉमिनेशन अपडेट करना शामिल है, पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

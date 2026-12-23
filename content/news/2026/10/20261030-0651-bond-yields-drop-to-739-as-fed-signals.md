@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the 10-year G-Sec yield has dipped to 7.39% following the latest Fed comments. This is a positive development for your debt holdings, as falling yields generally support bond prices."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Fed की हालिया टिप्पणियों के बाद 10-year G-Sec यील्ड घटकर 7.39% हो गई है। यह आपके डेट निवेश के लिए एक सकारात्मक संकेत है, क्योंकि यील्ड में गिरावट आमतौर पर बॉन्ड की कीमतों को सहारा देती है।"
-advisor_opportunity_en:   "Use this dip in yields to discuss the benefits of dynamic bond funds with clients who are concerned about interest rate cycles."
-advisor_opportunity_hi:   "यील्ड में आई इस गिरावट का उपयोग उन क्लाइंट्स के साथ डायनामिक बॉन्ड फंड के लाभों पर चर्चा करने के लिए करें जो ब्याज दर चक्र को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

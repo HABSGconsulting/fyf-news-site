@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Lumino Industries IPO opens on August 27. If you are considering this, please review the RHP carefully to ensure it aligns with your risk profile."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Lumino Industries का IPO 27 अगस्त से खुल रहा है। यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो कृपया RHP को ध्यान से पढ़ें ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on how to analyze IPO valuations versus long-term business fundamentals."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि IPO वैल्यूएशन का विश्लेषण लॉन्ग-टर्म बिजनेस फंडामेंटल्स के मुकाबले कैसे किया जाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new Nifty NBFC ETF launch from Mirae Asset. It's a tactical sectoral play, so let's discuss if it fits your current risk appetite and diversification strategy."
-advisor_talking_point_hi: "मैं Mirae Asset के नए Nifty NBFC ETF लॉन्च के बारे में बताना चाहता था। यह एक tactical sectoral निवेश है, इसलिए आइए चर्चा करें कि क्या यह आपकी वर्तमान risk appetite और diversification रणनीति के अनुकूल है।"
-advisor_opportunity_en:   "Use this NFO to initiate a conversation about sectoral concentration and the role of ETFs in a core-satellite portfolio strategy."
-advisor_opportunity_hi:   "इस NFO का उपयोग sectoral concentration और core-satellite portfolio रणनीति में ETF की भूमिका के बारे में बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप भुगतान में कठिन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Finance Minister has urged lenders to be more lenient with gold loan auctions. If you or your business contacts have outstanding gold loans, this is a good time to proactively discuss repayment timelines with the bank."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि वित्त मंत्री ने लेंडर्स से गोल्ड लोन की नीलामी में नरमी बरतने को कहा है। यदि आपका या आपके व्यावसायिक संपर्कों का कोई गोल्ड लोन बकाया है, तो बैंक के साथ भुगतान की समय-सीमा पर चर्चा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' debt obligations and offer assistance in negotiating with lenders to prevent asset loss."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की देनदारियों की समीक्षा करने और एसेट लॉस को रोकने के लिए लेंडर्स के साथ बातचीत में सहायता करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

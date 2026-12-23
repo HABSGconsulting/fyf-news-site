@@ -33,10 +33,6 @@ action_command_hi:  "नई क्लोजिंग सेशन संरच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the new closing auction session for F&O starts on August 3. Please ensure your trading systems and strategies are aligned with these new market timings."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 3 अगस्त से F&O के लिए नया क्लोजिंग ऑक्शन सेशन शुरू हो रहा है। कृपया सुनिश्चित करें कि आपकी ट्रेडिंग सिस्टम और रणनीतियाँ इन नए मार्केट टाइमिंग्स के अनुरूप हों।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and execution discipline with your active trading clients."
-advisor_opportunity_hi:   "इसे अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और एग्जीक्यूशन डिसिप्लिन पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

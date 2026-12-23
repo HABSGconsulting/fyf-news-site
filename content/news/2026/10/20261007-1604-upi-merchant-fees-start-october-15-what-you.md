@@ -34,10 +34,6 @@ action_command_hi:  "अपने पेमेंट गेटवे एग्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that starting October 15, UPI transactions over ₹2,000 will attract an MDR fee for merchants. While this doesn't affect your personal payments, please ensure your business accounts are prepared for these minor cost adjustments."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 15 अक्टूबर से ₹2,000 से अधिक के UPI ट्रांजैक्शन पर मर्चेंट्स के लिए MDR शुल्क लागू होगा। हालांकि यह आपके व्यक्तिगत भुगतान को प्रभावित नहीं करेगा, लेकिन सुनिश्चित करें कि आपका बिजनेस अकाउंट इन छोटे बदलावों के लिए तैयार है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your business clients' cash flow management and digital payment infrastructure costs."
-advisor_opportunity_hi:   "इसे अपने बिजनेस क्लाइंट्स के कैश फ्लो मैनेजमेंट और डिजिटल पेमेंट इंफ्रास्ट्रक्चर की लागत की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

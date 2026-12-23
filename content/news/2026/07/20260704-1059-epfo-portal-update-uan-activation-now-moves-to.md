@@ -33,10 +33,6 @@ action_command_hi:  "UMANG ऐप डाउनलोड करें और अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up: EPFO has moved UAN services to the UMANG app. If you're helping a family member with their PF, please use the app."
-advisor_talking_point_hi: "एक छोटी सी जानकारी: EPFO ने UAN सेवाएं UMANG ऐप पर शिफ्ट कर दी हैं। यदि आप अपने परिवार के किसी सदस्य की PF संबंधी मदद कर रहे हैं, तो कृपया ऐप का उपयोग करें।"
-advisor_opportunity_en:   "This is a great time to offer 'digital concierge' services to clients, helping them set up their UMANG app and verify their KYC status."
-advisor_opportunity_hi:   "यह क्लाइंट्स को 'डिजिटल कंसीयज' सेवाएं देने का अच्छा समय है, जिससे आप उन्हें UMANG ऐप सेट करने और KYC स्टेटस वेरिफाई करने में मदद कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

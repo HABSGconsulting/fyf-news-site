@@ -33,10 +33,6 @@ action_command_hi:  "क्रेडिट के लिए अपने रज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "For clients eligible for the CM Kamal Yojana, ensure your bank accounts are active and linked with Aadhaar to receive the DBT transfer smoothly."
-advisor_talking_point_hi: "CM कमल योजना के लिए पात्र क्लाइंट्स के लिए, सुनिश्चित करें कि आपके बैंक खाते सक्रिय हैं और आधार से जुड़े हुए हैं ताकि DBT ट्रांसफर आसानी से प्राप्त हो सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss financial literacy and the importance of maintaining active, KYC-compliant bank accounts."
-advisor_opportunity_hi:   "इसका उपयोग वित्तीय साक्षरता और सक्रिय, KYC-अनुपालन वाले बैंक खातों को बनाए रखने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

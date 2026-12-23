@@ -33,10 +33,6 @@ action_command_hi:  "तुरंत EPFO पोर्टल पर लॉग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that recent EPFO portal migrations are causing data mismatches. If you are currently interviewing, please verify your UAN records to avoid background check delays."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि हाल ही में EPFO पोर्टल माइग्रेशन के कारण डेटा में कुछ विसंगतियां आ रही हैं। यदि आप वर्तमान में नौकरी बदल रहे हैं, तो कृपया अपने UAN रिकॉर्ड की जांच कर लें ताकि बैकग्राउंड वेरिफिकेशन में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients organize their financial documents and ensure their KYC is updated across all platforms."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को उनके वित्तीय दस्तावेजों को व्यवस्थित करने और सभी प्लेटफॉर्म्स पर KYC अपडेट रखने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "बाजार के अल्पकालिक उत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in the rupee and oil prices. While this creates short-term noise, it is a good time to remind ourselves that our portfolio is built for long-term goals, not daily market swings."
-advisor_talking_point_hi: "मैं हाल ही में रुपये और तेल की कीमतों में आई अस्थिरता की ओर आपका ध्यान आकर्षित करना चाहता था। हालांकि इससे बाजार में थोड़ी हलचल है, लेकिन यह याद रखने का सही समय है कि हमारा पोर्टफोलियो लॉन्ग-टर्म लक्ष्यों के लिए बनाया गया है, न कि दैनिक उतार-चढ़ाव के लिए।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct portfolio reviews for clients concerned about volatility, reinforcing the importance of asset allocation and diversification."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें जो अस्थिरता को लेकर चिंतित हैं, और उन्हें एसेट एलोकेशन और डाइवर्सिफिकेशन के महत्व को फिर से समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

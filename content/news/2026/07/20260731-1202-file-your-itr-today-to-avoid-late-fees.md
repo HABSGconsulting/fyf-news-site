@@ -34,10 +34,6 @@ action_command_hi:  "अनावश्यक वित्तीय दंड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that today is the final day for ITR filing. Please ensure your submission is completed to avoid late fees and potential interest penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि ITR फाइल करने का आज आखिरी दिन है। कृपया सुनिश्चित करें कि आप अपना रिटर्न आज ही जमा कर दें ताकि लेट फीस और जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer assistance with tax documentation for next year, ensuring a smoother filing process for your clients."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को अगले साल के लिए टैक्स डॉक्यूमेंटेशन में सहायता का प्रस्ताव दें, ताकि उनके लिए फाइलिंग प्रक्रिया आसान हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

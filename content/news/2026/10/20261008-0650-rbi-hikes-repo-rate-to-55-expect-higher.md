@@ -34,10 +34,6 @@ action_command_hi:  "अपनी EMI में संभावित वृद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the RBI hiking the repo rate, I wanted to ensure you are prepared for potential adjustments in your loan EMIs. We should also look at your fixed income allocation to capture the rising interest rate environment."
-advisor_talking_point_hi: "RBI द्वारा repo rate बढ़ाने के साथ, मैं यह सुनिश्चित करना चाहता हूँ कि आप अपनी लोन EMI में संभावित बदलावों के लिए तैयार रहें। हमें बढ़ती ब्याज दरों का लाभ उठाने के लिए आपके फिक्स्ड इनकम एलोकेशन पर भी विचार करना चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with floating-rate loans to discuss budget planning and suggest short-term debt funds for their liquid cash."
-advisor_opportunity_hi:   "फ्लोटिंग-रेट लोन वाले क्लाइंट्स से बजट प्लानिंग पर चर्चा करने के लिए सक्रिय रूप से संपर्क करें और उनके लिक्विड कैश के लिए शॉर्ट-टर्म डेट फंड्स का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

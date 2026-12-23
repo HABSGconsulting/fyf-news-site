@@ -31,10 +31,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent tax demand notice received by IIFL Home Finance. While the company is contesting this, expect some short-term volatility in the stock price."
-advisor_talking_point_hi: "मैं आपको IIFL Home Finance को मिले हालिया टैक्स डिमांड नोटिस के बारे में बताना चाहता था। हालांकि कंपनी इसे चुनौती दे रही है, लेकिन स्टॉक की कीमत में थोड़ी अल्पकालिक अस्थिरता की उम्मीद रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's exposure to NBFCs and ensure their portfolio remains diversified across sectors."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के NBFC एक्सपोजर की समीक्षा करने के लिए करें और सुनिश्चित करें कि उनका पोर्टफोलियो विभिन्न सेक्टरों में डायवर्सिफाइड रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

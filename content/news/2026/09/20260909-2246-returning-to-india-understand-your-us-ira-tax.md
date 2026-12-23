@@ -33,10 +33,6 @@ action_command_hi:  "रेजिडेंसी स्टेटस बदलन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are planning to return to India permanently, your US retirement accounts will require specific tax planning. Let's schedule a call to review your DTAA eligibility."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप स्थायी रूप से भारत लौटने की योजना बना रहे हैं, तो आपके US रिटायरमेंट अकाउंट्स के लिए विशेष टैक्स प्लानिंग की आवश्यकता होगी। आइए DTAA पात्रता की समीक्षा करने के लिए एक कॉल शेड्यूल करें।"
-advisor_opportunity_en:   "Use this to identify and reach out to NRI clients planning their repatriation. Offer a comprehensive tax-residency audit as a value-add service."
-advisor_opportunity_hi:   "इसका उपयोग उन NRI ग्राहकों की पहचान करने के लिए करें जो अपनी वापसी की योजना बना रहे हैं। वैल्यू-ऐड सर्विस के रूप में एक व्यापक टैक्स-रेजिडेंसी ऑडिट की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

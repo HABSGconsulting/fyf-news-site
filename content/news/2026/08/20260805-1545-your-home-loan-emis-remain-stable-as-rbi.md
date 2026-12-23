@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा लोन के पुन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI has maintained the repo rate at 5.25%. This stability is good news for your ongoing loan commitments and provides a predictable environment for your financial planning."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि RBI ने repo rate को 5.25% पर स्थिर रखा है। यह स्थिरता आपके मौजूदा लोन के लिए अच्छी खबर है और आपकी वित्तीय योजना के लिए एक अनुमानित माहौल प्रदान करती है।"
-advisor_opportunity_en:   "Use this stability to discuss long-term debt reduction strategies with clients who are currently worried about interest rate volatility."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग उन ग्राहकों के साथ दीर्घकालिक ऋण कटौती रणनीतियों पर चर्चा करने के लिए करें जो वर्तमान में ब्याज दर की अस्थिरता को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

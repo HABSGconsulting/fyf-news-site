@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising crude oil prices are pushing inflation above RBI's comfort zone, which may impact interest rate expectations. We should ensure your debt portfolio is positioned for potential volatility."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कच्चे तेल की बढ़ती कीमतों के कारण महंगाई RBI के लक्ष्य से ऊपर निकल गई है, जिसका असर ब्याज दरों पर पड़ सकता है। हमें यह सुनिश्चित करना चाहिए कि आपका डेट पोर्टफोलियो किसी भी अस्थिरता के लिए तैयार रहे।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the benefits of dynamic bond funds or shorter-duration debt funds with clients concerned about interest rate risk."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और उन क्लाइंट्स के साथ डायनामिक बॉन्ड फंड या शॉर्ट-ड्यूरेशन डेट फंड के फायदों पर चर्चा करें जो ब्याज दर के जोखिम को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

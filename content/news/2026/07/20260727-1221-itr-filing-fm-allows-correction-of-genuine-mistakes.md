@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR जल्दी फाइल करें 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the ITR deadline approaching, it is reassuring to see the government's focus on taxpayer-friendly compliance. Please ensure your documents are ready so we can file accurately."
-advisor_talking_point_hi: "ITR की समय सीमा नजदीक आ रही है, ऐसे में सरकार का करदाता-अनुकूल अनुपालन पर ध्यान देना एक राहत की बात है। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि हम सटीक रूप से फाइल कर सकें।"
-advisor_opportunity_en:   "Use this as a reminder to help your clients complete their ITR filing early to avoid last-minute stress."
-advisor_opportunity_hi:   "इसे एक रिमाइंडर के रूप में उपयोग करें ताकि आपके क्लाइंट्स अपना ITR जल्दी फाइल कर सकें और अंतिम समय के तनाव से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

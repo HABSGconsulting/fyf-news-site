@@ -33,10 +33,6 @@ action_command_hi:  "बिडिंग करने से पहले कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong subscription numbers for the Hy-Tech Engineers IPO. While the GMP looks attractive, please ensure your decision aligns with your long-term portfolio goals."
-advisor_talking_point_hi: "मैं Hy-Tech Engineers IPO के मजबूत सब्सक्रिप्शन आंकड़ों की ओर आपका ध्यान दिलाना चाहता था। हालांकि GMP आकर्षक लग रहा है, कृपया सुनिश्चित करें कि आपका निर्णय आपके लॉन्ग-टर्म पोर्टफोलियो लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this momentum to educate clients on the difference between listing gains and long-term fundamental value."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग क्लाइंट्स को लिस्टिंग गेन और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

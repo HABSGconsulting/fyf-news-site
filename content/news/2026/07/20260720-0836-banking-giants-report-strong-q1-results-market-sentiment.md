@@ -33,10 +33,6 @@ action_command_hi:  "इन नतीजों के बाद अपने प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With major banks reporting strong Q1 numbers, we are seeing positive momentum in the sector. I am monitoring your exposure to these stocks closely."
-advisor_talking_point_hi: "प्रमुख बैंकों द्वारा मजबूत Q1 नतीजे घोषित करने के साथ, हम इस सेक्टर में सकारात्मक गति देख रहे हैं। मैं इन स्टॉक्स में आपके एक्सपोजर पर बारीकी से नजर रख रहा हूं।"
-advisor_opportunity_en:   "Discuss the performance of banking stocks with clients to identify if rebalancing is needed to lock in gains or increase exposure."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ बैंकिंग स्टॉक्स के प्रदर्शन पर चर्चा करें ताकि यह पहचाना जा सके कि लाभ को लॉक करने या एक्सपोजर बढ़ाने के लिए रीबैलेंसिंग की आवश्यकता है या नहीं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

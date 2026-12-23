@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the recent RBI repo rate hike to 5.50%, we are seeing volatility in bond yields. I am monitoring your debt portfolio to ensure it remains aligned with your risk profile during this rate cycle."
-advisor_talking_point_hi: "RBI द्वारा रेपो रेट को 5.50% करने के बाद, हम बॉन्ड यील्ड में अस्थिरता देख रहे हैं। मैं आपके डेट पोर्टफोलियो की निगरानी कर रहा हूँ ताकि यह सुनिश्चित हो सके कि इस रेट साइकिल के दौरान यह आपके रिस्क प्रोफाइल के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Proactively contact clients with large debt allocations to discuss shifting to shorter-duration funds to mitigate interest rate risk."
-advisor_opportunity_hi:   "ज्यादा डेट एलोकेशन वाले क्लाइंट्स से संपर्क करें और इंटरेस्ट रेट रिस्क को कम करने के लिए उन्हें शॉर्ट-ड्यूरेशन फंड्स में शिफ्ट करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

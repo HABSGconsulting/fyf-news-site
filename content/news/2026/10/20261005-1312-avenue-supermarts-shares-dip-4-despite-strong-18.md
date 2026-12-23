@@ -33,10 +33,6 @@ action_command_hi:  "अपने इन्वेस्टमेंट थीस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Avenue Supermarts. Despite strong revenue growth, the market is reacting to valuation concerns, so let's keep a calm perspective."
-advisor_talking_point_hi: "मैं Avenue Supermarts में हालिया उतार-चढ़ाव की ओर आपका ध्यान दिलाना चाहता था। मजबूत रेवेन्यू ग्रोथ के बावजूद, बाजार वैल्यूएशन संबंधी चिंताओं पर प्रतिक्रिया दे रहा है, इसलिए हमें धैर्य बनाए रखना चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss valuation discipline with clients who are over-allocated to high-P/E retail stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ वैल्यूएशन अनुशासन पर चर्चा करने के लिए करें, जिनका पोर्टफोलियो हाई-P/E रिटेल स्टॉक्स में बहुत अधिक केंद्रित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

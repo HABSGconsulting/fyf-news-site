@@ -34,10 +34,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल पर र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this guide on filing ITR for a deceased spouse, as it is a sensitive but necessary process for your family's financial closure. Please let me know if you need assistance with the documentation required for the income tax portal."
-advisor_talking_point_hi: "मैं दिवंगत जीवनसाथी के लिए ITR फाइल करने से जुड़ी यह गाइड साझा करना चाहता था, क्योंकि यह आपके परिवार के वित्तीय समापन के लिए एक संवेदनशील लेकिन आवश्यक प्रक्रिया है। यदि आपको इनकम टैक्स पोर्टल के लिए आवश्यक दस्तावेजों में सहायता चाहिए, तो कृपया मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer estate planning services or help clients organize their financial documents for succession planning."
-advisor_opportunity_hi:   "इसे एस्टेट प्लानिंग सेवाओं की पेशकश करने या ग्राहकों को सक्सेशन प्लानिंग के लिए अपने वित्तीय दस्तावेजों को व्यवस्थित करने में मदद करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

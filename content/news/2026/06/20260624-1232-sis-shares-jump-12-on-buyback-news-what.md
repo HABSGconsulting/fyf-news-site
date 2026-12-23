@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में SI
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your SIS holding with the buyback announcement. We will wait for the board's pricing decision before deciding whether to tender."
-advisor_talking_point_hi: "SIS होल्डिंग के लिए अच्छी खबर है कि buyback की घोषणा हुई है। हम टेंडर करने का निर्णय लेने से पहले बोर्ड के प्राइसिंग फैसले का इंतजार करेंगे।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to discuss their exit strategy or whether to participate in the buyback."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें ताकि उनकी एग्जिट स्ट्रैटेजी या buyback में भाग लेने पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपना हेल्थ प्लान फाइन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on NL-47 disclosures. It's a great way to verify the service quality of health insurers before we finalize your policy."
-advisor_talking_point_hi: "मैं आपके साथ NL-47 डिस्क्लोजर पर यह गाइड साझा करना चाहता हूँ। आपकी पॉलिसी फाइनल करने से पहले हेल्थ इंश्योरर की सर्विस क्वालिटी को जांचने का यह एक बेहतरीन तरीका है।"
-advisor_opportunity_en:   "Use this to build trust by helping clients perform due diligence on their health insurance choices."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके हेल्थ इंश्योरेंस विकल्पों पर ड्यू डिलिजेंस करने में मदद करके विश्वास बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "SME IPO में भाग लेने से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that two new SME IPOs have opened today. Please note that SME IPOs carry higher liquidity risks compared to mainboard issues."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आज दो नए SME IPO खुले हैं। कृपया ध्यान दें कि मेनबोर्ड इश्यू की तुलना में SME IPO में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between SME and mainboard IPOs to manage expectations."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME और मेनबोर्ड IPO के बीच के अंतर को समझाने के लिए करें ताकि उम्मीदें सही बनी रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

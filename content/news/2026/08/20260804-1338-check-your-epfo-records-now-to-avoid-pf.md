@@ -33,10 +33,6 @@ action_command_hi:  "अपने सर्विस इतिहास को �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent EPFO advisory regarding service records. It is a good time to ensure your UAN details are updated to avoid any future liquidity issues."
-advisor_talking_point_hi: "मैं सर्विस रिकॉर्ड के संबंध में हालिया EPFO एडवाइजरी के बारे में बताना चाहता था। यह सुनिश्चित करने का अच्छा समय है कि आपके UAN विवरण अपडेट हैं ताकि भविष्य में कोई लिक्विडिटी समस्या न हो।"
-advisor_opportunity_en:   "Use this as a value-add service to help your salaried clients audit their financial documents and ensure their retirement planning is on track."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स को उनके वित्तीय दस्तावेजों का ऑडिट करने और यह सुनिश्चित करने में मदद करने के लिए इसे एक वैल्यू-ऐड सेवा के रूप में उपयोग करें कि उनकी रिटायरमेंट प्लानिंग सही रास्ते पर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

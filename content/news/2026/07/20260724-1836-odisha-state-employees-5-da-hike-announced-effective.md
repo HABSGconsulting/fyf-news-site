@@ -32,10 +32,6 @@ action_command_hi:  "अपने मासिक बजट को समाय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent 5% DA hike in Odisha, your take-home pay will increase. Let's discuss how to allocate this surplus toward your long-term goals."
-advisor_talking_point_hi: "ओडिशा में हाल ही में हुई 5% DA बढ़ोतरी के साथ, आपका वेतन बढ़ेगा। आइए चर्चा करें कि इस अतिरिक्त राशि को आपके दीर्घकालिक लक्ष्यों के लिए कैसे निवेश किया जाए।"
-advisor_opportunity_en:   "Proactively reach out to clients in the Odisha government sector to help them optimize their increased cash flow into tax-efficient investments."
-advisor_opportunity_hi:   "ओडिशा सरकारी क्षेत्र के क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें उनके बढ़े हुए कैश फ्लो को टैक्स-कुशल निवेशों में लगाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

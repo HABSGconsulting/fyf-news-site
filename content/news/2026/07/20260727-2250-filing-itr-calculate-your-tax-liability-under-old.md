@@ -34,10 +34,6 @@ action_command_hi:  "अपना फाइनल ITR सबमिट करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the ITR deadline approaching, I've prepared a comparison of your tax liability under both regimes to help you decide the best path forward."
-advisor_talking_point_hi: "ITR की समय सीमा नजदीक आ रही है, मैंने आपके लिए दोनों टैक्स regimes के तहत आपकी टैक्स देनदारी की तुलना तैयार की है ताकि आप सही निर्णय ले सकें।"
-advisor_opportunity_en:   "This is a great time to offer a tax-planning review to your clients to deepen the relationship beyond just investment management."
-advisor_opportunity_hi:   "यह अपने क्लाइंट्स को टैक्स-प्लानिंग रिव्यू देने का एक शानदार समय है, जिससे आप इन्वेस्टमेंट मैनेजमेंट के अलावा भी उनके साथ अपने संबंधों को गहरा कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

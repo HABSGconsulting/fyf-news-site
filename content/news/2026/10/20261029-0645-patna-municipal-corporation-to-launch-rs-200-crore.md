@@ -32,10 +32,6 @@ action_command_hi:  "अपने फिक्स्ड इनकम पोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Patna is launching its first municipal bond. It is an interesting development for those looking to diversify their fixed income holdings beyond traditional FDs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि पटना अपना पहला म्युनिसिपल बॉन्ड लॉन्च कर रहा है। जो निवेशक पारंपरिक FD से हटकर अपने फिक्स्ड इनकम पोर्टफोलियो में विविधता लाना चाहते हैं, उनके लिए यह एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this to educate clients on the growing municipal bond market and the potential for tax-efficient, government-backed yield."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को बढ़ते म्युनिसिपल बॉन्ड मार्केट और सरकारी समर्थित यील्ड के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

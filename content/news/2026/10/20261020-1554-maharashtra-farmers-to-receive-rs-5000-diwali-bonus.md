@@ -32,10 +32,6 @@ action_command_hi:  "समय पर भुगतान सुनिश्च�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have clients in the agricultural sector in Maharashtra, please inform them about this upcoming government relief transfer."
-advisor_talking_point_hi: "यदि आपके महाराष्ट्र में कृषि क्षेत्र के क्लाइंट्स हैं, तो कृपया उन्हें इस आगामी सरकारी राहत ट्रांसफर के बारे में सूचित करें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of emergency funds and insurance coverage for rural business owners."
-advisor_opportunity_hi:   "इसे ग्रामीण व्यवसाय मालिकों के लिए आपातकालीन फंड और बीमा कवरेज के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

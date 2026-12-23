@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q1 results from Bajaj Auto. The 46% jump in profit reflects solid operational efficiency."
-advisor_talking_point_hi: "मैं Bajaj Auto के मजबूत Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता था। मुनाफे में 46% की बढ़ोतरी कंपनी की बेहतर ऑपरेशनल एफिशिएंसी को दर्शाती है।"
-advisor_opportunity_en:   "Use this momentum to discuss sector-specific exposure with clients who are overweight on auto stocks."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग उन क्लाइंट्स के साथ सेक्टर-स्पेसिफिक एक्सपोजर पर चर्चा करने के लिए करें, जिनका ऑटो स्टॉक्स में ओवरवेट पोर्टफोलियो है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

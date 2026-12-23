@@ -34,10 +34,6 @@ action_command_hi:  "शाखा जाने के बजाय जरूर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that some bank branches are closed today for a regional holiday. Please plan any urgent physical banking tasks for another day."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि क्षेत्रीय अवकाश के कारण आज कुछ बैंक शाखाएं बंद हैं। कृपया अपने जरूरी बैंकिंग कार्यों की योजना किसी अन्य दिन के लिए बनाएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to encourage clients to shift from physical branch visits to digital banking platforms for better efficiency."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को बेहतर दक्षता के लिए भौतिक शाखाओं के बजाय digital banking प्लेटफॉर्म अपनाने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "नई FD खोलने से पहले अपने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that PNB has updated their FD rates, including a new 680-day tenure. It might be worth reviewing if this fits your current liquidity requirements."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि PNB ने अपनी FD दरों में बदलाव किया है, जिसमें 680-दिन की एक नई अवधि शामिल है। यदि आप निवेश की योजना बना रहे हैं, तो यह आपके लिए एक विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' cash-heavy portfolios and suggest laddering strategies with these new bank rates."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के पोर्टफोलियो की समीक्षा करने और नई दरों के साथ लैडरिंग रणनीति सुझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that we have a very busy IPO week ahead. If you are considering any of these, let's review the fundamentals together before you apply."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस हफ्ते काफी सारे IPO आ रहे हैं। यदि आप इनमें से किसी में निवेश करने की सोच रहे हैं, तो आवेदन करने से पहले आइए हम साथ मिलकर उनके फंडामेंटल्स की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this high-activity week to educate clients on the difference between listing gains and long-term value creation."
-advisor_opportunity_hi:   "इस व्यस्त हफ्ते का उपयोग क्लाइंट्स को लिस्टिंग गेन्स और लॉन्ग-टर्म वैल्यू क्रिएशन के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

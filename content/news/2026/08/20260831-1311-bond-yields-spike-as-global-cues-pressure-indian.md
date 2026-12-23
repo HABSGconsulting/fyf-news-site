@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising global yields are putting pressure on Indian bond prices. If you have significant exposure to long-duration debt funds, we should review your risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि ग्लोबल यील्ड बढ़ने से भारतीय बॉन्ड कीमतों पर दबाव है। यदि आपके पास लॉन्ग-ड्यूरेशन डेट फंड्स में निवेश है, तो हमें आपके रिस्क प्रोफाइल की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of dynamic bond funds or shorter-duration instruments with clients concerned about capital erosion."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ डायनामिक बॉन्ड फंड्स या शॉर्ट-ड्यूरेशन इंस्ट्रूमेंट्स के लाभों पर चर्चा करने के लिए करें, जो पूंजी को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

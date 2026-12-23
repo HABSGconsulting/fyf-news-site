@@ -32,10 +32,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that your recent job switch settlement includes various taxable components. Please ensure you reconcile these with your final Form 16 to avoid any discrepancies during tax filing."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि आपकी हालिया नौकरी बदलने पर मिले सेटलमेंट में कई टैक्सेबल हिस्से शामिल हैं। कृपया टैक्स फाइलिंग के दौरान किसी भी विसंगति से बचने के लिए इनका मिलान अपने अंतिम Form 16 से जरूर कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning services for the new financial year or to assist with ITR filing for clients who have switched jobs."
-advisor_opportunity_hi:   "इसे नए वित्तीय वर्ष के लिए टैक्स-प्लानिंग सेवाओं की पेशकश करने या नौकरी बदलने वाले क्लाइंट्स के लिए ITR फाइलिंग में सहायता करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

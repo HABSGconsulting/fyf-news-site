@@ -35,10 +35,6 @@ action_command_hi:  "अलग-अलग पेमेंट मोड पर फ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the new UPI fee coming into effect, keep an eye on your festive spending. Retailers might adjust prices, so it's a good time to be mindful of your total transaction costs."
-advisor_talking_point_hi: "UPI पर नए शुल्क के लागू होने के साथ, अपनी फेस्टिव स्पेंडिंग पर नजर रखें। रिटेलर्स कीमतों में बदलाव कर सकते हैं, इसलिए अपने कुल ट्रांजेक्शन कॉस्ट के प्रति जागरूक रहना सही रहेगा।"
-advisor_opportunity_en:   "Advise clients to optimize their payment methods for high-value purchases to avoid hidden costs."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे बड़ी खरीदारी के लिए अपने पेमेंट मोड को ऑप्टिमाइज़ करें ताकि छिपी हुई लागतों से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

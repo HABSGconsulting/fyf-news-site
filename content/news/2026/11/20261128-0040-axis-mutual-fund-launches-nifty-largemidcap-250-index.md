@@ -34,10 +34,6 @@ action_command_hi:  "यह तय करने से पहले कि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new Axis Nifty LargeMidcap 250 Index Fund NFO. It is a low-cost way to capture both large and mid-cap growth, but we should check if it overlaps with your existing holdings."
-advisor_talking_point_hi: "मैं आपको Axis Nifty LargeMidcap 250 Index Fund NFO के बारे में बताना चाहता था। यह large और mid-cap ग्रोथ के लिए एक कम लागत वाला विकल्प है, लेकिन हमें यह देखना चाहिए कि क्या यह आपके मौजूदा निवेशों के साथ ओवरलैप तो नहीं हो रहा है।"
-advisor_opportunity_en:   "Use this launch to conduct a portfolio review for clients who have been asking for more mid-cap exposure but are wary of active fund risk."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग उन ग्राहकों के portfolio की समीक्षा करने के लिए करें जो mid-cap में निवेश करना चाहते हैं लेकिन active fund के जोखिम से बचना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

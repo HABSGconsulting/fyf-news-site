@@ -34,10 +34,6 @@ action_command_hi:  "भविष्य में क्लेम की प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that upcoming ESIC rule changes will make benefit claims much smoother for your employees earning under ₹21,000. It is a good time to ensure their records are updated."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि ESIC के आगामी नियमों में बदलाव से ₹21,000 से कम कमाने वाले कर्मचारियों के लिए क्लेम प्रक्रिया आसान हो जाएगी। यह सुनिश्चित करने का सही समय है कि उनके रिकॉर्ड अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this update to advise MSME business owners on ensuring their payroll compliance is up to date to avoid future claim rejections."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग MSME व्यवसाय मालिकों को यह सलाह देने के लिए करें कि वे भविष्य में क्लेम रिजेक्शन से बचने के लिए अपने पेरोल अनुपालन को अपडेट रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

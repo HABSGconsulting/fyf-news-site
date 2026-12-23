@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio as earnings upgrades remain resilient. We are seeing a positive trend in profit cycles across key sectors."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है क्योंकि अर्निंग्स अपग्रेड्स मजबूत बने हुए हैं। हम प्रमुख सेक्टरों में प्रॉफिट साइकिल में सकारात्मक रुझान देख रहे हैं।"
-advisor_opportunity_en:   "Use this data to reinforce the value of staying invested in quality companies during the current earnings cycle."
-advisor_opportunity_hi:   "मौजूदा अर्निंग्स साइकिल के दौरान क्वालिटी कंपनियों में निवेशित रहने के महत्व को समझाने के लिए इस डेटा का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

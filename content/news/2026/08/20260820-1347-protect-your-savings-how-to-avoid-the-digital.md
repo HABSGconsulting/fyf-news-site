@@ -34,10 +34,6 @@ action_command_hi:  "वीडियो कॉल पर कभी भी पै
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a rise in 'digital arrest' scams targeting retirees. Please remember that no government agency will ever demand money or conduct an investigation over a video call."
-advisor_talking_point_hi: "मैं आपको 'डिजिटल अरेस्ट' स्कैम के बढ़ते मामलों के प्रति सतर्क करना चाहता हूँ। कृपया याद रखें कि कोई भी सरकारी एजेंसी वीडियो कॉल पर कभी भी पैसे की मांग नहीं करती और न ही जांच करती है।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to educate your clients on digital hygiene and secure communication protocols."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ विश्वास बढ़ाने के एक अवसर के रूप में उपयोग करें और उन्हें डिजिटल सुरक्षा और सुरक्षित संचार प्रोटोकॉल के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

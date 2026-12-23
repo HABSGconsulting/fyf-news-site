@@ -33,10 +33,6 @@ action_command_hi:  "भारत के कैपिटल मार्के�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The NSE IPO is a significant event. While the valuation is high, it reflects the exchange's market dominance; let's discuss if it fits your long-term portfolio strategy."
-advisor_talking_point_hi: "NSE का IPO एक महत्वपूर्ण घटना है। हालांकि वैल्यूएशन अधिक है, लेकिन यह एक्सचेंज के मार्केट डोमिनेंस को दर्शाता है; आइए चर्चा करें कि क्या यह आपकी लंबी अवधि की पोर्टफोलियो रणनीति के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Use this to discuss the difference between 'expensive' and 'high-quality' assets with your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स के साथ 'महंगे' और 'उच्च गुणवत्ता' वाले एसेट्स के बीच के अंतर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "बिल्डर-बायर एग्रीमेंट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent consumer court ruling regarding builder disputes. It serves as a strong reminder to ensure all documentation is in order before we proceed with your home loan applications."
-advisor_talking_point_hi: "मैं बिल्डर विवादों पर हाल ही में आए उपभोक्ता अदालत के फैसले की ओर आपका ध्यान आकर्षित करना चाहता था। यह हमें याद दिलाता है कि आपके होम लोन आवेदन के साथ आगे बढ़ने से पहले सभी दस्तावेजों की जांच करना कितना जरूरी है।"
-advisor_opportunity_en:   "Use this case to emphasize the value of your advisory services in vetting property documents and guiding clients through the home loan process."
-advisor_opportunity_hi:   "इस मामले का उपयोग संपत्ति के दस्तावेजों की जांच करने और होम लोन प्रक्रिया में ग्राहकों का मार्गदर्शन करने में अपनी सलाहकार सेवाओं के महत्व पर जोर देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

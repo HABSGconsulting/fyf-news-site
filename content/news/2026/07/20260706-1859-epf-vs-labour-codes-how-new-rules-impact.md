@@ -34,10 +34,6 @@ action_command_hi:  "अपनी संशोधित टेक-होम स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am flagging the upcoming changes in labour codes regarding EPF, as it may impact your monthly take-home pay and long-term retirement planning. Let's discuss how to bridge any potential savings gap."
-advisor_talking_point_hi: "मैं EPF से संबंधित लेबर कोड में होने वाले बदलावों के बारे में बता रहा हूँ, क्योंकि यह आपकी मासिक टेक-होम सैलरी और लॉन्ग-टर्म रिटायरमेंट प्लानिंग को प्रभावित कर सकता है। आइए चर्चा करें कि बचत में किसी भी संभावित कमी को कैसे पूरा किया जाए।"
-advisor_opportunity_en:   "Use this to suggest VPF (Voluntary Provident Fund) or other retirement products to clients whose mandatory PF savings might decrease."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को VPF या अन्य रिटायरमेंट प्रोडक्ट्स सुझाने के लिए करें जिनकी अनिवार्य PF बचत कम हो सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

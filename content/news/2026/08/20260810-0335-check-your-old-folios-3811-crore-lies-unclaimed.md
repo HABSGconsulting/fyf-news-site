@@ -33,10 +33,6 @@ action_command_hi:  "अपने PAN से जुड़े किसी भी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has highlighted significant unclaimed amounts in mutual funds. It is a good time to review your old records to ensure no dormant folios are left behind."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI ने mutual fund में बड़ी मात्रा में लावारिस राशि की ओर ध्यान दिलाया है। यह अपने पुराने रिकॉर्ड्स को चेक करने का अच्छा समय है ताकि कोई भी निष्क्रिय फोलियो पीछे न छूटे।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their portfolios and update KYC details for all old folios."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के पोर्टफोलियो को समेकित करने और सभी पुराने फोलियो के लिए KYC विवरण अपडेट करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

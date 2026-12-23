@@ -34,10 +34,6 @@ action_command_hi:  "जब तक आधिकारिक दिशा-नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is reconsidering the recent closing auction reforms. If you are active in the markets, expect some adjustments to how closing prices are determined in the coming days."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI हालिया क्लोजिंग ऑक्शन रिफॉर्म पर पुनर्विचार कर रहा है। यदि आप बाजार में सक्रिय हैं, तो आने वाले दिनों में क्लोजिंग प्राइस तय करने के तरीके में कुछ बदलावों की उम्मीद रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss market volatility management with your active trading clients and reinforce the importance of long-term fundamental positioning over short-term technical noise."
-advisor_opportunity_hi:   "अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ बाजार की अस्थिरता प्रबंधन पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें और अल्पकालिक तकनीकी शोर के बजाय दीर्घकालिक फंडामेंटल पोजीशनिंग के महत्व को दोहराएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

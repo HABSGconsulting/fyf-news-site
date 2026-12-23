@@ -31,10 +31,6 @@ action_command_hi:  "मासिक बिक्री के आंकड़�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Tata Motors is showing signs of recovery in its CV segment, which is a positive sign for your long-term holding."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Tata Motors के कमर्शियल व्हीकल सेगमेंट में सुधार के संकेत दिख रहे हैं, जो आपके लॉन्ग-टर्म निवेश के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the cyclical recovery in the auto sector with clients holding auto-focused portfolios."
-advisor_opportunity_hi:   "इसका उपयोग ऑटो सेक्टर में चक्रीय सुधार के बारे में उन क्लाइंट्स के साथ चर्चा करने के लिए करें जिनके पोर्टफोलियो में ऑटो स्टॉक्स हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

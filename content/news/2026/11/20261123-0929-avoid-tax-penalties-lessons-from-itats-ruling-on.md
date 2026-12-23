@@ -34,10 +34,6 @@ action_command_hi:  "हमेशा फंड के स्रोत को ड
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding cash penalties in property deals. It's a good reminder to ensure all your real estate transactions are fully documented through banking channels to avoid unnecessary tax scrutiny."
-advisor_talking_point_hi: "मैं प्रॉपर्टी सौदों में नकद पेनल्टी से जुड़े हालिया ITAT फैसले पर आपका ध्यान आकर्षित करना चाहता था। यह एक अच्छा रिमाइंडर है कि आप अपने सभी रियल एस्टेट सौदों को बैंकिंग चैनलों के माध्यम से ही करें ताकि किसी भी अनावश्यक टैक्स जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of maintaining clean financial records for all asset purchases. It is a great touchpoint to discuss tax-efficient wealth structuring."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सभी एसेट खरीद के लिए साफ वित्तीय रिकॉर्ड बनाए रखने के महत्व पर सलाह देने के लिए करें। यह टैक्स-कुशल वेल्थ स्ट्रक्चरिंग पर चर्चा करने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

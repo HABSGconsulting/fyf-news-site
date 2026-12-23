@@ -32,10 +32,6 @@ action_command_hi:  "फंड के इस बदलाव के बाद �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am monitoring the recent strategy change in the DSP Multi Asset Omni Fund regarding their precious metals exposure."
-advisor_talking_point_hi: "मैं DSP Multi Asset Omni Fund में प्रेशियस मेटल्स एक्सपोजर को लेकर हुए हालिया बदलाव पर नजर रख रहा हूँ।"
-advisor_opportunity_en:   "Use this update to initiate a portfolio review with clients holding multi-asset funds to ensure their asset mix remains balanced."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग मल्टी-एसेट फंड रखने वाले क्लाइंट्स के साथ पोर्टफोलियो रिव्यू शुरू करने के लिए करें ताकि उनका एसेट मिक्स संतुलित रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

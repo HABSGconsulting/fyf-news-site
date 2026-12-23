@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी लोन एग्रीमेंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed many clients opting for 'no-cost' EMIs. I wanted to remind you to always check the total cost of credit, as hidden fees can often make these loans more expensive than they appear."
-advisor_talking_point_hi: "मैंने देखा है कि कई क्लाइंट्स 'नो-कॉस्ट' EMI का विकल्प चुन रहे हैं। मैं आपको याद दिलाना चाहता हूँ कि हमेशा क्रेडिट की कुल लागत की जांच करें, क्योंकि छिपी हुई फीस अक्सर इन लोन को दिखने से कहीं अधिक महंगा बना देती है।"
-advisor_opportunity_en:   "Educate clients on the importance of cash-flow management versus high-interest consumer debt to build long-term financial health."
-advisor_opportunity_hi:   "क्लाइंट्स को कैश-फ्लो मैनेजमेंट और उच्च-ब्याज वाले उपभोक्ता कर्ज के बीच के अंतर के बारे में शिक्षित करें ताकि वे लंबी अवधि की वित्तीय सेहत बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

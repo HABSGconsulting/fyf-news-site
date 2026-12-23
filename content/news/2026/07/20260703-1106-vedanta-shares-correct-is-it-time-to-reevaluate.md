@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Vedanta is seeing some profit booking after a sharp run-up. I suggest we stay focused on the long-term fundamentals rather than short-term price swings."
-advisor_talking_point_hi: "तेजी के बाद Vedanta में कुछ प्रॉफिट बुकिंग देखी जा रही है। मेरा सुझाव है कि हम अल्पकालिक उतार-चढ़ाव के बजाय लॉन्ग-टर्म फंडामेंटल्स पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Review client portfolios for over-exposure to commodity stocks and rebalance if necessary."
-advisor_opportunity_hi:   "कमोडिटी स्टॉक्स में ग्राहकों के पोर्टफोलियो के ओवर-एक्सपोज़र की समीक्षा करें और आवश्यकतानुसार रीबैलेंस करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

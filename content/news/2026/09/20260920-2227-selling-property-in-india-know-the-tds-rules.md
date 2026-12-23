@@ -34,10 +34,6 @@ action_command_hi:  "बिक्री समझौता अंतिम क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are planning to sell your property in India, the TDS rules for NRIs differ significantly from residents. It is important we calculate your tax liability beforehand to avoid any surprises during the transaction."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप भारत में अपनी संपत्ति बेचने की योजना बना रहे हैं, तो NRIs के लिए TDS नियम निवासियों से काफी अलग हैं। लेनदेन के दौरान किसी भी परेशानी से बचने के लिए यह महत्वपूर्ण है कि हम पहले से ही आपकी टैक्स देयता की गणना कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning services to NRI clients who may be looking to liquidate assets. It reinforces your role as a comprehensive wealth manager."
-advisor_opportunity_hi:   "इसे उन NRI क्लाइंट्स को टैक्स-प्लानिंग सेवाएं देने के अवसर के रूप में उपयोग करें जो अपनी संपत्ति बेचना चाहते हैं। यह एक व्यापक वेल्थ मैनेजर के रूप में आपकी भूमिका को मजबूत करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have clients in Uttar Pradesh looking for business capital, please note that the CM Kamal Yojana application window is still open."
-advisor_talking_point_hi: "यदि आपके उत्तर प्रदेश में ऐसे क्लाइंट्स हैं जो बिजनेस कैपिटल की तलाश में हैं, तो कृपया ध्यान दें कि CM कमल योजना के लिए आवेदन अभी भी खुले हैं।"
-advisor_opportunity_en:   "Help eligible clients prepare their business plans and documentation to apply for this collateral-free loan scheme."
-advisor_opportunity_hi:   "पात्र क्लाइंट्स को इस कोलेटरल-फ्री लोन योजना के लिए आवेदन करने हेतु उनके बिजनेस प्लान और दस्तावेज तैयार करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

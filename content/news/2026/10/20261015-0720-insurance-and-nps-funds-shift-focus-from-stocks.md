@@ -33,10 +33,6 @@ action_command_hi:  "संस्थागत निवेश के रुझ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "You might see news about institutional flows shifting to debt. This is a tactical move by them, and it doesn't change our long-term equity strategy for your portfolio."
-advisor_talking_point_hi: "आप शायद संस्थागत निवेश के डेट की ओर शिफ्ट होने की खबरें देख रहे होंगे। यह उनका एक टैक्टिकल कदम है, और यह आपके पोर्टफोलियो के लिए हमारी लॉन्ग-टर्म इक्विटी रणनीति को नहीं बदलता है।"
-advisor_opportunity_en:   "Reinforce the importance of asset allocation and why clients should not mimic institutional tactical shifts."
-advisor_opportunity_hi:   "एसेट एलोकेशन के महत्व को दोहराएं और बताएं कि क्लाइंट्स को संस्थागत टैक्टिकल बदलावों की नकल क्यों नहीं करनी चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

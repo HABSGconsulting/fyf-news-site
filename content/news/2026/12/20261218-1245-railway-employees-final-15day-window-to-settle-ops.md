@@ -33,10 +33,6 @@ action_command_hi:  "अपने विभाग के साथ अपना 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are a railway employee, please ensure your pension scheme status is correctly updated within this 15-day window. This is critical for your retirement planning."
-advisor_talking_point_hi: "यदि आप रेलवे कर्मचारी हैं, तो कृपया सुनिश्चित करें कि आपकी पेंशन स्कीम का स्टेटस इस 15 दिन की विंडो में सही ढंग से अपडेट हो जाए। यह आपकी रिटायरमेंट प्लानिंग के लिए महत्वपूर्ण है।"
-advisor_opportunity_en:   "Proactively contact railway employee clients to help them verify their pension status and ensure their retirement corpus is aligned with their chosen scheme."
-advisor_opportunity_hi:   "रेलवे कर्मचारी क्लाइंट्स से संपर्क करें और उनके पेंशन स्टेटस को वेरिफाई करने में मदद करें ताकि उनका रिटायरमेंट कॉर्पस उनकी चुनी हुई स्कीम के अनुरूप रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

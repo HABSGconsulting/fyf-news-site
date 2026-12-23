@@ -33,10 +33,6 @@ action_command_hi:  "अपने पेमेंट स्टेटस की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are eligible for the Talliki Vandanam scheme, please ensure your bank account is active and Aadhaar-linked to receive the Rs 13,000 benefit."
-advisor_talking_point_hi: "यदि आप Talliki Vandanam योजना के लिए पात्र हैं, तो कृपया सुनिश्चित करें कि आपका बैंक खाता सक्रिय है और Aadhaar से लिंक है ताकि आप 13,000 रुपये का लाभ प्राप्त कर सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to verify KYC and Aadhaar-linking status for your clients in the region."
-advisor_opportunity_hi:   "इस क्षेत्र के अपने क्लाइंट्स के KYC और Aadhaar-लिंकिंग स्टेटस को वेरिफाई करने के लिए इसे एक टचपॉइंट के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

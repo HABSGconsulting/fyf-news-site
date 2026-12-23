@@ -34,10 +34,6 @@ action_command_hi:  "गलतियों की पहचान करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed PhonePe launched a credit monitoring tool. While useful for awareness, remember that consistent repayment is the only real way to build a healthy score over time."
-advisor_talking_point_hi: "मैंने देखा कि PhonePe ने क्रेडिट मॉनिटरिंग टूल लॉन्च किया है। हालांकि यह जागरूकता के लिए अच्छा है, लेकिन याद रखें कि समय पर भुगतान ही लंबे समय में अच्छा स्कोर बनाने का एकमात्र तरीका है।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on the importance of credit health before they approach you for home or personal loan planning."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को क्रेडिट हेल्थ के महत्व के बारे में शिक्षित करने के लिए करें, इससे पहले कि वे आपसे होम लोन या पर्सनल लोन प्लानिंग के लिए संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

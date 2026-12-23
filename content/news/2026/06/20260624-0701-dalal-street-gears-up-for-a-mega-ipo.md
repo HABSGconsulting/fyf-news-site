@@ -33,10 +33,6 @@ action_command_hi:  "आगामी IPO के लिए आवेदन प्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With a strong IPO pipeline expected in July, I am reviewing potential opportunities that align with your long-term goals."
-advisor_talking_point_hi: "जुलाई में IPO की मजबूत पाइपलाइन को देखते हुए, मैं उन संभावित अवसरों की समीक्षा कर रहा हूं जो आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Reach out to clients to discuss their risk appetite for primary market investments."
-advisor_opportunity_hi:   "प्राइमरी मार्केट निवेश के लिए अपने क्लाइंट्स के रिस्क एपेटाइट पर चर्चा करने के लिए उनसे संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

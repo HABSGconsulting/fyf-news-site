@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट mutual fund पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Indian G-Secs are likely entering the Bloomberg Global Aggregate Index soon. This is a structural positive for the Indian bond market and may support your debt fund holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि भारतीय G-Secs जल्द ही Bloomberg Global Aggregate Index में शामिल हो सकते हैं। यह भारतीय बॉन्ड मार्केट के लिए एक सकारात्मक बदलाव है और आपके डेट mutual fund होल्डिंग्स को सपोर्ट कर सकता है।"
-advisor_opportunity_en:   "Use this news to discuss the importance of duration management in debt funds with your HNI clients."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने HNI क्लाइंट्स के साथ डेट mutual fund में ड्यूरेशन मैनेजमेंट के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

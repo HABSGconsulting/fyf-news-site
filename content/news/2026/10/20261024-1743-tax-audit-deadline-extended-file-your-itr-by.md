@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ऑडिट रिपोर्ट को अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that the CBDT has extended the ITR filing deadline for audit cases to November 21. Please ensure your documentation is ready to avoid last-minute rush."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि CBDT ने ऑडिट वाले मामलों के लिए ITR फाइल करने की समय सीमा 21 नवंबर तक बढ़ा दी है। कृपया अंतिम समय की जल्दबाजी से बचने के लिए अपने दस्तावेज तैयार रखें।"
-advisor_opportunity_en:   "Use this extension to proactively reach out to your business clients to ensure their tax planning is aligned with the audit findings."
-advisor_opportunity_hi:   "इस विस्तार का उपयोग अपने व्यावसायिक क्लाइंट्स से संपर्क करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनकी टैक्स प्लानिंग ऑडिट निष्कर्षों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

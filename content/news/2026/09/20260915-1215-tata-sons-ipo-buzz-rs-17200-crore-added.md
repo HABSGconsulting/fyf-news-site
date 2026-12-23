@@ -34,10 +34,6 @@ action_command_hi:  "Tata Group स्टॉक्स में अपनी म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "There is a lot of buzz around a potential Tata Sons IPO. While it is exciting, I advise against making impulsive buying decisions based solely on news-driven rallies."
-advisor_talking_point_hi: "Tata Sons IPO की संभावना को लेकर काफी चर्चा है। हालांकि यह उत्साहजनक है, लेकिन मेरी सलाह है कि केवल खबरों के आधार पर जल्दबाजी में खरीदारी न करें।"
-advisor_opportunity_en:   "Use this to discuss the difference between fundamental value and news-driven speculation with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ फंडामेंटल वैल्यू और खबरों पर आधारित सट्टेबाजी के बीच के अंतर पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your tax planning: the CBDT has extended the ITR and audit deadlines. If you were worried about the timeline, we now have a bit more breathing room to ensure accurate filing."
-advisor_talking_point_hi: "आपके टैक्स प्लानिंग के लिए अच्छी खबर है: CBDT ने ITR और ऑडिट की समय सीमा बढ़ा दी है। यदि आप समय सीमा को लेकर चिंतित थे, तो अब हमारे पास सही फाइलिंग सुनिश्चित करने के लिए थोड़ा और समय है।"
-advisor_opportunity_en:   "Reach out to your business owner clients to offer assistance with the extended audit window, ensuring they avoid last-minute rush."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से संपर्क करें और उन्हें ऑडिट की बढ़ी हुई समय सीमा के साथ सहायता प्रदान करें, ताकि वे अंतिम समय की हड़बड़ी से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

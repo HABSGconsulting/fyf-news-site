@@ -33,10 +33,6 @@ action_command_hi:  "बिडिंग करने से पहले कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Ardee Industries IPO is opening on August 5. If you are considering an allocation, let's review the company's fundamentals against your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Ardee Industries का IPO 5 अगस्त को खुल रहा है। यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो आइए आपके रिस्क प्रोफाइल के अनुसार कंपनी के फंडामेंटल्स की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO event to initiate a conversation with clients about their asset allocation and interest in primary market participation."
-advisor_opportunity_hi:   "इस IPO इवेंट का उपयोग अपने क्लाइंट्स के साथ उनके एसेट एलोकेशन और प्राइमरी मार्केट में भागीदारी के प्रति उनकी रुचि पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

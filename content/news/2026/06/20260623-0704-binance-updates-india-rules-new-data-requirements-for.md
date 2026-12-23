@@ -34,10 +34,6 @@ action_command_hi:  "अपने अकाउंट सेटिंग्स �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Binance has updated its compliance requirements for Indian users. If you hold assets there, please ensure your KYC and transaction records are updated to avoid any potential account restrictions."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Binance ने भारतीय यूजर्स के लिए अपने अनुपालन नियमों को अपडेट किया है। यदि आप वहाँ एसेट्स रखते हैं, तो कृपया सुनिश्चित करें कि आपका KYC और ट्रांजेक्शन रिकॉर्ड अपडेटेड है ताकि अकाउंट में कोई समस्या न आए।"
-advisor_opportunity_en:   "Use this as an opening to discuss the importance of regulated, domestic investment avenues versus offshore platforms for long-term wealth security."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को लंबी अवधि की सुरक्षा के लिए ऑफशोर प्लेटफॉर्म्स की तुलना में विनियमित, घरेलू निवेश विकल्पों के महत्व के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

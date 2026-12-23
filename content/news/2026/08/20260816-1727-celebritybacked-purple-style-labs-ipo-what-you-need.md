@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने से पहले SEBI क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Purple Style Labs IPO is gaining traction due to celebrity backing. Please review the DRHP carefully before considering any allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Purple Style Labs का IPO सेलिब्रिटी निवेश के कारण चर्चा में है। किसी भी आवंटन पर विचार करने से पहले कृपया DRHP को ध्यान से पढ़ें।"
-advisor_opportunity_en:   "Use this as an educational moment to teach clients how to read a DRHP and evaluate startup valuations versus established blue-chips."
-advisor_opportunity_hi:   "इसे एक शैक्षिक अवसर के रूप में उपयोग करें और ग्राहकों को सिखाएं कि DRHP कैसे पढ़ें और स्टार्टअप वैल्यूएशन की तुलना स्थापित ब्लू-चिप कंपनियों से कैसे करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

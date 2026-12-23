@@ -33,10 +33,6 @@ action_command_hi:  "इन कंपनियों को अपनी वॉ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that major global beverage brands are moving toward Indian IPOs. This could provide excellent long-term diversification for your equity portfolio once they list."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि बड़ी ग्लोबल बेवरेज कंपनियां भारत में IPO लाने की तैयारी कर रही हैं। लिस्टिंग के बाद यह आपके इक्विटी पोर्टफोलियो के लिए एक अच्छा लॉन्ग-टर्म निवेश विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this news to discuss the importance of consumer-sector exposure in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ एक डायवर्सिफाइड पोर्टफोलियो में कंज्यूमर सेक्टर के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

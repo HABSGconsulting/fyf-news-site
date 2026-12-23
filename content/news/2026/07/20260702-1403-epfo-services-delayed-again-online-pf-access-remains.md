@@ -33,10 +33,6 @@ action_command_hi:  "सिस्टम एरर से बचने के ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that the EPFO portal is currently undergoing extended maintenance. If you were planning to initiate a PF withdrawal, please wait until after July 3."
-advisor_talking_point_hi: "आपको सूचित करना है कि EPFO पोर्टल अभी मेंटेनेंस के कारण बंद है। यदि आप PF निकासी की योजना बना रहे थे, तो कृपया 3 जुलाई तक प्रतीक्षा करें।"
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

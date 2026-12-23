@@ -32,10 +32,6 @@ action_command_hi:  "समय सीमा से पहले अपना ऑ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new UP CM Kamal Yojana registration for your family members who might be eligible. It is a significant state benefit worth ₹10,000."
-advisor_talking_point_hi: "मैं आपको UP CM Kamal Yojana के पंजीकरण के बारे में बताना चाहता था, जो आपके परिवार के पात्र सदस्यों के लिए उपयोगी हो सकता है। यह ₹10,000 का एक महत्वपूर्ण सरकारी लाभ है।"
-advisor_opportunity_en:   "Use this as a touchpoint to engage with clients in UP, helping them navigate the portal and deepening the relationship."
-advisor_opportunity_hi:   "इसे उत्तर प्रदेश के ग्राहकों के साथ जुड़ने के एक अवसर के रूप में उपयोग करें, उन्हें पोर्टल पर आवेदन करने में मदद करें और अपने संबंधों को मजबूत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले 240 रु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming OFS for Sri Lotus Developers. The floor price is set at a discount to the current market price, which might be of interest if you are looking to add to your position."
-advisor_talking_point_hi: "मैं आपको Sri Lotus Developers के आगामी OFS के बारे में बताना चाहता हूँ। इसका फ्लोर प्राइस मौजूदा बाजार भाव से कम है, जो कि यदि आप अपनी होल्डिंग बढ़ाना चाहते हैं, तो आपके लिए दिलचस्प हो सकता है।"
-advisor_opportunity_en:   "Reach out to clients tracking real estate stocks to evaluate if this OFS aligns with their portfolio allocation."
-advisor_opportunity_hi:   "रियल एस्टेट स्टॉक्स पर नजर रखने वाले क्लाइंट्स से संपर्क करें ताकि यह मूल्यांकन किया जा सके कि क्या यह OFS उनके पोर्टफोलियो एलोकेशन के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

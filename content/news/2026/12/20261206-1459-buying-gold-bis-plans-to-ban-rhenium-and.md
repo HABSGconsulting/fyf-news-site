@@ -33,10 +33,6 @@ action_command_hi:  "हमेशा BIS-हॉलमार्क वाले �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With BIS tightening gold purity standards, it's a good reminder to ensure any physical gold in your portfolio is hallmarked. It protects your long-term value."
-advisor_talking_point_hi: "BIS द्वारा सोने की शुद्धता के मानक कड़े किए जाने के साथ, यह याद रखना जरूरी है कि आपके पोर्टफोलियो में मौजूद फिजिकल गोल्ड हॉलमार्क वाला हो। यह आपके निवेश की लंबी अवधि की वैल्यू सुरक्षित रखता है।"
-advisor_opportunity_en:   "Educate clients on the benefits of Gold ETFs or Sovereign Gold Bonds (SGBs) as a purer, safer alternative to physical jewellery."
-advisor_opportunity_hi:   "क्लाइंट्स को फिजिकल गहनों के विकल्प के रूप में Gold ETF या Sovereign Gold Bonds (SGBs) के फायदों के बारे में बताएं, जो अधिक शुद्ध और सुरक्षित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

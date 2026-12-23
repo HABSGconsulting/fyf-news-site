@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पोर्टफोलियो कंपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is tightening the screws on corporate governance regarding IPO funds. This is a positive step for your portfolio transparency."
-advisor_talking_point_hi: "SEBI IPO फंड के मामले में कॉर्पोरेट गवर्नेंस को लेकर सख्त हो रहा है। यह आपके पोर्टफोलियो की पारदर्शिता के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this to reinforce your value proposition of conducting deep fundamental research on company management before recommending stocks."
-advisor_opportunity_hi:   "स्टॉक रिकमेंड करने से पहले कंपनी मैनेजमेंट पर गहरी फंडामेंटल रिसर्च करने की अपनी वैल्यू प्रपोजिशन को मजबूत करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

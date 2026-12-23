@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इन ऋणों पर निर्भ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The RBI is reviewing PSL norms for gold-backed agriculture loans. If your business credit relies on this, let's review your financing structure."
-advisor_talking_point_hi: "RBI गोल्ड-बैक्ड कृषि ऋणों के लिए PSL मानदंडों की समीक्षा कर रहा है। यदि आपका व्यावसायिक क्रेडिट इस पर निर्भर है, तो आइए आपकी फाइनेंसिंग संरचना की समीक्षा करें।"
-advisor_opportunity_en:   "Advise MSME clients to diversify their credit sources and maintain clean documentation to avoid future liquidity crunches."
-advisor_opportunity_hi:   "MSME ग्राहकों को अपने क्रेडिट स्रोतों में विविधता लाने और भविष्य में लिक्विडिटी की समस्या से बचने के लिए स्पष्ट दस्तावेज़ीकरण बनाए रखने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने EPF पोर्टल पर स्टेट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that there is renewed political pressure to simplify the EPS higher pension process. If you are eligible, ensure your documentation is audit-ready."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि EPS हायर पेंशन प्रक्रिया को सरल बनाने के लिए राजनीतिक स्तर पर प्रयास तेज हो गए हैं। यदि आप इसके पात्र हैं, तो अपने सभी दस्तावेज तैयार रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' retirement income streams and ensure their EPF/EPS records are updated."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स के रिटायरमेंट इनकम स्ट्रीम की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनके EPF/EPS रिकॉर्ड अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान बजट की सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share the latest projections on the 8th Pay Commission. If these revisions materialize, it would be a great opportunity to optimize your savings and increase your SIP allocations."
-advisor_talking_point_hi: "मैं 8th Pay Commission से जुड़ी ताज़ा जानकारी साझा करना चाहता था। यदि ये बदलाव लागू होते हैं, तो यह आपकी बचत को व्यवस्थित करने और SIP निवेश बढ़ाने का एक अच्छा अवसर होगा।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a financial health check-up for government employee clients and discuss long-term wealth creation goals."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स के साथ वित्तीय स्वास्थ्य की समीक्षा करने और उनके दीर्घकालिक लक्ष्यों पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

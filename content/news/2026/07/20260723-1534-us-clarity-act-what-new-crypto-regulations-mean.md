@@ -33,10 +33,6 @@ action_command_hi:  "डिजिटल एसेट्स के लिए ग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new US Clarity Act, which is a step toward formalizing crypto regulation. It is a long-term development to watch for global market sentiment."
-advisor_talking_point_hi: "मैं आपको US Clarity Act के बारे में बताना चाहता था, जो क्रिप्टो रेगुलेशन को औपचारिक बनाने की दिशा में एक कदम है। ग्लोबल मार्केट सेंटीमेंट के लिए यह एक महत्वपूर्ण लॉन्ग-टर्म डेवलपमेंट है।"
-advisor_opportunity_en:   "Use this to discuss the importance of regulatory clarity in emerging asset classes with clients interested in global diversification."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ इमर्जिंग एसेट क्लासेस में रेगुलेटरी स्पष्टता के महत्व पर चर्चा करने के लिए करें, जो ग्लोबल डाइवर्सिफिकेशन में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

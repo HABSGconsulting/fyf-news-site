@@ -34,10 +34,6 @@ action_command_hi:  "यह जांचने के लिए अपने ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new 2026 tax law now in effect, it is important to review your tax planning. I am here to help you navigate these 17 key changes."
-advisor_talking_point_hi: "2026 का नया टैक्स कानून अब लागू हो चुका है, इसलिए अपनी टैक्स प्लानिंग की समीक्षा करना महत्वपूर्ण है। मैं इन 17 प्रमुख बदलावों को समझने में आपकी मदद करने के लिए यहाँ हूँ।"
-advisor_opportunity_en:   "Proactively reach out to clients to offer a tax-planning review session, focusing on the new HRA and TDS implications."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें और उन्हें टैक्स-प्लानिंग रिव्यू सेशन का ऑफर दें, जिसमें नए HRA और TDS प्रभावों पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

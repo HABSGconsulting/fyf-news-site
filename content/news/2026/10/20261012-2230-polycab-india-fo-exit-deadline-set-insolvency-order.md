@@ -33,10 +33,6 @@ action_command_hi:  "अपनी ओपन F&O कॉन्ट्रैक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the NCLAT has stayed the insolvency proceedings against Polycab India, which is a positive development for the stock. Please note the NSE's long-term plan to remove the stock from the F&O segment by late 2026."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि NCLAT ने Polycab India के खिलाफ दिवालियापन की कार्यवाही पर रोक लगा दी है, जो स्टॉक के लिए एक सकारात्मक संकेत है। कृपया ध्यान दें कि NSE ने 2026 के अंत तक इसे F&O सेगमेंट से हटाने की योजना बनाई है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios for exposure to stocks undergoing regulatory or legal scrutiny."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो की समीक्षा करने के लिए करें, विशेष रूप से उन स्टॉक्स के लिए जो कानूनी या नियामक जांच के दायरे में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान asset allocation की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that global investing is becoming more accessible through major platforms. It's a good time to discuss if adding international exposure aligns with your long-term strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि प्रमुख platforms के माध्यम से global investing अब और आसान हो रही है। यह चर्चा करने का सही समय है कि क्या international exposure जोड़ना आपकी long-term strategy के लिए सही है।"
-advisor_opportunity_en:   "Use this development to initiate conversations about geographical diversification and risk-adjusted returns with your HNI clients."
-advisor_opportunity_hi:   "इस विकास का उपयोग अपने HNI clients के साथ geographical diversification और risk-adjusted returns पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

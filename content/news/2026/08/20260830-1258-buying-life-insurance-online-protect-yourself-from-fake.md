@@ -35,10 +35,6 @@ action_command_hi:  "पेमेंट करने से पहले हम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a rise in insurance-related phishing scams. Please ensure you only share your PAN and payment details through our verified official portals."
-advisor_talking_point_hi: "मैं आपको इंश्योरेंस से जुड़े बढ़ते ऑनलाइन फ्रॉड के बारे में सतर्क करना चाहता था। कृपया सुनिश्चित करें कि आप अपना PAN और पेमेंट डिटेल्स केवल हमारे वेरिफाइड और आधिकारिक पोर्टल पर ही साझा करें।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to remind clients that you are their primary point of contact for all policy-related transactions."
-advisor_opportunity_hi:   "इसे एक ट्रस्ट-बिल्डिंग अवसर के रूप में उपयोग करें और क्लाइंट्स को याद दिलाएं कि पॉलिसी से जुड़ी सभी ट्रांजेक्शन के लिए आप ही उनके प्राथमिक संपर्क हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

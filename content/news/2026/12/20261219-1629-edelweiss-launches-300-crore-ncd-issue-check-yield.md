@@ -34,10 +34,6 @@ action_command_hi:  "इस NCD इश्यू की क्रेडिट र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Edelweiss has launched a new NCD issue. If you are looking to diversify your fixed income beyond FDs, we should evaluate if this fits your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Edelweiss ने एक नया NCD इश्यू लॉन्च किया है। यदि आप FD से इतर अपनी फिक्स्ड इनकम को डाइवर्सिफाई करना चाहते हैं, तो हमें यह देखना चाहिए कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between corporate NCDs and bank FDs, specifically regarding credit risk."
-advisor_opportunity_hi:   "क्लाइंट्स को कॉर्पोरेट NCD और बैंक FD के बीच के अंतर, विशेष रूप से क्रेडिट रिस्क के संदर्भ में, शिक्षित करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

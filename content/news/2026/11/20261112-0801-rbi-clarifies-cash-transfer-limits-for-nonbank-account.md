@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ट्रांजेक्शन लिमि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick update on RBI's domestic money transfer rules, which clarify the cash transaction limits for those without bank accounts. It is a good reminder to ensure your clients are aware of these limits if they use such services."
-advisor_talking_point_hi: "मैं RBI के डोमेस्टिक मनी ट्रांसफर नियमों पर एक अपडेट साझा करना चाहता था, जो बिना बैंक खाते वाले लोगों के लिए कैश ट्रांजेक्शन लिमिट को स्पष्ट करते हैं। यदि आपके क्लाइंट ऐसी सेवाओं का उपयोग करते हैं, तो उन्हें इन सीमाओं के बारे में सूचित करना अच्छा रहेगा।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the benefits of formal banking and digital payments over cash-based transfers."
-advisor_opportunity_hi:   "इसे क्लाइंट्स को कैश-आधारित ट्रांसफर के बजाय औपचारिक बैंकिंग और डिजिटल भुगतान के लाभों के बारे में शिक्षित करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

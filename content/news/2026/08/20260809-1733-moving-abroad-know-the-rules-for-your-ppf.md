@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वर्तमान रेजिडेंस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning to relocate abroad, please let me know so we can ensure your financial accounts, including PPF, are compliant with the latest residency rules."
-advisor_talking_point_hi: "यदि आप विदेश जाने की योजना बना रहे हैं, तो कृपया मुझे बताएं ताकि हम यह सुनिश्चित कर सकें कि आपके वित्तीय खाते, जिसमें PPF भी शामिल है, रेजिडेंसी के नवीनतम नियमों के अनुरूप हों।"
-advisor_opportunity_en:   "Use this to offer comprehensive NRI financial planning services, including NRO/NRE account management and tax advisory."
-advisor_opportunity_hi:   "इसका उपयोग NRI वित्तीय प्लानिंग सेवाओं की पेशकश करने के लिए करें, जिसमें NRO/NRE अकाउंट मैनेजमेंट और टैक्स एडवाइजरी शामिल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

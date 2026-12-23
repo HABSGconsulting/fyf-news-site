@@ -33,10 +33,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that early EPF withdrawals are now strictly taxable. Please ensure we account for this during your ITR filing to prevent any scrutiny."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 5 साल से पहले की गई EPF निकासी अब पूरी तरह कर योग्य है। कृपया ITR फाइल करते समय इसे ध्यान में रखें ताकि भविष्य में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall liquidity needs and suggest tax-efficient alternatives to EPF for short-term goals."
-advisor_opportunity_hi:   "इस मौके का उपयोग अपने क्लाइंट की लिक्विडिटी जरूरतों को समझने और अल्पकालिक लक्ष्यों के लिए EPF के अलावा अन्य टैक्स-कुशल विकल्पों का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "भविष्य की जांच से बचने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding Section 80GGC deductions. It serves as a good reminder to always maintain clear documentation for any tax deductions claimed in your returns."
-advisor_talking_point_hi: "मैं आपको Section 80GGC कटौती से संबंधित ITAT के हालिया फैसले के बारे में बताना चाहता था। यह हमें याद दिलाता है कि अपने टैक्स रिटर्न में दावा की गई किसी भी कटौती के लिए हमेशा उचित दस्तावेज संभाल कर रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' tax filing documentation and ensure their records are audit-ready for the current financial year."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के टैक्स फाइलिंग दस्तावेजों की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनके रिकॉर्ड चालू वित्त वर्ष के लिए ऑडिट के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

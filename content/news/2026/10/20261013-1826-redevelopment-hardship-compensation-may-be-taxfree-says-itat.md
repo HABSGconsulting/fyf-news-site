@@ -35,10 +35,6 @@ action_command_hi:  "अपना इनकम टैक्स रिटर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight this recent ITAT ruling regarding redevelopment compensation. If you or your family are involved in a society redevelopment, this could significantly impact your tax liability."
-advisor_talking_point_hi: "मैं आपको रिडेवलपमेंट मुआवजे पर आए हालिया ITAT फैसले के बारे में बताना चाहता था। यदि आप या आपका परिवार किसी हाउसिंग सोसाइटी रिडेवलपमेंट से जुड़े हैं, तो यह आपकी टैक्स देनदारी को काफी प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this to reach out to clients in older housing societies undergoing redevelopment. It positions you as a proactive advisor who helps save on potential tax outflows."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जो पुरानी हाउसिंग सोसाइटी में रहते हैं और जिनका रिडेवलपमेंट चल रहा है। यह आपको एक ऐसे प्रोएक्टिव एडवाइजर के रूप में स्थापित करता है जो टैक्स बचाने में मदद करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

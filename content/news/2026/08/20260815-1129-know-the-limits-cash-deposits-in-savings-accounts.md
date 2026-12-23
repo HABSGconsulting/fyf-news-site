@@ -35,10 +35,6 @@ action_command_hi:  "सभी बड़े नकद लेनदेन के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that large cash deposits above ₹10 lakh are reported to tax authorities. Please ensure you keep documentation for any such transactions."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि ₹10 लाख से अधिक की बड़ी नकद जमा राशि की रिपोर्ट टैक्स अधिकारियों को दी जाती है। कृपया सुनिश्चित करें कि आप ऐसे किसी भी लेनदेन के लिए दस्तावेज सुरक्षित रखें।"
-advisor_opportunity_en:   "Use this to advise clients on moving towards digital payments and consolidating their financial records for better tax planning."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को डिजिटल भुगतान की ओर बढ़ने और बेहतर टैक्स प्लानिंग के लिए अपने वित्तीय रिकॉर्ड को व्यवस्थित करने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

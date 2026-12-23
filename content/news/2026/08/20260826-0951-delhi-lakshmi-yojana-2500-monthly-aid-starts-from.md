@@ -31,10 +31,6 @@ action_command_hi:  "यदि आपने आवेदन किया है,
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for those eligible for the Delhi Lakshmi Yojana; the government is starting the disbursement process on September 1."
-advisor_talking_point_hi: "दिल्ली लक्ष्मी योजना के पात्र लाभार्थियों के लिए अच्छी खबर है; सरकार 1 सितंबर से सहायता राशि का वितरण शुरू कर रही है।"
-advisor_opportunity_en:   "Use this to engage with local community members and build trust by helping them navigate government portal updates."
-advisor_opportunity_hi:   "स्थानीय समुदाय के सदस्यों के साथ जुड़ने और सरकारी पोर्टल अपडेट को समझने में उनकी मदद करके विश्वास बनाने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

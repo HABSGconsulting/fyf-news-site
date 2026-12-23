@@ -33,10 +33,6 @@ action_command_hi:  "अपने पेरोल और वेंडर भु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming TDS deadlines for October and November. Please ensure your accounting team has reconciled all payments to avoid any unnecessary late filing penalties."
-advisor_talking_point_hi: "मैं आपको अक्टूबर और नवंबर के लिए आगामी TDS समय-सीमा के बारे में याद दिलाना चाहता था। कृपया सुनिश्चित करें कि आपकी अकाउंटिंग टीम ने सभी भुगतानों का मिलान कर लिया है ताकि किसी भी अनावश्यक विलंब शुल्क से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or audit services to your MSME clients, deepening your relationship as a trusted financial partner."
-advisor_opportunity_hi:   "इसे अपने MSME ग्राहकों को टैक्स-फाइलिंग सहायता या ऑडिट सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें, जिससे एक विश्वसनीय वित्तीय भागीदार के रूप में आपका संबंध और गहरा हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

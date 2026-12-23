@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप पांच साल पूरे हो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update regarding gratuity rules. It is a good reminder to keep your employment records updated when planning career transitions."
-advisor_talking_point_hi: "मैं ग्रेच्युटी नियमों के संबंध में यह अपडेट साझा करना चाहता था। करियर में बदलाव की योजना बनाते समय अपने रोजगार रिकॉर्ड को अपडेट रखना हमेशा अच्छा रहता है।"
-advisor_opportunity_en:   "Use this to engage with salaried clients during financial planning sessions to ensure they are aware of their terminal benefits."
-advisor_opportunity_hi:   "वित्तीय नियोजन सत्रों के दौरान वेतनभोगी क्लाइंट्स के साथ जुड़ने के लिए इसका उपयोग करें ताकि यह सुनिश्चित हो सके कि वे अपने टर्मिनल लाभों के बारे में जागरूक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

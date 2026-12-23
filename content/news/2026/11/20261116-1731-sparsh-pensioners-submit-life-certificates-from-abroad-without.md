@@ -33,10 +33,6 @@ action_command_hi:  "SPARSH पोर्टल से आवश्यक फॉ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your family members are SPARSH pensioners living abroad, this update simplifies your annual compliance process significantly."
-advisor_talking_point_hi: "यदि आप या आपके परिवार के सदस्य विदेश में रहने वाले SPARSH पेंशनभोगी हैं, तो यह अपडेट आपकी वार्षिक अनुपालन प्रक्रिया को काफी सरल बनाता है।"
-advisor_opportunity_en:   "Reach out to your retired defence clients to help them navigate this process, strengthening your role as a comprehensive wealth partner."
-advisor_opportunity_hi:   "अपने सेवानिवृत्त रक्षा ग्राहकों से संपर्क करें और इस प्रक्रिया को पूरा करने में उनकी मदद करें, जिससे एक व्यापक वेल्थ पार्टनर के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

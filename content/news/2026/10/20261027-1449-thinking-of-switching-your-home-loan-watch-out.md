@@ -32,10 +32,6 @@ action_command_hi:  "बैलेंस ट्रांसफर शुरू �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent repo rate hikes, many are considering switching home loans. I suggest we run a quick calculation to see if the interest savings actually cover the switching costs."
-advisor_talking_point_hi: "हालिया रेपो रेट बढ़ोतरी के साथ, कई लोग होम लोन स्विच करने पर विचार कर रहे हैं। मेरा सुझाव है कि हम एक कैलकुलेशन करें ताकि यह देख सकें कि क्या ब्याज में बचत स्विचिंग खर्चों से अधिक है या नहीं।"
-advisor_opportunity_en:   "Proactively reach out to clients with floating-rate loans to help them evaluate if refinancing makes financial sense."
-advisor_opportunity_hi:   "फ्लोटिंग-रेट लोन वाले क्लाइंट्स से संपर्क करें और उन्हें यह समझने में मदद करें कि क्या रिफाइनेंसिंग करना उनके लिए आर्थिक रूप से सही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने राशन कार्ड की स्थ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new Telangana government insurance scheme launching on Nov 19. It is a great safety net for eligible families in the state to consider alongside their existing financial plans."
-advisor_talking_point_hi: "मैं आपको 19 नवंबर से शुरू हो रही तेलंगाना सरकार की नई बीमा योजना के बारे में बताना चाहता था। यह राज्य के पात्र परिवारों के लिए एक अच्छा सुरक्षा कवच है, जिसे उन्हें अपनी मौजूदा वित्तीय योजनाओं के साथ जरूर देखना चाहिए।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients in Telangana to review their overall insurance adequacy and identify gaps in their protection portfolio."
-advisor_opportunity_hi:   "तेलंगाना में अपने क्लाइंट्स के साथ बातचीत शुरू करने के लिए इसका उपयोग करें ताकि आप उनकी बीमा जरूरतों का आकलन कर सकें और उनके प्रोटेक्शन पोर्टफोलियो में मौजूद कमियों को दूर कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

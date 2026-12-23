@@ -35,10 +35,6 @@ action_command_hi:  "SEBI की भविष्य की नोटिफिक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI is working on simplifying the rulebook for stock exchanges. This is a positive move for market efficiency and long-term transparency."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI स्टॉक एक्सचेंज के नियमों को सरल बनाने पर काम कर रहा है। यह मार्केट की कार्यकुशलता और पारदर्शिता के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this as a talking point to reassure clients about the regulator's commitment to improving market ease of doing business and investor protection."
-advisor_opportunity_hi:   "इसे एक चर्चा के विषय के रूप में उपयोग करें ताकि क्लाइंट्स को भरोसा दिलाया जा सके कि रेगुलेटर मार्केट को आसान और सुरक्षित बनाने के लिए प्रतिबद्ध है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

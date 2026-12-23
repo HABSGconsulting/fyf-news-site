@@ -33,10 +33,6 @@ action_command_hi:  "अपनी सैलरी स्लिप में श�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that you can optimize your tax liability by correctly claiming your child's education expenses. Please ensure you have the necessary fee receipts ready for your tax declarations."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप अपने बच्चों की शिक्षा के खर्चों पर सही तरीके से दावा करके अपनी टैक्स देनदारी को कम कर सकते हैं। कृपया सुनिश्चित करें कि आपके पास टैक्स डिक्लेरेशन के लिए फीस की रसीदें तैयार हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's tax-saving investments and ensure they are maximizing their Section 80C limits effectively."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट के टैक्स-सेविंग निवेशों की समीक्षा करें ताकि वे Section 80C की सीमाओं का प्रभावी ढंग से लाभ उठा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

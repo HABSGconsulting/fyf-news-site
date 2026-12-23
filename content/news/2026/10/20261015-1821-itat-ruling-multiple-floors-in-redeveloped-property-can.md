@@ -33,10 +33,6 @@ action_command_hi:  "किसी टैक्स प्रोफेशनल �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this recent ITAT ruling regarding Section 54 exemptions for redeveloped properties. If you are planning a property redevelopment, this could significantly impact your tax liability."
-advisor_talking_point_hi: "मैं रीडिवेलप की गई संपत्तियों के लिए Section 54 की छूट के संबंध में हालिया ITAT फैसला साझा करना चाहता था। यदि आप प्रॉपर्टी रीडिवेलपमेंट की योजना बना रहे हैं, तो यह आपकी टैक्स देनदारी को काफी प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this to reach out to HNI clients with inherited real estate to discuss tax-efficient redevelopment strategies."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जिनके पास पैतृक संपत्ति है, ताकि टैक्स-कुशल रीडिवेलपमेंट रणनीतियों पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "इन कॉर्पोरेट एक्शन का �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several stocks in your portfolio have upcoming ex-dates for corporate actions. Please ensure your holdings are updated to capture these benefits."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि आपके पोर्टफोलियो में शामिल कुछ शेयरों की एक्स-डेट आने वाली है। कृपया सुनिश्चित करें कि आप इन कॉर्पोरेट एक्शन का लाभ उठाने के लिए तैयार हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's portfolio performance and discuss the impact of these corporate actions on their long-term wealth."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो प्रदर्शन की समीक्षा करने और उनके लॉन्ग-टर्म वेल्थ पर इन कॉर्पोरेट एक्शन के प्रभाव पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

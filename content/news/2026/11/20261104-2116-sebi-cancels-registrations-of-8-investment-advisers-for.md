@@ -33,10 +33,6 @@ action_command_hi:  "तुरंत SEBI की आधिकारिक वे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to reassure you that our firm is fully compliant with all SEBI regulations. It is a good time to remind you that your investments are managed by a registered professional."
-advisor_talking_point_hi: "मैं आपको आश्वस्त करना चाहता हूँ कि हमारी फर्म SEBI के सभी नियमों का पूरी तरह से पालन करती है। यह आपको याद दिलाने का एक अच्छा समय है कि आपके निवेश एक रजिस्टर्ड प्रोफेशनल द्वारा प्रबंधित किए जा रहे हैं।"
-advisor_opportunity_en:   "Use this as a trust-building exercise to showcase your own compliance records and professional credentials to clients."
-advisor_opportunity_hi:   "इसका उपयोग विश्वास बनाने के लिए करें और अपने ग्राहकों को अपने स्वयं के अनुपालन रिकॉर्ड और पेशेवर क्रेडेंशियल्स दिखाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

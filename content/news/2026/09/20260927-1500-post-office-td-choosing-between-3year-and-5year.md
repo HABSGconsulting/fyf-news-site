@@ -33,10 +33,6 @@ action_command_hi:  "उच्च ब्याज दर का लाभ उठ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the 5-year Post Office TD offers a better yield than the 3-year option. If your liquidity goals allow, locking in for 5 years could be more efficient."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि 5-वर्षीय Post Office TD, 3-वर्षीय विकल्प की तुलना में बेहतर रिटर्न देती है। यदि आपकी नकदी की जरूरतें अनुमति दें, तो 5 साल के लिए निवेश करना अधिक फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your client's overall debt allocation and suggest more tax-efficient alternatives like Debt Mutual Funds."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के कुल डेट एलोकेशन की समीक्षा करने और डेट म्यूचुअल फंड जैसे अधिक टैक्स-कुशल विकल्पों का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "Zee Entertainment में अपनी निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the SAT has granted interim relief to Zee Entertainment. This is a positive development for your holding, though we should continue to monitor the regulatory compliance regarding the penalty."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SAT ने Zee Entertainment को अंतरिम राहत दी है। यह आपके पोर्टफोलियो के लिए एक सकारात्मक घटनाक्रम है, हालांकि हमें जुर्माने के भुगतान से जुड़ी नियामक शर्तों पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this event to re-evaluate the risk-reward profile of media stocks in your clients' portfolios."
-advisor_opportunity_hi:   "इस घटना का उपयोग अपने क्लाइंट्स के पोर्टफोलियो में मीडिया स्टॉक्स के रिस्क-रिवॉर्ड प्रोफाइल का पुनर्मूल्यांकन करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

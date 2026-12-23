@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share the latest portfolio churn data for October. It is a good reminder that institutional managers are rebalancing, which is a normal part of fund management."
-advisor_talking_point_hi: "मैं आपके साथ अक्टूबर का लेटेस्ट पोर्टफोलियो डेटा साझा करना चाहता था। यह याद रखने वाली बात है कि संस्थागत मैनेजर्स का रीबैलेंसिंग करना फंड मैनेजमेंट का एक सामान्य हिस्सा है।"
-advisor_opportunity_en:   "Use this data to discuss the importance of 'staying the course' with clients who get anxious about short-term stock price volatility."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ 'staying the course' के महत्व पर चर्चा करने के लिए करें जो शॉर्ट-टर्म स्टॉक प्राइस में उतार-चढ़ाव को लेकर चिंतित रहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

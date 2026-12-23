@@ -33,10 +33,6 @@ action_command_hi:  "अगले दो वर्षों तक अतिर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that the proposed UPI MDR charges have been deferred until late 2026, so there is no change to your current business payment costs."
-advisor_talking_point_hi: "एक छोटा अपडेट है कि प्रस्तावित UPI MDR शुल्क को 2026 के अंत तक टाल दिया गया है, इसलिए आपके वर्तमान बिजनेस पेमेंट खर्चों में कोई बदलाव नहीं होगा।"
-advisor_opportunity_en:   "Use this stability to encourage merchants to further digitize their accounting and payment collection systems."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग व्यापारियों को अपनी अकाउंटिंग और पेमेंट कलेक्शन सिस्टम को और अधिक डिजिटल बनाने के लिए प्रोत्साहित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

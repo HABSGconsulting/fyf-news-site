@@ -32,10 +32,6 @@ action_command_hi:  "ऑपरेटिंग मार्जिन और भ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Q1 results for VST Industries, which showed a significant dip in profitability. It is a good time to re-evaluate if this fits your long-term risk appetite."
-advisor_talking_point_hi: "मैं VST Industries के हालिया Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता हूँ, जिसमें मुनाफे में काफी गिरावट आई है। यह सही समय है कि हम यह देखें कि क्या यह स्टॉक आपके लॉन्ग-टर्म पोर्टफोलियो के लिए अभी भी उपयुक्त है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a broader portfolio health check for clients holding legacy FMCG or tobacco stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के लिए करें जिनके पास FMCG या टोबैको सेक्टर के पुराने स्टॉक्स हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी अगली FD रिन्यू करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that some banks are offering up to 8.5% on FDs for senior citizens. It is a good time to review your idle cash and lock in these rates if you have upcoming liquidity needs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कुछ बैंक सीनियर सिटीजन्स को FD पर 8.5% तक का ब्याज दे रहे हैं। यदि आपके पास खाली पैसा पड़ा है, तो इन दरों का लाभ उठाने का यह सही समय है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review for senior clients and discuss the trade-off between locking in high FD rates versus shifting to debt mutual funds for better tax efficiency."
-advisor_opportunity_hi:   "इसका उपयोग सीनियर क्लाइंट्स के पोर्टफोलियो रिव्यू के लिए करें और उन्हें FD की ऊंची दरों और बेहतर टैक्स एफिशिएंसी वाले डेट mutual fund के बीच के अंतर को समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

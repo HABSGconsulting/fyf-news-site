@@ -32,10 +32,6 @@ action_command_hi:  "मूल मालिक की खरीद के दस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are considering selling inherited assets, let's discuss the tax implications first to ensure your planning is efficient."
-advisor_talking_point_hi: "यदि आप विरासत में मिली संपत्ति बेचने पर विचार कर रहे हैं, तो आइए पहले टैक्स के प्रभावों पर चर्चा करें ताकि आपकी योजना कुशल रहे।"
-advisor_opportunity_en:   "Offer tax planning services to clients who are liquidating inherited assets to reinvest in financial instruments."
-advisor_opportunity_hi:   "उन क्लाइंट्स को टैक्स प्लानिंग सेवाएं प्रदान करें जो विरासत में मिली संपत्ति को बेचकर वित्तीय साधनों में पुनर्निवेश कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

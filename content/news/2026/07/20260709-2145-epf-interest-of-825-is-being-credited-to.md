@@ -33,10 +33,6 @@ action_command_hi:  "अपने अपडेट किए गए पासब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the 8.25% interest on your EPF is being credited this month. It is a good time to review your total retirement corpus and ensure your asset allocation remains on track."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आपके EPF पर 8.25% का ब्याज इस महीने क्रेडिट किया जा रहा है। यह अपने कुल रिटायरमेंट फंड की समीक्षा करने और यह सुनिश्चित करने का सही समय है कि आपका एसेट एलोकेशन सही दिशा में है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's long-term retirement goals and whether their current equity-to-debt ratio needs rebalancing given the EPF growth."
-advisor_opportunity_hi:   "इसे क्लाइंट के साथ उनके लॉन्ग-टर्म रिटायरमेंट लक्ष्यों पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें, और देखें कि क्या EPF में वृद्धि के बाद उनके इक्विटी-टू-डेट अनुपात को रीबैलेंस करने की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

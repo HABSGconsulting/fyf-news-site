@@ -33,10 +33,6 @@ action_command_hi:  "आज ही EPFO Unified Member Portal पर लॉग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to update your EPFO profile photo. It is a small but critical step to ensure your e-nominations and future PF claims are processed without any technical delays."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप अपनी EPFO प्रोफाइल फोटो अपडेट कर लें। यह एक छोटा लेकिन महत्वपूर्ण कदम है ताकि आपके e-nomination और भविष्य के PF क्लेम बिना किसी तकनीकी देरी के पूरे हो सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients review their nominee details, ensuring their estate planning is up to date."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स की नॉमिनी डिटेल्स की समीक्षा करने में मदद करें, ताकि उनकी एस्टेट प्लानिंग अपडेट रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

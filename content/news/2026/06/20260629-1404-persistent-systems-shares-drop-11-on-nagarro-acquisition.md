@@ -33,10 +33,6 @@ action_command_hi:  "Persistent Systems के लिए अपने निव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Persistent Systems following their acquisition announcement. It is a good time to revisit your portfolio allocation to this stock to ensure it still aligns with your risk appetite."
-advisor_talking_point_hi: "मैं Persistent Systems के अधिग्रहण की घोषणा के बाद आई हालिया गिरावट के बारे में बताना चाहता था। यह आपके पोर्टफोलियो में इस स्टॉक के एलोकेशन की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of diversification and fundamental analysis with your clients who are over-exposed to mid-cap IT stocks."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ डायवर्सिफिकेशन और फंडामेंटल एनालिसिस के महत्व पर चर्चा करने के लिए करें, जिनका मिड-कैप IT स्टॉक्स में एक्सपोजर अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

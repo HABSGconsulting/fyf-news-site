@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा टैक्स-सेव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are looking to optimize your tax planning for the year, consider these small savings schemes that offer Section 80C benefits without investment caps."
-advisor_talking_point_hi: "यदि आप इस वर्ष के लिए अपनी टैक्स प्लानिंग को बेहतर बनाना चाहते हैं, तो इन स्मॉल सेविंग्स स्कीम्स पर विचार करें जो बिना किसी निवेश सीमा के Section 80C का लाभ देती हैं।"
-advisor_opportunity_en:   "Use this to initiate a tax-planning review meeting with clients who have not yet exhausted their Section 80C limit."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ टैक्स-प्लानिंग रिव्यू मीटिंग शुरू करने के लिए करें जिन्होंने अभी तक अपनी Section 80C की सीमा का पूरा उपयोग नहीं किया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने PAN और Aadhaar का उपयोग क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that many clients forget to update their EPF nominations after major life events. Please take a moment to check your UAN portal to ensure your current family details are reflected."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि कई क्लाइंट्स जीवन के बड़े बदलावों के बाद अपना EPF नॉमिनेशन अपडेट करना भूल जाते हैं। कृपया अपने UAN पोर्टल पर जाकर यह सुनिश्चित करें कि आपके वर्तमान परिवार का विवरण सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to initiate a broader conversation about estate planning and beneficiary updates across all financial assets, including NPS and insurance."
-advisor_opportunity_hi:   "इसे एस्टेट प्लानिंग और सभी वित्तीय संपत्तियों (NPS और इंश्योरेंस सहित) में बेनिफिशियरी अपडेट करने के बारे में एक व्यापक बातचीत शुरू करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

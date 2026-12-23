@@ -35,10 +35,6 @@ action_command_hi:  "अपने बैंक की वर्तमान ड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the upcoming RBI protection for digital fraud. It is a positive step for retail security, though maintaining good cyber hygiene remains the best defense."
-advisor_talking_point_hi: "मैं आपको RBI द्वारा डिजिटल फ्रॉड पर आने वाली नई सुरक्षा नीति के बारे में बताना चाहता था। यह रिटेल सुरक्षा के लिए एक सकारात्मक कदम है, हालांकि साइबर सुरक्षा के प्रति सतर्क रहना ही सबसे अच्छा बचाव है।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to discuss digital security with clients, reinforcing your role as a holistic financial guardian."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ डिजिटल सुरक्षा पर चर्चा करने के लिए एक विश्वास-निर्माण के अवसर के रूप में उपयोग करें, जो एक समग्र वित्तीय संरक्षक के रूप में आपकी भूमिका को मजबूत करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent Delhi HC ruling that protects your retirement corpus from being misclassified as monthly income in legal disputes. It reinforces the importance of keeping your capital and income streams clearly documented."
-advisor_talking_point_hi: "मैं आपको दिल्ली हाई कोर्ट के एक हालिया फैसले के बारे में बताना चाहता था, जो कानूनी विवादों में आपके रिटायरमेंट corpus को मासिक आय मानने से रोकता है। यह आपकी पूंजी और आय के स्रोतों को स्पष्ट रूप से दस्तावेजीकृत रखने के महत्व को पुष्ट करता है।"
-advisor_opportunity_en:   "Use this to discuss estate planning and asset protection strategies with your retired clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने रिटायर हो चुके क्लाइंट्स के साथ एस्टेट प्लानिंग और एसेट प्रोटेक्शन रणनीतियों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

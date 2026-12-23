@@ -34,10 +34,6 @@ action_command_hi:  "अपने AMC की वेबसाइट पर fund �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that several mutual funds have secured significant anchor allocation in the Jio Platforms IPO. This reflects strong institutional confidence in the company's long-term growth potential."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कई mutual funds ने Jio Platforms IPO में बड़ी anchor allocation हासिल की है। यह कंपनी की long-term growth क्षमता में संस्थागत निवेशकों के मजबूत भरोसे को दर्शाता है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the importance of institutional research in your clients' portfolios and the benefit of professional fund management."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ चर्चा शुरू करने के लिए उपयोग करें कि कैसे professional fund management और संस्थागत शोध उनके portfolio के लिए फायदेमंद है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to reach out regarding the sharp correction in KPIT Tech. It highlights the risks of client concentration in the IT sector, and we should review your exposure."
-advisor_talking_point_hi: "मैं KPIT Tech में आई तेज गिरावट के संबंध में बात करना चाहता था। यह IT सेक्टर में क्लाइंट कंसंट्रेशन के जोखिमों को उजागर करता है, और हमें आपके एक्सपोजर की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this to educate clients on the importance of diversification within the IT sector to mitigate single-client risk."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IT सेक्टर के भीतर डाइवर्सिफिकेशन के महत्व के बारे में शिक्षित करने के लिए करें ताकि सिंगल-क्लाइंट जोखिम को कम किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

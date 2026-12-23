@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent news regarding HDFC Bank's leadership. While the market is reacting to the CEO's exit, the bank's fundamental creditworthiness remains strong."
-advisor_talking_point_hi: "मैं HDFC Bank के नेतृत्व में हुए हालिया बदलाव के बारे में आपको बताना चाहता था। हालांकि बाजार CEO के इस्तीफे पर प्रतिक्रिया दे रहा है, लेकिन बैंक की फंडामेंटल क्रेडिट योग्यता मजबूत बनी हुई है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reassure clients about the importance of holding high-quality banking stocks through temporary management transitions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह भरोसा दिलाने के लिए करें कि अस्थायी प्रबंधन बदलावों के दौरान भी क्वालिटी बैंकिंग स्टॉक्स को होल्ड करना क्यों महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

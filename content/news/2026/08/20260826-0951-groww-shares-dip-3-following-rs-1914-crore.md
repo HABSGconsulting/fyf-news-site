@@ -33,10 +33,6 @@ action_command_hi:  "स्टॉक में अस्थिरता पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent block deal in Groww. While it may cause short-term price volatility, it is a routine exit for an early investor and doesn't change the company's fundamentals."
-advisor_talking_point_hi: "मैं आपको Groww में हाल ही में हुई ब्लॉक डील के बारे में बताना चाहता हूँ। हालाँकि इससे अल्पकालिक अस्थिरता हो सकती है, लेकिन यह एक शुरुआती निवेशक का सामान्य निकास है और इससे कंपनी के फंडामेंटल्स नहीं बदलते हैं।"
-advisor_opportunity_en:   "Use this to educate clients on why block deals are standard market events and not indicators of long-term business health."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि ब्लॉक डील सामान्य बाजार घटनाएं हैं, न कि दीर्घकालिक व्यावसायिक स्वास्थ्य के संकेतक।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

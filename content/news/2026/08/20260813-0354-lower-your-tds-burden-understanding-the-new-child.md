@@ -34,10 +34,6 @@ action_command_hi:  "अपनी अनुमानित वार्षिक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new 'Child Certificate' provision under the Income Tax Act 2025, which could help optimize your cash flow by reducing TDS. Let's review your current tax projections to see if this is applicable to your situation."
-advisor_talking_point_hi: "मैं Income Tax Act 2025 के तहत नए 'Child Certificate' प्रावधान के बारे में बताना चाहता था, जो TDS कम करके आपके कैश फ्लो को बेहतर बनाने में मदद कर सकता है। आइए आपकी वर्तमान टैक्स प्रोजेक्शन की समीक्षा करें कि क्या यह आपके लिए उपयोगी है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax Efficiency Audit' for your clients, helping them navigate new compliance requirements while deepening your role as a comprehensive wealth partner."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'Tax Efficiency Audit' की पेशकश करने के अवसर के रूप में उपयोग करें, ताकि वे नए अनुपालन नियमों को समझ सकें और एक व्यापक वेल्थ पार्टनर के रूप में आपकी भूमिका और मजबूत हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

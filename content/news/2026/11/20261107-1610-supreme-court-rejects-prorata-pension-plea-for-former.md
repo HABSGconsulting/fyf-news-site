@@ -31,10 +31,6 @@ action_command_hi:  "इस पेंशन आय की अनुपस्थ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the Supreme Court has finalized the ruling on SSCO pensions. If this impacts your retirement planning, let's discuss adjusting your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सुप्रीम कोर्ट ने SSCO पेंशन पर अंतिम फैसला सुना दिया है। यदि यह आपकी रिटायरमेंट प्लानिंग को प्रभावित करता है, तो आइए अपनी पोर्टफोलियो रणनीति को समायोजित करने पर चर्चा करें।"
-advisor_opportunity_en:   "Use this as a trigger to review retirement goals for veteran clients and suggest alternative income-generating assets if necessary."
-advisor_opportunity_hi:   "इसका उपयोग पूर्व सैनिक ग्राहकों के रिटायरमेंट लक्ष्यों की समीक्षा करने और यदि आवश्यक हो तो वैकल्पिक आय-सृजन परिसंपत्तियों का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

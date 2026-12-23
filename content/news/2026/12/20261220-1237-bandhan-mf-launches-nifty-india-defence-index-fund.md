@@ -33,10 +33,6 @@ action_command_hi:  "इस तरह के निश थीमेटिक फ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Bandhan MF has launched a new Defence Index Fund. While the sector is growing, remember that thematic funds should only be a small satellite portion of your core portfolio."
-advisor_talking_point_hi: "Bandhan MF ने एक नया डिफेंस इंडेक्स फंड लॉन्च किया है। हालांकि यह सेक्टर बढ़ रहा है, लेकिन याद रखें कि थीमेटिक फंड आपके कोर पोर्टफोलियो का केवल एक छोटा हिस्सा ही होना चाहिए।"
-advisor_opportunity_en:   "Use this launch to educate clients on the risks of sectoral concentration and the importance of a diversified core portfolio."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग ग्राहकों को सेक्टर कंसंट्रेशन के जोखिमों और डायवर्सिफाइड कोर पोर्टफोलियो के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

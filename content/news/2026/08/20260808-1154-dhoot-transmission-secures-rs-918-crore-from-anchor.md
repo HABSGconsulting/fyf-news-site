@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के Red Herring Prospectus को ध्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Dhoot Transmission IPO has seen strong institutional backing, with domestic mutual funds taking a majority stake in the anchor round. It is a positive signal for the upcoming issue."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Dhoot Transmission के IPO को संस्थागत निवेशकों से अच्छी प्रतिक्रिया मिली है, जिसमें घरेलू mutual fund की हिस्सेदारी सबसे अधिक है। यह आगामी इश्यू के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this anchor book data to discuss the importance of institutional validation in IPOs with your clients during portfolio reviews."
-advisor_opportunity_hi:   "पोर्टफोलियो समीक्षा के दौरान अपने क्लाइंट्स के साथ IPO में संस्थागत सत्यापन (institutional validation) के महत्व पर चर्चा करने के लिए इस एंकर बुक डेटा का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

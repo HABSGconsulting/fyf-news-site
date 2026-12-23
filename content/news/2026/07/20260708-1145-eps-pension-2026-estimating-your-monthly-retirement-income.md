@@ -33,10 +33,6 @@ action_command_hi:  "सटीक रिटायरमेंट अनुमा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share clarity on the EPS pension structure for your retirement planning. It is important to treat this as a base layer and build your independent portfolio accordingly."
-advisor_talking_point_hi: "मैं आपके रिटायरमेंट प्लानिंग के लिए EPS पेंशन ढांचे पर स्पष्टता साझा करना चाहता था। इसे एक आधार मानकर अपने स्वतंत्र पोर्टफोलियो का निर्माण करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss the 'retirement gap' with clients and suggest topping up their NPS or MF SIPs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ 'रिटायरमेंट गैप' पर चर्चा करने और उनके NPS या MF SIP को बढ़ाने का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

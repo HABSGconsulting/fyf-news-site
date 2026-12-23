@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अगली कार की खरीद क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The new Delhi EV policy offers a full road tax waiver on cars up to ₹30 lakh. If you were considering an EV, this tax benefit significantly improves the value proposition."
-advisor_talking_point_hi: "दिल्ली की नई EV पॉलिसी में ₹30 लाख तक की कारों पर रोड टैक्स पूरी तरह माफ कर दिया गया है। यदि आप EV लेने की सोच रहे थे, तो यह टैक्स लाभ आपके निवेश को और भी बेहतर बनाता है।"
-advisor_opportunity_en:   "Advise clients on how this tax saving can be redirected into their SIPs or other investment goals."
-advisor_opportunity_hi:   "ग्राहकों को सलाह दें कि इस टैक्स बचत का उपयोग वे अपने SIP या अन्य निवेश लक्ष्यों के लिए कैसे कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

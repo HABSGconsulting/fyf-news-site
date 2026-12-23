@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इस IPO में निवेश क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the NSE IPO has received regulatory approval. It is a major event, so let's review your cash reserves if you are interested in applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NSE IPO को रेगुलेटरी मंजूरी मिल गई है। यह एक बड़ा इवेंट है, इसलिए यदि आप इसमें आवेदन करने के इच्छुक हैं तो आइए आपकी लिक्विडिटी की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss IPO allocation strategies and risk management with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ IPO एलोकेशन रणनीतियों और रिस्क मैनेजमेंट पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

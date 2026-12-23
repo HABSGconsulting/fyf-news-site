@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट mutual fund पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that we are seeing a surge in corporate bond issuance as companies lock in rates. This may impact the yield profile of your debt mutual funds over the coming months."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कंपनियां वर्तमान दरों पर कर्ज लेने के लिए बॉन्ड जारी कर रही हैं। इससे आने वाले महीनों में आपके डेट mutual fund के यील्ड प्रोफाइल पर असर पड़ सकता है।"
-advisor_opportunity_en:   "Use this trend to discuss the benefits of active duration management in debt funds with your clients."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग करके अपने क्लाइंट्स के साथ डेट फंड्स में एक्टिव ड्यूरेशन मैनेजमेंट के फायदों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

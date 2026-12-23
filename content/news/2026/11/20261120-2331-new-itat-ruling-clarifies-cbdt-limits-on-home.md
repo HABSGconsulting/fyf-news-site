@@ -34,10 +34,6 @@ action_command_hi:  "अपने परिवार के सोने के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that clarifies the CBDT limits for gold jewellery. It provides useful legal backing for your family's gold holdings during any tax scrutiny."
-advisor_talking_point_hi: "मैं आपके साथ ITAT का एक हालिया फैसला साझा करना चाहता था जो सोने के गहनों के लिए CBDT की सीमा को स्पष्ट करता है। यह किसी भी टैक्स जांच के दौरान आपके परिवार के सोने के होल्डिंग्स के लिए एक उपयोगी कानूनी आधार प्रदान करता है।"
-advisor_opportunity_en:   "Use this clarity to initiate a conversation about estate planning and asset documentation with your HNI clients."
-advisor_opportunity_hi:   "इस स्पष्टता का उपयोग अपने HNI क्लाइंट्स के साथ एस्टेट प्लानिंग और एसेट डॉक्यूमेंटेशन पर बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

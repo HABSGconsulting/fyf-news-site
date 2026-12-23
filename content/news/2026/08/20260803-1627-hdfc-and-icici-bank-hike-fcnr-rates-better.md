@@ -33,10 +33,6 @@ action_command_hi:  "नई विदेशी मुद्रा FD खोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your foreign currency holdings—HDFC and ICICI Bank have increased FCNR rates. Let me know if you'd like to review your current deposit strategy."
-advisor_talking_point_hi: "आपकी विदेशी मुद्रा होल्डिंग्स के लिए अच्छी खबर है—HDFC और ICICI बैंक ने FCNR दरें बढ़ा दी हैं। यदि आप अपनी वर्तमान जमा रणनीति की समीक्षा करना चाहते हैं, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this rate hike to proactively reach out to NRI clients to discuss their liquidity management and optimize their FD laddering strategy."
-advisor_opportunity_hi:   "इस दर वृद्धि का उपयोग NRI ग्राहकों से संपर्क करने के लिए करें ताकि आप उनके लिक्विडिटी मैनेजमेंट पर चर्चा कर सकें और उनकी FD लैडरिंग रणनीति को बेहतर बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

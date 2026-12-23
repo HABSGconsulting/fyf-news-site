@@ -34,10 +34,6 @@ action_command_hi:  "अपने UAN और KYC विवरण को अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this EPFO proposal as it could be a game-changer for your long-term retirement planning if you have variable income streams. It is currently in the proposal stage, so no immediate action is needed, but it is worth keeping on your radar."
-advisor_talking_point_hi: "मैं आपको EPFO के इस नए प्रस्ताव के बारे में बताना चाहता था, क्योंकि यदि आपकी आय में उतार-चढ़ाव रहता है, तो यह आपकी रिटायरमेंट प्लानिंग के लिए बहुत फायदेमंद हो सकता है। यह अभी केवल एक प्रस्ताव है, इसलिए अभी कोई कदम उठाने की जरूरत नहीं है, बस इसे ध्यान में रखें।"
-advisor_opportunity_en:   "Use this to initiate conversations with gig-worker clients about the importance of voluntary retirement contributions and tax-efficient savings."
-advisor_opportunity_hi:   "इसका उपयोग गिग-वर्कर क्लाइंट्स के साथ रिटायरमेंट प्लानिंग और टैक्स-एफिशिएंट बचत के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

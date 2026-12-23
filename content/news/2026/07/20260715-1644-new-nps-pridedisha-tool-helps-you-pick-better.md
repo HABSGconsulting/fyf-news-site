@@ -34,10 +34,6 @@ action_command_hi:  "PFRDA पोर्टल पर लॉग इन करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new NPS PRIDE-Disha tool, which provides a more accurate XIRR-based view of your pension fund performance. It is a great way to validate if your current fund selection aligns with your long-term retirement goals."
-advisor_talking_point_hi: "मैं आपको PFRDA के नए NPS PRIDE-Disha टूल के बारे में बताना चाहता था, जो आपके पेंशन फंड के प्रदर्शन का अधिक सटीक XIRR-आधारित विवरण देता है। यह जांचने का एक बेहतरीन तरीका है कि क्या आपका वर्तमान फंड सिलेक्शन आपके रिटायरमेंट लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this tool to initiate a portfolio review for clients with NPS accounts, positioning yourself as a value-add advisor who leverages data for better retirement outcomes."
-advisor_opportunity_hi:   "इस टूल का उपयोग NPS अकाउंट वाले क्लाइंट्स के पोर्टफोलियो रिव्यू के लिए करें, और खुद को एक ऐसे सलाहकार के रूप में स्थापित करें जो बेहतर रिटायरमेंट परिणामों के लिए डेटा का उपयोग करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

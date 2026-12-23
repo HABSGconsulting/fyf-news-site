@@ -33,10 +33,6 @@ action_command_hi:  "अपना ITR सबमिट करने से पह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this checklist to ensure your tax filing process is smooth this year. Please ensure your AIS and Form 26AS are reviewed before we finalize your return."
-advisor_talking_point_hi: "मैं यह चेकलिस्ट आपके साथ साझा करना चाहता था ताकि इस साल आपकी टैक्स फाइलिंग प्रक्रिया सुचारू रहे। कृपया अपना ITR फाइनल करने से पहले AIS और Form 26AS की जांच जरूर कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax filing assistance to your clients, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को टैक्स फाइलिंग में सहायता प्रदान करने के अवसर के रूप में उपयोग करें, जिससे एक व्यापक वित्तीय भागीदार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

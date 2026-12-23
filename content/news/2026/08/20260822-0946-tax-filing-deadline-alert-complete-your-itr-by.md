@@ -33,10 +33,6 @@ action_command_hi:  "अपने दस्तावेजों की जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that if you fall under the ITR-3, 4, 5, or 7 categories, the deadline is August 31. Please ensure your filings are completed to avoid any unnecessary penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप ITR-3, 4, 5, या 7 श्रेणियों में आते हैं, तो अंतिम तिथि 31 अगस्त है। कृपया सुनिश्चित करें कि आप समय पर फाइलिंग पूरी कर लें ताकि किसी भी अनावश्यक पेनल्टी से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to ensure your clients have completed their tax filings, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि आपके क्लाइंट्स ने अपना टैक्स फाइलिंग पूरा कर लिया है, जिससे एक व्यापक वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

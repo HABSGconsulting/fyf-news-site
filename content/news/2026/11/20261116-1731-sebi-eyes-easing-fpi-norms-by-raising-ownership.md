@@ -34,10 +34,6 @@ action_command_hi:  "विदेशी पूंजी प्रवाह न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is looking to ease FPI compliance, which could improve foreign liquidity in our markets. This is a positive step for long-term market stability."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI FPI अनुपालन को आसान बनाने पर विचार कर रहा है, जिससे हमारे बाजारों में विदेशी लिक्विडिटी बढ़ सकती है। यह लंबी अवधि की बाजार स्थिरता के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to discuss the improving ease of doing business in Indian markets with your HNI and institutional clients."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने HNI और संस्थागत ग्राहकों के साथ भारतीय बाजारों में व्यापार करने की सुगमता पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

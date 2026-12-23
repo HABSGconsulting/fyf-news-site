@@ -32,10 +32,6 @@ action_command_hi:  "अपनी ऑटोमेटेड ट्रेडिं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the new closing auction session is causing some execution friction for active traders. It is worth reviewing your current EOD trading strategies to ensure they remain effective."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि नया क्लोजिंग ऑक्शन सेशन एक्टिव ट्रेडर्स के लिए कुछ एग्जीक्यूशन संबंधी चुनौतियां पैदा कर रहा है। अपनी मौजूदा EOD ट्रेडिंग रणनीतियों की समीक्षा करना उचित रहेगा ताकि वे प्रभावी बनी रहें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and execution discipline with your active trading clients."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और एग्जीक्यूशन अनुशासन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "निर्यात-प्रधान शेयरों
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming July 24 India-US trade deadline may cause some short-term volatility in export-heavy sectors. We are monitoring the situation closely for any impact on your portfolio."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 24 जुलाई की भारत-अमेरिका व्यापार समय सीमा के कारण निर्यात-प्रधान क्षेत्रों में कुछ अल्पकालिक अस्थिरता हो सकती है। हम आपके पोर्टफोलियो पर किसी भी प्रभाव के लिए स्थिति पर बारीकी से नज़र रख रहे हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss portfolio diversification with clients heavily invested in export-oriented manufacturing or IT."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ पोर्टफोलियो विविधीकरण पर चर्चा करने के लिए करें, जिनका निवेश निर्यात-उन्मुख विनिर्माण या IT क्षेत्र में अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

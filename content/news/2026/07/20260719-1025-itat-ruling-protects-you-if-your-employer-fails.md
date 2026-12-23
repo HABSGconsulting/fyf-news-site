@@ -33,10 +33,6 @@ action_command_hi:  "अपने salary slips का Form 26AS से मिल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling that protects you if your employer fails to deposit your TDS. It is a good time to verify your Form 26AS to ensure your tax credits are correctly reflected."
-advisor_talking_point_hi: "मैं आपको ITAT के हालिया फैसले के बारे में बताना चाहता था, जो आपको सुरक्षा देता है यदि आपका नियोक्ता TDS जमा करने में चूक करता है। अपने Form 26AS को चेक करना एक अच्छा विचार है ताकि यह सुनिश्चित हो सके कि आपके tax credits सही ढंग से दिख रहे हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax Health Check' for your clients, helping them reconcile their Form 26AS and AIS before the tax filing deadline."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'Tax Health Check' की पेशकश करने के अवसर के रूप में उपयोग करें, जिससे उन्हें tax filing की समय सीमा से पहले अपना Form 26AS और AIS मिलान करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

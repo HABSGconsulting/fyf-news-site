@@ -34,10 +34,6 @@ action_command_hi:  "अपनी संभावित लेट फीस क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you missed the ITR deadline, please ensure you file your belated return soon to avoid accumulating interest. Let me know if you need assistance gathering your tax documents."
-advisor_talking_point_hi: "यदि आप ITR की समय सीमा चूक गए हैं, तो कृपया ब्याज के बोझ से बचने के लिए जल्द ही अपना रिटर्न फाइल करें। यदि आपको टैक्स डॉक्यूमेंट्स जुटाने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Offer tax-filing assistance or document organization services to clients to deepen the advisory relationship."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ अपने संबंधों को मजबूत करने के लिए उन्हें टैक्स फाइलिंग में सहायता या डॉक्यूमेंट्स व्यवस्थित करने की सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

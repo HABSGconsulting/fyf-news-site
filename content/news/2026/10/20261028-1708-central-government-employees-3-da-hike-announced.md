@@ -32,10 +32,6 @@ action_command_hi:  "अपने संशोधित मासिक वे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent 3% DA hike, your monthly take-home pay will increase. This is a great opportunity to top up your existing SIPs."
-advisor_talking_point_hi: "हाल ही में हुई 3% DA बढ़ोतरी के साथ, आपकी मासिक टेक-होम सैलरी बढ़ जाएगी। यह अपनी मौजूदा SIP को टॉप-अप करने का एक शानदार अवसर है।"
-advisor_opportunity_en:   "Reach out to government employee clients to help them allocate the surplus income into tax-saving instruments or existing SIPs."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और उन्हें इस अतिरिक्त आय को टैक्स-बचत वाले साधनों या मौजूदा SIP में निवेश करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

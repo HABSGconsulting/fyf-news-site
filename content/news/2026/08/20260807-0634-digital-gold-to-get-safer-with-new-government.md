@@ -33,10 +33,6 @@ action_command_hi:  "नए दिशा-निर्देशों के आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government is formalizing digital gold regulations. This is a positive step for transparency and long-term safety of your digital assets."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सरकार डिजिटल गोल्ड के लिए रेगुलेशन ला रही है। यह आपके डिजिटल एसेट्स की पारदर्शिता और सुरक्षा के लिए एक अच्छा कदम है।"
-advisor_opportunity_en:   "Use this news to discuss the importance of regulated assets with clients who prefer gold as a hedge."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ करें जो गोल्ड को हेज के रूप में पसंद करते हैं और उन्हें रेगुलेटेड एसेट्स के महत्व के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "इंडेक्स रीबैलेंसिंग क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming Nifty index rejig on September 30 may cause temporary volatility in some of your holdings. Please stay focused on your long-term goals rather than short-term price fluctuations."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 30 सितंबर को होने वाले Nifty इंडेक्स रीबैलेंसिंग के कारण आपके कुछ स्टॉक्स में अस्थायी उतार-चढ़ाव हो सकता है। कृपया अल्पकालिक हलचल के बजाय अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Use this event to educate clients on the difference between fundamental value and index-driven price movements."
-advisor_opportunity_hi:   "इस घटना का उपयोग क्लाइंट्स को फंडामेंटल वैल्यू और इंडेक्स-आधारित मूल्य परिवर्तनों के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

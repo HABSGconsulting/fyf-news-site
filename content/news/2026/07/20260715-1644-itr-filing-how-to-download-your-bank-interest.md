@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR फाइल करना शुरू क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we approach the ITR filing deadline, please ensure you download your interest certificates from all your banks. Accurate reporting of interest income is crucial to avoid any scrutiny from the tax department."
-advisor_talking_point_hi: "जैसे-जैसे ITR फाइलिंग की समय सीमा नजदीक आ रही है, कृपया सुनिश्चित करें कि आप अपने सभी बैंकों से अपना इंटरेस्ट सर्टिफिकेट डाउनलोड कर लें। टैक्स विभाग की किसी भी जांच से बचने के लिए ब्याज आय की सटीक रिपोर्टिंग बहुत महत्वपूर्ण है।"
-advisor_opportunity_en:   "Offer to assist clients in consolidating their tax documents, which builds trust and provides an opportunity to review their overall tax-saving investments."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके टैक्स डॉक्यूमेंट्स को व्यवस्थित करने में सहायता प्रदान करें, जिससे विश्वास बढ़ता है और उनके टैक्स-सेविंग इन्वेस्टमेंट्स की समीक्षा करने का अवसर मिलता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

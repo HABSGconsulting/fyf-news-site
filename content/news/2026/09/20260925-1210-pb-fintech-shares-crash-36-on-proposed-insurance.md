@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the sharp correction in PB Fintech today due to regulatory news. While the volatility is high, we should wait for more clarity on the final commission structure before making any knee-jerk changes to your holdings."
-advisor_talking_point_hi: "मैं आज PB Fintech में आई भारी गिरावट के बारे में बताना चाहता था, जो रेगुलेटरी खबरों के कारण हुई है। हालांकि उतार-चढ़ाव ज्यादा है, लेकिन हमें कमीशन स्ट्रक्चर पर अंतिम स्पष्टता आने तक अपने होल्डिंग्स में कोई जल्दबाजी भरा फैसला नहीं लेना चाहिए।"
-advisor_opportunity_en:   "Use this volatility to discuss risk management and sector concentration with clients who have high exposure to new-age tech stocks."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग उन क्लाइंट्स के साथ रिस्क मैनेजमेंट और सेक्टर कंसंट्रेशन पर चर्चा करने के लिए करें, जिनका नए जमाने के टेक स्टॉक्स में ज्यादा एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

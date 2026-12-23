@@ -32,10 +32,6 @@ action_command_hi:  "आधिकारिक अधिसूचना जार
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed some speculation regarding the 8th Pay Commission. It's important to base your financial planning on confirmed figures rather than market rumors."
-advisor_talking_point_hi: "मैंने 8th Pay Commission को लेकर कुछ अटकलें देखी हैं। अपनी वित्तीय योजना को बाजार की अफवाहों के बजाय आधिकारिक आंकड़ों पर आधारित करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Advise clients to maintain a conservative budget and focus on debt reduction rather than spending against future salary hikes."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे भविष्य में होने वाली वेतन वृद्धि के भरोसे खर्च करने के बजाय, बजट को संतुलित रखें और कर्ज कम करने पर ध्यान दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

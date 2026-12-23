@@ -31,10 +31,6 @@ action_command_hi:  "स्टॉक में अपने मौजूदा �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "HFCL's recent results show a strong turnaround. It is a good time to review your exposure to this sector in your portfolio."
-advisor_talking_point_hi: "HFCL के हालिया नतीजे एक मजबूत सुधार दिखाते हैं। अपने पोर्टफोलियो में इस सेक्टर के प्रति अपने एक्सपोजर की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to discuss if they want to book partial profits or hold for further growth."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और चर्चा करें कि क्या वे आंशिक लाभ बुक करना चाहते हैं या आगे की वृद्धि के लिए होल्ड करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

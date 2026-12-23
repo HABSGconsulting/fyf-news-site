@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के कुल मूल्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the recent price drop in Goldiam International is purely a technical adjustment due to the bonus issue, not a loss in value. Please ignore the 'crash' headlines and wait for the bonus shares to reflect in your portfolio."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूं कि Goldiam International में हालिया गिरावट केवल बोनस इश्यू के कारण एक तकनीकी समायोजन है, न कि मूल्य में कोई नुकसान। कृपया 'क्रैश' की हेडलाइंस पर ध्यान न दें और अपने पोर्टफोलियो में बोनस शेयरों के रिफ्लेक्ट होने का इंतजार करें।"
-advisor_opportunity_en:   "Use this as an educational moment to explain corporate actions to clients, reinforcing the importance of looking at total portfolio value rather than daily price movements."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को कॉर्पोरेट एक्शन समझाने के लिए एक शैक्षिक अवसर के रूप में करें, ताकि वे दैनिक उतार-चढ़ाव के बजाय कुल पोर्टफोलियो मूल्य पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

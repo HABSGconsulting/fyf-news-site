@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अगली विदेश यात्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm keeping an eye on the UPI international fee structure. It's worth noting for your travel planning to avoid unexpected transaction costs."
-advisor_talking_point_hi: "मैं UPI के अंतरराष्ट्रीय शुल्क ढांचे पर नजर रख रहा हूं। अपनी यात्रा की योजना बनाते समय इसे ध्यान में रखना उचित है ताकि आप अप्रत्याशित लेनदेन लागत से बच सकें।"
-advisor_opportunity_en:   "Educate clients on cost-effective payment methods for international travel as an added-value service."
-advisor_opportunity_hi:   "क्लाइंट्स को अंतरराष्ट्रीय यात्रा के लिए लागत प्रभावी भुगतान विधियों के बारे में शिक्षित करें, जो एक मूल्य-वर्धित सेवा के रूप में काम करेगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

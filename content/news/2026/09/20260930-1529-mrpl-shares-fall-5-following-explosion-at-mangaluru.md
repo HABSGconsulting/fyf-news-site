@@ -32,10 +32,6 @@ action_command_hi:  "नुकसान की सीमा और परिच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the situation at MRPL following the explosion. We will wait for more clarity on the operational impact before making any decisions."
-advisor_talking_point_hi: "मैं विस्फोट के बाद MRPL की स्थिति पर नजर रख रहा हूँ। हम कोई भी निर्णय लेने से पहले परिचालन पर पड़ने वाले प्रभाव के बारे में और स्पष्टता का इंतजार करेंगे।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to provide reassurance and explain the difference between temporary operational shocks and fundamental value."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें ताकि उन्हें आश्वस्त किया जा सके और अस्थायी परिचालन झटके और फंडामेंटल वैल्यू के बीच का अंतर समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले प्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Knack Packaging IPO is closing today with strong subscription numbers. If you are considering an application, ensure it aligns with your portfolio's risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Knack Packaging IPO आज बंद हो रहा है और इसे अच्छी प्रतिक्रिया मिली है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि यह आपके पोर्टफोलियो के जोखिम के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between listing gains and long-term fundamental value."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को लिस्टिंग गेन और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

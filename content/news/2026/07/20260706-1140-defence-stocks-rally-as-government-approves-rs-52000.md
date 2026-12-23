@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में डिफेंस से�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent government approval for defence procurement. It reinforces the long-term growth story for the sector."
-advisor_talking_point_hi: "मैं आपको डिफेंस सेक्टर में हालिया सरकारी मंजूरी के बारे में बताना चाहता था। यह इस सेक्टर के लिए long-term ग्रोथ की कहानी को और मजबूत करता है।"
-advisor_opportunity_en:   "Use this momentum to discuss the role of thematic funds in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग अपने क्लाइंट्स के साथ एक डायवर्सिफाइड portfolio में थीमैटिक फंड्स की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

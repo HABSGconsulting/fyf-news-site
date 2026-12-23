@@ -32,10 +32,6 @@ action_command_hi:  "ESOP वैल्यू के आधार पर को�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning to exercise your ESOPs, let's review the tax implications first. It is important to account for the tax liability to avoid any cash flow surprises."
-advisor_talking_point_hi: "यदि आप अपने ESOPs को एक्सरसाइज करने की योजना बना रहे हैं, तो आइए पहले टैक्स के प्रभावों की समीक्षा करें। किसी भी कैश फ्लो सरप्राइज से बचने के लिए टैक्स लायबिलिटी का हिसाब रखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Offer tax planning services to employees of startups or listed companies to help them optimize their ESOP exit."
-advisor_opportunity_hi:   "स्टार्टअप्स या लिस्टेड कंपनियों के कर्मचारियों को टैक्स प्लानिंग सेवाएं प्रदान करें ताकि वे अपने ESOP एग्जिट को ऑप्टिमाइज़ कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

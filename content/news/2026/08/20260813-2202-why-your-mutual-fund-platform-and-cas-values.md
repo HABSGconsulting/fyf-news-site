@@ -34,10 +34,6 @@ action_command_hi:  "टैक्स और ऑडिट के उद्दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some clients are concerned about value differences between apps and CAS. Please note this is just a reporting lag and your actual units remain safe."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ क्लाइंट्स ऐप्स और CAS के बीच वैल्यू के अंतर को लेकर चिंतित हैं। कृपया ध्यान दें कि यह केवल रिपोर्टिंग का अंतर है और आपके units पूरी तरह सुरक्षित हैं।"
-advisor_opportunity_en:   "Use this to reinforce trust by proactively explaining reporting standards to your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को रिपोर्टिंग मानकों के बारे में समझाकर विश्वास मजबूत करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

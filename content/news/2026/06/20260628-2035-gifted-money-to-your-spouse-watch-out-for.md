@@ -34,10 +34,6 @@ action_command_hi:  "अपने परिवार के निवेश ढ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a common tax pitfall regarding inter-spousal transfers. Income generated from gifted funds is often subject to clubbing provisions, which could increase your overall tax liability."
-advisor_talking_point_hi: "मैं आपको इंटर-स्पाउस ट्रांसफर से जुड़े एक सामान्य टैक्स जोखिम के बारे में सचेत करना चाहता था। गिफ्ट किए गए फंड से होने वाली आय अक्सर क्लबिंग प्रावधानों के दायरे में आती है, जिससे आपकी कुल टैक्स देनदारी बढ़ सकती है।"
-advisor_opportunity_en:   "Use this as an opening to conduct a 'Family Tax Audit' for your clients, helping them restructure investments to optimize tax efficiency legally."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'फैमिली टैक्स ऑडिट' करने के अवसर के रूप में उपयोग करें, ताकि उन्हें कानूनी रूप से टैक्स दक्षता को अनुकूलित करने के लिए निवेश को पुनर्गठित करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

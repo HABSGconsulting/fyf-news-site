@@ -33,10 +33,6 @@ action_command_hi:  "अपनी कुल सेवा अवधि की ज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the tax implications of EPF withdrawals to ensure you don't face unexpected TDS deductions. If you are planning a withdrawal, let's review your service history and tax status first."
-advisor_talking_point_hi: "मैं आपको EPF निकासी के टैक्स नियमों के बारे में याद दिलाना चाहता था ताकि TDS की कटौती से बचा जा सके। यदि आप निकासी की योजना बना रहे हैं, तो कृपया पहले अपनी सेवा अवधि और टैक्स स्थिति की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss retirement planning and the importance of maintaining long-term EPF corpus versus liquidating it prematurely."
-advisor_opportunity_hi:   "इसे रिटायरमेंट प्लानिंग पर चर्चा करने और EPF कॉर्पस को लंबे समय तक बनाए रखने के महत्व को समझाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

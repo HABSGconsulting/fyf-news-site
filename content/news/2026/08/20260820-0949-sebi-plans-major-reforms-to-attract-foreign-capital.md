@@ -34,10 +34,6 @@ action_command_hi:  "SEBI के आगामी सर्कुलर पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm keeping a close watch on the proposed SEBI reforms. These could improve market liquidity and sentiment, which is a positive sign for your long-term equity holdings."
-advisor_talking_point_hi: "मैं SEBI के प्रस्तावित सुधारों पर बारीकी से नजर रख रहा हूँ। ये मार्केट लिक्विडिटी और सेंटीमेंट में सुधार ला सकते हैं, जो आपके लॉन्ग-टर्म इक्विटी होल्डिंग्स के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this to discuss the importance of staying invested during regulatory transitions and how policy support can drive market re-ratings."
-advisor_opportunity_hi:   "इसका उपयोग रेगुलेटरी बदलावों के दौरान निवेशित रहने के महत्व पर चर्चा करने के लिए करें और बताएं कि कैसे पॉलिसी सपोर्ट मार्केट री-रेटिंग को बढ़ावा दे सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

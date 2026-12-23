@@ -33,10 +33,6 @@ action_command_hi:  "आज ही EPFO पोर्टल पर लॉग इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that EPFO is strictly enforcing KYC compliance for withdrawals. Please ensure your Aadhaar and bank details are synced to avoid any processing delays."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि EPFO निकासी के लिए KYC अनुपालन को लेकर बहुत सख्त हो गया है। कृपया सुनिश्चित करें कि आपके Aadhaar और बैंक विवरण सिंक किए गए हैं ताकि प्रोसेसिंग में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement planning and ensure their KYC documents are updated across all financial platforms."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट की समग्र सेवानिवृत्ति योजना की समीक्षा करें, साथ ही यह सुनिश्चित करें कि उनके KYC दस्तावेज सभी वित्तीय प्लेटफॉर्म पर अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

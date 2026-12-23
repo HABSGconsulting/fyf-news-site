@@ -32,10 +32,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म फाइने�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission discussions ongoing, we should review your financial goals once the final fitment factor is announced to optimize your savings."
-advisor_talking_point_hi: "8th Pay Commission पर चर्चा जारी है, इसलिए फाइनल फिटमेंट फैक्टर घोषित होने के बाद हमें आपकी बचत को ऑप्टिमाइज़ करने के लिए आपके फाइनेंशियल गोल्स की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to government employee clients to plan for potential surplus cash flow allocation into tax-saving instruments."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें ताकि संभावित सरप्लस कैश फ्लो को टैक्स-सेविंग इंस्ट्रूमेंट्स में निवेश करने की योजना बनाई जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

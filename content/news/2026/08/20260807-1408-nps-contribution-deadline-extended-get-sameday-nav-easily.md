@@ -33,10 +33,6 @@ action_command_hi:  "इस अतिरिक्त समय का लाभ 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Great news for your retirement planning—PFRDA has extended the NPS contribution cut-off, making it easier for you to capture the same day's NAV even if you transfer funds later in the day."
-advisor_talking_point_hi: "आपकी रिटायरमेंट प्लानिंग के लिए अच्छी खबर है—PFRDA ने NPS योगदान की कट-ऑफ समय सीमा बढ़ा दी है। अब आप दिन में देर से फंड ट्रांसफर करने पर भी सेम-डे NAV का लाभ आसानी से उठा सकते हैं।"
-advisor_opportunity_en:   "Use this update to re-engage clients who have been irregular with their NPS contributions by highlighting the improved operational ease."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ फिर से जुड़ने के लिए करें जो अपने NPS योगदान में अनियमित रहे हैं, और उन्हें बेहतर ऑपरेशनल सुविधा के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

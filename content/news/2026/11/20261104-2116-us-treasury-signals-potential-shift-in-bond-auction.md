@@ -33,10 +33,6 @@ action_command_hi:  "वैश्विक बॉन्ड यील्ड क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the US Treasury is adjusting its debt issuance strategy, which could influence global bond yields. We are monitoring this as it may affect broader market sentiment."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि US Treasury अपनी डेट जारी करने की रणनीति में बदलाव कर रही है, जिसका असर वैश्विक बॉन्ड यील्ड पर पड़ सकता है। हम इस पर नजर बनाए हुए हैं क्योंकि यह बाजार की धारणा को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of global diversification and how US interest rate cycles impact domestic equity valuations."
-advisor_opportunity_hi:   "इसका उपयोग वैश्विक विविधीकरण (diversification) के महत्व और US ब्याज दर चक्रों का घरेलू इक्विटी वैल्यूएशन पर पड़ने वाले प्रभाव को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "यदि आप एक आयातक हैं, तो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the current volatility in the rupee due to oil prices. We are monitoring the RBI's intervention closely to manage any impact on your business cash flows."
-advisor_talking_point_hi: "मैं आपको तेल की कीमतों के कारण रुपये में हो रही मौजूदा अस्थिरता के बारे में बताना चाहता हूँ। हम आपके बिजनेस कैश फ्लो पर किसी भी प्रभाव को प्रबंधित करने के लिए RBI के हस्तक्षेप पर बारीकी से नजर रख रहे हैं।"
-advisor_opportunity_en:   "Proactively reach out to business clients with high import dependencies to discuss hedging strategies and currency risk management."
-advisor_opportunity_hi:   "अधिक आयात निर्भरता वाले बिजनेस क्लाइंट्स से संपर्क करें और हेजिंग रणनीतियों तथा करेंसी रिस्क मैनेजमेंट पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

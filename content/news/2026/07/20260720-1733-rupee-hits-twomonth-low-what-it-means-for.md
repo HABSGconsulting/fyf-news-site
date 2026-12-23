@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the recent dip in the rupee is linked to rising oil prices. It is a good time to ensure your portfolio remains diversified across sectors that are less sensitive to import costs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि रुपये में हालिया गिरावट का संबंध बढ़ती ऑयल प्राइसेज से है। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो उन सेक्टर्स में डायवर्सिफाइड रहे जो इम्पोर्ट कॉस्ट के प्रति कम संवेदनशील हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of global diversification in equity portfolios to hedge against currency risk."
-advisor_opportunity_hi:   "इसे करेंसी रिस्क के खिलाफ हेज करने के लिए इक्विटी पोर्टफोलियो में ग्लोबल डायवर्सिफिकेशन के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

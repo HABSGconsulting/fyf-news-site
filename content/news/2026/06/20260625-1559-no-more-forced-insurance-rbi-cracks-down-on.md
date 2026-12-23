@@ -34,10 +34,6 @@ action_command_hi:  "अपने लोन सैंक्शन लेटर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the RBI has issued new guidelines to prevent banks from mis-selling products. If you ever feel pressured to buy insurance with a loan, you now have clear regulatory backing to refuse."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI ने बैंकों को गलत सेलिंग से रोकने के लिए नए दिशानिर्देश जारी किए हैं। यदि आपको कभी लोन के साथ इंश्योरेंस लेने के लिए मजबूर किया जाता है, तो अब आपके पास मना करने के लिए स्पष्ट रेगुलेटरी समर्थन है।"
-advisor_opportunity_en:   "Review your clients' existing loan portfolios for unnecessary insurance add-ons and help them optimize their costs."
-advisor_opportunity_hi:   "अपने ग्राहकों के मौजूदा लोन पोर्टफोलियो की समीक्षा करें और अनावश्यक इंश्योरेंस को हटाकर उनके खर्चों को ऑप्टिमाइज़ करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

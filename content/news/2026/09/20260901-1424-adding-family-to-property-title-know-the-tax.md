@@ -33,10 +33,6 @@ action_command_hi:  "प्रॉपर्टी टाइटल में क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are considering adding a family member to your property title, let's discuss the tax implications first to avoid future issues."
-advisor_talking_point_hi: "यदि आप अपने प्रॉपर्टी टाइटल में परिवार के किसी सदस्य को जोड़ने पर विचार कर रहे हैं, तो भविष्य की समस्याओं से बचने के लिए पहले टैक्स के प्रभावों पर चर्चा कर लें।"
-advisor_opportunity_en:   "Position yourself as a holistic planner by offering to review property ownership structures for tax efficiency."
-advisor_opportunity_hi:   "टैक्स दक्षता के लिए प्रॉपर्टी ओनरशिप स्ट्रक्चर की समीक्षा करने की पेशकश करके खुद को एक होलिस्टिक प्लानर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

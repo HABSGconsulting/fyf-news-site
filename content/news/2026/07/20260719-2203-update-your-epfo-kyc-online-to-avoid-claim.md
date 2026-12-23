@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक EPFO मेंबर पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to ensure your EPFO KYC is fully updated. It is a simple step that prevents major headaches when you eventually need to process a claim or withdrawal."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप अपना EPFO KYC अपडेट रखें। यह एक छोटा सा कदम है जो भविष्य में क्लेम या विड्रॉल के समय होने वाली परेशानियों से आपको बचाएगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement readiness and ensure their nominee details are also updated."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की रिटायरमेंट प्लानिंग की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके नॉमिनी विवरण भी अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

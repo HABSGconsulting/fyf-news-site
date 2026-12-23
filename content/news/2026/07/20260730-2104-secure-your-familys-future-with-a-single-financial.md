@@ -32,10 +32,6 @@ action_command_hi:  "अपनी सभी संपत्तियों औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm encouraging all my clients to maintain a 'Master Sheet' to ensure their family has a clear roadmap of their assets."
-advisor_talking_point_hi: "मैं अपने सभी क्लाइंट्स को एक 'मास्टर शीट' बनाए रखने के लिए प्रोत्साहित कर रहा हूँ ताकि उनके परिवार के पास उनकी संपत्तियों का स्पष्ट रोडमैप हो।"
-advisor_opportunity_en:   "Offer to help clients structure their master sheet as part of a comprehensive wealth review."
-advisor_opportunity_hi:   "व्यापक वेल्थ रिव्यू के हिस्से के रूप में क्लाइंट्स को उनकी मास्टर शीट तैयार करने में मदद करने का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []
