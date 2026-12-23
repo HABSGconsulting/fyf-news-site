@@ -98,11 +98,14 @@
   {{- if or (not .day) (in $allowedMrDays .day) }}{{ $cappedMoreReads = $cappedMoreReads | append . }}{{ end }}
 {{- end }}
 
+<!-- The brief: the first thing a reader sees -->
+<section class="br" id="brief" data-read="{{ (site.Data.edition | default dict) | jsonify }}" aria-live="off" hidden></section>
+
 <!-- Edition Masthead + Desk Calendar Strip -->
 <section class="nd-edition-hero">
   <div class="fyf-wrap nd-edition-grid">
     <div class="nd-edition-copy">
-      <h1>{{ if $isHindi }}आपके पैसे की ख़बरें{{ else }}Today’s money news{{ end }}</h1>
+      <h1>{{ if $isHindi }}पूरा संस्करण{{ else }}Everything that made the cut{{ end }}</h1>
       <span class="nd-fresh-pill" id="ndNewSincePill" style="display:none"></span>
     </div>
 
@@ -235,6 +238,7 @@
 </aside>
 
 <script src="/js/story.js"></script>
+<script src="/js/brief.js" defer></script>
 <script src="/js/desk-notes.js"></script>
 <script type="application/json" id="fyfNewsData">{{ $newsJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
@@ -752,15 +756,14 @@
   var togOlder = document.getElementById("ndToggleOlderBtn");
   if (togOlder) togOlder.addEventListener("click", function () { showAllArchive = !showAllArchive; renderEdition(false); });
 
-  document.getElementById("ndEditionStage").addEventListener("click", function (e) {
-    var target = e.target.closest("[data-open-id]");
-    if (target) { e.preventDefault(); openDrawer(target.getAttribute("data-open-id")); }
-  });
-  document.getElementById("ndEditionStage").addEventListener("keydown", function (e) {
-    if (e.key === "Enter" || e.key === " ") {
+  ["brief", "ndEditionStage"].forEach(function (id) {
+    var area = document.getElementById(id);
+    function open(e) {
       var target = e.target.closest("[data-open-id]");
       if (target) { e.preventDefault(); openDrawer(target.getAttribute("data-open-id")); }
     }
+    area.addEventListener("click", open);
+    area.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") open(e); });
   });
 
   if (drawerLangWrap) {
