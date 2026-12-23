@@ -3,7 +3,7 @@
 title:           "US-China tech tensions rise: What it means for your global portfolio"
 title_hi:        "US-China टेक तनाव: आपके ग्लोबल पोर्टफोलियो पर क्या होगा असर"
 date:            2026-08-05T11:40:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

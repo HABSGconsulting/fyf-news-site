@@ -3,7 +3,7 @@
 title:           "Purple Style Labs IPO demand cools; GMP drops to 1%"
 title_hi:        "Purple Style Labs IPO: मांग में सुस्ती, GMP गिरकर 1% पर"
 date:            2026-09-01T12:16:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "negative"

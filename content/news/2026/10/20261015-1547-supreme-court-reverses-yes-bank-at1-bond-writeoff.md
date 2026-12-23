@@ -3,7 +3,7 @@
 title:           "Supreme Court reverses Yes Bank AT-1 bond write-off; what it means"
 title_hi:        "Supreme Court ने Yes Bank के AT-1 बॉन्ड राइट-ऑफ को अवैध माना"
 date:            2026-10-15T15:47:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

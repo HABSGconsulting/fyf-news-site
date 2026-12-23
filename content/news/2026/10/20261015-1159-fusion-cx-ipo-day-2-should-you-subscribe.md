@@ -3,7 +3,7 @@
 title:           "Fusion CX IPO Day 2: Should you subscribe for potential gains?"
 title_hi:        "Fusion CX IPO का दूसरा दिन: क्या आपको निवेश करना चाहिए?"
 date:            2026-10-15T11:59:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

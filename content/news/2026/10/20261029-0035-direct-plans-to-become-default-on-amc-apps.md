@@ -3,7 +3,7 @@
 title:           "Direct plans to become default on AMC apps starting November 1"
 title_hi:        "1 नवंबर से AMC ऐप्स पर डायरेक्ट प्लान होंगे डिफॉल्ट विकल्प"
 date:            2026-10-29T00:35:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

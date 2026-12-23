@@ -3,7 +3,7 @@
 title:           "Mirae Asset launches Nifty NBFC ETF: Is this sector for you?"
 title_hi:        "Mirae Asset ने Nifty NBFC ETF लॉन्च किया: क्या यह सेक्टर आपके लिए है?"
 date:            2026-12-17T22:50:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

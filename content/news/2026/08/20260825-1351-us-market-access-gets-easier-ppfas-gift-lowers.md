@@ -3,7 +3,7 @@
 title:           "US market access gets easier: PPFAS GIFT lowers minimum to $500"
 title_hi:        "US मार्केट में निवेश हुआ आसान: PPFAS GIFT ने न्यूनतम राशि $500 की"
 date:            2026-08-25T13:51:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

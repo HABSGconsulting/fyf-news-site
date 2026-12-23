@@ -3,7 +3,7 @@
 title:           "Supreme Court ruling on AT-1 bonds: What it means for your safety"
 title_hi:        "AT-1 बॉन्ड्स पर सुप्रीम कोर्ट का फैसला: आपकी सुरक्षा के लिए क्या मायने हैं"
 date:            2026-10-20T00:57:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

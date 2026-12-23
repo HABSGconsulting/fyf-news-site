@@ -3,7 +3,7 @@
 title:           "Markets dip as RBI hikes repo rate; key stocks in focus"
 title_hi:        "RBI द्वारा repo rate बढ़ाने से बाजार में गिरावट; इन स्टॉक्स पर रखें नजर"
 date:            2026-10-08T06:50:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

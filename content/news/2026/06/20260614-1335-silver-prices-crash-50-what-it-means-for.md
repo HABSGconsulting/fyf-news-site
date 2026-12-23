@@ -1,7 +1,7 @@
 ---
 title: "Silver prices crash 50% — what it means for your portfolio"
 date: 2026-06-14T13:35:00+05:30
-draft: false
+draft: true
 language: en
 category: "Performance"
 sentiment: "negative"

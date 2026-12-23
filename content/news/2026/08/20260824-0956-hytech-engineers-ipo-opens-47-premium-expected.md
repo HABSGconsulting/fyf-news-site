@@ -3,7 +3,7 @@
 title:           "Hy-Tech Engineers IPO opens: 47% premium expected"
 title_hi:        "Hy-Tech Engineers IPO खुला: 47% प्रीमियम की उम्मीद"
 date:            2026-08-24T09:56:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Sterling and Wilson Renewable Energy surges 8% on new order wins"
 title_hi:        "Sterling and Wilson Renewable Energy के शेयरों में 8% की तेजी"
 date:            2026-09-22T12:18:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

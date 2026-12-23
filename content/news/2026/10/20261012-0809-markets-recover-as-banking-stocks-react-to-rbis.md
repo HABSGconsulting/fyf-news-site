@@ -3,7 +3,7 @@
 title:           "Markets recover as banking stocks react to RBI's CRR updates"
 title_hi:        "RBI के CRR अपडेट पर बैंकिंग शेयरों की प्रतिक्रिया से बाजार में रिकवरी"
 date:            2026-10-12T08:09:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

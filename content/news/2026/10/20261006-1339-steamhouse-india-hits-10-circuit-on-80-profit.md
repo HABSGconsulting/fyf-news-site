@@ -3,7 +3,7 @@
 title:           "Steamhouse India hits 10% circuit on 80% profit jump"
 title_hi:        "Steamhouse India का मुनाफा 80% बढ़ा, शेयर 10% सर्किट पर"
 date:            2026-10-06T13:39:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

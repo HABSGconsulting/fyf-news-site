@@ -3,7 +3,7 @@
 title:           "The 10-10-10 SIP rule: A simple path to wealth"
 title_hi:        "10-10-10 SIP नियम: वेल्थ क्रिएशन का एक सरल तरीका"
 date:            2026-07-18T11:21:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "positive"

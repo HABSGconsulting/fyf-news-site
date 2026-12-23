@@ -3,7 +3,7 @@
 title:           "Small and mid-caps lead August inflows as investors chase growth"
 title_hi:        "अगस्त में स्मॉल और मिड-कैप फंड्स में निवेश का रुझान जारी"
 date:            2026-09-10T17:52:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

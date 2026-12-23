@@ -3,7 +3,7 @@
 title:           "SBI reports strong Q2 growth with 14% rise in net profit"
 title_hi:        "SBI ने Q2 में मजबूत प्रदर्शन किया, नेट प्रॉफिट में 14% की वृद्धि"
 date:            2026-11-03T16:49:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

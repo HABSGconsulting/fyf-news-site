@@ -3,7 +3,7 @@
 title:           "South Korea tightens rules on leveraged ETFs to curb speculation"
 title_hi:        "दक्षिण कोरिया ने सट्टेबाजी रोकने के लिए leveraged ETF पर नियम सख्त किए"
 date:            2026-08-04T13:38:13+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "neutral"

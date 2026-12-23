@@ -3,7 +3,7 @@
 title:           "Kospi crashes 8% as AI rally concerns trigger sell-off"
 title_hi:        "AI रैली को लेकर चिंता के बीच Kospi में 8% की भारी गिरावट"
 date:            2026-07-07T11:21:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

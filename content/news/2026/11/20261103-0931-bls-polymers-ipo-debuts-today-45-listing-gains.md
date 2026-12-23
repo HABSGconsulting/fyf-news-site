@@ -3,7 +3,7 @@
 title:           "BLS Polymers IPO debuts today: 45% listing gains expected"
 title_hi:        "BLS Polymers IPO आज लिस्ट होगा: 45% तक लिस्टिंग गेन की उम्मीद"
 date:            2026-11-03T09:31:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

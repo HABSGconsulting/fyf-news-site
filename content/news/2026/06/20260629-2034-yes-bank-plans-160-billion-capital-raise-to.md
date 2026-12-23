@@ -3,7 +3,7 @@
 title:           "Yes Bank plans ₹160 billion capital raise to strengthen balance sheet"
 title_hi:        "Yes Bank ₹160 अरब की पूंजी जुटाकर अपनी बैलेंस शीट मजबूत करेगा"
 date:            2026-06-29T20:34:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

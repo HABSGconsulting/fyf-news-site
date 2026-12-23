@@ -3,7 +3,7 @@
 title:           "Wipro Q2 results: Revenue up 9% but profit dips marginally"
 title_hi:        "Wipro Q2 नतीजे: रेवेन्यू 9% बढ़ा, लेकिन मुनाफे में मामूली गिरावट"
 date:            2026-10-15T18:21:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

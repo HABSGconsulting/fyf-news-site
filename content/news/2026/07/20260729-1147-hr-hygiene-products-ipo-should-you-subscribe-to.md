@@ -3,7 +3,7 @@
 title:           "H.R. Hygiene Products IPO: Should you subscribe to this SME issue?"
 title_hi:        "H.R. Hygiene Products IPO: क्या आपको इस SME इश्यू में निवेश करना चाहिए?"
 date:            2026-07-29T11:47:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

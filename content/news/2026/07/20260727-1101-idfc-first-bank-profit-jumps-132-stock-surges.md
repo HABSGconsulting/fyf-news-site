@@ -3,7 +3,7 @@
 title:           "IDFC First Bank profit jumps 132%; stock surges 9%"
 title_hi:        "IDFC First Bank का मुनाफा 132% बढ़ा, शेयर में 9% की उछाल"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

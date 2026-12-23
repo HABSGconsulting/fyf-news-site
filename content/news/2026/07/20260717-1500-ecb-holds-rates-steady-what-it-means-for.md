@@ -3,7 +3,7 @@
 title:           "ECB holds rates steady; what it means for global market liquidity"
 title_hi:        "ECB ने ब्याज दरें स्थिर रखीं; वैश्विक बाजार लिक्विडिटी पर इसका असर"
 date:            2026-07-17T15:00:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

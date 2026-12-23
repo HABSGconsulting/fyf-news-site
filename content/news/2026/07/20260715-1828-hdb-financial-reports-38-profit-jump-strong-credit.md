@@ -3,7 +3,7 @@
 title:           "HDB Financial reports 38% profit jump; strong credit growth continues"
 title_hi:        "HDB Financial का मुनाफा 38% बढ़ा; मजबूत क्रेडिट ग्रोथ जारी"
 date:            2026-07-15T18:28:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

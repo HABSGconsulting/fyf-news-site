@@ -3,7 +3,7 @@
 title:           "How LTCG tax differs across your investments: A quick guide"
 title_hi:        "आपके निवेश पर LTCG टैक्स कैसे अलग है: एक संक्षिप्त गाइड"
 date:            2026-10-13T22:38:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

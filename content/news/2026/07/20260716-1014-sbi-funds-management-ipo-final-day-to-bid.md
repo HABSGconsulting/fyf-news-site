@@ -3,7 +3,7 @@
 title:           "SBI Funds Management IPO: Final day to bid for the AMC giant"
 title_hi:        "SBI Funds Management IPO: इस AMC दिग्गज के लिए बोली लगाने का आखिरी दिन"
 date:            2026-07-16T10:14:29+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

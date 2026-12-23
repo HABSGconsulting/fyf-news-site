@@ -3,7 +3,7 @@
 title:           "Bond yields surge as inflation fears hit your wallet"
 title_hi:        "महंगाई और बॉन्ड यील्ड में उछाल, आपकी जेब पर असर"
 date:            2026-09-02T11:56:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

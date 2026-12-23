@@ -3,7 +3,7 @@
 title:           "NRIs can now invest in Indian corporate bonds without limits"
 title_hi:        "NRIs अब बिना किसी सीमा के भारतीय corporate bonds में निवेश कर सकते हैं"
 date:            2026-12-04T17:10:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

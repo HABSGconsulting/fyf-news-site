@@ -3,7 +3,7 @@
 title:           "Tempsens Instruments IPO: Should you subscribe on Day 2?"
 title_hi:        "Tempsens Instruments IPO: क्या दूसरे दिन सब्सक्राइब करना सही है?"
 date:            2026-08-21T09:51:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

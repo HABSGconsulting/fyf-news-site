@@ -3,7 +3,7 @@
 title:           "Apollo Micro Systems shares surge 9% on strong Q2 profit growth"
 title_hi:        "Apollo Micro Systems के शेयरों में 9% की उछाल, Q2 मुनाफा 56% बढ़ा"
 date:            2026-10-26T14:50:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

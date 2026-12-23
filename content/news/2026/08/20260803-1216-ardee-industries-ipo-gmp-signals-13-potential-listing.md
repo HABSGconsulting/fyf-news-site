@@ -3,7 +3,7 @@
 title:           "Ardee Industries IPO: GMP signals 13% potential listing gain"
 title_hi:        "Ardee Industries IPO: GMP में 13% का उछाल, लिस्टिंग पर नजर"
 date:            2026-08-03T12:16:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

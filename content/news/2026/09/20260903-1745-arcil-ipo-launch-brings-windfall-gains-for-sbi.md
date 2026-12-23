@@ -3,7 +3,7 @@
 title:           "Arcil IPO launch brings windfall gains for SBI and Federal Bank"
 title_hi:        "Arcil IPO से SBI और Federal Bank के निवेशकों को बंपर मुनाफा"
 date:            2026-09-03T17:45:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

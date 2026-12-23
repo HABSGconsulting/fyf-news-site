@@ -1,7 +1,7 @@
 ---
 title: "Vedanta demerger complete — what you need to know"
 date: 2026-06-15T10:11:42+05:30
-draft: false
+draft: true
 language: en
 category: "Sectoral"
 sentiment: "neutral"

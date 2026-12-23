@@ -3,7 +3,7 @@
 title:           "Annu Projects IPO closes today: Check subscription and GMP status"
 title_hi:        "Annu Projects IPO आज बंद हो रहा है: सब्सक्रिप्शन और GMP स्टेटस देखें"
 date:            2026-08-27T10:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

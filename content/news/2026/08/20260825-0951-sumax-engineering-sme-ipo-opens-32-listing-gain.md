@@ -3,7 +3,7 @@
 title:           "Sumax Engineering SME IPO opens: 32% listing gain expected"
 title_hi:        "Sumax Engineering SME IPO खुला: 32% लिस्टिंग गेन की उम्मीद"
 date:            2026-08-25T09:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

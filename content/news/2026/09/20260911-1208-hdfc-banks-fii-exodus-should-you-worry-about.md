@@ -3,7 +3,7 @@
 title:           "HDFC Bank's FII exodus: Should you worry about your holdings?"
 title_hi:        "HDFC Bank से FII की निकासी: क्या आपको अपने निवेश की चिंता करनी चाहिए?"
 date:            2026-09-11T12:08:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

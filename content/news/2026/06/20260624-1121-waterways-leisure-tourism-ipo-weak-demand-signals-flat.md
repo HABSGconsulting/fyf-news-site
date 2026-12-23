@@ -3,7 +3,7 @@
 title:           "Waterways Leisure Tourism IPO: Weak demand signals flat listing"
 title_hi:        "Waterways Leisure Tourism IPO: कमजोर मांग से फ्लैट लिस्टिंग के संकेत"
 date:            2026-06-24T11:21:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "watch"

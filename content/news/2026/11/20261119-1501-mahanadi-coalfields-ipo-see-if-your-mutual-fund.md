@@ -3,7 +3,7 @@
 title:           "Mahanadi Coalfields IPO: See if your mutual fund holds these shares"
 title_hi:        "Mahanadi Coalfields IPO: चेक करें क्या आपके mutual fund के पास हैं ये शेयर"
 date:            2026-11-19T15:01:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

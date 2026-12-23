@@ -3,7 +3,7 @@
 title:           "US Fed holds rates steady; signals potential hike in 2026"
 title_hi:        "US Fed ने ब्याज दरें स्थिर रखीं; 2026 में बढ़ोतरी के संकेत"
 date:            2026-06-18T00:06:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

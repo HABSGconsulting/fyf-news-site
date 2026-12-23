@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO approved: What you need to know"
 title_hi:        "Jio Platforms IPO को मंजूरी: निवेशकों के लिए क्या है खास"
 date:            2026-08-29T09:49:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

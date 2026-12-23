@@ -3,7 +3,7 @@
 title:           "Defence stocks surge as government clears ₹1.10 lakh crore orders"
 title_hi:        "सरकार द्वारा ₹1.10 लाख करोड़ के प्रस्तावों को मंजूरी, डिफेंस स्टॉक्स में तेजी"
 date:            2026-09-09T07:02:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

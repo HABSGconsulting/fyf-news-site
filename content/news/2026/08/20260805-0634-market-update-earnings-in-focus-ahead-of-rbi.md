@@ -3,7 +3,7 @@
 title:           "Market Update: Earnings in focus ahead of RBI policy announcement"
 title_hi:        "मार्केट अपडेट: RBI पॉलिसी से पहले कंपनियों के नतीजों पर नजर"
 date:            2026-08-05T06:34:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

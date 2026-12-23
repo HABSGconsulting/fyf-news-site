@@ -3,7 +3,7 @@
 title:           "Access US markets again: 9 international mutual funds reopen for new investments"
 title_hi:        "US मार्केट में निवेश का मौका: 9 इंटरनेशनल mutual fund फिर से खुले"
 date:            2026-12-06T22:06:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

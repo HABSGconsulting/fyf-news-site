@@ -3,7 +3,7 @@
 title:           "Welspun Corp secures massive Rs 17,200 crore order"
 title_hi:        "Welspun Corp को मिला 17,200 करोड़ रुपये का बड़ा ऑर्डर"
 date:            2026-08-21T09:51:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

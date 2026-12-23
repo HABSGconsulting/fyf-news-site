@@ -3,7 +3,7 @@
 title:           "IDBI Bank shares fall 7% after rally: Is the profit booking over?"
 title_hi:        "रैली के बाद IDBI Bank के शेयर 7% गिरे: क्या प्रॉफिट बुकिंग पूरी हो गई?"
 date:            2026-10-15T14:04:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "watch"

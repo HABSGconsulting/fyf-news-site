@@ -3,7 +3,7 @@
 title:           "Adani Energy raises Rs 3,500 crore via QIP; institutional demand surges"
 title_hi:        "Adani Energy ने QIP के जरिए 3,500 करोड़ जुटाए; संस्थागत मांग में उछाल"
 date:            2026-07-28T15:44:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

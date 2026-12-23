@@ -3,7 +3,7 @@
 title:           "HUL hits 14-quarter high in sales; rural demand remains a concern"
 title_hi:        "HUL की बिक्री 14-तिमाही के उच्चतम स्तर पर; ग्रामीण मांग अभी भी चिंता का विषय"
 date:            2026-10-29T06:45:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

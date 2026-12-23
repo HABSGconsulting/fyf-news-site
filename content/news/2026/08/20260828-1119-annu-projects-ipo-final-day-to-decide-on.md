@@ -3,7 +3,7 @@
 title:           "Annu Projects IPO: Final day to decide on subscription"
 title_hi:        "Annu Projects IPO: सब्सक्राइब करने का आज आखिरी मौका"
 date:            2026-08-28T11:19:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

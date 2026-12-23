@@ -3,7 +3,7 @@
 title:           "Markets dip 600 points: Why your portfolio is seeing red today"
 title_hi:        "बाजार में 600 अंकों की गिरावट: आज आपके पोर्टफोलियो में हलचल क्यों है?"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

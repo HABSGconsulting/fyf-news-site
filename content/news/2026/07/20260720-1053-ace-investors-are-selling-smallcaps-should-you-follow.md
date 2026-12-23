@@ -3,7 +3,7 @@
 title:           "Ace investors are selling small-caps: Should you follow their lead?"
 title_hi:        "दिग्गज निवेशक बेच रहे हैं स्मॉल-कैप: क्या आपको भी ऐसा करना चाहिए?"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

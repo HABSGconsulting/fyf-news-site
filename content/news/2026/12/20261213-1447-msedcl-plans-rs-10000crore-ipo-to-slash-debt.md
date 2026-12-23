@@ -3,7 +3,7 @@
 title:           "MSEDCL plans Rs 10,000-crore IPO to slash debt levels"
 title_hi:        "MSEDCL की 10,000 करोड़ रुपये की IPO योजना, कर्ज घटाने पर जोर"
 date:            2026-12-13T14:47:37+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Product"
 sentiment:       "positive"

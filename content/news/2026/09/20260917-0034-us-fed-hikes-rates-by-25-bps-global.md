@@ -3,7 +3,7 @@
 title:           "US Fed hikes rates by 25 bps; global market volatility expected"
 title_hi:        "US Fed ने 25 bps ब्याज दरें बढ़ाईं; वैश्विक बाजारों में उतार-चढ़ाव की आशंका"
 date:            2026-09-17T00:34:25+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

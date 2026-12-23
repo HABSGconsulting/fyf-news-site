@@ -3,7 +3,7 @@
 title:           "Laser Power & Infra IPO: GMP signals 11% potential listing gain"
 title_hi:        "Laser Power & Infra IPO: GMP में 11% लिस्टिंग गेन के संकेत"
 date:            2026-07-10T11:16:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -1,7 +1,7 @@
 ---
 title: "Vedanta demerger: What shareholders need to know for Monday's listing"
 date: 2026-06-14T13:35:00+05:30
-draft: false
+draft: true
 language: en
 category: "Performance"
 sentiment: "neutral"

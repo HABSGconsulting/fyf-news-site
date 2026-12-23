@@ -3,7 +3,7 @@
 title:           "MSCI index rejig may trigger $2.3 billion inflow into Indian stocks"
 title_hi:        "MSCI इंडेक्स बदलाव से भारतीय शेयरों में $2.3 बिलियन का निवेश संभव"
 date:            2026-07-17T06:41:29+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

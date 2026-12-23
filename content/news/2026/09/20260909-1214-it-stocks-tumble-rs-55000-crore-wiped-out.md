@@ -3,7 +3,7 @@
 title:           "IT stocks tumble: Rs 55,000 crore wiped out amid US visa concerns"
 title_hi:        "IT शेयरों में गिरावट: अमेरिकी वीजा चिंताओं के बीच 55,000 करोड़ रुपये डूबे"
 date:            2026-09-09T12:14:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

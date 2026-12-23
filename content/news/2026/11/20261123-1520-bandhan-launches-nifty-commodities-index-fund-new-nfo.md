@@ -3,7 +3,7 @@
 title:           "Bandhan launches Nifty Commodities Index Fund: New NFO details inside"
 title_hi:        "Bandhan ने Nifty Commodities Index Fund लॉन्च किया: NFO की पूरी जानकारी"
 date:            2026-11-23T15:20:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

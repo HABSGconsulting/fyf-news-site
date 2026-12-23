@@ -3,7 +3,7 @@
 title:           "International fund options shrink as 11 schemes pause fresh SIPs"
 title_hi:        "इंटरनेशनल फंड के विकल्प कम हुए, 11 स्कीमों ने नई SIP रोकीं"
 date:            2026-07-12T14:59:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "negative"

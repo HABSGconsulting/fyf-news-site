@@ -3,7 +3,7 @@
 title:           "Fusion Finance turns profitable as asset quality strengthens"
 title_hi:        "Fusion Finance मुनाफे में, एसेट क्वालिटी में हुआ सुधार"
 date:            2026-11-02T22:56:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

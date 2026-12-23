@@ -3,7 +3,7 @@
 title:           "Fusion Klassroom Edutech lists today: What to expect after debut"
 title_hi:        "Fusion Klassroom Edutech की आज लिस्टिंग: शुरुआत के बाद क्या उम्मीद करें"
 date:            2026-08-07T09:44:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

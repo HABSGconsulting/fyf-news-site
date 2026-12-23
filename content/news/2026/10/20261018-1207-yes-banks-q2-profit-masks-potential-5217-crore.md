@@ -3,7 +3,7 @@
 title:           "YES Bank's Q2 profit masks potential 5,217 crore AT1 bond loss"
 title_hi:        "YES Bank का Q2 मुनाफा, AT1 बॉन्ड के कारण 5,217 करोड़ के नुकसान का जोखिम"
 date:            2026-10-18T12:07:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

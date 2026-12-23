@@ -3,7 +3,7 @@
 title:           "Bond yields rise as global pressures and inflation weigh on markets"
 title_hi:        "ग्लोबल दबाव और महंगाई के कारण बॉन्ड यील्ड में बढ़त"
 date:            2026-11-12T19:28:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

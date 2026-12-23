@@ -3,7 +3,7 @@
 title:           "SEBI clears air on CAS: No manipulation found in closing prices"
 title_hi:        "SEBI का स्पष्टीकरण: Closing Auction Session में कोई हेरफेर नहीं"
 date:            2026-08-12T14:20:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

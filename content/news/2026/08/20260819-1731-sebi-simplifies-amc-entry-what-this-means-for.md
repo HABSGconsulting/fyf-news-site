@@ -3,7 +3,7 @@
 title:           "SEBI simplifies AMC entry: What this means for your mutual fund investments"
 title_hi:        "SEBI ने AMC एंट्री आसान की: आपके mutual fund निवेश के लिए क्या है मायने"
 date:            2026-08-19T17:31:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

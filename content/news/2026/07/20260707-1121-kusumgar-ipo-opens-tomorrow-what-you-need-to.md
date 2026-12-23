@@ -3,7 +3,7 @@
 title:           "Kusumgar IPO opens tomorrow: What you need to know"
 title_hi:        "Kusumgar का IPO कल खुलेगा: जानें जरूरी बातें"
 date:            2026-07-07T11:21:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

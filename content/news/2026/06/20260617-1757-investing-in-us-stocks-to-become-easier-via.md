@@ -3,7 +3,7 @@
 title:           "Investing in US stocks to become easier via GIFT City platforms"
 title_hi:        "GIFT City के जरिए US stocks में निवेश करना होगा आसान"
 date:            2026-06-17T17:57:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Corporate bond issuance set to hit record highs in 2026"
 title_hi:        "2026 में कॉर्पोरेट बॉन्ड जारी करने का रिकॉर्ड बन सकता है"
 date:            2026-10-19T16:45:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

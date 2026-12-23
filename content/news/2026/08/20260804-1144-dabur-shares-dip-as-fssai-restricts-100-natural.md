@@ -3,7 +3,7 @@
 title:           "Dabur shares dip as FSSAI restricts '100% natural' product claims"
 title_hi:        "FSSAI द्वारा '100% नेचुरल' दावों पर रोक के बाद डाबर के शेयरों में गिरावट"
 date:            2026-08-04T11:44:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

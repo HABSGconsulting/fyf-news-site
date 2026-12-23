@@ -3,7 +3,7 @@
 title:           "Hy-Tech Engineers IPO: Final day to bid for 83% premium"
 title_hi:        "Hy-Tech Engineers IPO: 83% प्रीमियम के लिए बोली लगाने का आखिरी दिन"
 date:            2026-08-27T10:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Bond yields rise as RBI faces pressure to hike rates"
 title_hi:        "RBI पर दरें बढ़ाने का दबाव, बॉन्ड यील्ड में उछाल"
 date:            2026-09-17T12:11:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

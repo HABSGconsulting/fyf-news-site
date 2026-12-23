@@ -3,7 +3,7 @@
 title:           "New midcap-focused ULIP fund from Bajaj Life opens December 17"
 title_hi:        "Bajaj Life का नया midcap-focused ULIP फंड 17 दिसंबर से खुलेगा"
 date:            2026-12-17T20:07:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

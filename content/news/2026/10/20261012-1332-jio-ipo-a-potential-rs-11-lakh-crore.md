@@ -3,7 +3,7 @@
 title:           "Jio IPO: A potential Rs 11 lakh crore digital giant is coming"
 title_hi:        "Jio IPO: 11 लाख करोड़ रुपये की डिजिटल दिग्गज कंपनी आ रही है"
 date:            2026-10-12T13:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "GIC Re profit rises 9.7% on better underwriting performance"
 title_hi:        "बेहतर अंडरराइटिंग प्रदर्शन से GIC Re का मुनाफा 9.7% बढ़ा"
 date:            2026-08-14T09:21:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

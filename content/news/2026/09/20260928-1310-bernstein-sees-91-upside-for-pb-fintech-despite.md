@@ -3,7 +3,7 @@
 title:           "Bernstein sees 91% upside for PB Fintech despite regulatory pressure"
 title_hi:        "रेगुलेटरी दबाव के बावजूद Bernstein को PB Fintech में 91% की तेजी की उम्मीद"
 date:            2026-09-28T13:10:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "SBI Funds Management IPO: Expect 18% listing gains tomorrow"
 title_hi:        "SBI Funds Management IPO: कल 18% लिस्टिंग गेन की उम्मीद"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

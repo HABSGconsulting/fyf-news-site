@@ -3,7 +3,7 @@
 title:           "Ather Energy turns profitable; shares rally 20% in two days"
 title_hi:        "Ather Energy मुनाफे में; दो दिनों में शेयर 20% चढ़े"
 date:            2026-10-27T12:21:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

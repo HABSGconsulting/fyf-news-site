@@ -1,7 +1,7 @@
 ---
 title: "भारत का पहला clean economy index fund लॉन्च हुआ — क्या निवेश करें?"
 date: 2026-06-16T10:38:07+05:30
-draft: false
+draft: true
 language: hi
 category: "Product"
 sentiment: "positive"

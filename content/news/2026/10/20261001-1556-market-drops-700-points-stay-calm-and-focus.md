@@ -3,7 +3,7 @@
 title:           "Market drops 700 points; stay calm and focus on your goals"
 title_hi:        "बाजार में 700 अंकों की गिरावट; घबराएं नहीं, अपने लक्ष्यों पर ध्यान दें"
 date:            2026-10-01T15:56:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "negative"

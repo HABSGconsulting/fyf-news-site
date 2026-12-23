@@ -3,7 +3,7 @@
 title:           "Silver prices crash 14%: What this means for your portfolio"
 title_hi:        "चांदी की कीमतों में 14% की गिरावट: आपके पोर्टफोलियो पर क्या असर"
 date:            2026-06-25T11:21:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

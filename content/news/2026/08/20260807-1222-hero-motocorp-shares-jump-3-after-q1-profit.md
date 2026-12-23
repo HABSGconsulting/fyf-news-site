@@ -3,7 +3,7 @@
 title:           "Hero MotoCorp shares jump 3% after Q1 profit beats estimates"
 title_hi:        "Q1 नतीजे उम्मीद से बेहतर रहने के बाद Hero MotoCorp के शेयर 3% उछले"
 date:            2026-08-07T12:22:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

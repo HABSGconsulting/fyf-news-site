@@ -3,7 +3,7 @@
 title:           "Rupee faces pressure from rising oil prices; RBI intervention expected"
 title_hi:        "बढ़ती तेल कीमतों से रुपये पर दबाव; RBI के हस्तक्षेप की उम्मीद"
 date:            2026-08-19T09:50:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "watch"

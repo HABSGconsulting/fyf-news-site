@@ -3,7 +3,7 @@
 title:           "Milky Mist Dairy IPO fully subscribed: Should you apply?"
 title_hi:        "Milky Mist Dairy IPO पूरी तरह सब्सक्राइब: क्या आपको निवेश करना चाहिए?"
 date:            2026-08-12T16:12:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

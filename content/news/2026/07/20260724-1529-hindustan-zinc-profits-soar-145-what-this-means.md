@@ -3,7 +3,7 @@
 title:           "Hindustan Zinc profits soar 145%: What this means for your portfolio"
 title_hi:        "Hindustan Zinc का मुनाफा 145% बढ़ा: आपके पोर्टफोलियो पर इसका असर"
 date:            2026-07-24T15:29:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

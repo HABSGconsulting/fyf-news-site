@@ -3,7 +3,7 @@
 title:           "Tempsens Instruments IPO: Rs 650 crore issue opens August 20"
 title_hi:        "Tempsens Instruments IPO: 650 करोड़ रुपये का इश्यू 20 अगस्त को खुलेगा"
 date:            2026-08-17T17:30:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

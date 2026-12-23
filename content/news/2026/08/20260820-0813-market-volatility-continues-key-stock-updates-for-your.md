@@ -3,7 +3,7 @@
 title:           "Market volatility continues: Key stock updates for your watchlist"
 title_hi:        "बाजार में उतार-चढ़ाव जारी: आपके वॉचलिस्ट के लिए जरूरी स्टॉक अपडेट्स"
 date:            2026-08-20T08:13:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Turtlemint Fintech IPO: Retail subscription hits 10% on Day 1"
 title_hi:        "Turtlemint Fintech IPO: पहले दिन रिटेल निवेशकों का 10% सब्सक्रिप्शन"
 date:            2026-06-19T12:59:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

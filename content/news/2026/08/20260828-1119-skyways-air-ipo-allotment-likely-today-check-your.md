@@ -3,7 +3,7 @@
 title:           "Skyways Air IPO allotment likely today; check your status now"
 title_hi:        "Skyways Air IPO अलॉटमेंट आज संभव; अपना स्टेटस अभी चेक करें"
 date:            2026-08-28T11:19:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

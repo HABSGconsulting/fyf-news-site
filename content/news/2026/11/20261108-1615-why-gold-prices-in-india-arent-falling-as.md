@@ -3,7 +3,7 @@
 title:           "Why gold prices in India aren't falling as much as global rates"
 title_hi:        "भारत में सोने की कीमतें वैश्विक स्तर की तरह क्यों नहीं गिर रही हैं"
 date:            2026-11-08T16:15:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

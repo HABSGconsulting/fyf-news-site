@@ -3,7 +3,7 @@
 title:           "Cochin Shipyard OFS: Retail bidding window opens tomorrow"
 title_hi:        "Cochin Shipyard OFS: कल से रिटेल निवेशकों के लिए बोली लगाने का मौका"
 date:            2026-07-07T19:23:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

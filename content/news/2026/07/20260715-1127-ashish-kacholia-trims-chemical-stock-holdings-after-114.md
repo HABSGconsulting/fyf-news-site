@@ -3,7 +3,7 @@
 title:           "Ashish Kacholia trims chemical stock holdings after 114% rally"
 title_hi:        "114% की रैली के बाद आशीष कचोलिया ने केमिकल स्टॉक्स में हिस्सेदारी घटाई"
 date:            2026-07-15T11:27:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

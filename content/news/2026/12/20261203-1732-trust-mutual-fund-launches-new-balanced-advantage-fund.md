@@ -3,7 +3,7 @@
 title:           "TRUST Mutual Fund launches new Balanced Advantage Fund: Should you invest?"
 title_hi:        "TRUST Mutual Fund का नया Balanced Advantage Fund लॉन्च: क्या आपको निवेश करना चाहिए?"
 date:            2026-12-03T17:32:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

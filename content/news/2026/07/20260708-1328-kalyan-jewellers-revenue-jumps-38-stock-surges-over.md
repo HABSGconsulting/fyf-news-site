@@ -3,7 +3,7 @@
 title:           "Kalyan Jewellers revenue jumps 38%; stock surges over 6%"
 title_hi:        "Kalyan Jewellers का रेवेन्यू 38% बढ़ा, शेयर में 6% से ज्यादा की तेजी"
 date:            2026-07-08T13:28:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

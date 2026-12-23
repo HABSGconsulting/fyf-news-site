@@ -3,7 +3,7 @@
 title:           "Entero Healthcare rallies 15% following Prashant Jain’s stake acquisition"
 title_hi:        "प्रशांत जैन की हिस्सेदारी के बाद Entero Healthcare के शेयरों में 15% की तेजी"
 date:            2026-08-25T11:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

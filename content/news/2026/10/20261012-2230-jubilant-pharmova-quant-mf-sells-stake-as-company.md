@@ -3,7 +3,7 @@
 title:           "Jubilant Pharmova: Quant MF sells stake as company plans fundraising"
 title_hi:        "Jubilant Pharmova: Quant MF ने हिस्सेदारी बेची, कंपनी फंड जुटाने की तैयारी में"
 date:            2026-10-12T22:30:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

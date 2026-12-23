@@ -3,7 +3,7 @@
 title:           "Jio IPO mania: Over 1 crore applications received ahead of launch"
 title_hi:        "Jio IPO का क्रेज: लॉन्च से पहले 1 करोड़ से ज्यादा आवेदन मिले"
 date:            2026-10-23T18:21:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Axis MF introduces gram-based SIP for gold and silver funds"
 title_hi:        "Axis MF ने गोल्ड और सिल्वर फंड के लिए ग्राम-आधारित SIP शुरू की"
 date:            2026-08-31T20:57:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

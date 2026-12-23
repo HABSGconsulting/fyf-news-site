@@ -3,7 +3,7 @@
 title:           "Gold FoF inflows halted: What you should do with your gold portfolio"
 title_hi:        "Gold FoF में निवेश रुका: अपने गोल्ड पोर्टफोलियो के साथ क्या करें"
 date:            2026-10-20T12:09:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Beyond Nifty50: Why your portfolio needs more than just top companies"
 title_hi:        "Nifty50 से आगे: क्यों आपके पोर्टफोलियो को केवल बड़ी कंपनियों से ज्यादा की जरूरत है"
 date:            2026-07-31T10:48:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

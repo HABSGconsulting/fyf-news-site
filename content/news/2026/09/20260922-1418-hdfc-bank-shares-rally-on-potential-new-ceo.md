@@ -3,7 +3,7 @@
 title:           "HDFC Bank shares rally on potential new CEO leadership news"
 title_hi:        "HDFC Bank के नए CEO की चर्चा से शेयरों में तेजी"
 date:            2026-09-22T14:18:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

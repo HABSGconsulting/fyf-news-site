@@ -3,7 +3,7 @@
 title:           "SBI shares climb 2% as Q1 profit beats market estimates"
 title_hi:        "SBI के शेयर 2% बढ़े, Q1 मुनाफा बाजार के अनुमानों से बेहतर"
 date:            2026-08-10T10:39:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

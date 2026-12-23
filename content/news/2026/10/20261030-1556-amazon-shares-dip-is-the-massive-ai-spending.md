@@ -3,7 +3,7 @@
 title:           "Amazon shares dip: Is the massive AI spending justified for investors?"
 title_hi:        "Amazon के शेयरों में गिरावट: क्या भारी AI निवेश निवेशकों के लिए सही है?"
 date:            2026-10-30T15:56:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

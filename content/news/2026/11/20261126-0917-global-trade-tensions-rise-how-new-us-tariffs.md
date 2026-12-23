@@ -3,7 +3,7 @@
 title:           "Global trade tensions rise: How new US tariffs impact your portfolio"
 title_hi:        "वैश्विक व्यापार तनाव: नए US टैरिफ का आपके पोर्टफोलियो पर असर"
 date:            2026-11-26T09:17:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

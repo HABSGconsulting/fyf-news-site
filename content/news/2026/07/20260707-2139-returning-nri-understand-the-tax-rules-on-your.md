@@ -3,7 +3,7 @@
 title:           "Returning NRI? Understand the tax rules on your US startup shares"
 title_hi:        "भारत लौट रहे NRI? US स्टार्टअप शेयरों पर टैक्स नियमों को समझें"
 date:            2026-07-07T21:39:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

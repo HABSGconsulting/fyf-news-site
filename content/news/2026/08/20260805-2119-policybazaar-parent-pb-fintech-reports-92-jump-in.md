@@ -3,7 +3,7 @@
 title:           "Policybazaar parent PB Fintech reports 92% jump in quarterly profit"
 title_hi:        "Policybazaar की पैरेंट कंपनी PB Fintech का मुनाफा 92% बढ़ा"
 date:            2026-08-05T21:19:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

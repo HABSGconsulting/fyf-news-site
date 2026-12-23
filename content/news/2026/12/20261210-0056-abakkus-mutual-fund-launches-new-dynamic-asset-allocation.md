@@ -3,7 +3,7 @@
 title:           "Abakkus Mutual Fund launches new dynamic asset allocation NFO"
 title_hi:        "Abakkus Mutual Fund ने नया dynamic asset allocation NFO लॉन्च किया"
 date:            2026-12-10T00:56:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

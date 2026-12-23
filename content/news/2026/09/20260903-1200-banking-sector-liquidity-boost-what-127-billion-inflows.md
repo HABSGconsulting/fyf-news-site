@@ -3,7 +3,7 @@
 title:           "Banking sector liquidity boost: What $127 billion inflows mean for you"
 title_hi:        "बैंकिंग सेक्टर में लिक्विडिटी का उछाल: $127 बिलियन का इनफ्लो आपके लिए क्या मायने रखता है"
 date:            2026-09-03T12:00:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

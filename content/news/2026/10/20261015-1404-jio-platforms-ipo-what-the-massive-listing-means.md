@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO: What the massive listing means for your portfolio"
 title_hi:        "Jio Platforms IPO: इस बड़े लिस्टिंग का आपके पोर्टफोलियो पर क्या असर होगा"
 date:            2026-10-15T14:04:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

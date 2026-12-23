@@ -3,7 +3,7 @@
 title:           "Jupiter Wagons secures Rs 611 crore in new orders and projects"
 title_hi:        "Jupiter Wagons को मिले 611 करोड़ रुपये के नए ऑर्डर और प्रोजेक्ट्स"
 date:            2026-08-11T14:07:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

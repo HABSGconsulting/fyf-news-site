@@ -3,7 +3,7 @@
 title:           "Mirae Asset launches Nifty NBFC ETF: New way to track financial stocks"
 title_hi:        "Mirae Asset ने Nifty NBFC ETF लॉन्च किया: फाइनेंशियल स्टॉक्स को ट्रैक करने का नया तरीका"
 date:            2026-12-17T16:01:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

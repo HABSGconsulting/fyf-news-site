@@ -3,7 +3,7 @@
 title:           "Gaja Alternative Asset Management IPO: Should you subscribe at 19% GMP?"
 title_hi:        "Gaja Alternative Asset Management IPO: 19% GMP के साथ क्या आपको निवेश करना चाहिए?"
 date:            2026-08-19T08:13:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

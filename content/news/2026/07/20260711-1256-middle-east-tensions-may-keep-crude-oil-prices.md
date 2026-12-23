@@ -3,7 +3,7 @@
 title:           "Middle East tensions may keep crude oil prices elevated"
 title_hi:        "मिडल ईस्ट में तनाव से क्रूड ऑयल की कीमतें रह सकती हैं ऊंची"
 date:            2026-07-11T12:56:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

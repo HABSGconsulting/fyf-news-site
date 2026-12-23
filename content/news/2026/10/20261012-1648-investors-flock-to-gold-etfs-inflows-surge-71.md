@@ -3,7 +3,7 @@
 title:           "Investors flock to Gold ETFs: Inflows surge 71% in September"
 title_hi:        "Gold ETF में निवेशकों की रुचि: सितंबर में निवेश 71% बढ़ा"
 date:            2026-10-12T16:48:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

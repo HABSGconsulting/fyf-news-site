@@ -3,7 +3,7 @@
 title:           "Franklin Templeton launches new short-term debt fund NFO on August 5"
 title_hi:        "Franklin Templeton का नया शॉर्ट टर्म डेट फंड NFO 5 अगस्त से शुरू"
 date:            2026-08-04T22:47:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

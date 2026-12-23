@@ -3,7 +3,7 @@
 title:           "Axis Mutual Fund launches Nifty LargeMidcap 250 Index Fund NFO"
 title_hi:        "Axis Mutual Fund ने Nifty LargeMidcap 250 Index Fund NFO लॉन्च किया"
 date:            2026-11-28T00:40:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

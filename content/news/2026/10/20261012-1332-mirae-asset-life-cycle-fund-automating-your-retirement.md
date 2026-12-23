@@ -3,7 +3,7 @@
 title:           "Mirae Asset Life Cycle Fund: Automating your retirement asset allocation"
 title_hi:        "Mirae Asset Life Cycle Fund: रिटायरमेंट प्लानिंग के लिए ऑटोमेटेड एसेट एलोकेशन"
 date:            2026-10-12T13:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

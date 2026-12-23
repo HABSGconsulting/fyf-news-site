@@ -3,7 +3,7 @@
 title:           "BOJ rate hike signals: What global shifts mean for your portfolio"
 title_hi:        "BOJ की दर वृद्धि के संकेत: आपके पोर्टफोलियो पर वैश्विक बदलावों का असर"
 date:            2026-09-10T12:09:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

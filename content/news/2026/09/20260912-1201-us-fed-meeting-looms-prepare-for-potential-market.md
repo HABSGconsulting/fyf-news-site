@@ -3,7 +3,7 @@
 title:           "US Fed meeting looms: Prepare for potential market volatility"
 title_hi:        "US Fed की बैठक: संभावित बाजार अस्थिरता के लिए रहें तैयार"
 date:            2026-09-12T12:01:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "watch"

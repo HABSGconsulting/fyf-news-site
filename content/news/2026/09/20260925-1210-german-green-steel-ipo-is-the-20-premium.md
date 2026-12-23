@@ -3,7 +3,7 @@
 title:           "German Green Steel IPO: Is the 20% premium worth the risk?"
 title_hi:        "German Green Steel IPO: क्या 20% का प्रीमियम जोखिम के लायक है?"
 date:            2026-09-25T12:10:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

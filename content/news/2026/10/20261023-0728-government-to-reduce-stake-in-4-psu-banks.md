@@ -3,7 +3,7 @@
 title:           "Government to reduce stake in 4 PSU banks to 75%"
 title_hi:        "सरकार 4 PSU बैंकों में अपनी हिस्सेदारी घटाकर 75% करेगी"
 date:            2026-10-23T07:28:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

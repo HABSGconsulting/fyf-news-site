@@ -3,7 +3,7 @@
 title:           "Seven new IPOs get SEBI nod: Is your portfolio ready?"
 title_hi:        "SEBI ने 7 IPO को दी मंजूरी: क्या आपका पोर्टफोलियो तैयार है?"
 date:            2026-08-28T18:53:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

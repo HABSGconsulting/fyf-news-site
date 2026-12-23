@@ -3,7 +3,7 @@
 title:           "Varmora Granito IPO: Anchor investors commit Rs 212 crore"
 title_hi:        "Varmora Granito IPO: एंकर निवेशकों ने 212 करोड़ रुपये का निवेश किया"
 date:            2026-09-22T07:23:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

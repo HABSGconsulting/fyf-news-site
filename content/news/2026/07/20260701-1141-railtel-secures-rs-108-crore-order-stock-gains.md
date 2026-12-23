@@ -3,7 +3,7 @@
 title:           "RailTel secures Rs 108 crore order; stock gains momentum"
 title_hi:        "RailTel को मिला 108 करोड़ का ऑर्डर; शेयरों में तेजी"
 date:            2026-07-01T11:41:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Indo-MIM IPO opens: Should you bet on this Rs 3,811 crore issue?"
 title_hi:        "Indo-MIM IPO खुला: क्या आपको इस 3,811 करोड़ रुपये के इश्यू में निवेश करना चाहिए?"
 date:            2026-07-23T10:28:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

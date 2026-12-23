@@ -3,7 +3,7 @@
 title:           "Vishal Nirmiti IPO Day 2: Should you apply?"
 title_hi:        "विशाल निर्मिति IPO का दूसरा दिन: क्या आपको आवेदन करना चाहिए?"
 date:            2026-10-01T13:19:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

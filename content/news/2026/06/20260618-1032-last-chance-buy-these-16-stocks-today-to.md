@@ -3,7 +3,7 @@
 title:           "Last chance: Buy these 16 stocks today to claim dividends"
 title_hi:        "अंतिम मौका: डिविडेंड पाने के लिए आज ही खरीदें ये 16 शेयर"
 date:            2026-06-18T10:32:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

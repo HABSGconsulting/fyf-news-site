@@ -3,7 +3,7 @@
 title:           "Tesla stock plunges after merger talks with SpaceX collapse"
 title_hi:        "SpaceX के साथ विलय की बातचीत टूटने से Tesla के शेयरों में बड़ी गिरावट"
 date:            2026-12-08T12:47:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Gold FoFs pause new investments: What this means for your portfolio"
 title_hi:        "Gold FoFs में नया निवेश रुका: आपके पोर्टफोलियो पर इसका क्या असर?"
 date:            2026-10-17T17:15:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

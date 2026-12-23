@@ -3,7 +3,7 @@
 title:           "TVS Motor profit surges 67%; stock rallies on strong Q1 results"
 title_hi:        "TVS Motor का मुनाफा 67% बढ़ा; शानदार Q1 नतीजों से शेयर में उछाल"
 date:            2026-07-21T15:37:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

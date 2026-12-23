@@ -3,7 +3,7 @@
 title:           "Pension funds shift to bonds as equity limits are reached"
 title_hi:        "इक्विटी लिमिट पूरी होने के बाद पेंशन फंड्स का झुकाव बॉन्ड्स की ओर"
 date:            2026-11-25T10:06:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

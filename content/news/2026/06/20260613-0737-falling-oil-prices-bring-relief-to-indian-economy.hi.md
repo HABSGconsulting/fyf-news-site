@@ -1,7 +1,7 @@
 ---
 title: "Crude oil ke daam girne se Indian economy ko raahat"
 date: 2026-06-13T07:37:17Z
-draft: false
+draft: true
 language: hi
 category: "Macro"
 sentiment: "positive"

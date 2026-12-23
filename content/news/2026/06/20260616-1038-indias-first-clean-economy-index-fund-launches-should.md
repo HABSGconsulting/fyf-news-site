@@ -1,7 +1,7 @@
 ---
 title: "India's first clean economy index fund launches — should you invest?"
 date: 2026-06-16T10:38:07+05:30
-draft: false
+draft: true
 language: en
 category: "Product"
 sentiment: "positive"

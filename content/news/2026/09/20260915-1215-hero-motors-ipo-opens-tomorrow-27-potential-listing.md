@@ -3,7 +3,7 @@
 title:           "Hero Motors IPO opens tomorrow; 27% potential listing gain expected"
 title_hi:        "Hero Motors का IPO कल खुलेगा; 27% तक लिस्टिंग गेन की उम्मीद"
 date:            2026-09-15T12:15:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

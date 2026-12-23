@@ -1,7 +1,7 @@
 ---
 title: "Four new Vedanta Group stocks list on exchanges today"
 date: 2026-06-15T08:40:35+05:30
-draft: false
+draft: true
 language: en
 category: "Performance"
 sentiment: "neutral"

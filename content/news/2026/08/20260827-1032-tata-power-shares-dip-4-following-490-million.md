@@ -3,7 +3,7 @@
 title:           "Tata Power shares dip 4% following $490 million arbitration loss"
 title_hi:        "टाटा पावर के शेयरों में 4% की गिरावट, $490 मिलियन का आर्बिट्रेशन केस हारा"
 date:            2026-08-27T10:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

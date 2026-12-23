@@ -3,7 +3,7 @@
 title:           "NPS to get more flexible: What the PFRDA chief says"
 title_hi:        "NPS होगा और भी लचीला: PFRDA प्रमुख ने दी जानकारी"
 date:            2026-10-09T22:06:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

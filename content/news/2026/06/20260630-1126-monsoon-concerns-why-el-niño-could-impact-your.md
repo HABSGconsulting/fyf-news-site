@@ -3,7 +3,7 @@
 title:           "Monsoon concerns: Why El Niño could impact your portfolio"
 title_hi:        "मानसून की चिंता: अल नीनो आपके पोर्टफोलियो को कैसे प्रभावित कर सकता है"
 date:            2026-06-30T11:26:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Bond yields hit 3-month low as RBI signals rate stability"
 title_hi:        "RBI के संकेत से बॉन्ड यील्ड 3 महीने के निचले स्तर पर"
 date:            2026-06-24T19:24:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

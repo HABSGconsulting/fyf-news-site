@@ -3,7 +3,7 @@
 title:           "Reliance Power surges 18% on new AI-focused business strategy"
 title_hi:        "Reliance Power में 18% की तेजी, AI-आधारित नई बिजनेस रणनीति का असर"
 date:            2026-07-01T11:41:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Small-cap funds take longer to liquidate; check your portfolio liquidity risk"
 title_hi:        "Small-cap funds को लिक्विडेट करने में अधिक समय; अपने पोर्टफोलियो जोखिम की जांच करें"
 date:            2026-08-11T03:50:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "watch"

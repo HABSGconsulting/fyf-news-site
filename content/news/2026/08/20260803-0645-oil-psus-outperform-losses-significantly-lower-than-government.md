@@ -3,7 +3,7 @@
 title:           "Oil PSUs outperform: Losses significantly lower than government estimates"
 title_hi:        "ऑयल PSU का बेहतर प्रदर्शन: सरकारी अनुमानों से काफी कम रहा नुकसान"
 date:            2026-08-03T06:45:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

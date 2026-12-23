@@ -3,7 +3,7 @@
 title:           "Electronics stocks rally as government extends customs duty relief until 2029"
 title_hi:        "इलेक्ट्रॉनिक्स शेयरों में तेजी, सरकार ने 2029 तक कस्टम ड्यूटी में राहत दी"
 date:            2026-07-09T11:18:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

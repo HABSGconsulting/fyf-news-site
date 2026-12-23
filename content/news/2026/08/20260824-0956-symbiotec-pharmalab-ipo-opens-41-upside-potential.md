@@ -3,7 +3,7 @@
 title:           "Symbiotec Pharmalab IPO opens: 41% upside potential"
 title_hi:        "Symbiotec Pharmalab IPO खुला: 41% अपसाइड की संभावना"
 date:            2026-08-24T09:56:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

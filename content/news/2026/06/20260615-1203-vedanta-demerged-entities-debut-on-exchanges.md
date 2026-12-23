@@ -1,7 +1,7 @@
 ---
 title: "Vedanta demerged entities debut on exchanges"
 date: 2026-06-15T12:03:42+05:30
-draft: false
+draft: true
 language: en
 category: "Sectoral"
 sentiment: "neutral"

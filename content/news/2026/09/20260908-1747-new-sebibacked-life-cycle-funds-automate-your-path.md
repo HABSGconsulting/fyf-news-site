@@ -3,7 +3,7 @@
 title:           "New SEBI-backed life cycle funds: Automate your path to financial goals"
 title_hi:        "SEBI के नए लाइफ साइकिल फंड: अपने वित्तीय लक्ष्यों की राह को आसान बनाएँ"
 date:            2026-09-08T17:47:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Indian bonds set for global index entry, potentially boosting your portfolio"
 title_hi:        "भारतीय बॉन्ड्स ग्लोबल इंडेक्स में शामिल होने को तैयार, पोर्टफोलियो को मिल सकता है फायदा"
 date:            2026-07-02T07:19:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

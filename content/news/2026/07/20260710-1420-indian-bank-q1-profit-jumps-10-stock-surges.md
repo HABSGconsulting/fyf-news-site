@@ -3,7 +3,7 @@
 title:           "Indian Bank Q1 profit jumps 10%; stock surges 10% post-earnings"
 title_hi:        "Indian Bank का Q1 मुनाफा 10% बढ़ा, नतीजों के बाद शेयर में 10% की उछाल"
 date:            2026-07-10T14:20:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

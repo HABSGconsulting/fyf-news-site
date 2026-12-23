@@ -3,7 +3,7 @@
 title:           "Nvidia shares drop 50% from peak amid regulatory and leadership scrutiny"
 title_hi:        "Nvidia के शेयरों में 50% की गिरावट, नेतृत्व और नियामक जांच का असर"
 date:            2026-12-16T10:02:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

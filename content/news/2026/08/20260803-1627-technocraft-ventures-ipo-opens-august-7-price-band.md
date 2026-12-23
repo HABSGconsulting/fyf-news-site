@@ -3,7 +3,7 @@
 title:           "Technocraft Ventures IPO opens August 7: Price band set at Rs 200-212"
 title_hi:        "Technocraft Ventures का IPO 7 अगस्त को खुलेगा: प्राइस बैंड 200-212 रुपये तय"
 date:            2026-08-03T16:27:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

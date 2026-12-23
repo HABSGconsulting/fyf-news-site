@@ -3,7 +3,7 @@
 title:           "SRIT India lists today; GMP suggests 42% potential listing gain"
 title_hi:        "SRIT India की आज लिस्टिंग; GMP के अनुसार 42% मुनाफे की उम्मीद"
 date:            2026-10-06T08:50:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

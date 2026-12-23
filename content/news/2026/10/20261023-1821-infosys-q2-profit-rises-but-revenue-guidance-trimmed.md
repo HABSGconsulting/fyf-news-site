@@ -3,7 +3,7 @@
 title:           "Infosys Q2: Profit rises, but revenue guidance trimmed for FY27"
 title_hi:        "Infosys Q2: मुनाफा बढ़ा, लेकिन FY27 के लिए रेवेन्यू गाइडेंस में कटौती"
 date:            2026-10-23T18:21:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

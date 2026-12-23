@@ -3,7 +3,7 @@
 title:           "Motilal Oswal Nifty Midcap150 hybrid NFO closes on October 26"
 title_hi:        "Motilal Oswal Nifty Midcap150 हाइब्रिड NFO 26 अक्टूबर को बंद हो रहा है"
 date:            2026-10-24T15:17:20+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

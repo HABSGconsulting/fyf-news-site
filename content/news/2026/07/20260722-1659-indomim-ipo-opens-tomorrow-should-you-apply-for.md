@@ -3,7 +3,7 @@
 title:           "Indo-MIM IPO opens tomorrow: Should you apply for the 37% premium?"
 title_hi:        "Indo-MIM IPO कल खुलेगा: क्या 37% प्रीमियम के लिए आवेदन करना चाहिए?"
 date:            2026-07-22T16:59:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

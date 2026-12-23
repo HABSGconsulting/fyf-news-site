@@ -3,7 +3,7 @@
 title:           "Ola Electric announces Rs 1,000 crore rights issue for shareholders"
 title_hi:        "Ola Electric ने शेयरधारकों के लिए 1,000 करोड़ रुपये के राइट्स इश्यू की घोषणा की"
 date:            2026-10-08T08:26:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

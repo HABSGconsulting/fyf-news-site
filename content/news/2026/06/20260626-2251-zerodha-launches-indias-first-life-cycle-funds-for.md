@@ -3,7 +3,7 @@
 title:           "Zerodha launches India's first life cycle funds for automated goal planning"
 title_hi:        "Zerodha ने लॉन्च किए भारत के पहले लाइफ साइकिल फंड्स"
 date:            2026-06-26T22:51:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

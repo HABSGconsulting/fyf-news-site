@@ -3,7 +3,7 @@
 title:           "AMFI updates stock categories: Check if your portfolio holdings shifted"
 title_hi:        "AMFI ने स्टॉक कैटेगरी बदली: देखें क्या आपके पोर्टफोलियो पर असर पड़ा"
 date:            2026-07-18T14:41:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

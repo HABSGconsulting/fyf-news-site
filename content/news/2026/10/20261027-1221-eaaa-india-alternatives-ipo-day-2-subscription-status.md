@@ -3,7 +3,7 @@
 title:           "EAAA India Alternatives IPO: Day 2 subscription status and details"
 title_hi:        "EAAA India Alternatives IPO: दूसरे दिन का सब्सक्रिप्शन स्टेटस"
 date:            2026-10-27T12:21:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "ArMee Infotech IPO: Final day to bid, subscribed 1.17x"
 title_hi:        "ArMee Infotech IPO: बोली लगाने का आखिरी दिन, 1.17 गुना सब्सक्राइब"
 date:            2026-09-25T12:10:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

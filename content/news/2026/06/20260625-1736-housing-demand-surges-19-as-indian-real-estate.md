@@ -3,7 +3,7 @@
 title:           "Housing demand surges 19% as Indian real estate shows resilience"
 title_hi:        "भारतीय रियल एस्टेट में मजबूती, हाउसिंग सेल्स में 19% का उछाल"
 date:            2026-06-25T17:36:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

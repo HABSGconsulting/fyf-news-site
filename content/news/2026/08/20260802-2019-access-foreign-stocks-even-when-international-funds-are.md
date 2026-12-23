@@ -3,7 +3,7 @@
 title:           "Access foreign stocks even when international funds are closed"
 title_hi:        "जब international funds बंद हों, तब भी foreign stocks में निवेश करें"
 date:            2026-08-02T20:19:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

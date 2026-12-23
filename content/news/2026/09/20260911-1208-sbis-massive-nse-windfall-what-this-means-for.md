@@ -3,7 +3,7 @@
 title:           "SBI's massive NSE windfall: What this means for your bank stock"
 title_hi:        "SBI का NSE से बड़ा मुनाफा: आपके बैंक स्टॉक के लिए क्या मायने हैं"
 date:            2026-09-11T12:08:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

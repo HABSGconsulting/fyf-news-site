@@ -3,7 +3,7 @@
 title:           "SEBI bans Trafiksol ITS and promoters for one year"
 title_hi:        "SEBI ने Trafiksol ITS और प्रमोटरों पर एक साल का प्रतिबंध लगाया"
 date:            2026-08-29T17:17:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

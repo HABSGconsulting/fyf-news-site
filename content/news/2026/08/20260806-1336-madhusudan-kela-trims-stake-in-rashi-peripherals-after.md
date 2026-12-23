@@ -3,7 +3,7 @@
 title:           "Madhusudan Kela trims stake in Rashi Peripherals after 200% rally"
 title_hi:        "200% की रैली के बाद मधुसूदन केला ने Rashi Peripherals में हिस्सेदारी घटाई"
 date:            2026-08-06T13:36:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

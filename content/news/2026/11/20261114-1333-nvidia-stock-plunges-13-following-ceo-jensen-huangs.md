@@ -3,7 +3,7 @@
 title:           "Nvidia stock plunges 13% following CEO Jensen Huang's sudden exit"
 title_hi:        "CEO Jensen Huang के इस्तीफे के बाद Nvidia के शेयरों में 13% की भारी गिरावट"
 date:            2026-11-14T13:33:20+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

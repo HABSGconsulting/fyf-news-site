@@ -3,7 +3,7 @@
 title:           "Reliance Q2 earnings: What investors should watch for Monday's market open"
 title_hi:        "Reliance Q2 नतीजे: सोमवार को बाजार खुलने पर निवेशकों को क्या देखना चाहिए"
 date:            2026-10-30T21:44:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

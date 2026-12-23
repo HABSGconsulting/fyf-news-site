@@ -3,7 +3,7 @@
 title:           "Kalyan Jewellers surges 9% on strong Q1 revenue growth"
 title_hi:        "मजबूत Q1 रेवेन्यू ग्रोथ के दम पर Kalyan Jewellers में 9% का उछाल"
 date:            2026-07-10T11:16:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

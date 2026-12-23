@@ -3,7 +3,7 @@
 title:           "Aastha Spintex IPO: Should you apply as subscription nears full?"
 title_hi:        "आस्था स्पिनटेक्स IPO: क्या आपको आवेदन करना चाहिए?"
 date:            2026-06-30T11:26:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Molbio Diagnostics IPO: Institutional giants join the anchor round"
 title_hi:        "Molbio Diagnostics IPO: एंकर राउंड में शामिल हुए बड़े संस्थान"
 date:            2026-08-09T15:45:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

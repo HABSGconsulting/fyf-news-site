@@ -3,7 +3,7 @@
 title:           "Juniper Green Energy IPO: High valuations demand a long-term view"
 title_hi:        "Juniper Green Energy IPO: ऊंचे वैल्यूएशन के लिए लॉन्ग-टर्म नजरिया जरूरी"
 date:            2026-07-31T10:48:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "watch"

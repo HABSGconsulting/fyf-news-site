@@ -3,7 +3,7 @@
 title:           "Bonus issue alert: Last day to buy this pharma stock"
 title_hi:        "बोनस इश्यू अलर्ट: इस फार्मा स्टॉक में 1:1 बोनस पाने का आज आखिरी मौका"
 date:            2026-11-03T08:35:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Yes Bank seeks Supreme Court review on Rs 8,415 crore AT-1 bond write-off"
 title_hi:        "Yes Bank ने 8,415 करोड़ रुपये के AT-1 बॉन्ड राइट-ऑफ पर सुप्रीम कोर्ट में समीक्षा याचिका दायर की"
 date:            2026-11-14T18:00:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "watch"

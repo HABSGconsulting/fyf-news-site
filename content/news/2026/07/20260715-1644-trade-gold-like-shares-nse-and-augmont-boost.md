@@ -3,7 +3,7 @@
 title:           "Trade gold like shares: NSE and Augmont boost digital gold access"
 title_hi:        "शेयर की तरह खरीदें सोना: NSE और Augmont ने डिजिटल गोल्ड एक्सेस बढ़ाया"
 date:            2026-07-15T16:44:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

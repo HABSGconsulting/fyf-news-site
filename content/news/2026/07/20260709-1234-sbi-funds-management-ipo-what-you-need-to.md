@@ -3,7 +3,7 @@
 title:           "SBI Funds Management IPO: What you need to know before investing"
 title_hi:        "SBI Funds Management IPO: निवेश से पहले ये बातें जरूर जानें"
 date:            2026-07-09T12:34:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

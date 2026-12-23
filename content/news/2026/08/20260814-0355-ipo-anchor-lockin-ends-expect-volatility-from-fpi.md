@@ -3,7 +3,7 @@
 title:           "IPO anchor lock-in ends? Expect volatility from FPI selling"
 title_hi:        "IPO का 30-दिन का लॉक-इन खत्म? FPI की बिकवाली से रहें सावधान"
 date:            2026-08-14T03:55:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

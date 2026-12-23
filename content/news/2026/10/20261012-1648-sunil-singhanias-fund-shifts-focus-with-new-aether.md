@@ -3,7 +3,7 @@
 title:           "Sunil Singhania's fund shifts focus with new Aether Industries stake"
 title_hi:        "सुनील सिंघानिया के फंड ने Aether Industries में हिस्सेदारी बढ़ाई"
 date:            2026-10-12T16:48:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

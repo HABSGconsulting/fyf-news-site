@@ -3,7 +3,7 @@
 title:           "Zetwerk eyes Rs 5,000 crore IPO launch next week"
 title_hi:        "Zetwerk अगले हफ्ते ला सकता है 5,000 करोड़ रुपये का IPO"
 date:            2026-10-09T16:23:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

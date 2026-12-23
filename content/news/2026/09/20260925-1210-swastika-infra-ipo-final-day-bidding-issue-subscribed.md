@@ -3,7 +3,7 @@
 title:           "Swastika Infra IPO: Final day bidding, issue subscribed 1.6x"
 title_hi:        "Swastika Infra IPO: बोली लगाने का आखिरी दिन, 1.6 गुना सब्सक्राइब"
 date:            2026-09-25T12:10:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

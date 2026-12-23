@@ -3,7 +3,7 @@
 title:           "Railway stocks surge as government announces Rs 45,000 crore border upgrade"
 title_hi:        "सरकार द्वारा 45,000 करोड़ के बॉर्डर अपग्रेड की घोषणा से रेलवे शेयरों में तेजी"
 date:            2026-08-03T16:27:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

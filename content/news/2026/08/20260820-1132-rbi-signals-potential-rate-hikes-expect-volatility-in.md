@@ -3,7 +3,7 @@
 title:           "RBI signals potential rate hikes; expect volatility in your bond portfolio"
 title_hi:        "RBI के सख्त रुख से बॉन्ड बाजार में हलचल, अपने पोर्टफोलियो पर रखें नजर"
 date:            2026-08-20T11:32:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

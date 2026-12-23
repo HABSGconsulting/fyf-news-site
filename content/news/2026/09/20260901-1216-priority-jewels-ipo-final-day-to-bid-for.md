@@ -3,7 +3,7 @@
 title:           "Priority Jewels IPO: Final day to bid for the issue"
 title_hi:        "Priority Jewels IPO: बोली लगाने का आज अंतिम दिन"
 date:            2026-09-01T12:16:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

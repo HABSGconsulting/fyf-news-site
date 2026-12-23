@@ -3,7 +3,7 @@
 title:           "Eternal shares rally 2% on strong Q2 results; 34% upside seen"
 title_hi:        "Eternal के शेयर Q2 नतीजों के बाद 2% चढ़े; 34% तेजी की उम्मीद"
 date:            2026-10-22T12:06:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

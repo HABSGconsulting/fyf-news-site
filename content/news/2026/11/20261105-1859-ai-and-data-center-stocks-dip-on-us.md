@@ -3,7 +3,7 @@
 title:           "AI and data center stocks dip on US election regulatory fears"
 title_hi:        "US चुनाव के नतीजों के बाद AI और डेटा सेंटर शेयरों में गिरावट"
 date:            2026-11-05T18:59:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

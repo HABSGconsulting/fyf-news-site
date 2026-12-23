@@ -3,7 +3,7 @@
 title:           "SEBI cracks down on stock manipulation: 221 entities banned"
 title_hi:        "SEBI की बड़ी कार्रवाई: स्टॉक हेरफेर करने वाले 221 लोगों पर प्रतिबंध"
 date:            2026-07-01T19:25:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

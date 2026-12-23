@@ -3,7 +3,7 @@
 title:           "CSM Technologies IPO: Day 2 subscription status and GMP update"
 title_hi:        "CSM Technologies IPO: दूसरे दिन का सब्सक्रिप्शन स्टेटस और GMP अपडेट"
 date:            2026-06-25T11:21:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Indian 10-year bond yields cross 7%—what it means for you"
 title_hi:        "भारतीय 10-वर्षीय बॉन्ड यील्ड 7% के पार—आपके लिए क्या मायने हैं"
 date:            2026-09-02T11:56:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

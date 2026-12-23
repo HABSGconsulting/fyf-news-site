@@ -3,7 +3,7 @@
 title:           "SEBI proposes easier access to alternative investment products for more investors"
 title_hi:        "SEBI का प्रस्ताव: अब अधिक निवेशक कर सकेंगे alternative investment products में निवेश"
 date:            2026-08-13T22:02:22+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

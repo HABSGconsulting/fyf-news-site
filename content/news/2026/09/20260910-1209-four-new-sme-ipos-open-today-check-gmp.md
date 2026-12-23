@@ -3,7 +3,7 @@
 title:           "Four new SME IPOs open today: Check GMP and subscription details"
 title_hi:        "चार नए SME IPO आज खुले: GMP और सब्सक्रिप्शन विवरण की जाँच करें"
 date:            2026-09-10T12:09:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

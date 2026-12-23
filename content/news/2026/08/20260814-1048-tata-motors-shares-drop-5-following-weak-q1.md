@@ -3,7 +3,7 @@
 title:           "Tata Motors shares drop 5% following weak Q1 earnings"
 title_hi:        "कमजोर Q1 नतीजों के बाद Tata Motors के शेयर 5% गिरे"
 date:            2026-08-14T10:48:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

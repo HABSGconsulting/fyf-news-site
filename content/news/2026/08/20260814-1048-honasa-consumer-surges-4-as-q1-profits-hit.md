@@ -3,7 +3,7 @@
 title:           "Honasa Consumer surges 4% as Q1 profits hit record highs"
 title_hi:        "Honasa Consumer के मुनाफे में रिकॉर्ड उछाल, शेयर 4% चढ़े"
 date:            2026-08-14T10:48:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

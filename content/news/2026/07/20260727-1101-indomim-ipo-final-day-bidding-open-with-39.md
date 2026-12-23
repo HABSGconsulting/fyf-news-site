@@ -3,7 +3,7 @@
 title:           "Indo-MIM IPO: Final day bidding open with 39% potential listing gain"
 title_hi:        "Indo-MIM IPO: अंतिम दिन बोली खुली, 39% तक लिस्टिंग गेन की उम्मीद"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Priority Jewels IPO: Subscription hits 15x, should you apply?"
 title_hi:        "Priority Jewels IPO: 15 गुना सब्सक्राइब, क्या आपको निवेश करना चाहिए?"
 date:            2026-08-31T15:34:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

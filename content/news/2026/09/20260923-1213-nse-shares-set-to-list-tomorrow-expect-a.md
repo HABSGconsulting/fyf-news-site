@@ -3,7 +3,7 @@
 title:           "NSE shares set to list tomorrow; expect a modest 2.4% debut"
 title_hi:        "NSE के शेयर कल होंगे लिस्ट; 2.4% की मामूली बढ़त की उम्मीद"
 date:            2026-09-23T12:13:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

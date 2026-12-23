@@ -3,7 +3,7 @@
 title:           "88 stocks going ex-date: Check your portfolio for dividends and splits"
 title_hi:        "88 स्टॉक्स एक्स-डेट पर: डिविडेंड और बोनस के लिए अपना पोर्टफोलियो चेक करें"
 date:            2026-07-19T15:01:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

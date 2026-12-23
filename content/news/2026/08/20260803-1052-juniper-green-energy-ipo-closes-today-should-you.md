@@ -3,7 +3,7 @@
 title:           "Juniper Green Energy IPO closes today: Should you apply?"
 title_hi:        "Juniper Green Energy IPO आज बंद हो रहा है: क्या आपको निवेश करना चाहिए?"
 date:            2026-08-03T10:52:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

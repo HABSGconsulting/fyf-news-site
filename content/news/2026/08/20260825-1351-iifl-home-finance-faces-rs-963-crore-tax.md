@@ -3,7 +3,7 @@
 title:           "IIFL Home Finance faces Rs 963 crore tax demand; shares dip"
 title_hi:        "IIFL Home Finance पर 963 करोड़ का टैक्स नोटिस, शेयर में गिरावट"
 date:            2026-08-25T13:51:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

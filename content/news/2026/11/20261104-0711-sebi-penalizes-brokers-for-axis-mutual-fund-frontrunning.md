@@ -3,7 +3,7 @@
 title:           "SEBI penalizes brokers for Axis Mutual Fund front-running case"
 title_hi:        "Axis Mutual Fund front-running मामले में SEBI ने ब्रोकर्स पर लगाया जुर्माना"
 date:            2026-11-04T07:11:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

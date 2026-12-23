@@ -3,7 +3,7 @@
 title:           "Tata Sons IPO buzz: Rs 17,200 crore added to group stocks"
 title_hi:        "Tata Sons IPO की चर्चा: ग्रुप स्टॉक्स में 17,200 करोड़ रुपये का इजाफा"
 date:            2026-09-15T12:15:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

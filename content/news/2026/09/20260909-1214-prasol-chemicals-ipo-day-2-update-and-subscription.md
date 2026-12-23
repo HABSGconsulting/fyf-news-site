@@ -3,7 +3,7 @@
 title:           "Prasol Chemicals IPO: Day 2 update and subscription status"
 title_hi:        "Prasol Chemicals IPO: दूसरे दिन का अपडेट और सब्सक्रिप्शन स्टेटस"
 date:            2026-09-09T12:14:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Rising oil prices pressure Indian bond yields: What it means for you"
 title_hi:        "बढ़ती तेल कीमतों का भारतीय बॉन्ड यील्ड पर असर: आपके लिए क्या मायने है"
 date:            2026-07-21T18:35:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

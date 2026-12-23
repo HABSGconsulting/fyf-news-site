@@ -3,7 +3,7 @@
 title:           "Taxing your ETFs: Why gold, debt, and equity are treated differently"
 title_hi:        "ETF पर टैक्स: गोल्ड, डेट और इक्विटी पर टैक्स के नियम अलग क्यों हैं?"
 date:            2026-10-03T00:10:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Bond yields spike: What it means for your debt portfolio"
 title_hi:        "बॉन्ड यील्ड में उछाल: आपके डेट पोर्टफोलियो पर इसका क्या असर होगा?"
 date:            2026-10-12T19:01:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

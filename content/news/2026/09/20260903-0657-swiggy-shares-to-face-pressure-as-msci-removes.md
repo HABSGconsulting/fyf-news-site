@@ -3,7 +3,7 @@
 title:           "Swiggy shares to face pressure as MSCI removes it from indices"
 title_hi:        "MSCI द्वारा इंडेक्स से बाहर करने पर Swiggy के शेयरों पर दबाव"
 date:            2026-09-03T06:57:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

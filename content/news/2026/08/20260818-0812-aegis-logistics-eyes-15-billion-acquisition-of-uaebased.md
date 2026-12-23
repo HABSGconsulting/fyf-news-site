@@ -3,7 +3,7 @@
 title:           "Aegis Logistics eyes $1.5 billion acquisition of UAE-based Tristar"
 title_hi:        "Aegis Logistics UAE की Tristar को 1.5 बिलियन डॉलर में खरीदने की तैयारी में"
 date:            2026-08-18T08:12:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "neutral"

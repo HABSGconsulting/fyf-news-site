@@ -3,7 +3,7 @@
 title:           "Reliance Jio eyes Rs 11 lakh crore valuation for upcoming IPO"
 title_hi:        "Reliance Jio अपने IPO के लिए 11 लाख करोड़ रुपये का मूल्यांकन चाहती है"
 date:            2026-10-06T16:16:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

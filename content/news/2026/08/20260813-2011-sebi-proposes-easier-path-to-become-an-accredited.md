@@ -3,7 +3,7 @@
 title:           "SEBI proposes easier path to become an accredited investor"
 title_hi:        "SEBI ने एक्रेडिटेड इन्वेस्टर बनने के नियमों को आसान बनाने का प्रस्ताव दिया"
 date:            2026-08-13T20:11:28+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

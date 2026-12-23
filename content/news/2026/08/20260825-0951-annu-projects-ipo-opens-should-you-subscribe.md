@@ -3,7 +3,7 @@
 title:           "Annu Projects IPO opens: Should you subscribe?"
 title_hi:        "Annu Projects IPO खुला: क्या आपको सब्सक्राइब करना चाहिए?"
 date:            2026-08-25T09:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "ICICI Prudential BSE Power ETF NFO closing this week: Key details"
 title_hi:        "ICICI Prudential BSE Power ETF का NFO इस हफ्ते हो रहा बंद: मुख्य जानकारी"
 date:            2026-10-27T14:49:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

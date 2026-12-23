@@ -3,7 +3,7 @@
 title:           "NPS gets a makeover: New classification makes choosing your retirement fund easier"
 title_hi:        "NPS में बदलाव: नई वर्गीकरण प्रणाली से रिटायरमेंट फंड चुनना हुआ आसान"
 date:            2026-08-31T20:57:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

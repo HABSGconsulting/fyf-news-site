@@ -3,7 +3,7 @@
 title:           "Dixon Tech surges 7% on massive government manufacturing push"
 title_hi:        "सरकारी मैन्युफैक्चरिंग पुश के बाद Dixon Tech के शेयरों में 7% की तेजी"
 date:            2026-07-16T11:32:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

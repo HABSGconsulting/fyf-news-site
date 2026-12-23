@@ -3,7 +3,7 @@
 title:           "DSP Multi Asset Omni Fund updates gold and silver allocation strategy"
 title_hi:        "DSP Multi Asset Omni Fund ने गोल्ड और सिल्वर एलोकेशन रणनीति बदली"
 date:            2026-11-20T14:41:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

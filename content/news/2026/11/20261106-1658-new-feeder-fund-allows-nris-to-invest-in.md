@@ -3,7 +3,7 @@
 title:           "New feeder fund allows NRIs to invest in Parag Parikh Flexi Cap"
 title_hi:        "नया फीडर फंड NRIs को Parag Parikh Flexi Cap में निवेश करने की सुविधा देता है"
 date:            2026-11-06T16:58:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

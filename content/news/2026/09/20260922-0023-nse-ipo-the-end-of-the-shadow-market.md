@@ -3,7 +3,7 @@
 title:           "NSE IPO: The end of the shadow market for unlisted shares?"
 title_hi:        "NSE IPO: क्या अनलिस्टेड शेयरों का छाया बाजार खत्म होने वाला है?"
 date:            2026-09-22T00:23:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

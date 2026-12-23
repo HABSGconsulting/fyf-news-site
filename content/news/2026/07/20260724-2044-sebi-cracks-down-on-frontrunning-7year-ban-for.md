@@ -3,7 +3,7 @@
 title:           "SEBI cracks down on front-running: 7-year ban for former Axis MF dealer"
 title_hi:        "SEBI की सख्ती: फ्रंट-रनिंग मामले में पूर्व Axis MF डीलर पर 7 साल का प्रतिबंध"
 date:            2026-07-24T20:44:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

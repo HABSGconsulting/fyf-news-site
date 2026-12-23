@@ -3,7 +3,7 @@
 title:           "Invesco reopens international funds: New ₹10 lakh daily limit applies"
 title_hi:        "Invesco ने इंटरनेशनल फंड्स खोले: अब ₹10 लाख की दैनिक निवेश सीमा"
 date:            2026-09-20T14:18:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

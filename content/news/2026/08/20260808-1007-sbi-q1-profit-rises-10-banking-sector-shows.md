@@ -3,7 +3,7 @@
 title:           "SBI Q1 profit rises 10%; banking sector shows strong loan growth"
 title_hi:        "SBI का Q1 मुनाफा 10% बढ़ा; बैंकिंग सेक्टर में लोन ग्रोथ मजबूत"
 date:            2026-08-08T10:07:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

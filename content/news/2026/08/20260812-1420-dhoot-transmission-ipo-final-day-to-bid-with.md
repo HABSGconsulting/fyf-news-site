@@ -3,7 +3,7 @@
 title:           "Dhoot Transmission IPO: Final day to bid with 29% GMP signal"
 title_hi:        "Dhoot Transmission IPO: 29% GMP के साथ बोली लगाने का आखिरी दिन"
 date:            2026-08-12T14:20:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

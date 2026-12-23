@@ -3,7 +3,7 @@
 title:           "HDFC Mutual Fund launches new Long-Short Equity NFO; check details"
 title_hi:        "HDFC Mutual Fund का नया Long-Short Equity NFO लॉन्च; विवरण देखें"
 date:            2026-12-06T18:05:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

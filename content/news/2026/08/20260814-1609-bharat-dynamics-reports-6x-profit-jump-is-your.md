@@ -3,7 +3,7 @@
 title:           "Bharat Dynamics reports 6x profit jump; is your portfolio ready?"
 title_hi:        "Bharat Dynamics का मुनाफा 6 गुना बढ़ा; क्या आपका पोर्टफोलियो तैयार है?"
 date:            2026-08-14T16:09:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

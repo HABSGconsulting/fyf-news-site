@@ -3,7 +3,7 @@
 title:           "Just Dial shares jump 14% following robust Q1 results"
 title_hi:        "Just Dial के शेयरों में 14% की तेजी, Q1 के नतीजे मजबूत"
 date:            2026-07-13T10:48:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

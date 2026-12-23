@@ -3,7 +3,7 @@
 title:           "Banking stocks hit: Why HDFC, Axis, and Kotak investors are worried"
 title_hi:        "बैंकिंग शेयरों में गिरावट: HDFC, Axis और Kotak के निवेशक क्यों चिंतित हैं?"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

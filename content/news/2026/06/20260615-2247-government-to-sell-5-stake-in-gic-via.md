@@ -1,7 +1,7 @@
 ---
 title: "Government to sell 5% stake in GIC via OFS"
 date: 2026-06-15T22:47:12+05:30
-draft: false
+draft: true
 language: en
 category: "Product"
 sentiment: "neutral"

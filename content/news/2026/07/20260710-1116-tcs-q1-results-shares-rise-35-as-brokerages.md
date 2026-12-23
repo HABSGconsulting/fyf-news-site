@@ -3,7 +3,7 @@
 title:           "TCS Q1 results: Shares rise 3.5% as brokerages weigh AI growth"
 title_hi:        "TCS Q1 परिणाम: AI ग्रोथ पर ब्रोकरेज की राय के बीच शेयर 3.5% चढ़े"
 date:            2026-07-10T11:16:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

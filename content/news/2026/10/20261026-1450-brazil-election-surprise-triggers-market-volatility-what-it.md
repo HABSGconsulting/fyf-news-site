@@ -3,7 +3,7 @@
 title:           "Brazil election surprise triggers market volatility; what it means for you"
 title_hi:        "ब्राजील चुनाव के नतीजों से बाजार में हलचल; निवेशकों के लिए क्या मायने हैं"
 date:            2026-10-26T14:50:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

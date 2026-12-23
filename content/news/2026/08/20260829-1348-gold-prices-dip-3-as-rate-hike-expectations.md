@@ -3,7 +3,7 @@
 title:           "Gold prices dip 3% as rate hike expectations rise"
 title_hi:        "ब्याज दरें बढ़ने की उम्मीद से सोने की कीमतों में 3% की गिरावट"
 date:            2026-08-29T13:48:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

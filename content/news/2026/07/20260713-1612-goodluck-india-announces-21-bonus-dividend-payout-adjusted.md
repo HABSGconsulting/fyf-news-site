@@ -3,7 +3,7 @@
 title:           "Goodluck India announces 2:1 bonus; dividend payout adjusted to Re 1"
 title_hi:        "Goodluck India ने 2:1 बोनस का ऐलान किया; डिविडेंड घटकर Re 1 हुआ"
 date:            2026-07-13T16:12:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

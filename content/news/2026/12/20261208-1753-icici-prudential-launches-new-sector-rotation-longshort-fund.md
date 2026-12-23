@@ -3,7 +3,7 @@
 title:           "ICICI Prudential launches new sector rotation long-short fund: Should you invest?"
 title_hi:        "ICICI Prudential ने लॉन्च किया नया सेक्टर रोटेशन लॉन्ग-शॉर्ट फंड: क्या आपको निवेश करना चाहिए?"
 date:            2026-12-08T17:53:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

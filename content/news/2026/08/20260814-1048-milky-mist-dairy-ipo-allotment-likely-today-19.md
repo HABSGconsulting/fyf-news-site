@@ -3,7 +3,7 @@
 title:           "Milky Mist Dairy IPO allotment likely today; 19% listing gain expected"
 title_hi:        "Milky Mist Dairy IPO का अलॉटमेंट आज संभव; 19% लिस्टिंग गेन की उम्मीद"
 date:            2026-08-14T10:48:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

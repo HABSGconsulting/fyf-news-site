@@ -3,7 +3,7 @@
 title:           "Steamhouse IPO allotment status: Check your application results today"
 title_hi:        "Steamhouse IPO अलॉटमेंट स्टेटस: आज ही अपने आवेदन का परिणाम देखें"
 date:            2026-09-15T12:15:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

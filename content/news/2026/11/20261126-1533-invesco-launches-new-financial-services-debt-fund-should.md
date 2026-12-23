@@ -3,7 +3,7 @@
 title:           "Invesco launches new Financial Services Debt Fund: Should you invest?"
 title_hi:        "Invesco ने नया Financial Services Debt Fund लॉन्च किया: क्या आपको निवेश करना चाहिए?"
 date:            2026-11-26T15:33:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Bond yields spike as RBI hikes repo rate to 5.50%"
 title_hi:        "RBI ने रेपो रेट बढ़ाकर 5.50% किया, बॉन्ड यील्ड में उछाल"
 date:            2026-10-22T18:41:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

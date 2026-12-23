@@ -3,7 +3,7 @@
 title:           "SEBI cracks down on Kore Digital over Rs 541 crore revenue concerns"
 title_hi:        "SEBI ने Kore Digital पर की कार्रवाई, 541 करोड़ के राजस्व में गड़बड़ी का आरोप"
 date:            2026-09-17T23:14:34+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

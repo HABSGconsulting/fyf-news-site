@@ -3,7 +3,7 @@
 title:           "Last chance to buy Bharti Airtel and Hero MotoCorp for dividends"
 title_hi:        "Bharti Airtel और Hero MotoCorp के डिविडेंड के लिए खरीदारी का आखिरी मौका"
 date:            2026-07-23T10:28:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

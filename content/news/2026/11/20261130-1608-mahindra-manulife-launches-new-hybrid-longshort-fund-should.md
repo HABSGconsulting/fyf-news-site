@@ -3,7 +3,7 @@
 title:           "Mahindra Manulife launches new Hybrid Long-Short Fund: Should you invest?"
 title_hi:        "Mahindra Manulife ने नया हाइब्रिड लॉन्ग-शॉर्ट फंड लॉन्च किया: क्या आपको निवेश करना चाहिए?"
 date:            2026-11-30T16:08:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

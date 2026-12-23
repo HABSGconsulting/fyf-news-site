@@ -3,7 +3,7 @@
 title:           "Infosys revenue guidance cut: What it means for your IT portfolio"
 title_hi:        "Infosys का रेवेन्यू गाइडेंस कम: आपके IT पोर्टफोलियो पर क्या असर होगा?"
 date:            2026-10-23T18:21:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

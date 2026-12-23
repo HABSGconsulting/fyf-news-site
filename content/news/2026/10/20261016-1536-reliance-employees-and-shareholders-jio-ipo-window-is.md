@@ -3,7 +3,7 @@
 title:           "Reliance employees and shareholders: Jio IPO window is opening soon"
 title_hi:        "Reliance कर्मचारी और शेयरधारक: Jio IPO के लिए आवेदन की तैयारी करें"
 date:            2026-10-16T15:36:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

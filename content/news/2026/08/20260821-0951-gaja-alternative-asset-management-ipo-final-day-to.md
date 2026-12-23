@@ -3,7 +3,7 @@
 title:           "Gaja Alternative Asset Management IPO: Final day to decide on subscription"
 title_hi:        "Gaja Alternative Asset Management IPO: सब्सक्रिप्शन का आज आखिरी दिन"
 date:            2026-08-21T09:51:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

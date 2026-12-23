@@ -3,7 +3,7 @@
 title:           "Is your mutual fund portfolio drifting away from your original goals?"
 title_hi:        "क्या आपका mutual fund portfolio आपके लक्ष्यों से भटक रहा है?"
 date:            2026-09-21T14:47:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

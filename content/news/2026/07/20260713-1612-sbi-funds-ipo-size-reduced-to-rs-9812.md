@@ -3,7 +3,7 @@
 title:           "SBI Funds IPO size reduced to Rs 9,812 crore"
 title_hi:        "SBI Funds का IPO आकार घटकर 9,812 करोड़ रुपये हुआ"
 date:            2026-07-13T16:12:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

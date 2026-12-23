@@ -3,7 +3,7 @@
 title:           "Hindustan Copper OFS: Government offers shares at 10% discount"
 title_hi:        "Hindustan Copper OFS: सरकार 10% छूट पर बेच रही है हिस्सेदारी"
 date:            2026-08-25T09:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

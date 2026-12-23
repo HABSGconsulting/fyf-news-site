@@ -3,7 +3,7 @@
 title:           "Mutual fund returns under pressure: SEBI report shows fewer schemes beating 10%"
 title_hi:        "Mutual fund रिटर्न पर दबाव: SEBI रिपोर्ट के अनुसार 10% से अधिक रिटर्न देने वाली स्कीम्स घटीं"
 date:            2026-08-09T21:32:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

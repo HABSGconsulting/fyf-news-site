@@ -3,7 +3,7 @@
 title:           "SIPs deliver steady growth, consistently beating benchmark indices"
 title_hi:        "SIPs ने दिया स्थिर रिटर्न, बेंचमार्क इंडेक्स को पीछे छोड़ा"
 date:            2026-09-29T08:14:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "UltraTech's new wire venture triggers selloff in cable stocks"
 title_hi:        "UltraTech के नए वायर वेंचर से केबल स्टॉक्स में भारी गिरावट"
 date:            2026-09-07T12:08:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Bank of Baroda shares fall 2% following 72% profit drop"
 title_hi:        "Bank of Baroda के शेयर 2% गिरे, मुनाफा 72% घटा"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

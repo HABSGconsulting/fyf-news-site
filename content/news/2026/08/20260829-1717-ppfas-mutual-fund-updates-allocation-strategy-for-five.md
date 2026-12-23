@@ -3,7 +3,7 @@
 title:           "PPFAS Mutual Fund updates allocation strategy for five schemes"
 title_hi:        "PPFAS Mutual Fund ने पांच स्कीमों के लिए आवंटन रणनीति बदली"
 date:            2026-08-29T17:17:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

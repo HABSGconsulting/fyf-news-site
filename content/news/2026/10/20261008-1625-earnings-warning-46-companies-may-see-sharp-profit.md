@@ -3,7 +3,7 @@
 title:           "Earnings warning: 46 companies may see sharp profit declines this quarter"
 title_hi:        "कमाई पर चेतावनी: 46 कंपनियों के मुनाफे में भारी गिरावट की आशंका"
 date:            2026-10-08T16:25:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

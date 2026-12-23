@@ -3,7 +3,7 @@
 title:           "Market Update: Key stock movements and corporate developments to watch"
 title_hi:        "मार्केट अपडेट: इन प्रमुख शेयरों और कॉर्पोरेट गतिविधियों पर रखें नजर"
 date:            2026-07-07T06:53:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

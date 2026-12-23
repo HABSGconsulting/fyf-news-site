@@ -3,7 +3,7 @@
 title:           "Are you overpaying? Check the expense ratio gaps in your mutual funds"
 title_hi:        "क्या आप ज्यादा फीस दे रहे हैं? अपने mutual fund के expense ratio की जांच करें"
 date:            2026-09-04T00:21:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

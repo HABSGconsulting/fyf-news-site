@@ -3,7 +3,7 @@
 title:           "Reliance Industries surges 7.5% following strong Q2 earnings report"
 title_hi:        "शानदार Q2 नतीजों के बाद Reliance Industries के शेयरों में 7.5% की उछाल"
 date:            2026-11-02T13:50:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "YES Bank shareholders face potential 26% drop in book value"
 title_hi:        "YES Bank के शेयरधारकों के लिए बुक वैल्यू में 26% तक की गिरावट का जोखिम"
 date:            2026-10-19T07:13:03+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "HD Fire Protect IPO: Final day to subscribe with 33% GMP"
 title_hi:        "HD Fire Protect IPO: 33% GMP के साथ निवेश का आखिरी दिन"
 date:            2026-10-15T11:59:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

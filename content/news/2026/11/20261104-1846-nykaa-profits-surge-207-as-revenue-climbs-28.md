@@ -3,7 +3,7 @@
 title:           "Nykaa profits surge 207% as revenue climbs 28% in Q2"
 title_hi:        "Nykaa का मुनाफा 207% बढ़ा, Q2 में रेवेन्यू में 28% की उछाल"
 date:            2026-11-04T18:46:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

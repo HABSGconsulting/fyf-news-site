@@ -3,7 +3,7 @@
 title:           "SEBI plans to make buying bonds as easy as mutual funds"
 title_hi:        "SEBI की नई योजना: अब बॉन्ड में निवेश करना होगा और भी आसान"
 date:            2026-08-22T08:10:29+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

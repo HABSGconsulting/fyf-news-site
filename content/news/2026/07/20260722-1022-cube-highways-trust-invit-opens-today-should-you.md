@@ -3,7 +3,7 @@
 title:           "Cube Highways Trust InvIT opens today: Should you invest?"
 title_hi:        "Cube Highways Trust InvIT आज खुला: क्या आपको निवेश करना चाहिए?"
 date:            2026-07-22T10:22:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

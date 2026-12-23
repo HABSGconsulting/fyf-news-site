@@ -3,7 +3,7 @@
 title:           "SEBI concludes Axis Capital probe; no investor harm reported"
 title_hi:        "SEBI ने Axis Capital की जांच पूरी की; निवेशकों को कोई नुकसान नहीं"
 date:            2026-10-30T17:08:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

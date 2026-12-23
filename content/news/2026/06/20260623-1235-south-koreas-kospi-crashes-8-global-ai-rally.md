@@ -3,7 +3,7 @@
 title:           "South Korea's Kospi crashes 8%; global AI rally under pressure"
 title_hi:        "दक्षिण कोरिया का Kospi 8% गिरा; वैश्विक AI रैली पर दबाव"
 date:            2026-06-23T12:35:20+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

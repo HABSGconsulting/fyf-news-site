@@ -3,7 +3,7 @@
 title:           "Shakti Pumps gains 8% on securing Rs 354 crore solar order"
 title_hi:        "Shakti Pumps को 354 करोड़ का सोलर ऑर्डर मिला, शेयर में 8% की तेजी"
 date:            2026-07-06T11:40:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

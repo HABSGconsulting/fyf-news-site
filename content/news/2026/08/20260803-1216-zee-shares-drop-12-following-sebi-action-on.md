@@ -3,7 +3,7 @@
 title:           "Zee shares drop 12% following SEBI action on leadership"
 title_hi:        "Zee के शेयरों में 12% की गिरावट, SEBI की कार्रवाई का असर"
 date:            2026-08-03T12:16:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

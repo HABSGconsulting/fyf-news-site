@@ -3,7 +3,7 @@
 title:           "Ambuja Cement Q1 profit drops 34% as revenue slips"
 title_hi:        "Ambuja Cement का Q1 मुनाफा 34% गिरा, रेवेन्यू में भी गिरावट"
 date:            2026-07-28T15:44:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -1,7 +1,7 @@
 ---
 title: "New Nifty indices launched — more options for your portfolio"
 date: 2026-06-15T21:03:19+05:30
-draft: false
+draft: true
 language: en
 category: "Product"
 sentiment: "positive"

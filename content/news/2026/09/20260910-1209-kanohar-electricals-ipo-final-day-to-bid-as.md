@@ -3,7 +3,7 @@
 title:           "Kanohar Electricals IPO: Final day to bid as subscription crosses 10x"
 title_hi:        "Kanohar Electricals IPO: सब्सक्रिप्शन 10 गुना पार, आज बोली लगाने का आखिरी दिन"
 date:            2026-09-10T12:09:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

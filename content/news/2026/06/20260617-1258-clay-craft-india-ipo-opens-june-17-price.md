@@ -3,7 +3,7 @@
 title:           "Clay Craft India IPO opens June 17: Price band, GMP, details"
 title_hi:        "Clay Craft India IPO 17 जून को खुला: प्राइस बैंड, GMP, विवरण"
 date:            2026-06-17T12:58:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "IPO"
 sentiment:       "positive"

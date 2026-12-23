@@ -3,7 +3,7 @@
 title:           "Hospital stocks drop 10% on Supreme Court drug pricing concerns"
 title_hi:        "सुप्रीम कोर्ट की दवा कीमतों पर टिप्पणी से अस्पताल शेयरों में 10% की गिरावट"
 date:            2026-10-01T13:19:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

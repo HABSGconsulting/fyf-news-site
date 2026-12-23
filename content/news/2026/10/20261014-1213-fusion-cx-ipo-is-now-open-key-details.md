@@ -3,7 +3,7 @@
 title:           "Fusion CX IPO is now open: Key details for your bid"
 title_hi:        "Fusion CX IPO सब्सक्रिप्शन के लिए खुला: निवेश से पहले ये बातें जानें"
 date:            2026-10-14T12:13:34+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

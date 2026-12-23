@@ -3,7 +3,7 @@
 title:           "SBI Mutual Fund IPO: What you need to know about the $1.2B launch"
 title_hi:        "SBI Mutual Fund IPO: $1.2 बिलियन के इस बड़े IPO के बारे में जानें"
 date:            2026-07-02T15:50:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

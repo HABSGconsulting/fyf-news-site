@@ -3,7 +3,7 @@
 title:           "Hospital stocks dip as Supreme Court questions medicine mark-ups"
 title_hi:        "दवाओं के दाम पर सुप्रीम कोर्ट की टिप्पणी से अस्पताल शेयरों में गिरावट"
 date:            2026-09-30T15:29:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

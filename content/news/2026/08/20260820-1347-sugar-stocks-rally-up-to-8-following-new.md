@@ -3,7 +3,7 @@
 title:           "Sugar stocks rally up to 8% following new government inventory limits"
 title_hi:        "सरकार द्वारा स्टॉक लिमिट सख्त करने के बाद शुगर स्टॉक्स में 8% तक की तेजी"
 date:            2026-08-20T13:47:29+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

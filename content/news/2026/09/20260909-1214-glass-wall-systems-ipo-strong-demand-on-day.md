@@ -3,7 +3,7 @@
 title:           "Glass Wall Systems IPO: Strong demand on Day 2"
 title_hi:        "Glass Wall Systems IPO: दूसरे दिन मजबूत मांग"
 date:            2026-09-09T12:14:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "SBI Funds Management IPO opens July 14: What you should know"
 title_hi:        "SBI Funds Management का IPO 14 जुलाई से: जानें क्या है खास"
 date:            2026-07-08T21:23:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

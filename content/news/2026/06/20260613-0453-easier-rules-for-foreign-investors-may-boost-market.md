@@ -1,7 +1,7 @@
 ---
 title: "Easier rules for foreign investors may boost market liquidity"
 date: 2026-06-13T04:53:25Z
-draft: false
+draft: true
 language: en
 category: "Regulatory"
 sentiment: "neutral"

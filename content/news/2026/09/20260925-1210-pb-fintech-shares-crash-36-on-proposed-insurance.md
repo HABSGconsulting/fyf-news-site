@@ -3,7 +3,7 @@
 title:           "PB Fintech shares crash 36% on proposed insurance commission changes"
 title_hi:        "इंश्योरेंस कमीशन में बदलाव के प्रस्ताव से PB Fintech के शेयर 36% गिरे"
 date:            2026-09-25T12:10:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

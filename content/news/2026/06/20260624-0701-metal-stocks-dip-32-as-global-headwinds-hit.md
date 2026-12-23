@@ -3,7 +3,7 @@
 title:           "Metal stocks dip 3.2% as global headwinds hit sector sentiment"
 title_hi:        "ग्लोबल दबाव के चलते मेटल स्टॉक्स में 3.2% की गिरावट"
 date:            2026-06-24T07:01:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

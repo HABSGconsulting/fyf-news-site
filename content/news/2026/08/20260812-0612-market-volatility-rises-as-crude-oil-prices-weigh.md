@@ -3,7 +3,7 @@
 title:           "Market volatility rises as crude oil prices weigh on sentiment"
 title_hi:        "कच्चे तेल की कीमतों में उछाल से बाजार में अनिश्चितता"
 date:            2026-08-12T06:12:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

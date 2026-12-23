@@ -3,7 +3,7 @@
 title:           "Kusumgar IPO opens July 8: Three new public offers to watch"
 title_hi:        "Kusumgar IPO 8 जुलाई से शुरू: अगले हफ्ते आने वाले 3 नए IPO पर रखें नजर"
 date:            2026-07-04T15:22:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

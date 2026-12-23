@@ -3,7 +3,7 @@
 title:           "Strong US jobs data pushes Dollar up; expect market volatility"
 title_hi:        "US में मजबूत जॉब डेटा से डॉलर में उछाल; बाजार में उतार-चढ़ाव की संभावना"
 date:            2026-11-07T13:18:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

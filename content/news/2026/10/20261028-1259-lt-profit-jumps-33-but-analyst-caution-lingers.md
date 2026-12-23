@@ -3,7 +3,7 @@
 title:           "L&T profit jumps 33%, but analyst caution lingers on margins"
 title_hi:        "L&T का मुनाफा 33% बढ़ा, लेकिन मार्जिन को लेकर विश्लेषक सतर्क"
 date:            2026-10-28T12:59:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

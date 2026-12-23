@@ -3,7 +3,7 @@
 title:           "RBI updates government securities rules: What retail investors need to know"
 title_hi:        "RBI ने सरकारी प्रतिभूतियों के नियमों को अपडेट किया: निवेशकों के लिए मुख्य बदलाव"
 date:            2026-12-22T09:44:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

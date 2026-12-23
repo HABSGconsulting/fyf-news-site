@@ -3,7 +3,7 @@
 title:           "SEBI bans Varanium Cloud and promoter for 7 years over fraud"
 title_hi:        "SEBI ने Varanium Cloud और प्रमोटर पर 7 साल का प्रतिबंध लगाया"
 date:            2026-08-25T19:56:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

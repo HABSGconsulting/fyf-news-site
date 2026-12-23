@@ -3,7 +3,7 @@
 title:           "Why gold loans are under pressure as prices drop 25%"
 title_hi:        "सोने की कीमतों में 25% गिरावट से गोल्ड लोन पर दबाव क्यों है"
 date:            2026-12-04T16:19:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "IDFC First Bank reports record Q1 profit, surging 132% YoY"
 title_hi:        "IDFC First Bank का शानदार प्रदर्शन, Q1 मुनाफा 132% बढ़ा"
 date:            2026-07-25T18:15:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Anant Raj to demerge data centre business into separate listed entity"
 title_hi:        "Anant Raj अपने डेटा सेंटर कारोबार को अलग सूचीबद्ध कंपनी बनाएगा"
 date:            2026-07-21T20:54:20+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Crude oil hits $100: What it means for your investments"
 title_hi:        "Crude oil $100 के पार: आपके निवेश पर क्या होगा असर?"
 date:            2026-09-19T13:46:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "IT sector faces 38% correction; time to review your equity portfolio"
 title_hi:        "IT सेक्टर में 38% की गिरावट; अपने इक्विटी पोर्टफोलियो की समीक्षा करें"
 date:            2026-06-24T11:21:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

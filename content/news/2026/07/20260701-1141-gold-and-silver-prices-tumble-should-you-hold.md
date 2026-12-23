@@ -3,7 +3,7 @@
 title:           "Gold and silver prices tumble; should you hold or sell?"
 title_hi:        "सोना और चांदी की कीमतों में गिरावट; क्या आपको बेचना चाहिए?"
 date:            2026-07-01T11:41:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

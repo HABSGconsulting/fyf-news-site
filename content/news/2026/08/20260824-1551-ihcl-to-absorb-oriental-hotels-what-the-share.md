@@ -3,7 +3,7 @@
 title:           "IHCL to absorb Oriental Hotels: What the share swap means for you"
 title_hi:        "IHCL में Oriental Hotels का विलय: शेयरधारकों के लिए क्या है मायने"
 date:            2026-08-24T15:51:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

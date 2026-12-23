@@ -3,7 +3,7 @@
 title:           "Prudential to sell 2% stake in ICICI Prudential AMC"
 title_hi:        "Prudential ICICI Prudential AMC में अपनी 2% हिस्सेदारी बेचेगी"
 date:            2026-08-26T17:34:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

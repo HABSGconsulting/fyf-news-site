@@ -3,7 +3,7 @@
 title:           "Hindustan Copper OFS: Retail window is now open for bidding"
 title_hi:        "Hindustan Copper OFS: रिटेल निवेशकों के लिए बोली लगाने का मौका खुला"
 date:            2026-08-26T08:22:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

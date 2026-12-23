@@ -3,7 +3,7 @@
 title:           "Knack Packaging IPO: Final day subscription hits 8.34x"
 title_hi:        "Knack Packaging IPO: अंतिम दिन 8.34 गुना सब्सक्राइब हुआ"
 date:            2026-07-03T11:06:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

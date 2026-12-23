@@ -3,7 +3,7 @@
 title:           "Bond yields are rising: What this means for your debt portfolio"
 title_hi:        "बढ़ती बॉन्ड यील्ड: आपके डेट पोर्टफोलियो पर इसका क्या असर होगा?"
 date:            2026-10-09T20:10:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

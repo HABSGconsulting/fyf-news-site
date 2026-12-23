@@ -3,7 +3,7 @@
 title:           "Optimystix Entertainment lists today; muted debut expected"
 title_hi:        "Optimystix Entertainment की आज लिस्टिंग; सुस्त शुरुआत की उम्मीद"
 date:            2026-08-14T10:48:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

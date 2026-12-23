@@ -3,7 +3,7 @@
 title:           "Gold loans are surging: What this means for your borrowing"
 title_hi:        "गोल्ड लोन में तेजी: आपकी उधारी के लिए इसके क्या मायने हैं?"
 date:            2026-06-30T21:40:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

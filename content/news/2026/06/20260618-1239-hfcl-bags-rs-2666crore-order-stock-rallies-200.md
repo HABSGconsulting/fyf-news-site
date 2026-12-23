@@ -3,7 +3,7 @@
 title:           "HFCL bags Rs 2,666-crore order; stock rallies 200% in six months"
 title_hi:        "HFCL को 2,666 करोड़ का ऑर्डर मिला; छह महीने में शेयर 200% उछला"
 date:            2026-06-18T12:39:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

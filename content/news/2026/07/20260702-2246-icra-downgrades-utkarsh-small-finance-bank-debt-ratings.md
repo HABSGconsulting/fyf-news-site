@@ -3,7 +3,7 @@
 title:           "Icra downgrades Utkarsh Small Finance Bank debt ratings due to asset stress"
 title_hi:        "Icra ने खराब एसेट क्वालिटी के कारण Utkarsh Small Finance Bank की रेटिंग घटाई"
 date:            2026-07-02T22:46:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

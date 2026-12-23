@@ -3,7 +3,7 @@
 title:           "Invest in Anthropic: Groww opens pre-order facility for Nasdaq debut"
 title_hi:        "Anthropic में निवेश करें: Groww ने Nasdaq लिस्टिंग के लिए प्री-ऑर्डर शुरू किया"
 date:            2026-11-19T17:37:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

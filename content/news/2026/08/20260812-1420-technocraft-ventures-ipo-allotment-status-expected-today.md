@@ -3,7 +3,7 @@
 title:           "Technocraft Ventures IPO: Allotment status expected today"
 title_hi:        "Technocraft Ventures IPO: आज आ सकता है अलॉटमेंट स्टेटस"
 date:            2026-08-12T14:20:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

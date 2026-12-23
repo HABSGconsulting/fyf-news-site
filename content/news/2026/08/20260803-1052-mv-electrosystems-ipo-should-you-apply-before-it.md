@@ -3,7 +3,7 @@
 title:           "MV Electrosystems IPO: Should you apply before it closes today?"
 title_hi:        "MV Electrosystems IPO: क्या आज बंद होने से पहले आपको आवेदन करना चाहिए?"
 date:            2026-08-03T10:52:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

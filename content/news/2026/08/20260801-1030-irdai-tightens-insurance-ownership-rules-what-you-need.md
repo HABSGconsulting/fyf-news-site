@@ -3,7 +3,7 @@
 title:           "IRDAI tightens insurance ownership rules: What you need to know"
 title_hi:        "IRDAI ने बीमा कंपनियों के स्वामित्व नियमों को सख्त किया"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "neutral"

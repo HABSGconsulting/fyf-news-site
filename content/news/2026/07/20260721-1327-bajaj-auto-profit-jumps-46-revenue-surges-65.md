@@ -3,7 +3,7 @@
 title:           "Bajaj Auto profit jumps 46%; revenue surges 65% in Q1"
 title_hi:        "Bajaj Auto का मुनाफा 46% बढ़ा; Q1 में रेवेन्यू में 65% की उछाल"
 date:            2026-07-21T13:27:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

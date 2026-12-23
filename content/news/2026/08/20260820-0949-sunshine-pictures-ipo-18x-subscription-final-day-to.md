@@ -3,7 +3,7 @@
 title:           "Sunshine Pictures IPO: 18x subscription, final day to apply"
 title_hi:        "Sunshine Pictures IPO: 18 गुना सब्सक्रिप्शन, आवेदन का आखिरी दिन"
 date:            2026-08-20T09:49:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Shapoorji Pallonji Group seeks bond extension; monitor your debt exposure"
 title_hi:        "Shapoorji Pallonji Group ने बॉन्ड विस्तार मांगा; अपने डेट एक्सपोजर की समीक्षा करें"
 date:            2026-06-24T11:21:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

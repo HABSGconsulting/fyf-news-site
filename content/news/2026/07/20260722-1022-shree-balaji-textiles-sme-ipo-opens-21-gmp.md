@@ -3,7 +3,7 @@
 title:           "Shree Balaji Textiles SME IPO opens: 21% GMP signals interest"
 title_hi:        "Shree Balaji Textiles SME IPO खुला: 21% GMP से उत्साह"
 date:            2026-07-22T10:22:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"
