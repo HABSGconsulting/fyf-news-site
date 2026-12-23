@@ -34,7 +34,15 @@
     business_owner: t("Business", "व्यवसाय"), new_investor: t("New investor", "नए निवेशक")
   };
 
-  var day = all[0].day, lens = "ALL", at = 0, list = [], seen = {}, userPaused = false, offscreen = false, hovering = false;
+  var day = all[0].day, lens = "ALL", at = 0, list = [], seen = {}, offscreen = false, hovering = false;
+  var page = 0, pages = [], pace = "medium", light = true;
+  var PACES = { medium: t("Pace: medium", "गति: मध्यम"), calm: t("Pace: calm", "गति: धीमी"), off: t("Pace: off", "गति: बंद") };
+  var keep = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
+  try {
+    var p0 = localStorage.getItem("fyf_brief_pace");
+    if (PACES[p0]) pace = p0;
+    light = localStorage.getItem("fyf_brief_theme") !== "dark";
+  } catch (e) {}
   try { var saved = localStorage.getItem("fyf_news_lens"); if (saved && NAMES[saved]) lens = saved; } catch (e) {}
 
   function figureOf(it) {
@@ -45,27 +53,36 @@
     var m = (it.titleEn + ". " + it.whatEn).match(/(₹\s?\d[\d,.]*(\s?(lakh crore|crore|lakh))?|\d+(\.\d+)?%|\d[\d,.]*\s?(crore|lakh)|\d+-day)/i);
     return m ? { value: m[0].replace(/[.,]$/, ""), label: "" } : null;
   }
-  var words = function (s) { return String(s).toLowerCase().match(/[a-z]{3,}|[\u0900-\u097f]{3,}/g) || []; };
+  var COMMON = " the and for your you new how what with from are now may can will this that has have into over under check know get its their more about after when who why ";
+  var words = function (s) {
+    return (String(s).toLowerCase().match(/[a-z]{3,}|[\u0900-\u097f]{3,}/g) || []).filter(function (w) { return COMMON.indexOf(" " + w + " ") < 0; });
+  };
+  // A retelling shares most of the shorter headline, not just a few words
   function sameStory(a, b) {
-    var w = words(b.titleEn);
-    return words(a.titleEn).filter(function (x) { return w.indexOf(x) > -1; }).length >= 3;
+    var x = words(a.titleEn), y = words(b.titleEn);
+    var shared = x.filter(function (w) { return y.indexOf(w) > -1; }).length;
+    return shared >= 3 && shared >= Math.min(x.length, y.length) * 0.6;
   }
   function weight(it) {
     return (Number(it.score) || 0) + (it.behavioralRisk === "high" ? 0.8 : 0) + (/immediate/i.test(it.horizon) ? 0.5 : 0) + (figureOf(it) ? 0.3 : 0);
   }
   function choose() {
     var pool = all.filter(function (it) { return it.day === day; }).sort(function (a, b) { return weight(b) - weight(a) || b.ts - a.ts; });
-    var out = [], cats = {};
-    function take(filter) {
-      pool.forEach(function (it) {
-        if (out.length >= 5 || !filter(it) || out.some(function (o) { return o === it || sameStory(o, it); })) return;
-        if ((cats[it.category] || 0) >= 2) return;
-        cats[it.category] = (cats[it.category] || 0) + 1;
-        out.push(it);
+    if (lens !== "ALL") pool = pool.filter(function (it) { return it.persona === lens; })
+      .concat(pool.filter(function (it) { return it.persona !== lens; }));
+    // Leave out retellings of a story already placed
+    var queue = [];
+    pool.forEach(function (it) { if (!queue.some(function (o) { return sameStory(o, it); })) queue.push(it); });
+    var out = [];
+    while (queue.length) {
+      var five = [], cats = {};
+      queue.forEach(function (it) { // variety first
+        if (five.length < 5 && (cats[it.category] || 0) < 2) { cats[it.category] = (cats[it.category] || 0) + 1; five.push(it); }
       });
+      queue.forEach(function (it) { if (five.length < 5 && five.indexOf(it) < 0) five.push(it); });
+      queue = queue.filter(function (it) { return five.indexOf(it) < 0; });
+      out.push(five);
     }
-    if (lens !== "ALL") take(function (it) { return it.persona === lens; });
-    take(function () { return true; });
     return out;
   }
 
@@ -80,7 +97,10 @@
   }
 
   function build() {
-    list = choose(); at = 0; seen = {};
+    pages = choose(); at = 0; seen = {};
+    page = Math.min(page, Math.max(0, pages.length - 1));
+    list = pages[page] || [];
+    var first = pages.slice(0, page).reduce(function (n, g) { return n + g.length; }, 0);
     if (!list.length) { host.hidden = true; return; }
     host.hidden = false;
     var kept = all.filter(function (it) { return it.day === day; }).length;
@@ -92,17 +112,26 @@
     host.innerHTML =
       '<div class="br-wrap fyf-wrap">' +
         '<p class="br-funnel">' + funnel + " <span>" + esc(list[0].dayFull) + "</span></p>" +
-        '<h2 class="br-head">' + t(list.length + " things that need your attention", "आपके ध्यान के लिए " + list.length + " बातें") +
+        '<div class="br-top"><button type="button" class="br-theme">' + (light ? "☾ " + t("Dark", "गहरा") : "☀ " + t("Light", "हल्का")) + "</button></div>" +
+        '<h2 class="br-head">' + (page
+          ? t("The next " + list.length + " worth knowing", "अगली " + list.length + " ज़रूरी बातें")
+          : t(list.length + " things that need your attention", "आपके ध्यान के लिए " + list.length + " बातें")) +
           ' <span class="br-time">' + t("about " + mins + " min", "लगभग " + mins + " मिनट") + "</span></h2>" +
         '<div class="br-rings" role="tablist">' + list.map(function (it, i) {
           return '<button type="button" role="tab" class="br-ring" data-i="' + i + '" aria-label="' + (i + 1) + ". " + esc(pick(it, "title")) + '">' +
-            '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19"/><circle class="br-arc" cx="22" cy="22" r="19"/></svg><b>' + (i + 1) + "</b></button>";
+            '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19"/><circle class="br-arc" cx="22" cy="22" r="19"/></svg><b>' + (first + i + 1) + "</b></button>";
         }).join("") +
-          '<button type="button" class="br-pause" aria-pressed="' + userPaused + '">' + (userPaused ? "▶" : "❚❚") + "</button></div>" +
+          '<button type="button" class="br-pace">' + PACES[pace] + "</button></div>" +
         '<div class="br-grid"><article class="br-card" tabindex="0" role="button"></article>' +
           '<ol class="br-queue">' + list.map(function (it, i) {
-            return '<li><button type="button" data-i="' + i + '"><em>' + (i + 1) + "</em><span>" + esc(pick(it, "title")) + "</span></button></li>";
+            return '<li><button type="button" data-i="' + i + '"><em>' + (first + i + 1) + "</em><span>" + esc(pick(it, "title")) + "</span></button></li>";
           }).join("") + "</ol></div>" +
+        '<div class="br-nav">' +
+          (page ? '<button type="button" class="br-prev">← ' + t("Previous 5", "पिछली 5") + "</button>" : "") +
+          (pages.length > 1 ? '<button type="button" class="br-next">' + (page < pages.length - 1
+            ? t("Next " + pages[page + 1].length, "अगली " + pages[page + 1].length) + " →"
+            : "↺ " + t("Back to the top 5", "पहली 5 पर लौटें")) + "</button>" : "") +
+        "</div>" +
         '<p class="br-done" aria-live="polite"></p>' +
         '<div class="br-who"><span>' + t("Show me what matters to a", "मेरे लिए क्या ज़रूरी है") + '</span><div class="br-chips">' + chips() + "</div></div>" +
       "</div>";
@@ -122,7 +151,7 @@
     card.style.setProperty("--from", direction < 0 ? "-28px" : "28px");
     card.setAttribute("data-open-id", it.id);
     card.innerHTML =
-      '<span class="br-num" aria-hidden="true">' + (at + 1) + "</span>" +
+      '<span class="br-num" aria-hidden="true">' + (pages.slice(0, page).reduce(function (n, g) { return n + g.length; }, 0) + at + 1) + "</span>" +
       '<span class="br-for">' + esc(who) + "</span>" +
       (fig ? '<p class="br-fig"><b>' + esc(fig.value) + "</b>" + (fig.label ? "<span>" + esc(fig.label) + "</span>" : "") + "</p>" : "") +
       "<h3>" + esc(pick(it, "title")) + "</h3>" +
@@ -139,15 +168,18 @@
     ring.classList.add("is-on");
     host.querySelectorAll(".br-queue button").forEach(function (b, n) { b.classList.toggle("is-on", n === at); });
     if (Object.keys(seen).length === list.length) {
-      host.querySelector(".br-done").innerHTML = "✓ " + t("You’re up to date. That was today’s essential " + list.length + ".", "आप अपडेट हैं। आज की ज़रूरी " + list.length + " बातें पूरी हुईं।");
+      host.querySelector(".br-done").innerHTML = "✓ " + (page ? t("Done with these " + list.length + ".", "ये " + list.length + " पूरी हुईं।")
+        : t("You’re up to date. That was today’s essential " + list.length + ".", "आप अपडेट हैं। आज की ज़रूरी " + list.length + " बातें पूरी हुईं।"));
     }
   }
 
   // The countdown waits while the reader is looking elsewhere or reading something.
   function sync() {
     var drawer = document.getElementById("ndBriefDrawer");
-    host.classList.toggle("is-paused", userPaused || offscreen || hovering || (drawer && !drawer.hidden));
-    host.classList.toggle("is-still", still);
+    host.classList.toggle("is-paused", offscreen || hovering || (drawer && !drawer.hidden));
+    host.classList.toggle("is-still", still || pace === "off");
+    host.classList.toggle("is-light", light);
+    host.style.setProperty("--beat", pace === "calm" ? "14s" : "8s");
   }
 
   host.addEventListener("animationend", function (e) {
@@ -157,16 +189,26 @@
     var b = e.target.closest("button");
     if (!b) return;
     if (b.hasAttribute("data-i")) show(Number(b.getAttribute("data-i")), 1);
-    else if (b.classList.contains("br-pause")) {
-      userPaused = !userPaused;
-      b.textContent = userPaused ? "▶" : "❚❚";
-      b.setAttribute("aria-pressed", userPaused);
+    else if (b.classList.contains("br-pace")) {
+      pace = pace === "medium" ? "calm" : pace === "calm" ? "off" : "medium";
+      keep("fyf_brief_pace", pace);
+      b.textContent = PACES[pace];
       sync();
+    } else if (b.classList.contains("br-theme")) {
+      light = !light;
+      keep("fyf_brief_theme", light ? "light" : "dark");
+      b.textContent = light ? "☾ " + t("Dark", "गहरा") : "☀ " + t("Light", "हल्का");
+      sync();
+    } else if (b.classList.contains("br-next") || b.classList.contains("br-prev")) {
+      page = b.classList.contains("br-prev") ? page - 1 : (page + 1) % pages.length;
+      build();
+      host.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
     } else if (b.hasAttribute("data-who")) {
       var key = b.getAttribute("data-who");
       var target = document.querySelector('#ndLensBar [data-lens="' + key + '"]');
       if (target) target.click();
       lens = key;
+      page = 0;
       build();
     }
   });
@@ -176,7 +218,11 @@
     if (startX === null) return;
     var dx = e.clientX - startX;
     startX = null;
-    if (Math.abs(dx) > 40) { swiped = true; show(at + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); }
+    if (Math.abs(dx) <= 40) return;
+    swiped = true;
+    // Swiping past the fifth story moves on to the next five
+    if (dx < 0 && at === list.length - 1 && page < pages.length - 1) { page++; build(); }
+    else show(at + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
   });
   // A swipe must not also open the story
   host.addEventListener("click", function (e) { if (swiped) { e.stopPropagation(); swiped = false; } }, true);
@@ -191,7 +237,7 @@
   var drawer = document.getElementById("ndBriefDrawer");
   if (drawer) new MutationObserver(sync).observe(drawer, { attributes: true, attributeFilter: ["hidden"] });
   document.querySelectorAll("[data-cal-day]").forEach(function (b) {
-    b.addEventListener("click", function () { day = b.getAttribute("data-cal-day"); build(); });
+    b.addEventListener("click", function () { day = b.getAttribute("data-cal-day"); page = 0; build(); });
   });
 
   build();

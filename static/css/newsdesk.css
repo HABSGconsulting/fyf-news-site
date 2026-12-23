@@ -2129,3 +2129,105 @@ body.fyf-body { background: #FCFBF8; font-size: 17px; }
 .nd-lens-band .nd-lens-left { display: none; }
 .nd-lens-band { position: static; }
 .nd-lens-right { margin-left: auto; }
+.br { scroll-margin-top: 90px; }
+.br-top { float: right; margin-top: -40px; }
+.br-theme, .br-pace, .br-prev, .br-next { border: 1px solid rgba(255,255,255,0.28); background: none; color: #E4F0EC; border-radius: 999px; padding: 7px 14px; font: 400 13.5px var(--fyf-sans); cursor: pointer; }
+.br-pace { margin-left: auto; white-space: nowrap; }
+.br.is-still.is-light .br-arc, .br.is-still .br-arc { animation: none; }
+.br-ring.is-on .br-arc { animation-duration: var(--beat, 8s); }
+.br-nav { display: flex; gap: 10px; margin-top: 14px; }
+.br-next { margin-left: auto; background: #FFD58A; border-color: #FFD58A; color: #0F211D; font-weight: 600; font-size: 15.5px; padding: 11px 22px; }
+@media (max-width: 420px) { .br-rings { gap: 4px; } .br-ring { width: 40px; height: 40px; } .br-pace { padding: 6px 10px; font-size: 12.5px; } }
+
+/* light look */
+.br.is-light { background: #F4F1E8; color: var(--fyf-ink); border-bottom: 1px solid var(--rd-line); }
+.br.is-light .br-head, .br.is-light .br-card h3, .br.is-light .br-ring, .br.is-light .br-queue button.is-on { color: var(--fyf-ink); }
+.br.is-light .br-funnel, .br.is-light .br-who > span, .br.is-light .br-queue button { color: #55605B; }
+.br.is-light .br-funnel b, .br.is-light .br-ring.is-on b, .br.is-light .br-queue button.is-on em, .br.is-light .br-fig b { color: #0F6B5C; }
+.br.is-light .br-time, .br.is-light .br-theme, .br.is-light .br-pace, .br.is-light .br-prev, .br.is-light .br-chip { color: #2F3D38; border-color: #CFC9BA; }
+.br.is-light .br-ring circle { stroke: #DAD5C7; }
+.br.is-light .br-ring .br-arc { stroke: #0F6B5C; }
+.br.is-light .br-ring.is-seen circle { stroke: #8FBCB1; }
+.br.is-light .br-ring.is-seen .br-arc { stroke: none; }
+.br.is-light .br-card { background: #FFFFFF; border-color: #E7E3DA; border-top-color: var(--accent); box-shadow: 0 14px 34px rgba(20,35,31,0.08); }
+.br.is-light .br-card--positive { --accent: #1C9A5B; }
+.br.is-light .br-card--negative { --accent: #D0453A; }
+.br.is-light .br-card--neutral { --accent: #7B8AA0; }
+.br.is-light .br-num { color: rgba(15,107,92,0.08); }
+.br.is-light .br-for { color: #FFFFFF; }
+.br.is-light .br-crux { color: #45514C; }
+.br.is-light .br-fig span { color: #55605B; }
+.br.is-light .br-act { color: var(--fyf-ink); border-left-color: #C9861B; }
+.br.is-light .br-act b { color: #92400E; }
+.br.is-light .br-queue button { border-bottom-color: #DDD8CA; }
+.br.is-light .br-done { color: #15803D; }
+.br.is-light .br-next, .br.is-light .br-chip.is-on { background: #0F6B5C; border-color: #0F6B5C; color: #FFFFFF; }
+
+/* ===== Larger type for comfortable reading (readers 40+) ===== */
+body.fyf-body { font-size: 18px; }
+/* labels, dates, buttons: nothing under 15px */
+.rd-meta, .rd-date, .br-funnel, .br-funnel span, .br-time, .br-theme, .br-pace, .br-prev, .br-for, .br-fig span, .br-act b, .br-who > span, .br-chip, .br-done,
+.nd-cal-sheet *, .nd-lens-pill, .nd-rotate-btn, .nd-mark-read-btn, .nd-link-btn, .nd-count-badge, .nd-wire-day-head, .nd-deck-search,
+.dv[data-desk="news"] .dv-when, .dv[data-desk="news"] .dv-now span, .dv[data-desk="news"] .dv-note, .dv[data-desk="news"] .dv-pause, .dv[data-desk="news"] .dv-mood,
+.st-sec h3, .st-path h3, .st-fig span, .nd-foot-label, .nd-source-pill, .nd-muted-note, .nd-drawer-full-link, .nd-dlang-btn, .nd-crumb-link,
+.dk-switch button, .dk-signin, .dk-top > span, .dk-top small, .dk-sec h3, .dk-do em, .dk-calls span, .dk-msg-bar button, .dk-avoid, .dk-wait, .dk-said { font-size: 15.5px !important; }
+.br-chip b { font-size: 14px; }
+/* reading text */
+.rd-item p, .br-crux, .br-act, .st-sec p, .st-path p, .st-points li, .dk-sec p, .dk-do span, .dk-ask li, .dk-calls b, .dk-msg { font-size: 18.5px !important; line-height: 1.65; }
+.br-queue button { font-size: 17.5px; }
+.br-open { font-size: 17.5px; }
+.br-next { font-size: 17.5px; }
+.rd-item h3 { font-size: 1.3rem; }
+.st-intro, .nd-leads-grid .rd-lead:first-child p { font-size: 1.22rem; }
+/* darker greys */
+.rd-meta, .rd-date, .nd-cal-sheet, .nd-lens-pill, .st-fig span, .nd-count-badge, .dv[data-desk="news"] .dv-when, .dv[data-desk="news"] .dv-now span, .dv[data-desk="news"] .dv-note { color: #47524D; }
+.br.is-light .br-funnel, .br.is-light .br-who > span, .br.is-light .br-queue button, .br.is-light .br-fig span { color: #3F4A45; }
+
+/* ===== The brief fits the way the device is held ===== */
+/* Upright phone or tablet: one story fills the screen, Next sits under the thumb */
+@media (orientation: portrait) and (max-width: 1100px) {
+  .br { padding-top: 14px; }
+  .br .br-grid { grid-template-columns: minmax(0, 1fr); }
+  .br .br-queue { display: none; }
+  .br .br-card { min-height: max(420px, calc(100svh - 390px)); }
+  .br .br-nav .br-next { flex: 1; }
+}
+/* Held sideways: story on the left, the other headlines on the right */
+@media (orientation: landscape) and (min-width: 640px) and (max-width: 1100px) {
+  .br .br-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 18px; }
+  .br .br-queue { display: block; }
+  .br .br-card { min-height: 0; padding: 18px 20px; }
+}
+/* A phone held sideways has very little height */
+@media (orientation: landscape) and (max-height: 500px) {
+  .br { padding-top: 10px; }
+  .br .br-funnel span, .br .br-time { display: none; }
+  .br .br-head { margin: 4px 0 8px; font-size: 1.3rem; }
+  .br .br-rings { margin-bottom: 8px; }
+  .br .br-card h3 { font-size: 1.2rem; margin: 8px 0 4px; }
+  .br .br-crux { -webkit-line-clamp: 3; }
+  .br .br-act { display: none; }
+  .br .br-fig b { font-size: 2rem; }
+  .br .br-fig { margin-top: 8px; }
+  .br .br-queue button { padding: 7px 0; font-size: 15.5px !important; }
+}
+/* Sideways phone: let the header scroll away, and fit the whole story in view */
+@media (orientation: landscape) and (max-height: 500px) {
+  header.fyfh-head { position: static !important; }
+  .br { scroll-margin-top: 0; }
+  .br .br-funnel { padding-right: 110px; }
+  .br .br-top { margin-top: -28px; }
+  .br .br-rings .br-ring, .br .br-pace { transform: scale(0.9); }
+  .br .br-card { padding: 12px 16px; }
+  .br .br-open { padding-top: 6px; }
+  .br .br-crux { -webkit-line-clamp: 2; }
+  .br .br-nav { margin-top: 8px; }
+}
+/* one wide card: a headline list would stretch it past the bottom of a sideways phone */
+@media (orientation: landscape) and (max-height: 500px) {
+  .br .br-grid { grid-template-columns: minmax(0, 1fr); }
+  .br .br-queue { display: none; }
+  .br .br-card { min-height: 0; }
+}
+.nd-tbox-link-title { font-size: 17px !important; }
+.nd-tbox-liner, .nd-tbox-pub, .nd-tbox-ext, .nd-more-count, .nd-more-head p, .nd-topic-box-head span, .dv-y, .nd-fresh-pill { font-size: 15px !important; }
