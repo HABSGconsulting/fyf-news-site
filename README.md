@@ -94,3 +94,15 @@ cd fyf-news-site
 git submodule update --init --recursive
 hugo server -D
 ```
+
+## Distributor view
+
+Public pages hold no distributor content. `functions/api/desk.js` releases notes only to a signed-in
+distributor. The Pages project needs two bindings (Settings → Bindings, Production and Preview):
+
+| Name       | Type            | Points to |
+|------------|-----------------|-----------|
+| `ACCOUNTS` | Service binding | the accounts Worker, as on the math site |
+| `DESK`     | KV namespace    | the namespace the news engine uses (`CF_KV_NAMESPACE_ID`) |
+
+Tests: `node --test tests/desk.test.mjs`

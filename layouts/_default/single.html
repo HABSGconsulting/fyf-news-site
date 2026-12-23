@@ -18,18 +18,7 @@
 {{- $sourceLinks := $params.source_links | default slice }}
 {{- $learnLinks := $params.learn_links | default slice }}
 
-{{- $advTpEn := $params.advisor_talking_point_en | default "" }}
-{{- $advTpHi := $params.advisor_talking_point_hi | default "" }}
-{{- $advOppEn := $params.advisor_opportunity_en | default "" }}
-{{- $advOppHi := $params.advisor_opportunity_hi | default "" }}
-{{- $advTp := cond (and $isHindi (ne $advTpHi "")) $advTpHi $advTpEn }}
-{{- $advOpp := cond (and $isHindi (ne $advOppHi "")) $advOppHi $advOppEn }}
-{{- $hasAdvisor := or (ne $advTp "") (ne $advOpp "") }}
-
 {{- $waCaption := $params.whatsapp_caption | default $headline }}
-{{- $waShareText := $waCaption }}
-{{- if ne $advTp "" }}{{- $waShareText = printf "%s -- %s" $waCaption $advTp }}{{- end }}
-{{- $waFullMsg := printf "%s %s" $waShareText .Permalink }}
 
 <article class="fyf-wrap nd-article-wrap">
   <div class="nd-article-top-bar">
@@ -66,6 +55,7 @@
   </header>
 
   {{- $isPolicy := eq .Section "policy" }}
+  <div id="deskHost"></div>
   <div id="storyBody"></div>
   <noscript><p>{{ $what | default $ctx }}</p></noscript>
   {{- $en := dict "happened" ($params.what_happened_en | default "") "why" ($params.why_it_matters_en | default "") "points" ($params.key_points_en | default slice) "figures" ($params.key_figures_en | default slice) "what" ($params.what_changes_en | default "") "who" ($params.who_affected_en | default "") "act" ($params.action_command_en | default "") }}
@@ -75,6 +65,7 @@
     {{- $hiData = $en }}
   {{- end }}
   <script src="/js/story.js"></script>
+  <script src="/js/desk-notes.js"></script>
   <script>
   (function () {
     var data = { en: {{ $en | jsonify | safeJS }}, hi: {{ $hiData | jsonify | safeJS }} };
@@ -83,30 +74,12 @@
       document.getElementById("storyBody").innerHTML = window.FYFStory[policy ? "policy" : "news"](data[lang], lang === "hi");
     };
     window.drawStory({{ if $isHindi }}"hi"{{ else }}"en"{{ end }});
+    window.FYFDesk.attach(document.getElementById("deskHost"), document.getElementById("storyBody"), {{ .File.ContentBaseName | lower }});
   })();
   </script>
 
   {{- if .Content }}
   <div class="nd-prose">{{ .Content }}</div>
-  {{- end }}
-
-  {{- if $hasAdvisor }}
-  <div class="nd-wa-studio">
-    <div class="nd-wa-studio-head">
-      <strong>{{ if $isHindi }}सलाहकार WhatsApp स्टूडियो (For Advisors){{ else }}For Advisors · WhatsApp Forward Studio{{ end }}</strong>
-    </div>
-    <div class="nd-wa-bubble">
-      {{ with $advTp }}<p class="nd-wa-bubble-text js-bilingual" data-en="{{ $advTpEn | default . }}" data-hi="{{ $advTpHi | default . }}">{{ . }}</p>{{ end }}
-      {{ with $advOpp }}<div class="nd-wa-opp"><strong>{{ if $isHindi }}संवाद अवसर: {{ else }}Client Opportunity: {{ end }}</strong><span class="js-bilingual" data-en="{{ $advOppEn | default . }}" data-hi="{{ $advOppHi | default . }}">{{ . }}</span></div>{{ end }}
-    </div>
-    <div class="nd-adv-actions">
-      <a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text={{ $waFullMsg | urlquery }}" target="_blank" rel="noopener noreferrer">
-        {{ if $isHindi }}WhatsApp पर निवेशकों को भेजें ↗{{ else }}Forward on WhatsApp ↗{{ end }}
-      </a>
-      <button type="button" class="nd-copy-btn" id="btnCopyAdvisorNote">{{ if $isHindi }}नोट कॉपी करें{{ else }}Copy Advisor Note{{ end }}</button>
-      <span class="nd-copy-status" id="copyAdvisorStatus" aria-live="polite"></span>
-    </div>
-  </div>
   {{- end }}
 
   {{- if $learnLinks }}
@@ -135,11 +108,9 @@
     </div>
 
     <div class="nd-foot-right">
-      {{- if not $hasAdvisor }}
       <a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text={{ printf "%s %s" $waCaption .Permalink | urlquery }}" target="_blank" rel="noopener noreferrer">
         {{ if $isHindi }}WhatsApp पर साझा करें ↗{{ else }}Share on WhatsApp ↗{{ end }}
       </a>
-      {{- end }}
       <a class="nd-btn nd-btn--ghost" href="{{ $backUrl }}">{{ $backLabel }}</a>
     </div>
   </footer>
@@ -192,19 +163,6 @@
     });
   }
 
-  // Copy Advisor Note
-  var btn = document.getElementById("btnCopyAdvisorNote");
-  var status = document.getElementById("copyAdvisorStatus");
-  if (btn) {
-    btn.addEventListener("click", function () {
-      var payload = {{ $waFullMsg | jsonify }};
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(payload).then(function () {
-          if (status) status.textContent = "Copied ✓";
-        });
-      }
-    });
-  }
 })();
 </script>
 {{- end }}

@@ -162,6 +162,7 @@
 </aside>
 
 <script src="/js/story.js"></script>
+<script src="/js/desk-notes.js"></script>
 <script type="application/json" id="fyfPolicyData">{{ $policyJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfPolicyCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
 <script>
@@ -489,6 +490,7 @@
       '</div>' +
       '<div class="nd-pol-ministry-line">' + esc(it.ministry) + (it.horizon ? ' · ' + esc(it.horizon) : '') + '</div>' +
       '<h2 class="nd-drawer-title" id="polDrawerTitle">' + esc(it.title) + '</h2>' +
+      '<div id="polDeskHost"></div>' +
       window.FYFStory.policy(it, SITE_IS_HI) +
       '<div class="nd-drawer-sources">' +
         '<span class="nd-foot-label">' + (SITE_IS_HI ? 'आधिकारिक स्रोत व साझाकरण' : 'Official Source & Share') + '</span>' +
@@ -497,6 +499,9 @@
           '<a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text=' + encodeURIComponent(waMsg) + '" target="_blank" rel="noopener noreferrer">' + (SITE_IS_HI ? "WhatsApp पर साझा करें ↗" : "Share on WhatsApp ↗") + '</a>' +
         '</div>' +
       '</div>';
+
+    window.FYFDesk.attach(document.getElementById("polDeskHost"), drawerBody.querySelector(".st"),
+      it.url.split("/").filter(Boolean).pop());
 
     backdrop.hidden = false;
     drawer.hidden = false;

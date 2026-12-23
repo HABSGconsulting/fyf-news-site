@@ -61,7 +61,7 @@
   {{- range ($p.learn_links | default slice) }}
     {{- $learnList = $learnList | append (dict "url" (.url | default "") "label" (.label | default "Read on The Study")) }}
   {{- end }}
-  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "advTpEn" ($p.advisor_talking_point_en | default "") "advTpHi" ($p.advisor_talking_point_hi | default "") "advOppEn" ($p.advisor_opportunity_en | default "") "advOppHi" ($p.advisor_opportunity_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList "happenedEn" ($p.what_happened_en | default "") "happenedHi" ($p.what_happened_hi | default "") "whyEn" ($p.why_it_matters_en | default "") "whyHi" ($p.why_it_matters_hi | default "") "pointsEn" ($p.key_points_en | default slice) "pointsHi" ($p.key_points_hi | default slice) "figsEn" ($p.key_figures_en | default slice) "figsHi" ($p.key_figures_hi | default slice)) }}
+  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList "happenedEn" ($p.what_happened_en | default "") "happenedHi" ($p.what_happened_hi | default "") "whyEn" ($p.why_it_matters_en | default "") "whyHi" ($p.why_it_matters_hi | default "") "pointsEn" ($p.key_points_en | default slice) "pointsHi" ($p.key_points_hi | default slice) "figsEn" ($p.key_figures_en | default slice) "figsHi" ($p.key_figures_hi | default slice)) }}
 {{- end }}
 
 {{- /* Capped More Reads: strictly last 4 active days, deduplicated by URL */}}
@@ -238,6 +238,7 @@
 </aside>
 
 <script src="/js/story.js"></script>
+<script src="/js/desk-notes.js"></script>
 <script type="application/json" id="fyfNewsData">{{ $newsJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfMoreReadsData">{{ $cappedMoreReads | jsonify | safeJS }}</script>
@@ -338,8 +339,6 @@
   function getWhat(it, useHi)  { return (useHi && it.whatHi)  ? it.whatHi  : it.whatEn; }
   function getDo(it, useHi)    { return (useHi && it.doHi)    ? it.doHi    : it.doEn; }
   function getWho(it, useHi)   { return (useHi && it.whoHi)   ? it.whoHi   : it.whoEn; }
-  function getAdvTp(it, useHi) { return (useHi && it.advTpHi) ? it.advTpHi : it.advTpEn; }
-  function getAdvOpp(it, useHi){ return (useHi && it.advOppHi)? it.advOppHi: it.advOppEn; }
 
   function matchesFilter(it) {
     if (activeLens !== "ALL" && it.persona !== activeLens) return false;
@@ -665,11 +664,7 @@
     var who = getWho(it, useHi);
     var what = getWhat(it, useHi);
     var doTxt = getDo(it, useHi);
-    var advTp = getAdvTp(it, useHi);
-    var advOpp = getAdvOpp(it, useHi);
-    var hasAdv = !!(advTp || advOpp);
-    var waCap = it.waCaption || title;
-    var waMsg = advTp ? (waCap + "\n\n" + advTp + "\n" + it.permalink) : (waCap + "\n" + it.permalink);
+    var waMsg = (it.waCaption || title) + "\n" + it.permalink;
 
     var sourcesHtml = "";
     if (it.sources && it.sources.length) {
@@ -689,27 +684,6 @@
         }).join("") + '</div></div>';
     }
 
-    var advisorHtml = "";
-    if (hasAdv) {
-      advisorHtml =
-        '<div class="nd-wa-studio">' +
-          '<div class="nd-wa-studio-head">' +
-            '<strong>' + (useHi ? 'सलाहकार WhatsApp स्टूडियो (For Advisors)' : 'For Advisors · WhatsApp Forward Studio') + '</strong>' +
-          '</div>' +
-          '<div class="nd-wa-bubble">' +
-            '<p class="nd-wa-bubble-text">' + esc(advTp || waCap) + '</p>' +
-            (advOpp ? '<div class="nd-wa-opp"><strong>' + (useHi ? 'संवाद अवसर: ' : 'Client Opportunity: ') + '</strong>' + esc(advOpp) + '</div>' : '') +
-          '</div>' +
-          '<div class="nd-adv-actions">' +
-            '<a class="nd-wa-share-btn" href="https://api.whatsapp.com/send?text=' + encodeURIComponent(waMsg) + '" target="_blank" rel="noopener noreferrer">' +
-              (useHi ? 'WhatsApp पर भेजें ↗' : 'Forward on WhatsApp ↗') +
-            '</a>' +
-            '<button type="button" class="nd-copy-btn" id="ndDrawerCopyBtn">' + (useHi ? 'संदेश कॉपी करें' : 'Copy Note') + '</button>' +
-            '<span class="nd-copy-status" id="ndDrawerCopyStatus"></span>' +
-          '</div>' +
-        '</div>';
-    }
-
     var pick = function (en, hiVal) { return useHi && hiVal && hiVal.length ? hiVal : en; };
     drawerBody.innerHTML =
       '<div class="nd-story-head">' +
@@ -718,27 +692,20 @@
         '<span class="nd-time">' + esc(it.dayFull) + '</span>' +
       '</div>' +
       '<h2 class="nd-drawer-title" id="ndDrawerTitle">' + esc(title) + '</h2>' +
+      '<div id="ndDeskHost"></div>' +
       window.FYFStory.news({
         happened: pick(it.happenedEn, it.happenedHi), why: pick(it.whyEn, it.whyHi),
         points: pick(it.pointsEn, it.pointsHi), figures: pick(it.figsEn, it.figsHi),
         what: what, who: who, act: doTxt
       }, useHi) +
-      advisorHtml +
       learnHtml +
       '<div class="nd-drawer-sources">' +
         '<span class="nd-foot-label">' + (useHi ? 'मूल स्रोत' : 'Original Source') + '</span>' +
         '<div class="nd-foot-links">' + (sourcesHtml || '<span class="nd-muted-note">Source link not listed</span>') + '</div>' +
       '</div>';
 
-    var cBtn = document.getElementById("ndDrawerCopyBtn");
-    var cStat = document.getElementById("ndDrawerCopyStatus");
-    if (cBtn) {
-      cBtn.addEventListener("click", function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(waMsg).then(function () { if (cStat) cStat.textContent = "Copied ✓"; });
-        }
-      });
-    }
+    window.FYFDesk.attach(document.getElementById("ndDeskHost"), drawerBody.querySelector(".st"),
+      it.url.split("/").filter(Boolean).pop());
   }
 
   function openDrawer(id) {
