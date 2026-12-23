@@ -1,7 +1,8 @@
-# Posts unpublished on 23 December 2026
+# Posts removed on 23 December 2026
 
-625 news stories set to `draft: true` (nothing deleted). To restore one, set `draft: false`.
-No policy card was flagged. The filter is `src/compliance/filter.py` in the news engine.
+Later the same day all of these were deleted from the site: 632 stories, 645 files counting the Hindi versions. This page keeps the list and the reasons.
+The first pass covered 625 stories and the second pass 7 more (8 files).
+No policy card was flagged in the first pass. The filter is `src/compliance/filter.py` in the news engine.
 
 ## Stories per rule (one story can break several)
 
