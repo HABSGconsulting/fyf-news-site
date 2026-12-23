@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for property sellers planning tax-efficient reinvestment."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for tax planning during the current assessment year."
+  immediacy_reasoning:     "Relevant for tax preparation during the current assessment year."
   materiality_score:       2
   materiality_reasoning:   "Significant tax saving potential through Section 54 compliance."
   surprise_score:          0

@@ -29,7 +29,7 @@ who_affected_hi:    "बिजनेस ओनर और कॉर्पोर�
 what_changes_en:    "SEBI is proposing to relax eligibility norms for directors at Market Infrastructure Institutions (MIIs) to attract better talent."
 what_changes_hi:    "SEBI बेहतर प्रतिभाओं को आकर्षित करने के लिए मार्केट इंफ्रास्ट्रक्चर इंस्टीट्यूशंस (MIIs) के निदेशकों के लिए पात्रता मानदंडों में ढील देने का प्रस्ताव कर रहा है।"
 action_command_en:  "Monitor the final notification from SEBI to understand how these governance changes might impact market transparency."
-action_command_hi:  "SEBI की अंतिम अधिसूचना पर नज़र रखें ताकि यह समझा जा सके कि ये गवर्नेंस बदलाव बाजार की पारदर्शिता को कैसे प्रभावित कर सकते हैं।"
+action_command_hi:  "SEBI की अंतिम अधिसूचना पर नजर रखें ताकि यह समझा जा सके कि ये गवर्नेंस बदलाव बाजार की पारदर्शिता को कैसे प्रभावित कर सकते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

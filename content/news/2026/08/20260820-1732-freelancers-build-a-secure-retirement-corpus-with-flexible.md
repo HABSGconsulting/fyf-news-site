@@ -54,7 +54,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "NPS provides significant tax benefits and disciplined retirement savings for those without employer-sponsored PF."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice for non-salaried individuals."
+  surprise_reasoning:      "Standard money planning advice for non-salaried individuals."
   actionability_score:     1
   actionability_reasoning: "Provides clear, actionable steps for freelancers to manage irregular income flows."
   validation_failed:       false

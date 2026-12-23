@@ -30,7 +30,7 @@ who_affected_hi:    "लॉजिस्टिक्स सेक्टर मे
 what_changes_en:    "The company has filed draft papers with SEBI to raise Rs 750 crore for expanding its warehousing portfolio."
 what_changes_hi:    "कंपनी ने अपने वेयरहाउसिंग पोर्टफोलियो के विस्तार के लिए 750 करोड़ रुपये जुटाने हेतु SEBI के पास ड्राफ्ट पेपर दाखिल किए हैं।"
 action_command_en:  "Monitor the final prospectus for details on asset quality and dividend yield projections before the issue opens."
-action_command_hi:  "IPO खुलने से पहले एसेट क्वालिटी और डिविडेंड यील्ड के अनुमानों के लिए फाइनल प्रॉस्पेक्टस पर नज़र रखें।"
+action_command_hi:  "IPO खुलने से पहले एसेट क्वालिटी और डिविडेंड यील्ड के अनुमानों के लिए फाइनल प्रॉस्पेक्टस पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

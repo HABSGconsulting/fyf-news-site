@@ -29,8 +29,8 @@ who_affected_en:    "Any taxpayer who received gifts from friends or family duri
 who_affected_hi:    "कोई भी करदाता जिसे वित्तीय वर्ष के दौरान दोस्तों या परिवार से उपहार मिले हैं।"
 what_changes_en:    "You must now disclose specific exempt gifts in your ITR to ensure full compliance with tax reporting norms."
 what_changes_hi:    "आपको अब अपने ITR में विशिष्ट कर-मुक्त उपहारों का खुलासा करना होगा ताकि टैक्स रिपोर्टिंग नियमों का पूर्ण पालन हो सके।"
-action_command_en:  "Compile a list of all gifts received and consult your tax advisor to determine which ones require disclosure in your ITR."
-action_command_hi:  "प्राप्त सभी उपहारों की सूची बनाएं और अपने टैक्स सलाहकार से चर्चा करें कि उनमें से किनका खुलासा ITR में करना आवश्यक है।"
+action_command_en:  "Compile a list of all gifts received and consult your tax professional to determine which ones require disclosure in your ITR."
+action_command_hi:  "प्राप्त सभी उपहारों की सूची बनाएं और अपने कर विशेषज्ञ से चर्चा करें कि उनमें से किनका खुलासा ITR में करना आवश्यक है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

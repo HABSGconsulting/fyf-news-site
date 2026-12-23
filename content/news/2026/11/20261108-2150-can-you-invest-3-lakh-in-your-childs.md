@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for parents planning for children's future education and tax saving."
   immediacy_score:         1
-  immediacy_reasoning:     "Standard tax planning query, not time-sensitive."
+  immediacy_reasoning:     "Standard tax preparation query, not time-sensitive."
   materiality_score:       2
   materiality_reasoning:   "Clarifies the annual investment limit for PPF accounts, preventing potential tax compliance issues."
   surprise_score:          0

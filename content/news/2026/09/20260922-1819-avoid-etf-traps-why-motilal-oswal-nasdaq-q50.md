@@ -3,7 +3,7 @@
 title:           "Avoid ETF traps: Why Motilal Oswal Nasdaq Q50 crashed after premium surge"
 title_hi:        "ETF में निवेश करते समय सावधान रहें: Motilal Oswal Nasdaq Q50 में भारी गिरावट"
 date:            2026-09-22T18:19:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

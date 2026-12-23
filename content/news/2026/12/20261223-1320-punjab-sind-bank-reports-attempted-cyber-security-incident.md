@@ -29,7 +29,7 @@ who_affected_hi:    "पंजाब एंड सिंध बैंक के 
 what_changes_en:    "The bank detected an attempted cyber security incident but reports no financial loss."
 what_changes_hi:    "बैंक ने साइबर सुरक्षा उल्लंघन के एक प्रयास का पता लगाया है, लेकिन कोई वित्तीय नुकसान नहीं हुआ है।"
 action_command_en:  "Keep a close watch on your bank statements and report any suspicious activity to your bank immediately."
-action_command_hi:  "अपने बैंक स्टेटमेंट पर नज़र रखें और किसी भी संदिग्ध गतिविधि की सूचना तुरंत अपने बैंक को दें।"
+action_command_hi:  "अपने बैंक स्टेटमेंट पर नजर रखें और किसी भी संदिग्ध गतिविधि की सूचना तुरंत अपने बैंक को दें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "Punjab & Sind Bank identified an attempted cyber security breach. A preliminary assessment shows no money was lost by the bank or its customers. The bank is currently conducting a detailed review."

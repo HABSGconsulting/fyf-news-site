@@ -53,7 +53,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Regulatory focus on consumer protection is a long-term structural shift."
   materiality_score:       2
-  materiality_reasoning:   "Better product transparency directly impacts long-term financial planning and health coverage."
+  materiality_reasoning:   "Better product transparency directly impacts long-term money planning and health coverage."
   surprise_score:          1
   surprise_reasoning:      "Regulatory push for transparency is consistent with recent Irdai initiatives."
   actionability_score:     1

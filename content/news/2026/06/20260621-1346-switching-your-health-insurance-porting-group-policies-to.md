@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for employees transitioning jobs or retiring."
   immediacy_score:         1
-  immediacy_reasoning:     "Not time-sensitive, but useful for financial planning."
+  immediacy_reasoning:     "Not time-sensitive, but useful for money planning."
   materiality_score:       1
   materiality_reasoning:   "Impacts individual health coverage continuity."
   surprise_score:          0

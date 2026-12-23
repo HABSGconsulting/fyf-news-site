@@ -28,8 +28,8 @@ who_affected_en:    "This affects all business owners and MSME operators registe
 who_affected_hi:    "यह सभी बिजनेस मालिकों और GST के तहत पंजीकृत MSME संचालकों को प्रभावित करता है।"
 what_changes_en:    "The CBIC has introduced standardized guidelines for GST registration, tax demand proceedings, and export payment verification to streamline compliance."
 what_changes_hi:    "CBIC ने GST रजिस्ट्रेशन, टैक्स डिमांड और एक्सपोर्ट पेमेंट वेरिफिकेशन के लिए नई गाइडलाइन्स जारी की हैं ताकि अनुपालन प्रक्रिया को सरल बनाया जा सके।"
-action_command_en:  "Review your current GST filing processes and consult your tax advisor to ensure alignment with these new procedural circulars."
-action_command_hi:  "अपनी वर्तमान GST फाइलिंग प्रक्रियाओं की समीक्षा करें और इन नए सर्कुलर के अनुसार अनुपालन सुनिश्चित करने के लिए अपने टैक्स सलाहकार से बात करें।"
+action_command_en:  "Review your current GST filing processes and consult your tax professional to ensure alignment with these new procedural circulars."
+action_command_hi:  "अपनी वर्तमान GST फाइलिंग प्रक्रियाओं की समीक्षा करें और इन नए सर्कुलर के अनुसार अनुपालन सुनिश्चित करने के लिए अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

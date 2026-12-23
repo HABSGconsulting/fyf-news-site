@@ -11,7 +11,7 @@
     <span>{{ if $isHi }}{{ $p.brand_name_hi }}{{ else }}{{ $p.brand_name }}{{ end }}<small>{{ if $isHi }}समाचार और पॉलिसी डेस्क{{ else }}News &amp; Policy Desk{{ end }}</small></span>
   </a>
   <ul class="fyfh-own">
-    <li><a href="{{ if $isHi }}/hi/{{ else }}/{{ end }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ if $isHi }}न्यूज़ डेस्क{{ else }}News Desk{{ end }}</a></li>
+    <li><a href="{{ if $isHi }}/hi/{{ else }}/{{ end }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ if $isHi }}न्यूज डेस्क{{ else }}News Desk{{ end }}</a></li>
     <li><a href="{{ if $isHi }}/hi/policy/{{ else }}/policy/{{ end }}"{{ if $isPolicy }} aria-current="page"{{ end }}>{{ if $isHi }}पॉलिसी डेस्क{{ else }}Policy Desk{{ end }}</a></li>
   </ul>
   <a class="fyfh-fallback" href="https://fundyourfreedom.in/{{ if $isHi }}hi/{{ end }}explore/">{{ if $isHi }}सभी मंच{{ else }}All sites{{ end }}</a>

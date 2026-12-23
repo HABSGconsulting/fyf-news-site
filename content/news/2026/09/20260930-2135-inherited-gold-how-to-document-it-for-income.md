@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "Relevant to a broad segment of Indian households holding gold."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for tax planning and compliance."
+  immediacy_reasoning:     "Relevant for tax preparation and compliance."
   materiality_score:       2
   materiality_reasoning:   "High impact if audited by Income Tax Department."
   surprise_score:          1

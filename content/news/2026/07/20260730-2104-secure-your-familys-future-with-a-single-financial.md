@@ -26,7 +26,7 @@ whatsapp_caption: "Is your family prepared for an emergency? Learn why a financi
 who_affected_en:    "Every investor who wants to ensure their family can access assets during emergencies."
 who_affected_hi:    "हर निवेशक जो यह सुनिश्चित करना चाहता है कि आपात स्थिति में उनके परिवार को उनकी संपत्ति तक पहुंच मिले।"
 what_changes_en:    "A master sheet consolidates all your bank accounts, investments, and insurance policies into one accessible document."
-what_changes_hi:    "एक मास्टर शीट आपके सभी बैंक खातों, निवेश और बीमा पॉलिसियों को एक ही दस्तावेज़ में समेकित करती है।"
+what_changes_hi:    "एक मास्टर शीट आपके सभी बैंक खातों, निवेश और बीमा पॉलिसियों को एक ही दस्तावेज में समेकित करती है।"
 action_command_en:  "Create a document listing all your assets and storage locations, then share its existence with your primary nominee."
 action_command_hi:  "अपनी सभी संपत्तियों और उनके दस्तावेजों की लोकेशन की एक लिस्ट बनाएं और अपने मुख्य नॉमिनी को इसके बारे में सूचित करें।"
 
@@ -52,7 +52,7 @@ scoring:
   materiality_score:       1
   materiality_reasoning:   "Crucial for family financial hygiene."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Encourages creation of a master document."
   validation_failed:       false

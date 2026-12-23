@@ -25,11 +25,11 @@ whatsapp_caption: "Pensioners' body pushes for 8th Pay Commission benefits. Stay
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Government retirees and pensioners tracking potential changes to their retirement income structure."
-who_affected_hi:    "सरकारी सेवानिवृत्त कर्मचारी और पेंशनभोगी जो अपनी रिटायरमेंट आय संरचना में संभावित बदलावों पर नज़र रख रहे हैं।"
+who_affected_hi:    "सरकारी सेवानिवृत्त कर्मचारी और पेंशनभोगी जो अपनी रिटायरमेंट आय संरचना में संभावित बदलावों पर नजर रख रहे हैं।"
 what_changes_en:    "A pensioners' body has submitted 11 demands, including a 20% interim relief and pre-2026 pension revision."
 what_changes_hi:    "पेंशनभोगियों के एक संगठन ने 11 मांगें रखी हैं, जिसमें 20% अंतरिम राहत और 2026 से पहले की पेंशन का संशोधन शामिल है।"
 action_command_en:  "Monitor official government notifications regarding the 8th Pay Commission for any impact on your retirement cash flows."
-action_command_hi:  "अपनी रिटायरमेंट आय पर किसी भी प्रभाव के लिए 8th Pay Commission से संबंधित आधिकारिक सरकारी अधिसूचनाओं पर नज़र रखें।"
+action_command_hi:  "अपनी रिटायरमेंट आय पर किसी भी प्रभाव के लिए 8th Pay Commission से संबंधित आधिकारिक सरकारी अधिसूचनाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

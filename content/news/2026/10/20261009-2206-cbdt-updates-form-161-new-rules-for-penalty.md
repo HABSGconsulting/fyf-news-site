@@ -28,8 +28,8 @@ who_affected_en:    "Taxpayers seeking a waiver of penalties under income tax re
 who_affected_hi:    "Income Tax नियमों के तहत पेनल्टी माफी की मांग करने वाले करदाता।"
 what_changes_en:    "The CBDT has amended Form 161, updating the procedural requirements and conditions for filing penalty waiver applications."
 what_changes_hi:    "CBDT ने Form 161 में संशोधन किया है, जिससे पेनल्टी माफी आवेदन दाखिल करने की प्रक्रिया और शर्तों में बदलाव आया है।"
-action_command_en:  "Consult your tax advisor to ensure your penalty waiver application complies with the updated Form 161 requirements."
-action_command_hi:  "अपने टैक्स सलाहकार से बात करें ताकि यह सुनिश्चित हो सके कि आपका पेनल्टी माफी आवेदन नए Form 161 के नियमों के अनुरूप है।"
+action_command_en:  "Consult your tax professional to ensure your penalty waiver application complies with the updated Form 161 requirements."
+action_command_hi:  "अपने कर विशेषज्ञ से बात करें ताकि यह सुनिश्चित हो सके कि आपका पेनल्टी माफी आवेदन नए Form 161 के नियमों के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

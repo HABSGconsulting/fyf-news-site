@@ -28,8 +28,8 @@ who_affected_en:    "Taxpayers holding undisclosed foreign income or assets."
 who_affected_hi:    "वे करदाता जिनके पास अघोषित विदेशी आय या संपत्ति है।"
 what_changes_en:    "The new scheme allows declaration of foreign assets with a 60% tax payment to gain immunity from penalties."
 what_changes_hi:    "नई योजना के तहत 60% टैक्स का भुगतान करके आप विदेशी संपत्ति घोषित कर सकते हैं और पेनल्टी से छूट पा सकते हैं।"
-action_command_en:  "Consult your tax advisor immediately to evaluate if this disclosure scheme applies to your specific financial situation."
-action_command_hi:  "यह जानने के लिए कि क्या यह योजना आप पर लागू होती है, तुरंत अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional immediately to evaluate if this disclosure scheme applies to your specific financial situation."
+action_command_hi:  "यह जानने के लिए कि क्या यह योजना आप पर लागू होती है, तुरंत अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"

@@ -28,8 +28,8 @@ who_affected_en:    "Long-term equity investors and traders are watching these p
 who_affected_hi:    "लॉन्ग-टर्म इक्विटी निवेशक और ट्रेडर इस संभावित टैक्स बदलाव पर नजर बनाए हुए हैं।"
 what_changes_en:    "The CBDT is currently consulting stakeholders on potential adjustments to the capital gains tax structure for the upcoming budget."
 what_changes_hi:    "CBDT आगामी बजट के लिए कैपिटल गेन्स टैक्स स्ट्रक्चर में संभावित बदलावों पर हितधारकों के साथ परामर्श कर रहा है।"
-action_command_en:  "Monitor official budget announcements and consult your tax advisor regarding your current capital gains tax harvesting strategy."
-action_command_hi:  "बजट की आधिकारिक घोषणाओं पर नजर रखें और अपनी कैपिटल गेन्स टैक्स हार्वेस्टिंग रणनीति के लिए अपने टैक्स सलाहकार से बात करें।"
+action_command_en:  "Monitor official budget announcements and consult your tax professional regarding your current capital gains tax harvesting strategy."
+action_command_hi:  "बजट की आधिकारिक घोषणाओं पर नजर रखें और अपनी कैपिटल गेन्स टैक्स हार्वेस्टिंग रणनीति के लिए अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

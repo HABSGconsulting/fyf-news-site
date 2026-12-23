@@ -26,7 +26,7 @@ whatsapp_caption: "Nuvoco Vistas के शेयर 14% ऊपर! कंपन
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Long-term investors holding cement sector stocks or those tracking infrastructure-linked companies."
-who_affected_hi:    "लॉन्ग-टर्म निवेशक जो सीमेंट सेक्टर के शेयरों में निवेशित हैं या इंफ्रास्ट्रक्चर से जुड़ी कंपनियों पर नज़र रखते हैं।"
+who_affected_hi:    "लॉन्ग-टर्म निवेशक जो सीमेंट सेक्टर के शेयरों में निवेशित हैं या इंफ्रास्ट्रक्चर से जुड़ी कंपनियों पर नजर रखते हैं।"
 what_changes_en:    "The company reported a 20% YoY jump in Q1 net profit to Rs 160 crore with record-high EBITDA."
 what_changes_hi:    "कंपनी ने Q1 में 20% की सालाना वृद्धि के साथ 160 करोड़ रुपये का नेट प्रॉफिट और अब तक का सबसे अधिक EBITDA दर्ज किया है।"
 action_command_en:  "Assess if your current cement sector allocation needs rebalancing following this strong quarterly performance."

@@ -30,7 +30,7 @@ who_affected_hi:    "टेक्नोलॉजी, ऊर्जा या व�
 what_changes_en:    "The proposed trade deal aims to reduce costs on items ranging from GPUs and aircraft engines to soybean oil and fruits."
 what_changes_hi:    "प्रस्तावित ट्रेड डील का उद्देश्य GPU और एयरक्राफ्ट इंजन से लेकर सोयाबीन तेल और फलों तक की वस्तुओं की लागत को कम करना है।"
 action_command_en:  "Monitor retail price trends for imported electronics and food items to adjust your household or business procurement budget accordingly."
-action_command_hi:  "आयातित इलेक्ट्रॉनिक्स और खाद्य वस्तुओं के रिटेल मूल्य रुझानों पर नज़र रखें ताकि आप अपने घरेलू या व्यावसायिक बजट को तदनुसार समायोजित कर सकें।"
+action_command_hi:  "आयातित इलेक्ट्रॉनिक्स और खाद्य वस्तुओं के रिटेल मूल्य रुझानों पर नजर रखें ताकि आप अपने घरेलू या व्यावसायिक बजट को तदनुसार समायोजित कर सकें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

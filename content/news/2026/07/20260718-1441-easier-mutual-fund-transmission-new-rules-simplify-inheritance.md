@@ -22,7 +22,7 @@ concept_difficulty: "beginner"
 premium:         true
 push_notify:     true
 shareable:       true
-whatsapp_caption: "गुड न्यूज़! AMFI ने mutual fund ट्रांसमिशन को आसान बनाया। अपने परिवार के लिए नॉमिनेशन चेक करें।"
+whatsapp_caption: "गुड न्यूज! AMFI ने mutual fund ट्रांसमिशन को आसान बनाया। अपने परिवार के लिए नॉमिनेशन चेक करें।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "All mutual fund investors planning for family financial security and estate succession."

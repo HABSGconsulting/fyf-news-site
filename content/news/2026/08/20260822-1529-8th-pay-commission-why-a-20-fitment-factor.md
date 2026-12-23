@@ -24,7 +24,7 @@ whatsapp_caption: "8th Pay Commission की चर्चाओं के बी
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Central government employees planning their personal finances based on potential salary hikes."
-who_affected_hi:    "केंद्र सरकार के कर्मचारी जो संभावित वेतन वृद्धि के आधार पर अपनी वित्तीय योजना बना रहे हैं।"
+who_affected_hi:    "केंद्र सरकार के कर्मचारी जो संभावित वेतन वृद्धि के आधार पर अपनी धन की योजना बना रहे हैं।"
 what_changes_en:    "While a 2.0 fitment factor may double basic pay, the overall gross salary increase will be lower due to adjustments in DA and HRA."
 what_changes_hi:    "हालांकि 2.0 फिटमेंट फैक्टर बेसिक पे को दोगुना कर सकता है, लेकिन DA और HRA में समायोजन के कारण कुल ग्रॉस सैलरी में वृद्धि कम होगी।"
 action_command_en:  "Avoid making large debt commitments based on speculative salary figures until official notifications are released."

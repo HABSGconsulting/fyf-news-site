@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "EPFO 2026 reforms: Faster claim settlements and real-time tracking coming"
-title_hi:        "EPFO 2026 सुधार: अब तेज़ी से होगा क्लेम सेटलमेंट और रियल-टाइम ट्रैकिंग"
+title_hi:        "EPFO 2026 सुधार: अब तेजी से होगा क्लेम सेटलमेंट और रियल-टाइम ट्रैकिंग"
 date:            2026-07-02T15:50:45+05:30
 draft:           false
 content_type:    "news"

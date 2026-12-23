@@ -29,7 +29,7 @@ who_affected_hi:    "वे लॉन्ग-टर्म इक्विटी �
 what_changes_en:    "SEBI is considering reintroducing the open-market window for buybacks, which could allow companies to repurchase shares more efficiently."
 what_changes_hi:    "SEBI बायबैक के लिए ओपन-मार्केट विंडो को फिर से शुरू करने पर विचार कर रहा है, जिससे कंपनियां अधिक कुशलता से शेयर वापस खरीद सकेंगी।"
 action_command_en:  "Monitor your portfolio for companies with strong cash flows that may utilize this route to return capital."
-action_command_hi:  "अपने पोर्टफोलियो में उन कंपनियों पर नज़र रखें जिनके पास मजबूत कैश फ्लो है और जो पूंजी वापस करने के लिए इस मार्ग का उपयोग कर सकती हैं।"
+action_command_hi:  "अपने पोर्टफोलियो में उन कंपनियों पर नजर रखें जिनके पास मजबूत कैश फ्लो है और जो पूंजी वापस करने के लिए इस मार्ग का उपयोग कर सकती हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

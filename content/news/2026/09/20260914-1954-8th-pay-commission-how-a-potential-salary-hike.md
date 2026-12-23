@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Anticipated development."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning adjustments."
+  actionability_reasoning: "Allows for money planning adjustments."
   validation_failed:       false
   validation_warnings:     []
 ---

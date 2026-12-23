@@ -25,11 +25,11 @@ whatsapp_caption: "Adani Enterprises upsizes its QIP to Rs 15,000 crore. Strong 
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Long-term investors holding Adani Enterprises or tracking large-cap conglomerate performance."
-who_affected_hi:    "Adani Enterprises के शेयरधारक और बड़े कॉरपोरेट समूहों के प्रदर्शन पर नज़र रखने वाले निवेशक।"
+who_affected_hi:    "Adani Enterprises के शेयरधारक और बड़े कॉरपोरेट समूहों के प्रदर्शन पर नजर रखने वाले निवेशक।"
 what_changes_en:    "The company increased its QIP size to Rs 15,000 crore after receiving bids worth Rs 38,000 crore."
 what_changes_hi:    "कंपनी ने 38,000 करोड़ रुपये की बोलियां मिलने के बाद अपने QIP का आकार बढ़ाकर 15,000 करोड़ रुपये कर दिया है।"
 action_command_en:  "Monitor how the company deploys these funds toward its new projects and debt reduction strategies."
-action_command_hi:  "इस बात पर नज़र रखें कि कंपनी इन फंड्स का उपयोग अपने नए प्रोजेक्ट्स और कर्ज कम करने की रणनीतियों में कैसे करती है।"
+action_command_hi:  "इस बात पर नजर रखें कि कंपनी इन फंड्स का उपयोग अपने नए प्रोजेक्ट्स और कर्ज कम करने की रणनीतियों में कैसे करती है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

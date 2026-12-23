@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried employees planning retirement."
   immediacy_score:         1
-  immediacy_reasoning:     "Standard tax planning topic, not time-sensitive."
+  immediacy_reasoning:     "Standard tax preparation topic, not time-sensitive."
   materiality_score:       2
   materiality_reasoning:   "Impacts tax liability and retirement corpus for high-earning salaried individuals."
   surprise_score:          0

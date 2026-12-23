@@ -51,7 +51,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "Health insurance is a universal concern for retail investors and families."
   immediacy_score:         1
-  immediacy_reasoning:     "Understanding policy terms is essential for long-term financial planning."
+  immediacy_reasoning:     "Understanding policy terms is essential for long-term money planning."
   materiality_score:       1
   materiality_reasoning:   "Waiting periods directly impact the utility of a health insurance policy during medical emergencies."
   surprise_score:          0

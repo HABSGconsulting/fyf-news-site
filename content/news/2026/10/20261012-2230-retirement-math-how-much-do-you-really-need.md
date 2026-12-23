@@ -48,7 +48,7 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  7
   reach_score:             2
-  reach_reasoning:         "High relevance for long-term financial planning."
+  reach_reasoning:         "High relevance for long-term money planning."
   immediacy_score:         1
   immediacy_reasoning:     "Planning is a continuous process."
   materiality_score:       2

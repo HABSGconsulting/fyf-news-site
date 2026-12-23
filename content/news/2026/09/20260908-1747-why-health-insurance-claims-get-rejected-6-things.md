@@ -28,7 +28,7 @@ whatsapp_caption: "Don't let your health insurance claim get rejected. Here are 
 who_affected_en:    "Anyone holding a health insurance policy or planning to buy one."
 who_affected_hi:    "कोई भी व्यक्ति जिसके पास हेल्थ इंश्योरेंस पॉलिसी है या जो खरीदने की योजना बना रहा है।"
 what_changes_en:    "Insurers may reject claims due to non-disclosure, waiting periods, or missing documentation, despite active coverage."
-what_changes_hi:    "सक्रिय कवरेज के बावजूद, बीमा कंपनियाँ नॉन-डिस्क्लोजर, वेटिंग पीरियड या दस्तावेज़ों की कमी के कारण क्लेम रिजेक्ट कर सकती हैं।"
+what_changes_hi:    "सक्रिय कवरेज के बावजूद, बीमा कंपनियाँ नॉन-डिस्क्लोजर, वेटिंग पीरियड या दस्तावेजों की कमी के कारण क्लेम रिजेक्ट कर सकती हैं।"
 action_command_en:  "Review your policy document's exclusion list and ensure all your medical records are organized before filing any claim."
 action_command_hi:  "अपनी पॉलिसी के एक्सक्लूजन लिस्ट की समीक्षा करें और क्लेम फाइल करने से पहले सुनिश्चित करें कि आपके सभी मेडिकल रिकॉर्ड व्यवस्थित हैं।"
 

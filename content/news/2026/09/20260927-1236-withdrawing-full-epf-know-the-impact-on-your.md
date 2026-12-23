@@ -48,7 +48,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried employees and job seekers."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for long-term financial planning."
+  immediacy_reasoning:     "Relevant for long-term money planning."
   materiality_score:       1
   materiality_reasoning:   "Affects retirement corpus management."
   surprise_score:          0

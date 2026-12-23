@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarifies long-standing confusion regarding 'equal pay for equal work' norms."
   actionability_score:     1
-  actionability_reasoning: "Provides clarity for financial planning for those in re-employment."
+  actionability_reasoning: "Provides clarity for money planning for those in re-employment."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -26,7 +26,7 @@ whatsapp_caption: "Are you planning for 80 or 90? New longevity data suggests yo
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Retirees and individuals planning for long-term financial independence."
-who_affected_hi:    "रिटायर हो चुके लोग और लंबी अवधि की वित्तीय योजना बनाने वाले व्यक्ति।"
+who_affected_hi:    "रिटायर हो चुके लोग और लंबी अवधि की धन की योजना बनाने वाले व्यक्ति।"
 what_changes_en:    "Data shows 12.6% of 60-year-olds now reach age 90, requiring a longer funding runway."
 what_changes_hi:    "आंकड़े बताते हैं कि 60 वर्ष के 12.6% लोग अब 90 वर्ष की आयु तक पहुंच रहे हैं, जिससे लंबी अवधि के लिए फंड की आवश्यकता है।"
 action_command_en:  "Review your retirement plan to ensure your corpus accounts for an additional 10-15 years of living expenses."

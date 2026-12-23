@@ -49,13 +49,13 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for taxpayers selling property and looking for tax optimization."
   immediacy_score:         1
-  immediacy_reasoning:     "Tax planning is relevant at the time of sale, not immediate market reaction."
+  immediacy_reasoning:     "Tax preparation is relevant at the time of sale, not immediate market reaction."
   materiality_score:       2
   materiality_reasoning:   "Significant tax savings potential under Section 54."
   surprise_score:          0
   surprise_reasoning:      "This is a standard tax provision, not a new policy change."
   actionability_score:     2
-  actionability_reasoning: "Directly impacts financial planning decisions for property sellers."
+  actionability_reasoning: "Directly impacts money planning decisions for property sellers."
   validation_failed:       false
   validation_warnings:     []
 ---

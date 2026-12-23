@@ -53,7 +53,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Significant tax and currency implications."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning query."
+  surprise_reasoning:      "Standard money planning query."
   actionability_score:     2
   actionability_reasoning: "Requires comparative analysis before purchase."
   validation_failed:       false

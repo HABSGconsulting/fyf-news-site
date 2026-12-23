@@ -50,13 +50,13 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Targeted query for NRI investors returning to India."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for tax planning during relocation."
+  immediacy_reasoning:     "Relevant for tax preparation during relocation."
   materiality_score:       2
   materiality_reasoning:   "Tax implications on FCNR deposits can be significant."
   surprise_score:          0
   surprise_reasoning:      "Standard tax residency rules apply."
   actionability_score:     2
-  actionability_reasoning: "Requires proactive tax planning."
+  actionability_reasoning: "Requires proactive tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

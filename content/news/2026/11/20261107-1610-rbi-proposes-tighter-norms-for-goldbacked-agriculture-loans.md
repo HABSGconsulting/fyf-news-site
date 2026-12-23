@@ -29,7 +29,7 @@ who_affected_hi:    "क्रेडिट के लिए गोल्ड-ब�
 what_changes_en:    "The RBI is tightening checks on gold-backed agriculture loans classified as Priority Sector Lending (PSL) to ensure genuine end-use."
 what_changes_hi:    "RBI यह सुनिश्चित करने के लिए Priority Sector Lending (PSL) के तहत वर्गीकृत गोल्ड-बैक्ड कृषि ऋणों की जांच सख्त कर रहा है कि उनका उपयोग सही उद्देश्य के लिए हो।"
 action_command_en:  "If you rely on these loans, prepare for stricter documentation and potential changes in eligibility criteria for future credit."
-action_command_hi:  "यदि आप इन ऋणों पर निर्भर हैं, तो भविष्य में ऋण के लिए सख्त दस्तावेज़ीकरण और पात्रता मानदंडों में संभावित बदलावों के लिए तैयार रहें।"
+action_command_hi:  "यदि आप इन ऋणों पर निर्भर हैं, तो भविष्य में ऋण के लिए सख्त दस्तावेजीकरण और पात्रता मानदंडों में संभावित बदलावों के लिए तैयार रहें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

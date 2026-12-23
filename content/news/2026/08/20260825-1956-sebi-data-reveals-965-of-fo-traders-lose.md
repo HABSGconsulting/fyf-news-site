@@ -29,8 +29,8 @@ who_affected_en:    "Active traders and new investors attempting to trade deriva
 who_affected_hi:    "एक्टिव ट्रेडर्स और नए निवेशक जो डेरिवेटिव्स में ट्रेडिंग करने का प्रयास कर रहे हैं।"
 what_changes_en:    "A SEBI study confirms that only 0.5% of individual F&O traders consistently generate profits over a four-year period."
 what_changes_hi:    "SEBI के अध्ययन से पुष्टि हुई है कि चार साल की अवधि में केवल 0.5% व्यक्तिगत F&O ट्रेडर्स ही लगातार मुनाफा कमा पाते हैं।"
-action_command_en:  "Review your trading strategy and consider shifting capital toward long-term, goal-based investment vehicles like mutual fund SIPs."
-action_command_hi:  "अपनी ट्रेडिंग रणनीति की समीक्षा करें और अपनी पूंजी को म्यूचुअल फंड SIP जैसे लॉन्ग-टर्म, लक्ष्य-आधारित निवेश विकल्पों में लगाने पर विचार करें।"
+action_command_en:  "Review your trading strategy and consider shifting capital toward long-term, investment vehicles like mutual fund SIPs."
+action_command_hi:  "अपनी ट्रेडिंग रणनीति की समीक्षा करें और अपनी पूंजी को म्यूचुअल फंड SIP जैसे लॉन्ग-टर्म, निवेश विकल्पों में लगाने पर विचार करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

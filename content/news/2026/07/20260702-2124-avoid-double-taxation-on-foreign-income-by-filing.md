@@ -29,7 +29,7 @@ who_affected_hi:    "भारत में रहने वाले वे ल
 what_changes_en:    "You can now claim a tax credit for taxes paid abroad by filing Form 67 before your ITR deadline."
 what_changes_hi:    "आप ITR फाइल करने की समय सीमा से पहले फॉर्म 67 भरकर विदेश में चुकाए गए टैक्स का क्रेडिट क्लेम कर सकते हैं।"
 action_command_en:  "Consult your tax professional to verify your eligibility and file Form 67 alongside your ITR."
-action_command_hi:  "अपनी पात्रता की जांच करने और ITR के साथ फॉर्म 67 फाइल करने के लिए अपने टैक्स सलाहकार से बात करें।"
+action_command_hi:  "अपनी पात्रता की जांच करने और ITR के साथ फॉर्म 67 फाइल करने के लिए अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

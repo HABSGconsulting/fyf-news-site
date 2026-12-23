@@ -29,8 +29,8 @@ who_affected_en:    "Taxpayers with losses from previous years looking to offset
 who_affected_hi:    "वे करदाता जिनके पास पिछले वर्षों के नुकसान हैं और वे उन्हें वर्तमान आय के खिलाफ एडजस्ट करना चाहते हैं।"
 what_changes_en:    "The Income-tax Act, 2025, clarifies rules on how past losses can be adjusted under the new tax regime."
 what_changes_hi:    "Income-tax Act, 2025, स्पष्ट करता है कि नए टैक्स रिजीम के तहत पिछले नुकसानों को कैसे एडजस्ट किया जा सकता है।"
-action_command_en:  "Review the CBDT FAQs and consult your tax advisor to verify if your specific loss category is eligible for set-off under the new rules."
-action_command_hi:  "CBDT के FAQs देखें और अपने टैक्स सलाहकार से परामर्श करें कि क्या आपकी नुकसान श्रेणी नए नियमों के तहत सेट-ऑफ के लिए पात्र है।"
+action_command_en:  "Review the CBDT FAQs and consult your tax professional to verify if your specific loss category is eligible for set-off under the new rules."
+action_command_hi:  "CBDT के FAQs देखें और अपने कर विशेषज्ञ से परामर्श करें कि क्या आपकी नुकसान श्रेणी नए नियमों के तहत सेट-ऑफ के लिए पात्र है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

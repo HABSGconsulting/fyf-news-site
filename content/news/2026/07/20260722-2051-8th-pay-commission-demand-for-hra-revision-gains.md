@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Periodic demand for HRA revision is expected."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning based on potential income changes."
+  actionability_reasoning: "Allows for money planning based on potential income changes."
   validation_failed:       false
   validation_warnings:     []
 ---

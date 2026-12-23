@@ -28,8 +28,8 @@ who_affected_en:    "Business owners and professionals with business income fili
 who_affected_hi:    "बिजनेस इनकम वाले बिजनेस मालिक और प्रोफेशनल्स जो ITR फाइल कर रहे हैं।"
 what_changes_en:    "Unlike salaried individuals, taxpayers with business income have restricted options for switching between tax regimes."
 what_changes_hi:    "सैलरीड लोगों के विपरीत, बिजनेस इनकम वाले करदाताओं के लिए टैक्स रिजीम बदलने के नियम सीमित हैं।"
-action_command_en:  "Consult your tax advisor before filing to understand if you are eligible to switch regimes this year."
-action_command_hi:  "ITR फाइल करने से पहले अपने टैक्स सलाहकार से बात करें कि क्या आप इस साल रिजीम बदल सकते हैं।"
+action_command_en:  "Consult your tax professional before filing to understand if you are eligible to switch regimes this year."
+action_command_hi:  "ITR फाइल करने से पहले अपने कर विशेषज्ञ से बात करें कि क्या आप इस साल रिजीम बदल सकते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Clarification of existing tax rules."
   actionability_score:     2
-  actionability_reasoning: "Direct impact on tax planning strategy."
+  actionability_reasoning: "Direct impact on tax preparation strategy."
   validation_failed:       false
   validation_warnings:     []
 ---

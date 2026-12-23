@@ -28,8 +28,8 @@ who_affected_en:    "Investors holding shares of foreign companies like Apple or
 who_affected_hi:    "वे निवेशक जिनके पास Apple या Nvidia जैसी विदेशी कंपनियों के शेयर हैं।"
 what_changes_en:    "The ₹1.25 lakh LTCG exemption is specific to Indian equity assets and does not apply to foreign stocks."
 what_changes_hi:    "₹1.25 लाख की LTCG छूट केवल भारतीय इक्विटी एसेट्स के लिए है और यह विदेशी शेयरों पर लागू नहीं होती है।"
-action_command_en:  "Consult your tax advisor to correctly calculate your tax liability on foreign equity gains before filing your returns."
-action_command_hi:  "रिटर्न फाइल करने से पहले विदेशी इक्विटी मुनाफे पर अपनी टैक्स देनदारी की सही गणना के लिए अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional to correctly calculate your tax liability on foreign equity gains before filing your returns."
+action_command_hi:  "रिटर्न फाइल करने से पहले विदेशी इक्विटी मुनाफे पर अपनी टैक्स देनदारी की सही गणना के लिए अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

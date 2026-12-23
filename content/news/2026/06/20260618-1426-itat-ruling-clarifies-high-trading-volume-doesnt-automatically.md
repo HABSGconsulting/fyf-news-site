@@ -29,8 +29,8 @@ who_affected_en:    "Active traders and high-frequency equity investors."
 who_affected_hi:    "सक्रिय ट्रेडर्स और अधिक फ्रीक्वेंसी वाले इक्विटी निवेशक।"
 what_changes_en:    "The ITAT ruled that transaction volume alone cannot reclassify your capital gains as business income, potentially protecting your tax status."
 what_changes_hi:    "ITAT ने स्पष्ट किया है कि केवल ट्रांजेक्शन वॉल्यूम के आधार पर आपके capital gains को business income में नहीं बदला जा सकता।"
-action_command_en:  "Review your trading frequency and tax filing classification with your CA to ensure your capital gains claims remain defensible."
-action_command_hi:  "अपने CA के साथ अपनी ट्रेडिंग फ्रीक्वेंसी और टैक्स फाइलिंग क्लासिफिकेशन की समीक्षा करें ताकि आपके capital gains के दावे सुरक्षित रहें।"
+action_command_en:  "Review your trading frequency and tax filing classification with a qualified tax professional to ensure your capital gains claims remain defensible."
+action_command_hi:  "योग्य कर विशेषज्ञ के साथ अपनी ट्रेडिंग फ्रीक्वेंसी और टैक्स फाइलिंग क्लासिफिकेशन की समीक्षा करें ताकि आपके capital gains के दावे सुरक्षित रहें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

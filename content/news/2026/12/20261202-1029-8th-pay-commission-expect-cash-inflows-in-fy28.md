@@ -47,7 +47,7 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  7
   reach_score:             2
-  reach_reasoning:         "High relevance to government employees and their household financial planning."
+  reach_reasoning:         "High relevance to government employees and their household money planning."
   immediacy_score:         1
   immediacy_reasoning:     "The payout is projected for FY28, making this a long-term planning event."
   materiality_score:       2

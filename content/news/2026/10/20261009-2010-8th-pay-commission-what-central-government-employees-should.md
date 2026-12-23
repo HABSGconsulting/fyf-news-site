@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Routine administrative process for pay commission cycles."
   actionability_score:     1
-  actionability_reasoning: "Allows for long-term financial planning and goal setting based on potential income revisions."
+  actionability_reasoning: "Allows for long-term money planning and goal setting based on potential income revisions."
   validation_failed:       false
   validation_warnings:     []
 ---

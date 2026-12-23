@@ -3,7 +3,7 @@
 title:           "Shree Balaji Textiles lists at 90% premium; what retail investors should know"
 title_hi:        "Shree Balaji Textiles की 90% प्रीमियम पर लिस्टिंग; रिटेल निवेशकों के लिए सीख"
 date:            2026-07-29T10:23:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

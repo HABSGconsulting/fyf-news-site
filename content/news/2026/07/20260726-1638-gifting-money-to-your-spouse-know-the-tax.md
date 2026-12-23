@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for married tax-paying couples."
   immediacy_score:         1
-  immediacy_reasoning:     "General tax planning, not time-sensitive."
+  immediacy_reasoning:     "General tax preparation, not time-sensitive."
   materiality_score:       2
   materiality_reasoning:   "Impacts tax liability and compliance."
   surprise_score:          0

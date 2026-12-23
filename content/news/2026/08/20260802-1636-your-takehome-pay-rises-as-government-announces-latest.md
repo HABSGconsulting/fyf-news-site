@@ -21,7 +21,7 @@ concept_difficulty: "beginner"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Government employees: Your latest DA hike is here! Check how this impacts your monthly cash flow and financial planning. Read more on FundYourFreedom."
+whatsapp_caption: "Government employees: Your latest DA hike is here! Check how this impacts your monthly cash flow and money planning. Read more on FundYourFreedom."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Government employees and pensioners will see an increase in their monthly take-home salary."
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Routine biannual adjustment, largely expected by the workforce."
   actionability_score:     1
-  actionability_reasoning: "Increased cash flow allows for better financial planning or debt reduction."
+  actionability_reasoning: "Increased cash flow allows for better money planning or debt reduction."
   validation_failed:       false
   validation_warnings:     []
 ---

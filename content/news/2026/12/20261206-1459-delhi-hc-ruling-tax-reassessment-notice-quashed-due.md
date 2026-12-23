@@ -29,7 +29,7 @@ who_affected_hi:    "वे वेतनभोगी करदाता और �
 what_changes_en:    "The court invalidated a notice because the tax department failed to obtain approval from the correct authority under Section 151."
 what_changes_hi:    "कोर्ट ने एक नोटिस को इसलिए रद्द कर दिया क्योंकि टैक्स विभाग ने Section 151 के तहत सही अथॉरिटी से मंजूरी नहीं ली थी।"
 action_command_en:  "Review your reassessment notices for procedural compliance and consult a tax professional if the approval authority appears incorrect."
-action_command_hi:  "अपने रीअसेसमेंट नोटिस की जांच करें कि क्या वे कानूनी प्रक्रिया के अनुरूप हैं और यदि मंजूरी देने वाली अथॉरिटी गलत है, तो टैक्स सलाहकार से संपर्क करें।"
+action_command_hi:  "अपने रीअसेसमेंट नोटिस की जांच करें कि क्या वे कानूनी प्रक्रिया के अनुरूप हैं और यदि मंजूरी देने वाली अथॉरिटी गलत है, तो कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

@@ -27,8 +27,8 @@ who_affected_en:    "Landowners involved in redevelopment agreements executed be
 who_affected_hi:    "वे जमीन मालिक जिन्होंने हालिया टैक्स नियमों में बदलाव से पहले पुनर्विकास (redevelopment) समझौते किए थे।"
 what_changes_en:    "The ITAT allowed capital gains exemption on 23 flats, effectively cancelling an 8 crore tax demand."
 what_changes_hi:    "ITAT ने 23 फ्लैट्स पर capital gains छूट की अनुमति दी है, जिससे 8 करोड़ रुपये की टैक्स मांग खत्म हो गई है।"
-action_command_en:  "Consult your tax advisor to review your specific redevelopment agreement if you face similar capital gains disputes."
-action_command_hi:  "यदि आप इसी तरह के capital gains विवाद का सामना कर रहे हैं, तो अपने टैक्स सलाहकार से अपने पुनर्विकास समझौते की समीक्षा करवाएं।"
+action_command_en:  "Consult your tax professional to review your specific redevelopment agreement if you face similar capital gains disputes."
+action_command_hi:  "यदि आप इसी तरह के capital gains विवाद का सामना कर रहे हैं, तो अपने कर विशेषज्ञ से अपने पुनर्विकास समझौते की समीक्षा करवाएं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

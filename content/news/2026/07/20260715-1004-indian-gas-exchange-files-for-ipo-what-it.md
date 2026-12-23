@@ -29,7 +29,7 @@ who_affected_hi:    "Indian Energy Exchange (IEX) के मौजूदा श�
 what_changes_en:    "Parent company IEX is offloading a portion of its stake in IGX to comply with SEBI regulatory requirements."
 what_changes_hi:    "पैरेंट कंपनी IEX, SEBI के नियमों का पालन करने के लिए IGX में अपनी हिस्सेदारी का एक हिस्सा बेच रही है।"
 action_command_en:  "Monitor IEX stock performance and future IGX valuation reports to assess the impact on your portfolio."
-action_command_hi:  "अपने पोर्टफोलियो पर प्रभाव का आकलन करने के लिए IEX स्टॉक प्रदर्शन और भविष्य की IGX वैल्यूएशन रिपोर्ट पर नज़र रखें।"
+action_command_hi:  "अपने पोर्टफोलियो पर प्रभाव का आकलन करने के लिए IEX स्टॉक प्रदर्शन और भविष्य की IGX वैल्यूएशन रिपोर्ट पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

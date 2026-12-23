@@ -25,7 +25,7 @@ whatsapp_caption: "Trading update: Check the remaining stock market holidays for
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Active traders and investors tracking their portfolio activity for the remainder of the year."
-who_affected_hi:    "सक्रिय ट्रेडर्स और निवेशक जो साल के बाकी दिनों के लिए अपनी पोर्टफोलियो गतिविधि पर नज़र रख रहे हैं।"
+who_affected_hi:    "सक्रिय ट्रेडर्स और निवेशक जो साल के बाकी दिनों के लिए अपनी पोर्टफोलियो गतिविधि पर नजर रख रहे हैं।"
 what_changes_en:    "Following the Dussehra holiday, the stock market will remain closed for trading on three additional occasions in 2026."
 what_changes_hi:    "दशहरा की छुट्टी के बाद, 2026 में शेयर बाजार तीन और मौकों पर बंद रहेगा।"
 action_command_en:  "Check the official NSE/BSE holiday calendar to adjust your trading strategies and settlement plans for the upcoming months."

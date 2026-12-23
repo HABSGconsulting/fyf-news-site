@@ -30,7 +30,7 @@ who_affected_hi:    "वे निवेशक जिन्होंने Svata
 what_changes_en:    "Svatantra Microfin listed at a 2% premium, while Sillverton Industries opened at a 1.5% discount."
 what_changes_hi:    "Svatantra Microfin 2% के प्रीमियम पर लिस्ट हुआ, जबकि Sillverton Industries 1.5% की छूट (डिस्काउंट) पर खुला।"
 action_command_en:  "Check your demat account to see the current value of your shares and track market updates."
-action_command_hi:  "अपने डीमैट खाते में शेयरों का वर्तमान मूल्य देखें और बाजार की गतिविधियों पर नज़र रखें।"
+action_command_hi:  "अपने डीमैट खाते में शेयरों का वर्तमान मूल्य देखें और बाजार की गतिविधियों पर नजर रखें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "Svatantra Microfin and Sillverton Industries made their stock market debut on Wednesday. Svatantra Microfin shares opened at ₹112.10 on the BSE against an issue price of ₹110. Sillverton Industries shares opened at ₹70.90 on the BSE against an issue price of ₹72."

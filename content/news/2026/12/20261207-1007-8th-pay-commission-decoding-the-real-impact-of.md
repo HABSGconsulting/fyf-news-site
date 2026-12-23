@@ -26,7 +26,7 @@ whatsapp_caption: "8th Pay Commission reality check: Why a 1.83 fitment factor d
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Central government employees and pensioners planning their long-term finances."
-who_affected_hi:    "अपनी लॉन्ग-टर्म वित्तीय योजना बना रहे केंद्र सरकार के कर्मचारी और पेंशनभोगी।"
+who_affected_hi:    "अपनी लॉन्ग-टर्म धन की योजना बना रहे केंद्र सरकार के कर्मचारी और पेंशनभोगी।"
 what_changes_en:    "A 1.83 fitment factor may result in an effective salary hike of only 8.9% if DA reaches 68% by January 2027."
 what_changes_hi:    "यदि जनवरी 2027 तक DA 68% तक पहुँच जाता है, तो 1.83 का फिटमेंट फैक्टर केवल 8.9% की प्रभावी वेतन वृद्धि दे सकता है।"
 action_command_en:  "Adjust your long-term savings and investment goals based on these realistic salary growth projections rather than inflated expectations."
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarification on common misconceptions regarding fitment factors."
   actionability_score:     1
-  actionability_reasoning: "Helps in long-term financial planning for government employees."
+  actionability_reasoning: "Helps in long-term money planning for government employees."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -30,7 +30,7 @@ who_affected_hi:    "केंद्र सरकार के कर्मच�
 what_changes_en:    "Reports suggest the 8th Pay Commission may be implemented from October 2027, with arrears potentially paid in two parts."
 what_changes_hi:    "रिपोर्टों के अनुसार 8वाँ वेतन आयोग अक्टूबर 2027 से लागू हो सकता है, और एरियर का भुगतान दो भागों में किया जा सकता है।"
 action_command_en:  "Keep an eye on official government announcements regarding the commission's report, expected by May 2027."
-action_command_hi:  "मई 2027 तक आने वाली आयोग की रिपोर्ट के संबंध में आधिकारिक सरकारी घोषणाओं पर नज़र रखें।"
+action_command_hi:  "मई 2027 तक आने वाली आयोग की रिपोर्ट के संबंध में आधिकारिक सरकारी घोषणाओं पर नजर रखें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "An Axis Bank report projects the 8th Pay Commission could take effect in October 2027. It suggests a 40:60 payment structure for arrears across two financial years (FY28 and FY29), though it notes that arrears may not apply to allowances."
@@ -82,7 +82,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "New details on arrears."
   actionability_score:     1
-  actionability_reasoning: "Financial planning."
+  actionability_reasoning: "Money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

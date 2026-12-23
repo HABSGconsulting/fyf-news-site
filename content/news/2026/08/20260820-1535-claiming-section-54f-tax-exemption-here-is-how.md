@@ -29,7 +29,7 @@ who_affected_en:    "Long-term investors looking to claim tax exemptions after s
 who_affected_hi:    "वे दीर्घकालिक निवेशक जो शेयरों या अन्य संपत्तियों की बिक्री के बाद टैक्स छूट का दावा करना चाहते हैं।"
 what_changes_en:    "Section 54F allows tax exemption on capital gains from non-residential assets if reinvested in a residential house, subject to specific conditions regarding existing property ownership."
 what_changes_hi:    "Section 54F के तहत, यदि आप गैर-आवासीय संपत्तियों से प्राप्त capital gains को एक आवासीय घर में निवेश करते हैं, तो आप टैक्स छूट का दावा कर सकते हैं, बशर्ते आप अन्य शर्तों को पूरा करते हों।"
-action_command_en:  "Review your property ownership status and consult a CA to ensure your reinvestment strategy complies with current tax laws."
+action_command_en:  "Review your property ownership status and consult a qualified tax professional to ensure your reinvestment strategy complies with current tax laws."
 action_command_hi:  "अपनी संपत्ति के स्वामित्व की स्थिति की समीक्षा करें और यह सुनिश्चित करने के लिए CA से सलाह लें कि आपकी निवेश रणनीति मौजूदा टैक्स कानूनों के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarifies technical rules regarding property ownership."
   actionability_score:     2
-  actionability_reasoning: "Provides actionable steps for tax planning."
+  actionability_reasoning: "Provides actionable steps for tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

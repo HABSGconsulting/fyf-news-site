@@ -21,15 +21,15 @@ concept_difficulty: "advanced"
 premium:         true
 push_notify:     true
 shareable:       true
-whatsapp_caption: "Business owners: New reporting requirements in Form 3CD for AY 2026-27. Check with your CA before the Sept 30 deadline."
+whatsapp_caption: "Business owners: New reporting requirements in Form 3CD for AY 2026-27. Check with a qualified tax professional before the Sept 30 deadline."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Business owners and professionals required to undergo a tax audit for AY 2026-27."
 who_affected_hi:    "वे व्यवसाय के मालिक और पेशेवर जिन्हें AY 2026-27 के लिए टैक्स ऑडिट कराना अनिवार्य है।"
 what_changes_en:    "Form 3CD now includes updated reporting requirements for MSME payments, loans, deposits, and buybacks."
 what_changes_hi:    "फॉर्म 3CD में अब MSME भुगतान, ऋण, जमा और बायबैक के लिए नई रिपोर्टिंग आवश्यकताएं शामिल हैं।"
-action_command_en:  "Review your updated financial disclosures with your chartered accountant to ensure compliance before the 30 September deadline."
-action_command_hi:  "30 सितंबर की समय सीमा से पहले अनुपालन सुनिश्चित करने के लिए अपने चार्टर्ड अकाउंटेंट के साथ वित्तीय खुलासों की समीक्षा करें।"
+action_command_en:  "Review your updated financial disclosures with a qualified tax professional to ensure compliance before the 30 September deadline."
+action_command_hi:  "30 सितंबर की समय सीमा से पहले अनुपालन सुनिश्चित करने के लिए योग्य कर विशेषज्ञ के साथ वित्तीय खुलासों की समीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

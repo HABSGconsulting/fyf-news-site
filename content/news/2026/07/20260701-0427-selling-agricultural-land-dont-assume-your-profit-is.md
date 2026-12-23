@@ -27,7 +27,7 @@ whatsapp_caption: "Selling agricultural land? It might not be tax-free. Check th
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Landowners and investors selling agricultural property near urban centers."
-who_affected_hi:    "शहरी सीमाओं के पास कृषि भूमि बेचने वाले निवेशक और ज़मींदार।"
+who_affected_hi:    "शहरी सीमाओं के पास कृषि भूमि बेचने वाले निवेशक और जमींदार।"
 what_changes_en:    "Tax liability applies if the land is located within specified municipal limits or falls under capital asset classification."
 what_changes_hi:    "यदि भूमि निर्दिष्ट नगरपालिका सीमाओं के भीतर है, तो उस पर capital gains टैक्स लागू हो सकता है।"
 action_command_en:  "Verify your land's distance from municipal boundaries and consult a tax professional before filing your ITR."
@@ -51,13 +51,13 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for landowners and HNI clients dealing with real estate transactions."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for ITR filing season and tax planning."
+  immediacy_reasoning:     "Relevant for ITR filing season and tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Significant tax implications if land is classified as a capital asset."
   surprise_score:          1
   surprise_reasoning:      "Common misconception that all agricultural land sales are exempt."
   actionability_score:     1
-  actionability_reasoning: "Requires careful documentation and potential tax planning before sale."
+  actionability_reasoning: "Requires careful documentation and potential tax preparation before sale."
   validation_failed:       false
   validation_warnings:     []
 ---

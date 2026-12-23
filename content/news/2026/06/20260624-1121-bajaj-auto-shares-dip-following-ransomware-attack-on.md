@@ -29,7 +29,7 @@ who_affected_hi:    "Bajaj Auto के शेयरधारक और आगा
 what_changes_en:    "The company reported a ransomware attack on its systems and subsidiary, just days before the June 24 record date for its Rs 5,632 crore buyback."
 what_changes_hi:    "कंपनी ने अपने सिस्टम और सहायक कंपनी पर रैनसमवेयर हमले की सूचना दी है, जो 5,632 करोड़ रुपये के बायबैक की 24 जून की रिकॉर्ड डेट से ठीक पहले हुआ है।"
 action_command_en:  "Monitor official company disclosures for updates on operational recovery before making any buy or sell decisions."
-action_command_hi:  "खरीद या बिक्री का कोई भी निर्णय लेने से पहले परिचालन सुधार पर कंपनी की आधिकारिक घोषणाओं पर नज़र रखें।"
+action_command_hi:  "खरीद या बिक्री का कोई भी निर्णय लेने से पहले परिचालन सुधार पर कंपनी की आधिकारिक घोषणाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

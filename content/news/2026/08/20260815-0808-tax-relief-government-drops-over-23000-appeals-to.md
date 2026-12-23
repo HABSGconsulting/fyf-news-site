@@ -29,7 +29,7 @@ who_affected_hi:    "वे वेतनभोगी करदाता और �
 what_changes_en:    "The government has withdrawn 23,467 appeals by raising the monetary threshold for filing tax appeals to ₹60 lakh, ₹2 crore, and ₹5 crore."
 what_changes_hi:    "सरकार ने आयकर अपील दायर करने की मौद्रिक सीमा को ₹60 लाख, ₹2 करोड़ और ₹5 करोड़ तक बढ़ाकर 23,467 अपीलें वापस ले ली हैं।"
 action_command_en:  "Check with your tax consultant if your pending income tax dispute falls below these new thresholds to confirm if it qualifies for closure."
-action_command_hi:  "अपने टैक्स सलाहकार से जांचें कि क्या आपका लंबित आयकर विवाद इन नई सीमाओं के अंतर्गत आता है और क्या वह बंद होने के लिए पात्र है।"
+action_command_hi:  "अपने कर विशेषज्ञ से जांचें कि क्या आपका लंबित आयकर विवाद इन नई सीमाओं के अंतर्गत आता है और क्या वह बंद होने के लिए पात्र है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

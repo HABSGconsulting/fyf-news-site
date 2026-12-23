@@ -51,7 +51,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for anyone selling assets, a common high-value financial event."
   immediacy_score:         1
-  immediacy_reasoning:     "Tax planning is time-sensitive but not an overnight market shock."
+  immediacy_reasoning:     "Tax preparation is time-sensitive but not an overnight market shock."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on net-of-tax returns for high-net-worth individuals."
   surprise_score:          0

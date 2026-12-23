@@ -30,7 +30,7 @@ who_affected_hi:    "HDFC, ICICI और Canara Bank का उपयोग क�
 what_changes_en:    "Banks will phase out SMS alerts for transactions of ₹500 or less starting January 2027 under new RBI guidelines."
 what_changes_hi:    "RBI के नए दिशानिर्देशों के तहत, बैंक जनवरी 2027 से ₹500 या उससे कम के लेनदेन के लिए SMS अलर्ट बंद कर देंगे।"
 action_command_en:  "Enable push notifications on your banking app and regularly check your email statements to track small transactions."
-action_command_hi:  "अपने बैंकिंग ऐप पर push notifications चालू करें और छोटे लेनदेन पर नज़र रखने के लिए नियमित रूप से अपने ईमेल स्टेटमेंट चेक करें।"
+action_command_hi:  "अपने बैंकिंग ऐप पर push notifications चालू करें और छोटे लेनदेन पर नजर रखने के लिए नियमित रूप से अपने ईमेल स्टेटमेंट चेक करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

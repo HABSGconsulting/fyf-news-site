@@ -30,7 +30,7 @@ who_affected_hi:    "जो घर खरीदार और निवेशक 
 what_changes_en:    "The ITAT ruling confirms that a 10% tolerance limit applies to the difference between purchase price and stamp duty value."
 what_changes_hi:    "ITAT के फैसले ने स्पष्ट किया है कि खरीद मूल्य और स्टैंप ड्यूटी वैल्यू के बीच 10% तक के अंतर पर टैक्स छूट मिल सकती है।"
 action_command_en:  "Review your property purchase agreements and consult a tax professional to ensure you utilize the 10% tolerance limit correctly."
-action_command_hi:  "अपने प्रॉपर्टी खरीद समझौतों की समीक्षा करें और यह सुनिश्चित करने के लिए टैक्स सलाहकार से बात करें कि आप 10% की छूट का सही लाभ उठा रहे हैं।"
+action_command_hi:  "अपने प्रॉपर्टी खरीद समझौतों की समीक्षा करें और यह सुनिश्चित करने के लिए कर विशेषज्ञ से बात करें कि आप 10% की छूट का सही लाभ उठा रहे हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarifies existing tax ambiguity."
   actionability_score:     2
-  actionability_reasoning: "Provides clear guidance for tax planning."
+  actionability_reasoning: "Provides clear guidance for tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

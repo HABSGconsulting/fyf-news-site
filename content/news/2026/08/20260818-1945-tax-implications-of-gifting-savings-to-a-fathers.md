@@ -50,13 +50,13 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for NRIs and families with HUFs."
   immediacy_score:         1
-  immediacy_reasoning:     "Tax planning is a continuous process."
+  immediacy_reasoning:     "Tax preparation is a continuous process."
   materiality_score:       2
   materiality_reasoning:   "Potential tax liability implications."
   surprise_score:          1
   surprise_reasoning:      "Tax rules for HUFs are often misunderstood."
   actionability_score:     2
-  actionability_reasoning: "Direct tax planning advice needed."
+  actionability_reasoning: "Direct tax preparation advice needed."
   validation_failed:       false
   validation_warnings:     []
 ---

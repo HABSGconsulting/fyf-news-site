@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Long-term policy development process."
   materiality_score:       2
-  materiality_reasoning:   "Affects financial planning for millions of government employees."
+  materiality_reasoning:   "Affects money planning for millions of government employees."
   surprise_score:          0
   surprise_reasoning:      "Expected administrative process."
   actionability_score:     1

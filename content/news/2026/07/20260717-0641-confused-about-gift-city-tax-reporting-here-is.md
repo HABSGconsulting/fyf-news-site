@@ -29,8 +29,8 @@ who_affected_en:    "Investors holding assets in GIFT City funds."
 who_affected_hi:    "GIFT City फंड्स में निवेश करने वाले निवेशक।"
 what_changes_en:    "There is ongoing ambiguity regarding whether GIFT City investments should be reported as foreign assets or domestic entities for tax purposes."
 what_changes_hi:    "GIFT City निवेश को टैक्स के लिए विदेशी संपत्ति माना जाए या घरेलू, इसे लेकर अभी भी स्पष्टता की कमी है।"
-action_command_en:  "Review your tax filing strategy with a chartered accountant to ensure compliance with both FEMA and income tax norms."
-action_command_hi:  "FEMA और इनकम टैक्स नियमों के अनुपालन के लिए अपने चार्टर्ड अकाउंटेंट के साथ अपनी टैक्स फाइलिंग रणनीति की समीक्षा करें।"
+action_command_en:  "Review your tax filing strategy with a qualified tax professional to ensure compliance with both FEMA and income tax norms."
+action_command_hi:  "FEMA और इनकम टैक्स नियमों के अनुपालन के लिए योग्य कर विशेषज्ञ के साथ अपनी टैक्स फाइलिंग रणनीति की समीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

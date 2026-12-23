@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "PF withdrawals in 3 days: EPFO launches faster claim settlement"
-title_hi:        "PF निकासी अब 3 दिन में: EPFO ने शुरू की तेज़ क्लेम सेटलमेंट सेवा"
+title_hi:        "PF निकासी अब 3 दिन में: EPFO ने शुरू की तेज क्लेम सेटलमेंट सेवा"
 date:            2026-07-03T21:06:01+05:30
 draft:           false
 content_type:    "news"

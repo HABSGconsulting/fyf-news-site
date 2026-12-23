@@ -27,8 +27,8 @@ who_affected_en:    "This applies to salaried taxpayers paying rent for multiple
 who_affected_hi:    "यह उन वेतनभोगी करदाताओं के लिए है जो एक से अधिक आवासीय संपत्तियों के लिए किराया दे रहे हैं।"
 what_changes_en:    "HRA exemption is strictly limited to the residential property you actually occupy, regardless of other rent payments."
 what_changes_hi:    "HRA छूट केवल उसी आवासीय संपत्ति तक सीमित है जिसमें आप वास्तव में रहते हैं, चाहे आप अन्य जगहों पर भी किराया क्यों न दे रहे हों।"
-action_command_en:  "Consult your tax advisor to ensure your HRA claims align with your actual place of residence to avoid scrutiny."
-action_command_hi:  "यह सुनिश्चित करने के लिए कि आपके HRA क्लेम आपके वास्तविक निवास स्थान के अनुरूप हैं, अपने टैक्स सलाहकार से परामर्श लें।"
+action_command_en:  "Consult your tax professional to ensure your HRA claims align with your actual place of residence to avoid scrutiny."
+action_command_hi:  "यह सुनिश्चित करने के लिए कि आपके HRA क्लेम आपके वास्तविक निवास स्थान के अनुरूप हैं, अपने कर विशेषज्ञ से परामर्श लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -48,7 +48,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "Common tax query for salaried individuals."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for current tax planning."
+  immediacy_reasoning:     "Relevant for current tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on tax liability."
   surprise_score:          0

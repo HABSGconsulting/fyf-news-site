@@ -29,7 +29,7 @@ who_affected_hi:    "ICICI बैंक के शेयरधारक और �
 what_changes_en:    "The bank will meet on January 16, 2027, to discuss results and has received a GST demand of ₹17.16 crore."
 what_changes_hi:    "बैंक 16 जनवरी 2027 को परिणामों पर चर्चा करेगा और उसे 17.16 करोड़ रुपये की GST मांग का नोटिस मिला है।"
 action_command_en:  "If you hold shares, watch for the results announcement on January 16. Customers need not take action regarding the tax demand."
-action_command_hi:  "यदि आपके पास शेयर हैं, तो 16 जनवरी को आने वाले परिणामों पर नज़र रखें। ग्राहकों को GST मांग के बारे में चिंता करने की आवश्यकता नहीं है।"
+action_command_hi:  "यदि आपके पास शेयर हैं, तो 16 जनवरी को आने वाले परिणामों पर नजर रखें। ग्राहकों को GST मांग के बारे में चिंता करने की आवश्यकता नहीं है।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "ICICI Bank will hold a board meeting on January 16, 2027, to approve financial results for the quarter ending December 31, 2026. Separately, the bank received a GST demand order of ₹17.16 crore from West Bengal authorities, which it plans to challenge."

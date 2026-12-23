@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Positive policy announcement."
   actionability_score:     1
-  actionability_reasoning: "Encourages financial planning with increased cash flow."
+  actionability_reasoning: "Encourages money planning with increased cash flow."
   validation_failed:       false
   validation_warnings:     []
 ---

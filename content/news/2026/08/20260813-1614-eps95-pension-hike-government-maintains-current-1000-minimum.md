@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "The government has clarified its stance, meaning no immediate change in payout."
   materiality_score:       2
-  materiality_reasoning:   "Impacts the financial planning of millions of EPS-95 subscribers."
+  materiality_reasoning:   "Impacts the money planning of millions of EPS-95 subscribers."
   surprise_score:          0
   surprise_reasoning:      "The government's response aligns with previous fiscal sustainability concerns."
   actionability_score:     1

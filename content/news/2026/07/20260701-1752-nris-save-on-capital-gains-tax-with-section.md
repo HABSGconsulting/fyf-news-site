@@ -28,8 +28,8 @@ who_affected_en:    "This impacts NRIs planning to sell their Indian equity or p
 who_affected_hi:    "यह उन NRIs के लिए है जो अपने भारतीय equity या property निवेश को बेचने की योजना बना रहे हैं।"
 what_changes_en:    "Section 215 of the Income Tax Act, 2025, provides specific exemptions on LTCG if strict reinvestment criteria are met."
 what_changes_hi:    "Income Tax Act, 2025 की Section 215 के तहत, कुछ शर्तों और reinvestment नियमों को पूरा करने पर LTCG पर छूट मिलती है।"
-action_command_en:  "Consult your tax advisor to verify if your specific investment source qualifies for these exemptions before initiating a sale."
-action_command_hi:  "बिक्री करने से पहले अपने tax advisor से सलाह लें कि क्या आपका निवेश इन छूटों के लिए पात्र है।"
+action_command_en:  "Consult your tax professional to verify if your specific investment source qualifies for these exemptions before initiating a sale."
+action_command_hi:  "बिक्री करने से पहले अपने tax professional से सलाह लें कि क्या आपका निवेश इन छूटों के लिए पात्र है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Clarification of existing tax provisions."
   actionability_score:     2
-  actionability_reasoning: "Clear tax planning opportunity for NRIs."
+  actionability_reasoning: "Clear tax preparation opportunity for NRIs."
   validation_failed:       false
   validation_warnings:     []
 ---

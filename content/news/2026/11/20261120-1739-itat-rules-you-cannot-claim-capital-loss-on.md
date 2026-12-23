@@ -29,8 +29,8 @@ who_affected_en:    "Taxpayers attempting to claim losses on the sale of persona
 who_affected_hi:    "वे करदाता जो अपनी निजी गाड़ियों की बिक्री पर नुकसान का दावा करने की कोशिश कर रहे हैं।"
 what_changes_en:    "ITAT clarified that personal cars are not capital assets under Section 2(14), making any loss on their sale non-deductible."
 what_changes_hi:    "ITAT ने स्पष्ट किया है कि पर्सनल कारें धारा 2(14) के तहत कैपिटल एसेट नहीं हैं, इसलिए इनकी बिक्री पर होने वाला कोई भी नुकसान टैक्स कटौती योग्य नहीं है।"
-action_command_en:  "Consult your tax advisor before claiming losses on personal assets to ensure compliance with current ITAT rulings."
-action_command_hi:  "निजी संपत्तियों पर नुकसान का दावा करने से पहले अपने टैक्स सलाहकार से परामर्श करें ताकि वर्तमान ITAT फैसलों का पालन सुनिश्चित हो सके।"
+action_command_en:  "Consult your tax professional before claiming losses on personal assets to ensure compliance with current ITAT rulings."
+action_command_hi:  "निजी संपत्तियों पर नुकसान का दावा करने से पहले अपने कर विशेषज्ञ से परामर्श करें ताकि वर्तमान ITAT फैसलों का पालन सुनिश्चित हो सके।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Consistent with existing Income Tax Act provisions."
   actionability_score:     1
-  actionability_reasoning: "Important for tax planning and asset classification."
+  actionability_reasoning: "Important for tax preparation and asset classification."
   validation_failed:       false
   validation_warnings:     []
 ---

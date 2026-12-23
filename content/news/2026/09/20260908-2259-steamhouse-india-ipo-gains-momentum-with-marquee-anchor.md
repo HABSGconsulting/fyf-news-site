@@ -26,7 +26,7 @@ whatsapp_caption: "Steamhouse India IPO update: Anchor investors show confidence
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Long-term investors tracking new equity listings."
-who_affected_hi:    "नए इक्विटी लिस्टिंग पर नज़र रखने वाले लॉन्ग-टर्म निवेशक।"
+who_affected_hi:    "नए इक्विटी लिस्टिंग पर नजर रखने वाले लॉन्ग-टर्म निवेशक।"
 what_changes_en:    "Steamhouse India secured Rs 124.2 crore from anchor investors ahead of its Rs 414 crore IPO."
 what_changes_hi:    "Steamhouse India ने अपने 414 करोड़ के IPO से पहले एंकर निवेशकों से 124.2 करोड़ जुटाए हैं।"
 action_command_en:  "Review the Red Herring Prospectus if you are considering participating in the upcoming IPO."

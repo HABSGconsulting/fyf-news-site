@@ -29,8 +29,8 @@ who_affected_en:    "Business owners and professionals filing ITR-3 or ITR-4 for
 who_affected_hi:    "ITR-3 या ITR-4 फाइल करने वाले बिजनेस मालिक और प्रोफेशनल।"
 what_changes_en:    "Taxpayers with business income face restricted switching between tax regimes, requiring Form 10-IEA for any change."
 what_changes_hi:    "बिजनेस इनकम वाले टैक्सपेयर्स के लिए टैक्स रिजीम बदलना सीमित है, जिसके लिए Form 10-IEA की आवश्यकता होती है।"
-action_command_en:  "Consult your tax advisor to evaluate your long-term tax liability before opting out of the old regime."
-action_command_hi:  "पुराने टैक्स रिजीम से बाहर निकलने का फैसला लेने से पहले अपने टैक्स सलाहकार से अपनी लंबी अवधि की टैक्स देनदारी का आकलन करवाएं।"
+action_command_en:  "Consult your tax professional to evaluate your long-term tax liability before opting out of the old regime."
+action_command_hi:  "पुराने टैक्स रिजीम से बाहर निकलने का फैसला लेने से पहले अपने कर विशेषज्ञ से अपनी लंबी अवधि की टैक्स देनदारी का आकलन करवाएं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -50,9 +50,9 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for business owners and professionals filing ITR-3/4."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for upcoming tax planning and filing cycles."
+  immediacy_reasoning:     "Relevant for upcoming tax preparation and filing cycles."
   materiality_score:       2
-  materiality_reasoning:   "Impacts tax liability and long-term financial planning."
+  materiality_reasoning:   "Impacts tax liability and long-term money planning."
   surprise_score:          1
   surprise_reasoning:      "Clarification of existing rules for business income taxpayers."
   actionability_score:     2

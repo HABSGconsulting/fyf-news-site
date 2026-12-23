@@ -53,7 +53,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Legal and tax implications are significant for property ownership."
   surprise_score:          0
-  surprise_reasoning:      "Standard tax advisory guidance."
+  surprise_reasoning:      "Standard tax professionaly guidance."
   actionability_score:     2
   actionability_reasoning: "Requires immediate consultation with a tax professional."
   validation_failed:       false

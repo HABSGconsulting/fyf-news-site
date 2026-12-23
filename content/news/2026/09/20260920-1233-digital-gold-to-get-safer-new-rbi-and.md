@@ -30,7 +30,7 @@ who_affected_hi:    "वे खुदरा निवेशक जो डिज�
 what_changes_en:    "The government proposes that every unit of digital gold must be backed by 100% physical gold held in audited vaults."
 what_changes_hi:    "सरकार का प्रस्ताव है कि डिजिटल गोल्ड की हर यूनिट 100% फिजिकल गोल्ड द्वारा समर्थित होनी चाहिए, जिसे ऑडिट किए गए वॉल्ट में रखा जाएगा।"
 action_command_en:  "Continue your current holdings but monitor for future updates on platform compliance and vault audit requirements."
-action_command_hi:  "अपने मौजूदा निवेश को जारी रखें, लेकिन प्लेटफॉर्म की अनुपालन और ऑडिट आवश्यकताओं पर भविष्य के अपडेट पर नज़र रखें।"
+action_command_hi:  "अपने मौजूदा निवेश को जारी रखें, लेकिन प्लेटफॉर्म की अनुपालन और ऑडिट आवश्यकताओं पर भविष्य के अपडेट पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

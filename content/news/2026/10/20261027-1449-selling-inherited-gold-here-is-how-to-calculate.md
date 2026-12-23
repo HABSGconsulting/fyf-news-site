@@ -48,7 +48,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "High relevance for long-term investors holding gold."
   immediacy_score:         1
-  immediacy_reasoning:     "General tax planning query."
+  immediacy_reasoning:     "General tax preparation query."
   materiality_score:       2
   materiality_reasoning:   "Impacts tax liability on sale of inherited assets."
   surprise_score:          0

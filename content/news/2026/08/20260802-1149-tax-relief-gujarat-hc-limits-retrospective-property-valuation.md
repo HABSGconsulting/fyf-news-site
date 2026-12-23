@@ -28,8 +28,8 @@ who_affected_en:    "Property owners and investors currently facing Income Tax r
 who_affected_hi:    "प्रॉपर्टी मालिक और निवेशक जिन्हें जमीन की पुरानी बिक्री के लिए इनकम टैक्स रीअसेसमेंट नोटिस मिले हैं।"
 what_changes_en:    "The court ruled that Section 55A cannot be applied retrospectively to reopen valuation disputes for older property transactions."
 what_changes_hi:    "कोर्ट ने फैसला सुनाया है कि Section 55A का इस्तेमाल पुरानी प्रॉपर्टी ट्रांजेक्शन के वैल्यूएशन विवादों को फिर से खोलने के लिए रेट्रोस्पेक्टिव तरीके से नहीं किया जा सकता।"
-action_command_en:  "If you have received a reassessment notice for a past property sale, consult your tax advisor regarding this precedent."
-action_command_hi:  "यदि आपको पुरानी प्रॉपर्टी बिक्री के लिए रीअसेसमेंट नोटिस मिला है, तो इस फैसले के संदर्भ में अपने टैक्स सलाहकार से बात करें।"
+action_command_en:  "If you have received a reassessment notice for a past property sale, consult your tax professional regarding this precedent."
+action_command_hi:  "यदि आपको पुरानी प्रॉपर्टी बिक्री के लिए रीअसेसमेंट नोटिस मिला है, तो इस फैसले के संदर्भ में अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

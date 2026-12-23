@@ -27,8 +27,8 @@ who_affected_en:    "Business owners and MSMEs with outstanding Section 14B pena
 who_affected_hi:    "बिजनेस ओनर और MSME जिनके ऊपर EPF के तहत सेक्शन 14B के पेनल्टी डैमेज बकाया हैं।"
 what_changes_en:    "The new scheme allows eligible employers to settle pending penal damages at concessional rates until 2026."
 what_changes_hi:    "नई स्कीम पात्र नियोक्ताओं को 2026 तक रियायती दरों पर लंबित पेनल्टी डैमेज का निपटान करने की अनुमति देती है।"
-action_command_en:  "Verify your outstanding Section 14B dues and consult your tax advisor to apply for the scheme."
-action_command_hi:  "अपने बकाया सेक्शन 14B डैमेज की जांच करें और स्कीम के लिए आवेदन करने हेतु अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Verify your outstanding Section 14B dues and consult your tax professional to apply for the scheme."
+action_command_hi:  "अपने बकाया सेक्शन 14B डैमेज की जांच करें और स्कीम के लिए आवेदन करने हेतु अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

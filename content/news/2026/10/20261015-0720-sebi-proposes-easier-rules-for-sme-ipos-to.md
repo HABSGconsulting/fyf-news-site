@@ -29,7 +29,7 @@ who_affected_hi:    "छोटी और मध्यम कंपनियो�
 what_changes_en:    "SEBI is considering lowering the minimum application amount and easing underwriting requirements for SME IPOs."
 what_changes_hi:    "SEBI SME IPO के लिए न्यूनतम आवेदन राशि कम करने और अंडरराइटिंग नियमों को आसान बनाने पर विचार कर रहा है।"
 action_command_en:  "Review your risk appetite for SME stocks and wait for the final SEBI notification before committing capital."
-action_command_hi:  "SME स्टॉक्स के लिए अपनी रिस्क क्षमता की समीक्षा करें और SEBI की अंतिम अधिसूचना का इंतज़ार करें।"
+action_command_hi:  "SME स्टॉक्स के लिए अपनी रिस्क क्षमता की समीक्षा करें और SEBI की अंतिम अधिसूचना का इंतजार करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

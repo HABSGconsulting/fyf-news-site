@@ -29,7 +29,7 @@ who_affected_hi:    "वे व्यवसायी और व्यक्त�
 what_changes_en:    "The ITAT ruled that a ₹1.5 crore settlement is taxable as capital gains rather than income from other sources."
 what_changes_hi:    "ITAT ने फैसला सुनाया है कि ₹1.5 करोड़ का निपटान भुगतान 'अन्य स्रोतों से आय' के बजाय 'capital gains' के रूप में कर योग्य है।"
 action_command_en:  "Consult a tax professional to evaluate the tax implications of any pending property settlement agreements."
-action_command_hi:  "किसी भी लंबित संपत्ति निपटान समझौते के टैक्स प्रभाव का मूल्यांकन करने के लिए अपने टैक्स सलाहकार से परामर्श करें।"
+action_command_hi:  "किसी भी लंबित संपत्ति निपटान समझौते के टैक्स प्रभाव का मूल्यांकन करने के लिए अपने कर विशेषज्ञ से परामर्श करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

@@ -29,8 +29,8 @@ who_affected_en:    "Long-term investors exploring international diversification
 who_affected_hi:    "लॉन्ग-टर्म निवेशक जो GIFT City के जरिए अंतरराष्ट्रीय निवेश का विकल्प देख रहे हैं।"
 what_changes_en:    "Tax treatment for capital gains and dividends on US stocks via GIFT City depends on specific transaction types and investor status."
 what_changes_hi:    "GIFT City के माध्यम से US स्टॉक्स पर capital gains और डिविडेंड का टैक्स ट्रीटमेंट ट्रांजैक्शन के प्रकार और निवेशक की स्थिति पर निर्भर करता है।"
-action_command_en:  "Consult your tax advisor to understand the specific tax slabs applicable to your international portfolio before executing trades."
-action_command_hi:  "ट्रेड करने से पहले अपने टैक्स सलाहकार से बात करें ताकि आप अपने अंतरराष्ट्रीय पोर्टफोलियो पर लागू टैक्स स्लैब को समझ सकें।"
+action_command_en:  "Consult your tax professional to understand the specific tax slabs applicable to your international portfolio before executing trades."
+action_command_hi:  "ट्रेड करने से पहले अपने कर विशेषज्ञ से बात करें ताकि आप अपने अंतरराष्ट्रीय पोर्टफोलियो पर लागू टैक्स स्लैब को समझ सकें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Clarification of existing rules."
   actionability_score:     1
-  actionability_reasoning: "Helps in tax planning for US stock exposure."
+  actionability_reasoning: "Helps in tax preparation for US stock exposure."
   validation_failed:       false
   validation_warnings:     []
 ---

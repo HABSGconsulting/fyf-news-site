@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Routine administrative adjustment."
   actionability_score:     1
-  actionability_reasoning: "Employees should update their financial planning based on the new cash flow."
+  actionability_reasoning: "Employees should update their finances based on the new cash flow."
   validation_failed:       false
   validation_warnings:     []
 ---

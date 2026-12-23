@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Clarification of existing tax rules."
   actionability_score:     1
-  actionability_reasoning: "Helps in tax planning for asset disposal."
+  actionability_reasoning: "Helps in tax preparation for asset disposal."
   validation_failed:       false
   validation_warnings:     []
 ---

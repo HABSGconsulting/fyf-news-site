@@ -30,7 +30,7 @@ who_affected_hi:    "वे वेतनभोगी करदाता और �
 what_changes_en:    "The ITAT has ordered a fresh review of a ₹60 lakh tax dispute involving the sale of ancestral gold."
 what_changes_hi:    "ITAT ने विरासत में मिले सोने की बिक्री से जुड़े ₹60 लाख के टैक्स विवाद की फिर से समीक्षा करने का आदेश दिया है।"
 action_command_en:  "Maintain meticulous records, including gift deeds or valuation reports, for all inherited assets to prove ownership and cost of acquisition."
-action_command_hi:  "विरासत में मिली सभी संपत्तियों के लिए गिफ्ट डीड या वैल्यूएशन रिपोर्ट जैसे दस्तावेज़ संभाल कर रखें ताकि स्वामित्व और लागत का प्रमाण दिया जा सके।"
+action_command_hi:  "विरासत में मिली सभी संपत्तियों के लिए गिफ्ट डीड या वैल्यूएशन रिपोर्ट जैसे दस्तावेज संभाल कर रखें ताकि स्वामित्व और लागत का प्रमाण दिया जा सके।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

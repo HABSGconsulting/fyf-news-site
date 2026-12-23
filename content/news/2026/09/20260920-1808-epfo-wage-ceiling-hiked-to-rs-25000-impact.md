@@ -56,7 +56,7 @@ scoring:
   surprise_score:          2
   surprise_reasoning:      "Major regulatory shift for the workforce."
   actionability_score:     2
-  actionability_reasoning: "Requires adjustment in payroll and personal financial planning."
+  actionability_reasoning: "Requires adjustment in payroll and personal money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

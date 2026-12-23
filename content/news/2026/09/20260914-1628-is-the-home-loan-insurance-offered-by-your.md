@@ -48,7 +48,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance to all home loan borrowers."
   immediacy_score:         1
-  immediacy_reasoning:     "Standard financial planning decision, not time-sensitive."
+  immediacy_reasoning:     "Standard money planning decision, not time-sensitive."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on cost of borrowing and family protection."
   surprise_score:          0

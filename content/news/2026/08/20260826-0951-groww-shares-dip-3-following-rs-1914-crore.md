@@ -25,11 +25,11 @@ whatsapp_caption: "Groww shares under pressure after block deal. Watch for volat
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Active traders and investors tracking the fintech sector are affected by this price movement."
-who_affected_hi:    "फिनटेक सेक्टर पर नज़र रखने वाले सक्रिय ट्रेडर्स और निवेशक इस मूल्य हलचल से प्रभावित हैं।"
+who_affected_hi:    "फिनटेक सेक्टर पर नजर रखने वाले सक्रिय ट्रेडर्स और निवेशक इस मूल्य हलचल से प्रभावित हैं।"
 what_changes_en:    "Early investor Ribbit Capital is selling a 1.6% stake at Rs 195 per share, a 4% discount."
 what_changes_hi:    "शुरुआती निवेशक रिबिट कैपिटल 1.6% हिस्सेदारी 195 रुपये प्रति शेयर के भाव पर बेच रहे हैं, जो 4% की छूट है।"
 action_command_en:  "Monitor the stock for volatility, but avoid making reactive decisions based on short-term block deal news."
-action_command_hi:  "स्टॉक में अस्थिरता पर नज़र रखें, लेकिन ब्लॉक डील की खबरों के आधार पर जल्दबाजी में कोई निर्णय न लें।"
+action_command_hi:  "स्टॉक में अस्थिरता पर नजर रखें, लेकिन ब्लॉक डील की खबरों के आधार पर जल्दबाजी में कोई निर्णय न लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

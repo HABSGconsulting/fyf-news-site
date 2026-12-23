@@ -26,7 +26,7 @@ whatsapp_caption: "क्या LTCG टैक्स हटेगा? SBI की
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Long-term equity and mutual fund investors tracking tax liabilities."
-who_affected_hi:    "टैक्स देनदारियों पर नज़र रखने वाले लॉन्ग-टर्म इक्विटी और mutual fund इन्वेस्टर्स।"
+who_affected_hi:    "टैक्स देनदारियों पर नजर रखने वाले लॉन्ग-टर्म इक्विटी और mutual fund इन्वेस्टर्स।"
 what_changes_en:    "SBI Research estimates the cost of abolishing LTCG tax at Rs 40,000–50,000 crore, significantly lower than previous collections."
 what_changes_hi:    "SBI रिसर्च का अनुमान है कि LTCG टैक्स को खत्म करने की लागत 40,000–50,000 करोड़ रुपये होगी, जो पिछले कलेक्शन के मुकाबले काफी कम है।"
 action_command_en:  "Continue your long-term investment strategy regardless of potential tax changes, focusing on fundamental growth."

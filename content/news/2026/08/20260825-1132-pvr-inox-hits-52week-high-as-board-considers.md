@@ -25,7 +25,7 @@ whatsapp_caption: "PVR Inox to consider first-ever share buyback on Aug 31. Stoc
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "PVR Inox shareholders tracking the stock's recent rally and potential buyback news."
-who_affected_hi:    "PVR Inox के शेयरधारक जो स्टॉक की हालिया रैली और संभावित बायबैक समाचार पर नज़र रख रहे हैं।"
+who_affected_hi:    "PVR Inox के शेयरधारक जो स्टॉक की हालिया रैली और संभावित बायबैक समाचार पर नजर रख रहे हैं।"
 what_changes_en:    "The board will meet on August 31 to consider the company's first-ever share buyback proposal."
 what_changes_hi:    "कंपनी का बोर्ड 31 अगस्त को पहली बार शेयर बायबैक प्रस्ताव पर विचार करने के लिए बैठक करेगा।"
 action_command_en:  "Wait for the official announcement regarding the buyback price and record date before adjusting your position."

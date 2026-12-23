@@ -28,7 +28,7 @@ who_affected_hi:    "NSE IPO का इंतजार कर रहे लॉ�
 what_changes_en:    "The NSE is reportedly lowering its IPO price range to Rs 1,700-1,785 per share, down from the earlier Rs 2,000-2,100 range."
 what_changes_hi:    "खबरों के अनुसार, NSE अपने IPO की प्राइस रेंज को पहले के 2,000-2,100 रुपये से घटाकर 1,700-1,785 रुपये प्रति शेयर कर सकता है।"
 action_command_en:  "Monitor official filings for the final price band and evaluate the revised valuation against the exchange's growth prospects."
-action_command_hi:  "अंतिम प्राइस बैंड के लिए आधिकारिक घोषणाओं पर नज़र रखें और एक्सचेंज की विकास संभावनाओं के आधार पर संशोधित वैल्यूएशन का मूल्यांकन करें।"
+action_command_hi:  "अंतिम प्राइस बैंड के लिए आधिकारिक घोषणाओं पर नजर रखें और एक्सचेंज की विकास संभावनाओं के आधार पर संशोधित वैल्यूएशन का मूल्यांकन करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

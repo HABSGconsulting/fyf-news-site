@@ -32,7 +32,7 @@ who_affected_hi:    "वे वेतनभोगी करदाता और �
 what_changes_en:    "Income from Virtual Digital Assets (VDA) must be reported in the specific VDA schedule, typically requiring ITR-2 or ITR-3 depending on your income sources."
 what_changes_hi:    "Virtual Digital Assets (VDA) से होने वाली आय को VDA शेड्यूल में रिपोर्ट करना अनिवार्य है, जिसके लिए आपकी आय के स्रोतों के आधार पर ITR-2 या ITR-3 की आवश्यकता होती है।"
 action_command_en:  "Review your capital gains statements from crypto exchanges and consult your tax professional to confirm the correct ITR form before filing."
-action_command_hi:  "अपने क्रिप्टो एक्सचेंज से कैपिटल गेन्स स्टेटमेंट की जांच करें और फाइलिंग से पहले सही ITR फॉर्म चुनने के लिए अपने टैक्स सलाहकार से परामर्श लें।"
+action_command_hi:  "अपने क्रिप्टो एक्सचेंज से कैपिटल गेन्स स्टेटमेंट की जांच करें और फाइलिंग से पहले सही ITR फॉर्म चुनने के लिए अपने कर विशेषज्ञ से परामर्श लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

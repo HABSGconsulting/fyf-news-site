@@ -30,7 +30,7 @@ who_affected_hi:    "EPFO में योगदान देने वाले
 what_changes_en:    "The proposed hike in the EPFO wage ceiling to ₹25,000 could increase the maximum monthly pension to ₹12,500."
 what_changes_hi:    "EPFO वेतन सीमा को ₹25,000 तक बढ़ाने के प्रस्ताव से अधिकतम मासिक पेंशन बढ़कर ₹12,500 हो सकती है।"
 action_command_en:  "Review your current EPF contributions and retirement corpus projections to understand how this potential shift impacts your long-term financial plan."
-action_command_hi:  "अपने वर्तमान EPF योगदान और रिटायरमेंट लक्ष्यों की समीक्षा करें ताकि यह समझ सकें कि यह संभावित बदलाव आपकी लंबी अवधि की वित्तीय योजना को कैसे प्रभावित करेगा।"
+action_command_hi:  "अपने वर्तमान EPF योगदान और रिटायरमेंट लक्ष्यों की समीक्षा करें ताकि यह समझ सकें कि यह संभावित बदलाव आपकी लंबी अवधि की धन की योजना को कैसे प्रभावित करेगा।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

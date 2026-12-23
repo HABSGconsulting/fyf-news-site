@@ -29,7 +29,7 @@ who_affected_hi:    "सरकारी बॉन्ड या डेट mutual 
 what_changes_en:    "The benchmark 10-year bond yield has climbed to a three-week peak following rising global oil prices."
 what_changes_hi:    "वैश्विक स्तर पर तेल की कीमतों में वृद्धि के बाद बेंचमार्क 10-वर्षीय बॉन्ड यील्ड तीन सप्ताह के उच्चतम स्तर पर पहुंच गई है।"
 action_command_en:  "Monitor your debt portfolio's duration and avoid making panic-driven changes to your fixed income allocation."
-action_command_hi:  "अपने डेट पोर्टफोलियो के ड्यूरेशन पर नज़र रखें और अपने फिक्स्ड इनकम आवंटन में घबराहट में आकर कोई बदलाव न करें।"
+action_command_hi:  "अपने डेट पोर्टफोलियो के ड्यूरेशन पर नजर रखें और अपने फिक्स्ड इनकम आवंटन में घबराहट में आकर कोई बदलाव न करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

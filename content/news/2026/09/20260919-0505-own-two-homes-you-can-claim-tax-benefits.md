@@ -30,7 +30,7 @@ who_affected_hi:    "यह उन वेतनभोगी करदाता�
 what_changes_en:    "You can claim a combined deduction of up to ₹2 lakh on interest payments under Section 24(b) for self-occupied properties."
 what_changes_hi:    "आप Section 24(b) के तहत स्व-अधिकृत संपत्तियों के लिए ब्याज भुगतान पर ₹2 लाख तक की संयुक्त कटौती का दावा कर सकते हैं।"
 action_command_en:  "Review your loan statements and calculate your total interest outflow to optimize your tax filing this year."
-action_command_hi:  "अपने लोन स्टेटमेंट की समीक्षा करें और इस वर्ष अपनी टैक्स फाइलिंग को ऑप्टिमाइज़ करने के लिए कुल ब्याज भुगतान की गणना करें।"
+action_command_hi:  "अपने लोन स्टेटमेंट की समीक्षा करें और इस वर्ष अपनी टैक्स फाइलिंग को ऑप्टिमाइज करने के लिए कुल ब्याज भुगतान की गणना करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried taxpayers with multiple properties."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for annual tax planning, not immediate market movement."
+  immediacy_reasoning:     "Relevant for annual tax preparation, not immediate market movement."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on tax liability for property owners."
   surprise_score:          1

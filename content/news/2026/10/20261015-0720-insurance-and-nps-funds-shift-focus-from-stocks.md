@@ -25,7 +25,7 @@ whatsapp_caption: "Institutional investors are shifting towards debt. Here is wh
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Fixed income investors and those tracking institutional money flows."
-who_affected_hi:    "फिक्स्ड इनकम निवेशक और संस्थागत निवेश पर नज़र रखने वाले लोग।"
+who_affected_hi:    "फिक्स्ड इनकम निवेशक और संस्थागत निवेश पर नजर रखने वाले लोग।"
 what_changes_en:    "Insurance and NPS equity investments dropped 45% to ₹22,714 crore in the September quarter due to higher bond yields."
 what_changes_hi:    "उच्च बॉन्ड यील्ड के कारण सितंबर तिमाही में इंश्योरेंस और NPS का इक्विटी निवेश 45% घटकर ₹22,714 करोड़ रह गया।"
 action_command_en:  "Maintain your disciplined SIP approach regardless of institutional buying patterns."

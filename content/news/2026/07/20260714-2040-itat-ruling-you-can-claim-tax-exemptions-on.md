@@ -29,8 +29,8 @@ who_affected_en:    "Real estate investors selling multiple residential units."
 who_affected_hi:    "एक से अधिक आवासीय संपत्ति बेचने वाले रियल एस्टेट निवेशक।"
 what_changes_en:    "The ITAT ruled that capital gains exemptions under Section 54 can apply to multiple independent property transactions."
 what_changes_hi:    "ITAT ने स्पष्ट किया है कि Section 54 के तहत capital gains की छूट अलग-अलग प्रॉपर्टी ट्रांजेक्शन पर ली जा सकती है।"
-action_command_en:  "Consult your tax advisor to review your past or planned real estate exits for potential exemption eligibility."
-action_command_hi:  "अपने टैक्स सलाहकार से संपर्क करें और अपनी पिछली या भविष्य की रियल एस्टेट बिक्री पर टैक्स छूट की संभावनाओं की समीक्षा करें।"
+action_command_en:  "Consult your tax professional to review your past or planned real estate exits for potential exemption eligibility."
+action_command_hi:  "अपने कर विशेषज्ञ से संपर्क करें और अपनी पिछली या भविष्य की रियल एस्टेट बिक्री पर टैक्स छूट की संभावनाओं की समीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "ITAT ruling clarifies interpretation of Section 54/54F exemptions."
   actionability_score:     1
-  actionability_reasoning: "Provides clarity for tax planning on real estate exits."
+  actionability_reasoning: "Provides clarity for tax preparation on real estate exits."
   validation_failed:       false
   validation_warnings:     []
 ---

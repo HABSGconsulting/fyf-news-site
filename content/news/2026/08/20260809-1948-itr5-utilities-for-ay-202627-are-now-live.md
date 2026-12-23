@@ -29,7 +29,7 @@ who_affected_hi:    "फर्म, LLP, AOP और BOI जिन्हें ITR
 what_changes_en:    "The Income Tax Department has released the online and offline utilities for AY 2026-27, allowing early preparation for your tax filings."
 what_changes_hi:    "आयकर विभाग ने AY 2026-27 के लिए ऑनलाइन और ऑफलाइन यूटिलिटीज जारी कर दी हैं, जिससे आप अपनी टैक्स फाइलिंग की तैयारी जल्दी शुरू कर सकते हैं।"
 action_command_en:  "Review the new utility features and coordinate with your tax consultant to gather the necessary financial documentation for timely filing."
-action_command_hi:  "नई यूटिलिटी सुविधाओं की समीक्षा करें और समय पर फाइलिंग के लिए आवश्यक वित्तीय दस्तावेज जुटाने हेतु अपने टैक्स सलाहकार से समन्वय करें।"
+action_command_hi:  "नई यूटिलिटी सुविधाओं की समीक्षा करें और समय पर फाइलिंग के लिए आवश्यक वित्तीय दस्तावेज जुटाने हेतु अपने कर विशेषज्ञ से समन्वय करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

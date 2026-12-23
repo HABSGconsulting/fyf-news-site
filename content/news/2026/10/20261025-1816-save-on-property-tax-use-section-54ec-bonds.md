@@ -29,8 +29,8 @@ who_affected_en:    "Investors who have recently sold land or residential proper
 who_affected_hi:    "वे निवेशक जिन्होंने हाल ही में जमीन या आवासीय संपत्ति बेची है और टैक्स देनदारी का सामना कर रहे हैं।"
 what_changes_en:    "You can claim tax exemption on LTCG by investing up to ₹50 lakh in eligible Section 54EC bonds within six months."
 what_changes_hi:    "आप छह महीने के भीतर पात्र Section 54EC बॉन्ड्स में ₹50 लाख तक का निवेश करके LTCG पर टैक्स छूट का दावा कर सकते हैं।"
-action_command_en:  "Consult your tax advisor to verify your eligibility and ensure the investment is made within the strict six-month window."
-action_command_hi:  "अपनी पात्रता की पुष्टि करने और छह महीने की समय सीमा के भीतर निवेश सुनिश्चित करने के लिए अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional to verify your eligibility and ensure the investment is made within the strict six-month window."
+action_command_hi:  "अपनी पात्रता की पुष्टि करने और छह महीने की समय सीमा के भीतर निवेश सुनिश्चित करने के लिए अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -50,7 +50,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Niche topic relevant to property sellers."
   immediacy_score:         1
-  immediacy_reasoning:     "Tax planning is time-bound but not urgent."
+  immediacy_reasoning:     "Tax preparation is time-bound but not urgent."
   materiality_score:       2
   materiality_reasoning:   "Significant tax savings potential for high-value transactions."
   surprise_score:          0

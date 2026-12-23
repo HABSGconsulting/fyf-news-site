@@ -29,7 +29,7 @@ who_affected_hi:    "सभी इक्विटी निवेशक और �
 what_changes_en:    "Both Jio Financial Services and NSE are advancing their IPO preparations."
 what_changes_hi:    "Jio Financial Services और NSE दोनों अपनी IPO तैयारियों को आगे बढ़ा रहे हैं।"
 action_command_en:  "Keep an eye on announcements from Jio and NSE about their respective IPOs to plan your investment."
-action_command_hi:  "अपने निवेश की योजना बनाने के लिए Jio और NSE की उनके संबंधित IPOs के बारे में घोषणाओं पर नज़र रखें।"
+action_command_hi:  "अपने निवेश की योजना बनाने के लिए Jio और NSE की उनके संबंधित IPOs के बारे में घोषणाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

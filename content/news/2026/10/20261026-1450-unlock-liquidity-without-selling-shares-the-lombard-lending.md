@@ -27,8 +27,8 @@ who_affected_en:    "Long-term equity investors holding substantial portfolios w
 who_affected_hi:    "लंबे समय के लिए निवेश करने वाले वे निवेशक जिन्हें शेयर बेचे बिना नकदी की आवश्यकता है।"
 what_changes_en:    "Investors can access liquidity by pledging shares for loans, typically covering 30% to 60% of value at 9% to 12% interest."
 what_changes_hi:    "निवेशक अपने शेयर गिरवी रखकर 30% से 60% तक का लोन ले सकते हैं, जिस पर 9% से 12% तक ब्याज लगता है।"
-action_command_en:  "Consult your wealth manager to evaluate if pledging shares is more tax-efficient than selling assets for your liquidity needs."
-action_command_hi:  "अपने वेल्थ मैनेजर से चर्चा करें कि क्या अपनी जरूरतों के लिए शेयर गिरवी रखना शेयर बेचने से ज्यादा टैक्स-एफिशिएंट है।"
+action_command_en:  "Consult your financial professional to evaluate if pledging shares is more tax-efficient than selling assets for your liquidity needs."
+action_command_hi:  "अपने वित्तीय विशेषज्ञ से चर्चा करें कि क्या अपनी जरूरतों के लिए शेयर गिरवी रखना शेयर बेचने से ज्यादा टैक्स-एफिशिएंट है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -50,7 +50,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Strategy is structural, not time-sensitive."
   materiality_score:       2
-  materiality_reasoning:   "Significant tax planning implications for large portfolios."
+  materiality_reasoning:   "Significant tax preparation implications for large portfolios."
   surprise_score:          0
   surprise_reasoning:      "Standard wealth management practice."
   actionability_score:     1

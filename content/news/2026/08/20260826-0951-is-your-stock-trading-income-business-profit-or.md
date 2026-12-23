@@ -29,7 +29,7 @@ who_affected_hi:    "सक्रिय ट्रेडर्स और वे �
 what_changes_en:    "The tax department may classify your trading profits as business income rather than capital gains if your transaction frequency is high, affecting your ITR form selection."
 what_changes_hi:    "यदि आपकी ट्रेडिंग फ्रीक्वेंसी बहुत अधिक है, तो टैक्स विभाग आपकी कमाई को capital gains के बजाय business income मान सकता है, जिससे आपका ITR फॉर्म बदल सकता है।"
 action_command_en:  "Review your annual trading volume and frequency with your tax consultant to ensure correct ITR filing and avoid potential tax notices."
-action_command_hi:  "अपने टैक्स सलाहकार के साथ अपनी वार्षिक ट्रेडिंग वॉल्यूम की समीक्षा करें ताकि सही ITR फाइल हो सके और किसी भी प्रकार के टैक्स नोटिस से बचा जा सके।"
+action_command_hi:  "अपने कर विशेषज्ञ के साथ अपनी वार्षिक ट्रेडिंग वॉल्यूम की समीक्षा करें ताकि सही ITR फाइल हो सके और किसी भी प्रकार के टैक्स नोटिस से बचा जा सके।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax compliance knowledge."
   actionability_score:     2
-  actionability_reasoning: "Requires immediate review of trading patterns with a CA."
+  actionability_reasoning: "Requires immediate review of trading patterns with a qualified tax professional."
   validation_failed:       false
   validation_warnings:     []
 ---

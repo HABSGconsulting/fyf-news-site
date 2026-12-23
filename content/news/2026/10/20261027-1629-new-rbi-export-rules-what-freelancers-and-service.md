@@ -28,7 +28,7 @@ who_affected_en:    "Freelancers, YouTubers, and service exporters receiving for
 who_affected_hi:    "विदेशी रेमिटेंस प्राप्त करने वाले फ्रीलांसर, यूट्यूबर और सर्विस एक्सपोर्टर्स।"
 what_changes_en:    "Effective October 1, 2026, RBI mandates Export Declaration Form (EDF) filing for service exports, previously limited to goods."
 what_changes_hi:    "1 अक्टूबर 2026 से, RBI ने सर्विस एक्सपोर्ट के लिए भी Export Declaration Form (EDF) भरना अनिवार्य कर दिया है, जो पहले केवल वस्तुओं तक सीमित था।"
-action_command_en:  "Consult your bank or a CA to understand the specific filing threshold and documentation required for your foreign income."
+action_command_en:  "Consult your bank or a qualified tax professional to understand the specific filing threshold and documentation required for your foreign income."
 action_command_hi:  "अपनी विदेशी आय के लिए आवश्यक फाइलिंग थ्रेशोल्ड और डॉक्यूमेंटेशन को समझने के लिए अपने बैंक या CA से परामर्श लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────

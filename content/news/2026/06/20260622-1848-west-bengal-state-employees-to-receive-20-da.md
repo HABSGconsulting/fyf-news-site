@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Budget announcement."
   actionability_score:     1
-  actionability_reasoning: "Financial planning adjustment for affected employees."
+  actionability_reasoning: "Money planning adjustment for affected employees."
   validation_failed:       false
   validation_warnings:     []
 ---

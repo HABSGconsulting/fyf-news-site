@@ -29,8 +29,8 @@ who_affected_en:    "Salaried taxpayers and business owners facing potential tax
 who_affected_hi:    "वे वेतनभोगी करदाता और व्यवसायी जो टैक्स स्क्रूटनी या पुनर्मूल्यांकन का सामना कर रहे हैं।"
 what_changes_en:    "The ITAT ruled that tax additions cannot be made solely on loose sheets without independent corroborating evidence."
 what_changes_hi:    "ITAT ने स्पष्ट किया है कि केवल किसी अन्य व्यक्ति से बरामद कागजों के आधार पर टैक्स नहीं बढ़ाया जा सकता, जब तक कि स्वतंत्र सबूत न हों।"
-action_command_en:  "Consult your tax advisor if you receive a notice based solely on third-party documents to challenge the validity of the claim."
-action_command_hi:  "यदि आपको केवल तीसरे पक्ष के दस्तावेजों के आधार पर कोई नोटिस मिलता है, तो अपने टैक्स सलाहकार से संपर्क करें और दावे की वैधता को चुनौती दें।"
+action_command_en:  "Consult your tax professional if you receive a notice based solely on third-party documents to challenge the validity of the claim."
+action_command_hi:  "यदि आपको केवल तीसरे पक्ष के दस्तावेजों के आधार पर कोई नोटिस मिलता है, तो अपने कर विशेषज्ञ से संपर्क करें और दावे की वैधता को चुनौती दें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

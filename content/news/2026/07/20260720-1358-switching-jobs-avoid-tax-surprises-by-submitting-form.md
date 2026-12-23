@@ -48,7 +48,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance to all salaried taxpayers."
   immediacy_score:         2
-  immediacy_reasoning:     "Critical for tax planning during job transitions."
+  immediacy_reasoning:     "Critical for tax preparation during job transitions."
   materiality_score:       2
   materiality_reasoning:   "Significant financial impact due to tax liability mismatch."
   surprise_score:          1

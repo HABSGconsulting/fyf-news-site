@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "Relevant only during the short Diwali festive window."
   materiality_score:       1
-  materiality_reasoning:   "Small coverage amount (₹25,000) relative to total financial planning."
+  materiality_reasoning:   "Small coverage amount (₹25,000) relative to total money planning."
   surprise_score:          0
   surprise_reasoning:      "Standard festive marketing campaign by digital platforms."
   actionability_score:     1

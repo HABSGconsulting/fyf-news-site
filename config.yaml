@@ -49,7 +49,7 @@ params:
     news: "https://news.fundyourfreedom.in"
     markets: "https://markets.fundyourfreedom.in"
     data: "https://markets.fundyourfreedom.in/economy/"
-    guides: "https://markets.fundyourfreedom.in/guides/"
+    guides: "https://guides.fundyourfreedom.in/"
     freedom: "https://freedom.fundyourfreedom.in"
   social:
     linkedin: "https://www.linkedin.com/in/akhilesh-gururani-a955ba367/"
@@ -88,7 +88,7 @@ languages:
 
     menu:
       main:
-        - name: "न्यूज़ डेस्क"
+        - name: "न्यूज डेस्क"
           url: "/hi/"
           weight: 1
         - name: "पॉलिसी डेस्क"

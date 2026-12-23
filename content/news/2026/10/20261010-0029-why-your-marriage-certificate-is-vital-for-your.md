@@ -51,7 +51,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for personal finance and estate planning across all demographics."
   immediacy_score:         1
-  immediacy_reasoning:     "Not time-sensitive, but critical for long-term financial planning."
+  immediacy_reasoning:     "Not time-sensitive, but critical for long-term money planning."
   materiality_score:       2
   materiality_reasoning:   "Essential for inheritance, insurance claims, and joint financial assets."
   surprise_score:          0

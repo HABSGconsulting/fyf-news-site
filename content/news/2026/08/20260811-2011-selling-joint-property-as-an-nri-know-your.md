@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax rules."
   actionability_score:     2
-  actionability_reasoning: "Direct tax planning advice."
+  actionability_reasoning: "Direct tax preparation advice."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax rules, not a new change."
   actionability_score:     2
-  actionability_reasoning: "Requires proactive tax planning."
+  actionability_reasoning: "Requires proactive tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

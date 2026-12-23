@@ -50,7 +50,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Legal interpretation update, not an immediate market event."
   materiality_score:       2
-  materiality_reasoning:   "Significant impact on financial planning for employees changing jobs."
+  materiality_reasoning:   "Significant impact on money planning for employees changing jobs."
   surprise_score:          1
   surprise_reasoning:      "Clarifies common misconceptions about the 5-year rule."
   actionability_score:     1

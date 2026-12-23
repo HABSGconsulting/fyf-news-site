@@ -53,7 +53,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Individual case study requiring no immediate market reaction."
   materiality_score:       2
-  materiality_reasoning:   "Critical for individual financial planning and insurance compliance."
+  materiality_reasoning:   "Critical for individual money planning and insurance compliance."
   surprise_score:          1
   surprise_reasoning:      "Standard insurance claim rejection based on non-disclosure."
   actionability_score:     1

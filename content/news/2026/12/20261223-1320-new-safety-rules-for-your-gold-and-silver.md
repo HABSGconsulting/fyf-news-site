@@ -31,7 +31,7 @@ who_affected_hi:    "गोल्ड या सिल्वर ETF में न
 what_changes_en:    "Mutual funds must now use SEBI-registered vault managers to store physical gold and silver."
 what_changes_hi:    "म्यूचुअल फंड को अब भौतिक सोना और चांदी रखने के लिए SEBI-पंजीकृत वॉल्ट मैनेजर का उपयोग करना होगा।"
 action_command_en:  "No action is needed. Keep an eye on your fund house's updates if you want to know about their storage partners."
-action_command_hi:  "कोई कार्रवाई आवश्यक नहीं है। यदि आप अपने फंड हाउस के स्टोरेज पार्टनर के बारे में जानना चाहते हैं, तो उनकी जानकारी पर नज़र रखें।"
+action_command_hi:  "कोई कार्रवाई आवश्यक नहीं है। यदि आप अपने फंड हाउस के स्टोरेज पार्टनर के बारे में जानना चाहते हैं, तो उनकी जानकारी पर नजर रखें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "SEBI has updated its rules for custodians who look after the physical metals held by mutual funds. Previously, these rules were less consistent. Now, all physical gold and silver must be kept by vault managers officially registered with SEBI."

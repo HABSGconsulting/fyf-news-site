@@ -29,8 +29,8 @@ who_affected_en:    "Taxpayers who missed filing original ITR but filed returns 
 who_affected_hi:    "वे करदाता जिन्होंने ओरिजिनल ITR फाइल नहीं किया, लेकिन नोटिस के बाद रिटर्न भरा और रिफंड का इंतजार कर रहे हैं।"
 what_changes_en:    "The tribunal ruled that a ₹5.31 lakh TDS refund cannot be denied solely due to the absence of an original ITR filing."
 what_changes_hi:    "ट्रिब्यूनल ने फैसला सुनाया है कि केवल ओरिजिनल ITR फाइल न करने के आधार पर ₹5.31 लाख का TDS रिफंड नहीं रोका जा सकता।"
-action_command_en:  "Consult your tax advisor if you have a pending refund claim that was rejected due to the absence of an original ITR."
-action_command_hi:  "यदि आपका कोई रिफंड क्लेम ओरिजिनल ITR न होने के कारण खारिज हुआ है, तो अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional if you have a pending refund claim that was rejected due to the absence of an original ITR."
+action_command_hi:  "यदि आपका कोई रिफंड क्लेम ओरिजिनल ITR न होने के कारण खारिज हुआ है, तो अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

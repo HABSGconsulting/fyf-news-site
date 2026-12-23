@@ -25,7 +25,7 @@ whatsapp_caption: "Global markets rally: Kospi jumps 7% on AI demand and cooling
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Global equity investors tracking market sentiment."
-who_affected_hi:    "मार्केट सेंटीमेंट पर नज़र रखने वाले ग्लोबल इक्विटी निवेशक।"
+who_affected_hi:    "मार्केट सेंटीमेंट पर नजर रखने वाले ग्लोबल इक्विटी निवेशक।"
 what_changes_en:    "South Korea's Kospi jumped 7% as softer US inflation data and high AI chip demand outweighed Middle East concerns."
 what_changes_hi:    "अमेरिका के नरम महंगाई आंकड़ों और AI चिप की भारी मांग के कारण दक्षिण कोरिया का Kospi 7% उछला।"
 action_command_en:  "Observe how global tech trends influence domestic semiconductor and IT sector performance."

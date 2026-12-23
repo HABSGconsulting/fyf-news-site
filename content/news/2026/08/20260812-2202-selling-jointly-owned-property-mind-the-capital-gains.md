@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High utility for property owners dealing with tax complexities."
   immediacy_score:         1
-  immediacy_reasoning:     "Educational content for future tax planning."
+  immediacy_reasoning:     "Educational content for future tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Significant tax implications on capital gains."
   surprise_score:          0

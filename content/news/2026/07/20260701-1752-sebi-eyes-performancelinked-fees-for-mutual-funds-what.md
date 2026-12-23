@@ -29,7 +29,7 @@ who_affected_hi:    "वे mutual fund निवेशक जो फंड क�
 what_changes_en:    "SEBI is considering a model where fund houses earn higher fees only if they beat the benchmark, potentially changing your total expense ratio."
 what_changes_hi:    "SEBI एक ऐसे मॉडल पर विचार कर रहा है जहाँ fund houses को तभी अधिक शुल्क मिलेगा जब वे benchmark को पीछे छोड़ेंगे, जिससे आपका TER बदल सकता है।"
 action_command_en:  "Monitor your portfolio's benchmark performance closely and wait for official SEBI guidelines before making any changes to your investment strategy."
-action_command_hi:  "अपने portfolio के benchmark प्रदर्शन पर बारीकी से नज़र रखें और अपनी निवेश रणनीति में कोई भी बदलाव करने से पहले SEBI के आधिकारिक दिशा-निर्देशों की प्रतीक्षा करें।"
+action_command_hi:  "अपने portfolio के benchmark प्रदर्शन पर बारीकी से नजर रखें और अपनी निवेश रणनीति में कोई भी बदलाव करने से पहले SEBI के आधिकारिक दिशा-निर्देशों की प्रतीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

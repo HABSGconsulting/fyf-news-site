@@ -29,7 +29,7 @@ who_affected_hi:    "वे निवेशक और बिजनेस ओन�
 what_changes_en:    "The ITAT has ruled that penalties are not automatic, requiring authorities to prove beneficial ownership and financial interest first."
 what_changes_hi:    "ITAT ने स्पष्ट किया है कि जुर्माना स्वतः नहीं लगता; अधिकारियों को पहले बेनेफिशियल ओनरशिप और वित्तीय हित साबित करने होंगे।"
 action_command_en:  "Review your foreign asset disclosures with a tax professional to ensure your documentation clearly defines ownership status."
-action_command_hi:  "अपने टैक्स सलाहकार के साथ विदेशी संपत्तियों के डिस्क्लोजर की समीक्षा करें ताकि ओनरशिप की स्थिति स्पष्ट रहे।"
+action_command_hi:  "अपने कर विशेषज्ञ के साथ विदेशी संपत्तियों के डिस्क्लोजर की समीक्षा करें ताकि ओनरशिप की स्थिति स्पष्ट रहे।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

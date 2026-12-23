@@ -48,7 +48,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for high-income salaried taxpayers."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax planning is a recurring and immediate concern for high earners."
+  immediacy_reasoning:     "Tax preparation is a recurring and immediate concern for high earners."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on take-home pay due to surcharge application."
   surprise_score:          0

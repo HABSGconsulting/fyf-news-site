@@ -29,7 +29,7 @@ who_affected_hi:    "वे व्यक्ति या बिजनेस ओ�
 what_changes_en:    "The ITAT deleted Rs 2.25 crore in additions after verifying that foreign credits were backed by legitimate loans."
 what_changes_hi:    "ITAT ने यह पुष्टि होने के बाद कि विदेशी क्रेडिट वैध लोन द्वारा समर्थित थे, 2.25 करोड़ रुपये की अतिरिक्त टैक्स देनदारी को हटा दिया है।"
 action_command_en:  "Maintain meticulous documentation for all foreign transactions and loans to avoid tax complications under the Black Money Act."
-action_command_hi:  "Black Money Act के तहत टैक्स संबंधी जटिलताओं से बचने के लिए सभी विदेशी लेनदेन और लोन के दस्तावेज़ों को संभाल कर रखें।"
+action_command_hi:  "Black Money Act के तहत टैक्स संबंधी जटिलताओं से बचने के लिए सभी विदेशी लेनदेन और लोन के दस्तावेजों को संभाल कर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

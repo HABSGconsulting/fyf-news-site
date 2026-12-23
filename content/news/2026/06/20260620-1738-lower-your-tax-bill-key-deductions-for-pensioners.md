@@ -54,9 +54,9 @@ scoring:
   materiality_score:       1
   materiality_reasoning:   "Direct impact on post-retirement disposable income through tax savings."
   surprise_score:          0
-  surprise_reasoning:      "Standard tax planning information for seniors."
+  surprise_reasoning:      "Standard tax preparation information for seniors."
   actionability_score:     1
-  actionability_reasoning: "Encourages proactive tax planning and documentation collection."
+  actionability_reasoning: "Encourages proactive tax preparation and documentation collection."
   validation_failed:       false
   validation_warnings:     []
 ---

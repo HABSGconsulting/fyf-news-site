@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "CCI approves acquisition of PGIM India Asset Management by TVS Emerald and TVS Venu"
 date: "2026-06-17T02:50:49.908574+05:30"
 ministry: "Competition Commission of India"

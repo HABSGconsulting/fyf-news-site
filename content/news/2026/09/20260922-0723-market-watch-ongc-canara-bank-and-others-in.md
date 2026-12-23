@@ -30,7 +30,7 @@ who_affected_hi:    "ONGC, Canara Bank, Lloyds Metals और Suryoday Small Fina
 what_changes_en:    "ONGC reported a new gas discovery, while Lloyds Metals approved capacity expansion, potentially impacting their stock performance."
 what_changes_hi:    "ONGC ने गैस की नई खोज की घोषणा की है, जबकि Lloyds Metals ने क्षमता विस्तार को मंजूरी दी है, जो उनके स्टॉक प्रदर्शन को प्रभावित कर सकता है।"
 action_command_en:  "Monitor your portfolio holdings for volatility and ensure your stop-loss levels are updated if you are an active trader."
-action_command_hi:  "अपने पोर्टफोलियो पर नज़र रखें और यदि आप एक सक्रिय ट्रेडर हैं, तो अपने स्टॉप-लॉस स्तरों को अपडेट रखें।"
+action_command_hi:  "अपने पोर्टफोलियो पर नजर रखें और यदि आप एक सक्रिय ट्रेडर हैं, तो अपने स्टॉप-लॉस स्तरों को अपडेट रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

@@ -21,7 +21,7 @@ concept_difficulty: "beginner"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Tax Planning: Confused between Old and New Tax Regimes? See how it impacts your 15 LPA salary."
+whatsapp_caption: "Tax preparation: Confused between Old and New Tax Regimes? See how it impacts your 15 LPA salary."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Salaried individuals earning an annual income of ₹15 lakh."
@@ -49,11 +49,11 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for the mass-affluent salaried segment."
   immediacy_score:         2
-  immediacy_reasoning:     "Crucial for tax planning during the current financial year."
+  immediacy_reasoning:     "Crucial for tax preparation during the current financial year."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on take-home pay and tax savings."
   surprise_score:          0
-  surprise_reasoning:      "Standard annual tax planning query."
+  surprise_reasoning:      "Standard annual tax preparation query."
   actionability_score:     1
   actionability_reasoning: "Individuals need to choose their tax regime before filing."
   validation_failed:       false

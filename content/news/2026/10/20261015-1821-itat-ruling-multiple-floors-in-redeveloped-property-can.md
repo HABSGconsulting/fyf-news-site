@@ -47,7 +47,7 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  8
   reach_score:             1
-  reach_reasoning:         "Specific to property owners and tax planning."
+  reach_reasoning:         "Specific to property owners and tax preparation."
   immediacy_score:         2
   immediacy_reasoning:     "Relevant for current tax filing and planning."
   materiality_score:       2

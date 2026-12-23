@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Speculation on implementation dates."
   actionability_score:     1
-  actionability_reasoning: "Prompts financial planning for potential arrears."
+  actionability_reasoning: "Prompts money planning for potential arrears."
   validation_failed:       false
   validation_warnings:     []
 ---

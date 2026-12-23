@@ -29,8 +29,8 @@ who_affected_en:    "Active traders engaged in F&O transactions."
 who_affected_hi:    "F&O ट्रांजैक्शन करने वाले active ट्रेडर।"
 what_changes_en:    "The tribunal ruled that F&O transactions are not speculative losses, allowing for better tax set-off."
 what_changes_hi:    "ट्रिब्यूनल ने माना कि F&O ट्रांजैक्शन speculative नुकसान नहीं हैं, जिससे बेहतर टैक्स सेट-ऑफ संभव है।"
-action_command_en:  "Review your past tax filings with a chartered accountant to see if this precedent applies to your specific trading activity."
-action_command_hi:  "अपने पिछले टैक्स फाइलिंग की समीक्षा एक चार्टर्ड अकाउंटेंट के साथ करें ताकि यह देखा जा सके कि क्या यह फैसला आपके ट्रेडिंग पर लागू होता है।"
+action_command_en:  "Review your past tax filings with a qualified tax professional to see if this precedent applies to your specific trading activity."
+action_command_hi:  "अपने पिछले टैक्स फाइलिंग की समीक्षा योग्य कर विशेषज्ञ के साथ करें ताकि यह देखा जा सके कि क्या यह फैसला आपके ट्रेडिंग पर लागू होता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

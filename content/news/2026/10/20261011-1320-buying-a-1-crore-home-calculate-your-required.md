@@ -49,11 +49,11 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance to urban middle-class aspiring homeowners."
   immediacy_score:         1
-  immediacy_reasoning:     "General financial planning advice, not time-sensitive."
+  immediacy_reasoning:     "General money planning advice, not time-sensitive."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on household cash flow and long-term debt burden."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning guidance."
+  surprise_reasoning:      "Standard money planning guidance."
   actionability_score:     1
   actionability_reasoning: "Provides clear benchmarks for loan affordability."
   validation_failed:       false

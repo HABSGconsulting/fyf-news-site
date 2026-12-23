@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Update to existing tax rules."
   actionability_score:     1
-  actionability_reasoning: "Informational update for tax planning."
+  actionability_reasoning: "Informational update for tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

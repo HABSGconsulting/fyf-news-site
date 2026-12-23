@@ -28,8 +28,8 @@ who_affected_en:    "Investors holding Sovereign Gold Bonds purchased from the s
 who_affected_hi:    "वे निवेशक जिन्होंने सेकेंडरी मार्केट से Sovereign Gold Bonds खरीदे हैं, बनाम वे जिन्होंने RBI इश्यू को सब्सक्राइब किया है।"
 what_changes_en:    "Bonds held until maturity via RBI subscription enjoy specific tax exemptions, whereas secondary market purchases may attract different capital gains tax treatments."
 what_changes_hi:    "RBI सब्सक्रिप्शन के माध्यम से मैच्योरिटी तक रखे गए बॉन्ड विशेष टैक्स छूट का आनंद लेते हैं, जबकि सेकेंडरी मार्केट की खरीद पर अलग capital gains टैक्स लग सकता है।"
-action_command_en:  "Review your SGB purchase source and consult your tax advisor before selling to understand your specific capital gains liability."
-action_command_hi:  "अपने SGB खरीद के स्रोत की समीक्षा करें और बेचने से पहले अपने टैक्स सलाहकार से बात करें ताकि आप अपनी विशिष्ट capital gains देनदारी को समझ सकें।"
+action_command_en:  "Review your SGB purchase source and consult your tax professional before selling to understand your specific capital gains liability."
+action_command_hi:  "अपने SGB खरीद के स्रोत की समीक्षा करें और बेचने से पहले अपने कर विशेषज्ञ से बात करें ताकि आप अपनी विशिष्ट capital gains देनदारी को समझ सकें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Many assume all SGBs are taxed the same."
   actionability_score:     2
-  actionability_reasoning: "Requires tax planning before selling."
+  actionability_reasoning: "Requires tax preparation before selling."
   validation_failed:       false
   validation_warnings:     []
 ---

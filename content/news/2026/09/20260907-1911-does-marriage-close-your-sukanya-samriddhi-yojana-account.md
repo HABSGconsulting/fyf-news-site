@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Clarifies existing rules, no immediate market impact."
   materiality_score:       1
-  materiality_reasoning:   "Important for long-term financial planning and liquidity management."
+  materiality_reasoning:   "Important for long-term money planning and liquidity management."
   surprise_score:          1
   surprise_reasoning:      "Common misconception regarding account closure upon marriage."
   actionability_score:     1

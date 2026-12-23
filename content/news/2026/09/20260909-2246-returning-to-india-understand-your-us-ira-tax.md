@@ -49,7 +49,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Niche topic for returning NRIs."
   immediacy_score:         1
-  immediacy_reasoning:     "Tax planning is a long-term structural issue."
+  immediacy_reasoning:     "Tax preparation is a long-term structural issue."
   materiality_score:       2
   materiality_reasoning:   "Significant tax implications for high-value retirement accounts."
   surprise_score:          1

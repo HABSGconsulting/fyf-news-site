@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "Record dates are time-sensitive events occurring this week."
   materiality_score:       1
-  materiality_reasoning:   "Dividends and splits impact individual stock valuations and tax planning."
+  materiality_reasoning:   "Dividends and splits impact individual stock valuations and tax preparation."
   surprise_score:          0
   surprise_reasoning:      "Corporate actions are scheduled events, not market shocks."
   actionability_score:     1

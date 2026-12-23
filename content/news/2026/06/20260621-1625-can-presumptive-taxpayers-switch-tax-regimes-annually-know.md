@@ -27,8 +27,8 @@ who_affected_en:    "This is critical for business owners and freelancers opting
 who_affected_hi:    "यह उन व्यवसायियों और फ्रीलांसरों के लिए महत्वपूर्ण है जो Income Tax Act के तहत प्रिजम्पटिव टैक्सेशन का विकल्प चुनते हैं।"
 what_changes_en:    "Unlike salaried individuals, business owners face specific restrictions when opting out of the presumptive scheme."
 what_changes_hi:    "वेतनभोगी व्यक्तियों के विपरीत, व्यवसायियों को प्रिजम्पटिव स्कीम से बाहर निकलने पर विशिष्ट प्रतिबंधों का सामना करना पड़ता है।"
-action_command_en:  "Consult your tax advisor to understand the long-term impact before switching your tax regime."
-action_command_hi:  "अपनी टैक्स रिजीम बदलने से पहले इसके दीर्घकालिक प्रभाव को समझने के लिए अपने टैक्स सलाहकार से परामर्श करें।"
+action_command_en:  "Consult your tax professional to understand the long-term impact before switching your tax regime."
+action_command_hi:  "अपनी टैक्स रिजीम बदलने से पहले इसके दीर्घकालिक प्रभाव को समझने के लिए अपने कर विशेषज्ञ से परामर्श करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -48,7 +48,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Specific to business owners and freelancers using presumptive taxation."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for annual tax planning."
+  immediacy_reasoning:     "Relevant for annual tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Crucial for business owners choosing between tax regimes."
   surprise_score:          0

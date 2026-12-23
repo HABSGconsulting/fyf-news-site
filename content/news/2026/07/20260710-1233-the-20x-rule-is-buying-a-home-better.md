@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for retail borrowers and home buyers."
   immediacy_score:         1
-  immediacy_reasoning:     "General financial planning advice."
+  immediacy_reasoning:     "General money planning advice."
   materiality_score:       1
   materiality_reasoning:   "Helps in decision-making for large capital allocation."
   surprise_score:          0

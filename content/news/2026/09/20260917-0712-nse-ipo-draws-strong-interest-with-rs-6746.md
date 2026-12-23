@@ -25,7 +25,7 @@ whatsapp_caption: "NSE IPO anchor book is out! Institutional demand remains stro
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Investors tracking the primary market and large-cap equity opportunities."
-who_affected_hi:    "प्राइमरी मार्केट और लार्ज-कैप इक्विटी अवसरों पर नज़र रखने वाले निवेशक।"
+who_affected_hi:    "प्राइमरी मार्केट और लार्ज-कैप इक्विटी अवसरों पर नजर रखने वाले निवेशक।"
 what_changes_en:    "The NSE raised Rs 6,746.18 crore from over 150 anchor investors ahead of its public offering."
 what_changes_hi:    "NSE ने अपने पब्लिक ऑफर से पहले 150 से अधिक एंकर निवेशकों से 6,746.18 करोड़ रुपये जुटाए हैं।"
 action_command_en:  "Analyze the anchor book composition to gauge institutional sentiment before the public issue opens."

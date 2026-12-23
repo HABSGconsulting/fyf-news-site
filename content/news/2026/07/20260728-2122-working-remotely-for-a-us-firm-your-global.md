@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Common misconception among new remote workers."
   actionability_score:     2
-  actionability_reasoning: "Requires immediate tax planning and disclosure."
+  actionability_reasoning: "Requires immediate tax preparation and disclosure."
   validation_failed:       false
   validation_warnings:     []
 ---

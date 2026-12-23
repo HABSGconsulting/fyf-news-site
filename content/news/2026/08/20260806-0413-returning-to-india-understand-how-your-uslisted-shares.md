@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard interpretation of existing tax law."
   actionability_score:     1
-  actionability_reasoning: "Requires careful tax planning before liquidation."
+  actionability_reasoning: "Requires careful tax preparation before liquidation."
   validation_failed:       false
   validation_warnings:     []
 ---

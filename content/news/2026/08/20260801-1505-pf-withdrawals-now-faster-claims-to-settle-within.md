@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "PF withdrawals now faster: Claims to settle within 48 hours"
-title_hi:        "PF निकासी अब और तेज़: 48 घंटे के भीतर सेटल होंगे क्लेम"
+title_hi:        "PF निकासी अब और तेज: 48 घंटे के भीतर सेटल होंगे क्लेम"
 date:            2026-08-01T15:05:18+05:30
 draft:           false
 content_type:    "news"
@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Faster processing is a positive administrative shift."
   actionability_score:     1
-  actionability_reasoning: "Requires awareness of the new timeline for personal financial planning."
+  actionability_reasoning: "Requires awareness of the new timeline for personal money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

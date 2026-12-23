@@ -38,7 +38,7 @@ Business owners aur professionals jo ITR-4 (Sugam) file karte hain.
 
 Business income ke liye old aur new tax regime ke beech switch karne ke liye niyam hain.
 
-## यह क्यों ज़रूरी है
+## यह क्यों जरूरी है
 
 Tax compliance ke liye sahi regime chunna zaroori hai.
 

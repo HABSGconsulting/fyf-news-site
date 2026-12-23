@@ -54,7 +54,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Significant impact on retirement corpus calculations for retirees."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning information."
+  surprise_reasoning:      "Standard money planning information."
   actionability_score:     1
   actionability_reasoning: "Provides clear benchmarks for retirement corpus planning."
   validation_failed:       false

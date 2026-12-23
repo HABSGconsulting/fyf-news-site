@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
-title:           "Maximize your retirement income: Smart tax planning guide for ITR 2026"
-title_hi:        "रिटायरमेंट इनकम बढ़ाएं: ITR 2026 के लिए स्मार्ट टैक्स प्लानिंग गाइड"
+title:           "Maximize your retirement income: Smart tax preparation guide for ITR 2026"
+title_hi:        "रिटायरमेंट इनकम बढ़ाएं: ITR 2026 के लिए स्मार्ट कर की तैयारी गाइड"
 date:            2026-07-03T12:20:31+05:30
 draft:           false
 content_type:    "news"
@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for the retired demographic managing fixed income."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax planning is a recurring annual requirement for retirees."
+  immediacy_reasoning:     "Tax preparation is a recurring annual requirement for retirees."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on post-tax retirement income."
   surprise_score:          0

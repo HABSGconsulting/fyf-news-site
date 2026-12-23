@@ -29,7 +29,7 @@ who_affected_hi:    "फ्रीलांसर और योग्य प्�
 what_changes_en:    "Section 44ADA allows you to declare 50% of your gross receipts as taxable income, effectively treating the remaining 50% as a deemed expense deduction."
 what_changes_hi:    "Section 44ADA आपको अपनी ग्रॉस रिसीट्स का 50% हिस्सा टैक्सेबल इनकम के रूप में घोषित करने की अनुमति देता है, जिससे बाकी 50% को खर्च के रूप में माना जाता है।"
 action_command_en:  "Review your annual gross receipts to determine if you meet the criteria for presumptive taxation to optimize your tax liability."
-action_command_hi:  "अपनी टैक्स लायबिलिटी को ऑप्टिमाइज़ करने के लिए यह जांचें कि क्या आप प्रिजम्पटिव टैक्सेशन के मानदंडों को पूरा करते हैं।"
+action_command_hi:  "अपनी टैक्स लायबिलिटी को ऑप्टिमाइज करने के लिए यह जांचें कि क्या आप प्रिजम्पटिव टैक्सेशन के मानदंडों को पूरा करते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for freelancers and MSME owners."
   immediacy_score:         2
-  immediacy_reasoning:     "Direct impact on current tax planning and compliance."
+  immediacy_reasoning:     "Direct impact on current tax preparation and compliance."
   materiality_score:       2
   materiality_reasoning:   "Significant tax savings potential for eligible professionals."
   surprise_score:          0

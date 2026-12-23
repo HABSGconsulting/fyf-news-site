@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried taxpayers with home loans."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for tax planning season."
+  immediacy_reasoning:     "Relevant for tax preparation season."
   materiality_score:       2
   materiality_reasoning:   "Significant tax savings impact."
   surprise_score:          0

@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard periodic pay commission discussion."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning adjustments based on potential income hikes."
+  actionability_reasoning: "Allows for money planning adjustments based on potential income hikes."
   validation_failed:       false
   validation_warnings:     []
 ---

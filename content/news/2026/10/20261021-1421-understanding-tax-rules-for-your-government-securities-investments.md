@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for fixed income and tax-conscious investors."
   immediacy_score:         1
-  immediacy_reasoning:     "Educational content for tax planning."
+  immediacy_reasoning:     "Educational content for tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Crucial for understanding post-tax returns on G-Secs."
   surprise_score:          0

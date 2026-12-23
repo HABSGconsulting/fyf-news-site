@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance to retail borrowers planning vehicle purchases."
   immediacy_score:         2
-  immediacy_reasoning:     "Current month data allows for immediate financial planning."
+  immediacy_reasoning:     "Current month data allows for immediate money planning."
   materiality_score:       2
   materiality_reasoning:   "Interest rate variations directly impact the total cost of ownership."
   surprise_score:          0

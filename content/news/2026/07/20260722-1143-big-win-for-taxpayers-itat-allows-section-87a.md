@@ -28,8 +28,8 @@ who_affected_en:    "Salaried taxpayers and traders who have short-term capital 
 who_affected_hi:    "वे वेतनभोगी करदाता और ट्रेडर्स जिन्हें शॉर्ट-टर्म कैपिटल गेन्स हुआ है।"
 what_changes_en:    "ITAT Mumbai ruled that the Section 87A rebate can be claimed against tax payable on STCG for AY 2024-25."
 what_changes_hi:    "ITAT मुंबई ने फैसला सुनाया है कि AY 2024-25 के लिए STCG पर देय टैक्स के खिलाफ Section 87A रिबेट का दावा किया जा सकता है।"
-action_command_en:  "Consult your tax advisor to check if you can claim this rebate in your current income tax return filing."
-action_command_hi:  "अपने टैक्स सलाहकार से बात करें कि क्या आप अपने वर्तमान इनकम टैक्स रिटर्न में इस रिबेट का दावा कर सकते हैं।"
+action_command_en:  "Consult your tax professional to check if you can claim this rebate in your current income tax return filing."
+action_command_hi:  "अपने कर विशेषज्ञ से बात करें कि क्या आप अपने वर्तमान इनकम टैक्स रिटर्न में इस रिबेट का दावा कर सकते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "Broad interest for all retail taxpayers filing returns."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for current tax filing season and future tax planning."
+  immediacy_reasoning:     "Relevant for current tax filing season and future tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on tax liability for individuals with STCG."
   surprise_score:          1

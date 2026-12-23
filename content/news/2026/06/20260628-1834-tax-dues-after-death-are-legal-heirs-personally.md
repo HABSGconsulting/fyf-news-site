@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "Relevant for all taxpayers with estate planning concerns."
   immediacy_score:         1
-  immediacy_reasoning:     "Important for long-term financial planning and succession."
+  immediacy_reasoning:     "Important for long-term money planning and succession."
   materiality_score:       2
   materiality_reasoning:   "Protects legal heirs from unlimited liability."
   surprise_score:          0

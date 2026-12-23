@@ -85,7 +85,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Highlights often overlooked legal/tax nuances."
   actionability_score:     2
-  actionability_reasoning: "Essential advisory content for financial planning."
+  actionability_reasoning: "Essential advisory content for money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -21,7 +21,7 @@ concept_difficulty: "beginner"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "8th Pay Commission update: Govt sets 18-month timeline for report. Here is what it means for your financial planning."
+whatsapp_caption: "8th Pay Commission update: Govt sets 18-month timeline for report. Here is what it means for your finances."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Central government employees and pensioners expecting salary or pension revisions."
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "The update is a procedural status report in the Lok Sabha."
   actionability_score:     1
-  actionability_reasoning: "Allows for long-term financial planning and adjustment of savings goals."
+  actionability_reasoning: "Allows for long-term money planning and adjustment of savings goals."
   validation_failed:       false
   validation_warnings:     []
 ---

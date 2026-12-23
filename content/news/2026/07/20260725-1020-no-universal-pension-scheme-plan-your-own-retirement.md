@@ -53,7 +53,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "Clarification of government policy removes uncertainty for retirement planning."
   materiality_score:       2
-  materiality_reasoning:   "Impacts long-term financial planning assumptions for individuals relying on state support."
+  materiality_reasoning:   "Impacts long-term money planning assumptions for individuals relying on state support."
   surprise_score:          1
   surprise_reasoning:      "Market rumors about universal pension were speculative; official denial is expected."
   actionability_score:     1

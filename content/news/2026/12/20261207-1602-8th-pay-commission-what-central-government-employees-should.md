@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Anticipated policy update, not a sudden market shock."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning based on expected future income adjustments."
+  actionability_reasoning: "Allows for money planning based on expected future income adjustments."
   validation_failed:       false
   validation_warnings:     []
 ---

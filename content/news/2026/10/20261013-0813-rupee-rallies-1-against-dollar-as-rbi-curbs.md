@@ -26,7 +26,7 @@ whatsapp_caption: "The rupee has seen a 1% rally today following RBI's intervent
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Long-term investors and business owners tracking currency stability."
-who_affected_hi:    "लॉन्ग-टर्म निवेशक और बिज़नेस ओनर्स जो करेंसी स्टेबिलिटी पर नज़र रखते हैं।"
+who_affected_hi:    "लॉन्ग-टर्म निवेशक और बिजनेस ओनर्स जो करेंसी स्टेबिलिटी पर नजर रखते हैं।"
 what_changes_en:    "The rupee appreciated to 95.77 against the US dollar following RBI's intervention in currency markets."
 what_changes_hi:    "करेंसी मार्केट में RBI के हस्तक्षेप के बाद रुपया डॉलर के मुकाबले 95.77 के स्तर पर आ गया है।"
 action_command_en:  "Monitor how this currency stabilization impacts domestic inflation and import-heavy sectors in the coming weeks."

@@ -47,7 +47,7 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  7
   reach_score:             2
-  reach_reasoning:         "Broad impact on household financial planning."
+  reach_reasoning:         "Broad impact on household money planning."
   immediacy_score:         1
   immediacy_reasoning:     "Reflects ongoing 2026 economic trends."
   materiality_score:       2

@@ -28,7 +28,7 @@ who_affected_hi:    "वे वेतनभोगी करदाता जो �
 what_changes_en:    "The launch of the UPI-linked claim settlement facility is delayed until August due to technical glitches in the CITES 2.01 portal."
 what_changes_hi:    "CITES 2.01 पोर्टल में तकनीकी खामियों के कारण UPI-लिंक्ड क्लेम सेटलमेंट सुविधा का लॉन्च अगस्त तक टाल दिया गया है।"
 action_command_en:  "Expect standard processing times for your current PF claims and avoid planning urgent financial commitments based on the new, faster timeline."
-action_command_hi:  "अपने मौजूदा PF क्लेम के लिए सामान्य प्रोसेसिंग समय की उम्मीद रखें और नई, तेज सुविधा के आधार पर कोई भी जरूरी वित्तीय योजना न बनाएं।"
+action_command_hi:  "अपने मौजूदा PF क्लेम के लिए सामान्य प्रोसेसिंग समय की उम्मीद रखें और नई, तेज सुविधा के आधार पर कोई भी जरूरी धन की योजना न बनाएं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

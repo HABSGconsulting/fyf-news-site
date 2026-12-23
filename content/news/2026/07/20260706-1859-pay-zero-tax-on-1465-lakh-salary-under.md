@@ -49,11 +49,11 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried taxpayers looking to optimize take-home pay."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for current financial year tax planning."
+  immediacy_reasoning:     "Relevant for current financial year tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on disposable income for middle-income earners."
   surprise_score:          0
-  surprise_reasoning:      "Standard tax planning strategy under the new regime."
+  surprise_reasoning:      "Standard tax preparation strategy under the new regime."
   actionability_score:     1
   actionability_reasoning: "Encourages review of salary structure and tax-saving investments."
   validation_failed:       false

@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High interest in child-focused financial products."
   immediacy_score:         2
-  immediacy_reasoning:     "New product feature relevant for current financial planning."
+  immediacy_reasoning:     "New product feature relevant for current money planning."
   materiality_score:       2
   materiality_reasoning:   "Important for long-term wealth creation for children."
   surprise_score:          1

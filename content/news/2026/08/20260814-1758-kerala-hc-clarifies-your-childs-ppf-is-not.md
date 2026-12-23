@@ -49,9 +49,9 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for parents planning for children's education."
   immediacy_score:         2
-  immediacy_reasoning:     "Clarifies existing tax limits for financial planning."
+  immediacy_reasoning:     "Clarifies existing tax limits for money planning."
   materiality_score:       2
-  materiality_reasoning:   "Impacts tax planning and investment strategy for families."
+  materiality_reasoning:   "Impacts tax preparation and investment strategy for families."
   surprise_score:          1
   surprise_reasoning:      "Addresses a common misconception regarding PPF limits."
   actionability_score:     2

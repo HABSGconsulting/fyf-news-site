@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "CCI ने TVS एमराल्ड और TVS वेणु द्वारा PGIM इंडिया एसेट मैनेजमेंट के अधिग्रहण को मंजूरी दी"
 date: "2026-06-17T02:50:49.908574+05:30"
 ministry: "Competition Commission of India"

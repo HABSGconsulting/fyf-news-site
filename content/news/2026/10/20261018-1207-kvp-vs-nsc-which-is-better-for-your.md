@@ -29,8 +29,8 @@ who_affected_en:    "Fixed income investors looking for safe, government-backed 
 who_affected_hi:    "सुरक्षित और सरकारी गारंटी वाले निवेश की तलाश कर रहे फिक्स्ड इनकम निवेशक।"
 what_changes_en:    "Choosing between KVP and NSC depends on your need for Section 80C tax benefits, as NSC offers tax deductions while KVP does not."
 what_changes_hi:    "KVP और NSC के बीच चुनाव आपकी Section 80C टैक्स लाभ की जरूरत पर निर्भर करता है, क्योंकि NSC में टैक्स छूट मिलती है, जबकि KVP में नहीं।"
-action_command_en:  "Compare the current interest rates and your tax planning needs before locking your money for a five-year tenure."
-action_command_hi:  "पांच साल के लिए पैसा लॉक करने से पहले वर्तमान ब्याज दरों और अपनी टैक्स प्लानिंग की जरूरतों की तुलना करें।"
+action_command_en:  "Compare the current interest rates and your tax preparation needs before locking your money for a five-year tenure."
+action_command_hi:  "पांच साल के लिए पैसा लॉक करने से पहले वर्तमान ब्याज दरों और अपनी कर की तैयारी की जरूरतों की तुलना करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

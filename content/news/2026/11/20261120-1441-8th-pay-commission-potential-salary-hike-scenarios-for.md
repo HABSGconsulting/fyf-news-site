@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Anticipated development, not a sudden market shock."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning and potential SIP adjustments based on future income projections."
+  actionability_reasoning: "Allows for money planning and potential SIP adjustments based on future income projections."
   validation_failed:       false
   validation_warnings:     []
 ---

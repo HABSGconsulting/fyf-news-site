@@ -53,7 +53,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "The launch date is imminent (19 October), requiring timely awareness."
   materiality_score:       2
-  materiality_reasoning:   "New insurance products impact long-term financial planning and risk coverage for retail households."
+  materiality_reasoning:   "New insurance products impact long-term money planning and risk coverage for retail households."
   surprise_score:          1
   surprise_reasoning:      "Product launches are routine for LIC, though the specific features are new."
   actionability_score:     1

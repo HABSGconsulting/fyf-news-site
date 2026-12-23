@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High interest in healthcare and retirement planning products."
   immediacy_score:         2
-  immediacy_reasoning:     "New product launch requires immediate understanding for financial planning."
+  immediacy_reasoning:     "New product launch requires immediate understanding for money planning."
   materiality_score:       2
   materiality_reasoning:   "Significant for long-term health and retirement corpus planning."
   surprise_score:          1

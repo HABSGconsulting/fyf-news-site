@@ -30,7 +30,7 @@ who_affected_hi:    "वे प्रॉपर्टी खरीदार ज�
 what_changes_en:    "The ITAT ruled that tax additions cannot be made solely on third-party seized documents without independent corroborative evidence."
 what_changes_hi:    "ITAT ने स्पष्ट किया है कि केवल तीसरे पक्ष से जब्त दस्तावेजों के आधार पर टैक्स नहीं लगाया जा सकता, जब तक कि स्वतंत्र सबूत न हों।"
 action_command_en:  "Consult a tax professional to review your assessment orders if you face similar additions based on third-party evidence."
-action_command_hi:  "यदि आपको तीसरे पक्ष के सबूतों के आधार पर कोई नोटिस मिला है, तो अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_hi:  "यदि आपको तीसरे पक्ष के सबूतों के आधार पर कोई नोटिस मिला है, तो अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

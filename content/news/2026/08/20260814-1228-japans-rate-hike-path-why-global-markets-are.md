@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Japan's rate hike path: Why global markets are watching the Yen"
-title_hi:        "जापान की मॉनेटरी पॉलिसी: ग्लोबल मार्केट क्यों येन पर नज़र रखे हुए हैं"
+title_hi:        "जापान की मॉनेटरी पॉलिसी: ग्लोबल मार्केट क्यों येन पर नजर रखे हुए हैं"
 date:            2026-08-14T12:28:21+05:30
 draft:           false
 content_type:    "news"
@@ -26,11 +26,11 @@ whatsapp_caption: "ग्लोबल मार्केट अपडेट: ज
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Long-term investors and active traders tracking global liquidity and currency trends."
-who_affected_hi:    "ग्लोबल लिक्विडिटी और करेंसी ट्रेंड्स पर नज़र रखने वाले लॉन्ग-टर्म निवेशक और एक्टिव ट्रेडर्स।"
+who_affected_hi:    "ग्लोबल लिक्विडिटी और करेंसी ट्रेंड्स पर नजर रखने वाले लॉन्ग-टर्म निवेशक और एक्टिव ट्रेडर्स।"
 what_changes_en:    "Markets now price a 76% probability of a Bank of Japan rate hike in September."
 what_changes_hi:    "बाजार अब सितंबर में Bank of Japan द्वारा रेट हाइक की 76% संभावना मानकर चल रहा है।"
 action_command_en:  "Keep an eye on global currency volatility as it may influence foreign institutional flows into Indian markets."
-action_command_hi:  "ग्लोबल करेंसी में उतार-चढ़ाव पर नज़र रखें, क्योंकि यह भारतीय बाजार में विदेशी संस्थागत निवेश (FII) को प्रभावित कर सकता है।"
+action_command_hi:  "ग्लोबल करेंसी में उतार-चढ़ाव पर नजर रखें, क्योंकि यह भारतीय बाजार में विदेशी संस्थागत निवेश (FII) को प्रभावित कर सकता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

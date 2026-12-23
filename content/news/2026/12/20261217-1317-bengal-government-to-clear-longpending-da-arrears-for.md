@@ -29,7 +29,7 @@ who_affected_hi:    "पश्चिम बंगाल में छह ला�
 what_changes_en:    "The state government has committed to a Supreme Court committee to release arrears covering the period from April 2008 to December 2019."
 what_changes_hi:    "राज्य सरकार ने सुप्रीम कोर्ट की समिति के समक्ष अप्रैल 2008 से दिसंबर 2019 तक की अवधि के एरियर का भुगतान करने की प्रतिबद्धता जताई है।"
 action_command_en:  "Eligible beneficiaries should monitor official state government notifications for specific disbursement schedules and documentation requirements."
-action_command_hi:  "पात्र लाभार्थियों को विशिष्ट वितरण कार्यक्रम और दस्तावेज़ीकरण आवश्यकताओं के लिए आधिकारिक राज्य सरकार की अधिसूचनाओं पर नज़र रखनी चाहिए।"
+action_command_hi:  "पात्र लाभार्थियों को विशिष्ट वितरण कार्यक्रम और दस्तावेजीकरण आवश्यकताओं के लिए आधिकारिक राज्य सरकार की अधिसूचनाओं पर नजर रखनी चाहिए।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

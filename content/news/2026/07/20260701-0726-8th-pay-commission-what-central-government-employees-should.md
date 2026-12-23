@@ -20,7 +20,7 @@ concept_difficulty: "beginner"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "8th Pay Commission updates are here. If you are a central government employee, here is what you need to know for your 2026 financial planning."
+whatsapp_caption: "8th Pay Commission updates are here. If you are a central government employee, here is what you need to know for your finances."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Central government employees and pensioners planning their long-term finances."
@@ -28,7 +28,7 @@ who_affected_hi:    "अपने दीर्घकालिक वित्त
 what_changes_en:    "Discussions are underway for salary revisions and fitment factor updates, impacting overall compensation structures."
 what_changes_hi:    "वेतन संशोधन और फिटमेंट फैक्टर अपडेट के लिए चर्चा चल रही है, जो समग्र वेतन संरचना को प्रभावित करेगा।"
 action_command_en:  "Keep track of official government notifications to adjust your long-term savings and investment goals accordingly."
-action_command_hi:  "अपने दीर्घकालिक बचत और निवेश लक्ष्यों को तदनुसार समायोजित करने के लिए आधिकारिक सरकारी अधिसूचनाओं पर नज़र रखें।"
+action_command_hi:  "अपने दीर्घकालिक बचत और निवेश लक्ष्यों को तदनुसार समायोजित करने के लिए आधिकारिक सरकारी अधिसूचनाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

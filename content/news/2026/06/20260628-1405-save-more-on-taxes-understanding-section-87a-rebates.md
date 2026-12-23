@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for all salaried taxpayers during the ITR filing season."
   immediacy_score:         2
-  immediacy_reasoning:     "Directly impacts current tax planning and filing compliance."
+  immediacy_reasoning:     "Directly impacts current tax preparation and filing compliance."
   materiality_score:       2
   materiality_reasoning:   "Directly affects the net tax liability for middle-income earners."
   surprise_score:          0

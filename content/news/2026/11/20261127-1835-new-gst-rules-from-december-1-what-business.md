@@ -27,8 +27,8 @@ who_affected_en:    "All GST-registered business owners and MSMEs."
 who_affected_hi:    "सभी GST-पंजीकृत बिजनेस मालिक और MSME।"
 what_changes_en:    "New rules simplify registration cancellation and amendments, while e-invoicing requirements expand significantly starting January 1, 2027."
 what_changes_hi:    "नए नियमों से रजिस्ट्रेशन रद्द करने और संशोधन की प्रक्रिया आसान होगी, जबकि 1 जनवरी 2027 से ई-इनवॉइसिंग के नियम और व्यापक हो जाएंगे।"
-action_command_en:  "Update your accounting software and consult your tax advisor to ensure compliance with the new refund and registration forms."
-action_command_hi:  "अपने अकाउंटिंग सॉफ्टवेयर को अपडेट करें और नए रिफंड और रजिस्ट्रेशन फॉर्म के अनुपालन के लिए अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Update your accounting software and consult your tax professional to ensure compliance with the new refund and registration forms."
+action_command_hi:  "अपने अकाउंटिंग सॉफ्टवेयर को अपडेट करें और नए रिफंड और रजिस्ट्रेशन फॉर्म के अनुपालन के लिए अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

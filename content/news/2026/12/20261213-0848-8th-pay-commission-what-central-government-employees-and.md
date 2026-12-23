@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard periodic review process, widely expected."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning adjustments based on potential future income hikes."
+  actionability_reasoning: "Allows for money planning adjustments based on potential future income hikes."
   validation_failed:       false
   validation_warnings:     []
 ---

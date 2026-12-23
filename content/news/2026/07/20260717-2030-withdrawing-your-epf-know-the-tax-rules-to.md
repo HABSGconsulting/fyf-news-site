@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Existing tax framework for EPF."
   actionability_score:     1
-  actionability_reasoning: "Educational content for better financial planning."
+  actionability_reasoning: "Educational content for better money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

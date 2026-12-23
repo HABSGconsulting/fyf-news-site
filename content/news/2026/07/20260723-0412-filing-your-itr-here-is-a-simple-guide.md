@@ -22,7 +22,7 @@ concept_difficulty: "beginner"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Filing your ITR soon? Check out our step-by-step guide to filing your taxes online without needing a CA. Stay compliant!"
+whatsapp_caption: "Filing your ITR soon? Check out our step-by-step guide to filing your taxes online without needing a qualified tax professional. Stay compliant!"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Salaried individuals and first-time taxpayers looking to file their income tax returns without professional help."

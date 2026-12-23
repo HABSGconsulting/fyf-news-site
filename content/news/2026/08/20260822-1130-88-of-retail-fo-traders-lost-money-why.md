@@ -29,8 +29,8 @@ who_affected_en:    "Individual F&O traders and those tempted by quick gains in 
 who_affected_hi:    "व्यक्तिगत F&O ट्रेडर्स और वे लोग जो डेरिवेटिव्स में जल्दी मुनाफा कमाने के लिए आकर्षित होते हैं।"
 what_changes_en:    "SEBI data reveals 88% of retail traders incurred losses in FY26, with options trading driving 92% of these losses."
 what_changes_hi:    "SEBI के आंकड़ों के अनुसार, FY26 में 88% रिटेल ट्रेडर्स को नुकसान हुआ, जिसमें से 92% नुकसान केवल ऑप्शंस ट्रेडिंग के कारण हुआ।"
-action_command_en:  "Review your trading logs and consider shifting capital toward long-term, goal-based equity investments instead of speculative F&O."
-action_command_hi:  "अपने ट्रेडिंग रिकॉर्ड की समीक्षा करें और सट्टा आधारित F&O के बजाय लॉन्ग-टर्म, लक्ष्य-आधारित इक्विटी निवेश की ओर पूंजी लगाने पर विचार करें।"
+action_command_en:  "Review your trading logs and consider shifting capital toward long-term, equity investments instead of speculative F&O."
+action_command_hi:  "अपने ट्रेडिंग रिकॉर्ड की समीक्षा करें और सट्टा आधारित F&O के बजाय लॉन्ग-टर्म, इक्विटी निवेश की ओर पूंजी लगाने पर विचार करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

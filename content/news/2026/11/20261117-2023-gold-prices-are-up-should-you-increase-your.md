@@ -54,7 +54,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Impacts personal liquidity and debt management strategies for households."
   surprise_score:          0
-  surprise_reasoning:      "This is a standard financial planning advisory piece based on market trends."
+  surprise_reasoning:      "This is a standard money planning advisory piece based on market trends."
   actionability_score:     1
   actionability_reasoning: "Provides clear guidance on debt management and risk assessment."
   validation_failed:       false

@@ -29,8 +29,8 @@ who_affected_en:    "Salaried taxpayers and business owners making significant f
 who_affected_hi:    "वे वेतनभोगी करदाता और व्यवसायी जो विदेश में बड़ी राशि भेजते हैं।"
 what_changes_en:    "Form 146 requires mandatory CA certification for specific taxable foreign remittances to determine accurate TDS applicability."
 what_changes_hi:    "Form 146 के तहत कुछ विदेशी रेमिटेंस पर सही TDS तय करने के लिए CA सर्टिफिकेशन अनिवार्य हो गया है।"
-action_command_en:  "Consult your tax advisor to verify if your specific foreign transfer exceeds the threshold requiring CA certification."
-action_command_hi:  "अपने टैक्स सलाहकार से संपर्क करें और जांचें कि क्या आपका विदेशी ट्रांसफर उस सीमा से अधिक है जिसके लिए CA सर्टिफिकेशन जरूरी है।"
+action_command_en:  "Consult your tax professional to verify if your specific foreign transfer exceeds the threshold requiring CA certification."
+action_command_hi:  "अपने कर विशेषज्ञ से संपर्क करें और जांचें कि क्या आपका विदेशी ट्रांसफर उस सीमा से अधिक है जिसके लिए CA सर्टिफिकेशन जरूरी है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

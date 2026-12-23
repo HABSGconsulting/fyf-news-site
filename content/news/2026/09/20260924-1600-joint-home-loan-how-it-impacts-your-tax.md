@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Educational content, no immediate market change."
   materiality_score:       2
-  materiality_reasoning:   "Significant impact on long-term debt management and tax planning."
+  materiality_reasoning:   "Significant impact on long-term debt management and tax preparation."
   surprise_score:          0
   surprise_reasoning:      "Standard personal finance guidance."
   actionability_score:     1

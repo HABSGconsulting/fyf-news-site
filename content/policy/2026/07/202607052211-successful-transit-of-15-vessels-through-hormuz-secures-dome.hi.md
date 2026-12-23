@@ -1,5 +1,5 @@
 ---
-title: "हॉर्मुज़ से 15 जहाजों का सुरक्षित पारगमन, घरेलू उर्वरक भंडार सुरक्षित।"
+title: "हॉर्मुज से 15 जहाजों का सुरक्षित पारगमन, घरेलू उर्वरक भंडार सुरक्षित।"
 date: "2026-07-05T22:11:13.724799+05:30"
 ministry: "Ministry of Chemicals and Fertilizers"
 decision_type: "Notification"

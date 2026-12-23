@@ -29,8 +29,8 @@ who_affected_en:    "Taxpayers who paid tax on STCG and were denied the Section 
 who_affected_hi:    "वे करदाता जिन्होंने STCG पर टैक्स दिया है और जिन्हें Section 87A की छूट नहीं मिली।"
 what_changes_en:    "The ITAT Jaipur ruling confirms that the Section 87A rebate can be claimed against tax payable on STCG under Section 111A."
 what_changes_hi:    "ITAT जयपुर के फैसले ने स्पष्ट किया है कि Section 111A के तहत STCG पर देय टैक्स के लिए Section 87A की छूट का दावा किया जा सकता है।"
-action_command_en:  "Check your ITR processing status and consult your tax advisor if your Section 87A rebate was incorrectly denied by the CPC."
-action_command_hi:  "अपने ITR प्रोसेसिंग स्टेटस की जांच करें और यदि CPC ने आपकी Section 87A की छूट गलत तरीके से खारिज की है, तो अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Check your ITR processing status and consult your tax professional if your Section 87A rebate was incorrectly denied by the CPC."
+action_command_hi:  "अपने ITR प्रोसेसिंग स्टेटस की जांच करें और यदि CPC ने आपकी Section 87A की छूट गलत तरीके से खारिज की है, तो अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

@@ -47,7 +47,7 @@ scoring:
   gate_action:             "Impact post + Premium + Blog"
   editorial_impact_score:  9
   reach_score:             2
-  reach_reasoning:         "High relevance for all salaried taxpayers during tax planning season."
+  reach_reasoning:         "High relevance for all salaried taxpayers during tax preparation season."
   immediacy_score:         2
   immediacy_reasoning:     "Relevant for upcoming ITR filing cycles."
   materiality_score:       2

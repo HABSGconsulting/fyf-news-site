@@ -29,7 +29,7 @@ who_affected_hi:    "One97 Communications के मौजूदा शेयर
 what_changes_en:    "The board will evaluate a bonus share proposal alongside Q1 results on July 20."
 what_changes_hi:    "कंपनी का बोर्ड 20 जुलाई को Q1 परिणामों के साथ बोनस शेयर प्रस्ताव पर विचार करेगा।"
 action_command_en:  "Monitor the official exchange filing on July 20 for the board's decision regarding the bonus ratio."
-action_command_hi:  "बोनस अनुपात के संबंध में बोर्ड के निर्णय के लिए 20 जुलाई को आधिकारिक एक्सचेंज फाइलिंग पर नज़र रखें।"
+action_command_hi:  "बोनस अनुपात के संबंध में बोर्ड के निर्णय के लिए 20 जुलाई को आधिकारिक एक्सचेंज फाइलिंग पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

@@ -28,7 +28,7 @@ whatsapp_caption: "Are you paying only the minimum due on your credit card? Chec
 who_affected_en:    "Retail borrowers who rely on automated credit card payment settings."
 who_affected_hi:    "रिटेल बरोअर्स जो ऑटोमेटेड क्रेडिट कार्ड पेमेंट सेटिंग्स पर निर्भर हैं।"
 what_changes_en:    "Some users report autopay settings defaulting to 'minimum due', which can trigger interest rates as high as 36-48% annually on the remaining balance."
-what_changes_hi:    "कुछ यूज़र्स ने बताया है कि ऑटोपे सेटिंग्स डिफ़ॉल्ट रूप से 'मिनिमम ड्यू' पर सेट हो रही हैं, जिससे बकाया राशि पर 36-48% सालाना तक का ब्याज लग सकता है।"
+what_changes_hi:    "कुछ यूजर्स ने बताया है कि ऑटोपे सेटिंग्स डिफॉल्ट रूप से 'मिनिमम ड्यू' पर सेट हो रही हैं, जिससे बकाया राशि पर 36-48% सालाना तक का ब्याज लग सकता है।"
 action_command_en:  "Log into your credit card portal today to verify that your autopay is set to 'Total Amount Due'."
 action_command_hi:  "यह सुनिश्चित करने के लिए कि आपका ऑटोपे 'टोटल अमाउंट ड्यू' पर सेट है, आज ही अपने क्रेडिट कार्ड पोर्टल में लॉग इन करें।"
 

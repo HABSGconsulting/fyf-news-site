@@ -53,7 +53,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Medical emergencies can wipe out savings for the self-employed."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Encourages review of insurance coverage."
   validation_failed:       false

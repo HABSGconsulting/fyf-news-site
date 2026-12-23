@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance to a broad base of salaried taxpayers preparing for tax filings."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax planning is a recurring requirement, and early awareness of 2025 Act changes is critical."
+  immediacy_reasoning:     "Tax preparation is a recurring requirement, and early awareness of 2025 Act changes is critical."
   materiality_score:       2
   materiality_reasoning:   "Changes in tax law directly impact net take-home pay and tax liability calculations."
   surprise_score:          1

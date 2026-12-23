@@ -29,7 +29,7 @@ who_affected_hi:    "सरकारी सामाजिक सहायता
 what_changes_en:    "Monthly pension increased to ₹375 for ages 0-79 and ₹625 for 80+, with disability threshold lowered to 40%."
 what_changes_hi:    "0-79 वर्ष के लिए मासिक पेंशन ₹375 और 80+ के लिए ₹625 की गई है, साथ ही विकलांगता सीमा घटाकर 40% कर दी गई है।"
 action_command_en:  "Check eligibility criteria and ensure your documentation is updated to claim the revised benefits."
-action_command_hi:  "पात्रता मानदंडों की जाँच करें और संशोधित लाभों का दावा करने के लिए अपने दस्तावेज़ अपडेट रखें।"
+action_command_hi:  "पात्रता मानदंडों की जाँच करें और संशोधित लाभों का दावा करने के लिए अपने दस्तावेज अपडेट रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

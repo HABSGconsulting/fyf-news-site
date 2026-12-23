@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "New UPI-based withdrawal feature is a significant change in convenience."
   materiality_score:       2
-  materiality_reasoning:   "Tax implications on PF withdrawals are critical for financial planning."
+  materiality_reasoning:   "Tax implications on PF withdrawals are critical for money planning."
   surprise_score:          1
   surprise_reasoning:      "The shift to UPI-based withdrawal is a known upcoming development."
   actionability_score:     2

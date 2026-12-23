@@ -30,8 +30,8 @@ who_affected_en:    "Taxpayers planning to reinvest capital gains from property 
 who_affected_hi:    "वे करदाता जो प्रॉपर्टी बेचकर मिलने वाले capital gains को एक से अधिक घरों में निवेश करने की योजना बना रहे हैं।"
 what_changes_en:    "The Mumbai ITAT ruled that two adjacent flats can be treated as a single residential house for Section 54 tax exemption if they are structurally amalgamated."
 what_changes_hi:    "मुंबई ITAT ने स्पष्ट किया है कि यदि दो सटे हुए फ्लैट्स को संरचनात्मक रूप से जोड़कर एक इकाई बना दिया जाए, तो उन्हें Section 54 के तहत एक ही घर माना जा सकता है।"
-action_command_en:  "Consult your tax advisor to ensure your property purchase documentation clearly demonstrates structural amalgamation before filing your tax returns."
-action_command_hi:  "अपने टैक्स सलाहकार से चर्चा करें और सुनिश्चित करें कि आपके प्रॉपर्टी दस्तावेजों में दोनों फ्लैट्स के एकीकरण का प्रमाण स्पष्ट हो।"
+action_command_en:  "Consult your tax professional to ensure your property purchase documentation clearly demonstrates structural amalgamation before filing your tax returns."
+action_command_hi:  "अपने कर विशेषज्ञ से चर्चा करें और सुनिश्चित करें कि आपके प्रॉपर्टी दस्तावेजों में दोनों फ्लैट्स के एकीकरण का प्रमाण स्पष्ट हो।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -49,7 +49,7 @@ scoring:
   gate_action:             "Impact post"
   editorial_impact_score:  6
   reach_score:             1
-  reach_reasoning:         "Niche tax planning topic relevant to high-net-worth individuals selling property."
+  reach_reasoning:         "Niche tax preparation topic relevant to high-net-worth individuals selling property."
   immediacy_score:         1
   immediacy_reasoning:     "Relevant for current tax filing and planning cycles."
   materiality_score:       2

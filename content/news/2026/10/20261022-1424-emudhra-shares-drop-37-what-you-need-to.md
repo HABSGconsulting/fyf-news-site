@@ -27,7 +27,7 @@ whatsapp_caption: "eMudhra के शेयरों में भारी ग�
 who_affected_en:    "Investors holding eMudhra shares in their portfolio."
 who_affected_hi:    "वे निवेशक जिनके पोर्टफोलियो में eMudhra के शेयर हैं।"
 what_changes_en:    "The stock plummeted 37% over two sessions following a security breach involving private keys."
-what_changes_hi:    "प्राइवेट कीज़ से जुड़ी सुरक्षा चूक के बाद दो सत्रों में शेयर में 37% की गिरावट आई है।"
+what_changes_hi:    "प्राइवेट कीज से जुड़ी सुरक्षा चूक के बाद दो सत्रों में शेयर में 37% की गिरावट आई है।"
 action_command_en:  "Review your investment thesis and risk appetite before making any knee-jerk selling decisions."
 action_command_hi:  "कोई भी जल्दबाजी में निर्णय लेने से पहले अपने निवेश के नजरिए और जोखिम लेने की क्षमता की समीक्षा करें।"
 

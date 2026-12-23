@@ -645,3 +645,18 @@ No policy card was flagged. The filter is `src/compliance/filter.py` in the news
 | news/2026/06/20260613-0737-falling-oil-prices-bring-relief-to-indian-economy | Falling oil prices bring relief to Indian economy | portfolio direction: Continue your SIP |
 | news/2026/06/20260613-0453-lower-oil-prices-bring-relief-to-your-portfolio | Lower oil prices bring relief to your portfolio | portfolio direction: Review your portfolio for exposure |
 | news/2026/06/20260613-0453-easier-rules-for-foreign-investors-may-boost-market | Easier rules for foreign investors may boost market liquidity | portfolio direction: Continue your SIPs |
+
+## Second pass, same day: 8 files
+
+Found by the wider filter (Hindi fund-house names, target prices and grey market premium in Hindi).
+
+| File (under content/) | Title | Reason |
+|---|---|---|
+| news/2026/07/20260712-1149-six-new-ipos-open-this-week-with-potential | Six new IPOs open this week with potential listing gains | grey market premium |
+| news/2026/07/20260729-1023-shree-balaji-textiles-lists-at-90-premium-what | Shree Balaji Textiles lists at 90% premium; what retail investors should know | asks whether to invest |
+| news/2026/08/20260805-1337-nps-performance-update-tata-and-icici-lead-in | NPS performance update: Tata and ICICI lead in equity returns | pension fund performance ranking |
+| news/2026/09/20260916-1218-paytm-shares-rally-7-as-brokerages-upgrade-targets | Paytm shares rally 7% as brokerages upgrade targets post-UPI changes | brokerage target prices |
+| news/2026/09/20260922-1819-avoid-etf-traps-why-motilal-oswal-nasdaq-q50 | Avoid ETF traps: Why Motilal Oswal Nasdaq Q50 crashed after premium surge | names a scheme |
+| news/2026/11/20261113-2253-fd-rates-are-rising-lock-in-higher-yields | FD rates are rising: Lock in higher yields on your savings now | asks whether to invest |
+| policy/2026/06/202606170250-cci-approves-acquisition-of-pgim-india-asset-management-by-t.hi | CCI ने TVS एमराल्ड और TVS वेणु द्वारा PGIM इंडिया एसेट मैनेजमेंट के अधिग्रहण को मंजूरी दी | names a fund house |
+| policy/2026/06/202606170250-cci-approves-acquisition-of-pgim-india-asset-management-by-t | CCI approves acquisition of PGIM India Asset Management by TVS Emerald and TVS Venu | names a fund house |

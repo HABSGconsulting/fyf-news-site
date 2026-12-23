@@ -28,7 +28,7 @@ who_affected_en:    "Former BSNL employees who opted for the 2019 VRS scheme."
 who_affected_hi:    "BSNL के वे पूर्व कर्मचारी जिन्होंने 2019 की VRS स्कीम का विकल्प चुना था।"
 what_changes_en:    "The ITAT ruled that the ₹39.96 lakh payout qualifies for full tax exemption under Section 10(10B) as retrenchment compensation."
 what_changes_hi:    "ITAT ने फैसला सुनाया है कि ₹39.96 लाख का पेआउट Section 10(10B) के तहत retrenchment compensation माना जाएगा और पूरी तरह टैक्स-फ्री होगा।"
-action_command_en:  "Review your past tax filings and consult a CA to claim a refund if you paid tax on this payout."
+action_command_en:  "Review your past tax filings and consult a qualified tax professional to claim a refund if you paid tax on this payout."
 action_command_hi:  "अपने पुराने ITR की जांच करें और यदि आपने इस राशि पर टैक्स दिया है, तो रिफंड क्लेम करने के लिए CA से सलाह लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────

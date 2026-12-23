@@ -28,7 +28,7 @@ who_affected_hi:    "PC Jeweller के मौजूदा शेयरधार
 what_changes_en:    "The company has approved raising up to Rs 1,000 crore through a Qualified Institutional Placement (QIP)."
 what_changes_hi:    "कंपनी ने Qualified Institutional Placement (QIP) के जरिए 1,000 करोड़ रुपये तक जुटाने की मंजूरी दी है।"
 action_command_en:  "Assess the potential equity dilution effect on your holdings and monitor the QIP pricing details."
-action_command_hi:  "अपनी होल्डिंग्स पर संभावित इक्विटी डाइल्यूशन के असर का आकलन करें और QIP प्राइसिंग डिटेल्स पर नज़र रखें।"
+action_command_hi:  "अपनी होल्डिंग्स पर संभावित इक्विटी डाइल्यूशन के असर का आकलन करें और QIP प्राइसिंग डिटेल्स पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

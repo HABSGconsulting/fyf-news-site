@@ -29,8 +29,8 @@ who_affected_en:    "Salaried taxpayers and individuals planning to sell inherit
 who_affected_hi:    "वे वेतनभोगी करदाता जो अपना पुराना या पुश्तैनी सोना बेचने की योजना बना रहे हैं।"
 what_changes_en:    "The Income Tax Act does not provide an exemption for reinvesting proceeds from gold sales into new jewellery, unlike the provisions for residential property."
 what_changes_hi:    "आयकर अधिनियम के तहत, सोने की बिक्री से प्राप्त राशि को नए आभूषणों में निवेश करने पर कोई टैक्स छूट नहीं मिलती है, जैसा कि आवासीय संपत्ति के मामले में होता है।"
-action_command_en:  "Consult your tax advisor to calculate your exact capital gains liability before finalizing your gold sale plans."
-action_command_hi:  "सोना बेचने का अंतिम निर्णय लेने से पहले अपने टैक्स सलाहकार से अपनी संभावित capital gains देनदारी की गणना जरूर करवाएं।"
+action_command_en:  "Consult your tax professional to calculate your exact capital gains liability before finalizing your gold sale plans."
+action_command_hi:  "सोना बेचने का अंतिम निर्णय लेने से पहले अपने कर विशेषज्ञ से अपनी संभावित capital gains देनदारी की गणना जरूर करवाएं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

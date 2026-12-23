@@ -53,7 +53,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard advocacy request."
   actionability_score:     1
-  actionability_reasoning: "Relevant for financial planning of retirees."
+  actionability_reasoning: "Relevant for money planning of retirees."
   validation_failed:       false
   validation_warnings:     []
 ---

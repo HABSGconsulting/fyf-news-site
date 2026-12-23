@@ -27,7 +27,7 @@ whatsapp_caption: "NSE International Exchange अब 23.5 घंटे खुल
 who_affected_en:    "Active traders and global investors using the NSE International Exchange platform."
 who_affected_hi:    "NSE International Exchange का उपयोग करने वाले एक्टिव ट्रेडर्स और ग्लोबल इन्वेस्टर्स।"
 what_changes_en:    "The exchange has moved to a 23.5-hour trading window, enabling near-continuous market access across global time zones."
-what_changes_hi:    "एक्सचेंज ने अब 23.5 घंटे की ट्रेडिंग सुविधा शुरू की है, जिससे ग्लोबल टाइम ज़ोन के अनुसार मार्केट में लगातार एक्सेस मिल सकेगा।"
+what_changes_hi:    "एक्सचेंज ने अब 23.5 घंटे की ट्रेडिंग सुविधा शुरू की है, जिससे ग्लोबल टाइम जोन के अनुसार मार्केट में लगातार एक्सेस मिल सकेगा।"
 action_command_en:  "Review your risk management strategies to account for potential volatility during non-standard trading hours."
 action_command_hi:  "नॉन-स्टैंडर्ड ट्रेडिंग घंटों के दौरान होने वाली संभावित वोलेटिलिटी को देखते हुए अपनी रिस्क मैनेजमेंट स्ट्रैटेजी की समीक्षा करें।"
 

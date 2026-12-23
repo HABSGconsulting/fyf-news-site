@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Pay commission discussions are standard periodic events in the Indian government sector."
   actionability_score:     1
-  actionability_reasoning: "Allows for long-term financial planning and adjustment of savings goals based on potential future income hikes."
+  actionability_reasoning: "Allows for long-term money planning and adjustment of savings goals based on potential future income hikes."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -29,7 +29,7 @@ whatsapp_caption: "Big update for retirement planning: PFRDA is launching NPS Sw
 who_affected_en:    "Retirees and long-term savers looking to integrate health coverage into their retirement corpus."
 who_affected_hi:    "रिटायर होने वाले और लंबे समय के लिए बचत करने वाले निवेशक जो अपने रिटायरमेंट फंड के साथ स्वास्थ्य सुरक्षा चाहते हैं।"
 what_changes_en:    "PFRDA is set to launch NPS Swasthya, a new pension variant designed to provide health benefits alongside retirement savings."
-what_changes_hi:    "PFRDA जल्द ही NPS Swasthya लॉन्च करने जा रहा है, जो रिटायरमेंट बचत के साथ-साथ स्वास्थ्य लाभ प्रदान करने के लिए डिज़ाइन किया गया है।"
+what_changes_hi:    "PFRDA जल्द ही NPS Swasthya लॉन्च करने जा रहा है, जो रिटायरमेंट बचत के साथ-साथ स्वास्थ्य लाभ प्रदान करने के लिए डिजाइन किया गया है।"
 action_command_en:  "Review your current health insurance and retirement planning to see if this new product complements your existing portfolio."
 action_command_hi:  "अपने वर्तमान स्वास्थ्य बीमा और रिटायरमेंट प्लानिंग की समीक्षा करें ताकि यह देख सकें कि क्या यह नया प्रोडक्ट आपके पोर्टफोलियो के लिए उपयुक्त है।"
 
@@ -49,7 +49,7 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  8
   reach_score:             2
-  reach_reasoning:         "High interest in retirement products and health-linked financial planning among retail investors."
+  reach_reasoning:         "High interest in retirement products and health-linked money planning among retail investors."
   immediacy_score:         2
   immediacy_reasoning:     "Launch expected within 30 days, creating a short-term window for planning."
   materiality_score:       2

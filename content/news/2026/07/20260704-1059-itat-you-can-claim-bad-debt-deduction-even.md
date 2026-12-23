@@ -28,7 +28,7 @@ who_affected_en:    "Business owners and entrepreneurs managing outstanding debt
 who_affected_hi:    "बिजनेस ओनर्स और एंटरप्रेन्योर्स जो बकाया कर्ज और टैक्स फाइलिंग का प्रबंधन कर रहे हैं।"
 what_changes_en:    "The Ahmedabad ITAT ruled that businesses can claim bad debt deductions once written off in books, even if recovery proceedings are ongoing."
 what_changes_hi:    "अहमदाबाद ITAT ने फैसला सुनाया है कि बिजनेस अपनी बुक्स में राइट-ऑफ करने के बाद बैड डेट डिडक्शन का दावा कर सकते हैं, भले ही रिकवरी की कार्यवाही चल रही हो।"
-action_command_en:  "Consult your tax advisor to evaluate if your pending bad debts qualify for deduction under Section 28 of the Income-tax Act."
+action_command_en:  "Consult your tax professional to evaluate if your pending bad debts qualify for deduction under Section 28 of the Income-tax Act."
 action_command_hi:  "अपने टैक्स एडवाइजर से सलाह लें कि क्या आपके पेंडिंग बैड डेट्स Income-tax Act की धारा 28 के तहत डिडक्शन के लिए योग्य हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "ITAT ruling provides specific guidance on bad debt claims."
   actionability_score:     1
-  actionability_reasoning: "Relevant for tax planning for MSME owners."
+  actionability_reasoning: "Relevant for tax preparation for MSME owners."
   validation_failed:       false
   validation_warnings:     []
 ---

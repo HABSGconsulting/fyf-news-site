@@ -50,7 +50,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "High relevance for retirees and salaried individuals planning retirement."
   immediacy_score:         1
-  immediacy_reasoning:     "Tax litigation outcomes provide immediate clarity on tax planning."
+  immediacy_reasoning:     "Tax litigation outcomes provide immediate clarity on tax preparation."
   materiality_score:       1
   materiality_reasoning:   "Significant financial impact regarding tax exemptions on retirement benefits."
   surprise_score:          1

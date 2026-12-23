@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax law application."
   actionability_score:     2
-  actionability_reasoning: "Direct impact on tax liability and financial planning."
+  actionability_reasoning: "Direct impact on tax liability and money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

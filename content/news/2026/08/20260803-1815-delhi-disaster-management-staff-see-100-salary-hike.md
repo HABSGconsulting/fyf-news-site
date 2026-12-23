@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "First revision in 16 years, making it a notable but localized event."
   actionability_score:     1
-  actionability_reasoning: "Provides an opportunity to discuss financial planning and SIPs with newly high-income earners."
+  actionability_reasoning: "Provides an opportunity to discuss money planning and SIPs with newly high-income earners."
   validation_failed:       false
   validation_warnings:     []
 ---

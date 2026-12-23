@@ -29,8 +29,8 @@ who_affected_en:    "Business owners and professionals subject to mandatory tax 
 who_affected_hi:    "वे व्यवसायी और पेशेवर जिन्हें अनिवार्य टैक्स ऑडिट की आवश्यकता है।"
 what_changes_en:    "The CBDT has extended the ITR filing deadline for AY 2026-27 to November 21, 2026."
 what_changes_hi:    "CBDT ने AY 2026-27 के लिए ITR भरने की समय सीमा को बढ़ाकर 21 नवंबर, 2026 कर दिया है।"
-action_command_en:  "Coordinate with your chartered accountant immediately to finalize your audit report and file your ITR before the new deadline."
-action_command_hi:  "अपनी ऑडिट रिपोर्ट को अंतिम रूप देने और नई समय सीमा से पहले अपना ITR फाइल करने के लिए अपने चार्टर्ड अकाउंटेंट से संपर्क करें।"
+action_command_en:  "Coordinate with a qualified tax professional immediately to finalize your audit report and file your ITR before the new deadline."
+action_command_hi:  "अपनी ऑडिट रिपोर्ट को अंतिम रूप देने और नई समय सीमा से पहले अपना ITR फाइल करने के लिए योग्य कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

@@ -49,13 +49,13 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Relevant for returning NRIs."
   immediacy_score:         1
-  immediacy_reasoning:     "Tax planning is a continuous process."
+  immediacy_reasoning:     "Tax preparation is a continuous process."
   materiality_score:       2
   materiality_reasoning:   "Significant tax implications for returning residents."
   surprise_score:          0
   surprise_reasoning:      "Standard tax rules for RNOR status."
   actionability_score:     1
-  actionability_reasoning: "Tax planning can optimize liabilities."
+  actionability_reasoning: "Tax preparation can optimize liabilities."
   validation_failed:       false
   validation_warnings:     []
 ---

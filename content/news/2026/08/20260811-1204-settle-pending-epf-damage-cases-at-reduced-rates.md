@@ -28,8 +28,8 @@ who_affected_en:    "Business owners and MSME establishments with pending EPF li
 who_affected_hi:    "EPF मुकदमेबाजी का सामना कर रहे व्यवसाय के मालिक और MSME प्रतिष्ठान इसके मुख्य लाभार्थी हैं।"
 what_changes_en:    "Eligible firms can settle pending damage cases at significantly reduced rates until the 29 December 2026 deadline."
 what_changes_hi:    "पात्र कंपनियां 29 दिसंबर 2026 तक घटी हुई दरों पर अपने लंबित EPF नुकसान के मामलों का निपटान कर सकती हैं।"
-action_command_en:  "Review your firm's pending EPF litigation status and consult your legal or tax advisor to apply for the settlement window."
-action_command_hi:  "अपने व्यवसाय के लंबित EPF मामलों की समीक्षा करें और निपटान प्रक्रिया के लिए अपने कानूनी या टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Review your firm's pending EPF litigation status and consult your legal or tax professional to apply for the settlement window."
+action_command_hi:  "अपने व्यवसाय के लंबित EPF मामलों की समीक्षा करें और निपटान प्रक्रिया के लिए अपने कानूनी या कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

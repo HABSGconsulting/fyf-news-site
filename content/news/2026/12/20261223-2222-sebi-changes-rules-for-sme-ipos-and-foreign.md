@@ -25,7 +25,7 @@ whatsapp_caption: "SEBI ने SME IPO के लिए न्यूनतम �
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Investors participating in SME IPOs and those tracking market regulations."
-who_affected_hi:    "SME IPO में निवेश करने वाले और बाज़ार के नियमों पर नज़र रखने वाले निवेशक।"
+who_affected_hi:    "SME IPO में निवेश करने वाले और बाजार के नियमों पर नजर रखने वाले निवेशक।"
 what_changes_en:    "SEBI has halved the minimum application value for SME IPOs to Rs 1 lakh and increased the minimum number of allottees to 500."
 what_changes_hi:    "SEBI ने SME IPO के लिए न्यूनतम आवेदन मूल्य घटाकर 1 लाख रुपये कर दिया है और आवंटन पाने वालों की न्यूनतम संख्या 500 कर दी है।"
 action_command_en:  "If you plan to apply for SME IPOs, note the new lower application value and the requirement for wider share distribution."
@@ -35,7 +35,7 @@ action_command_hi:  "यदि आप SME IPO में आवेदन कर�
 what_happened_en:   "SEBI approved several reforms to align with global practices. The minimum application value for SME IPOs is now Rs 1 lakh, split into four lots of Rs 25,000. Additionally, the minimum number of allottees for these IPOs has been raised to 500 to ensure shares are held by more people."
 what_happened_hi:   "SEBI ने वैश्विक मानकों के अनुरूप कई सुधारों को मंजूरी दी है। SME IPO के लिए न्यूनतम आवेदन राशि अब 1 लाख रुपये है, जो 25,000 रुपये के चार लॉट में होगी। इसके अतिरिक्त, इन IPO के लिए आवंटन पाने वालों की न्यूनतम संख्या 500 कर दी गई है ताकि शेयर अधिक लोगों के पास रहें।"
 why_it_matters_en:  "These changes aim to make the SME market more accessible and transparent for smaller investors."
-why_it_matters_hi:  "ये बदलाव छोटे निवेशकों के लिए SME बाज़ार को अधिक सुलभ और पारदर्शी बनाने के उद्देश्य से किए गए हैं।"
+why_it_matters_hi:  "ये बदलाव छोटे निवेशकों के लिए SME बाजार को अधिक सुलभ और पारदर्शी बनाने के उद्देश्य से किए गए हैं।"
 key_points_en: 
   - "Minimum SME IPO application value reduced to Rs 1 lakh."
   - "Minimum allottees for SME IPOs increased to 500."

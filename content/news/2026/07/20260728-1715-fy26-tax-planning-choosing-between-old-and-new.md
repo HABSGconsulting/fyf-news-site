@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
-title:           "FY26 Tax Planning: Choosing between old and new tax regimes"
-title_hi:        "FY26 टैक्स प्लानिंग: पुरानी और नई टैक्स व्यवस्था में से क्या चुनें"
+title:           "FY26 Tax preparation: Choosing between old and new tax regimes"
+title_hi:        "FY26 कर की तैयारी: पुरानी और नई टैक्स व्यवस्था में से क्या चुनें"
 date:            2026-07-28T17:15:26+05:30
 draft:           false
 content_type:    "news"
@@ -20,11 +20,11 @@ concept_difficulty: "intermediate"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "📊 Tax planning for FY26: Compare the old and new regimes to optimize your take-home pay."
+whatsapp_caption: "📊 Tax preparation for FY26: Compare the old and new regimes to optimize your take-home pay."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Salaried taxpayers planning their finances for the upcoming financial year."
-who_affected_hi:    "वे वेतनभोगी करदाता जो आगामी वित्तीय वर्ष के लिए अपनी वित्तीय योजना बना रहे हैं।"
+who_affected_hi:    "वे वेतनभोगी करदाता जो आगामी वित्तीय वर्ष के लिए अपनी धन की योजना बना रहे हैं।"
 what_changes_en:    "The tax structure for FY26 involves slab-based rates that differ significantly between the old and new regimes."
 what_changes_hi:    "FY26 के लिए टैक्स संरचना में स्लैब-आधारित दरें शामिल हैं, जो पुरानी और नई व्यवस्था के बीच काफी अलग हैं।"
 action_command_en:  "Calculate your total deductions and exemptions to determine which regime minimizes your tax liability for the year."
@@ -46,7 +46,7 @@ scoring:
   gate_action:             "Impact post"
   editorial_impact_score:  6
   reach_score:             2
-  reach_reasoning:         "Tax planning is a perennial concern for all salaried individuals."
+  reach_reasoning:         "Tax preparation is a perennial concern for all salaried individuals."
   immediacy_score:         1
   immediacy_reasoning:     "Relevant for long-term planning, not an immediate crisis."
   materiality_score:       2
@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard annual tax regime comparison."
   actionability_score:     1
-  actionability_reasoning: "Encourages proactive tax planning."
+  actionability_reasoning: "Encourages proactive tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

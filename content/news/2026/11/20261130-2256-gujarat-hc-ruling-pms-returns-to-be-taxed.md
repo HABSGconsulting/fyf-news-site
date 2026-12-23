@@ -28,8 +28,8 @@ who_affected_en:    "High-net-worth individuals and investors utilizing Portfoli
 who_affected_hi:    "उच्च निवल मूल्य वाले व्यक्ति (HNI) और पोर्टफोलियो मैनेजमेंट सर्विसेज (PMS) का उपयोग करने वाले निवेशक।"
 what_changes_en:    "The Gujarat High Court ruled that PMS returns should be treated as capital gains rather than business income, offering potential tax relief."
 what_changes_hi:    "गुजरात उच्च न्यायालय ने फैसला सुनाया है कि PMS रिटर्न को बिजनेस इनकम के बजाय कैपिटल गेन्स के रूप में माना जाना चाहिए, जिससे संभावित टैक्स राहत मिलेगी।"
-action_command_en:  "Consult your tax advisor to evaluate if this ruling impacts your past tax filings or future investment strategy."
-action_command_hi:  "अपने टैक्स सलाहकार से परामर्श करें कि क्या यह फैसला आपकी पिछली टैक्स फाइलिंग या भविष्य की निवेश रणनीति को प्रभावित करता है।"
+action_command_en:  "Consult your tax professional to evaluate if this ruling impacts your past tax filings or future investment strategy."
+action_command_hi:  "अपने कर विशेषज्ञ से परामर्श करें कि क्या यह फैसला आपकी पिछली टैक्स फाइलिंग या भविष्य की निवेश रणनीति को प्रभावित करता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

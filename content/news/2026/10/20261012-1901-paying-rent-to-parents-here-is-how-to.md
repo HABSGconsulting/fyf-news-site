@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried taxpayers looking to optimize tax."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for ongoing tax planning."
+  immediacy_reasoning:     "Relevant for ongoing tax preparation."
   materiality_score:       2
   materiality_reasoning:   "HRA exemption is a significant tax-saving tool for salaried individuals."
   surprise_score:          0

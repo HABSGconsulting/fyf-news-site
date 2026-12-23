@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for taxpayers looking to optimize cash flow."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for the current financial year tax planning."
+  immediacy_reasoning:     "Relevant for the current financial year tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Prevents unnecessary TDS deductions on income sources."
   surprise_score:          0

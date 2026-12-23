@@ -29,7 +29,7 @@ who_affected_hi:    "वित्तीय संस्थाएं और ब�
 what_changes_en:    "SEBI is proposing a unified framework allowing celebrity endorsements at the brand level with post-issuance reporting."
 what_changes_hi:    "SEBI एक एकीकृत फ्रेमवर्क का प्रस्ताव दे रहा है जो ब्रांड स्तर पर सेलिब्रिटी एंडोर्समेंट की अनुमति देगा, जिसमें पोस्ट-इश्यू रिपोर्टिंग शामिल होगी।"
 action_command_en:  "Monitor official SEBI circulars to understand how these changes will impact future marketing compliance requirements."
-action_command_hi:  "यह समझने के लिए कि ये बदलाव भविष्य की मार्केटिंग अनुपालन आवश्यकताओं को कैसे प्रभावित करेंगे, आधिकारिक SEBI सर्कुलर पर नज़र रखें।"
+action_command_hi:  "यह समझने के लिए कि ये बदलाव भविष्य की मार्केटिंग अनुपालन आवश्यकताओं को कैसे प्रभावित करेंगे, आधिकारिक SEBI सर्कुलर पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

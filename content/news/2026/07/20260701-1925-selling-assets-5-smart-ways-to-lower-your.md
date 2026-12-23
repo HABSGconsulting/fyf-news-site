@@ -30,8 +30,8 @@ who_affected_en:    "Salaried taxpayers and investors planning to sell property 
 who_affected_hi:    "वे वेतनभोगी करदाता और निवेशक जो संपत्ति या इक्विटी बेचने की योजना बना रहे हैं।"
 what_changes_en:    "Strategic use of holding periods, capital loss set-offs, and tax exemptions can significantly reduce your tax liability."
 what_changes_hi:    "होल्डिंग पीरियड का सही उपयोग, कैपिटल लॉस को सेट-ऑफ करना और टैक्स छूट का लाभ उठाकर आप अपनी टैक्स देनदारी को काफी कम कर सकते हैं।"
-action_command_en:  "Consult your tax advisor to evaluate your holding periods and potential for set-offs before executing a sale."
-action_command_hi:  "बिक्री करने से पहले अपने टैक्स सलाहकार से बात करें ताकि आप होल्डिंग पीरियड और सेट-ऑफ के अवसरों का सही मूल्यांकन कर सकें।"
+action_command_en:  "Consult your tax professional to evaluate your holding periods and potential for set-offs before executing a sale."
+action_command_hi:  "बिक्री करने से पहले अपने कर विशेषज्ञ से बात करें ताकि आप होल्डिंग पीरियड और सेट-ऑफ के अवसरों का सही मूल्यांकन कर सकें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -51,11 +51,11 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for taxpayers looking to optimize their tax liability."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax planning is relevant throughout the financial year."
+  immediacy_reasoning:     "Tax preparation is relevant throughout the financial year."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on net returns for investors selling assets."
   surprise_score:          0
-  surprise_reasoning:      "Standard tax planning advice."
+  surprise_reasoning:      "Standard tax preparation advice."
   actionability_score:     1
   actionability_reasoning: "Provides actionable steps for tax optimization."
   validation_failed:       false

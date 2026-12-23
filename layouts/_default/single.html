@@ -4,7 +4,7 @@
 {{- $sc := $params.scoring | default dict }}
 {{- $score := $sc.editorial_impact_score | default ($params.editorial_impact_score | default 0) }}
 {{- $backUrl := cond (eq .Section "policy") (cond $isHindi "/hi/policy/" "/policy/") (cond $isHindi "/hi/" "/") }}
-{{- $backLabel := cond (eq .Section "policy") (cond $isHindi "← पॉलिसी डेस्क" "← Policy Desk") (cond $isHindi "← न्यूज़ डेस्क" "← News Desk") }}
+{{- $backLabel := cond (eq .Section "policy") (cond $isHindi "← पॉलिसी डेस्क" "← Policy Desk") (cond $isHindi "← न्यूज डेस्क" "← News Desk") }}
 {{- $hasHi := or (ne ($params.title_hi | default "") "") (ne ($params.what_changes_hi | default "") "") }}
 
 {{- $headline := cond (and $isHindi (ne ($params.title_hi | default "") "")) ($params.title_hi) (.Title) }}

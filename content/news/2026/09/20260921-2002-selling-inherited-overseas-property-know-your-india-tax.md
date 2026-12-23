@@ -30,7 +30,7 @@ who_affected_hi:    "यह उन भारतीय निवासियो�
 what_changes_en:    "Your capital gains calculation will now use the original owner's acquisition cost and holding period to determine your tax liability."
 what_changes_hi:    "आपके capital gains की गणना में अब मूल मालिक की खरीद लागत और holding period का उपयोग किया जाएगा।"
 action_command_en:  "Consult a tax professional to document the original purchase price and holding period before initiating the sale."
-action_command_hi:  "बिक्री शुरू करने से पहले मूल खरीद मूल्य और holding period के दस्तावेजों को व्यवस्थित करने के लिए टैक्स सलाहकार से संपर्क करें।"
+action_command_hi:  "बिक्री शुरू करने से पहले मूल खरीद मूल्य और holding period के दस्तावेजों को व्यवस्थित करने के लिए कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard interpretation of Income Tax Act provisions."
   actionability_score:     1
-  actionability_reasoning: "Requires tax planning before executing the sale."
+  actionability_reasoning: "Requires tax preparation before executing the sale."
   validation_failed:       false
   validation_warnings:     []
 ---

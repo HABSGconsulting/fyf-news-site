@@ -49,7 +49,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Niche audience of corporate tax filers and business owners."
   immediacy_score:         2
-  immediacy_reasoning:     "Early release allows for better tax planning and compliance preparation."
+  immediacy_reasoning:     "Early release allows for better tax preparation and compliance preparation."
   materiality_score:       2
   materiality_reasoning:   "Essential for corporate tax compliance and avoiding late filing penalties."
   surprise_score:          0

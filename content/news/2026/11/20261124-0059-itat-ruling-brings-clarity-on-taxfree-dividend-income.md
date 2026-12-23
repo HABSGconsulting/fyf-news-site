@@ -29,8 +29,8 @@ who_affected_en:    "Investors holding units in REITs and InvITs who receive div
 who_affected_hi:    "REIT और InvIT की यूनिट्स रखने वाले निवेशक जिन्हें डिविडेंड मिलता है।"
 what_changes_en:    "The ITAT Ahmedabad ruling confirms the pass-through taxation mechanism, exempting certain dividend distributions from tax in the hands of investors."
 what_changes_hi:    "ITAT अहमदाबाद के फैसले ने 'पास-थ्रू' टैक्सेशन मैकेनिज्म की पुष्टि की है, जिससे निवेशकों के हाथों में कुछ डिविडेंड वितरण टैक्स से मुक्त हो गए हैं।"
-action_command_en:  "Review your tax filings regarding REIT/InvIT dividend income and consult your tax advisor to ensure you are claiming applicable exemptions."
-action_command_hi:  "REIT/InvIT डिविडेंड आय के संबंध में अपने टैक्स फाइलिंग की समीक्षा करें और यह सुनिश्चित करने के लिए अपने टैक्स सलाहकार से बात करें कि आप छूट का लाभ उठा रहे हैं।"
+action_command_en:  "Review your tax filings regarding REIT/InvIT dividend income and consult your tax professional to ensure you are claiming applicable exemptions."
+action_command_hi:  "REIT/InvIT डिविडेंड आय के संबंध में अपने टैक्स फाइलिंग की समीक्षा करें और यह सुनिश्चित करने के लिए अपने कर विशेषज्ञ से बात करें कि आप छूट का लाभ उठा रहे हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

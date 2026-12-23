@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for parents planning for school expenses and tax optimization."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for annual tax planning, not immediate market movement."
+  immediacy_reasoning:     "Relevant for annual tax preparation, not immediate market movement."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on take-home pay and tax liability for salaried individuals."
   surprise_score:          0

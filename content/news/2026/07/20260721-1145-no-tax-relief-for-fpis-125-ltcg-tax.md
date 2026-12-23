@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Addresses market rumors regarding tax exemptions."
   actionability_score:     2
-  actionability_reasoning: "Reinforces existing tax planning strategies."
+  actionability_reasoning: "Reinforces existing tax preparation strategies."
   validation_failed:       false
   validation_warnings:     []
 ---

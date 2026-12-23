@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarifies a common misconception in accident claims."
   actionability_score:     1
-  actionability_reasoning: "Relevant for legal/financial planning in accident cases."
+  actionability_reasoning: "Relevant for legal/money planning in accident cases."
   validation_failed:       false
   validation_warnings:     []
 ---

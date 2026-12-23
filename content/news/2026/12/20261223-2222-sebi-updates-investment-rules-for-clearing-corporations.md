@@ -21,15 +21,15 @@ concept_difficulty: "advanced"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "SEBI ने क्लियरिंग कॉरपोरेशन के लिए निवेश नियमों में बदलाव किए हैं, जिससे बाज़ार की सुरक्षा और बेहतर होगी।"
+whatsapp_caption: "SEBI ने क्लियरिंग कॉरपोरेशन के लिए निवेश नियमों में बदलाव किए हैं, जिससे बाजार की सुरक्षा और बेहतर होगी।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Stock market participants and those interested in market safety."
-who_affected_hi:    "शेयर बाज़ार के प्रतिभागी और बाज़ार की सुरक्षा में रुचि रखने वाले लोग।"
+who_affected_hi:    "शेयर बाजार के प्रतिभागी और बाजार की सुरक्षा में रुचि रखने वाले लोग।"
 what_changes_en:    "SEBI now allows clearing corporations to invest their own funds in gilt mutual funds, state securities, and AAA-rated PSU bonds."
 what_changes_hi:    "SEBI ने अब क्लियरिंग कॉरपोरेशन को अपने स्वयं के फंड को गिल्ट म्यूचुअल फंड, राज्य प्रतिभूतियों और AAA-रेटेड PSU बॉन्ड में निवेश करने की अनुमति दी है।"
 action_command_en:  "Keep an eye on market stability news, but no action is needed for your personal investments."
-action_command_hi:  "बाज़ार की स्थिरता से जुड़ी खबरों पर नज़र रखें, लेकिन आपके व्यक्तिगत निवेश के लिए कोई कार्रवाई आवश्यक नहीं है।"
+action_command_hi:  "बाजार की स्थिरता से जुड़ी खबरों पर नजर रखें, लेकिन आपके व्यक्तिगत निवेश के लिए कोई कार्रवाई आवश्यक नहीं है।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "SEBI has updated the rules for how clearing corporations invest their own funds. They can now use gilt mutual funds, state government securities, and AAA-rated PSU bonds. However, funds belonging to investors for clearing and settlement remain strictly protected and cannot be invested in these new options."

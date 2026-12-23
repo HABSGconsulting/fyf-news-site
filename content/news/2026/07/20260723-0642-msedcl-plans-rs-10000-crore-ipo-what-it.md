@@ -21,7 +21,7 @@ concept_difficulty: "beginner"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "MSEDCL का बड़ा IPO आ रहा है! 10,000 करोड़ रुपये के इस इश्यू पर हमारी नज़र है।"
+whatsapp_caption: "MSEDCL का बड़ा IPO आ रहा है! 10,000 करोड़ रुपये के इस इश्यू पर हमारी नजर है।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "New and long-term investors looking for state-backed equity opportunities."
@@ -29,7 +29,7 @@ who_affected_hi:    "नए और long-term निवेशक जो सरक
 what_changes_en:    "Maharashtra's state-run power utility has appointed eight bankers to manage an IPO worth up to Rs 10,000 crore."
 what_changes_hi:    "महाराष्ट्र की सरकारी बिजली वितरण कंपनी ने 10,000 करोड़ रुपये तक के IPO के लिए आठ बैंकों को नियुक्त किया है।"
 action_command_en:  "Keep an eye on the upcoming DRHP filing for details on valuation and business fundamentals."
-action_command_hi:  "कंपनी के valuation और business fundamentals को समझने के लिए आगामी DRHP फाइलिंग पर नज़र रखें।"
+action_command_hi:  "कंपनी के valuation और business fundamentals को समझने के लिए आगामी DRHP फाइलिंग पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

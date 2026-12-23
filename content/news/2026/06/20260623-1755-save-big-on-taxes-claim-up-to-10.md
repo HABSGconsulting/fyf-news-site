@@ -30,8 +30,8 @@ who_affected_en:    "Long-term investors selling shares, gold, or property to re
 who_affected_hi:    "वे लॉन्ग-टर्म निवेशक जो शेयर, गोल्ड या प्रॉपर्टी बेचकर आवासीय रियल एस्टेट में निवेश करना चाहते हैं।"
 what_changes_en:    "You can now claim a capital gains tax exemption of up to ₹10 crore under Section 54F by reinvesting profits into a residential property."
 what_changes_hi:    "आप Section 54F के तहत आवासीय प्रॉपर्टी में लाभ को फिर से निवेश करके ₹10 करोड़ तक के capital gains पर टैक्स छूट का दावा कर सकते हैं।"
-action_command_en:  "Consult your tax advisor to verify your eligibility and ensure the reinvestment timeline aligns with Income Tax Act requirements."
-action_command_hi:  "अपनी पात्रता की जांच करने और निवेश की समय-सीमा को Income Tax Act के नियमों के अनुसार सुनिश्चित करने के लिए अपने टैक्स सलाहकार से बात करें।"
+action_command_en:  "Consult your tax professional to verify your eligibility and ensure the reinvestment timeline aligns with Income Tax Act requirements."
+action_command_hi:  "अपनी पात्रता की जांच करने और निवेश की समय-सीमा को Income Tax Act के नियमों के अनुसार सुनिश्चित करने के लिए अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -51,7 +51,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for investors liquidating assets for major life events."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax planning is time-sensitive based on the date of asset sale."
+  immediacy_reasoning:     "Tax preparation is time-sensitive based on the date of asset sale."
   materiality_score:       2
   materiality_reasoning:   "Potential tax savings of up to ₹10 crore significantly impact net wealth."
   surprise_score:          0

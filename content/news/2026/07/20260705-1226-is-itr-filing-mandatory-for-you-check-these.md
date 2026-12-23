@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for all income earners."
   immediacy_score:         1
-  immediacy_reasoning:     "Important for tax planning."
+  immediacy_reasoning:     "Important for tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Avoidance of penalties is a high-materiality event."
   surprise_score:          0

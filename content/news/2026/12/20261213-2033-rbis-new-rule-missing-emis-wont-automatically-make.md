@@ -28,7 +28,7 @@ who_affected_hi:    "वे रिटेल उधारकर्ता जो �
 what_changes_en:    "The proposed RBI rule clarifies that missing EMIs due to genuine financial distress above ₹50 lakh will not be classified as 'wilful default'."
 what_changes_hi:    "RBI के प्रस्तावित नियम के अनुसार, ₹50 लाख से अधिक के लोन पर वित्तीय संकट के कारण EMI चूकने को 'wilful default' की श्रेणी में नहीं रखा जाएगा।"
 action_command_en:  "Keep detailed documentation of your financial setbacks to support your case if you face repayment difficulties with lenders."
-action_command_hi:  "यदि आप रीपेमेंट में कठिनाई का सामना कर रहे हैं, तो अपने वित्तीय संकट के दस्तावेज़ संभाल कर रखें ताकि लेंडर के सामने अपना पक्ष रख सकें।"
+action_command_hi:  "यदि आप रीपेमेंट में कठिनाई का सामना कर रहे हैं, तो अपने वित्तीय संकट के दस्तावेज संभाल कर रखें ताकि लेंडर के सामने अपना पक्ष रख सकें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

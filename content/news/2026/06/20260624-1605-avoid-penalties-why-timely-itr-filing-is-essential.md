@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Routine tax compliance reminder."
   actionability_score:     1
-  actionability_reasoning: "Encourages proactive tax planning."
+  actionability_reasoning: "Encourages proactive tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

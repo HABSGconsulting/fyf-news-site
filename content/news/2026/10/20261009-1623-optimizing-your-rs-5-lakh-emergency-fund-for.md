@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "Broad appeal for all retail investors."
   immediacy_score:         1
-  immediacy_reasoning:     "Evergreen financial planning topic."
+  immediacy_reasoning:     "Evergreen money planning topic."
   materiality_score:       1
   materiality_reasoning:   "Essential for personal finance hygiene."
   surprise_score:          0

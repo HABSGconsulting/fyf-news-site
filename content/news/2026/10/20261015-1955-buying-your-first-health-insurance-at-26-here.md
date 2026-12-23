@@ -54,7 +54,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Critical for mitigating high out-of-pocket medical expenses."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice for young adults."
+  surprise_reasoning:      "Standard money planning advice for young adults."
   actionability_score:     1
   actionability_reasoning: "Encourages proactive comparison and selection of insurance products."
   validation_failed:       false

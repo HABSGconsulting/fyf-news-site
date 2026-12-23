@@ -29,7 +29,7 @@ who_affected_hi:    "EPFO सब्सक्राइबर्स और वे 
 what_changes_en:    "The upcoming CBT meeting will discuss a potential hike in the minimum monthly EPS pension from ₹1,000 to ₹3,000."
 what_changes_hi:    "आगामी CBT बैठक में न्यूनतम मासिक EPS पेंशन को ₹1,000 से बढ़ाकर ₹3,000 करने पर चर्चा की जाएगी।"
 action_command_en:  "Monitor official announcements post-November 19 to adjust your retirement cash flow projections."
-action_command_hi:  "अपने रिटायरमेंट कैश फ्लो अनुमानों को समायोजित करने के लिए 19 नवंबर के बाद आधिकारिक घोषणाओं पर नज़र रखें।"
+action_command_hi:  "अपने रिटायरमेंट कैश फ्लो अनुमानों को समायोजित करने के लिए 19 नवंबर के बाद आधिकारिक घोषणाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

@@ -25,11 +25,11 @@ whatsapp_caption: "Redington shares rally 10% after Apple's pricing update. Stay
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Active traders and investors tracking the IT hardware and distribution sector."
-who_affected_hi:    "IT हार्डवेयर और डिस्ट्रीब्यूशन सेक्टर पर नज़र रखने वाले एक्टिव ट्रेडर्स और निवेशक।"
+who_affected_hi:    "IT हार्डवेयर और डिस्ट्रीब्यूशन सेक्टर पर नजर रखने वाले एक्टिव ट्रेडर्स और निवेशक।"
 what_changes_en:    "Redington shares surged 10% following Apple's announcement that price hikes are unavoidable due to rising AI-driven costs."
 what_changes_hi:    "Apple द्वारा AI-संचालित लागतों के कारण मूल्य वृद्धि को अपरिहार्य बताने के बाद Redington के शेयरों में 10% की तेजी आई है।"
 action_command_en:  "Monitor the stock for increased volatility and review your position size if you are heavily exposed to the IT distribution sector."
-action_command_hi:  "स्टॉक में बढ़ती अस्थिरता पर नज़र रखें और यदि आप IT डिस्ट्रीब्यूशन सेक्टर में अधिक निवेशित हैं, तो अपनी पोजीशन की समीक्षा करें।"
+action_command_hi:  "स्टॉक में बढ़ती अस्थिरता पर नजर रखें और यदि आप IT डिस्ट्रीब्यूशन सेक्टर में अधिक निवेशित हैं, तो अपनी पोजीशन की समीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

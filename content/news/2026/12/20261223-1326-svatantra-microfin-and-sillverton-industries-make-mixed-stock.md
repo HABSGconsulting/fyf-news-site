@@ -30,7 +30,7 @@ who_affected_hi:    "वे निवेशक जिन्होंने Svata
 what_changes_en:    "Svatantra Microfin listed at a 1.9% premium, while Sillverton Industries listed at a 1.5% discount."
 what_changes_hi:    "Svatantra Microfin 1.9% प्रीमियम पर सूचीबद्ध हुआ, जबकि Sillverton Industries 1.5% छूट पर सूचीबद्ध हुआ।"
 action_command_en:  "Monitor your portfolio and the daily price bands set by the exchanges for these stocks."
-action_command_hi:  "अपने निवेश पोर्टफोलियो पर नज़र रखें और एक्सचेंजों द्वारा इन शेयरों के लिए तय की गई दैनिक मूल्य सीमा (प्राइस बैंड) को देखें।"
+action_command_hi:  "अपने निवेश पोर्टफोलियो पर नजर रखें और एक्सचेंजों द्वारा इन शेयरों के लिए तय की गई दैनिक मूल्य सीमा (प्राइस बैंड) को देखें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "Svatantra Microfin and Sillverton Industries listed on the stock exchanges on December 23. Svatantra Microfin opened at ₹112.10 against its ₹110 issue price. Sillverton Industries opened at ₹70.90 against its ₹72 issue price."

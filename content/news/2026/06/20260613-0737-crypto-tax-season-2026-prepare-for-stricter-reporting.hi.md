@@ -37,7 +37,7 @@ Crypto assets mein invest karne wale investors ko ab tax filing ke liye sahi rec
 
 Schedule VDA ke tehat ab har transaction ka detail dena hoga jo exchange data se match karna chahiye.
 
-## यह क्यों ज़रूरी है
+## यह क्यों जरूरी है
 
 Badhti hui scrutiny aur compliance ki wajah se retail crypto investors par administrative bojh badha hai.
 

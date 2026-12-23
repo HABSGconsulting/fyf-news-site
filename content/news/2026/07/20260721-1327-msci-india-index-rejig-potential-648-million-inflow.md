@@ -29,7 +29,7 @@ who_affected_hi:    "MSCI India इंडेक्स को ट्रैक क
 what_changes_en:    "MSCI's August review may trigger significant passive inflows, with Eternal expected to attract $648 million."
 what_changes_hi:    "MSCI की अगस्त समीक्षा से बड़े पैमाने पर पैसिव इनफ्लो आ सकता है, जिसमें Eternal को 648 मिलियन डॉलर मिलने की उम्मीद है।"
 action_command_en:  "Monitor your index fund's tracking error as rebalancing activities commence."
-action_command_hi:  "रीबैलेंसिंग शुरू होने पर अपने इंडेक्स फंड के ट्रैकिंग एरर पर नज़र रखें।"
+action_command_hi:  "रीबैलेंसिंग शुरू होने पर अपने इंडेक्स फंड के ट्रैकिंग एरर पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

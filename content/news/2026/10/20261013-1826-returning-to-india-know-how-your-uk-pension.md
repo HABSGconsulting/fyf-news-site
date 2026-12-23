@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax residency rule interpretation."
   actionability_score:     2
-  actionability_reasoning: "Requires tax planning before changing residency status."
+  actionability_reasoning: "Requires tax preparation before changing residency status."
   validation_failed:       false
   validation_warnings:     []
 ---

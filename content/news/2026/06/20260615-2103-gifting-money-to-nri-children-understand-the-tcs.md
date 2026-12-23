@@ -47,4 +47,4 @@ Remittances under LRS attract TCS, though gifts to children are tax-free in thei
 
 ## What you can do
 
-Consult your tax advisor to calculate the exact TCS impact before initiating large foreign transfers.
+Consult your tax professional to calculate the exact TCS impact before initiating large foreign transfers.

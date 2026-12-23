@@ -21,7 +21,7 @@ concept_difficulty: "intermediate"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "8th Pay Commission update: Understanding how a 2.57 fitment factor could impact your take-home salary and financial planning. Read more on FundYourFreedom."
+whatsapp_caption: "8th Pay Commission update: Understanding how a 2.57 fitment factor could impact your take-home salary and money planning. Read more on FundYourFreedom."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Central government employees and pensioners are the primary beneficiaries of this potential revision."
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Market expectation for 8th CPC is already priced into public discourse."
   actionability_score:     1
-  actionability_reasoning: "Allows for proactive financial planning and debt management."
+  actionability_reasoning: "Allows for proactive money planning and debt management."
   validation_failed:       false
   validation_warnings:     []
 ---

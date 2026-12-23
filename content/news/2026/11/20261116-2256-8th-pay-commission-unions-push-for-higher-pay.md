@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard periodic pay commission cycle."
   actionability_score:     1
-  actionability_reasoning: "Allows for long-term financial planning adjustments."
+  actionability_reasoning: "Allows for long-term money planning adjustments."
   validation_failed:       false
   validation_warnings:     []
 ---

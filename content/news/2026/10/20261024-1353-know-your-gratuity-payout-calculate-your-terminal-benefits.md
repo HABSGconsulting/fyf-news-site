@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard statutory benefit calculation."
   actionability_score:     1
-  actionability_reasoning: "Helps employees estimate terminal benefits for financial planning."
+  actionability_reasoning: "Helps employees estimate terminal benefits for money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

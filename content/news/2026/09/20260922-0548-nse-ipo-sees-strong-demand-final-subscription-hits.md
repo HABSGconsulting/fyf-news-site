@@ -27,7 +27,7 @@ whatsapp_caption: "NSE IPO का सफर: 5.71 गुना सब्सक�
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Investors who applied for the NSE IPO are now awaiting allotment status."
-who_affected_hi:    "जिन निवेशकों ने NSE IPO के लिए आवेदन किया है, वे अब अलॉटमेंट स्टेटस का इंतज़ार कर रहे हैं।"
+who_affected_hi:    "जिन निवेशकों ने NSE IPO के लिए आवेदन किया है, वे अब अलॉटमेंट स्टेटस का इंतजार कर रहे हैं।"
 what_changes_en:    "The IPO was oversubscribed 5.71 times, with shares scheduled to debut on the BSE on September 24."
 what_changes_hi:    "यह IPO 5.71 गुना सब्सक्राइब हुआ है और शेयर 24 सितंबर को BSE पर लिस्ट होंगे।"
 action_command_en:  "Check your bank account for mandate unblocking or your demat account for credit of shares."

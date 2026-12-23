@@ -29,8 +29,8 @@ who_affected_en:    "This affects business owners and professionals required to 
 who_affected_hi:    "यह उन business owners और professionals के लिए है जिन्हें 21 अक्टूबर तक tax audit फाइल करना है।"
 what_changes_en:    "The CBDT is using the SAKSHAM NUDGE initiative to flag lower-than-expected audit filings for the current assessment year."
 what_changes_hi:    "CBDT अपने SAKSHAM NUDGE पहल के जरिए उन लोगों को रिमाइंडर भेज रहा है जिन्होंने अभी तक अपना tax audit फाइल नहीं किया है।"
-action_command_en:  "Verify your tax audit filing status immediately and consult your CA to ensure submission before the October 21 deadline."
-action_command_hi:  "अपने tax audit फाइलिंग स्टेटस की तुरंत जांच करें और 21 अक्टूबर की समय सीमा से पहले इसे पूरा करने के लिए अपने CA से संपर्क करें।"
+action_command_en:  "Verify your tax audit filing status immediately and consult a qualified tax professional to ensure submission before the October 21 deadline."
+action_command_hi:  "अपने tax audit फाइलिंग स्टेटस की तुरंत जांच करें और 21 अक्टूबर की समय सीमा से पहले इसे पूरा करने के लिए योग्य कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

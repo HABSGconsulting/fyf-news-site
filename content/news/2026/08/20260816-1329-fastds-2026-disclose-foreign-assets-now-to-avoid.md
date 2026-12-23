@@ -29,7 +29,7 @@ who_affected_en:    "Business owners and investors holding undisclosed foreign a
 who_affected_hi:    "बिजनेस ओनर्स और इन्वेस्टर्स जिनके पास विदेशी संपत्तियां या आय है जिसका खुलासा अभी तक नहीं हुआ है।"
 what_changes_en:    "A ₹1 crore undisclosed asset could cost you ₹60 lakh in taxes and penalties if you choose to disclose under this window."
 what_changes_hi:    "अगर आप इस विंडो के तहत ₹1 करोड़ की अघोषित संपत्ति का खुलासा करते हैं, तो टैक्स और पेनल्टी मिलाकर आपको ₹60 लाख तक चुकाने पड़ सकते हैं।"
-action_command_en:  "Consult your tax advisor immediately to evaluate your foreign asset declarations before the December 31 deadline."
+action_command_en:  "Consult your tax professional immediately to evaluate your foreign asset declarations before the December 31 deadline."
 action_command_hi:  "31 दिसंबर की समय सीमा से पहले अपनी विदेशी संपत्तियों के डिक्लेरेशन का मूल्यांकन करने के लिए तुरंत अपने टैक्स एडवाइजर से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────

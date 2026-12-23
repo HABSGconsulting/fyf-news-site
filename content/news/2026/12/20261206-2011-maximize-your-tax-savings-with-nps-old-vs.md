@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance to salaried taxpayers planning for tax efficiency."
   immediacy_score:         1
-  immediacy_reasoning:     "Standard tax planning information, not time-critical."
+  immediacy_reasoning:     "Standard tax preparation information, not time-critical."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on taxable income calculation for salaried individuals."
   surprise_score:          0

@@ -29,8 +29,8 @@ who_affected_en:    "All salaried individuals and business owners filing income 
 who_affected_hi:    "भारत में इनकम टैक्स भरने वाले सभी वेतनभोगी व्यक्ति और व्यवसायी।"
 what_changes_en:    "The 2026 tax law introduces updated filing forms, revised PAN thresholds, and expanded HRA eligibility for employees."
 what_changes_hi:    "2026 का टैक्स कानून नए फाइलिंग फॉर्म, संशोधित PAN सीमाएं और कर्मचारियों के लिए विस्तारित HRA पात्रता लेकर आया है।"
-action_command_en:  "Consult your tax advisor to verify if your current salary structure or business remittances align with the new 2026 tax provisions."
-action_command_hi:  "यह जांचने के लिए अपने टैक्स सलाहकार से परामर्श लें कि क्या आपका वर्तमान वेतन ढांचा या व्यावसायिक लेनदेन नए 2026 टैक्स प्रावधानों के अनुरूप है।"
+action_command_en:  "Consult your tax professional to verify if your current salary structure or business remittances align with the new 2026 tax provisions."
+action_command_hi:  "यह जांचने के लिए अपने कर विशेषज्ञ से परामर्श लें कि क्या आपका वर्तमान वेतन ढांचा या व्यावसायिक लेनदेन नए 2026 टैक्स प्रावधानों के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Expected annual updates."
   actionability_score:     2
-  actionability_reasoning: "Taxpayers must adjust their financial planning to new thresholds."
+  actionability_reasoning: "Taxpayers must adjust their finances to new thresholds."
   validation_failed:       false
   validation_warnings:     []
 ---

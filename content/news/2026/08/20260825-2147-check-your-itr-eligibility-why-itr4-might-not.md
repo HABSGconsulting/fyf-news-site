@@ -29,8 +29,8 @@ who_affected_en:    "Business owners and freelancers who previously filed ITR-4.
 who_affected_hi:    "वे व्यवसाय के मालिक और फ्रीलांसर जिन्होंने पहले ITR-4 फाइल किया था।"
 what_changes_en:    "Changes in your income sources, such as capital gains or specific business activities, may disqualify you from using ITR-4 for AY 2026-27."
 what_changes_hi:    "आय के स्रोतों में बदलाव, जैसे capital gains या विशिष्ट व्यावसायिक गतिविधियाँ, आपको AY 2026-27 के लिए ITR-4 का उपयोग करने से अयोग्य बना सकते हैं।"
-action_command_en:  "Review your income sources for the financial year and consult your tax advisor to confirm if you must switch to ITR-3."
-action_command_hi:  "वित्तीय वर्ष के लिए अपनी आय के स्रोतों की समीक्षा करें और अपने टैक्स सलाहकार से पुष्टि करें कि क्या आपको ITR-3 पर स्विच करना होगा।"
+action_command_en:  "Review your income sources for the financial year and consult your tax professional to confirm if you must switch to ITR-3."
+action_command_hi:  "वित्तीय वर्ष के लिए अपनी आय के स्रोतों की समीक्षा करें और अपने कर विशेषज्ञ से पुष्टि करें कि क्या आपको ITR-3 पर स्विच करना होगा।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

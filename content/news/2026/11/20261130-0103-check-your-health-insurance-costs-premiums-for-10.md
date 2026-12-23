@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Standard comparison data, not a breaking market event."
   materiality_score:       2
-  materiality_reasoning:   "Significant impact on annual household cash flow and financial planning."
+  materiality_reasoning:   "Significant impact on annual household cash flow and money planning."
   surprise_score:          0
   surprise_reasoning:      "Expected market data comparison."
   actionability_score:     1

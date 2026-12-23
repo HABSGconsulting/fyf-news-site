@@ -27,8 +27,8 @@ who_affected_en:    "Business owners and MSME operators managing GST compliance.
 who_affected_hi:    "GST कंप्लायंस संभालने वाले बिजनेस मालिक और MSME संचालक।"
 what_changes_en:    "The GST Council has approved new thresholds for prosecution and penalties, effective from April 1, 2027."
 what_changes_hi:    "GST काउंसिल ने अभियोजन और जुर्माने के लिए नई सीमाएं मंजूर की हैं, जो 1 अप्रैल 2027 से लागू होंगी।"
-action_command_en:  "Review your current GST compliance documentation and consult your tax advisor regarding pending proceedings."
-action_command_hi:  "अपने मौजूदा GST कंप्लायंस दस्तावेजों की समीक्षा करें और लंबित मामलों के बारे में अपने टैक्स सलाहकार से परामर्श लें।"
+action_command_en:  "Review your current GST compliance documentation and consult your tax professional regarding pending proceedings."
+action_command_hi:  "अपने मौजूदा GST कंप्लायंस दस्तावेजों की समीक्षा करें और लंबित मामलों के बारे में अपने कर विशेषज्ञ से परामर्श लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

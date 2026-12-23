@@ -66,7 +66,7 @@
   all.forEach(function (it) { if (days.indexOf(it.day) < 0) days.push(it.day); });
   days.sort().reverse();
   var latest = days[0];
-  var dayName = function (d) { return new Date(d + "T00:00:00").toLocaleDateString(hi ? "hi-IN" : "en-IN", { weekday: "long", day: "numeric", month: "long" }); };
+  var dayName = function (d) { return new Date(d + "T00:00:00").toLocaleDateString(hi ? "hi-IN" : "en-IN", { weekday: "long", day: "numeric", month: "long" }).normalize("NFD").replace(/([\u0915\u0916\u0917\u091c\u092b\u092f])\u093c/g, "$1").normalize("NFC"); };
   var from = function (it) {
     if (it.day === latest) return "";
     return Math.round((new Date(latest) - new Date(it.day)) / 864e5) === 1 ? t("Yesterday", "बीते दिन") : dayName(it.day);

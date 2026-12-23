@@ -30,7 +30,7 @@ who_affected_hi:    "विदेशी बैंक खातों, शेय�
 what_changes_en:    "Taxpayers with foreign assets must now mandatorily disclose these details in the FA schedule of ITR-2 to avoid penalties."
 what_changes_hi:    "विदेशी संपत्ति वाले करदाताओं को अब जुर्माने से बचने के लिए ITR-2 के FA शेड्यूल में इन विवरणों का खुलासा करना अनिवार्य है।"
 action_command_en:  "Review your financial statements for any overseas income or assets and consult your tax professional to confirm your ITR form eligibility."
-action_command_hi:  "अपनी विदेशी आय या संपत्ति के लिए वित्तीय विवरणों की समीक्षा करें और अपनी ITR फॉर्म पात्रता की पुष्टि करने के लिए अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_hi:  "अपनी विदेशी आय या संपत्ति के लिए वित्तीय विवरणों की समीक्षा करें और अपनी ITR फॉर्म पात्रता की पुष्टि करने के लिए अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

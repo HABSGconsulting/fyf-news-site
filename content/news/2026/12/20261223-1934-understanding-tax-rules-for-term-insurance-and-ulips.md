@@ -63,7 +63,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "Insurance buyers."
   immediacy_score:         2
-  immediacy_reasoning:     "Budget/Tax planning."
+  immediacy_reasoning:     "Budget/Tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Tax implications."
   surprise_score:          1

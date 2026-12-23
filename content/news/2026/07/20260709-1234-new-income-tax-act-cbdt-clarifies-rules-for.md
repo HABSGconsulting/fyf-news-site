@@ -55,7 +55,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Direct impact on ongoing tax assessments and TDS compliance."
   surprise_score:          1
-  surprise_reasoning:      "Clarification on transition is helpful for tax planning."
+  surprise_reasoning:      "Clarification on transition is helpful for tax preparation."
   actionability_score:     2
   actionability_reasoning: "Taxpayers must verify their pending cases against the new FAQs."
   validation_failed:       false

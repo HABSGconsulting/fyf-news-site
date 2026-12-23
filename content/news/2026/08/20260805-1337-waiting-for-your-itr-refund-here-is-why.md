@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Waiting for your ITR refund? Here is why it might be delayed"
-title_hi:        "ITR रिफंड का इंतज़ार है? जानिए देरी के सामान्य कारण और समय-सीमा"
+title_hi:        "ITR रिफंड का इंतजार है? जानिए देरी के सामान्य कारण और समय-सीमा"
 date:            2026-08-05T13:37:46+05:30
 draft:           false
 content_type:    "news"
@@ -26,7 +26,7 @@ whatsapp_caption: "Waiting for your tax refund? Don't panic. Here is the standar
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "This impacts every salaried taxpayer who has filed their ITR and is awaiting a refund."
-who_affected_hi:    "यह उन सभी salaried taxpayers के लिए है जिन्होंने अपना ITR फाइल किया है और रिफंड का इंतज़ार कर रहे हैं।"
+who_affected_hi:    "यह उन सभी salaried taxpayers के लिए है जिन्होंने अपना ITR फाइल किया है और रिफंड का इंतजार कर रहे हैं।"
 what_changes_en:    "Refunds are typically processed within 30 to 45 days after successful e-verification of your ITR."
 what_changes_hi:    "ITR की e-verification सफलतापूर्वक पूरी होने के बाद, रिफंड आमतौर पर 30 से 45 दिनों के भीतर प्रोसेस हो जाता है।"
 action_command_en:  "Check your refund status on the official Income Tax portal and ensure your bank account is pre-validated."

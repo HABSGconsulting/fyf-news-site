@@ -51,7 +51,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for all retail investors managing personal finance and emergency funds."
   immediacy_score:         1
-  immediacy_reasoning:     "Educational content, not time-sensitive but essential for financial planning."
+  immediacy_reasoning:     "Educational content, not time-sensitive but essential for money planning."
   materiality_score:       1
   materiality_reasoning:   "Direct impact on out-of-pocket medical expenses and insurance premium costs."
   surprise_score:          0

@@ -23,11 +23,11 @@ whatsapp_caption: "MSRTC employees get 5% DA hike. Arrears still pending. Here's
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "MSRTC employees and their families tracking wage revisions."
-who_affected_hi:    "MSRTC कर्मचारी और उनके परिवार जो वेतन संशोधन पर नज़र रख रहे हैं।"
+who_affected_hi:    "MSRTC कर्मचारी और उनके परिवार जो वेतन संशोधन पर नजर रख रहे हैं।"
 what_changes_en:    "MSRTC employees have received a 5% Dearness Allowance hike, though arrears remain a pending demand."
 what_changes_hi:    "MSRTC कर्मचारियों को 5% महंगाई भत्ता वृद्धि मिली है, हालांकि बकाया अभी भी एक लंबित मांग है।"
 action_command_en:  "Monitor official MSRTC announcements for updates on arrears payment timelines."
-action_command_hi:  "बकाया भुगतान की समय-सीमा पर अपडेट के लिए आधिकारिक MSRTC घोषणाओं पर नज़र रखें।"
+action_command_hi:  "बकाया भुगतान की समय-सीमा पर अपडेट के लिए आधिकारिक MSRTC घोषणाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

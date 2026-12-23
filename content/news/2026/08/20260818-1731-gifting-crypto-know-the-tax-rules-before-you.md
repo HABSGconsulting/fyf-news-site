@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Clarification of existing rules."
   actionability_score:     2
-  actionability_reasoning: "Direct impact on ITR filing and tax planning."
+  actionability_reasoning: "Direct impact on ITR filing and tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

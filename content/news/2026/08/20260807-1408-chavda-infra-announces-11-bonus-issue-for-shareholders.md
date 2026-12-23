@@ -21,7 +21,7 @@ concept_difficulty: "intermediate"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Chavda Infra ने 1:1 बोनस इश्यू का ऐलान किया है। अगर आप शेयरधारक हैं, तो record date पर नज़र रखें।"
+whatsapp_caption: "Chavda Infra ने 1:1 बोनस इश्यू का ऐलान किया है। अगर आप शेयरधारक हैं, तो record date पर नजर रखें।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Existing shareholders of Chavda Infra looking to understand the impact of the bonus issue."

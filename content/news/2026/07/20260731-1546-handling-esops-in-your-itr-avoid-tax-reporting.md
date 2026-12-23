@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried professionals with stock options."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for current tax planning and ITR filing season."
+  immediacy_reasoning:     "Relevant for current tax preparation and ITR filing season."
   materiality_score:       2
   materiality_reasoning:   "Incorrect reporting can lead to significant tax notices."
   surprise_score:          0

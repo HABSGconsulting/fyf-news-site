@@ -20,7 +20,7 @@ concept_difficulty: "intermediate"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Delhi HC protects retirement corpus from maintenance claims. Important for financial planning."
+whatsapp_caption: "Delhi HC protects retirement corpus from maintenance claims. Important for money planning."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Retirees involved in legal maintenance disputes."
@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarifies existing legal ambiguity."
   actionability_score:     1
-  actionability_reasoning: "Relevant for estate and financial planning."
+  actionability_reasoning: "Relevant for estate and money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

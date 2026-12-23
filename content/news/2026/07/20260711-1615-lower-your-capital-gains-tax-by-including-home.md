@@ -29,8 +29,8 @@ who_affected_en:    "Individuals planning to sell residential property will bene
 who_affected_hi:    "आवासीय संपत्ति बेचने की योजना बना रहे व्यक्तियों को इस टैक्स-बचत स्पष्टीकरण से लाभ होगा।"
 what_changes_en:    "The Bengaluru ITAT now permits including home loan interest and maintenance deposits in the cost of acquisition, effectively reducing your taxable capital gains."
 what_changes_hi:    "बेंगलुरु ITAT ने अब होम लोन ब्याज और मेंटेनेंस डिपॉजिट को cost of acquisition में शामिल करने की अनुमति दी है, जिससे आपका टैक्स योग्य capital gains कम हो जाएगा।"
-action_command_en:  "Consult your tax advisor to recalculate your capital gains by including these specific expenses before filing your returns."
-action_command_hi:  "अपना रिटर्न फाइल करने से पहले इन खर्चों को शामिल करके अपने capital gains की दोबारा गणना करने के लिए अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional to recalculate your capital gains by including these specific expenses before filing your returns."
+action_command_hi:  "अपना रिटर्न फाइल करने से पहले इन खर्चों को शामिल करके अपने capital gains की दोबारा गणना करने के लिए अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax rules."
   actionability_score:     2
-  actionability_reasoning: "Helps in better financial planning."
+  actionability_reasoning: "Helps in better money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

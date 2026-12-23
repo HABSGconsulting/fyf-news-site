@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "New digital insurance marketplace Bima Sugam is now live"
-title_hi:        "बीमा सुगम का डिजिटल बीमा बाज़ार अब उपलब्ध है"
+title_hi:        "बीमा सुगम का डिजिटल बीमा बाजार अब उपलब्ध है"
 date:            2026-12-23T17:08:30+05:30
 draft:           false
 content_type:    "news"
@@ -22,7 +22,7 @@ concept_difficulty: "beginner"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "बीमा सुगम का डिजिटल बीमा बाज़ार अब बीटा मोड में शुरू हो गया है, जहाँ अभी केवल नए वाहनों के लिए मोटर बीमा उपलब्ध है।"
+whatsapp_caption: "बीमा सुगम का डिजिटल बीमा बाजार अब बीटा मोड में शुरू हो गया है, जहाँ अभी केवल नए वाहनों के लिए मोटर बीमा उपलब्ध है।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Anyone looking to purchase motor insurance for new vehicles."
@@ -34,7 +34,7 @@ action_command_hi:  "आप बीमा सुगम के मंच पर �
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "The insurance regulator has launched Bima Sugam, a digital platform designed to act as a single marketplace for insurance products. It is currently in a testing phase. For now, it only supports motor insurance for new vehicles."
-what_happened_hi:   "बीमा नियामक ने बीमा सुगम का आरंभ किया है, जो बीमा उत्पादों के लिए एक डिजिटल बाज़ार है। यह अभी परीक्षण के चरण में है। फिलहाल, यह केवल नए वाहनों के मोटर बीमा का समर्थन करता है।"
+what_happened_hi:   "बीमा नियामक ने बीमा सुगम का आरंभ किया है, जो बीमा उत्पादों के लिए एक डिजिटल बाजार है। यह अभी परीक्षण के चरण में है। फिलहाल, यह केवल नए वाहनों के मोटर बीमा का समर्थन करता है।"
 why_it_matters_en:  "This platform aims to make buying insurance simpler and more transparent by bringing various options to one digital location."
 why_it_matters_hi:  "इस मंच का उद्देश्य बीमा खरीदने की प्रक्रिया को सरल और पारदर्शी बनाना है, क्योंकि यह सभी बीमा विकल्पों को एक ही डिजिटल स्थान पर लाता है।"
 key_points_en: 

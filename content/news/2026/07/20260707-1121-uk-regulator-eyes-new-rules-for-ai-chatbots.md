@@ -25,8 +25,8 @@ shareable:       true
 whatsapp_caption: "Are you using AI for your investment research? UK regulators are planning new rules to protect investors from AI-driven financial advice. Read more."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
-who_affected_en:    "New investors who use AI tools for financial planning and stock research."
-who_affected_hi:    "नए निवेशक जो वित्तीय योजना और स्टॉक रिसर्च के लिए AI टूल्स का उपयोग करते हैं।"
+who_affected_en:    "New investors who use AI tools for money planning and stock research."
+who_affected_hi:    "नए निवेशक जो धन की योजना और स्टॉक रिसर्च के लिए AI टूल्स का उपयोग करते हैं।"
 what_changes_en:    "Regulators are considering bringing AI models under formal oversight to mitigate risks from automated financial advice."
 what_changes_hi:    "रेगुलेटर AI मॉडल्स को औपचारिक निगरानी के दायरे में लाने पर विचार कर रहे हैं ताकि ऑटोमेटेड वित्तीय सलाह से जुड़े जोखिमों को कम किया जा सके।"
 action_command_en:  "Treat AI-generated financial insights as secondary information and always verify critical investment decisions with a certified professional."

@@ -29,8 +29,8 @@ who_affected_en:    "Business owners and professionals whose accounts require a 
 who_affected_hi:    "बिजनेस ओनर और प्रोफेशनल्स जिन्हें इनकम टैक्स एक्ट के तहत अनिवार्य रूप से टैक्स ऑडिट की आवश्यकता है।"
 what_changes_en:    "The deadline for filing tax audit reports for AY 2026-27 is October 21, 2026, with potential penalties for non-compliance."
 what_changes_hi:    "AY 2026-27 के लिए टैक्स ऑडिट रिपोर्ट जमा करने की अंतिम तिथि 21 अक्टूबर, 2026 है, जिसका पालन न करने पर जुर्माना लग सकता है।"
-action_command_en:  "Verify your filing status with your chartered accountant immediately to ensure compliance before the end of the day."
-action_command_hi:  "आज दिन खत्म होने से पहले अनुपालन सुनिश्चित करने के लिए अपने चार्टर्ड अकाउंटेंट के साथ अपनी फाइलिंग स्थिति की पुष्टि करें।"
+action_command_en:  "Verify your filing status with a qualified tax professional immediately to ensure compliance before the end of the day."
+action_command_hi:  "आज दिन खत्म होने से पहले अनुपालन सुनिश्चित करने के लिए योग्य कर विशेषज्ञ के साथ अपनी फाइलिंग स्थिति की पुष्टि करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"

@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard anticipation of pay commission cycles."
   actionability_score:     1
-  actionability_reasoning: "Helps in long-term financial planning for government staff."
+  actionability_reasoning: "Helps in long-term money planning for government staff."
   validation_failed:       false
   validation_warnings:     []
 ---

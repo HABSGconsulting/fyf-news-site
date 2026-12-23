@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax compliance information, not a sudden policy change."
   actionability_score:     1
-  actionability_reasoning: "Provides clear guidance for tax planning during property sales."
+  actionability_reasoning: "Provides clear guidance for tax preparation during property sales."
   validation_failed:       false
   validation_warnings:     []
 ---

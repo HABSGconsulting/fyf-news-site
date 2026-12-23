@@ -48,9 +48,9 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  8
   reach_score:             2
-  reach_reasoning:         "High interest in tax planning among salaried individuals."
+  reach_reasoning:         "High interest in tax preparation among salaried individuals."
   immediacy_score:         1
-  immediacy_reasoning:     "General tax planning advice."
+  immediacy_reasoning:     "General tax preparation advice."
   materiality_score:       2
   materiality_reasoning:   "Significant tax and legal implications."
   surprise_score:          1

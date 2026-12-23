@@ -29,8 +29,8 @@ who_affected_en:    "Business owners and professionals whose accounts require a 
 who_affected_hi:    "वे business owner और professional जिन्हें AY 2026-27 के लिए अनिवार्य tax audit की आवश्यकता है।"
 what_changes_en:    "The tax audit report must be filed by September 30, followed by the ITR filing deadline on October 31."
 what_changes_hi:    "Tax audit रिपोर्ट 30 सितंबर तक फाइल होनी चाहिए, जिसके बाद 31 अक्टूबर को ITR फाइलिंग की डेडलाइन है।"
-action_command_en:  "Share your financial statements with your CA immediately to ensure the audit report is filed before September 30."
-action_command_hi:  "अपने CA के साथ तुरंत फाइनेंशियल स्टेटमेंट साझा करें ताकि 30 सितंबर से पहले ऑडिट रिपोर्ट फाइल हो सके।"
+action_command_en:  "Share your financial statements with a qualified tax professional immediately to ensure the audit report is filed before September 30."
+action_command_hi:  "योग्य कर विशेषज्ञ के साथ तुरंत फाइनेंशियल स्टेटमेंट साझा करें ताकि 30 सितंबर से पहले ऑडिट रिपोर्ट फाइल हो सके।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

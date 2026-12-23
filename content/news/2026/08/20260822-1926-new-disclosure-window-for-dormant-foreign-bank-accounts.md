@@ -29,7 +29,7 @@ who_affected_hi:    "वे करदाता जिन्होंने प�
 what_changes_en:    "The FAST-DS 2026 scheme allows one-time disclosure of foreign assets and dormant accounts by 31 December 2026."
 what_changes_hi:    "FAST-DS 2026 योजना के तहत 31 दिसंबर 2026 तक विदेशी संपत्तियों और निष्क्रिय खातों का एक बार में खुलासा किया जा सकता है।"
 action_command_en:  "Consult your tax professional to check if your overseas assets fall under the ₹1 crore or ₹5 crore reporting thresholds."
-action_command_hi:  "अपने टैक्स सलाहकार से परामर्श करें कि क्या आपकी विदेशी संपत्तियां ₹1 करोड़ या ₹5 करोड़ की रिपोर्टिंग सीमा के अंतर्गत आती हैं।"
+action_command_hi:  "अपने कर विशेषज्ञ से परामर्श करें कि क्या आपकी विदेशी संपत्तियां ₹1 करोड़ या ₹5 करोड़ की रिपोर्टिंग सीमा के अंतर्गत आती हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

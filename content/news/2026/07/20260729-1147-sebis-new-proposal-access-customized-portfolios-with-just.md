@@ -29,7 +29,7 @@ who_affected_hi:    "लॉन्ग-टर्म निवेशक जो स�
 what_changes_en:    "SEBI is proposing a new MF-only PMS framework that lowers the minimum investment threshold to ₹25 lakh."
 what_changes_hi:    "SEBI एक नए MF-only PMS ढांचे का प्रस्ताव दे रहा है, जो न्यूनतम निवेश सीमा को घटाकर ₹25 लाख कर देगा।"
 action_command_en:  "Monitor the final regulatory guidelines to see if this structure fits your wealth management goals."
-action_command_hi:  "अंतिम रेगुलेटरी गाइडलाइन्स पर नज़र रखें ताकि यह देखा जा सके कि क्या यह स्ट्रक्चर आपके वेल्थ मैनेजमेंट लक्ष्यों के अनुरूप है।"
+action_command_hi:  "अंतिम रेगुलेटरी गाइडलाइन्स पर नजर रखें ताकि यह देखा जा सके कि क्या यह स्ट्रक्चर आपके वेल्थ मैनेजमेंट लक्ष्यों के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

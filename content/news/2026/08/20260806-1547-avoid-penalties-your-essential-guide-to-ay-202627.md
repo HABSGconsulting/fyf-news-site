@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard annual compliance reminder."
   actionability_score:     2
-  actionability_reasoning: "Clear call to action for tax planning."
+  actionability_reasoning: "Clear call to action for tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

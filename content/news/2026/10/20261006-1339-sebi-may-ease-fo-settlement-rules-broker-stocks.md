@@ -30,7 +30,7 @@ who_affected_hi:    "एक्टिव ट्रेडर्स और कै�
 what_changes_en:    "SEBI is considering a partial reversal of new Closing Auction Session rules, which could boost F&O trading volumes by up to 4%."
 what_changes_hi:    "SEBI नए Closing Auction Session नियमों में आंशिक बदलाव पर विचार कर रहा है, जिससे F&O ट्रेडिंग वॉल्यूम में 4% तक की वृद्धि हो सकती है।"
 action_command_en:  "Monitor official SEBI circulars closely before adjusting your F&O hedging or trading strategies."
-action_command_hi:  "अपनी F&O हेजिंग या ट्रेडिंग रणनीतियों में कोई भी बदलाव करने से पहले SEBI के आधिकारिक सर्कुलर पर बारीकी से नज़र रखें।"
+action_command_hi:  "अपनी F&O हेजिंग या ट्रेडिंग रणनीतियों में कोई भी बदलाव करने से पहले SEBI के आधिकारिक सर्कुलर पर बारीकी से नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

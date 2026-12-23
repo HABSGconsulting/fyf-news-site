@@ -29,7 +29,7 @@ who_affected_hi:    "रिटेल उधारकर्ता और व्�
 what_changes_en:    "The RBI draft mandates detailed interest rate disclosures, helping borrowers compare costs and identify hidden charges more effectively."
 what_changes_hi:    "RBI का ड्राफ्ट विस्तृत ब्याज दर खुलासे को अनिवार्य बनाता है, जिससे उधारकर्ताओं को लागत की तुलना करने और छिपे हुए शुल्कों को समझने में मदद मिलेगी।"
 action_command_en:  "Keep track of these upcoming transparency norms to better evaluate loan offers when you plan your next credit requirement."
-action_command_hi:  "जब आप अपनी अगली क्रेडिट आवश्यकता की योजना बनाएं, तो इन आगामी पारदर्शिता नियमों पर नज़र रखें ताकि आप लोन ऑफर्स का बेहतर मूल्यांकन कर सकें।"
+action_command_hi:  "जब आप अपनी अगली क्रेडिट आवश्यकता की योजना बनाएं, तो इन आगामी पारदर्शिता नियमों पर नजर रखें ताकि आप लोन ऑफर्स का बेहतर मूल्यांकन कर सकें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

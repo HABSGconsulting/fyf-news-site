@@ -28,8 +28,8 @@ who_affected_en:    "Taxpayers required to furnish a transfer pricing report und
 who_affected_hi:    "वे करदाता जिन्हें AY 2026–27 के लिए Section 92E के तहत ट्रांसफर प्राइसिंग रिपोर्ट जमा करनी है।"
 what_changes_en:    "The deadline for filing ITR for those under transfer pricing regulations is November 30, 2026."
 what_changes_hi:    "ट्रांसफर प्राइसिंग नियमों के अंतर्गत आने वाले करदाताओं के लिए ITR फाइल करने की अंतिम तिथि 30 नवंबर, 2026 है।"
-action_command_en:  "Consult your tax advisor immediately to ensure your transfer pricing documentation and ITR are filed before the deadline."
-action_command_hi:  "यह सुनिश्चित करने के लिए कि आपकी ट्रांसफर प्राइसिंग डॉक्यूमेंटेशन और ITR समय सीमा से पहले फाइल हो जाए, तुरंत अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional immediately to ensure your transfer pricing documentation and ITR are filed before the deadline."
+action_command_hi:  "यह सुनिश्चित करने के लिए कि आपकी ट्रांसफर प्राइसिंग डॉक्यूमेंटेशन और ITR समय सीमा से पहले फाइल हो जाए, तुरंत अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"

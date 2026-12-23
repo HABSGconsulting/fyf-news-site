@@ -49,13 +49,13 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for all taxpayers regarding gift tax rules."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax planning is a continuous requirement."
+  immediacy_reasoning:     "Tax preparation is a continuous requirement."
   materiality_score:       2
   materiality_reasoning:   "Potential tax liability on high-value gifts."
   surprise_score:          0
   surprise_reasoning:      "Standard tax compliance information."
   actionability_score:     2
-  actionability_reasoning: "Direct impact on tax filing and financial planning."
+  actionability_reasoning: "Direct impact on tax filing and money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -31,7 +31,7 @@ who_affected_hi:    "व्यापारी और ₹2,000 से अधि�
 what_changes_en:    "The Supreme Court will review a petition challenging the government's MDR on UPI transactions exceeding ₹2,000, effective October 15."
 what_changes_hi:    "सुप्रीम कोर्ट 15 अक्टूबर से प्रभावी होने वाले ₹2,000 से अधिक के UPI लेनदेन पर सरकार के MDR को चुनौती देने वाली याचिका पर सुनवाई करेगा।"
 action_command_en:  "Keep track of payment updates at your store or business to see if any new transaction fees apply."
-action_command_hi:  "अपने स्टोर या व्यवसाय में भुगतान अपडेट पर नज़र रखें कि क्या कोई नया लेनदेन शुल्क लागू होता है।"
+action_command_hi:  "अपने स्टोर या व्यवसाय में भुगतान अपडेट पर नजर रखें कि क्या कोई नया लेनदेन शुल्क लागू होता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

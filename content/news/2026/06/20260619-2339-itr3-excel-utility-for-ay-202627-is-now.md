@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Scheduled annual tax update."
   actionability_score:     2
-  actionability_reasoning: "Requires immediate attention for tax planning."
+  actionability_reasoning: "Requires immediate attention for tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

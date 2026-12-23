@@ -29,7 +29,7 @@ who_affected_hi:    "खुदरा उपयोगकर्ता और व�
 what_changes_en:    "The government is considering introducing Merchant Discount Rate (MDR) charges specifically for select high-value UPI transactions."
 what_changes_hi:    "सरकार विशेष रूप से चुनिंदा हाई-वैल्यू UPI ट्रांजेक्शन पर मर्चेंट डिस्काउंट रेट (MDR) शुल्क लगाने पर विचार कर रही है।"
 action_command_en:  "Continue using UPI as usual; monitor official announcements regarding the specific transaction threshold and fee structure."
-action_command_hi:  "हमेशा की तरह UPI का उपयोग जारी रखें; ट्रांजेक्शन की सीमा और शुल्क संरचना के संबंध में आधिकारिक घोषणाओं पर नज़र रखें।"
+action_command_hi:  "हमेशा की तरह UPI का उपयोग जारी रखें; ट्रांजेक्शन की सीमा और शुल्क संरचना के संबंध में आधिकारिक घोषणाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

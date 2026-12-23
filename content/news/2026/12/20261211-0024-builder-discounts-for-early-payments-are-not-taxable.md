@@ -30,7 +30,7 @@ who_affected_hi:    "वे घर खरीदार जिन्हें ड�
 what_changes_en:    "ITAT ruled that contractual rebates or discounts on property prices cannot be treated as taxable income for the buyer."
 what_changes_hi:    "ITAT ने फैसला सुनाया है कि प्रॉपर्टी की कीमत पर मिलने वाले contractual rebate या डिस्काउंट को खरीदार के लिए taxable income नहीं माना जा सकता।"
 action_command_en:  "If you have received a tax notice regarding builder discounts, consult a tax professional to cite this ITAT ruling in your defense."
-action_command_hi:  "यदि आपको बिल्डर डिस्काउंट के संबंध में कोई टैक्स नोटिस मिला है, तो अपने बचाव में इस ITAT फैसले का हवाला देने के लिए टैक्स सलाहकार से संपर्क करें।"
+action_command_hi:  "यदि आपको बिल्डर डिस्काउंट के संबंध में कोई टैक्स नोटिस मिला है, तो अपने बचाव में इस ITAT फैसले का हवाला देने के लिए कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -48,7 +48,7 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  7
   reach_score:             2
-  reach_reasoning:         "High relevance for homebuyers and tax planning."
+  reach_reasoning:         "High relevance for homebuyers and tax preparation."
   immediacy_score:         1
   immediacy_reasoning:     "Legal precedent impacts future tax filings."
   materiality_score:       2

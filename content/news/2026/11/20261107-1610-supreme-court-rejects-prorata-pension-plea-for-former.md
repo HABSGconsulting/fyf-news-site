@@ -26,8 +26,8 @@ who_affected_en:    "Former Short Service Commission Officers (SSCOs) seeking re
 who_affected_hi:    "सेवानिवृत्ति लाभ की मांग कर रहे पूर्व शॉर्ट सर्विस कमीशन ऑफिसर्स (SSCOs)।"
 what_changes_en:    "The Supreme Court dismissed the curative petition, maintaining that SSCOs are not eligible for pro-rata pension benefits."
 what_changes_hi:    "सुप्रीम कोर्ट ने क्यूरेटिव याचिका खारिज कर दी है, जिससे यह स्पष्ट हो गया है कि SSCOs प्रो-राटा पेंशन के हकदार नहीं हैं।"
-action_command_en:  "Review your retirement corpus and long-term financial planning to account for the absence of this expected pension income."
-action_command_hi:  "इस पेंशन आय की अनुपस्थिति को देखते हुए अपने रिटायरमेंट कॉर्पस और दीर्घकालिक वित्तीय योजना की समीक्षा करें।"
+action_command_en:  "Review your retirement corpus and long-term money planning to account for the absence of this expected pension income."
+action_command_hi:  "इस पेंशन आय की अनुपस्थिति को देखते हुए अपने रिटायरमेंट कॉर्पस और दीर्घकालिक धन की योजना की समीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

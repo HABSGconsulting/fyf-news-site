@@ -31,7 +31,7 @@ who_affected_hi:    "संपत्ति मालिक, मकान मा�
 what_changes_en:    "Form 141 centralizes TDS reporting for property sales, rent, contractor payments, and virtual digital assets into a single streamlined process."
 what_changes_hi:    "Form 141 संपत्ति बिक्री, किराया, ठेकेदार भुगतान और virtual digital assets पर TDS रिपोर्टिंग को एक ही प्रक्रिया में व्यवस्थित करता है।"
 action_command_en:  "Review your recent high-value transactions and consult your tax professional to ensure compliance with the new reporting requirements."
-action_command_hi:  "अपने हालिया बड़े लेनदेन की समीक्षा करें और नई रिपोर्टिंग आवश्यकताओं का पालन सुनिश्चित करने के लिए अपने टैक्स सलाहकार से बात करें।"
+action_command_hi:  "अपने हालिया बड़े लेनदेन की समीक्षा करें और नई रिपोर्टिंग आवश्यकताओं का पालन सुनिश्चित करने के लिए अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

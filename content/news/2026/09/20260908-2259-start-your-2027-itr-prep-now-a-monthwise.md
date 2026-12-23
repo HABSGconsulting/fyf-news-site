@@ -21,7 +21,7 @@ concept_difficulty: "beginner"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Tax planning isn't a one-day job. Start your 2027 ITR prep with this checklist."
+whatsapp_caption: "Tax preparation isn't a one-day job. Start your 2027 ITR prep with this checklist."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Salaried taxpayers looking to streamline their future tax filings."
@@ -47,13 +47,13 @@ scoring:
   gate_action:             "Impact post"
   editorial_impact_score:  5
   reach_score:             2
-  reach_reasoning:         "Broad appeal for long-term tax planning."
+  reach_reasoning:         "Broad appeal for long-term tax preparation."
   immediacy_score:         1
   immediacy_reasoning:     "Planning for 2027 is proactive."
   materiality_score:       1
   materiality_reasoning:   "Good habit, but not an immediate financial event."
   surprise_score:          0
-  surprise_reasoning:      "Standard tax planning advice."
+  surprise_reasoning:      "Standard tax preparation advice."
   actionability_score:     1
   actionability_reasoning: "Encourages systematic record keeping."
   validation_failed:       false

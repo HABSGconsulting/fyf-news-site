@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Many assume foreign employer means no Indian tax."
   actionability_score:     2
-  actionability_reasoning: "Requires proactive tax planning before relocation."
+  actionability_reasoning: "Requires proactive tax preparation before relocation."
   validation_failed:       false
   validation_warnings:     []
 ---

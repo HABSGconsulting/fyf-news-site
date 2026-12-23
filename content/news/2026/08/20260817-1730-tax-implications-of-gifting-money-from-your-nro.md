@@ -28,8 +28,8 @@ who_affected_en:    "NRIs who manage or contribute to a Hindu Undivided Family (
 who_affected_hi:    "वे NRI जो Hindu Undivided Family (HUF) का हिस्सा हैं या उसमें योगदान देते हैं।"
 what_changes_en:    "Gifting money from your NRO account to an HUF does not trigger tax liability for the donor under current Indian tax laws."
 what_changes_hi:    "मौजूदा भारतीय टैक्स नियमों के अनुसार, अपने NRO account से HUF को पैसे गिफ्ट करने पर देने वाले व्यक्ति पर कोई टैक्स नहीं लगता है।"
-action_command_en:  "Consult your tax advisor to document the gift properly to ensure compliance with relevant tax filings."
-action_command_hi:  "टैक्स फाइलिंग के अनुपालन के लिए इस गिफ्ट को सही तरीके से डॉक्यूमेंट करने हेतु अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional to document the gift properly to ensure compliance with relevant tax filings."
+action_command_hi:  "टैक्स फाइलिंग के अनुपालन के लिए इस गिफ्ट को सही तरीके से डॉक्यूमेंट करने हेतु अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -49,7 +49,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Niche topic relevant to NRI investors with HUF structures."
   immediacy_score:         1
-  immediacy_reasoning:     "Not time-sensitive, but relevant for tax planning."
+  immediacy_reasoning:     "Not time-sensitive, but relevant for tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Clarifies tax liability on inter-family transfers."
   surprise_score:          0

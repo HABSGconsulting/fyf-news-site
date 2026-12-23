@@ -27,8 +27,8 @@ who_affected_en:    "Small online business owners selling through e-commerce pla
 who_affected_hi:    "ई-कॉमर्स प्लेटफॉर्म के माध्यम से सामान बेचने वाले छोटे ऑनलाइन व्यवसायी।"
 what_changes_en:    "Eligible small online sellers can now register using platform warehouses, removing the need for separate office registrations in every state."
 what_changes_hi:    "पात्र छोटे ऑनलाइन विक्रेता अब प्लेटफॉर्म के वेयरहाउस का उपयोग करके रजिस्ट्रेशन कर सकते हैं, जिससे हर राज्य में अलग ऑफिस रजिस्ट्रेशन की जरूरत खत्म हो गई है।"
-action_command_en:  "Review your current GST registration structure and consult your tax advisor to see if you can consolidate your compliance operations."
-action_command_hi:  "अपने वर्तमान GST रजिस्ट्रेशन स्ट्रक्चर की समीक्षा करें और अपने टैक्स सलाहकार से बात करें कि क्या आप अपनी अनुपालन प्रक्रियाओं को सरल बना सकते हैं।"
+action_command_en:  "Review your current GST registration structure and consult your tax professional to see if you can consolidate your compliance operations."
+action_command_hi:  "अपने वर्तमान GST रजिस्ट्रेशन स्ट्रक्चर की समीक्षा करें और अपने कर विशेषज्ञ से बात करें कि क्या आप अपनी अनुपालन प्रक्रियाओं को सरल बना सकते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

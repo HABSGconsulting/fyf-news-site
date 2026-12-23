@@ -30,7 +30,7 @@ who_affected_hi:    "वे प्रॉपर्टी विक्रेता
 what_changes_en:    "The ITAT ruled that tax relief under Section 50C applies even if the initial sale agreement was unregistered, provided payments were made via RTGS."
 what_changes_hi:    "ITAT ने फैसला सुनाया है कि Section 50C के तहत टैक्स राहत तब भी मिलेगी जब सेल एग्रीमेंट रजिस्टर्ड न हो, बशर्ते भुगतान RTGS के जरिए हुआ हो।"
 action_command_en:  "Consult a tax professional to evaluate if your property transaction qualifies for similar relief under this ITAT precedent."
-action_command_hi:  "अपने टैक्स सलाहकार से चर्चा करें कि क्या आपकी प्रॉपर्टी ट्रांजेक्शन इस ITAT फैसले के दायरे में आती है।"
+action_command_hi:  "अपने कर विशेषज्ञ से चर्चा करें कि क्या आपकी प्रॉपर्टी ट्रांजेक्शन इस ITAT फैसले के दायरे में आती है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

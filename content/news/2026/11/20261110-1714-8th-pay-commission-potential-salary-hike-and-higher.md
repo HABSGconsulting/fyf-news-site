@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Anticipated demand following standard pay commission cycles."
   actionability_score:     1
-  actionability_reasoning: "Allows for long-term financial planning and investment recalibration."
+  actionability_reasoning: "Allows for long-term money planning and investment recalibration."
   validation_failed:       false
   validation_warnings:     []
 ---

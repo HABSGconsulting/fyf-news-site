@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "These are part of ongoing administrative reforms by the EPFO."
   actionability_score:     2
-  actionability_reasoning: "Retirees and employees need to understand these new withdrawal options for their financial planning."
+  actionability_reasoning: "Retirees and employees need to understand these new withdrawal options for their finances."
   validation_failed:       false
   validation_warnings:     []
 ---

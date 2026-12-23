@@ -30,7 +30,7 @@ who_affected_hi:    "संपत्ति खरीदार, किराय�
 what_changes_en:    "Form 141 will replace four separate TDS forms for property, rent, contractors, and crypto starting 1 April 2026."
 what_changes_hi:    "1 अप्रैल 2026 से, Form 141 संपत्ति, किराया, ठेकेदारों और क्रिप्टो के लिए चार अलग-अलग TDS फॉर्म की जगह लेगा।"
 action_command_en:  "Review your current TDS compliance workflow to prepare for the transition to the unified Form 141 system."
-action_command_hi:  "एकीकृत Form 141 सिस्टम में बदलाव की तैयारी के लिए अपने वर्तमान TDS अनुपालन वर्कफ़्लो की समीक्षा करें।"
+action_command_hi:  "एकीकृत Form 141 सिस्टम में बदलाव की तैयारी के लिए अपने वर्तमान TDS अनुपालन वर्कफ्लो की समीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      ""
   actionability_score:     1
-  actionability_reasoning: "Provides clarity on financial planning timelines for government households."
+  actionability_reasoning: "Provides clarity on money planning timelines for government households."
   validation_failed:       false
   validation_warnings:     []
 ---

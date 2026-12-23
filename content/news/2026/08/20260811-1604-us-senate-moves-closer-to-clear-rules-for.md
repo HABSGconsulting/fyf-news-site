@@ -29,7 +29,7 @@ who_affected_hi:    "एक्टिव ट्रेडर्स और ग्�
 what_changes_en:    "The proposed Clarity Act aims to establish a formal regulatory framework, requiring 60 votes to pass the US Senate."
 what_changes_hi:    "प्रस्तावित Clarity Act का उद्देश्य एक औपचारिक रेगुलेटरी फ्रेमवर्क बनाना है, जिसे US Senate में पास होने के लिए 60 वोटों की आवश्यकता है।"
 action_command_en:  "Monitor legislative progress for potential shifts in global market sentiment regarding digital assets."
-action_command_hi:  "डिजिटल एसेट्स को लेकर ग्लोबल मार्केट सेंटीमेंट में संभावित बदलावों के लिए विधायी प्रगति पर नज़र रखें।"
+action_command_hi:  "डिजिटल एसेट्स को लेकर ग्लोबल मार्केट सेंटीमेंट में संभावित बदलावों के लिए विधायी प्रगति पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

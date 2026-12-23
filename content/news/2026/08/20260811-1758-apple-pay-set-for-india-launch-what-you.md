@@ -51,11 +51,11 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "Anticipated launch timeline is near."
   materiality_score:       1
-  materiality_reasoning:   "Limited impact on core financial planning but changes payment habits."
+  materiality_reasoning:   "Limited impact on core money planning but changes payment habits."
   surprise_score:          1
   surprise_reasoning:      "Launch of a global payment giant in the Indian market."
   actionability_score:     0
-  actionability_reasoning: "No financial planning action required."
+  actionability_reasoning: "No money planning action required."
   validation_failed:       false
   validation_warnings:     []
 ---

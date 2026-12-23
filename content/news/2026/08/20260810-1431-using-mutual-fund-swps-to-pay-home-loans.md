@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for retail investors managing debt and investments simultaneously."
   immediacy_score:         2
-  immediacy_reasoning:     "Useful for ongoing financial planning rather than urgent market reaction."
+  immediacy_reasoning:     "Useful for ongoing money planning rather than urgent market reaction."
   materiality_score:       2
   materiality_reasoning:   "Addresses tax efficiency and audit trail concerns for significant financial decisions."
   surprise_score:          1

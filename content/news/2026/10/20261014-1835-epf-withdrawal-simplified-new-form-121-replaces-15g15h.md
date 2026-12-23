@@ -29,8 +29,8 @@ who_affected_en:    "Salaried taxpayers and EPF account holders planning future 
 who_affected_hi:    "वेतनभोगी करदाता और EPF खाताधारक जो भविष्य में निकासी की योजना बना रहे हैं, वे इस बदलाव से प्रभावित होंगे।"
 what_changes_en:    "Starting April 1, 2026, Form 121 will replace Forms 15G and 15H for claiming TDS relief on qualifying EPF withdrawals."
 what_changes_hi:    "1 अप्रैल, 2026 से, योग्य EPF निकासी पर TDS राहत का दावा करने के लिए Form 15G और 15H की जगह नया Form 121 ले लेगा।"
-action_command_en:  "Keep a note of this change for your tax planning in the next financial year to ensure smooth withdrawal processing."
-action_command_hi:  "अगले वित्तीय वर्ष में अपनी टैक्स प्लानिंग के दौरान इस बदलाव का ध्यान रखें ताकि निकासी प्रक्रिया में कोई बाधा न आए।"
+action_command_en:  "Keep a note of this change for your tax preparation in the next financial year to ensure smooth withdrawal processing."
+action_command_hi:  "अगले वित्तीय वर्ष में अपनी कर की तैयारी के दौरान इस बदलाव का ध्यान रखें ताकि निकासी प्रक्रिया में कोई बाधा न आए।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

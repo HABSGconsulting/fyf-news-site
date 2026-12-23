@@ -22,7 +22,7 @@ concept_difficulty: "intermediate"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Tax planning alert: Does the new tax regime rebate cover your capital gains? Read this before filing."
+whatsapp_caption: "Tax preparation alert: Does the new tax regime rebate cover your capital gains? Read this before filing."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Investors earning up to ₹12.75 lakh who are evaluating the new tax regime."
@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High interest among taxpayers navigating the new tax regime."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for tax planning during the current financial year."
+  immediacy_reasoning:     "Relevant for tax preparation during the current financial year."
   materiality_score:       2
   materiality_reasoning:   "Significant impact on net-of-tax returns for equity investors."
   surprise_score:          0

@@ -29,8 +29,8 @@ who_affected_en:    "Business owners and professionals required to undergo a man
 who_affected_hi:    "व्यवसाय के मालिक और पेशेवर जिन्हें अनिवार्य tax audit से गुजरना है।"
 what_changes_en:    "The deadline remains September 30, with potential penalties of up to 0.5% of total sales or Rs 1.5 lakh for non-compliance."
 what_changes_hi:    "समय सीमा 30 सितंबर ही है, और देरी करने पर कुल बिक्री का 0.5% या 1.5 लाख रुपये तक का जुर्माना लग सकता है।"
-action_command_en:  "Review your financial statements immediately and coordinate with your CA to ensure your audit report is uploaded before the deadline."
-action_command_hi:  "अपने वित्तीय विवरणों की तुरंत समीक्षा करें और अपने CA के साथ समन्वय करें ताकि समय सीमा से पहले audit report अपलोड हो सके।"
+action_command_en:  "Review your financial statements immediately and coordinate with a qualified tax professional to ensure your audit report is uploaded before the deadline."
+action_command_hi:  "अपने वित्तीय विवरणों की तुरंत समीक्षा करें और योग्य कर विशेषज्ञ के साथ समन्वय करें ताकि समय सीमा से पहले audit report अपलोड हो सके।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

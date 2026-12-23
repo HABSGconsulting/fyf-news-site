@@ -28,7 +28,7 @@ who_affected_hi:    "केंद्र सरकार के कर्मच�
 what_changes_en:    "The government is shifting its focus toward the wider economy when planning future pay revisions."
 what_changes_hi:    "सरकार भविष्य के वेतन संशोधन की योजना बनाते समय व्यापक अर्थव्यवस्था पर अधिक ध्यान केंद्रित कर रही है।"
 action_command_en:  "Keep track of official government announcements regarding the terms of reference for the 8th Pay Commission."
-action_command_hi:  "आठवें वेतन आयोग के संदर्भ की शर्तों के बारे में आधिकारिक सरकारी घोषणाओं पर नज़र रखें।"
+action_command_hi:  "आठवें वेतन आयोग के संदर्भ की शर्तों के बारे में आधिकारिक सरकारी घोषणाओं पर नजर रखें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "The government is preparing for the 8th Pay Commission. Unlike previous versions, the new terms of reference place a stronger focus on the health of the broader economy. This approach aims to balance employee needs with national fiscal stability."
@@ -64,7 +64,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "New context regarding the 8th Pay Commission."
   actionability_score:     0
-  actionability_reasoning: "Good to know for financial planning."
+  actionability_reasoning: "Good to know for money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

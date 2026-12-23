@@ -22,7 +22,7 @@ concept_difficulty: "beginner"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "IPO अलॉटमेंट का इंतज़ार खत्म! Elevate, Swastika और ArMee का स्टेटस चेक करने का तरीका यहाँ देखें।"
+whatsapp_caption: "IPO अलॉटमेंट का इंतजार खत्म! Elevate, Swastika और ArMee का स्टेटस चेक करने का तरीका यहाँ देखें।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Investors who applied for the Elevate Campuses, Swastika Infra, or ArMee Infotech IPOs."

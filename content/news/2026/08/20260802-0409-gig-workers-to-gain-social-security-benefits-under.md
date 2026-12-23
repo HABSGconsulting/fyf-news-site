@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Policy implementation is pending, making this a medium-term structural shift."
   materiality_score:       1
-  materiality_reasoning:   "Social security access directly impacts financial planning and retirement readiness for millions."
+  materiality_reasoning:   "Social security access directly impacts money planning and retirement readiness for millions."
   surprise_score:          1
   surprise_reasoning:      "Government reaffirmation of labour code implementation provides policy clarity."
   actionability_score:     1

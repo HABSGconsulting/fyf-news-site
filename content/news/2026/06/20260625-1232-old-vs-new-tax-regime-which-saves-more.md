@@ -48,7 +48,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for all salaried taxpayers."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for ongoing tax planning for the financial year."
+  immediacy_reasoning:     "Relevant for ongoing tax preparation for the financial year."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on take-home pay and tax liability."
   surprise_score:          0

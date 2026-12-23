@@ -30,7 +30,7 @@ who_affected_hi:    "वे वेतनभोगी टैक्सपेयर
 what_changes_en:    "The ITAT deleted a ₹26 lakh penalty, acknowledging that accepting cash advances for genuine debt repayment constitutes reasonable cause."
 what_changes_hi:    "ITAT ने ₹26 लाख की पेनल्टी को हटा दिया है, यह मानते हुए कि होम लोन चुकाने के लिए कैश एडवांस लेना एक वैध कारण है।"
 action_command_en:  "Maintain clear documentation of your home loan repayment schedule and the purpose of any cash received during property transactions."
-action_command_hi:  "अपने होम लोन के रीपेमेंट शेड्यूल और प्रॉपर्टी ट्रांजैक्शन के दौरान प्राप्त किसी भी कैश के उद्देश्य के दस्तावेज़ सुरक्षित रखें।"
+action_command_hi:  "अपने होम लोन के रीपेमेंट शेड्यूल और प्रॉपर्टी ट्रांजैक्शन के दौरान प्राप्त किसी भी कैश के उद्देश्य के दस्तावेज सुरक्षित रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

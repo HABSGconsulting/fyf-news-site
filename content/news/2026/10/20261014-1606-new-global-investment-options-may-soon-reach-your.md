@@ -30,7 +30,7 @@ who_affected_hi:    "यह विकास मुख्य रूप से उ
 what_changes_en:    "The NSE IX-LSE partnership aims to facilitate the listing of global ETFs in GIFT City, potentially expanding your access to international markets."
 what_changes_hi:    "NSE IX और LSE के बीच हुई साझेदारी का उद्देश्य GIFT City में वैश्विक ETF को सूचीबद्ध करना है, जिससे अंतरराष्ट्रीय बाजारों तक आपकी पहुंच बढ़ सकती है।"
 action_command_en:  "Keep track of future product launches in GIFT City to evaluate if international ETFs align with your long-term asset allocation strategy."
-action_command_hi:  "GIFT City में भविष्य में आने वाले उत्पादों पर नज़र रखें ताकि यह मूल्यांकन कर सकें कि क्या अंतरराष्ट्रीय ETF आपकी दीर्घकालिक निवेश रणनीति के अनुकूल हैं।"
+action_command_hi:  "GIFT City में भविष्य में आने वाले उत्पादों पर नजर रखें ताकि यह मूल्यांकन कर सकें कि क्या अंतरराष्ट्रीय ETF आपकी दीर्घकालिक निवेश रणनीति के अनुकूल हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

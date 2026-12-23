@@ -3,7 +3,7 @@
 title:           "FD rates are rising: Lock in higher yields on your savings now"
 title_hi:        "FD पर बढ़ रही हैं ब्याज दरें: अपनी बचत पर बेहतर रिटर्न लॉक करें"
 date:            2026-11-13T22:53:03+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

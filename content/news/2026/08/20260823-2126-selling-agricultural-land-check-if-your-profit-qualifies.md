@@ -26,11 +26,11 @@ whatsapp_caption: "Selling agricultural land? Don't miss out on potential tax ex
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Business owners and investors planning to sell agricultural land assets."
-who_affected_hi:    "वे बिज़नेस ओनर और निवेशक जो कृषि भूमि बेचने की योजना बना रहे हैं।"
+who_affected_hi:    "वे बिजनेस ओनर और निवेशक जो कृषि भूमि बेचने की योजना बना रहे हैं।"
 what_changes_en:    "Agricultural land is exempt from capital gains tax unless it falls within specific urban limits defined by the Income Tax Act."
 what_changes_hi:    "कृषि भूमि पर capital gains tax तब तक नहीं लगता जब तक वह Income Tax Act द्वारा निर्धारित शहरी सीमाओं के भीतर न हो।"
-action_command_en:  "Consult your tax advisor to verify the land's urban classification and explore Section 54F reinvestment options before finalizing the sale."
-action_command_hi:  "बिक्री को अंतिम रूप देने से पहले अपने टैक्स सलाहकार से भूमि के शहरी वर्गीकरण की जांच करें और Section 54F के तहत निवेश के विकल्पों पर विचार करें।"
+action_command_en:  "Consult your tax professional to verify the land's urban classification and explore Section 54F reinvestment options before finalizing the sale."
+action_command_hi:  "बिक्री को अंतिम रूप देने से पहले अपने कर विशेषज्ञ से भूमि के शहरी वर्गीकरण की जांच करें और Section 54F के तहत निवेश के विकल्पों पर विचार करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax provision interpretation."
   actionability_score:     1
-  actionability_reasoning: "Provides clear guidance for tax planning during asset liquidation."
+  actionability_reasoning: "Provides clear guidance for tax preparation during asset liquidation."
   validation_failed:       false
   validation_warnings:     []
 ---

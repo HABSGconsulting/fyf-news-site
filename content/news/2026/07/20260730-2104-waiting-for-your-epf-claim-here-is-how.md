@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Waiting for your EPF claim? Here is how to track your status"
-title_hi:        "EPF क्लेम का इंतज़ार? यहाँ जानें स्टेटस ट्रैक करने का सही तरीका"
+title_hi:        "EPF क्लेम का इंतजार? यहाँ जानें स्टेटस ट्रैक करने का सही तरीका"
 date:            2026-07-30T21:04:41+05:30
 draft:           false
 content_type:    "news"

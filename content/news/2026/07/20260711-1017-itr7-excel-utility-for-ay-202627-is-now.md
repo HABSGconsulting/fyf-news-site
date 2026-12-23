@@ -48,7 +48,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Relevant only to specific entities filing ITR-7."
   immediacy_score:         2
-  immediacy_reasoning:     "Early release allows for better tax planning."
+  immediacy_reasoning:     "Early release allows for better tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Compliance requirement for trusts and institutions."
   surprise_score:          0

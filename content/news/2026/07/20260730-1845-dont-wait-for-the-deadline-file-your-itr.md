@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Don't wait for the deadline: File your ITR early to avoid stress"
-title_hi:        "डेडलाइन का इंतज़ार न करें: तनाव से बचने के लिए अपना ITR जल्दी फाइल करें"
+title_hi:        "डेडलाइन का इंतजार न करें: तनाव से बचने के लिए अपना ITR जल्दी फाइल करें"
 date:            2026-07-30T18:45:53+05:30
 draft:           false
 content_type:    "news"
@@ -21,7 +21,7 @@ concept_difficulty: "beginner"
 premium:         true
 push_notify:     true
 shareable:       true
-whatsapp_caption: "ITR फाइलिंग का समय आ गया है! पोर्टल की क्षमता बढ़ने के बावजूद, आखिरी तारीख का इंतज़ार न करें। आज ही अपना टैक्स रिटर्न फाइल करें और अंतिम समय की भागदौड़ से बचें।"
+whatsapp_caption: "ITR फाइलिंग का समय आ गया है! पोर्टल की क्षमता बढ़ने के बावजूद, आखिरी तारीख का इंतजार न करें। आज ही अपना टैक्स रिटर्न फाइल करें और अंतिम समय की भागदौड़ से बचें।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "This applies to all salaried taxpayers and business owners required to file annual income tax returns."

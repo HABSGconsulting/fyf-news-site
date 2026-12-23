@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Business owners: Regularise your PF trusts before the December 28 deadline"
-title_hi:        "बिज़नेस मालिकों के लिए: 28 दिसंबर की समय सीमा से पहले अपने PF ट्रस्ट को नियमित करें"
+title_hi:        "बिजनेस मालिकों के लिए: 28 दिसंबर की समय सीमा से पहले अपने PF ट्रस्ट को नियमित करें"
 date:            2026-11-28T20:01:17+05:30
 draft:           false
 content_type:    "news"
@@ -25,7 +25,7 @@ whatsapp_caption: "Attention Business Owners: The EPFO Amnesty Scheme 2026 deadl
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "This scheme specifically targets business owners and HR heads managing private PF trusts."
-who_affected_hi:    "यह योजना विशेष रूप से उन बिज़नेस मालिकों और HR प्रमुखों के लिए है जो प्राइवेट PF ट्रस्ट का प्रबंधन करते हैं।"
+who_affected_hi:    "यह योजना विशेष रूप से उन बिजनेस मालिकों और HR प्रमुखों के लिए है जो प्राइवेट PF ट्रस्ट का प्रबंधन करते हैं।"
 what_changes_en:    "Employers can now regularise past exemption status and correct PF records under this one-time amnesty window."
 what_changes_hi:    "नियोक्ता अब इस वन-टाइम एमनेस्टी स्कीम के तहत अपनी पिछली छूट की स्थिति को नियमित कर सकते हैं और PF रिकॉर्ड्स में सुधार कर सकते हैं।"
 action_command_en:  "Review your current PF trust records immediately and consult your auditor to ensure compliance before the December 28 cutoff."

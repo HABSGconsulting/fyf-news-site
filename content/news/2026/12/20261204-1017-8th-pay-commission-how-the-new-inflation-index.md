@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Base year revision is a significant technical update."
   actionability_score:     1
-  actionability_reasoning: "Helps in financial planning for future salary hikes."
+  actionability_reasoning: "Helps in money planning for future salary hikes."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -51,7 +51,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for all taxpayers receiving gifts or inheritance."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax rules apply to the current financial year; awareness is needed for tax planning."
+  immediacy_reasoning:     "Tax rules apply to the current financial year; awareness is needed for tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Significant tax liability if the threshold is breached, as the entire amount becomes taxable."
   surprise_score:          1

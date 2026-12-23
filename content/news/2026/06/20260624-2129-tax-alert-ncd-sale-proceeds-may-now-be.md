@@ -30,7 +30,7 @@ who_affected_hi:    "वे निवेशक जो सेकेंडरी �
 what_changes_en:    "The ITAT ruled that the accrued interest component in NCD sales is taxable as interest income rather than capital gains."
 what_changes_hi:    "ITAT ने फैसला सुनाया है कि NCD बिक्री में शामिल 'accrued interest' को capital gains के बजाय ब्याज आय माना जाएगा।"
 action_command_en:  "Review your recent NCD sale transactions and consult your tax professional to ensure accurate reporting in your ITR."
-action_command_hi:  "अपने हालिया NCD ट्रांजेक्शन की समीक्षा करें और ITR फाइल करते समय सही टैक्स रिपोर्टिंग के लिए अपने टैक्स सलाहकार से बात करें।"
+action_command_hi:  "अपने हालिया NCD ट्रांजेक्शन की समीक्षा करें और ITR फाइल करते समय सही टैक्स रिपोर्टिंग के लिए अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

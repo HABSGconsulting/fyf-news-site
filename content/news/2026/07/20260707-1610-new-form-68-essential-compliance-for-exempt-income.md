@@ -27,8 +27,8 @@ who_affected_en:    "Specified investment funds managing non-resident investor p
 who_affected_hi:    "अनिवासी निवेशकों के पोर्टफोलियो का प्रबंधन करने वाले विशिष्ट निवेश फंड।"
 what_changes_en:    "The Income-tax Act, 2025, now mandates Form 68 for filing exempt income statements to claim tax benefits."
 what_changes_hi:    "Income-tax Act, 2025 के तहत, टैक्स लाभ का दावा करने के लिए अब Form 68 के माध्यम से छूट प्राप्त आय का विवरण देना अनिवार्य है।"
-action_command_en:  "Consult your tax advisor to verify if your fund structure requires this filing for the current assessment year."
-action_command_hi:  "अपने टैक्स सलाहकार से संपर्क करें और जांचें कि क्या आपके फंड स्ट्रक्चर को इस वर्ष फाइलिंग की आवश्यकता है।"
+action_command_en:  "Consult your tax professional to verify if your fund structure requires this filing for the current assessment year."
+action_command_hi:  "अपने कर विशेषज्ञ से संपर्क करें और जांचें कि क्या आपके फंड स्ट्रक्चर को इस वर्ष फाइलिंग की आवश्यकता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

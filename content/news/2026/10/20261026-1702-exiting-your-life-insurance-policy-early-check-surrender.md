@@ -53,7 +53,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Surrendering policies early often leads to significant capital loss."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Encourages users to check policy documents before acting."
   validation_failed:       false

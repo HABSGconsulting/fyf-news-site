@@ -28,7 +28,7 @@ who_affected_hi:    "महाराष्ट्र के सूखा प्�
 what_changes_en:    "The state government has sought ₹30,221 crore in additional drought relief funds from the Centre."
 what_changes_hi:    "राज्य सरकार ने केंद्र से 30,221 करोड़ रुपये की अतिरिक्त सूखा राहत राशि की मांग की है।"
 action_command_en:  "Keep an eye on local government updates regarding the release and distribution of disaster relief funds."
-action_command_hi:  "आपदा राहत राशि जारी करने और वितरण के बारे में स्थानीय सरकारी घोषणाओं पर नज़र रखें।"
+action_command_hi:  "आपदा राहत राशि जारी करने और वितरण के बारे में स्थानीय सरकारी घोषणाओं पर नजर रखें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "Ahilyanagar, Beed, Solapur, Nanded, and Chhatrapati Sambhajinagar are the most affected districts. These five areas account for 31% of the state's drought-hit farmers. The state government has requested extra financial help from the National Disaster Response Fund to support 304 talukas."

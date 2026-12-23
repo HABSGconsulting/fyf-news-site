@@ -24,7 +24,7 @@ whatsapp_caption: "HDFC BizBlack Metal कार्ड होल्डर्स 
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Business owners and professionals using the HDFC BizBlack Metal credit card for tax payments."
-who_affected_hi:    "वे बिज़नेस ओनर और प्रोफेशनल जो टैक्स भुगतान के लिए HDFC BizBlack Metal क्रेडिट कार्ड का उपयोग करते हैं।"
+who_affected_hi:    "वे बिजनेस ओनर और प्रोफेशनल जो टैक्स भुगतान के लिए HDFC BizBlack Metal क्रेडिट कार्ड का उपयोग करते हैं।"
 what_changes_en:    "Reward points earned on income tax and GST payments will decrease by 40% effective December 21."
 what_changes_hi:    "21 दिसंबर से इनकम टैक्स और GST भुगतान पर मिलने वाले रिवॉर्ड पॉइंट्स में 40% की कमी हो जाएगी।"
 action_command_en:  "Review your payment strategy for upcoming tax liabilities to determine if this card remains your most rewarding option."

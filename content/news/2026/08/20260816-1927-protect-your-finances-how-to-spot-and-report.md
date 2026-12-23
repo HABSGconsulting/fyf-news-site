@@ -31,7 +31,7 @@ who_affected_hi:    "ऑनलाइन रिटर्न फाइल कर�
 what_changes_en:    "Scammers are using sophisticated fake websites and emails to steal sensitive PAN and Aadhaar details from unsuspecting taxpayers."
 what_changes_hi:    "स्कैमर्स नकली वेबसाइटों और ईमेल का उपयोग करके करदाताओं से PAN और Aadhaar जैसी संवेदनशील जानकारी चुरा रहे हैं।"
 action_command_en:  "Verify the sender's email domain and always access the official Income Tax portal directly via your browser instead of clicking links."
-action_command_hi:  "ईमेल भेजने वाले के डोमेन की जांच करें और किसी भी लिंक पर क्लिक करने के बजाय हमेशा ब्राउज़र के जरिए सीधे आधिकारिक Income Tax पोर्टल का उपयोग करें।"
+action_command_hi:  "ईमेल भेजने वाले के डोमेन की जांच करें और किसी भी लिंक पर क्लिक करने के बजाय हमेशा ब्राउजर के जरिए सीधे आधिकारिक Income Tax पोर्टल का उपयोग करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

@@ -30,7 +30,7 @@ who_affected_hi:    "REITs और InvITs में निवेश करने 
 what_changes_en:    "SEBI now allows these trusts to issue foreign currency denominated depository receipts via GIFT City."
 what_changes_hi:    "SEBI ने अब इन ट्रस्टों को GIFT City के माध्यम से विदेशी मुद्रा में डिपॉजिटरी रसीदें जारी करने की अनुमति दी है।"
 action_command_en:  "Monitor how your existing REIT/InvIT holdings plan to utilize this new capital-raising route."
-action_command_hi:  "नज़र रखें कि आपके मौजूदा REIT/InvIT होल्डिंग्स इस नए पूंजी जुटाने के तरीके का उपयोग कैसे करते हैं।"
+action_command_hi:  "नजर रखें कि आपके मौजूदा REIT/InvIT होल्डिंग्स इस नए पूंजी जुटाने के तरीके का उपयोग कैसे करते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

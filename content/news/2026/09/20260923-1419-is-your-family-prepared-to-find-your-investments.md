@@ -55,7 +55,7 @@ scoring:
   materiality_score:       1
   materiality_reasoning:   "Crucial for asset legacy."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Encourages better organization of assets."
   validation_failed:       false

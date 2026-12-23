@@ -29,7 +29,7 @@ who_affected_hi:    "वे खुदरा निवेशक जो पार�
 what_changes_en:    "SEBI is drafting new rules to expand distributor categories and improve retail access to privately placed bonds."
 what_changes_hi:    "SEBI वितरक श्रेणियों का विस्तार करने और निजी तौर पर रखे गए बॉन्ड तक खुदरा पहुंच में सुधार के लिए नए नियम बना रहा है।"
 action_command_en:  "Monitor upcoming SEBI circulars to understand how new distribution channels might lower your entry costs for bond investments."
-action_command_hi:  "आगामी SEBI सर्कुलर पर नज़र रखें ताकि यह समझ सकें कि नए वितरण चैनल बॉन्ड निवेश के लिए आपकी लागत को कैसे कम कर सकते हैं।"
+action_command_hi:  "आगामी SEBI सर्कुलर पर नजर रखें ताकि यह समझ सकें कि नए वितरण चैनल बॉन्ड निवेश के लिए आपकी लागत को कैसे कम कर सकते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

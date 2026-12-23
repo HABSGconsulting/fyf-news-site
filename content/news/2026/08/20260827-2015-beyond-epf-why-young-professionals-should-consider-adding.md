@@ -54,7 +54,7 @@ scoring:
   materiality_score:       1
   materiality_reasoning:   "NPS offers tax benefits and diversification but is not a life-altering event."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Encourages young investors to evaluate their retirement corpus."
   validation_failed:       false

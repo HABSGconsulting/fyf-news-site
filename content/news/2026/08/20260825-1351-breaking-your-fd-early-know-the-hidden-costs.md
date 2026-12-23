@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "Immediate liquidity needs often trigger FD breaks."
   materiality_score:       2
-  materiality_reasoning:   "Premature withdrawal impacts interest yield and tax planning."
+  materiality_reasoning:   "Premature withdrawal impacts interest yield and tax preparation."
   surprise_score:          0
   surprise_reasoning:      "Standard banking practice."
   actionability_score:     2

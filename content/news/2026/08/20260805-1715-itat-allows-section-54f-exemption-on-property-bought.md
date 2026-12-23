@@ -29,8 +29,8 @@ who_affected_en:    "Investors planning to reinvest LTCG into residential proper
 who_affected_hi:    "वे निवेशक जो LTCG को आवासीय संपत्ति में पुनर्निवेश करने की योजना बना रहे हैं।"
 what_changes_en:    "The Mumbai ITAT ruled that purchasing property from a spouse is eligible for Section 54F tax exemption if the transaction is genuine."
 what_changes_hi:    "मुंबई ITAT ने फैसला सुनाया है कि यदि लेनदेन वास्तविक है, तो जीवनसाथी से खरीदी गई संपत्ति Section 54F टैक्स छूट के लिए पात्र है।"
-action_command_en:  "Consult your tax advisor before executing intra-family property transfers to ensure documentation meets legal standards."
-action_command_hi:  "परिवार के भीतर संपत्ति ट्रांसफर करने से पहले अपने टैक्स सलाहकार से परामर्श करें ताकि यह सुनिश्चित हो सके कि दस्तावेजीकरण कानूनी मानकों को पूरा करता है।"
+action_command_en:  "Consult your tax professional before executing intra-family property transfers to ensure documentation meets legal standards."
+action_command_hi:  "परिवार के भीतर संपत्ति ट्रांसफर करने से पहले अपने कर विशेषज्ञ से परामर्श करें ताकि यह सुनिश्चित हो सके कि दस्तावेजीकरण कानूनी मानकों को पूरा करता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -50,9 +50,9 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Specific tax litigation context."
   immediacy_score:         1
-  immediacy_reasoning:     "Legal precedent for tax planning."
+  immediacy_reasoning:     "Legal precedent for tax preparation."
   materiality_score:       2
-  materiality_reasoning:   "High impact for HNI tax planning."
+  materiality_reasoning:   "High impact for HNI tax preparation."
   surprise_score:          1
   surprise_reasoning:      "Clarifies spouse-to-spouse property transactions."
   actionability_score:     2

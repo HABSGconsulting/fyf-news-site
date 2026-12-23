@@ -50,13 +50,13 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for married tax-paying households managing family finances."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for current tax planning and upcoming filing seasons."
+  immediacy_reasoning:     "Relevant for current tax preparation and upcoming filing seasons."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on tax liability and potential for scrutiny by tax authorities."
   surprise_score:          1
   surprise_reasoning:      "Many taxpayers are unaware of the clubbing provisions under the Income Tax Act."
   actionability_score:     2
-  actionability_reasoning: "Clear need for tax planning adjustments to avoid unintended tax burdens."
+  actionability_reasoning: "Clear need for tax preparation adjustments to avoid unintended tax burdens."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -29,7 +29,7 @@ who_affected_hi:    "एक्टिव ट्रेडर और निवे�
 what_changes_en:    "SEBI proposes that subsidiaries of MIIs must now adopt the same rigorous IT and cybersecurity frameworks as their parent organizations."
 what_changes_hi:    "SEBI ने प्रस्ताव दिया है कि MII की सहायक कंपनियों को अब अपनी पैरेंट कंपनी के समान ही सख्त IT और साइबर सुरक्षा फ्रेमवर्क का पालन करना होगा।"
 action_command_en:  "Monitor for final implementation guidelines to ensure your trading platforms remain compliant and secure."
-action_command_hi:  "अंतिम दिशा-निर्देशों पर नज़र रखें ताकि यह सुनिश्चित हो सके कि आपके ट्रेडिंग प्लेटफॉर्म सुरक्षित और नियमों के अनुरूप बने रहें।"
+action_command_hi:  "अंतिम दिशा-निर्देशों पर नजर रखें ताकि यह सुनिश्चित हो सके कि आपके ट्रेडिंग प्लेटफॉर्म सुरक्षित और नियमों के अनुरूप बने रहें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

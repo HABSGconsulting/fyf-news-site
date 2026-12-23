@@ -47,7 +47,7 @@
     <div class="nd-edition-copy">
       <div class="nd-edition-meta-row">
         <span class="nd-kicker">{{ if $isHindi }}पॉलिसी और नियामक डेस्क{{ else }}Policy &amp; Regulatory Desk{{ end }}</span>
-        <a class="nd-switch-desk-pill" href="{{ if $isHindi }}/hi/{{ else }}/{{ end }}">{{ if $isHindi }}← न्यूज़ डेस्क{{ else }}← News Desk{{ end }}</a>
+        <a class="nd-switch-desk-pill" href="{{ if $isHindi }}/hi/{{ else }}/{{ end }}">{{ if $isHindi }}← न्यूज डेस्क{{ else }}← News Desk{{ end }}</a>
       </div>
       <h1>{{ if $isHindi }}नीतिगत और नियामक निर्णय — स्पष्ट निवेशक संदर्भ के साथ{{ else }}Government &amp; regulatory decisions in plain investor context.{{ end }}</h1>
       <p class="nd-lead">{{ if $isHindi }}शीर्ष 3 प्रमुख नीतिगत निर्णय ऊपर, दिन के अन्य निर्णय संदर्भ-प्रभाव-दिशा के साथ नीचे, और पिछले 2 दिन रेटिंग क्रम में।{{ else }}Three rotating lead policy briefs at the top, the rest of the day’s decisions with context, mechanism, and outlook below, and the previous two days stepped by relevance.{{ end }}</p>
@@ -136,7 +136,7 @@
   <!-- Empty State -->
   <div class="nd-empty" id="polEditionEmpty" style="display:none">
     <p>{{ if $isHindi }}यहाँ अभी कोई नीतिगत निर्णय नहीं है।{{ else }}No policy briefs here yet.{{ end }}</p>
-    <button type="button" class="nd-btn nd-btn--ghost" id="polResetBtn">{{ if $isHindi }}फ़िल्टर रीसेट करें{{ else }}Reset Filters{{ end }}</button>
+    <button type="button" class="nd-btn nd-btn--ghost" id="polResetBtn">{{ if $isHindi }}फिल्टर रीसेट करें{{ else }}Reset Filters{{ end }}</button>
   </div>
 
   <!-- TIER 3: Previous 2 Days — Decision Type Left + Ascending Relevance Pyramid -->

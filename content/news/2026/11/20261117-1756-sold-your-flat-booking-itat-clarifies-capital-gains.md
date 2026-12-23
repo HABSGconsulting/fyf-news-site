@@ -28,8 +28,8 @@ who_affected_en:    "Homebuyers who sold their property booking rights before ta
 who_affected_hi:    "वे घर खरीदार जिन्होंने पजेशन लेने से पहले अपनी प्रॉपर्टी बुकिंग के अधिकार बेच दिए हैं."
 what_changes_en:    "The ITAT ruled that property allotment rights qualify as a capital asset, making the sale proceeds subject to capital gains tax."
 what_changes_hi:    "ITAT ने फैसला सुनाया है कि प्रॉपर्टी अलॉटमेंट राइट्स एक कैपिटल एसेट हैं, इसलिए इनकी बिक्री से होने वाली आय पर कैपिटल गेन्स टैक्स लगेगा."
-action_command_en:  "Consult your tax advisor to correctly report the sale of booking rights in your ITR to avoid scrutiny."
-action_command_hi:  "अपने टैक्स सलाहकार से बात करें ताकि आप ITR में बुकिंग राइट्स की बिक्री को सही ढंग से दिखा सकें और किसी भी जांच से बच सकें."
+action_command_en:  "Consult your tax professional to correctly report the sale of booking rights in your ITR to avoid scrutiny."
+action_command_hi:  "अपने कर विशेषज्ञ से बात करें ताकि आप ITR में बुकिंग राइट्स की बिक्री को सही ढंग से दिखा सकें और किसी भी जांच से बच सकें."
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

@@ -30,7 +30,7 @@ who_affected_hi:    "हर परिवार जो रसोई का बज
 what_changes_en:    "The government has collected 1.20 lakh tonnes of onions and released 42,807 tonnes to stabilize prices."
 what_changes_hi:    "सरकार ने 1.20 लाख टन प्याज जमा किया है और कीमतों को स्थिर रखने के लिए 42,807 टन जारी किया है।"
 action_command_en:  "Keep an eye on local market prices to understand if government interventions are helping stabilize your grocery costs."
-action_command_hi:  "अपने स्थानीय बाजार में प्याज की कीमतों पर नज़र रखें ताकि समझ सकें कि सरकारी प्रयासों का असर आपकी रसोई पर क्या हो रहा है।"
+action_command_hi:  "अपने स्थानीय बाजार में प्याज की कीमतों पर नजर रखें ताकि समझ सकें कि सरकारी प्रयासों का असर आपकी रसोई पर क्या हो रहा है।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "The government set a target to store 2 lakh tonnes of onions for the 2026-27 period. So far, they have collected 1.20 lakh tonnes. They have released 42,807 tonnes across 25 states and union territories to manage supply."

@@ -30,7 +30,7 @@ who_affected_hi:    "परिवार और व्यक्ति जो ब�
 what_changes_en:    "Unlimited sum insured removes the fixed monetary ceiling on hospitalisation claims, but specific sub-limits and exclusions still apply."
 what_changes_hi:    "अनलिमिटेड सम इंश्योर्ड अस्पताल में भर्ती होने के दावों पर एक निश्चित मौद्रिक सीमा को हटा देता है, लेकिन विशिष्ट सब-लिमिट और बहिष्करण अभी भी लागू होते हैं।"
 action_command_en:  "Check your policy document for sub-limits on room rent or specific treatments, even if your sum insured is marked as 'unlimited'."
-action_command_hi:  "अपने पॉलिसी दस्तावेज़ में रूम रेंट या विशिष्ट उपचारों पर सब-लिमिट की जाँच करें, भले ही आपका सम इंश्योर्ड 'अनलिमिटेड' के रूप में चिह्नित हो।"
+action_command_hi:  "अपने पॉलिसी दस्तावेज में रूम रेंट या विशिष्ट उपचारों पर सब-लिमिट की जाँच करें, भले ही आपका सम इंश्योर्ड 'अनलिमिटेड' के रूप में चिह्नित हो।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "General awareness topic, not time-bound."
   materiality_score:       2
-  materiality_reasoning:   "Impacts financial planning and emergency fund protection."
+  materiality_reasoning:   "Impacts money planning and emergency fund protection."
   surprise_score:          0
   surprise_reasoning:      "Standard educational content."
   actionability_score:     1

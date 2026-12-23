@@ -20,7 +20,7 @@ concept_difficulty: "beginner"
 premium:         true
 push_notify:     true
 shareable:       true
-whatsapp_caption: "SBI होम लोन की दरें बढ़ीं। अपनी नई EMI चेक करें और वित्तीय योजना बनाएं।"
+whatsapp_caption: "SBI होम लोन की दरें बढ़ीं। अपनी नई EMI चेक करें और धन की योजना बनाएं।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Existing SBI home loan borrowers on floating interest rate plans."

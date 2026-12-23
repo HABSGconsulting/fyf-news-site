@@ -24,11 +24,11 @@ whatsapp_caption: "8th Pay Commission: क्या अब हर 5 साल �
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Central government employees and pensioners tracking potential changes to their income structure."
-who_affected_hi:    "केंद्र सरकार के कर्मचारी और पेंशनभोगी जो अपनी आय संरचना में संभावित बदलावों पर नज़र रख रहे हैं।"
+who_affected_hi:    "केंद्र सरकार के कर्मचारी और पेंशनभोगी जो अपनी आय संरचना में संभावित बदलावों पर नजर रख रहे हैं।"
 what_changes_en:    "Employee unions are proposing a shift from the current 10-year salary revision cycle to a 5-year cycle."
 what_changes_hi:    "कर्मचारी संघ वर्तमान 10-वर्षीय वेतन संशोधन चक्र को 5-वर्षीय चक्र में बदलने का प्रस्ताव दे रहे हैं।"
-action_command_en:  "Continue your current financial planning while keeping an eye on official government notifications regarding the commission's timeline."
-action_command_hi:  "अपनी वर्तमान financial planning जारी रखें और आयोग की समय-सीमा के बारे में आधिकारिक सरकारी अधिसूचनाओं पर नज़र रखें।"
+action_command_en:  "Continue your finances while keeping an eye on official government notifications regarding the commission's timeline."
+action_command_hi:  "अपनी वर्तमान money planning जारी रखें और आयोग की समय-सीमा के बारे में आधिकारिक सरकारी अधिसूचनाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

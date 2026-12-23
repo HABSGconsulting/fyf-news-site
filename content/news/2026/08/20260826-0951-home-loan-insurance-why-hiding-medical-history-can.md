@@ -47,7 +47,7 @@ scoring:
   gate_action:             "Impact post + Premium"
   editorial_impact_score:  8
   reach_score:             2
-  reach_reasoning:         "Critical financial planning advice for all loan holders."
+  reach_reasoning:         "Critical money planning advice for all loan holders."
   immediacy_score:         1
   immediacy_reasoning:     "Educational, requires long-term awareness."
   materiality_score:       2

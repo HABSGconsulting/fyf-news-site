@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard regulatory compliance information."
   actionability_score:     1
-  actionability_reasoning: "Prompts users to review documentation and tax planning."
+  actionability_reasoning: "Prompts users to review documentation and tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

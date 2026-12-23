@@ -26,7 +26,7 @@ whatsapp_caption: "बाजार में आज गिरावट: Sensex 1
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Equity investors tracking Nifty and Sensex movements."
-who_affected_hi:    "Nifty और Sensex की चाल पर नज़र रखने वाले इक्विटी निवेशक।"
+who_affected_hi:    "Nifty और Sensex की चाल पर नजर रखने वाले इक्विटी निवेशक।"
 what_changes_en:    "Markets fell as Nifty slipped below 24,450, driven by weakness in Tata Group stocks and rising oil prices."
 what_changes_hi:    "टाटा ग्रुप के शेयरों में कमजोरी और कच्चे तेल की बढ़ती कीमतों के कारण Nifty 24,450 के नीचे फिसल गया है।"
 action_command_en:  "Avoid panic selling; focus on the long-term fundamentals of your core portfolio holdings."

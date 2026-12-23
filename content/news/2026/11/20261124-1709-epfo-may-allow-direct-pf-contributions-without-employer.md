@@ -30,7 +30,7 @@ who_affected_hi:    "वे वेतनभोगी कर्मचारी �
 what_changes_en:    "The proposal allows voluntary PF deposits directly via UAN, potentially enabling third-party contributions like tips for gig workers."
 what_changes_hi:    "यह प्रस्ताव UAN के माध्यम से सीधे स्वैच्छिक PF जमा करने की अनुमति देता है, जिससे गिग वर्कर के लिए टिप्स जैसी राशि भी जमा करना संभव होगा।"
 action_command_en:  "Monitor official EPFO notifications to understand how this might integrate with your existing retirement savings strategy."
-action_command_hi:  "आधिकारिक EPFO नोटिफिकेशन पर नज़र रखें ताकि यह समझ सकें कि यह आपकी रिटायरमेंट बचत योजना के साथ कैसे जुड़ सकता है।"
+action_command_hi:  "आधिकारिक EPFO नोटिफिकेशन पर नजर रखें ताकि यह समझ सकें कि यह आपकी रिटायरमेंट बचत योजना के साथ कैसे जुड़ सकता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

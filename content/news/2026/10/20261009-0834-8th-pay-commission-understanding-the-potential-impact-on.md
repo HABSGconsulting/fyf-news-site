@@ -24,11 +24,11 @@ whatsapp_caption: "8th Pay Commission update: How fitment factors impact your ta
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "This is relevant for government employees tracking potential salary revisions."
-who_affected_hi:    "यह उन सरकारी कर्मचारियों के लिए प्रासंगिक है जो संभावित वेतन संशोधन पर नज़र रख रहे हैं।"
+who_affected_hi:    "यह उन सरकारी कर्मचारियों के लिए प्रासंगिक है जो संभावित वेतन संशोधन पर नजर रख रहे हैं।"
 what_changes_en:    "A shift between 3.833x and 4x fitment factors creates a Rs 3,006 monthly gap in basic pay for Level 1 employees."
 what_changes_hi:    "3.833x और 4x फिटमेंट फैक्टर के बीच का अंतर लेवल 1 कर्मचारियों की बेसिक सैलरी में 3,006 रुपये का मासिक अंतर पैदा करता है।"
 action_command_en:  "Wait for the official government notification before adjusting your long-term financial commitments or SIP amounts."
-action_command_hi:  "अपने लॉन्ग-टर्म फाइनेंशियल कमिटमेंट्स या SIP राशि में बदलाव करने से पहले आधिकारिक सरकारी नोटिफिकेशन का इंतज़ार करें।"
+action_command_hi:  "अपने लॉन्ग-टर्म फाइनेंशियल कमिटमेंट्स या SIP राशि में बदलाव करने से पहले आधिकारिक सरकारी नोटिफिकेशन का इंतजार करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Ongoing negotiation process."
   actionability_score:     1
-  actionability_reasoning: "Helps in financial planning for future cash flows."
+  actionability_reasoning: "Helps in money planning for future cash flows."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -40,7 +40,7 @@ Higher gross income often leads to higher tax brackets, reducing the net benefit
 
 ## Why this matters
 
-Understanding the impact of taxes on take-home pay helps in realistic financial planning.
+Understanding the impact of taxes on take-home pay helps in realistic money planning.
 
 ## What you can do
 

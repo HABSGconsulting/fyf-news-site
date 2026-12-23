@@ -48,9 +48,9 @@ scoring:
   gate_action:             "Impact post + Premium + Blog"
   editorial_impact_score:  9
   reach_score:             2
-  reach_reasoning:         "High relevance for salaried taxpayers during tax planning season."
+  reach_reasoning:         "High relevance for salaried taxpayers during tax preparation season."
   immediacy_score:         2
-  immediacy_reasoning:     "Tax liability awareness is critical for financial planning."
+  immediacy_reasoning:     "Tax liability awareness is critical for money planning."
   materiality_score:       2
   materiality_reasoning:   "Misunderstanding tax slabs can lead to unexpected tax demands."
   surprise_score:          1

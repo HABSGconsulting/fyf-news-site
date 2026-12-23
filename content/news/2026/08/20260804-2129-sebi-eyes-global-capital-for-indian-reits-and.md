@@ -29,7 +29,7 @@ who_affected_hi:    "रियल एस्टेट और इंफ्रा�
 what_changes_en:    "SEBI has proposed allowing depository receipts against REITs and InvITs to facilitate easier access for foreign investors."
 what_changes_hi:    "SEBI ने विदेशी निवेशकों के लिए REITs और InvITs में निवेश आसान बनाने हेतु डिपॉजिटरी रिसीट्स जारी करने का प्रस्ताव रखा है।"
 action_command_en:  "Monitor the final notification from SEBI to understand how increased foreign participation might impact liquidity and valuation of your holdings."
-action_command_hi:  "SEBI की अंतिम अधिसूचना पर नज़र रखें ताकि यह समझ सकें कि विदेशी निवेश बढ़ने से आपके पोर्टफोलियो की लिक्विडिटी पर क्या असर पड़ेगा।"
+action_command_hi:  "SEBI की अंतिम अधिसूचना पर नजर रखें ताकि यह समझ सकें कि विदेशी निवेश बढ़ने से आपके पोर्टफोलियो की लिक्विडिटी पर क्या असर पड़ेगा।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

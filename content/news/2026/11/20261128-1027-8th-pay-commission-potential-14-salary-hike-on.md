@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Market speculation on 8th Pay Commission is ongoing."
   actionability_score:     1
-  actionability_reasoning: "Allows for long-term financial planning and debt management."
+  actionability_reasoning: "Allows for long-term money planning and debt management."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -50,11 +50,11 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Discussions are ongoing; implementation is a future event."
   materiality_score:       1
-  materiality_reasoning:   "Impacts disposable income and tax planning for a specific segment."
+  materiality_reasoning:   "Impacts disposable income and tax preparation for a specific segment."
   surprise_score:          0
   surprise_reasoning:      "Pay commission expectations are a cyclical event."
   actionability_score:     1
-  actionability_reasoning: "Allows for early financial planning regarding potential surplus income."
+  actionability_reasoning: "Allows for early money planning regarding potential surplus income."
   validation_failed:       false
   validation_warnings:     []
 ---

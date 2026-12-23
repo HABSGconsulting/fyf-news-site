@@ -22,7 +22,7 @@ concept_difficulty: "intermediate"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Are you a government retiree? The 8th Pay Commission terms are currently under scrutiny regarding pension revisions. Stay updated on your financial planning."
+whatsapp_caption: "Are you a government retiree? The 8th Pay Commission terms are currently under scrutiny regarding pension revisions. Stay updated on your finances."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Existing government retirees and those planning for retirement are directly impacted by these terms."
@@ -52,11 +52,11 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Ongoing policy discourse regarding the 8th Pay Commission."
   materiality_score:       1
-  materiality_reasoning:   "Pension revision directly impacts the monthly cash flow and financial planning of retirees."
+  materiality_reasoning:   "Pension revision directly impacts the monthly cash flow and money planning of retirees."
   surprise_score:          1
   surprise_reasoning:      "The exclusion of existing pensioners from the current ToR is a point of contention."
   actionability_score:     1
-  actionability_reasoning: "Retirees need to adjust their financial planning based on potential income changes."
+  actionability_reasoning: "Retirees need to adjust their finances based on potential income changes."
   validation_failed:       false
   validation_warnings:     []
 ---

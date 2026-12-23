@@ -28,8 +28,8 @@ who_affected_en:    "Taxpayers who sold inherited property and incurred a capita
 who_affected_hi:    "वे करदाता जिन्होंने विरासत में मिली प्रॉपर्टी बेची है और उन्हें कैपिटल लॉस हुआ है।"
 what_changes_en:    "You can carry forward capital losses to offset future gains if reported correctly in your ITR-2 filing."
 what_changes_hi:    "यदि आप ITR-2 में सही तरीके से रिपोर्ट करते हैं, तो आप भविष्य के मुनाफे के खिलाफ इस कैपिटल लॉस को सेट-ऑफ करने के लिए कैरी-फॉरवर्ड कर सकते हैं।"
-action_command_en:  "Consult your tax advisor to ensure your capital loss calculation and carry-forward documentation meet Income Tax Act requirements."
-action_command_hi:  "अपने टैक्स सलाहकार से परामर्श करें ताकि यह सुनिश्चित हो सके कि आपका कैपिटल लॉस कैलकुलेशन और कैरी-फॉरवर्ड डॉक्यूमेंटेशन इनकम टैक्स एक्ट की शर्तों के अनुरूप है।"
+action_command_en:  "Consult your tax professional to ensure your capital loss calculation and carry-forward documentation meet Income Tax Act requirements."
+action_command_hi:  "अपने कर विशेषज्ञ से परामर्श करें ताकि यह सुनिश्चित हो सके कि आपका कैपिटल लॉस कैलकुलेशन और कैरी-फॉरवर्ड डॉक्यूमेंटेशन इनकम टैक्स एक्ट की शर्तों के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

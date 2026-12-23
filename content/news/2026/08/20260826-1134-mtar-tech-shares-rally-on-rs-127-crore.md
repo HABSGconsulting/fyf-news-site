@@ -28,7 +28,7 @@ who_affected_hi:    "प्रिसिजन इंजीनियरिंग 
 what_changes_en:    "The company secured a Rs 127 crore order, pushing its civil nuclear order book above Rs 775 crore."
 what_changes_hi:    "कंपनी को 127 करोड़ रुपये का ऑर्डर मिला है, जिससे इसका सिविल न्यूक्लियर ऑर्डर बुक 775 करोड़ रुपये के पार पहुँच गया है।"
 action_command_en:  "Monitor the company's execution capabilities and revenue growth targets for FY27."
-action_command_hi:  "कंपनी की निष्पादन क्षमता और FY27 के लिए राजस्व वृद्धि के लक्ष्यों पर नज़र रखें।"
+action_command_hi:  "कंपनी की निष्पादन क्षमता और FY27 के लिए राजस्व वृद्धि के लक्ष्यों पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          ""

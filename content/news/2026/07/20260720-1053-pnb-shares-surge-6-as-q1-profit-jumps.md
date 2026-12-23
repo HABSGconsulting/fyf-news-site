@@ -25,7 +25,7 @@ whatsapp_caption: "Stock Alert: PNB rallies 6% after stellar Q1 results beating 
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Investors holding Punjab National Bank shares or those tracking PSU banking stocks."
-who_affected_hi:    "पंजाब नेशनल बैंक के शेयर रखने वाले या PSU बैंकिंग शेयरों पर नज़र रखने वाले निवेशक।"
+who_affected_hi:    "पंजाब नेशनल बैंक के शेयर रखने वाले या PSU बैंकिंग शेयरों पर नजर रखने वाले निवेशक।"
 what_changes_en:    "The bank reported a 214% YoY profit increase, leading to a 6% rise in share price."
 what_changes_hi:    "बैंक ने साल-दर-साल 214% मुनाफे की वृद्धि दर्ज की है, जिससे शेयर की कीमत में 6% की बढ़ोतरी हुई है।"
 action_command_en:  "Check if your current exposure to PSU banks exceeds your risk limits following this sharp rally."

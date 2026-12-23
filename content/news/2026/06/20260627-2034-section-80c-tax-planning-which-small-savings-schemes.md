@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
-title:           "Section 80C tax planning: Which small savings schemes qualify?"
-title_hi:        "Section 80C टैक्स प्लानिंग: कौन सी स्मॉल सेविंग्स स्कीम्स टैक्स छूट के योग्य हैं?"
+title:           "Section 80C tax preparation: Which small savings schemes qualify?"
+title_hi:        "Section 80C कर की तैयारी: कौन सी स्मॉल सेविंग्स स्कीम्स टैक्स छूट के योग्य हैं?"
 date:            2026-06-27T20:34:04+05:30
 draft:           false
 content_type:    "news"
@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for retail taxpayers planning investments."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for ongoing tax planning."
+  immediacy_reasoning:     "Relevant for ongoing tax preparation."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on tax liability under Section 80C."
   surprise_score:          0

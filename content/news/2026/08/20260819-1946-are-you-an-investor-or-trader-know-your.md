@@ -31,8 +31,8 @@ who_affected_en:    "This affects all active traders and long-term investors man
 who_affected_hi:    "यह सभी सक्रिय ट्रेडर और इक्विटी पोर्टफोलियो रखने वाले लॉन्ग-टर्म निवेशकों के लिए महत्वपूर्ण है।"
 what_changes_en:    "Tax treatment shifts from capital gains to business income if your trading frequency is high, impacting your ITR form selection."
 what_changes_hi:    "यदि आपकी ट्रेडिंग फ्रीक्वेंसी अधिक है, तो टैक्स का दायरा capital gains से बदलकर business income में आ सकता है, जिससे ITR फॉर्म का चयन बदल जाता है।"
-action_command_en:  "Review your transaction volume and consult your tax advisor to confirm if your income should be reported as capital gains or business income."
-action_command_hi:  "अपने ट्रांजैक्शन वॉल्यूम की समीक्षा करें और अपने टैक्स सलाहकार से पुष्टि करें कि आपकी आय को capital gains के रूप में दिखाना है या business income के रूप में।"
+action_command_en:  "Review your transaction volume and consult your tax professional to confirm if your income should be reported as capital gains or business income."
+action_command_hi:  "अपने ट्रांजैक्शन वॉल्यूम की समीक्षा करें और अपने कर विशेषज्ञ से पुष्टि करें कि आपकी आय को capital gains के रूप में दिखाना है या business income के रूप में।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

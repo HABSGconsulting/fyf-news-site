@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax provision, not a new policy change."
   actionability_score:     1
-  actionability_reasoning: "Clear tax planning opportunity for NRIs."
+  actionability_reasoning: "Clear tax preparation opportunity for NRIs."
   validation_failed:       false
   validation_warnings:     []
 ---

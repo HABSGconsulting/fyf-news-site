@@ -28,8 +28,8 @@ who_affected_en:    "Central government employees and pensioners anticipating po
 who_affected_hi:    "केंद्र सरकार के कर्मचारी और पेंशनभोगी जो 1 जनवरी 2026 से संभावित वेतन संशोधन की प्रतीक्षा कर रहे हैं।"
 what_changes_en:    "Implementation may lead to retrospective salary and pension payments, though specific figures depend on the final fitment factor."
 what_changes_hi:    "इसके लागू होने से सैलरी और पेंशन का एरियर मिल सकता है, हालांकि सटीक राशि अंतिम fitment factor पर निर्भर करेगी।"
-action_command_en:  "Avoid factoring potential arrears into your current financial planning until the government officially confirms the implementation details."
-action_command_hi:  "जब तक सरकार आधिकारिक रूप से कार्यान्वयन की पुष्टि नहीं करती, तब तक संभावित एरियर को अपनी वर्तमान वित्तीय योजना में शामिल न करें।"
+action_command_en:  "Avoid factoring potential arrears into your finances until the government officially confirms the implementation details."
+action_command_hi:  "जब तक सरकार आधिकारिक रूप से कार्यान्वयन की पुष्टि नहीं करती, तब तक संभावित एरियर को अपनी वर्तमान धन की योजना में शामिल न करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

@@ -49,13 +49,13 @@ scoring:
   gate_action:             "Impact post"
   editorial_impact_score:  5
   reach_score:             2
-  reach_reasoning:         "High relevance for families looking to secure their financial planning against health shocks."
+  reach_reasoning:         "High relevance for families looking to secure their finances against health shocks."
   immediacy_score:         1
   immediacy_reasoning:     "Not time-sensitive, but essential for long-term financial health."
   materiality_score:       1
   materiality_reasoning:   "Significant impact on personal balance sheets in the event of a medical emergency."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Prompts users to review their existing insurance coverage."
   validation_failed:       false

@@ -29,7 +29,7 @@ who_affected_hi:    "लॉन्ग-टर्म निवेशक जो स�
 what_changes_en:    "The company has initiated the confidential IPO process, with reports suggesting a potential fundraise of up to $1 billion."
 what_changes_hi:    "कंपनी ने गोपनीय तरीके से IPO के लिए आवेदन किया है, रिपोर्ट्स के अनुसार यह $1 बिलियन तक जुटा सकती है।"
 action_command_en:  "Monitor future DRHP filings for details on company financials, debt levels, and growth strategy before considering an investment."
-action_command_hi:  "निवेश का निर्णय लेने से पहले कंपनी के फाइनेंशियल, कर्ज और ग्रोथ स्ट्रैटेजी को समझने के लिए भविष्य में आने वाले DRHP का इंतज़ार करें।"
+action_command_hi:  "निवेश का निर्णय लेने से पहले कंपनी के फाइनेंशियल, कर्ज और ग्रोथ स्ट्रैटेजी को समझने के लिए भविष्य में आने वाले DRHP का इंतजार करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

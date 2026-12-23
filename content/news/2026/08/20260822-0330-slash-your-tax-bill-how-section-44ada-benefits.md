@@ -29,8 +29,8 @@ who_affected_en:    "Freelancers and small business owners earning side income t
 who_affected_hi:    "फ्रीलांसर और छोटे व्यवसायी जो ऐप्स या कंसल्टिंग के जरिए अतिरिक्त आय अर्जित करते हैं।"
 what_changes_en:    "Eligible professionals can declare 50% of their gross receipts as income, significantly reducing their taxable base."
 what_changes_hi:    "पात्र पेशेवर अपनी कुल प्राप्तियों का 50% आय के रूप में घोषित कर सकते हैं, जिससे उनका टैक्सेबल बेस काफी कम हो जाता है।"
-action_command_en:  "Review your annual gross receipts and consult your CA to check if you qualify for Section 44ADA."
-action_command_hi:  "अपनी वार्षिक कुल प्राप्तियों की समीक्षा करें और अपने CA से सलाह लें कि क्या आप Section 44ADA के लिए पात्र हैं।"
+action_command_en:  "Review your annual gross receipts and consult a qualified tax professional to check if you qualify for Section 44ADA."
+action_command_hi:  "अपनी वार्षिक कुल प्राप्तियों की समीक्षा करें और योग्य कर विशेषज्ञ से सलाह लें कि क्या आप Section 44ADA के लिए पात्र हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Standard tax provision, not a new policy change."
   actionability_score:     1
-  actionability_reasoning: "Encourages tax planning and compliance review."
+  actionability_reasoning: "Encourages tax preparation and compliance review."
   validation_failed:       false
   validation_warnings:     []
 ---

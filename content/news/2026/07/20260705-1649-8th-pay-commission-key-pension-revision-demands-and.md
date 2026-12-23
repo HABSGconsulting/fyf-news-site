@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard periodic review process."
   actionability_score:     1
-  actionability_reasoning: "Relevant for financial planning adjustments."
+  actionability_reasoning: "Relevant for money planning adjustments."
   validation_failed:       false
   validation_warnings:     []
 ---

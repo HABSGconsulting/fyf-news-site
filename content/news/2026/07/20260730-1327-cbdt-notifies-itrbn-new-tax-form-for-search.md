@@ -28,8 +28,8 @@ who_affected_en:    "Taxpayers undergoing block assessments due to search and se
 who_affected_hi:    "सर्च और सीजर ऑपरेशंस के कारण ब्लॉक असेसमेंट का सामना कर रहे करदाता।"
 what_changes_en:    "The new ITR-BN form becomes mandatory from April 1, 2026, specifically for reporting undisclosed income in block assessments."
 what_changes_hi:    "नया ITR-BN फॉर्म 1 अप्रैल, 2026 से अनिवार्य होगा, जो विशेष रूप से ब्लॉक असेसमेंट में अघोषित आय की रिपोर्टिंग के लिए है।"
-action_command_en:  "Consult your tax advisor to understand the reporting requirements if you have received a notice under search and seizure provisions."
-action_command_hi:  "यदि आपको सर्च और सीजर प्रावधानों के तहत कोई नोटिस मिला है, तो रिपोर्टिंग आवश्यकताओं को समझने के लिए अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional to understand the reporting requirements if you have received a notice under search and seizure provisions."
+action_command_hi:  "यदि आपको सर्च और सीजर प्रावधानों के तहत कोई नोटिस मिला है, तो रिपोर्टिंग आवश्यकताओं को समझने के लिए अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "New tax form introduction."
   actionability_score:     2
-  actionability_reasoning: "Requires awareness for tax planning and compliance."
+  actionability_reasoning: "Requires awareness for tax preparation and compliance."
   validation_failed:       false
   validation_warnings:     []
 ---

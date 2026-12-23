@@ -29,8 +29,8 @@ who_affected_en:    "Investors planning to transfer equity holdings to family me
 who_affected_hi:    "वे निवेशक जो अपनी इक्विटी होल्डिंग्स को परिवार के सदस्यों या दोस्तों को ट्रांसफर करने की योजना बना रहे हैं।"
 what_changes_en:    "Transfers to close relatives are generally tax-exempt, while gifts to non-relatives exceeding ₹50,000 in a year are treated as taxable income for the recipient."
 what_changes_hi:    "निकट संबंधियों को किए गए ट्रांसफर आमतौर पर टैक्स-फ्री होते हैं, जबकि गैर-संबंधियों को एक वर्ष में ₹50,000 से अधिक के गिफ्ट प्राप्तकर्ता के लिए टैक्सेबल इनकम माने जाते हैं।"
-action_command_en:  "Consult your tax advisor before transferring stocks to ensure you document the relationship correctly and understand the tax impact on the recipient."
-action_command_hi:  "स्टॉक ट्रांसफर करने से पहले अपने टैक्स सलाहकार से बात करें ताकि आप संबंधों का सही दस्तावेजीकरण कर सकें और प्राप्तकर्ता पर टैक्स के प्रभाव को समझ सकें।"
+action_command_en:  "Consult your tax professional before transferring stocks to ensure you document the relationship correctly and understand the tax impact on the recipient."
+action_command_hi:  "स्टॉक ट्रांसफर करने से पहले अपने कर विशेषज्ञ से बात करें ताकि आप संबंधों का सही दस्तावेजीकरण कर सकें और प्राप्तकर्ता पर टैक्स के प्रभाव को समझ सकें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

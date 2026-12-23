@@ -28,8 +28,8 @@ who_affected_en:    "Business owners and investors selling commercial property t
 who_affected_hi:    "व्यावसायिक संपत्ति बेचकर आवासीय इकाइयों में निवेश करने वाले बिजनेस ओनर और निवेशक।"
 what_changes_en:    "The Mumbai ITAT allowed a ₹2.51 crore deduction under Section 54F for investing sale proceeds into two separate residential flats."
 what_changes_hi:    "मुंबई ITAT ने Section 54F के तहत ₹2.51 करोड़ की कटौती की अनुमति दी, जब बिक्री से प्राप्त राशि का निवेश दो अलग-अलग आवासीय फ्लैटों में किया गया।"
-action_command_en:  "Consult your tax advisor to evaluate if your property reinvestment strategy aligns with this recent ITAT ruling."
-action_command_hi:  "अपने टैक्स सलाहकार से चर्चा करें कि क्या आपकी प्रॉपर्टी निवेश रणनीति इस हालिया ITAT फैसले के अनुरूप है।"
+action_command_en:  "Consult your tax professional to evaluate if your property reinvestment strategy aligns with this recent ITAT ruling."
+action_command_hi:  "अपने कर विशेषज्ञ से चर्चा करें कि क्या आपकी प्रॉपर्टी निवेश रणनीति इस हालिया ITAT फैसले के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarifies ambiguity regarding Section 54F exemptions."
   actionability_score:     1
-  actionability_reasoning: "Provides a clear precedent for tax planning."
+  actionability_reasoning: "Provides a clear precedent for tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

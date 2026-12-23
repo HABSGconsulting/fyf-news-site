@@ -29,8 +29,8 @@ who_affected_en:    "Taxpayers holding undisclosed foreign assets or income who 
 who_affected_hi:    "वे टैक्सपेयर्स जिनके पास अघोषित विदेशी संपत्ति या आय है और जिन्होंने इसे पिछले ITR में नहीं दिखाया है।"
 what_changes_en:    "The FAST-DS 2026 scheme allows voluntary disclosure of foreign assets until the December 31 deadline."
 what_changes_hi:    "FAST-DS 2026 स्कीम के तहत 31 दिसंबर की डेडलाइन तक विदेशी संपत्तियों की स्वैच्छिक घोषणा की जा सकती है।"
-action_command_en:  "Consult your tax advisor immediately to verify if your foreign holdings require disclosure under this scheme."
-action_command_hi:  "अपने टैक्स सलाहकार से तुरंत संपर्क करें और जांचें कि क्या आपकी विदेशी होल्डिंग्स को इस स्कीम के तहत घोषित करने की आवश्यकता है।"
+action_command_en:  "Consult your tax professional immediately to verify if your foreign holdings require disclosure under this scheme."
+action_command_hi:  "अपने कर विशेषज्ञ से तुरंत संपर्क करें और जांचें कि क्या आपकी विदेशी होल्डिंग्स को इस स्कीम के तहत घोषित करने की आवश्यकता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"

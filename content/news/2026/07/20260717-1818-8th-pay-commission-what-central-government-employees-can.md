@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Expected administrative process."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning based on potential salary hikes."
+  actionability_reasoning: "Allows for money planning based on potential salary hikes."
   validation_failed:       false
   validation_warnings:     []
 ---

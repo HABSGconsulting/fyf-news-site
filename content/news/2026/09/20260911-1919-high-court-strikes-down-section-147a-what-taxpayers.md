@@ -28,7 +28,7 @@ who_affected_en:    "Taxpayers who have received income tax reassessment notices
 who_affected_hi:    "वे टैक्सपेयर्स जिन्हें इनकम टैक्स रीअसेसमेंट नोटिस मिले हैं।"
 what_changes_en:    "The High Court ruling invalidates certain reassessment procedures, specifically questioning compliance with statutory requirements and the faceless assessment framework."
 what_changes_hi:    "High Court का यह फैसला कुछ रीअसेसमेंट प्रक्रियाओं को अमान्य करता है, विशेष रूप से वैधानिक आवश्यकताओं और faceless assessment ढांचे के अनुपालन पर सवाल उठाता है।"
-action_command_en:  "Consult your tax advisor immediately if you have received a reassessment notice to verify if it adheres to the prescribed legal procedures."
+action_command_en:  "Consult your tax professional immediately if you have received a reassessment notice to verify if it adheres to the prescribed legal procedures."
 action_command_hi:  "यदि आपको रीअसेसमेंट नोटिस मिला है, तो अपने टैक्स एडवाइजर से तुरंत सलाह लें ताकि यह जांचा जा सके कि क्या यह निर्धारित कानूनी प्रक्रियाओं के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────

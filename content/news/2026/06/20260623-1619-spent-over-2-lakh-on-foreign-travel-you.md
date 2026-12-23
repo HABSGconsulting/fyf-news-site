@@ -28,7 +28,7 @@ who_affected_en:    "Salaried taxpayers and business owners who have incurred si
 who_affected_hi:    "वे सैलरीड टैक्सपेयर और बिजनेस ओनर जिन्होंने विदेश यात्रा पर बड़ा खर्च किया है।"
 what_changes_en:    "The Income Tax Department now mandates ITR filing for individuals spending over ₹2 lakh on foreign travel, regardless of taxable income."
 what_changes_hi:    "इनकम टैक्स डिपार्टमेंट ने विदेश यात्रा पर ₹2 लाख से अधिक खर्च करने वाले व्यक्तियों के लिए, चाहे उनकी टैक्सेबल इनकम शून्य ही क्यों न हो, ITR फाइल करना अनिवार्य कर दिया है।"
-action_command_en:  "Review your annual spending and consult your tax advisor to confirm if you meet the mandatory ITR filing criteria."
+action_command_en:  "Review your annual spending and consult your tax professional to confirm if you meet the mandatory ITR filing criteria."
 action_command_hi:  "अपने वार्षिक खर्चों की समीक्षा करें और यह सुनिश्चित करने के लिए अपने टैक्स एडवाइजर से बात करें कि क्या आपको ITR फाइल करना है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────

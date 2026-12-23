@@ -29,8 +29,8 @@ who_affected_en:    "Taxpayers who sold property and missed claiming eligible ex
 who_affected_hi:    "वे करदाता जिन्होंने प्रॉपर्टी बेची है और अपने मूल ITR में पात्र खर्चों का दावा करना छोड़ दिया है।"
 what_changes_en:    "The Mumbai ITAT allowed a taxpayer to claim ₹37.16 lakh in property expenses during reassessment proceedings."
 what_changes_hi:    "मुंबई ITAT ने एक करदाता को पुनर्मूल्यांकन कार्यवाही के दौरान ₹37.16 लाख के प्रॉपर्टी खर्चों का दावा करने की अनुमति दी है।"
-action_command_en:  "Review your past property sale tax filings and consult a CA to evaluate if you can claim missed deductions during ongoing scrutiny."
-action_command_hi:  "अपने पिछले प्रॉपर्टी बिक्री के टैक्स फाइलिंग की समीक्षा करें और किसी CA से सलाह लें कि क्या आप चल रही जांच के दौरान छूटे हुए खर्चों का दावा कर सकते हैं।"
+action_command_en:  "Review your past property sale tax filings and consult a qualified tax professional to evaluate if you can claim missed deductions during ongoing scrutiny."
+action_command_hi:  "अपने पिछले प्रॉपर्टी बिक्री के टैक्स फाइलिंग की समीक्षा करें और योग्य कर विशेषज्ञ से सलाह लें कि क्या आप चल रही जांच के दौरान छूटे हुए खर्चों का दावा कर सकते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

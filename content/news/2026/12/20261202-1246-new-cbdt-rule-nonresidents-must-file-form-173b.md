@@ -27,8 +27,8 @@ who_affected_en:    "Non-residents providing services in India under government-
 who_affected_hi:    "वे अनिवासी जो सरकारी योजनाओं के तहत भारत में सेवाएं दे रहे हैं और विदेशी आय पर टैक्स छूट का दावा करते हैं।"
 what_changes_en:    "You are now required to file Form 173B annually, disclosing your residential status, stay duration, and services rendered to qualify for tax exemptions."
 what_changes_hi:    "अब आपको टैक्स छूट का लाभ उठाने के लिए प्रतिवर्ष Form 173B भरना होगा, जिसमें आपको अपने निवास की स्थिति, ठहरने की अवधि और दी गई सेवाओं का विवरण देना होगा।"
-action_command_en:  "Consult your tax advisor immediately to prepare and file Form 173B to ensure your foreign income remains exempt from Indian taxes."
-action_command_hi:  "अपनी विदेशी आय को भारतीय टैक्स से मुक्त रखने के लिए Form 173B तैयार करने और दाखिल करने हेतु तुरंत अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional immediately to prepare and file Form 173B to ensure your foreign income remains exempt from Indian taxes."
+action_command_hi:  "अपनी विदेशी आय को भारतीय टैक्स से मुक्त रखने के लिए Form 173B तैयार करने और दाखिल करने हेतु तुरंत अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

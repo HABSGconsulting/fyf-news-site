@@ -30,7 +30,7 @@ who_affected_hi:    "यह सभी वेतनभोगी करदात�
 what_changes_en:    "While 31 July is the standard deadline, taxpayers requiring a tax audit have until 31 October to file their returns."
 what_changes_hi:    "हालांकि 31 जुलाई सामान्य अंतिम तारीख है, जिन करदाताओं को टैक्स ऑडिट की आवश्यकता है, उनके पास रिटर्न फाइल करने के लिए 31 अक्टूबर तक का समय है।"
 action_command_en:  "Check your ITR form requirements and audit status with your accountant to confirm your specific filing deadline."
-action_command_hi:  "अपनी फाइलिंग की सही तारीख जानने के लिए अपने चार्टर्ड अकाउंटेंट से अपने ITR फॉर्म और ऑडिट की स्थिति की जांच करें।"
+action_command_hi:  "अपनी फाइलिंग की सही तारीख जानने के लिए योग्य कर विशेषज्ञ से अपने ITR फॉर्म और ऑडिट की स्थिति की जांच करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "Tax compliance deadlines are time-sensitive and require immediate attention."
   materiality_score:       2
-  materiality_reasoning:   "Missing deadlines leads to penalties, making this highly material for financial planning."
+  materiality_reasoning:   "Missing deadlines leads to penalties, making this highly material for money planning."
   surprise_score:          1
   surprise_reasoning:      "Many taxpayers assume a uniform deadline, making the nuance of audit requirements a helpful clarification."
   actionability_score:     2

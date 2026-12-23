@@ -38,9 +38,9 @@ Salaried employees jo apni take-home pay badhana chahte hain.
 
 Salary badhne par tax slab badh sakta hai, jisse net income kam ho jati hai.
 
-## यह क्यों ज़रूरी है
+## यह क्यों जरूरी है
 
-Tax impact samajhna financial planning ke liye zaroori hai.
+Tax impact samajhna money planning ke liye zaroori hai.
 
 ## आप क्या कर सकते हैं
 

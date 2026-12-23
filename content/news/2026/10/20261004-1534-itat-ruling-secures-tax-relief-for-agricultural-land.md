@@ -29,8 +29,8 @@ who_affected_en:    "Business owners and investors selling agricultural land to 
 who_affected_hi:    "व्यापारी और निवेशक जो कृषि भूमि बेचकर अन्य संपत्तियों में निवेश कर रहे हैं।"
 what_changes_en:    "The ITAT confirmed that taxpayers can claim capital gains exemptions under Section 54B and 54F simultaneously if reinvestment conditions are met."
 what_changes_hi:    "ITAT ने पुष्टि की है कि यदि पुनर्निवेश की शर्तें पूरी होती हैं, तो करदाता Section 54B और 54F के तहत एक साथ capital gains छूट का दावा कर सकते हैं।"
-action_command_en:  "Consult your tax advisor to ensure your reinvestment strategy aligns with current ITAT precedents before filing your returns."
-action_command_hi:  "अपना टैक्स रिटर्न फाइल करने से पहले अपने टैक्स सलाहकार से चर्चा करें ताकि यह सुनिश्चित हो सके कि आपकी निवेश रणनीति ITAT के हालिया फैसलों के अनुरूप है।"
+action_command_en:  "Consult your tax professional to ensure your reinvestment strategy aligns with current ITAT precedents before filing your returns."
+action_command_hi:  "अपना टैक्स रिटर्न फाइल करने से पहले अपने कर विशेषज्ञ से चर्चा करें ताकि यह सुनिश्चित हो सके कि आपकी निवेश रणनीति ITAT के हालिया फैसलों के अनुरूप है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

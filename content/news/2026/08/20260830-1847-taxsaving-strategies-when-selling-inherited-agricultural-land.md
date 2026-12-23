@@ -49,13 +49,13 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for taxpayers dealing with inherited assets."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for tax planning during asset liquidation."
+  immediacy_reasoning:     "Relevant for tax preparation during asset liquidation."
   materiality_score:       2
   materiality_reasoning:   "Significant tax implications for high-value real estate sales."
   surprise_score:          0
   surprise_reasoning:      "Standard tax compliance information."
   actionability_score:     2
-  actionability_reasoning: "Clear tax planning steps available for the user."
+  actionability_reasoning: "Clear tax preparation steps available for the user."
   validation_failed:       false
   validation_warnings:     []
 ---

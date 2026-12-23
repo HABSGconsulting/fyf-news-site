@@ -31,7 +31,7 @@ who_affected_hi:    "एक्टिव ट्रेडर और लॉन्�
 what_changes_en:    "SEBI is consolidating multiple circulars into a single master circular to eliminate obsolete provisions and reduce compliance burdens."
 what_changes_hi:    "SEBI कई सर्कुलर को एक मास्टर सर्कुलर में जोड़ रहा है ताकि पुराने नियमों को हटाकर अनुपालन का बोझ कम किया जा सके।"
 action_command_en:  "Monitor future SEBI notifications for specific changes that may impact your trading interface or reporting requirements."
-action_command_hi:  "SEBI की भविष्य की नोटिफिकेशन पर नज़र रखें, जो आपके ट्रेडिंग अनुभव या रिपोर्टिंग नियमों को प्रभावित कर सकती हैं।"
+action_command_hi:  "SEBI की भविष्य की नोटिफिकेशन पर नजर रखें, जो आपके ट्रेडिंग अनुभव या रिपोर्टिंग नियमों को प्रभावित कर सकती हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

@@ -53,7 +53,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard demand cycle."
   actionability_score:     1
-  actionability_reasoning: "Monitoring phase for financial planning."
+  actionability_reasoning: "Monitoring phase for money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

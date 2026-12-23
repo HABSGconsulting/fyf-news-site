@@ -53,7 +53,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard periodic adjustment."
   actionability_score:     1
-  actionability_reasoning: "Helps in financial planning for the festive season."
+  actionability_reasoning: "Helps in money planning for the festive season."
   validation_failed:       false
   validation_warnings:     []
 ---

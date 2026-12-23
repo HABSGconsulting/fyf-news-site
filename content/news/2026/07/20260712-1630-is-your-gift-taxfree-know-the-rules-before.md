@@ -51,7 +51,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High interest among retail investors regarding tax implications of financial gifts."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for tax planning throughout the financial year."
+  immediacy_reasoning:     "Relevant for tax preparation throughout the financial year."
   materiality_score:       2
   materiality_reasoning:   "Incorrect tax treatment of gifts can lead to significant tax notices."
   surprise_score:          0

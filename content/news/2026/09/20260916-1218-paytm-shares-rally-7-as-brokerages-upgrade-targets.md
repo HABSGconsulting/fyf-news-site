@@ -3,7 +3,7 @@
 title:           "Paytm shares rally 7% as brokerages upgrade targets post-UPI changes"
 title_hi:        "UPI चार्जेस में बदलाव के बाद Paytm के शेयरों में 7% की उछाल"
 date:            2026-09-16T12:18:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

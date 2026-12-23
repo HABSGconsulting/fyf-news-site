@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Mathematical projections based on known variables."
   actionability_score:     1
-  actionability_reasoning: "Helps in personal financial planning."
+  actionability_reasoning: "Helps in personal money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Received a large gift? Ensure proper documentation to avoid tax trouble"
-title_hi:        "बड़ा उपहार मिला है? टैक्स की परेशानी से बचने के लिए दस्तावेज़ तैयार रखें"
+title_hi:        "बड़ा उपहार मिला है? टैक्स की परेशानी से बचने के लिए दस्तावेज तैयार रखें"
 date:            2026-10-28T00:27:29+05:30
 draft:           false
 content_type:    "news"
@@ -30,7 +30,7 @@ who_affected_hi:    "वे वेतनभोगी करदाता जि�
 what_changes_en:    "The ITAT ruled that a ₹16 lakh gift is tax-exempt if supported by a gift deed and jewellery sale proof."
 what_changes_hi:    "ITAT ने फैसला सुनाया कि ₹16 लाख का उपहार टैक्स-फ्री है, यदि आपके पास गिफ्ट डीड और ज्वेलरी बिक्री का प्रमाण है।"
 action_command_en:  "Maintain a formal gift deed and keep all supporting documents like jewellery valuation reports for any significant family transfers."
-action_command_hi:  "परिवार के बीच किसी भी बड़े लेन-देन के लिए एक औपचारिक गिफ्ट डीड बनवाएं और ज्वेलरी वैल्यूएशन रिपोर्ट जैसे सभी सहायक दस्तावेज़ सुरक्षित रखें।"
+action_command_hi:  "परिवार के बीच किसी भी बड़े लेन-देन के लिए एक औपचारिक गिफ्ट डीड बनवाएं और ज्वेलरी वैल्यूएशन रिपोर्ट जैसे सभी सहायक दस्तावेज सुरक्षित रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

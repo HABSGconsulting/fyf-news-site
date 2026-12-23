@@ -21,7 +21,7 @@ concept_difficulty: "advanced"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Did you know strategic gifting can help in tax planning? Learn how recent tribunal rulings impact income tax clubbing."
+whatsapp_caption: "Did you know strategic gifting can help in tax preparation? Learn how recent tribunal rulings impact income tax clubbing."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Families looking to optimize their overall tax liability through strategic asset distribution."
@@ -47,9 +47,9 @@ scoring:
   gate_action:             "Impact post"
   editorial_impact_score:  5
   reach_score:             1
-  reach_reasoning:         "Specific tax planning strategy for families."
+  reach_reasoning:         "Specific tax preparation strategy for families."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for ongoing tax planning."
+  immediacy_reasoning:     "Relevant for ongoing tax preparation."
   materiality_score:       1
   materiality_reasoning:   "Can lead to significant tax savings if executed correctly."
   surprise_score:          1

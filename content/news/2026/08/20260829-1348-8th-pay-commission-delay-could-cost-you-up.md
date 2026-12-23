@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Delay in policy implementation."
   actionability_score:     1
-  actionability_reasoning: "Financial planning adjustment required."
+  actionability_reasoning: "Money planning adjustment required."
   validation_failed:       false
   validation_warnings:     []
 ---

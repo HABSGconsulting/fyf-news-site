@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Provides clarity on ITAT interpretation of the 50 lakh threshold."
   actionability_score:     1
-  actionability_reasoning: "Relevant for tax planning and responding to reassessment notices."
+  actionability_reasoning: "Relevant for tax preparation and responding to reassessment notices."
   validation_failed:       false
   validation_warnings:     []
 ---

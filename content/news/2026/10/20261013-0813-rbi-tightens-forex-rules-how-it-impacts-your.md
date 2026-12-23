@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "RBI tightens forex rules: How it impacts your business hedging"
-title_hi:        "RBI के नए फॉरेक्स नियम: आपके बिज़नेस हेजिंग पर क्या असर होगा"
+title_hi:        "RBI के नए फॉरेक्स नियम: आपके बिजनेस हेजिंग पर क्या असर होगा"
 date:            2026-10-13T08:13:19+05:30
 draft:           false
 content_type:    "news"
@@ -26,11 +26,11 @@ whatsapp_caption: "RBI has tightened rules on rupee derivatives. If your busines
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Business owners managing import-export operations and currency risk."
-who_affected_hi:    "इंपोर्ट-एक्सपोर्ट और करेंसी रिस्क मैनेज करने वाले बिज़नेस ओनर्स।"
+who_affected_hi:    "इंपोर्ट-एक्सपोर्ट और करेंसी रिस्क मैनेज करने वाले बिजनेस ओनर्स।"
 what_changes_en:    "RBI has limited non-deliverable derivative contracts to hedging only and expanded the 20% cash reserve requirement."
-what_changes_hi:    "RBI ने नॉन-डिलीवरेबल डेरिवेटिव कॉन्ट्रैक्ट्स को केवल हेजिंग तक सीमित कर दिया है और 20% कैश रिज़र्व की आवश्यकता को बढ़ा दिया है।"
+what_changes_hi:    "RBI ने नॉन-डिलीवरेबल डेरिवेटिव कॉन्ट्रैक्ट्स को केवल हेजिंग तक सीमित कर दिया है और 20% कैश रिजर्व की आवश्यकता को बढ़ा दिया है।"
 action_command_en:  "Review your current currency hedging strategy with your treasury desk to account for increased reserve requirements."
-action_command_hi:  "बढ़ी हुई रिज़र्व आवश्यकताओं को देखते हुए अपने ट्रेजरी डेस्क के साथ अपनी वर्तमान करेंसी हेजिंग रणनीति की समीक्षा करें।"
+action_command_hi:  "बढ़ी हुई रिजर्व आवश्यकताओं को देखते हुए अपने ट्रेजरी डेस्क के साथ अपनी वर्तमान करेंसी हेजिंग रणनीति की समीक्षा करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

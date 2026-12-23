@@ -28,8 +28,8 @@ who_affected_en:    "Business owners and investors holding assets outside India.
 who_affected_hi:    "भारत के बाहर संपत्ति रखने वाले बिजनेस ओनर्स और निवेशक।"
 what_changes_en:    "The 2026 disclosure scheme introduces specific valuation rules for shares, bank accounts, and property held abroad."
 what_changes_hi:    "2026 डिस्क्लोजर स्कीम में विदेश में रखे गए शेयर्स, बैंक अकाउंट्स और प्रॉपर्टी के मूल्यांकन के लिए विशिष्ट नियम पेश किए गए हैं।"
-action_command_en:  "Consult your tax advisor to document the market value of your foreign assets according to the new 2026 guidelines."
-action_command_hi:  "नए 2026 दिशानिर्देशों के अनुसार अपनी विदेशी संपत्तियों के मार्केट वैल्यू का दस्तावेजीकरण करने के लिए अपने टैक्स सलाहकार से संपर्क करें।"
+action_command_en:  "Consult your tax professional to document the market value of your foreign assets according to the new 2026 guidelines."
+action_command_hi:  "नए 2026 दिशानिर्देशों के अनुसार अपनी विदेशी संपत्तियों के मार्केट वैल्यू का दस्तावेजीकरण करने के लिए अपने कर विशेषज्ञ से संपर्क करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

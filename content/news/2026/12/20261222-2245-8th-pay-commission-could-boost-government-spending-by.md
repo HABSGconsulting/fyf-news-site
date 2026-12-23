@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Standard anticipation of Pay Commission cycles."
   actionability_score:     1
-  actionability_reasoning: "Relevant for long-term financial planning and understanding consumption trends."
+  actionability_reasoning: "Relevant for long-term money planning and understanding consumption trends."
   validation_failed:       false
   validation_warnings:     []
 ---

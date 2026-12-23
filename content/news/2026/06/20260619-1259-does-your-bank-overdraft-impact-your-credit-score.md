@@ -29,7 +29,7 @@ who_affected_hi:    "बैंक ओवरड्राफ्ट सुविध
 what_changes_en:    "Frequent or unmanaged use of overdrafts can negatively impact your credit score by increasing credit utilization ratios."
 what_changes_hi:    "ओवरड्राफ्ट का बार-बार या गलत उपयोग क्रेडिट यूटिलाइजेशन रेशियो को बढ़ाकर आपके क्रेडिट स्कोर को नकारात्मक रूप से प्रभावित कर सकता है।"
 action_command_en:  "Monitor your overdraft usage and ensure timely repayments to maintain a healthy credit profile."
-action_command_hi:  "अपने ओवरड्राफ्ट उपयोग पर नज़र रखें और स्वस्थ क्रेडिट प्रोफाइल बनाए रखने के लिए समय पर भुगतान सुनिश्चित करें।"
+action_command_hi:  "अपने ओवरड्राफ्ट उपयोग पर नजर रखें और स्वस्थ क्रेडिट प्रोफाइल बनाए रखने के लिए समय पर भुगतान सुनिश्चित करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

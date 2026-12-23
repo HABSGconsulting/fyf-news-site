@@ -20,11 +20,11 @@ concept_difficulty: "intermediate"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "SEBI ने छोटे डेट इश्यू के लिए नियमों में ढील का प्रस्ताव दिया है। बिज़नेस ओनर्स के लिए लागत कम हो सकती है।"
+whatsapp_caption: "SEBI ने छोटे डेट इश्यू के लिए नियमों में ढील का प्रस्ताव दिया है। बिजनेस ओनर्स के लिए लागत कम हो सकती है।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Business owners looking to raise capital through debt instruments."
-who_affected_hi:    "वे बिज़नेस ओनर जो डेट इंस्ट्रूमेंट्स के जरिए पूंजी जुटाना चाहते हैं।"
+who_affected_hi:    "वे बिजनेस ओनर जो डेट इंस्ट्रूमेंट्स के जरिए पूंजी जुटाना चाहते हैं।"
 what_changes_en:    "SEBI plans to remove the mandatory merchant banker requirement for small-ticket debt issuances by listed companies."
 what_changes_hi:    "SEBI लिस्टेड कंपनियों के लिए छोटे डेट इश्यू पर मर्चेंट बैंकर की अनिवार्यता को हटाने की योजना बना रहा है।"
 action_command_en:  "Review your company's upcoming debt issuance plans to see if you qualify for these potential cost savings."

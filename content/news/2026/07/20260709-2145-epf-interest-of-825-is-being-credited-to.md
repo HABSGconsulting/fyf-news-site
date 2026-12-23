@@ -55,7 +55,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Routine annual update on EPF interest rates."
   actionability_score:     1
-  actionability_reasoning: "Users can verify their balances and update their financial planning sheets."
+  actionability_reasoning: "Users can verify their balances and update their finances sheets."
   validation_failed:       false
   validation_warnings:     []
 ---

@@ -50,7 +50,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Niche topic but critical for those involved in medical or charitable crowdfunding."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for ongoing tax planning and potential future disputes."
+  immediacy_reasoning:     "Relevant for ongoing tax preparation and potential future disputes."
   materiality_score:       2
   materiality_reasoning:   "Taxation of crowdfunding is a grey area that can lead to unexpected tax liabilities."
   surprise_score:          1

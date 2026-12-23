@@ -49,7 +49,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Niche interest for corporate employees."
   immediacy_score:         2
-  immediacy_reasoning:     "Proactive financial planning advice."
+  immediacy_reasoning:     "Proactive money planning advice."
   materiality_score:       1
   materiality_reasoning:   "Personal finance hygiene."
   surprise_score:          0

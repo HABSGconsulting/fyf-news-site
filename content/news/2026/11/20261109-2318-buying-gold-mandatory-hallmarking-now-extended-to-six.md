@@ -30,7 +30,7 @@ who_affected_hi:    "भारत के उन छह नए अधिसूच
 what_changes_en:    "Jewellers in these six districts must now only sell gold jewellery that carries the mandatory BIS hallmark."
 what_changes_hi:    "इन छह जिलों के जौहरियों के लिए अब केवल BIS हॉलमार्क वाली सोने की ज्वेलरी बेचना अनिवार्य है।"
 action_command_en:  "Always check for the BIS hallmark logo and the six-digit alphanumeric HUID code on your jewellery invoice before completing your purchase."
-action_command_hi:  "सोना खरीदते समय हमेशा ज्वेलरी पर BIS हॉलमार्क लोगो और छह अंकों वाला अल्फ़ान्यूमेरिक HUID कोड देखें और इसे अपने इनवॉइस पर भी चेक करें।"
+action_command_hi:  "सोना खरीदते समय हमेशा ज्वेलरी पर BIS हॉलमार्क लोगो और छह अंकों वाला अल्फान्यूमेरिक HUID कोड देखें और इसे अपने इनवॉइस पर भी चेक करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

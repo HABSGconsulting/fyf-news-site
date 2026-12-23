@@ -63,23 +63,23 @@
     var card = host.querySelector(".dv-now");
     card.dataset.openId = it.id;
     card.innerHTML = "<span>" + esc(policy ? it.decisionType + " · " + it.ministry : it.category + " · " + moodName[mood(it)] + " · " + it.score + "/10") +
-      "</span><strong>" + esc(title(it)) + "</strong><em>" + t("Read the briefing →", "ब्रीफ़िंग पढ़ें →") + "</em>";
+      "</span><strong>" + esc(title(it)) + "</strong><em>" + t("Read the briefing →", "ब्रीफिंग पढ़ें →") + "</em>";
   };
 
   var draw = function () {
     list = items.filter(function (it) {
       return it.day === day && (!policy || (it.audience || "family") === (window.fyfAudience || "family"));
     }).slice(0, 40);
-    host.querySelector(".dv-when").textContent = list.length ? list[0].dayFull + " · " + list.length + " " + t(policy ? "decisions" : "stories", policy ? "निर्णय" : "ख़बरें") : "";
+    host.querySelector(".dv-when").textContent = list.length ? list[0].dayFull + " · " + list.length + " " + t(policy ? "decisions" : "stories", policy ? "निर्णय" : "खबरें") : "";
     host.querySelector(".dv-picture").innerHTML = policy ? policyPicture() : newsPicture();
     marks = [].slice.call(host.querySelectorAll("[data-i]"));
     spot(0);
   };
 
-  host.innerHTML = '<header><h2>' + (policy ? t("Where each decision stands", "हर निर्णय कहाँ पहुँचा है") : t("The day at a glance", "दिन एक नज़र में")) +
+  host.innerHTML = '<header><h2>' + (policy ? t("Where each decision stands", "हर निर्णय कहाँ पहुँचा है") : t("The day at a glance", "दिन एक नजर में")) +
     '</h2><p class="dv-when"></p></header><div class="dv-picture"></div><button type="button" class="dv-now"></button><p class="dv-note">' +
     (policy ? t("Grouped by the type of decision. Tap a stamp to read it.", "निर्णय के प्रकार के अनुसार। पढ़ने के लिए किसी मुहर पर टैप करें।")
-      : t("Each dot is a story: higher means a higher impact rating. Tap one to read it.", "हर बिंदु एक ख़बर है: जितना ऊपर, उतनी अधिक प्रभाव रेटिंग। पढ़ने के लिए टैप करें।")) + "</p>";
+      : t("Each dot is a story: higher means a higher impact rating. Tap one to read it.", "हर बिंदु एक खबर है: जितना ऊपर, उतनी अधिक प्रभाव रेटिंग। पढ़ने के लिए टैप करें।")) + "</p>";
   draw();
 
   // The calendar above changes the picture too, and so does the policy page's Families / Institutions switch.

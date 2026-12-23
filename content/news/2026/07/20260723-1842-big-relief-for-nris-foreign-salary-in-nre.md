@@ -28,8 +28,8 @@ who_affected_en:    "NRIs who receive their foreign salary in Indian NRE account
 who_affected_hi:    "वे NRIs जो अपनी विदेशी सैलरी भारतीय NRE अकाउंट में प्राप्त करते हैं।"
 what_changes_en:    "The ITAT has ruled that foreign salary earned outside India is not taxable in India simply because it is credited to an NRE account."
 what_changes_hi:    "ITAT ने फैसला सुनाया है कि भारत के बाहर कमाई गई विदेशी सैलरी पर केवल इसलिए टैक्स नहीं लगेगा क्योंकि उसे NRE अकाउंट में जमा किया गया है।"
-action_command_en:  "Consult your tax advisor to review past tax filings if you have faced similar TDS demands on foreign-earned income."
-action_command_hi:  "यदि आपको विदेशी आय पर TDS की ऐसी मांग का सामना करना पड़ा है, तो अपने tax advisor से पिछली tax filings की समीक्षा करवाएं।"
+action_command_en:  "Consult your tax professional to review past tax filings if you have faced similar TDS demands on foreign-earned income."
+action_command_hi:  "यदि आपको विदेशी आय पर TDS की ऐसी मांग का सामना करना पड़ा है, तो अपने tax professional से पिछली tax filings की समीक्षा करवाएं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

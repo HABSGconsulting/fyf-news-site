@@ -24,7 +24,7 @@ whatsapp_caption: "8th Pay Commission की हलचल: क्या 2.1 क�
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Government employees and salaried taxpayers planning their long-term finances."
-who_affected_hi:    "सरकारी कर्मचारी और वेतनभोगी करदाता जो अपनी दीर्घकालिक वित्तीय योजना बना रहे हैं।"
+who_affected_hi:    "सरकारी कर्मचारी और वेतनभोगी करदाता जो अपनी दीर्घकालिक धन की योजना बना रहे हैं।"
 what_changes_en:    "Despite a lower fitment factor of 2.1, the integration of existing DA could lead to a higher overall salary increase."
 what_changes_hi:    "2.1 के निचले फिटमेंट फैक्टर के बावजूद, मौजूदा DA के एकीकरण से कुल वेतन में बड़ी वृद्धि हो सकती है।"
 action_command_en:  "Review your long-term savings and investment goals in anticipation of potential changes to your take-home pay."
@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Debate over fitment factors is a common point of interest."
   actionability_score:     1
-  actionability_reasoning: "Helps in long-term financial planning and budgeting."
+  actionability_reasoning: "Helps in long-term money planning and budgeting."
   validation_failed:       false
   validation_warnings:     []
 ---

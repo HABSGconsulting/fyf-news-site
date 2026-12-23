@@ -29,7 +29,7 @@ who_affected_hi:    "Large-cap public sector offerings में रुचि �
 what_changes_en:    "MSEDCL is expected to file draft papers for a $1 billion IPO, involving a 10% stake sale by the parent company."
 what_changes_hi:    "MSEDCL द्वारा 1 बिलियन डॉलर के IPO के लिए ड्राफ्ट पेपर दाखिल करने की उम्मीद है, जिसमें पैरेंट कंपनी 10% हिस्सेदारी बेचेगी।"
 action_command_en:  "Keep an eye on the upcoming DRHP filing to understand the company's financial health and valuation."
-action_command_hi:  "कंपनी की वित्तीय स्थिति और valuation को समझने के लिए आगामी DRHP फाइलिंग पर नज़र रखें।"
+action_command_hi:  "कंपनी की वित्तीय स्थिति और valuation को समझने के लिए आगामी DRHP फाइलिंग पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

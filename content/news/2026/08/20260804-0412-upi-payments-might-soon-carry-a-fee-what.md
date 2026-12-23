@@ -31,7 +31,7 @@ who_affected_hi:    "हर UPI उपयोगकर्ता और व्य�
 what_changes_en:    "The government is considering reintroducing the Merchant Discount Rate (MDR) on UPI, which was previously set to zero."
 what_changes_hi:    "सरकार UPI पर Merchant Discount Rate (MDR) को फिर से लागू करने पर विचार कर रही है, जिसे पहले शून्य कर दिया गया था।"
 action_command_en:  "Monitor official notifications from the RBI and your bank regarding any potential changes to transaction fee structures."
-action_command_hi:  "लेनदेन शुल्क संरचना में किसी भी संभावित बदलाव के बारे में RBI और अपने बैंक की आधिकारिक सूचनाओं पर नज़र रखें।"
+action_command_hi:  "लेनदेन शुल्क संरचना में किसी भी संभावित बदलाव के बारे में RBI और अपने बैंक की आधिकारिक सूचनाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

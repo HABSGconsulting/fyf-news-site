@@ -52,7 +52,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "New scheme launch; parents need to understand liquidity rules before investing."
   materiality_score:       2
-  materiality_reasoning:   "Significant for long-term financial planning for minors."
+  materiality_reasoning:   "Significant for long-term money planning for minors."
   surprise_score:          0
   surprise_reasoning:      "Expected regulatory update for the new NPS Vatsalya product."
   actionability_score:     1

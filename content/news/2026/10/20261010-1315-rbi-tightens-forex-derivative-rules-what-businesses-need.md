@@ -22,7 +22,7 @@ concept_difficulty: "advanced"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "RBI ने फॉरेक्स डेरिवेटिव्स के लिए नियमों को कड़ा कर दिया है। यदि आपका व्यवसाय विदेशी मुद्रा में लेनदेन करता है, तो नई सीमाओं और दस्तावेज़ीकरण की जांच करना आवश्यक है।"
+whatsapp_caption: "RBI ने फॉरेक्स डेरिवेटिव्स के लिए नियमों को कड़ा कर दिया है। यदि आपका व्यवसाय विदेशी मुद्रा में लेनदेन करता है, तो नई सीमाओं और दस्तावेजीकरण की जांच करना आवश्यक है।"
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Business owners and corporate treasurers managing foreign currency exposure."
@@ -30,7 +30,7 @@ who_affected_hi:    "विदेशी मुद्रा जोखिम क�
 what_changes_en:    "The threshold for transactions without underlying exposure is slashed to $5 million from $100 million."
 what_changes_hi:    "बिना अंडरलाइंग एक्सपोजर वाले लेनदेन की सीमा को $100 मिलियन से घटाकर $5 मिलियन कर दिया गया है।"
 action_command_en:  "Audit your current forex hedging contracts to ensure they align with the new documentation and exposure requirements."
-action_command_hi:  "अपने मौजूदा फॉरेक्स हेजिंग अनुबंधों की समीक्षा करें ताकि वे नए दस्तावेज़ीकरण और एक्सपोजर नियमों के अनुरूप हों।"
+action_command_hi:  "अपने मौजूदा फॉरेक्स हेजिंग अनुबंधों की समीक्षा करें ताकि वे नए दस्तावेजीकरण और एक्सपोजर नियमों के अनुरूप हों।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

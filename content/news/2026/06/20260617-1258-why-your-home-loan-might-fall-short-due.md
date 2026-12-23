@@ -50,7 +50,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Ongoing trend, not a single event."
   materiality_score:       2
-  materiality_reasoning:   "Significant financial planning impact for home buyers."
+  materiality_reasoning:   "Significant money planning impact for home buyers."
   surprise_score:          1
   surprise_reasoning:      "Many buyers may not be aware of this gap."
   actionability_score:     1

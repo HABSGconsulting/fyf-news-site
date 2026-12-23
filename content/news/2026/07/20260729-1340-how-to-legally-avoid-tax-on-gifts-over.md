@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High interest in tax-saving strategies."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for current financial planning and tax filing."
+  immediacy_reasoning:     "Relevant for current money planning and tax filing."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on tax liability for high-value gifts."
   surprise_score:          0

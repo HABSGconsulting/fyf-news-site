@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Calculation based on CPI-IW trends is standard practice."
   actionability_score:     1
-  actionability_reasoning: "Helps in financial planning for the next fiscal year."
+  actionability_reasoning: "Helps in money planning for the next fiscal year."
   validation_failed:       false
   validation_warnings:     []
 ---

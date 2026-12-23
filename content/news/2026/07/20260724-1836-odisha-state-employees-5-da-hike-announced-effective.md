@@ -54,7 +54,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Routine government pay adjustment."
   actionability_score:     1
-  actionability_reasoning: "Beneficiaries should update their financial planning."
+  actionability_reasoning: "Beneficiaries should update their finances."
   validation_failed:       false
   validation_warnings:     []
 ---

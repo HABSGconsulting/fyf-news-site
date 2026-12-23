@@ -49,7 +49,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Niche topic relevant to returning NRIs."
   immediacy_score:         1
-  immediacy_reasoning:     "Relevant for tax planning during the transition period."
+  immediacy_reasoning:     "Relevant for tax preparation during the transition period."
   materiality_score:       2
   materiality_reasoning:   "Significant tax implications for individuals with foreign retirement assets."
   surprise_score:          0

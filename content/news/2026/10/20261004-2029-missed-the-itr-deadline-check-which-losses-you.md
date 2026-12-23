@@ -30,8 +30,8 @@ who_affected_en:    "Salaried taxpayers and investors who incurred capital or ho
 who_affected_hi:    "वे वेतनभोगी करदाता और निवेशक जिन्हें वित्तीय वर्ष के दौरान कैपिटल लॉस या हाउस प्रॉपर्टी से नुकसान हुआ है।"
 what_changes_en:    "Filing a belated ITR prevents you from carrying forward capital losses, though you can still carry forward losses from house property."
 what_changes_hi:    "बिलेटेड ITR फाइल करने पर आप कैपिटल लॉस को कैरी फॉरवर्ड नहीं कर पाएंगे, हालांकि हाउस प्रॉपर्टी से हुए नुकसान को कैरी फॉरवर्ड किया जा सकता है।"
-action_command_en:  "Review your tax filing status immediately and consult your tax advisor to understand the impact on your future tax liability."
-action_command_hi:  "अपनी टैक्स फाइलिंग स्थिति की तुरंत समीक्षा करें और भविष्य की टैक्स देनदारी पर इसके प्रभाव को समझने के लिए अपने टैक्स सलाहकार से बात करें।"
+action_command_en:  "Review your tax filing status immediately and consult your tax professional to understand the impact on your future tax liability."
+action_command_hi:  "अपनी टैक्स फाइलिंग स्थिति की तुरंत समीक्षा करें और भविष्य की टैक्स देनदारी पर इसके प्रभाव को समझने के लिए अपने कर विशेषज्ञ से बात करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"

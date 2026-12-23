@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Incremental digital transformation update from EPFO."
   actionability_score:     2
-  actionability_reasoning: "No immediate action required, but awareness helps in long-term financial planning."
+  actionability_reasoning: "No immediate action required, but awareness helps in long-term money planning."
   validation_failed:       false
   validation_warnings:     []
 ---

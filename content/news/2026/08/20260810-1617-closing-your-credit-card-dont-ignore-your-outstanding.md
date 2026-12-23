@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Closing your credit card? Don't ignore your outstanding EMIs"
-title_hi:        "क्रेडिट कार्ड बंद कर रहे हैं? बकाया EMI को नज़रअंदाज़ न करें"
+title_hi:        "क्रेडिट कार्ड बंद कर रहे हैं? बकाया EMI को नजरअंदाज न करें"
 date:            2026-08-10T16:17:06+05:30
 draft:           false
 content_type:    "news"

@@ -28,7 +28,7 @@ who_affected_hi:    "Piramal Finance के मौजूदा शेयरध�
 what_changes_en:    "The company reported a Q2 net profit of Rs 545 crore, marking a 67% year-on-year increase."
 what_changes_hi:    "कंपनी ने Q2 में 545 करोड़ रुपये का नेट प्रॉफिट दर्ज किया है, जो साल-दर-साल 67% की वृद्धि है।"
 action_command_en:  "Monitor your portfolio holdings and review the company's long-term growth strategy."
-action_command_hi:  "अपने पोर्टफोलियो में होल्डिंग्स की समीक्षा करें और कंपनी की लॉन्ग-टर्म ग्रोथ रणनीति पर नज़र रखें।"
+action_command_hi:  "अपने पोर्टफोलियो में होल्डिंग्स की समीक्षा करें और कंपनी की लॉन्ग-टर्म ग्रोथ रणनीति पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          ""

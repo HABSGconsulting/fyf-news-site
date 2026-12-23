@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         2
   immediacy_reasoning:     "Relevant during the current ITR filing season."
   materiality_score:       2
-  materiality_reasoning:   "Direct impact on personal cash flow and tax planning."
+  materiality_reasoning:   "Direct impact on personal cash flow and tax preparation."
   surprise_score:          1
   surprise_reasoning:      "Common query during tax season."
   actionability_score:     2

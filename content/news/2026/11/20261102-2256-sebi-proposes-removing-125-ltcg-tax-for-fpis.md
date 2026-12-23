@@ -26,11 +26,11 @@ whatsapp_caption: "SEBI is considering a major tax relief for FPIs. Will this im
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Long-term investors and FPIs tracking equity market liquidity and sentiment."
-who_affected_hi:    "लॉन्ग-टर्म निवेशक और FPIs जो इक्विटी मार्केट की लिक्विडिटी और सेंटीमेंट पर नज़र रखते हैं।"
+who_affected_hi:    "लॉन्ग-टर्म निवेशक और FPIs जो इक्विटी मार्केट की लिक्विडिटी और सेंटीमेंट पर नजर रखते हैं।"
 what_changes_en:    "SEBI is considering a proposal to scrap the 12.5% LTCG tax specifically for FPIs to boost foreign investment."
 what_changes_hi:    "SEBI विदेशी निवेश को बढ़ावा देने के लिए FPIs पर लगने वाले 12.5% LTCG टैक्स को हटाने के प्रस्ताव पर विचार कर रहा है।"
 action_command_en:  "Continue your long-term investment strategy; monitor official government notifications for any final policy changes."
-action_command_hi:  "अपनी लॉन्ग-टर्म निवेश रणनीति पर कायम रहें; किसी भी अंतिम नीतिगत बदलाव के लिए आधिकारिक सरकारी अधिसूचनाओं पर नज़र रखें।"
+action_command_hi:  "अपनी लॉन्ग-टर्म निवेश रणनीति पर कायम रहें; किसी भी अंतिम नीतिगत बदलाव के लिए आधिकारिक सरकारी अधिसूचनाओं पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

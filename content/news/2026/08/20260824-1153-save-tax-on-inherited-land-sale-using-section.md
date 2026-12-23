@@ -30,7 +30,7 @@ who_affected_hi:    "वे करदाता जो शहरी सीमा 
 what_changes_en:    "You may claim Section 54F tax exemption on LTCG by reinvesting proceeds into a residential house."
 what_changes_hi:    "आप residential house में निवेश करके LTCG पर Section 54F के तहत टैक्स छूट का दावा कर सकते हैं।"
 action_command_en:  "Consult your tax professional to verify if your land qualifies as a capital asset before filing returns."
-action_command_hi:  "रिटर्न फाइल करने से पहले अपने टैक्स सलाहकार से जांच लें कि क्या आपकी जमीन capital asset की श्रेणी में आती है।"
+action_command_hi:  "रिटर्न फाइल करने से पहले अपने कर विशेषज्ञ से जांच लें कि क्या आपकी जमीन capital asset की श्रेणी में आती है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
@@ -56,7 +56,7 @@ scoring:
   surprise_score:          0
   surprise_reasoning:      "Clarification of existing tax law."
   actionability_score:     1
-  actionability_reasoning: "Provides clear guidance for tax planning on asset liquidation."
+  actionability_reasoning: "Provides clear guidance for tax preparation on asset liquidation."
   validation_failed:       false
   validation_warnings:     []
 ---

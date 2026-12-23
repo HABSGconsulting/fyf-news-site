@@ -54,7 +54,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Potential for higher-than-expected increments."
   actionability_score:     1
-  actionability_reasoning: "Prompts long-term financial planning adjustments."
+  actionability_reasoning: "Prompts long-term money planning adjustments."
   validation_failed:       false
   validation_warnings:     []
 ---

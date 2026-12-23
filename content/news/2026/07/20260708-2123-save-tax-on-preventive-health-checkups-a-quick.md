@@ -53,7 +53,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Direct tax saving opportunity."
   surprise_score:          0
-  surprise_reasoning:      "Standard tax planning advice."
+  surprise_reasoning:      "Standard tax preparation advice."
   actionability_score:     1
   actionability_reasoning: "Taxpayers can utilize this deduction before filing."
   validation_failed:       false

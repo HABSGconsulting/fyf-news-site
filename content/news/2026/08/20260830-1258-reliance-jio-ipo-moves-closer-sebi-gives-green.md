@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Regulatory approval progress is a key milestone."
   actionability_score:     1
-  actionability_reasoning: "Investors should start preparing their financial planning for the IPO."
+  actionability_reasoning: "Investors should start preparing their finances for the IPO."
   validation_failed:       false
   validation_warnings:     []
 ---

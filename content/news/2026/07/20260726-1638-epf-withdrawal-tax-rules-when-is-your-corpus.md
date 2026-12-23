@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "General awareness, not urgent."
   materiality_score:       2
-  materiality_reasoning:   "Impacts retirement corpus and tax planning."
+  materiality_reasoning:   "Impacts retirement corpus and tax preparation."
   surprise_score:          0
   surprise_reasoning:      "Standard EPF rules."
   actionability_score:     1

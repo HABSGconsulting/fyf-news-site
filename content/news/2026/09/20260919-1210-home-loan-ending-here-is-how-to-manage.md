@@ -53,7 +53,7 @@ scoring:
   materiality_score:       2
   materiality_reasoning:   "Significant impact on long-term wealth creation by optimizing freed-up cash flow."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Provides actionable steps for individuals closing their home loans."
   validation_failed:       false

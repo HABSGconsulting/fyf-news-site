@@ -28,8 +28,8 @@ who_affected_en:    "Business owners and MSME employers managing payroll complia
 who_affected_hi:    "पेरोल अनुपालन का प्रबंधन करने वाले व्यवसाय के मालिक और MSME नियोक्ता।"
 what_changes_en:    "The ITAT Ahmedabad ruled that disallowing a ₹7.16 lakh PF/ESI deduction does not automatically justify a penalty for misreporting income."
 what_changes_hi:    "ITAT अहमदाबाद ने फैसला सुनाया है कि ₹7.16 लाख के PF/ESI कटौती को अस्वीकार करना स्वचालित रूप से आय की गलत रिपोर्टिंग के लिए दंड को सही नहीं ठहराता है।"
-action_command_en:  "Consult your tax advisor if you have faced similar penalties for delayed PF/ESI payments to evaluate if you can challenge the assessment."
-action_command_hi:  "यदि आपको PF/ESI भुगतान में देरी के लिए समान दंड का सामना करना पड़ा है, तो अपने टैक्स सलाहकार से परामर्श करें कि क्या आप असेसमेंट को चुनौती दे सकते हैं।"
+action_command_en:  "Consult your tax professional if you have faced similar penalties for delayed PF/ESI payments to evaluate if you can challenge the assessment."
+action_command_hi:  "यदि आपको PF/ESI भुगतान में देरी के लिए समान दंड का सामना करना पड़ा है, तो अपने कर विशेषज्ञ से परामर्श करें कि क्या आप असेसमेंट को चुनौती दे सकते हैं।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

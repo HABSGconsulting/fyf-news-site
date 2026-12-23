@@ -20,7 +20,7 @@ concept_difficulty: "beginner"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Government clarifies: No DA merger on the cards. Keep your financial planning realistic."
+whatsapp_caption: "Government clarifies: No DA merger on the cards. Keep your finances realistic."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Government employees expecting a revision in their basic pay structure."

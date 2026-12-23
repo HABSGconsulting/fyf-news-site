@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Many are unaware of the tightened EPF withdrawal norms."
   actionability_score:     2
-  actionability_reasoning: "Requires immediate awareness for financial planning during unemployment."
+  actionability_reasoning: "Requires immediate awareness for money planning during unemployment."
   validation_failed:       false
   validation_warnings:     []
 ---

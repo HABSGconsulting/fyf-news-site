@@ -28,7 +28,7 @@ who_affected_hi:    "GST अनुपालन और वर्किंग क�
 what_changes_en:    "The GST Council has introduced phased process reforms to streamline refund claims, effective from November 1, 2026."
 what_changes_hi:    "GST काउंसिल ने 1 नवंबर, 2026 से रिफंड दावों को सुव्यवस्थित करने के लिए चरणबद्ध प्रक्रिया सुधार लागू किए हैं।"
 action_command_en:  "Review your current refund filing process and update your accounting software to align with the new documentation requirements."
-action_command_hi:  "अपनी रिफंड फाइलिंग प्रक्रिया की समीक्षा करें और नए दस्तावेज़ीकरण नियमों के अनुसार अपने अकाउंटिंग सॉफ्टवेयर को अपडेट करें।"
+action_command_hi:  "अपनी रिफंड फाइलिंग प्रक्रिया की समीक्षा करें और नए दस्तावेजीकरण नियमों के अनुसार अपने अकाउंटिंग सॉफ्टवेयर को अपडेट करें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

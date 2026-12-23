@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Rules are static but often misunderstood."
   materiality_score:       2
-  materiality_reasoning:   "Liquidity access is critical for financial planning."
+  materiality_reasoning:   "Liquidity access is critical for money planning."
   surprise_score:          0
   surprise_reasoning:      "Standard regulatory framework."
   actionability_score:     1

@@ -29,7 +29,7 @@ who_affected_hi:    "भारतीय कंज्यूमर सेक्ट
 what_changes_en:    "Carlsberg has filed draft papers for a $700 million IPO to list its Indian operations on the BSE."
 what_changes_hi:    "Carlsberg ने भारत में अपने ऑपरेशंस को BSE पर लिस्ट करने के लिए 700 मिलियन डॉलर के IPO के ड्राफ्ट पेपर फाइल किए हैं।"
 action_command_en:  "Monitor the DRHP filing for details on valuation and business growth prospects before the issue opens."
-action_command_hi:  "IPO खुलने से पहले वैल्यूएशन और कंपनी के ग्रोथ प्रोस्पेक्ट्स को समझने के लिए DRHP फाइलिंग पर नज़र रखें।"
+action_command_hi:  "IPO खुलने से पहले वैल्यूएशन और कंपनी के ग्रोथ प्रोस्पेक्ट्स को समझने के लिए DRHP फाइलिंग पर नजर रखें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

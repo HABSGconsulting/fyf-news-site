@@ -27,8 +27,8 @@ who_affected_en:    "Business owners and professionals opting for or switching b
 who_affected_hi:    "व्यवसाय के मालिक और पेशेवर जो टैक्स व्यवस्थाओं के बीच चयन या बदलाव कर रहे हैं।"
 what_changes_en:    "Choosing or switching tax regimes involves specific compliance steps that can affect your final tax liability regardless of income."
 what_changes_hi:    "टैक्स व्यवस्थाओं को चुनना या बदलना एक विशिष्ट अनुपालन प्रक्रिया है, जो आपकी आय के बावजूद अंतिम टैक्स देनदारी को प्रभावित कर सकती है।"
-action_command_en:  "Consult your tax advisor to verify your regime selection and ensure compliance before filing your ITR."
-action_command_hi:  "अपनी टैक्स व्यवस्था के चयन की पुष्टि करने और ITR फाइल करने से पहले अनुपालन सुनिश्चित करने के लिए अपने टैक्स सलाहकार से परामर्श लें।"
+action_command_en:  "Consult your tax professional to verify your regime selection and ensure compliance before filing your ITR."
+action_command_hi:  "अपनी टैक्स व्यवस्था के चयन की पुष्टि करने और ITR फाइल करने से पहले अनुपालन सुनिश्चित करने के लिए अपने कर विशेषज्ञ से परामर्श लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -48,7 +48,7 @@ scoring:
   reach_score:             1
   reach_reasoning:         "Specific to professionals and business owners navigating tax regimes."
   immediacy_score:         2
-  immediacy_reasoning:     "Immediate relevance for current tax planning and filing."
+  immediacy_reasoning:     "Immediate relevance for current tax preparation and filing."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on tax liability and compliance."
   surprise_score:          1

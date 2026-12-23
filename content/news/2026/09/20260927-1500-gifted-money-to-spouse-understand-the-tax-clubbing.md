@@ -29,7 +29,7 @@ who_affected_hi:    "वे करदाता जो निवेश के उ
 what_changes_en:    "Income earned from assets purchased using gifted money is clubbed with the donor's income under specific tax provisions."
 what_changes_hi:    "उपहार में दिए गए पैसों से खरीदी गई संपत्तियों से होने वाली आय को विशिष्ट टैक्स प्रावधानों के तहत दाता की आय में जोड़ा जाता है।"
 action_command_en:  "Maintain clear documentation of all gifts and consult a tax professional to structure investments to avoid unintended tax liabilities."
-action_command_hi:  "सभी उपहारों का स्पष्ट दस्तावेज रखें और अनपेक्षित टैक्स देनदारियों से बचने के लिए निवेश को सही ढंग से व्यवस्थित करने हेतु टैक्स सलाहकार से परामर्श लें।"
+action_command_hi:  "सभी उपहारों का स्पष्ट दस्तावेज रखें और अनपेक्षित टैक्स देनदारियों से बचने के लिए निवेश को सही ढंग से व्यवस्थित करने हेतु कर विशेषज्ञ से परामर्श लें।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
@@ -49,7 +49,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High interest among taxpayers regarding family wealth planning."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for tax planning and filing."
+  immediacy_reasoning:     "Relevant for tax preparation and filing."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on tax liability through clubbing provisions."
   surprise_score:          1

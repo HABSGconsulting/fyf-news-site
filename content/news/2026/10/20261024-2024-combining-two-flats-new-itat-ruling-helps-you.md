@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Clarifies existing ambiguity in tax law."
   actionability_score:     1
-  actionability_reasoning: "Provides a legal basis for tax planning during property transactions."
+  actionability_reasoning: "Provides a legal basis for tax preparation during property transactions."
   validation_failed:       false
   validation_warnings:     []
 ---

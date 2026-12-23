@@ -51,7 +51,7 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Long-term regulatory reform process."
   materiality_score:       2
-  materiality_reasoning:   "Impacts long-term financial planning and protection."
+  materiality_reasoning:   "Impacts long-term money planning and protection."
   surprise_score:          1
   surprise_reasoning:      "Ongoing industry evolution."
   actionability_score:     2

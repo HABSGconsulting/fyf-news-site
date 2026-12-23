@@ -49,7 +49,7 @@ scoring:
   gate_action:             "Impact post + Premium + Blog"
   editorial_impact_score:  9
   reach_score:             2
-  reach_reasoning:         "High relevance for property sellers and tax planning."
+  reach_reasoning:         "High relevance for property sellers and tax preparation."
   immediacy_score:         2
   immediacy_reasoning:     "Relevant for upcoming tax filing and property transaction planning."
   materiality_score:       2

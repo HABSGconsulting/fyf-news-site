@@ -51,9 +51,9 @@ scoring:
   immediacy_score:         1
   immediacy_reasoning:     "Long-term planning topic."
   materiality_score:       1
-  materiality_reasoning:   "Highlights longevity risk in financial planning."
+  materiality_reasoning:   "Highlights longevity risk in money planning."
   surprise_score:          0
-  surprise_reasoning:      "Standard financial planning advice."
+  surprise_reasoning:      "Standard money planning advice."
   actionability_score:     1
   actionability_reasoning: "Requires adjustment of retirement corpus calculations."
   validation_failed:       false

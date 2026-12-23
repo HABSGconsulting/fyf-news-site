@@ -30,7 +30,7 @@ who_affected_hi:    "लंबे समय के निवेशक जो Nif
 what_changes_en:    "BSE will replace Wipro in the Nifty 50 index effective September 30, triggering passive fund rebalancing."
 what_changes_hi:    "BSE, 30 सितंबर से Nifty 50 इंडेक्स में Wipro की जगह लेगा, जिससे पैसिव फंड्स में रीबैलेंसिंग होगी।"
 action_command_en:  "Monitor your index fund's tracking error as fund managers adjust holdings to match the new Nifty 50 composition."
-action_command_hi:  "अपने इंडेक्स फंड के ट्रैकिंग एरर पर नज़र रखें क्योंकि फंड मैनेजर नई Nifty 50 संरचना के अनुसार होल्डिंग्स को एडजस्ट करेंगे।"
+action_command_hi:  "अपने इंडेक्स फंड के ट्रैकिंग एरर पर नजर रखें क्योंकि फंड मैनेजर नई Nifty 50 संरचना के अनुसार होल्डिंग्स को एडजस्ट करेंगे।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

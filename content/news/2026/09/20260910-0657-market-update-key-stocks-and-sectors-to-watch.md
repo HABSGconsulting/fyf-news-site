@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "Market update: Key stocks and sectors to watch today"
-title_hi:        "मार्केट अपडेट: आज किन शेयरों और सेक्टरों पर रखें नज़र"
+title_hi:        "मार्केट अपडेट: आज किन शेयरों और सेक्टरों पर रखें नजर"
 date:            2026-09-10T06:57:52+05:30
 draft:           false
 content_type:    "news"

@@ -21,7 +21,7 @@ concept_difficulty: "beginner"
 premium:         false
 push_notify:     false
 shareable:       true
-whatsapp_caption: "Good news for Andhra Pradesh govt employees: DA hike and pending arrears announced for October. Check how this impacts your financial planning."
+whatsapp_caption: "Good news for Andhra Pradesh govt employees: DA hike and pending arrears announced for October. Check how this impacts your finances."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "This update directly impacts Andhra Pradesh state government employees and pensioners."

@@ -28,7 +28,7 @@ whatsapp_caption: "Dining out? Know your rights regarding service charges. CCPA 
 who_affected_en:    "Every consumer who dines at restaurants or hotels is affected by this regulatory move."
 who_affected_hi:    "यह नियामक कदम उन सभी उपभोक्ताओं को प्रभावित करता है जो रेस्तरां या होटल में खाना खाते हैं।"
 what_changes_en:    "The CCPA has cracked down on 41 restaurants, clarifying that service charges are strictly voluntary and cannot be added to your bill by default."
-what_changes_hi:    "CCPA ने 41 रेस्तरां के खिलाफ कार्रवाई की है और स्पष्ट किया है कि सर्विस चार्ज पूरी तरह से स्वैच्छिक है और इसे आपके बिल में डिफ़ॉल्ट रूप से नहीं जोड़ा जा सकता।"
+what_changes_hi:    "CCPA ने 41 रेस्तरां के खिलाफ कार्रवाई की है और स्पष्ट किया है कि सर्विस चार्ज पूरी तरह से स्वैच्छिक है और इसे आपके बिल में डिफॉल्ट रूप से नहीं जोड़ा जा सकता।"
 action_command_en:  "Check your bill carefully before paying and request the removal of any automatic service charge if you do not wish to pay it."
 action_command_hi:  "भुगतान करने से पहले अपने बिल की सावधानीपूर्वक जांच करें और यदि आप सर्विस चार्ज नहीं देना चाहते हैं, तो उसे हटाने का अनुरोध करें।"
 

@@ -47,4 +47,4 @@ Fixed income investors और बैंक के शेयरधारक।
 
 ## आप क्या कर सकते हैं
 
-बैंकों की liquidity सुधरने पर अपने FD rates पर नज़र रखें।
+बैंकों की liquidity सुधरने पर अपने FD rates पर नजर रखें।

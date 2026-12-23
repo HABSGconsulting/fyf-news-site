@@ -30,7 +30,7 @@ who_affected_en:    "Homeowners receiving compensation for vacating flats during
 who_affected_hi:    "वे घर के मालिक जिन्हें हाउसिंग सोसाइटी रिडेवलपमेंट के दौरान फ्लैट खाली करने के लिए मुआवजा मिलता है।"
 what_changes_en:    "The ITAT ruled that hardship compensation, such as the ₹82 lakh in the case, is not taxable as income."
 what_changes_hi:    "ITAT ने स्पष्ट किया है कि रिडेवलपमेंट के तहत मिला 'हार्डशिप कंपनसेशन' (जैसे ₹82 लाख) इनकम के रूप में टैक्स योग्य नहीं है।"
-action_command_en:  "Consult your tax advisor to evaluate if your redevelopment compensation qualifies for this exemption before filing your returns."
+action_command_en:  "Consult your tax professional to evaluate if your redevelopment compensation qualifies for this exemption before filing your returns."
 action_command_hi:  "अपना इनकम टैक्स रिटर्न फाइल करने से पहले किसी टैक्स एक्सपर्ट से सलाह लें कि क्या आपका मुआवजा इस छूट के दायरे में आता है।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────

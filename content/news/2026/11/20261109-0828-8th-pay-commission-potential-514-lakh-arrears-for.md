@@ -55,7 +55,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Speculative figures based on historical fitment factors."
   actionability_score:     1
-  actionability_reasoning: "Allows for financial planning of potential windfall gains."
+  actionability_reasoning: "Allows for money planning of potential windfall gains."
   validation_failed:       false
   validation_warnings:     []
 ---

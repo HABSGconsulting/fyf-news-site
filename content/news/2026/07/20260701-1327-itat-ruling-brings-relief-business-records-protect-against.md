@@ -30,7 +30,7 @@ who_affected_hi:    "वे business owner जिन्हें demonetisation 
 what_changes_en:    "The ITAT ruled that cash deposits backed by valid business records cannot be classified as unexplained income, quashing a ₹21 lakh tax demand."
 what_changes_hi:    "ITAT ने स्पष्ट किया कि यदि आपके पास वैध business records हैं, तो जमा की गई नकदी को unexplained income नहीं माना जा सकता, जिससे ₹21 लाख का टैक्स डिमांड रद्द हो गया।"
 action_command_en:  "Ensure all your business transactions and cash deposits are supported by clear, verifiable documentation to defend against potential tax notices."
-action_command_hi:  "अपने सभी business transactions और cash deposits के पुख्ता दस्तावेज़ संभाल कर रखें ताकि भविष्य में किसी भी टैक्स नोटिस का सामना मजबूती से किया जा सके।"
+action_command_hi:  "अपने सभी business transactions और cash deposits के पुख्ता दस्तावेज संभाल कर रखें ताकि भविष्य में किसी भी टैक्स नोटिस का सामना मजबूती से किया जा सके।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

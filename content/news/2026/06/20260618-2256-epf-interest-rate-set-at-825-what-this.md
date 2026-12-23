@@ -56,7 +56,7 @@ scoring:
   surprise_score:          1
   surprise_reasoning:      "Expected announcement following standard EPFO procedures."
   actionability_score:     1
-  actionability_reasoning: "Subscribers need to know when to expect the credit for tax planning."
+  actionability_reasoning: "Subscribers need to know when to expect the credit for tax preparation."
   validation_failed:       false
   validation_warnings:     []
 ---

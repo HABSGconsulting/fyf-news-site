@@ -21,7 +21,7 @@ concept_difficulty: "intermediate"
 premium:         true
 push_notify:     true
 shareable:       true
-whatsapp_caption: "IRDAI is planning to cap insurance commissions. This could lead to cheaper premiums for you. Read our detailed analysis on how this impacts your financial planning."
+whatsapp_caption: "IRDAI is planning to cap insurance commissions. This could lead to cheaper premiums for you. Read our detailed analysis on how this impacts your finances."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "New investors and policyholders looking for cost-effective insurance coverage."

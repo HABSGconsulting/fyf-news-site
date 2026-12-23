@@ -29,7 +29,7 @@ who_affected_hi:    "अनलिस्टेड शेयर या प्र�
 what_changes_en:    "SEBI is drafting a framework to ensure pre-IPO platforms complement public listings rather than replacing them."
 what_changes_hi:    "SEBI एक ऐसा फ्रेमवर्क तैयार कर रहा है जिससे प्री-IPO प्लेटफॉर्म पब्लिक लिस्टिंग के पूरक बनें, न कि उसका विकल्प।"
 action_command_en:  "Monitor SEBI's upcoming public consultation paper to understand how these rules might impact your unlisted portfolio."
-action_command_hi:  "SEBI के आगामी सार्वजनिक परामर्श पत्र (consultation paper) पर नज़र रखें ताकि आप समझ सकें कि ये नियम आपके अनलिस्टेड पोर्टफोलियो को कैसे प्रभावित करेंगे।"
+action_command_hi:  "SEBI के आगामी सार्वजनिक परामर्श पत्र (consultation paper) पर नजर रखें ताकि आप समझ सकें कि ये नियम आपके अनलिस्टेड पोर्टफोलियो को कैसे प्रभावित करेंगे।"
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"

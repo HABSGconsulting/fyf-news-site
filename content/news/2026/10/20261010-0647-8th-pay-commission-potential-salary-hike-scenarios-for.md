@@ -21,7 +21,7 @@ concept_difficulty: "intermediate"
 premium:         true
 push_notify:     false
 shareable:       true
-whatsapp_caption: "8th Pay Commission update: How potential fitment factors could impact your take-home pay and financial planning. Read the full breakdown here."
+whatsapp_caption: "8th Pay Commission update: How potential fitment factors could impact your take-home pay and money planning. Read the full breakdown here."
 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Central government employees and their households are the primary beneficiaries of this upcoming revision."

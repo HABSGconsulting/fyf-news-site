@@ -26,8 +26,8 @@ whatsapp_caption: "Tax audit रिपोर्ट सबमिट होने 
 # ── RETAIL LENS ─────────────────────────────────────────────────────────────
 who_affected_en:    "Taxpayers whose accounts are subject to a mandatory tax audit."
 who_affected_hi:    "वे करदाता जिनके खाते अनिवार्य टैक्स ऑडिट के दायरे में आते हैं।"
-what_changes_en:    "Submission by your CA is only half the process; you must log in to the e-filing portal to accept and verify the report."
-what_changes_hi:    "आपके CA द्वारा सबमिशन केवल आधी प्रक्रिया है; आपको रिपोर्ट स्वीकार करने और वेरिफाई करने के लिए e-filing पोर्टल पर लॉग इन करना होगा।"
+what_changes_en:    "Submission by a qualified tax professional is only half the process; you must log in to the e-filing portal to accept and verify the report."
+what_changes_hi:    "योग्य कर विशेषज्ञ द्वारा सबमिशन केवल आधी प्रक्रिया है; आपको रिपोर्ट स्वीकार करने और वेरिफाई करने के लिए e-filing पोर्टल पर लॉग इन करना होगा।"
 action_command_en:  "Log in to the Income Tax e-filing portal immediately to check and approve your audit report."
 action_command_hi:  "अपनी ऑडिट रिपोर्ट की जांच और उसे अप्रूव करने के लिए तुरंत Income Tax e-filing पोर्टल पर लॉग इन करें।"
 

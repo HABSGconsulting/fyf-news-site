@@ -30,7 +30,7 @@ who_affected_hi:    "यह उन सभी लोगों के लिए �
 what_changes_en:    "SEBI is creating a new portal called Project DRISHTI to bring all market data into one place."
 what_changes_hi:    "SEBI 'प्रोजेक्ट दृष्टि' नामक एक नया पोर्टल बना रहा है ताकि बाजार का सारा डेटा एक ही जगह मिल सके।"
 action_command_en:  "Keep an eye on future updates from SEBI regarding this portal if you are interested in researching market trends."
-action_command_hi:  "यदि आप बाजार के रुझानों को समझने में रुचि रखते हैं, तो भविष्य में SEBI द्वारा दी जाने वाली जानकारी पर नज़र रखें।"
+action_command_hi:  "यदि आप बाजार के रुझानों को समझने में रुचि रखते हैं, तो भविष्य में SEBI द्वारा दी जाने वाली जानकारी पर नजर रखें।"
 
 # ── THE STORY ───────────────────────────────────────────────────────────────
 what_happened_en:   "SEBI announced Project DRISHTI to standardise market data. Currently, data is scattered across many different websites and formats. This project will make it easier for people to access and understand market information."

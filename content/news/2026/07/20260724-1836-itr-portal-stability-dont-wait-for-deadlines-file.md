@@ -1,7 +1,7 @@
 ---
 # ── CORE ────────────────────────────────────────────────────────────────────
 title:           "ITR portal stability: Don't wait for deadlines, file your taxes early"
-title_hi:        "ITR पोर्टल की स्थिरता: डेडलाइन का इंतज़ार न करें, समय से रिटर्न भरें"
+title_hi:        "ITR पोर्टल की स्थिरता: डेडलाइन का इंतजार न करें, समय से रिटर्न भरें"
 date:            2026-07-24T18:36:23+05:30
 draft:           false
 content_type:    "news"

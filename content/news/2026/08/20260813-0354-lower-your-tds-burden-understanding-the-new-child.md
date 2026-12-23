@@ -50,7 +50,7 @@ scoring:
   reach_score:             2
   reach_reasoning:         "High relevance for salaried taxpayers and parents planning for education expenses."
   immediacy_score:         2
-  immediacy_reasoning:     "Relevant for current tax planning cycles and upcoming TDS filings."
+  immediacy_reasoning:     "Relevant for current tax preparation cycles and upcoming TDS filings."
   materiality_score:       2
   materiality_reasoning:   "Direct impact on cash flow through reduced TDS deductions."
   surprise_score:          1
