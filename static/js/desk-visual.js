@@ -67,7 +67,9 @@
   };
 
   var draw = function () {
-    list = items.filter(function (it) { return it.day === day; }).slice(0, 40);
+    list = items.filter(function (it) {
+      return it.day === day && (!policy || (it.audience || "family") === (window.fyfAudience || "family"));
+    }).slice(0, 40);
     host.querySelector(".dv-when").textContent = list.length ? list[0].dayFull + " · " + list.length + " " + t(policy ? "decisions" : "stories", policy ? "निर्णय" : "ख़बरें") : "";
     host.querySelector(".dv-picture").innerHTML = policy ? policyPicture() : newsPicture();
     marks = [].slice.call(host.querySelectorAll("[data-i]"));
@@ -80,7 +82,8 @@
       : t("Each dot is a story: higher means a higher impact rating. Tap one to read it.", "हर बिंदु एक ख़बर है: जितना ऊपर, उतनी अधिक प्रभाव रेटिंग। पढ़ने के लिए टैप करें।")) + "</p>";
   draw();
 
-  // The calendar above changes the picture too.
+  // The calendar above changes the picture too, and so does the policy page's Families / Institutions switch.
+  document.addEventListener("fyf-audience", function () { draw(); });
   document.querySelectorAll(".nd-cal-sheet").forEach(function (b) {
     b.addEventListener("click", function () {
       day = b.getAttribute("data-cal-day") || b.getAttribute("data-pcal-day") || day;

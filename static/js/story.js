@@ -35,6 +35,10 @@ window.FYFStory = (function () {
   function news(d, hi) {
     var t = headings(hi);
     if (hi) t.dates = "तिथियाँ और नियम";
+    if (d.audience === "institution") {
+      t.family = hi ? "संस्थाओं के लिए इसका अर्थ" : "What it means for institutions";
+      t.act = hi ? "क्या करना होगा" : "What to do";
+    }
     var conditions = (d.points || []).slice();
     if (d.who) conditions.push(d.who);
     return '<div class="st">' +
@@ -47,9 +51,10 @@ window.FYFStory = (function () {
       "</div>";
   }
 
-  // Family-style policy cards read like a news story; older ones keep the analyst headings
+  // Family-style policy cards read like a news story; older ones keep the analyst headings.
+  // Stories for institutions use the same layout with their own two headings.
   function policy(d, hi) {
-    if (d.family) return news({ happened: d.context, figures: d.figures, why: d.mechanism, act: d.outlook, points: d.points }, hi);
+    if (d.family) return news({ audience: d.audience, happened: d.context, figures: d.figures, why: d.mechanism, act: d.outlook, points: d.points }, hi);
     var t = hi
       ? { points: "निर्णय के मुख्य तथ्य", path: ["क्यों", "कैसे", "आगे क्या"] }
       : { points: "What was decided", path: ["Why now", "How it works", "What to watch"] };

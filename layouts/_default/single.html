@@ -47,10 +47,10 @@
   {{- $en := dict "happened" ($params.what_happened_en | default "") "why" ($params.why_it_matters_en | default "") "points" ($params.key_points_en | default slice) "figures" ($params.key_figures_en | default slice) "what" ($params.what_changes_en | default "") "who" ($params.who_affected_en | default "") "act" ($params.action_command_en | default "") }}
   {{- $hiData := dict "happened" ($params.what_happened_hi | default ($params.what_happened_en | default "")) "why" ($params.why_it_matters_hi | default ($params.why_it_matters_en | default "")) "points" ($params.key_points_hi | default ($params.key_points_en | default slice)) "figures" ($params.key_figures_hi | default ($params.key_figures_en | default slice)) "what" ($params.what_changes_hi | default ($params.what_changes_en | default "")) "who" ($params.who_affected_hi | default ($params.who_affected_en | default "")) "act" ($params.action_command_hi | default ($params.action_command_en | default "")) }}
   {{- if $isPolicy }}
-    {{- $en = dict "family" (eq ($params.style | default "") "family") "points" ($params.key_points | default slice) "figures" ($params.key_figures | default slice) "context" $ctx "mechanism" $mech "outlook" $fwd }}
+    {{- $en = dict "family" (eq ($params.style | default "") "family") "audience" ($params.audience | default "family") "points" ($params.key_points | default slice) "figures" ($params.key_figures | default slice) "context" $ctx "mechanism" $mech "outlook" $fwd }}
     {{- $hiData = $en }}
   {{- end }}
-  <script src="/js/story.js"></script>
+  <script src="/js/story.js?v={{ os.ReadFile "static/js/story.js" | md5 }}"></script>
   <script src="/js/desk-notes.js"></script>
   <script>
   (function () {

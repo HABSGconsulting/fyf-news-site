@@ -37,7 +37,7 @@
   {{- $dayIso := .Date | time.Format "2006-01-02" }}
   {{- if in $allowedJsonDays $dayIso }}
     {{- $p := .Params }}
-    {{- $policyJson = $policyJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "title" .Title "ministry" ($p.ministry | default "Government of India") "decisionType" ($p.decision_type | default "Policy") "horizon" ($p.horizon | default "") "sentiment" ($p.sentiment | default "neutral") "score" ($p.relevance_score | default 6) "materiality" ($p.materiality_flag | default false) "sourceUrl" ($p.source_url | default "") "family" (eq ($p.style | default "") "family") "context" ($p.context_and_trigger | default "") "mechanism" ($p.mechanism_of_impact | default "") "outlook" ($p.forward_outlook | default "") "points" ($p.key_points | default slice) "figures" ($p.key_figures | default slice) "personas" ($p.personas_affected | default slice) "sectors" ($p.sectors_affected | default slice)) }}
+    {{- $policyJson = $policyJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "title" .Title "ministry" ($p.ministry | default "Government of India") "decisionType" ($p.decision_type | default "Policy") "horizon" ($p.horizon | default "") "sentiment" ($p.sentiment | default "neutral") "score" ($p.relevance_score | default 6) "materiality" ($p.materiality_flag | default false) "sourceUrl" ($p.source_url | default "") "family" (eq ($p.style | default "") "family") "audience" ($p.audience | default "family") "context" ($p.context_and_trigger | default "") "mechanism" ($p.mechanism_of_impact | default "") "outlook" ($p.forward_outlook | default "") "points" ($p.key_points | default slice) "figures" ($p.key_figures | default slice) "personas" ($p.personas_affected | default slice) "sectors" ($p.sectors_affected | default slice)) }}
   {{- end }}
 {{- end }}
 
@@ -70,6 +70,10 @@
 <!-- Neat 8/10 Decision Type Filter + 2/10 Shaded Search Bar -->
 <section class="nd-lens-band">
   <div class="fyf-wrap">
+    <div class="nd-lens-pills" id="polAudienceBar" role="group" aria-label="{{ if $isHindi }}किसके लिए{{ else }}Who it is for{{ end }}">
+      <button type="button" class="nd-lens-pill is-active" data-paud="family">{{ if $isHindi }}परिवारों के लिए{{ else }}For Families{{ end }}</button>
+      <button type="button" class="nd-lens-pill" data-paud="institution">{{ if $isHindi }}संस्थाओं के लिए{{ else }}For Institutions{{ end }}</button>
+    </div>
     <div class="nd-lens-deck">
       <div class="nd-lens-left" id="polLensBar" role="group" aria-label="Filter by decision type">
         <span class="nd-lens-title">{{ if $isHindi }}निर्णय प्रकार{{ else }}Decision Type{{ end }}</span>
@@ -131,7 +135,7 @@
 
   <!-- Empty State -->
   <div class="nd-empty" id="polEditionEmpty" style="display:none">
-    <p>{{ if $isHindi }}इस फ़िल्टर से मेल खाने वाला कोई नीतिगत निर्णय नहीं मिला।{{ else }}No policy briefs match that filter or search.{{ end }}</p>
+    <p>{{ if $isHindi }}यहाँ अभी कोई नीतिगत निर्णय नहीं है।{{ else }}No policy briefs here yet.{{ end }}</p>
     <button type="button" class="nd-btn nd-btn--ghost" id="polResetBtn">{{ if $isHindi }}फ़िल्टर रीसेट करें{{ else }}Reset Filters{{ end }}</button>
   </div>
 
@@ -161,7 +165,7 @@
   <div class="nd-drawer-body" id="polDrawerBody"></div>
 </aside>
 
-<script src="/js/story.js"></script>
+<script src="/js/story.js?v={{ os.ReadFile "static/js/story.js" | md5 }}"></script>
 <script src="/js/desk-notes.js"></script>
 <script type="application/json" id="fyfPolicyData">{{ $policyJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfPolicyCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
@@ -169,11 +173,13 @@
 (function () {
   var SITE_IS_HI = {{ if $isHindi }}true{{ else }}false{{ end }};
   var allItems = [];
+  var everyItem = [];
   var calDays = [];
-  try { allItems = JSON.parse(document.getElementById("fyfPolicyData").textContent || "[]"); } catch (e) {}
+  try { everyItem = JSON.parse(document.getElementById("fyfPolicyData").textContent || "[]"); } catch (e) {}
   try { calDays = JSON.parse(document.getElementById("fyfPolicyCalDays").textContent || "[]"); } catch (e) {}
 
   var activeDay = calDays.length ? calDays[0].iso : "";
+  var audience = location.hash === "#institutions" ? "institution" : "family";
   var activeType = "ALL";
   var searchQuery = "";
   var rotateOffset = 0;
@@ -524,6 +530,35 @@
   }
 
   loadState();
+
+  // Families and institutions are two views of the same desk
+  function showAudience(name) {
+    audience = name;
+    window.fyfAudience = name;
+    allItems = everyItem.filter(function (it) { return (it.audience || "family") === name; });
+    activeType = "ALL";
+    rotateOffset = 0;
+    document.querySelectorAll("#polAudienceBar [data-paud]").forEach(function (b) {
+      var on = b.getAttribute("data-paud") === name;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    document.querySelectorAll("#polLensBar [data-plens]").forEach(function (b) {
+      var type = b.getAttribute("data-plens");
+      b.classList.toggle("is-active", type === "ALL");
+      b.style.display = type === "ALL" || allItems.some(function (it) { return it.decisionType === type; }) ? "" : "none";
+    });
+  }
+  document.querySelectorAll("#polAudienceBar [data-paud]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-paud");
+      history.replaceState(null, "", name === "institution" ? "#institutions" : location.pathname);
+      showAudience(name);
+      renderEdition(true);
+      document.dispatchEvent(new Event("fyf-audience"));
+    });
+  });
+  showAudience(audience);
 
   document.querySelectorAll("#polLensBar [data-plens]").forEach(function (btn) {
     btn.addEventListener("click", function () {
