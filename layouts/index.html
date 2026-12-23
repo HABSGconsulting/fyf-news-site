@@ -102,12 +102,8 @@
 <section class="nd-edition-hero">
   <div class="fyf-wrap nd-edition-grid">
     <div class="nd-edition-copy">
-      <div class="nd-edition-meta-row">
-        <span class="nd-kicker">{{ if $isHindi }}दैनिक एडिशन · इंट्राडे अपडेट{{ else }}Daily Edition · Refreshed Intraday{{ end }}</span>
-        <span class="nd-fresh-pill" id="ndNewSincePill" style="display:none"></span>
-      </div>
-      <h1>{{ if $isHindi }}आज की वित्तीय खबरें आपके पैसे के लिए क्या मायने रखती हैं{{ else }}What today’s financial news means for your money.{{ end }}</h1>
-      <p class="nd-lead">{{ if $isHindi }}शीर्ष 3 प्रमुख ख़बरें हर अपडेट के साथ बदलती हैं, दिन की बाकी ख़बरें स्पष्ट संक्षेप के साथ नीचे हैं, और पिछले 2 दिन शांत संदर्भ के लिए।{{ else }}Three rotating lead briefs at the top, the rest of today’s dispatches right below with full context, and the previous two days tucked cleanly underneath.{{ end }}</p>
+      <h1>{{ if $isHindi }}आपके पैसे की ख़बरें{{ else }}Today’s money news{{ end }}</h1>
+      <span class="nd-fresh-pill" id="ndNewSincePill" style="display:none"></span>
     </div>
 
     {{- if $calendarDays }}
@@ -154,15 +150,14 @@
 
 <!-- Main 4-Tier Newsroom Stage -->
 <div class="fyf-wrap nd-edition-stage" id="ndEditionStage">
-  <section class="dv" id="deskVisual" data-desk="news"></section>
+  <div class="nd-front">
+  <div class="nd-front-main">
 
   <!-- TIER 1: Top 3 Rotating Lead Briefs (Clean 6-Cell Structured Cards) -->
   <section class="nd-tier nd-tier--leads" id="ndTierLeads">
     <div class="nd-tier-head">
       <div>
-        <span class="nd-tier-eyebrow">{{ if $isHindi }}शीर्ष 3 प्रमुख विश्लेषण{{ else }}Top 3 Lead Briefs{{ end }}</span>
         <h2 id="ndActiveDayHeading">{{ with (index $calendarDays 0) }}{{ .full }}{{ end }}</h2>
-        <p class="nd-key">{{ if $isHindi }}<i class="is-positive"></i>सकारात्मक <i class="is-neutral"></i>तटस्थ <i class="is-negative"></i>नकारात्मक <span>अंक = 10 में से प्रभाव</span>{{ else }}<i class="is-positive"></i>Positive <i class="is-neutral"></i>Neutral <i class="is-negative"></i>Negative <span>Number = impact out of 10</span>{{ end }}</p>
       </div>
       <div class="nd-tier-actions">
         <button type="button" class="nd-rotate-btn" id="ndRotateBtn" style="display:none" title="Cycle next 3 stories from this day">
@@ -180,8 +175,7 @@
   <section class="nd-tier nd-tier--rest" id="ndTierRest" style="display:none">
     <div class="nd-tier-head">
       <div>
-        <span class="nd-tier-eyebrow">{{ if $isHindi }}आज की अन्य महत्वपूर्ण ख़बरें{{ else }}Rest of Today’s Edition{{ end }}</span>
-        <h2>{{ if $isHindi }}अधिक विस्तार से{{ else }}More Dispatches Today{{ end }}</h2>
+        <h2>{{ if $isHindi }}आज की और ख़बरें{{ else }}Also today{{ end }}</h2>
       </div>
       <span class="nd-count-badge" id="ndRestCount"></span>
     </div>
@@ -198,13 +192,16 @@
   <section class="nd-tier nd-tier--prev" id="ndTierPrev" style="display:none">
     <div class="nd-tier-head">
       <div>
-        <span class="nd-tier-eyebrow">{{ if $isHindi }}पिछले 2 दिन · रेटिंग क्रम में{{ else }}Previous 2 Days · Stepped by Impact{{ end }}</span>
-        <h2>{{ if $isHindi }}हाल के दिनों की झलक{{ else }}In Case You Missed It{{ end }}</h2>
+        <h2>{{ if $isHindi }}पिछले दिन{{ else }}Earlier this week{{ end }}</h2>
       </div>
       <button type="button" class="nd-link-btn" id="ndToggleOlderBtn" style="display:none"></button>
     </div>
     <div class="nd-prev-groups" id="ndPrevGroups"></div>
   </section>
+
+  </div>
+  <aside class="nd-rail"><section class="dv" id="deskVisual" data-desk="news"></section></aside>
+  </div>
 
   <!-- TIER 4: Further Reading — Auto-Classified Themed Topic Rectangles (Last 4 Days) -->
   {{- if $cappedMoreReads }}
@@ -377,77 +374,28 @@
     return '<span class="nd-ring nd-ring--' + tone + '" style="--ring:' + (score * 10) + '" role="img" aria-label="' + label + '" title="' + label + '"><b>' + score + '</b></span>';
   }
 
-  // TIER 1 Card: ring + audience, then the story itself
-  function renderLeadCard(it) {
-    var title = getTitle(it, SITE_IS_HI);
-    var what = getWhat(it, SITE_IS_HI);
-    var isRead = !!readIds[it.id];
-    var sent = String(it.sentiment || "neutral").toLowerCase();
-    var scoreVal = Math.max(1, Math.min(10, parseInt(it.score, 10) || 5));
+  // One quiet line for every story: tone dot, tone, who it is for
+  function metaLine(it) {
+    var tone = String(it.sentiment || "neutral").toLowerCase();
+    if (tone !== "positive" && tone !== "negative") tone = "neutral";
     var who = it.persona && it.personaLabel && !/^all readers$/i.test(it.personaLabel) ? it.personaLabel : "";
+    return '<span class="rd-meta"><i class="rd-dot rd-dot--' + tone + '"></i>' + esc(sentimentLabel(tone, SITE_IS_HI)) +
+      (who ? '<span class="rd-sep">·</span>' + esc(who) : '') + '</span>';
+  }
+
+  function story(it, cls, withSummary) {
+    var what = (SITE_IS_HI ? it.happenedHi : it.happenedEn) || getWhat(it, SITE_IS_HI);
     return (
-      '<article class="nd-lead6 nd-story' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-story-head">' +
-          scoreRing(sent, scoreVal) +
-          (who ? '<span class="nd-who">' + esc(who) + '</span>' : '') +
-        '</div>' +
-        '<h3 class="nd-story-title">' + esc(title) + '</h3>' +
-        (what ? '<p class="nd-story-desc">' + esc(what) + '</p>' : '') +
-        '<span class="nd-story-go" aria-hidden="true">' + (SITE_IS_HI ? "पढ़ें →" : "Read →") + '</span>' +
+      '<article class="rd-item ' + cls + (readIds[it.id] ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        metaLine(it) +
+        '<h3>' + esc(getTitle(it, SITE_IS_HI)) + '</h3>' +
+        (withSummary && what ? '<p>' + esc(what) + '</p>' : '') +
       '</article>'
     );
   }
-
-  // TIER 2 Card: Ring + audience + Headline + Left/Right Summary & Key Takeaway
-  function renderRestCard(it) {
-    var title = getTitle(it, SITE_IS_HI);
-    var what = getWhat(it, SITE_IS_HI);
-    var doTxt = getDo(it, SITE_IS_HI);
-    var isRead = !!readIds[it.id];
-    var sent = String(it.sentiment || "neutral").toLowerCase();
-    var scoreVal = parseInt(it.score, 10) || 5;
-    var who = it.persona && it.personaLabel && !/^all readers$/i.test(it.personaLabel) ? it.personaLabel : "";
-    return (
-      '<article class="nd-rest6 nd-clickable-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-story-head nd-story-head--rest">' +
-          scoreRing(sent, scoreVal) +
-          (who ? '<span class="nd-who">' + esc(who) + '</span>' : '') +
-        '</div>' +
-        '<div class="nd-rest6-inner">' +
-          '<h3 class="nd-card-title">' + esc(title) + '</h3>' +
-          '<div class="nd-card-split">' +
-            '<div class="nd-split-summary">' +
-              '<span class="nd-split-label">' + (SITE_IS_HI ? 'क्या बदलता है' : 'Summary') + '</span>' +
-              '<p>' + esc(what) + '</p>' +
-            '</div>' +
-            '<div class="nd-split-takeaway">' +
-              '<span class="nd-split-label nd-split-label--takeaway">' + (SITE_IS_HI ? 'मुख्य निष्कर्ष' : 'Key Takeaway') + '</span>' +
-              '<p>' + esc(doTxt) + '</p>' +
-            '</div>' +
-          '</div>' +
-        '</div>' +
-      '</article>'
-    );
-  }
-
-  // TIER 3 Row: Persona on Left | Headline | Visual Pyramid Rating Shading (Sorted Ascending)
-  function renderWireRow(it) {
-    var title = getTitle(it, SITE_IS_HI);
-    var isRead = !!readIds[it.id];
-    var scoreVal = Math.max(1, Math.min(10, parseInt(it.score, 10) || 5));
-    // Stepped pyramid fill width & shade intensity based on rating (e.g., 5 -> 35%, 6 -> 48%, 7 -> 62%, 8 -> 78%, 9 -> 90%, 10 -> 100%)
-    var fillPct = Math.min(100, Math.max(24, (scoreVal - 2) * 12.5));
-    var tierCls = scoreVal >= 8 ? "is-tier-high" : (scoreVal >= 7 ? "is-tier-mid" : "is-tier-base");
-    var personaTxt = it.personaLabel || (SITE_IS_HI ? "सभी पाठक" : "General");
-    return (
-      '<button type="button" class="nd-pyr-row ' + tierCls + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" style="--pyr-w:' + fillPct + '%">' +
-        '<span class="nd-pyr-fill" aria-hidden="true"></span>' +
-        '<span class="nd-pyr-persona">' + esc(personaTxt) + '</span>' +
-        '<span class="nd-pyr-title">' + esc(title) + '</span>' +
-        '<span class="nd-pyr-score">' + scoreVal + '/10</span>' +
-      '</button>'
-    );
-  }
+  function renderLeadCard(it) { return story(it, "rd-lead nd-story", true); }
+  function renderRestCard(it) { return story(it, "rd-row nd-clickable-card", true); }
+  function renderWireRow(it)  { return story(it, "rd-row rd-old nd-clickable-card", false); }
 
   // TIER 4 Smart Classifier for Further Reading Quick Links
   function classifyQuickLink(item) {
@@ -686,11 +634,7 @@
 
     var pick = function (en, hiVal) { return useHi && hiVal && hiVal.length ? hiVal : en; };
     drawerBody.innerHTML =
-      '<div class="nd-story-head">' +
-        scoreRing(String(it.sentiment || "neutral").toLowerCase(), Math.max(1, Math.min(10, parseInt(it.score, 10) || 5))) +
-        (it.personaLabel ? '<span class="nd-who">' + esc(it.personaLabel) + '</span>' : '') +
-        '<span class="nd-time">' + esc(it.dayFull) + '</span>' +
-      '</div>' +
+      '<div class="rd-top">' + metaLine(it) + '<span class="rd-date">' + esc(it.dayFull) + '</span></div>' +
       '<h2 class="nd-drawer-title" id="ndDrawerTitle">' + esc(title) + '</h2>' +
       '<div id="ndDeskHost"></div>' +
       window.FYFStory.news({

@@ -1,4 +1,4 @@
-/* The opened story: numbers first, then what happened, what to remember, why it matters.
+/* The opened story: what happened, the key numbers, what to remember, why it matters.
    Used by both desks. Older posts lack the newer fields and simply skip those parts. */
 window.FYFStory = (function () {
   function esc(s) {
@@ -24,13 +24,15 @@ window.FYFStory = (function () {
     var t = hi
       ? { happened: "क्या हुआ", changes: "क्या बदलता है", points: "ध्यान रखें", why: "आपके लिए मायने", who: "किस पर लागू", act: "आप क्या कर सकते हैं" }
       : { happened: "What happened", changes: "What changes", points: "Keep in mind", why: "Why it matters to you", who: "Who it applies to", act: "What you can do" };
+    var intro = d.happened || d.what;
     return '<div class="st">' +
+      (intro ? '<p class="st-intro">' + esc(intro) + "</p>" : "") +
       figures(d.figures) +
-      section(t.happened, para(d.happened), "st-lead") +
-      section(t.changes, para(d.what), d.happened ? "" : "st-lead") +
+      (d.happened ? section(t.changes, para(d.what)) : "") +
       section(t.points, points(d.points)) +
-      section(t.why, para(d.why), "st-why") +
-      '<div class="st-two">' + section(t.who, para(d.who)) + section(t.act, para(d.act), "st-act") + "</div>" +
+      section(t.why, para(d.why)) +
+      section(t.who, para(d.who)) +
+      section(t.act, para(d.act)) +
       "</div>";
   }
 

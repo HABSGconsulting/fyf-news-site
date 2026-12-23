@@ -32,26 +32,13 @@
   </div>
 
   <header class="nd-article-head">
-    <div class="nd-card-top">
-      <span class="nd-time">{{ $params.display_date | default (.Date | time.Format "Monday, 2 January 2006 · 03:04 PM IST") }}</span>
-      {{ with $params.category }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
-      {{ with $params.ministry }}<span class="nd-cat-tag">{{ . }}</span>{{ end }}
-      {{ with $params.impact_horizon }}<span class="nd-horizon-tag">{{ . }}</span>{{ end }}
-      {{ with $params.horizon }}<span class="nd-horizon-tag">{{ . }}</span>{{ end }}
-      {{ with $params.behavioral_risk }}<span class="nd-horizon-tag">Behavioral Risk: {{ . }}</span>{{ end }}
+    {{- $tone := $params.sentiment | default "neutral" | lower }}
+    <div class="rd-top">
+      <span class="rd-meta"><i class="rd-dot rd-dot--{{ $tone }}"></i>{{ with $params.category }}{{ . | humanize | title }}{{ else }}{{ with $params.ministry }}{{ . }}{{ end }}{{ end }}</span>
+      <span class="rd-date">{{ .Date | time.Format "2 January 2006" }}</span>
     </div>
     <h1 id="singleHeadline" data-en="{{ .Title }}" data-hi="{{ $params.title_hi | default .Title }}">{{ $headline }}</h1>
 
-    {{- if gt $score 0 }}
-    <div class="nd-drawer-meter">
-      <span class="nd-pips" aria-label="Impact {{ $score }} out of 10">
-        {{- range seq 1 10 }}
-          <i class="nd-pip{{ if le . $score }}{{ if ge $score 8 }} is-high{{ else }} is-on{{ end }}{{ end }}"></i>
-        {{- end }}
-        <em class="nd-pip-num">Impact {{ $score }}/10</em>
-      </span>
-    </div>
-    {{- end }}
   </header>
 
   {{- $isPolicy := eq .Section "policy" }}
