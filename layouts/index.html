@@ -64,6 +64,16 @@
   {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList "happenedEn" ($p.what_happened_en | default "") "happenedHi" ($p.what_happened_hi | default "") "whyEn" ($p.why_it_matters_en | default "") "whyHi" ($p.why_it_matters_hi | default "") "pointsEn" ($p.key_points_en | default slice) "pointsHi" ($p.key_points_hi | default slice) "figsEn" ($p.key_figures_en | default slice) "figsHi" ($p.key_figures_hi | default slice)) }}
 {{- end }}
 
+{{- /* /today.json: the latest day's strongest headlines, read by the home page of fundyourfreedom.in */}}
+{{- if and (not $isHindi) $distinctDays }}
+  {{- $top := slice }}
+  {{- range first 12 (sort (where $newsJson "day" (index $distinctDays 0)) "score" "desc") }}
+    {{- $top = $top | append (dict "en" .titleEn "hi" .titleHi "url" .permalink) }}
+  {{- end }}
+  {{- $feed := resources.FromString "today.json" (dict "day" (index $distinctDays 0) "stories" $top | jsonify) }}
+  {{- $feed.Publish }}
+{{- end }}
+
 {{- /* Capped More Reads: strictly last 4 active days, deduplicated by URL */}}
 {{- $allMoreReads := slice }}
 {{- $seenUrls := slice }}
