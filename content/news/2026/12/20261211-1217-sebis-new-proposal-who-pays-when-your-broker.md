@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रोकर की वर्तमा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is moving to tighten rules on broker errors, which is a positive step for investor protection. I'll keep you updated as these rules are finalized."
-advisor_talking_point_hi: "SEBI ब्रोकर की गलतियों पर नियमों को सख्त कर रहा है, जो निवेशकों की सुरक्षा के लिए एक सकारात्मक कदम है। जैसे ही ये नियम अंतिम रूप ले लेंगे, मैं आपको अपडेट करता रहूंगा।"
-advisor_opportunity_en:   "Position yourself as a guardian of client interests by explaining how these regulatory shifts improve the safety of their trading environment."
-advisor_opportunity_hi:   "यह समझाकर कि कैसे ये नियामक बदलाव उनके ट्रेडिंग वातावरण की सुरक्षा में सुधार करते हैं, खुद को क्लाइंट के हितों के रक्षक के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

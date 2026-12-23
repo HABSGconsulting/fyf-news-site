@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा पॉलिसी प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this premium comparison for a ₹10 lakh health cover. It's a good time to review if your current policy offers the best value for your family's protection."
-advisor_talking_point_hi: "मैं आपके साथ ₹10 लाख के हेल्थ कवर के लिए प्रीमियम की यह तुलना साझा करना चाहता था। यह जांचने का सही समय है कि क्या आपकी मौजूदा पॉलिसी आपके परिवार की सुरक्षा के लिए सबसे अच्छा मूल्य प्रदान कर रही है।"
-advisor_opportunity_en:   "Use this data to initiate a 'financial health check' with your clients, ensuring their insurance coverage is adequate and cost-effective."
-advisor_opportunity_hi:   "इस डेटा का उपयोग अपने क्लाइंट्स के साथ 'फाइनेंशियल हेल्थ चेक' शुरू करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनका इंश्योरेंस कवर पर्याप्त और किफायती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

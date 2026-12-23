@@ -34,10 +34,6 @@ action_command_hi:  "अपने ITR को सही और नियमित
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Supreme Court has made ITR filings critical for motor accident compensation claims. It is another reason why keeping your tax filings accurate and up-to-date is essential for your overall financial security."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि सुप्रीम कोर्ट ने मोटर दुर्घटना मुआवजे के दावों के लिए ITR फाइलिंग को महत्वपूर्ण बना दिया है। यह एक और कारण है कि आपकी समग्र वित्तीय सुरक्षा के लिए अपने टैक्स फाइलिंग को सटीक और अपडेट रखना आवश्यक है।"
-advisor_opportunity_en:   "Use this to emphasize the importance of tax compliance to clients who may be lax about filing their ITRs."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को टैक्स अनुपालन के महत्व पर जोर देने के लिए करें जो अपना ITR फाइल करने में लापरवाही बरतते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

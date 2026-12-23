@@ -34,10 +34,6 @@ action_command_hi:  "Zee Entertainment में अपने जोखिम �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to flag the recent SEBI order regarding Zee Entertainment. Given the uncertainty, we should review your exposure to this stock."
-advisor_talking_point_hi: "मैं आपको Zee Entertainment के बारे में आए हालिया SEBI आदेश के बारे में सूचित करना चाहता हूँ। अनिश्चितता को देखते हुए, हमें इस स्टॉक में आपके निवेश की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with exposure to Zee to discuss risk management and portfolio rebalancing."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का Zee में निवेश है, उनसे संपर्क करें और रिस्क मैनेजमेंट और पोर्टफोलियो रीबैलेंसिंग पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

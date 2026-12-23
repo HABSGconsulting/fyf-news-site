@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता जांचने औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update on the PM Surya Ghar scheme; it is a great way to reduce your fixed monthly overheads."
-advisor_talking_point_hi: "मैं आपके साथ PM Surya Ghar योजना का यह अपडेट साझा करना चाहता था; यह आपके मासिक खर्चों को कम करने का एक बेहतरीन तरीका है।"
-advisor_opportunity_en:   "Use this to discuss long-term expense management with clients and help them optimize their household cash flow."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ दीर्घकालिक खर्च प्रबंधन पर चर्चा करने और उनके घरेलू कैश फ्लो को बेहतर बनाने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

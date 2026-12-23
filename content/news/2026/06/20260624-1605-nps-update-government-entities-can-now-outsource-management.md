@@ -34,10 +34,6 @@ action_command_hi:  "अपने HR विभाग से पता करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that PFRDA has streamlined NPS operations for government entities with a fixed ₹500 annual PoP fee. This should lead to smoother account management for your NPS portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि PFRDA ने सरकारी संस्थानों के लिए NPS संचालन को आसान बना दिया है, जिसमें PoP शुल्क ₹500 सालाना तय किया गया है। इससे आपके NPS पोर्टफोलियो का प्रबंधन और बेहतर होगा।"
-advisor_opportunity_en:   "Use this to reach out to government sector clients and offer a review of their NPS contribution status and account mapping."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी क्षेत्र के क्लाइंट्स से संपर्क करने और उनके NPS योगदान की स्थिति और अकाउंट मैपिंग की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

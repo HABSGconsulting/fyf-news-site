@@ -35,10 +35,6 @@ action_command_hi:  "अपने इंटरनेशनल पोर्टफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent US Fed rate hike, which may cause some short-term volatility in global markets. Please stay calm and focus on your long-term goals, as this is a standard monetary policy adjustment."
-advisor_talking_point_hi: "मैं आपको US Fed द्वारा ब्याज दरों में की गई बढ़ोतरी के बारे में सूचित करना चाहता था, जिससे वैश्विक बाजारों में थोड़ी अस्थिरता आ सकती है। कृपया घबराएं नहीं और अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखें, क्योंकि यह monetary policy का एक सामान्य हिस्सा है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of asset allocation and geographical diversification with your clients. It is a good time to rebalance portfolios if international exposure has exceeded target limits."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ asset allocation और भौगोलिक विविधीकरण (geographical diversification) के महत्व पर चर्चा करने के लिए करें। यदि इंटरनेशनल एक्सपोजर तय सीमा से अधिक हो गया है, तो पोर्टफोलियो को rebalance करने का यह सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा IT सेक्टर ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed the recent recovery in IT stocks. While the sector is showing strength, it's important to remain cautious given the challenging earnings environment ahead."
-advisor_talking_point_hi: "मैंने IT स्टॉक्स में हालिया रिकवरी देखी है। हालांकि सेक्टर मजबूती दिखा रहा है, लेकिन आगे के चुनौतीपूर्ण अर्निंग्स माहौल को देखते हुए सतर्क रहना जरूरी है।"
-advisor_opportunity_en:   "Use this trend to review IT-focused mutual fund holdings for clients who may be over-concentrated in the sector."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग उन क्लाइंट्स के IT-केंद्रित म्यूचुअल फंड होल्डिंग्स की समीक्षा करने के लिए करें, जिनका इस सेक्टर में बहुत अधिक कंसंट्रेशन हो सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

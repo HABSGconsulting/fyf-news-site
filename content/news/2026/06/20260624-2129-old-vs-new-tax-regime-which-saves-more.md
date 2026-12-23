@@ -33,10 +33,6 @@ action_command_hi:  "अपने कुल डिडक्शन का हि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been helping clients optimize their tax structure. If you're earning around 15 LPA, let's review your current regime to ensure you aren't overpaying."
-advisor_talking_point_hi: "मैं क्लाइंट्स को उनके टैक्स स्ट्रक्चर को ऑप्टिमाइज़ करने में मदद कर रहा हूँ। यदि आपकी आय 15 लाख के आसपास है, तो आइए आपके मौजूदा रिजीम की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आप ज्यादा टैक्स नहीं दे रहे हैं।"
-advisor_opportunity_en:   "Use this to offer a 'Tax Audit' session for your clients, which can lead to discussions on tax-saving investments like ELSS or NPS."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को 'टैक्स ऑडिट' सत्र देने के लिए करें, जिससे ELSS या NPS जैसे टैक्स-बचत निवेशों पर चर्चा का रास्ता खुल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

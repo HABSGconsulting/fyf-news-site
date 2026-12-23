@@ -34,10 +34,6 @@ action_command_hi:  "ट्रांजैक्शन लिमिट सेट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am sharing a critical update on credit card security. Please review your card settings, specifically transaction limits and international usage, to ensure your accounts remain secure."
-advisor_talking_point_hi: "मैं क्रेडिट कार्ड सुरक्षा पर एक महत्वपूर्ण अपडेट साझा कर रहा हूं। कृपया अपनी कार्ड सेटिंग्स, विशेष रूप से ट्रांजैक्शन लिमिट और इंटरनेशनल उपयोग की समीक्षा करें, ताकि यह सुनिश्चित हो सके कि आपके खाते सुरक्षित रहें।"
-advisor_opportunity_en:   "Position yourself as a holistic financial guardian by helping clients audit their digital security settings and insurance coverage for cyber fraud."
-advisor_opportunity_hi:   "ग्राहकों को उनकी डिजिटल सुरक्षा सेटिंग्स और साइबर धोखाधड़ी के लिए बीमा कवरेज का ऑडिट करने में मदद करके खुद को एक समग्र वित्तीय संरक्षक के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

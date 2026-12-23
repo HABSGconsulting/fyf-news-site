@@ -32,10 +32,6 @@ action_command_hi:  "अपनी SGB सीरीज की जारी हो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that if you are planning to exit your SGB holdings this December, please ensure your redemption request is submitted well before the deadline to avoid missing the window."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप इस दिसंबर में अपने SGB होल्डिंग्स से बाहर निकलने की योजना बना रहे हैं, तो कृपया सुनिश्चित करें कि आपका रिडेम्पशन अनुरोध समय-सीमा से काफी पहले जमा कर दिया जाए ताकि आप मौका न चूकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's gold allocation and discuss if the proceeds should be reinvested into equity or debt based on their current portfolio goals."
-advisor_opportunity_hi:   "इसे क्लाइंट के गोल्ड एलोकेशन की समीक्षा करने के अवसर के रूप में उपयोग करें और चर्चा करें कि क्या रिडेम्पशन से प्राप्त राशि को उनके पोर्टफोलियो लक्ष्यों के आधार पर इक्विटी या डेट में फिर से निवेश किया जाना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

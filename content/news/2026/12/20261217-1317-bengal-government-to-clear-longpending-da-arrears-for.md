@@ -33,10 +33,6 @@ action_command_hi:  "पात्र लाभार्थियों को �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for my clients in the West Bengal state sector; this infusion of arrears is a great opportunity to optimize your savings or clear high-interest debt."
-advisor_talking_point_hi: "पश्चिम बंगाल राज्य क्षेत्र के मेरे ग्राहकों के लिए अच्छी खबर है; एरियर का यह भुगतान आपकी बचत को अनुकूलित करने या उच्च-ब्याज वाले कर्ज को चुकाने का एक शानदार अवसर है।"
-advisor_opportunity_en:   "Proactively reach out to state government clients to plan for the lump-sum inflow, focusing on tax-efficient investment avenues."
-advisor_opportunity_hi:   "एकमुश्त राशि के आने की योजना बनाने के लिए राज्य सरकार के ग्राहकों से सक्रिय रूप से संपर्क करें, और टैक्स-कुशल निवेश विकल्पों पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

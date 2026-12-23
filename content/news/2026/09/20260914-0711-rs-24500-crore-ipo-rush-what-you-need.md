@@ -34,10 +34,6 @@ action_command_hi:  "जिस भी IPO में आप निवेश क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that there is a significant rush of IPOs this week. If you are planning to apply, let's review the valuations together to ensure they align with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि इस हफ्ते IPO की काफी भीड़ है। यदि आप आवेदन करने की योजना बना रहे हैं, तो आइए वैल्युएशन की समीक्षा करें ताकि यह सुनिश्चित हो सके कि वे आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use the IPO rush to educate clients on the difference between listing gains and long-term fundamental investing."
-advisor_opportunity_hi:   "IPO रश का उपयोग क्लाइंट्स को लिस्टिंग गेन्स और लॉन्ग-टर्म फंडामेंटल इन्वेस्टिंग के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

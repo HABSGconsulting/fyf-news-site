@@ -33,10 +33,6 @@ action_command_hi:  "कॉर्पोरेट गवर्नेंस से
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the situation with Zee Entertainment closely. Given the significant haircut news, it is a good time to revisit your exposure to this stock."
-advisor_talking_point_hi: "मैं Zee Entertainment से जुड़ी स्थिति पर बारीकी से नजर रख रहा हूँ। लोन हेयरकट की बड़ी खबर को देखते हुए, इस स्टॉक में अपने एक्सपोजर की समीक्षा करना सही रहेगा।"
-advisor_opportunity_en:   "Proactively reach out to clients holding this stock to discuss risk management and portfolio diversification."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और रिस्क मैनेजमेंट तथा पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

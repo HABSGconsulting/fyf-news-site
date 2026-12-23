@@ -34,10 +34,6 @@ action_command_hi:  "रिडेम्पशन राशि के क्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your portfolio—the SGB 2018-19 Series III has matured today with excellent returns. I suggest we discuss how to reinvest these proceeds to maintain your asset allocation."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—SGB 2018-19 सीरीज III आज शानदार रिटर्न के साथ मैच्योर हो गई है। मेरा सुझाव है कि हम इस राशि को फिर से निवेश करने पर चर्चा करें ताकि आपका एसेट एलोकेशन बना रहे।"
-advisor_opportunity_en:   "This is a perfect opportunity to re-engage clients and discuss reinvestment options like debt mutual funds or new equity SIPs."
-advisor_opportunity_hi:   "यह क्लाइंट्स के साथ फिर से जुड़ने और डेट म्यूचुअल फंड या नए इक्विटी SIP जैसे पुनर्निवेश विकल्पों पर चर्चा करने का एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

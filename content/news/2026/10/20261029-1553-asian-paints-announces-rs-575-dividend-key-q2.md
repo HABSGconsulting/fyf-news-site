@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप dividend प्राप्त करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Asian Paints has declared an interim dividend. It remains a steady performer for portfolios focused on consistent dividend income."
-advisor_talking_point_hi: "Asian Paints ने interim dividend की घोषणा की है। यह उन portfolios के लिए एक स्थिर performer बना हुआ है जो नियमित dividend आय पर केंद्रित हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review dividend-yielding stocks in your clients' portfolios and ensure their KYC details are current."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के portfolios में dividend देने वाले शेयरों की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनकी KYC जानकारी अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

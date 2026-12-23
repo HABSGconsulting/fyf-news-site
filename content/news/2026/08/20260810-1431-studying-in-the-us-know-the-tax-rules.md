@@ -33,10 +33,6 @@ action_command_hi:  "brokerage खाता खोलने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this guide for students in the US. If you have children or family members studying abroad, this is essential reading for their financial planning."
-advisor_talking_point_hi: "मैं अमेरिका में पढ़ रहे छात्रों के लिए यह गाइड साझा करना चाहता हूँ। यदि आपके बच्चे या परिवार के सदस्य विदेश में पढ़ाई कर रहे हैं, तो उनकी वित्तीय योजना (financial planning) के लिए इसे पढ़ना बहुत जरूरी है।"
-advisor_opportunity_en:   "Offer specialized tax advisory services for NRI clients or those with children studying abroad."
-advisor_opportunity_hi:   "NRI ग्राहकों या विदेश में पढ़ाई कर रहे बच्चों वाले परिवारों के लिए विशेष टैक्स परामर्श सेवाएँ प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

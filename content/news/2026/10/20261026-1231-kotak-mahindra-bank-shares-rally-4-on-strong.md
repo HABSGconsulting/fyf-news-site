@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio का पुनर्मूल्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Kotak Mahindra Bank's Q2 results show solid growth, which is reflected in the positive market sentiment today. It reinforces the bank's fundamental strength within your portfolio."
-advisor_talking_point_hi: "Kotak Mahindra Bank के Q2 नतीजे मजबूत विकास को दर्शाते हैं, जिसका असर आज बाजार की सकारात्मक प्रतिक्रिया में दिख रहा है। यह आपके portfolio में बैंक की fundamental मजबूती को पुष्ट करता है।"
-advisor_opportunity_en:   "Use this momentum to discuss the importance of quality banking stocks in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने clients के साथ एक diversified portfolio में quality banking stocks के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

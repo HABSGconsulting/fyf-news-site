@@ -32,10 +32,6 @@ action_command_hi:  "EPFO पोर्टल पर अपने क्लेम
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on EPF claim timelines, as many clients often ask about delays in their PF settlement."
-advisor_talking_point_hi: "मैं आपके साथ EPF क्लेम की समय-सीमा से जुड़ी यह जानकारी साझा करना चाहता था, क्योंकि अक्सर क्लाइंट्स PF सेटलमेंट में देरी को लेकर पूछते हैं।"
-advisor_opportunity_en:   "Use this to assist clients in managing their liquidity expectations during job transitions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को नौकरी बदलने के दौरान उनकी लिक्विडिटी संबंधी उम्मीदों को मैनेज करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "बाजार की अस्थिरता देख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in global markets. It is important to remember that such fluctuations are part of the market cycle and staying invested is key to long-term wealth creation."
-advisor_talking_point_hi: "मैं आपको ग्लोबल मार्केट में हालिया अस्थिरता के बारे में बताना चाहता हूँ। यह याद रखना महत्वपूर्ण है कि ऐसी उतार-चढ़ाव मार्केट साइकिल का हिस्सा हैं और लॉन्ग-टर्म वेल्थ क्रिएशन के लिए निवेशित बने रहना जरूरी है।"
-advisor_opportunity_en:   "Use this as an opportunity to reassure clients about the importance of diversification and sticking to their financial goals."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डायवर्सिफिकेशन के महत्व और उनके फाइनेंशियल लक्ष्यों पर टिके रहने के लिए आश्वस्त करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

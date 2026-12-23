@@ -33,10 +33,6 @@ action_command_hi:  "संशोधित वैल्यूएशन और �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Indo-MIM has reduced its IPO size to $420 million. It's a good time to re-evaluate the offer once the final prospectus is out."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Indo-MIM ने अपने IPO का आकार घटाकर $420 मिलियन कर दिया है। अंतिम प्रॉस्पेक्टस आने के बाद इस ऑफर का पुनर्मूल्यांकन करना सही रहेगा।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss IPO allocation strategies and risk management with your equity-focused clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने इक्विटी-केंद्रित क्लाइंट्स के साथ IPO आवंटन रणनीतियों और जोखिम प्रबंधन पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

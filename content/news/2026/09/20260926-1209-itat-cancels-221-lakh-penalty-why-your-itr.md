@@ -33,10 +33,6 @@ action_command_hi:  "सबमिट करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "This recent ITAT ruling is a great reminder to always double-check the deductions claimed in your ITR. Even if you use a consultant, the final responsibility for accuracy rests with you."
-advisor_talking_point_hi: "यह हालिया ITAT फैसला हमें याद दिलाता है कि अपने ITR में किए गए दावों की हमेशा दोबारा जांच करें। भले ही आप कंसल्टेंट की मदद लें, लेकिन सटीकता की अंतिम जिम्मेदारी आपकी ही होती है।"
-advisor_opportunity_en:   "Offer a 'Tax Health Check' service to review past ITR filings for clients to identify and rectify potential errors before the department notices."
-advisor_opportunity_hi:   "क्लाइंट्स के पिछले ITR फाइलिंग की समीक्षा करने के लिए 'टैक्स हेल्थ चेक' सेवा प्रदान करें ताकि विभाग के नोटिस से पहले संभावित गलतियों को सुधारा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

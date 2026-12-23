@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that bond yields have dropped to a 3-month low, which is positive for your existing debt fund holdings. We should monitor if this trend persists before making any changes."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि बॉन्ड यील्ड 3 महीने के निचले स्तर पर आ गई है, जो आपके मौजूदा डेट फंड होल्डिंग्स के लिए सकारात्मक है। कोई भी बदलाव करने से पहले हमें यह देखना चाहिए कि क्या यह रुझान बना रहता है।"
-advisor_opportunity_en:   "Use this environment to discuss the benefits of duration management in debt portfolios with your HNI clients."
-advisor_opportunity_hi:   "इस माहौल का उपयोग अपने HNI क्लाइंट्स के साथ डेट पोर्टफोलियो में duration मैनेजमेंट के फायदों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

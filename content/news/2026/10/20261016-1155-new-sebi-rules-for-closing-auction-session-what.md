@@ -33,10 +33,6 @@ action_command_hi:  "अपनी ऑटोमेटेड ट्रेडिं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has updated the Closing Auction Session rules for 2026. While it's a long-term change, it's worth noting for your F&O settlement planning."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने 2026 के लिए Closing Auction Session के नियमों में बदलाव किया है। यह एक लॉन्ग-टर्म बदलाव है, लेकिन आपके F&O सेटलमेंट प्लानिंग के लिए इसे ध्यान में रखना उचित होगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and settlement efficiency with your active trading clients."
-advisor_opportunity_hi:   "अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और सेटलमेंट एफिशिएंसी पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

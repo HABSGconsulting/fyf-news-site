@@ -34,10 +34,6 @@ action_command_hi:  "यह देखें कि क्या इंटरन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PPFAS GIFT has significantly reduced the entry barrier for US market funds, making international diversification much more accessible for retail investors."
-advisor_talking_point_hi: "PPFAS GIFT ने US मार्केट फंड्स के लिए एंट्री बैरियर को काफी कम कर दिया है, जिससे रिटेल निवेशकों के लिए इंटरनेशनल डायवर्सिफिकेशन बहुत आसान हो गया है।"
-advisor_opportunity_en:   "Use this news to initiate conversations about international diversification with clients who were previously priced out of these funds."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ इंटरनेशनल डायवर्सिफिकेशन पर चर्चा शुरू करने के लिए करें जो पहले इन फंड्स में निवेश करने में सक्षम नहीं थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने AIF के PPM को देखें ता�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is moving to standardize consent rules for AIFs, which is a positive step for investor protection. It ensures that key decisions require a 75% majority, reducing potential conflicts of interest."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI, AIF के लिए सहमति नियमों को मानकीकृत कर रहा है, जो निवेशक सुरक्षा के लिए एक सकारात्मक कदम है। इससे यह सुनिश्चित होगा कि प्रमुख निर्णयों के लिए 75% बहुमत की आवश्यकता होगी, जिससे हितों के टकराव की संभावना कम हो जाएगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your HNI clients' AIF portfolios and demonstrate your commitment to monitoring regulatory developments on their behalf."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI ग्राहकों के AIF पोर्टफोलियो की समीक्षा करने और उनकी ओर से नियामक विकास की निगरानी करने के प्रति अपनी प्रतिबद्धता प्रदर्शित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

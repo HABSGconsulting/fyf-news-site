@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक पोर्टल से यू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The ITR-5 utility for the new assessment year is out. I recommend starting your documentation early to ensure a smooth and error-free filing process."
-advisor_talking_point_hi: "नए असेसमेंट ईयर के लिए ITR-5 यूटिलिटी आ गई है। मैं सलाह देता हूँ कि आप एक सहज और त्रुटि-मुक्त फाइलिंग प्रक्रिया सुनिश्चित करने के लिए अपने दस्तावेज़ीकरण की शुरुआत जल्दी करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind your business clients to start their tax planning and documentation early."
-advisor_opportunity_hi:   "इसका उपयोग अपने व्यावसायिक ग्राहकों को याद दिलाने के लिए करें कि वे अपनी टैक्स प्लानिंग और दस्तावेज़ीकरण जल्दी शुरू करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

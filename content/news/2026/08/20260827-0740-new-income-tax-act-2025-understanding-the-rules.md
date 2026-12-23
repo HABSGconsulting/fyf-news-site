@@ -35,10 +35,6 @@ action_command_hi:  "अपने वित्तीय रिकॉर्ड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent updates to the Income Tax Act 2025 regarding unexplained income. It is a good time to ensure your financial documentation is up to date to avoid any unnecessary tax scrutiny."
-advisor_talking_point_hi: "मैं आपको Income Tax Act 2025 के तहत अनएक्सप्लेंड इनकम से जुड़े नए नियमों के बारे में बताना चाहता था। यह सही समय है कि आप अपने सभी वित्तीय दस्तावेजों को व्यवस्थित रखें ताकि भविष्य में किसी भी तरह की टैक्स स्क्रूटनी से बचा जा सके।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a 'Tax Compliance Audit' service to your HNI clients to review their asset disclosures and ensure alignment with the new Act."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स को 'टैक्स कंप्लायंस ऑडिट' सेवा प्रदान करने के अवसर के रूप में उपयोग करें, ताकि उनके एसेट डिस्क्लोजर की समीक्षा की जा सके और उन्हें नए एक्ट के अनुरूप बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "लेबर डिपार्टमेंट के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you employ construction workers or run an MSME, please inform your staff about this new Delhi health scheme to help them secure their benefits."
-advisor_talking_point_hi: "यदि आप निर्माण श्रमिकों को रोजगार देते हैं या MSME चलाते हैं, तो कृपया अपने कर्मचारियों को इस नई दिल्ली स्वास्थ्य योजना के बारे में बताएं ताकि वे अपने लाभ सुरक्षित कर सकें।"
-advisor_opportunity_en:   "Build goodwill by helping your clients' employees navigate government welfare schemes."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के कर्मचारियों को सरकारी कल्याणकारी योजनाओं का लाभ उठाने में मदद करके गुडविल बनाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी अर्जेंट फाइने�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a rise in 'Boss Scams' where fraudsters impersonate leadership to solicit funds. Please ensure your team follows strict verification protocols for any urgent financial transfers."
-advisor_talking_point_hi: "मैं आपको 'बॉस स्कैम' के बढ़ते मामलों के बारे में सतर्क करना चाहता था, जहाँ धोखेबाज लीडरशिप बनकर फंड मांग रहे हैं। कृपया सुनिश्चित करें कि आपकी टीम किसी भी अर्जेंट फाइनेंशियल ट्रांसफर के लिए सख्त वेरिफिकेशन प्रोटोकॉल का पालन करे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss comprehensive financial security and estate planning with your HNI and business owner clients."
-advisor_opportunity_hi:   "इसे अपने HNI और बिजनेस ओनर क्लाइंट्स के साथ व्यापक फाइनेंशियल सिक्योरिटी और एस्टेट प्लानिंग पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

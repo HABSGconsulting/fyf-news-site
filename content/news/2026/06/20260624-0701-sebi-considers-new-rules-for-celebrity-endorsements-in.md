@@ -33,10 +33,6 @@ action_command_hi:  "यह समझने के लिए कि ये ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is looking to streamline advertising rules. I'm keeping a close watch on these developments to ensure our communication remains fully compliant."
-advisor_talking_point_hi: "SEBI विज्ञापन नियमों को सुव्यवस्थित करने पर विचार कर रहा है। मैं इन घटनाक्रमों पर कड़ी नज़र रख रहा हूं ताकि यह सुनिश्चित हो सके कि हमारा कम्युनिकेशन पूरी तरह से नियमों के अनुरूप रहे।"
-advisor_opportunity_en:   "Use this as a talking point to demonstrate your commitment to regulatory compliance and investor safety."
-advisor_opportunity_hi:   "इसका उपयोग नियामक अनुपालन और निवेशक सुरक्षा के प्रति अपनी प्रतिबद्धता प्रदर्शित करने के लिए एक टॉकिंग पॉइंट के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

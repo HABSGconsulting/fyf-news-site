@@ -32,10 +32,6 @@ action_command_hi:  "अपनी होल्डिंग में कोई �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the NCLT developments regarding Vikram Solar. Given the legal uncertainty, I advise against any impulsive selling until we have more clarity from the company."
-advisor_talking_point_hi: "मैं Vikram Solar से जुड़ी NCLT की कार्यवाही पर नजर रख रहा हूँ। कानूनी अनिश्चितता को देखते हुए, मेरी सलाह है कि जब तक कंपनी से स्पष्टता न मिले, तब तक कोई भी जल्दबाजी में फैसला न लें।"
-advisor_opportunity_en:   "Use this to review the risk management framework of your clients' portfolios and ensure adequate diversification."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के पोर्टफोलियो के रिस्क मैनेजमेंट फ्रेमवर्क की समीक्षा करने और पर्याप्त डाइवर्सिफिकेशन सुनिश्चित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

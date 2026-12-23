@@ -33,10 +33,6 @@ action_command_hi:  "ट्रेडिंग सेशन के अंति�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent Nifty volatility is due to the new closing auction mechanism. It's a structural change, not a fundamental shift in the market."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Nifty में हालिया अस्थिरता नए क्लोजिंग ऑक्शन मैकेनिज्म के कारण है। यह एक स्ट्रक्चरल बदलाव है, बाजार में कोई फंडामेंटल बदलाव नहीं है।"
-advisor_opportunity_en:   "Educate your clients on how this new mechanism affects their portfolio valuation at the close of the day."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को शिक्षित करें कि यह नया मैकेनिज्म दिन के अंत में उनके पोर्टफोलियो वैल्यूएशन को कैसे प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

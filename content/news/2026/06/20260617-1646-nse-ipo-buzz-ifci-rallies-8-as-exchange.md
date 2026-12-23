@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपके पास IFCI शेयर है�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "IFCI's rally is driven by NSE IPO sentiment, not fundamentals. Caution clients against chasing this move."
-advisor_talking_point_hi: "IFCI की तेजी NSE IPO भावना से प्रेरित है, मूल सिद्धांतों से नहीं। ग्राहकों को इस चाल का पीछा करने के प्रति सावधान करें।"
-advisor_opportunity_en:   "Use this to discuss IPO-driven momentum trades vs. fundamental investing with clients."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ IPO-प्रेरित मोमेंटम ट्रेड बनाम मौलिक निवेश पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

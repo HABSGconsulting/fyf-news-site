@@ -35,10 +35,6 @@ action_command_hi:  "असुविधा से बचने के लिए 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Please note the upcoming bank strike from September 28-30. I recommend completing any critical transactions or cheque clearances well in advance."
-advisor_talking_point_hi: "कृपया 28-30 सितंबर तक होने वाली बैंक हड़ताल का ध्यान रखें। मेरा सुझाव है कि आप कोई भी जरूरी लेनदेन या चेक क्लियरेंस समय से पहले पूरा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about the reliability of digital banking channels during physical branch closures."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को याद दिलाने के लिए करें कि शाखा बंद होने के दौरान डिजिटल बैंकिंग चैनल कितने भरोसेमंद हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

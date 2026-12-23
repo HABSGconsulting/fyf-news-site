@@ -32,10 +32,6 @@ action_command_hi:  "समय सीमा से पहले जीवन प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to submit your annual life certificate if you are an EPS pensioner to ensure your monthly income remains uninterrupted."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आप EPS पेंशनभोगी हैं, तो अपनी मासिक आय को निर्बाध रखने के लिए अपना वार्षिक जीवन प्रमाण पत्र अवश्य जमा करें।"
-advisor_opportunity_en:   "Reach out to retired clients to assist them with digital life certificate submission, strengthening the relationship."
-advisor_opportunity_hi:   "सेवानिवृत्त ग्राहकों से संपर्क करें और डिजिटल जीवन प्रमाण पत्र जमा करने में उनकी सहायता करें, जिससे संबंध और मजबूत होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अंतरराष्ट्रीय ट्रेडि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that you can now access global markets more easily via GIFT City. Let's discuss if adding international exposure fits your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि अब आप GIFT City के माध्यम से ग्लोबल मार्केट्स में आसानी से निवेश कर सकते हैं। आइए चर्चा करें कि क्या अंतरराष्ट्रीय एक्सपोजर आपके लॉन्ग-टर्म लक्ष्यों के लिए सही है।"
-advisor_opportunity_en:   "Position yourself as a global wealth advisor by helping clients understand the currency risk and diversification benefits of international stocks."
-advisor_opportunity_hi:   "क्लाइंट्स को अंतरराष्ट्रीय शेयरों के करेंसी रिस्क और डाइवर्सिफिकेशन के लाभों को समझने में मदद करके खुद को एक ग्लोबल वेल्थ एडवाइजर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

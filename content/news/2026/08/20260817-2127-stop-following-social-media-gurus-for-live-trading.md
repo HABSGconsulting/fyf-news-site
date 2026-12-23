@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी सलाह पर अमल करन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI warning regarding social media trading tips. Please ensure you only rely on verified, SEBI-registered professionals for your investment decisions."
-advisor_talking_point_hi: "मैं आपको SEBI की हालिया चेतावनी के बारे में बताना चाहता था जो सोशल मीडिया पर ट्रेडिंग टिप्स से संबंधित है। कृपया सुनिश्चित करें कि आप अपने निवेश निर्णयों के लिए केवल सत्यापित, SEBI-रजिस्टर्ड पेशेवरों पर ही भरोसा करें।"
-advisor_opportunity_en:   "Use this as a trust-building exercise to highlight your own SEBI registration and professional credentials to your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ विश्वास मजबूत करने के लिए करें और उन्हें अपने स्वयं के SEBI रजिस्ट्रेशन और पेशेवर साख के बारे में याद दिलाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

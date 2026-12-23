@@ -33,10 +33,6 @@ action_command_hi:  "खरीद ऑर्डर देने से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that international ETFs are currently trading at high premiums due to regulatory limits. It is best to avoid fresh entries until these premiums normalize."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि रेगुलेटरी लिमिट्स के कारण इंटरनेशनल ETF अभी भारी प्रीमियम पर ट्रेड कर रहे हैं। जब तक ये प्रीमियम सामान्य नहीं हो जाते, तब तक नई खरीदारी से बचना ही बेहतर है।"
-advisor_opportunity_en:   "Suggest alternative routes for global exposure, such as feeder funds or direct international platforms, if the client is adamant about diversification."
-advisor_opportunity_hi:   "यदि क्लाइंट डाइवर्सिफिकेशन के लिए उत्सुक है, तो उन्हें ग्लोबल एक्सपोजर के लिए फीडर फंड या डायरेक्ट इंटरनेशनल प्लेटफॉर्म जैसे वैकल्पिक रास्ते सुझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

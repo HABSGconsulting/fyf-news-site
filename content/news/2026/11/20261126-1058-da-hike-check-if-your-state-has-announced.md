@@ -33,10 +33,6 @@ action_command_hi:  "Apne monthly budget ko review karein aur badhi hui income k
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent DA hike, you have a bit more disposable income. Let's discuss how to best allocate this surplus towards your long-term goals."
-advisor_talking_point_hi: "Haal hi mein hui DA hike ke baad, aapke paas thodi zyada disposable income hogi. Aaiye charcha karte hain ki is surplus ko aapke long-term goals ke liye kaise invest karein."
-advisor_opportunity_en:   "Proactively suggest a 'top-up' on existing SIPs for clients receiving this salary hike."
-advisor_opportunity_hi:   "Un clients ke liye existing SIPs par 'top-up' ka sujhav dein jinhein yeh salary hike mili hai."
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

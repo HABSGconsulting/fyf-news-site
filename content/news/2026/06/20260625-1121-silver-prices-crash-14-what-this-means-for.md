@@ -33,10 +33,6 @@ action_command_hi:  "अपने कुल एसेट एलोकेशन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the recent volatility in silver prices. If you have significant exposure to precious metals, let's connect to ensure it still aligns with your long-term goals."
-advisor_talking_point_hi: "मैंने चांदी की कीमतों में हालिया उतार-चढ़ाव देखा है। यदि आपका कीमती धातुओं में बड़ा निवेश है, तो आइए बात करें ताकि यह सुनिश्चित हो सके कि यह अभी भी आपके दीर्घकालिक लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to rebalance client portfolios and reinforce the importance of asset allocation over market timing."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग क्लाइंट पोर्टफोलियो को रीबैलेंस करने और मार्केट टाइमिंग के बजाय एसेट एलोकेशन के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

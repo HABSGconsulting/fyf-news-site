@@ -35,10 +35,6 @@ action_command_hi:  "अपनी प्रॉपर्टी की बिक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the latest CBDT notification on CII for FY2026-27. If you are planning to sell property, we should run a quick comparison of your tax liability under both regimes to ensure you choose the most efficient path."
-advisor_talking_point_hi: "मैं आपको FY2026-27 के लिए CBDT द्वारा जारी CII नोटिफिकेशन के बारे में बताना चाहता था। यदि आप प्रॉपर्टी बेचने की योजना बना रहे हैं, तो हमें दोनों टैक्स नियमों के तहत आपकी टैक्स देनदारी की तुलना करनी चाहिए ताकि आप सबसे बेहतर विकल्प चुन सकें।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to clients holding real estate assets. Offer a tax-optimization review to help them decide the best timing for their property exit."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनके पास रियल एस्टेट एसेट हैं। उन्हें प्रॉपर्टी बेचने के सही समय का निर्णय लेने में मदद करने के लिए टैक्स-ऑप्टिमाइजेशन रिव्यू ऑफर करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

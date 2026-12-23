@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक की वर्तमान ड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the RBI is strengthening protections against digital fraud, which will provide better peace of mind for your online banking activities by 2027."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI डिजिटल फ्रॉड के खिलाफ सुरक्षा को मजबूत कर रहा है, जिससे 2027 तक आपकी ऑनलाइन बैंकिंग गतिविधियों के लिए बेहतर सुरक्षा मिलेगी।"
-advisor_opportunity_en:   "Use this update to discuss digital hygiene and security with clients, reinforcing your role as a holistic financial guardian."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग ग्राहकों के साथ डिजिटल सुरक्षा पर चर्चा करने के लिए करें, जिससे एक समग्र वित्तीय संरक्षक के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

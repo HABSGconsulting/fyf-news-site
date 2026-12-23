@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "HDFC Bank's latest business update shows steady growth, reinforcing the strength of the banking sector. It remains a core holding for many portfolios."
-advisor_talking_point_hi: "HDFC Bank का ताजा बिजनेस अपडेट स्थिर विकास दिखा रहा है, जो बैंकिंग सेक्टर की मजबूती को दर्शाता है। यह कई पोर्टफोलियो के लिए एक मुख्य होल्डिंग बना हुआ है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of quality banking stocks in a diversified portfolio."
-advisor_opportunity_hi:   "इसका उपयोग एक डायवर्सिफाइड पोर्टफोलियो में क्वालिटी बैंकिंग स्टॉक्स के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

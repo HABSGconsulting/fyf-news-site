@@ -33,10 +33,6 @@ action_command_hi:  "नॉन-स्टैंडर्ड ट्रेडिं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the NSE International Exchange has extended its trading hours to 23.5 hours, which could be useful for managing global positions more effectively."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NSE International Exchange ने अपनी ट्रेडिंग विंडो को 23.5 घंटे तक बढ़ा दिया है, जो ग्लोबल पोजीशंस को बेहतर ढंग से मैनेज करने में मददगार हो सकता है।"
-advisor_opportunity_en:   "Use this development to discuss global hedging strategies with HNI clients who trade international derivatives."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स के साथ ग्लोबल हेजिंग स्ट्रैटेजी पर चर्चा करने के लिए करें जो इंटरनेशनल डेरिवेटिव्स में ट्रेड करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने होल्डिंग पीरियड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed the movement in TBZ today due to the GRT open offer. If you hold this stock, we should discuss whether to tender your shares or hold."
-advisor_talking_point_hi: "मैंने देखा कि GRT के ओपन ऑफर के कारण आज TBZ के शेयरों में हलचल है। यदि आपके पास यह स्टॉक है, तो हमें चर्चा करनी चाहिए कि क्या आपको अपने शेयर टेंडर करने चाहिए या होल्ड रखने चाहिए।"
-advisor_opportunity_en:   "Reach out to clients holding TBZ to explain the mechanics of an open offer and help them decide on the best course of action."
-advisor_opportunity_hi:   "TBZ होल्ड करने वाले क्लाइंट्स से संपर्क करें और उन्हें ओपन ऑफर की प्रक्रिया समझाएं ताकि वे सही निर्णय ले सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

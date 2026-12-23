@@ -34,10 +34,6 @@ action_command_hi:  "अपने पहले से भरे गए टैक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the new 2026 rules allow for online correction of tax challan details, which significantly reduces the risk of ITR processing delays."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 2026 के नए नियमों के तहत अब टैक्स चालान के विवरण में ऑनलाइन सुधार किया जा सकता है, जिससे ITR प्रोसेसिंग में देरी का जोखिम काफी कम हो जाता है।"
-advisor_opportunity_en:   "Use this update to offer a 'Tax Health Check' service to your clients, ensuring their past tax records are accurate and compliant."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स को 'टैक्स हेल्थ चेक' सेवा प्रदान करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनके पिछले टैक्स रिकॉर्ड सटीक और अनुपालन के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

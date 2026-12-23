@@ -33,10 +33,6 @@ action_command_hi:  "अपनी SIP जारी रखें और बाज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent earnings growth in mid and small-caps is encouraging. It confirms that our long-term allocation to these segments remains fundamentally sound."
-advisor_talking_point_hi: "Mid और small-cap कंपनियों के हालिया नतीजे उत्साहजनक हैं। यह पुष्टि करता है कि इन क्षेत्रों में हमारा long-term निवेश सही दिशा में है।"
-advisor_opportunity_en:   "Reassure clients about their mid/small-cap fund exposure to prevent premature profit booking."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके mid/small-cap फंड निवेश के बारे में आश्वस्त करें ताकि वे समय से पहले मुनाफावसूली न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

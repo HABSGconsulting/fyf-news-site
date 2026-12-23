@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप आगामी एनुअल जनर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that AU Small Finance Bank has reported strong Q1 numbers with a 37% profit growth. It is a positive sign for your banking sector exposure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि AU Small Finance Bank ने Q1 में 37% मुनाफे के साथ मजबूत नतीजे पेश किए हैं। यह आपके बैंकिंग सेक्टर एक्सपोजर के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this performance update to discuss the bank's growth trajectory with clients holding the stock in their core portfolio."
-advisor_opportunity_hi:   "इस प्रदर्शन अपडेट का उपयोग उन क्लाइंट्स के साथ बैंक की ग्रोथ पर चर्चा करने के लिए करें जिनके कोर पोर्टफोलियो में यह स्टॉक शामिल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

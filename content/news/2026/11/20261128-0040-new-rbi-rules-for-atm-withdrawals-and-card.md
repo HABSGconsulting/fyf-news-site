@@ -35,10 +35,6 @@ action_command_hi:  "ATM शुल्क के बारे में अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a quick heads-up regarding the new RBI card and ATM rules. It's mostly about transparency and convenience, but do keep an eye on your transaction alerts."
-advisor_talking_point_hi: "RBI के नए कार्ड और ATM नियमों के बारे में एक छोटी सी जानकारी। यह मुख्य रूप से पारदर्शिता और सुविधा के लिए है, लेकिन अपने ट्रांजेक्शन अलर्ट पर नज़र रखें।"
-advisor_opportunity_en:   "This is a great touchpoint to remind clients about digital security and the importance of reviewing bank statements regularly."
-advisor_opportunity_hi:   "यह ग्राहकों को डिजिटल सुरक्षा और नियमित रूप से बैंक स्टेटमेंट की जांच करने के महत्व के बारे में याद दिलाने का एक अच्छा अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

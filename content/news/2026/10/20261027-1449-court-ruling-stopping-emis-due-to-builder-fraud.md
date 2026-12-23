@@ -31,10 +31,6 @@ action_command_hi:  "यदि आप भी ऐसी स्थिति मे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing this court update as it provides important clarity for borrowers caught in builder disputes. Please reach out if you have concerns regarding your loan status."
-advisor_talking_point_hi: "मैं यह अदालती अपडेट साझा कर रहा हूँ क्योंकि यह बिल्डर विवादों में फंसे कर्जदारों के लिए महत्वपूर्ण स्पष्टता प्रदान करता है। यदि आपको अपने लोन की स्थिति को लेकर कोई चिंता है, तो कृपया संपर्क करें।"
-advisor_opportunity_en:   "Use this to build trust with clients by providing timely, relevant legal updates that affect their financial health."
-advisor_opportunity_hi:   "क्लाइंट्स के वित्तीय स्वास्थ्य को प्रभावित करने वाले समय पर और प्रासंगिक कानूनी अपडेट प्रदान करके उनके साथ विश्वास बढ़ाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "आज ही अपने पॉलिसी दस्त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder to check your car insurance expiry date to protect your No Claim Bonus. It's a small step that saves significant costs."
-advisor_talking_point_hi: "अपने No Claim Bonus की सुरक्षा के लिए कार इंश्योरेंस की समाप्ति तिथि की जांच करने के लिए बस एक छोटा सा रिमाइंडर। यह एक छोटा सा कदम है जो काफी लागत बचाता है।"
-advisor_opportunity_en:   "Use this as a value-add service to remind clients about their general insurance renewals, strengthening the relationship."
-advisor_opportunity_hi:   "इसे क्लाइंट्स को उनके जनरल इंश्योरेंस रिन्यूअल के बारे में याद दिलाने के लिए एक वैल्यू-ऐड सर्विस के रूप में उपयोग करें, जिससे संबंध मजबूत होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

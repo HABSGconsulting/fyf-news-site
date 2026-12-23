@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंश्योरेंस एप्ली
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent NCDRC ruling regarding insurance claim rejections. Please ensure your medical disclosures are 100% accurate in all your insurance documents."
-advisor_talking_point_hi: "मैं आपको इंश्योरेंस क्लेम रिजेक्शन से जुड़े NCDRC के हालिया फैसले के बारे में बताना चाहता था। कृपया सुनिश्चित करें कि आपके सभी इंश्योरेंस दस्तावेजों में मेडिकल जानकारी 100% सटीक है।"
-advisor_opportunity_en:   "Proactively review insurance documentation for all your loan-holding clients to ensure their coverage is valid."
-advisor_opportunity_hi:   "अपने सभी लोन लेने वाले क्लाइंट्स के इंश्योरेंस दस्तावेजों की सक्रिय रूप से समीक्षा करें ताकि यह सुनिश्चित हो सके कि उनका कवर वैध है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

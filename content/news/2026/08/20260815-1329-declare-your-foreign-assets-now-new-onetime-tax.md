@@ -33,10 +33,6 @@ action_command_hi:  "अपने वैश्विक निवेश पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this new disclosure window for any foreign assets you might hold. It is a great opportunity to ensure your tax compliance is clean before the 2026 deadline."
-advisor_talking_point_hi: "मैं आपको विदेशी संपत्ति से जुड़ी इस नई डिस्क्लोजर विंडो के बारे में बताना चाहता था। 2026 की समय सीमा से पहले अपनी टैक्स कंप्लायंस को दुरुस्त करने का यह एक बेहतरीन मौका है।"
-advisor_opportunity_en:   "Use this to reach out to HNI clients with international exposure to audit their tax filings and ensure they are compliant."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जिनका अंतरराष्ट्रीय निवेश है, ताकि उनके टैक्स फाइलिंग की ऑडिट की जा सके और उन्हें कंप्लायंट बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

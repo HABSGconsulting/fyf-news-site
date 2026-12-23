@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट को अपडे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our clients in the West Bengal state sector—the recent DA hike will increase your monthly cash flow. Let's ensure this extra liquidity is put to work in your investment portfolio immediately."
-advisor_talking_point_hi: "पश्चिम बंगाल राज्य क्षेत्र के हमारे क्लाइंट्स के लिए अच्छी खबर है—हालिया DA बढ़ोतरी से आपकी मासिक आय बढ़ेगी। आइए सुनिश्चित करें कि इस अतिरिक्त नकदी का उपयोग तुरंत आपके निवेश पोर्टफोलियो में किया जाए।"
-advisor_opportunity_en:   "Contact state government clients to congratulate them and suggest an automated increase in their SIPs to capture the additional disposable income."
-advisor_opportunity_hi:   "राज्य सरकार के क्लाइंट्स से संपर्क करें, उन्हें बधाई दें और अतिरिक्त आय का लाभ उठाने के लिए उनकी SIP को ऑटोमैटिक रूप से बढ़ाने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "नई सरल गाइडलाइन्स के त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have any old physical share certificates in your locker, now is the time to digitize them. SEBI has simplified the process significantly."
-advisor_talking_point_hi: "यदि आपके लॉकर में कोई पुराने फिजिकल शेयर सर्टिफिकेट रखे हैं, तो उन्हें डिजिटल करने का यह सही समय है। SEBI ने प्रक्रिया को काफी सरल बना दिया है।"
-advisor_opportunity_en:   "Offer assistance to clients in navigating the demat conversion process to build trust and uncover hidden assets."
-advisor_opportunity_hi:   "क्लाइंट्स को demat कन्वर्जन प्रक्रिया में मदद करें ताकि आप उनका भरोसा जीत सकें और छिपी हुई संपत्तियों को मैनेज कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

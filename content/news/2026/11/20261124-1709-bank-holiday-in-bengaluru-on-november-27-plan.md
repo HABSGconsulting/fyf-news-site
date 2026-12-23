@@ -32,10 +32,6 @@ action_command_hi:  "देरी से बचने के लिए सभी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that banks in Bengaluru will be closed on November 27. Please ensure any time-sensitive transactions are scheduled accordingly."
-advisor_talking_point_hi: "आपको याद दिलाना चाहता था कि 27 नवंबर को बेंगलुरु में बैंक बंद रहेंगे। कृपया सुनिश्चित करें कि समय-संवेदनशील लेनदेन पहले ही पूरे कर लिए जाएं।"
-advisor_opportunity_en:   "Proactively inform your Bengaluru-based clients to prevent last-minute payment failures or cheque processing delays."
-advisor_opportunity_hi:   "अपने बेंगलुरु स्थित क्लाइंट्स को पहले ही सूचित करें ताकि आखिरी समय में पेमेंट फेल होने या चेक प्रोसेसिंग में देरी न हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ट्रेडिंग रणनीति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent SEBI data on F&O losses is a stark reminder of the risks involved in speculative trading. I recommend we review your portfolio to ensure your core assets are protected."
-advisor_talking_point_hi: "F&O नुकसान पर SEBI का हालिया डेटा सट्टा ट्रेडिंग से जुड़े जोखिमों की याद दिलाता है। मेरा सुझाव है कि हम आपके पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपकी मुख्य संपत्ति सुरक्षित है।"
-advisor_opportunity_en:   "Use this data to educate clients on the benefits of disciplined, long-term investing through mutual funds versus the high-risk nature of derivatives."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स को डेरिवेटिव्स के उच्च जोखिम के मुकाबले म्यूचुअल फंड के माध्यम से अनुशासित और लॉन्ग-टर्म निवेश के लाभों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

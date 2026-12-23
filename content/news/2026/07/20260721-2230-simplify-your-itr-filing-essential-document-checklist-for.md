@@ -36,10 +36,6 @@ action_command_hi:  "अपने PAN, Aadhaar और वित्तीय व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this checklist to help you get organized for your ITR filing. Having these documents ready early will make the process much smoother for us."
-advisor_talking_point_hi: "मैं आपके साथ यह चेकलिस्ट साझा करना चाहता था ताकि आप अपनी ITR फाइलिंग के लिए व्यवस्थित हो सकें। इन दस्तावेजों को समय से तैयार रखने से हमारे लिए प्रक्रिया बहुत आसान हो जाएगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or to review their investment portfolio for any missed tax-saving opportunities."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को टैक्स फाइलिंग में सहायता प्रदान करें या उनके पोर्टफोलियो की समीक्षा करके टैक्स-बचत के नए विकल्पों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

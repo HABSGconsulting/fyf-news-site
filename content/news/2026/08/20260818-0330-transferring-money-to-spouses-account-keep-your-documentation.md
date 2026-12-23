@@ -33,10 +33,6 @@ action_command_hi:  "पति-पत्नी के बीच किसी भ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick update on a recent ITAT ruling regarding inter-spousal transfers. It's a good reminder to keep all your financial transactions well-documented."
-advisor_talking_point_hi: "मैं पति-पत्नी के बीच फंड ट्रांसफर से जुड़े ITAT के हालिया फैसले के बारे में एक अपडेट साझा करना चाहता था। यह याद रखने के लिए अच्छा है कि अपने सभी वित्तीय लेनदेन के दस्तावेज व्यवस्थित रखें।"
-advisor_opportunity_en:   "Advise clients on the importance of formalizing family financial transfers to prevent future tax complications."
-advisor_opportunity_hi:   "क्लाइंट्स को भविष्य की टैक्स जटिलताओं से बचने के लिए पारिवारिक फंड ट्रांसफर को औपचारिक बनाने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

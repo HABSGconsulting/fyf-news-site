@@ -31,10 +31,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Adani Green's Q1 results show steady growth in operational capacity. It's a positive sign for the renewable energy theme in your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Adani Green के Q1 नतीजे ऑपरेशनल कैपेसिटी में अच्छी वृद्धि दर्शाते हैं। यह आपके पोर्टफोलियो के रिन्यूएबल एनर्जी थीम के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this performance update to discuss the long-term potential of the green energy transition with your clients."
-advisor_opportunity_hi:   "इस परफॉरमेंस अपडेट का उपयोग अपने क्लाइंट्स के साथ ग्रीन एनर्जी ट्रांजिशन की लॉन्ग-टर्म संभावनाओं पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

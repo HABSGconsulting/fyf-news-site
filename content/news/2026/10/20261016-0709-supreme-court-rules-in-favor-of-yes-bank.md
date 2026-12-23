@@ -34,10 +34,6 @@ action_command_hi:  "प्रभावित निवेशकों को Ye
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Supreme Court's ruling on Yes Bank AT1 bonds, which is a significant positive development for those who had written off these investments. If you were impacted, we should keep a close watch on the bank's repayment schedule."
-advisor_talking_point_hi: "मैं आपको Yes Bank के AT1 bonds पर सुप्रीम कोर्ट के फैसले के बारे में बताना चाहता था, जो उन निवेशकों के लिए एक बड़ी राहत है जिन्होंने इन निवेशों को राइट-ऑफ मान लिया था। यदि आप इससे प्रभावित थे, तो हमें बैंक के भुगतान शेड्यूल पर बारीकी से नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this event to discuss the risks of high-yield debt instruments like AT1 bonds with clients and re-evaluate their risk appetite for complex fixed-income products."
-advisor_opportunity_hi:   "इस घटना का उपयोग क्लाइंट्स के साथ AT1 bonds जैसे हाई-यील्ड डेट इंस्ट्रूमेंट्स के जोखिमों पर चर्चा करने और जटिल फिक्स्ड-इनकम प्रोडक्ट्स के लिए उनकी रिस्क एपेटाइट का पुनर्मूल्यांकन करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

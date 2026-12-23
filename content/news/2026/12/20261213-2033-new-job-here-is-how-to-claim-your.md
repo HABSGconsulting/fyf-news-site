@@ -33,10 +33,6 @@ action_command_hi:  "अपने HR विभाग के साथ अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have family members or clients starting their first jobs, remind them to check their eligibility for the PM Viksit Bharat Rozgar Yojana incentive."
-advisor_talking_point_hi: "यदि आपके परिवार में या क्लाइंट्स में कोई अपनी पहली नौकरी शुरू कर रहा है, तो उन्हें PM Viksit Bharat Rozgar Yojana के तहत प्रोत्साहन के लिए अपनी पात्रता की जांच करने की याद दिलाएं।"
-advisor_opportunity_en:   "This is a great conversation starter for young clients to discuss financial planning and the importance of EPFO contributions early in their career."
-advisor_opportunity_hi:   "यह युवा क्लाइंट्स के साथ फाइनेंशियल प्लानिंग और करियर की शुरुआत में ही EPFO योगदान के महत्व पर चर्चा करने के लिए एक बेहतरीन बातचीत का जरिया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंकिंग एक्सपोजर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share an update on Bank of Baroda. The profit drop is largely due to a one-off event, so we should look at the core loan growth trends."
-advisor_talking_point_hi: "मैं Bank of Baroda पर एक अपडेट साझा करना चाहता था। मुनाफे में गिरावट मुख्य रूप से एक बार की घटना के कारण है, इसलिए हमें कोर लोन ग्रोथ के रुझानों पर ध्यान देना चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients concerned about banking volatility to explain the difference between one-off charges and structural asset quality issues."
-advisor_opportunity_hi:   "बैंकिंग अस्थिरता को लेकर चिंतित क्लाइंट्स से संपर्क करें और उन्हें वन-ऑफ चार्जेस और स्ट्रक्चरल एसेट क्वालिटी के बीच का अंतर समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

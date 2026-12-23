@@ -33,10 +33,6 @@ action_command_hi:  "आपको कुछ करने की आवश्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that BSE is replacing Wipro in the Nifty 50 index on September 30. This is a standard rebalancing event and will be handled automatically by your index funds."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 30 सितंबर से BSE, Nifty 50 इंडेक्स में Wipro की जगह ले रहा है। यह एक सामान्य रीबैलेंसिंग प्रक्रिया है और आपके इंडेक्स फंड इसे अपने आप मैनेज कर लेंगे।"
-advisor_opportunity_en:   "Use this as an opportunity to explain the benefits of passive investing and how index rebalancing works to your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को पैसिव इन्वेस्टिंग के फायदे और इंडेक्स रीबैलेंसिंग कैसे काम करती है, यह समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

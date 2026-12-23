@@ -33,10 +33,6 @@ action_command_hi:  "अपने दस्तावेजों को अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your NRI relatives; SEBI is simplifying the onboarding process. I'll keep you posted once the digital route is officially live."
-advisor_talking_point_hi: "आपके NRI रिश्तेदारों के लिए अच्छी खबर है; SEBI ऑनबोर्डिंग प्रक्रिया को सरल बना रहा है। डिजिटल रूट आधिकारिक रूप से लाइव होते ही मैं आपको सूचित कर दूंगा।"
-advisor_opportunity_en:   "Reach out to your existing NRI clients to help them prepare their documentation for when the digital process launches."
-advisor_opportunity_hi:   "अपने मौजूदा NRI क्लाइंट्स से संपर्क करें ताकि जब डिजिटल प्रक्रिया शुरू हो, तो वे अपने दस्तावेज तैयार रख सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

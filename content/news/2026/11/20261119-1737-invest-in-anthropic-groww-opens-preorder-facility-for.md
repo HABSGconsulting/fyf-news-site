@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इसमें भाग लेना च
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Anthropic IPO is opening for pre-orders on Groww. If you have been looking for AI-focused US equity exposure, this is a development to track."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि Anthropic IPO के लिए Groww पर प्री-ऑर्डर शुरू हो गए हैं। यदि आप AI-केंद्रित US इक्विटी में निवेश करना चाह रहे हैं, तो यह एक महत्वपूर्ण अपडेट है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the role of international diversification in a client's core portfolio."
-advisor_opportunity_hi:   "इसे क्लाइंट के मुख्य पोर्टफोलियो में अंतरराष्ट्रीय विविधीकरण (diversification) के महत्व पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

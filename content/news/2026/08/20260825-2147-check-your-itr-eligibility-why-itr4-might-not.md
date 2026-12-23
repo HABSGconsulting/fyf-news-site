@@ -34,10 +34,6 @@ action_command_hi:  "वित्तीय वर्ष के लिए अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that tax form eligibility can change based on your income mix. Let's review your income sources before we finalize your ITR filing strategy."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि आपकी आय के आधार पर टैक्स फॉर्म की पात्रता बदल सकती है। आइए अपनी ITR फाइलिंग रणनीति को अंतिम रूप देने से पहले अपने आय के स्रोतों की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to initiate early tax planning conversations with your business-owner clients."
-advisor_opportunity_hi:   "इसे अपने व्यावसायिक क्लाइंट्स के साथ शुरुआती टैक्स प्लानिंग चर्चा शुरू करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने NPS स्टेटमेंट की नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that the Finance Ministry has mandated compensatory interest for delayed NPS remittances. Please check your account statement to ensure your contributions are being credited on time."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि वित्त मंत्रालय ने NPS जमा में देरी पर हर्जाना ब्याज अनिवार्य कर दिया है। कृपया अपने अकाउंट स्टेटमेंट की जांच करें ताकि यह सुनिश्चित हो सके कि आपका योगदान समय पर जमा हो रहा है।"
-advisor_opportunity_en:   "Use this to build trust by helping clients audit their NPS statements and ensuring their retirement planning remains on track."
-advisor_opportunity_hi:   "क्लाइंट्स के NPS स्टेटमेंट को ऑडिट करने में मदद करके और यह सुनिश्चित करके कि उनकी रिटायरमेंट प्लानिंग सही दिशा में है, आप अपना भरोसा बढ़ा सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

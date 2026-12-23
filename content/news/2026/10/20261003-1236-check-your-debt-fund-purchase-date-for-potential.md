@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो स्टे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that your older debt fund holdings might still carry indexation benefits. Let's review your portfolio before you plan any redemptions to ensure tax efficiency."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आपके पुराने डेट म्यूचुअल फंड होल्डिंग्स पर अभी भी इंडेक्सेशन का लाभ मिल सकता है। रिडेम्पशन की योजना बनाने से पहले आइए अपने पोर्टफोलियो की समीक्षा करें ताकि टैक्स का सही प्रबंधन हो सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios and identify tax-efficient exit strategies for legacy debt holdings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो की समीक्षा करने और पुरानी डेट होल्डिंग्स के लिए टैक्स-कुशल निकास रणनीतियों की पहचान करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

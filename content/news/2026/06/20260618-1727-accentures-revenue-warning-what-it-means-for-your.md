@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Accenture revenue guidance cut, which may cause some short-term volatility in Indian IT stocks. We should stay focused on the long-term fundamentals of your IT holdings rather than reacting to global sentiment."
-advisor_talking_point_hi: "मैं Accenture की हालिया रेवेन्यू गाइडेंस कटौती के बारे में बताना चाहता था, जिससे भारतीय IT स्टॉक्स में थोड़ी अस्थिरता आ सकती है। हमें ग्लोबल सेंटीमेंट पर प्रतिक्रिया देने के बजाय अपनी IT होल्डिंग्स के लॉन्ग-टर्म फंडामेंटल्स पर ध्यान केंद्रित रखना चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios if IT exposure has become overweight due to recent rallies."
-advisor_opportunity_hi:   "यदि हालिया तेजी के कारण IT सेक्टर का एक्सपोजर बढ़ गया है, तो इसे पोर्टफोलियो को रीबैलेंस करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

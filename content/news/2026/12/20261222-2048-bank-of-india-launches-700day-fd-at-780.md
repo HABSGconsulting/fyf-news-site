@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले इस 700
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Bank of India has introduced a 700-day FD at 7.80% for senior citizens. It is a good time to review your idle cash and see if this fits your short-term liquidity needs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Bank of India ने सीनियर सिटीजन्स के लिए 7.80% ब्याज वाली 700-दिन की FD शुरू की है। यह आपके खाली पड़े कैश को निवेश करने और शॉर्ट-टर्म जरूरतों को पूरा करने का एक अच्छा मौका हो सकता है।"
-advisor_opportunity_en:   "Use this to reach out to senior citizen clients who prioritize capital safety. Compare this rate against their current bank's offerings to demonstrate value-add."
-advisor_opportunity_hi:   "इसका उपयोग उन सीनियर सिटीजन क्लाइंट्स से संपर्क करने के लिए करें जो कैपिटल सेफ्टी को प्राथमिकता देते हैं। उनके मौजूदा बैंक की दरों से इसकी तुलना करके उन्हें बेहतर वैल्यू दिखाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

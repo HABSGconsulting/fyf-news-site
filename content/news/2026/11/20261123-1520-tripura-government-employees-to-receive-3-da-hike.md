@@ -31,10 +31,6 @@ action_command_hi:  "अपनी बढ़ी हुई मासिक आय क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent DA hike, you will see a slight increase in your monthly take-home pay. Let's discuss how to channel this extra surplus into your financial goals."
-advisor_talking_point_hi: "हाल ही में हुई DA बढ़ोतरी के साथ, आपकी मासिक सैलरी में थोड़ी वृद्धि होगी। आइए चर्चा करें कि इस अतिरिक्त सरप्लस को आपके वित्तीय लक्ष्यों में कैसे निवेश किया जाए।"
-advisor_opportunity_en:   "Reach out to your government employee clients to suggest increasing their SIP amounts in line with their salary hike."
-advisor_opportunity_hi:   "अपने सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और उन्हें उनकी सैलरी बढ़ोतरी के अनुसार SIP राशि बढ़ाने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

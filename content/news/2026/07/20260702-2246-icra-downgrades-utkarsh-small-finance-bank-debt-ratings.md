@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Icra has downgraded the debt ratings for Utkarsh Small Finance Bank due to asset quality concerns. If you hold any of their debt instruments, let's review your exposure to ensure it remains within your comfort zone."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Icra ने एसेट क्वालिटी से जुड़ी चिंताओं के कारण Utkarsh Small Finance Bank की डेट रेटिंग घटा दी है। यदि आपके पास उनके डेट इंस्ट्रूमेंट्स हैं, तो आइए एक बार आपके पोर्टफोलियो की समीक्षा कर लें ताकि यह सुनिश्चित हो सके कि रिस्क आपके दायरे में है।"
-advisor_opportunity_en:   "Use this event to proactively reach out to clients holding high-yield bank debt to discuss diversification and risk management."
-advisor_opportunity_hi:   "इस घटना का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनके पास हाई-यील्ड बैंक डेट है, ताकि आप डायवर्सिफिकेशन और रिस्क मैनेजमेंट पर चर्चा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

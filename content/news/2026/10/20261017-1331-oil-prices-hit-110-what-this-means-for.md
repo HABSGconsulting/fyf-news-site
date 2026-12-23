@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent spike in crude oil prices to $110. While this may cause short-term market volatility, it is a good time to ensure your portfolio remains diversified across non-oil sectors."
-advisor_talking_point_hi: "मैं क्रूड ऑयल की कीमतों में हालिया उछाल के बारे में आपको बताना चाहता था। हालांकि इससे बाजार में थोड़ी अस्थिरता आ सकती है, लेकिन यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो ऑयल-डिपेंडेंट सेक्टर से बाहर भी डायवर्सिफाइड रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss defensive sector allocation with clients who are worried about inflation."
-advisor_opportunity_hi:   "महंगाई को लेकर चिंतित क्लाइंट्स के साथ डिफेंसिव सेक्टर एलोकेशन पर चर्चा करने के लिए इस अस्थिरता का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

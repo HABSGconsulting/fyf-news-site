@@ -33,10 +33,6 @@ action_command_hi:  "अपने Form 16, AIS और TIS दस्तावे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that the ITR filing season is peaking. Please ensure your documents are ready so we can complete your filing well before the July 31 deadline to avoid any last-minute technical issues."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि ITR फाइलिंग का सीजन चरम पर है। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि हम 31 जुलाई की डेडलाइन से काफी पहले आपकी फाइलिंग पूरी कर सकें और किसी भी अंतिम समय की तकनीकी समस्या से बच सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review their investment portfolio for tax-saving opportunities for the current financial year."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को टैक्स-फाइलिंग में सहायता प्रदान करें या चालू वित्त वर्ष के लिए उनके पोर्टफोलियो में टैक्स-बचत के अवसरों की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

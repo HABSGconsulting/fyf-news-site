@@ -34,10 +34,6 @@ action_command_hi:  "सुचारू प्रक्रिया के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is simplifying the KYC process by 2026, which will make your future account additions much faster. It is a positive step toward reducing paperwork for your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI 2026 तक KYC प्रक्रिया को सरल बना रहा है, जिससे भविष्य में आपके लिए अकाउंट जोड़ना और भी तेज हो जाएगा। यह आपके पोर्टफोलियो के लिए कागजी कार्रवाई कम करने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to dormant clients and ensure their current KYC is up to date, reinforcing your role as a proactive advisor."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने निष्क्रिय क्लाइंट्स से संपर्क करें ताकि यह सुनिश्चित हो सके कि उनका वर्तमान KYC अपडेट है, जिससे एक सक्रिय सलाहकार के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

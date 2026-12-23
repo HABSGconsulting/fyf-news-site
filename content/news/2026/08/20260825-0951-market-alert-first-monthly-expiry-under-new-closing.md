@@ -32,10 +32,6 @@ action_command_hi:  "संभावित मूल्य उतार-चढ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new closing auction system in place for today's monthly expiry, please be prepared for potential volatility in the final minutes of trade."
-advisor_talking_point_hi: "आज की मासिक एक्सपायरी के लिए नई क्लोजिंग ऑक्शन सिस्टम लागू है, कृपया ट्रेड के अंतिम मिनटों में संभावित उतार-चढ़ाव के लिए तैयार रहें।"
-advisor_opportunity_en:   "Advise clients to avoid aggressive market orders during the closing auction window to prevent slippage."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे स्लिपेज से बचने के लिए क्लोजिंग ऑक्शन विंडो के दौरान आक्रामक मार्केट ऑर्डर देने से बचें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

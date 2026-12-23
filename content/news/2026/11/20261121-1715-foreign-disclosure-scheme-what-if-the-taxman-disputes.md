@@ -34,10 +34,6 @@ action_command_hi:  "डिस्क्लोजर स्कीम में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new valuation rules under the Foreign Disclosure Scheme 2026. If you have any offshore assets, it is crucial we ensure your declarations align with current tax standards to avoid future disputes."
-advisor_talking_point_hi: "मैं आपको 2026 की Foreign Disclosure Scheme के तहत नए मूल्यांकन नियमों के बारे में बताना चाहता था। यदि आपके पास कोई विदेशी एसेट है, तो यह सुनिश्चित करना महत्वपूर्ण है कि आपकी घोषणाएं वर्तमान टैक्स मानकों के अनुरूप हों ताकि भविष्य में किसी विवाद से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'compliance check' for HNI clients. Offer to coordinate with their CAs to ensure all foreign asset filings are robust and audit-ready."
-advisor_opportunity_hi:   "इसे HNI क्लाइंट्स के लिए 'कम्प्लायंस चेक' करने के अवसर के रूप में उपयोग करें। उनके CAs के साथ समन्वय करने की पेशकश करें ताकि यह सुनिश्चित हो सके कि सभी विदेशी एसेट फाइलिंग सटीक और ऑडिट के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

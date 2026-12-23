@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR जमा करने से पहले
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT case where a simple error in ITR filing led to a huge tax demand. Please ensure we review your Form 26AS carefully before your next filing to avoid such issues."
-advisor_talking_point_hi: "मैं आपका ध्यान हाल ही के एक ITAT मामले की ओर दिलाना चाहता हूँ जहाँ ITR फाइलिंग में एक छोटी सी गलती के कारण भारी टैक्स डिमांड आ गई थी। कृपया सुनिश्चित करें कि हम अगली फाइलिंग से पहले आपके Form 26AS की सावधानीपूर्वक समीक्षा करें ताकि ऐसी समस्याओं से बचा जा सके।"
-advisor_opportunity_en:   "Use this case to emphasize the value of professional tax filing services over DIY methods for business owners. Offer a pre-filing audit to your clients to ensure their income reporting matches Form 26AS."
-advisor_opportunity_hi:   "इस मामले का उपयोग करके व्यावसायिक ग्राहकों को DIY के बजाय पेशेवर टैक्स फाइलिंग सेवाओं का महत्व समझाएं। अपने ग्राहकों को प्री-फाइलिंग ऑडिट की पेशकश करें ताकि यह सुनिश्चित हो सके कि उनकी आय की रिपोर्टिंग Form 26AS से मेल खाती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

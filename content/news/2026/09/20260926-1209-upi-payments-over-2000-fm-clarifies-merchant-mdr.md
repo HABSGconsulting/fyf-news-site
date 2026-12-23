@@ -33,10 +33,6 @@ action_command_hi:  "अपने बिजनेस अकाउंटिंग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the FM's clarification on the 0.4% MDR for UPI payments. If you run a business, please ensure your margins are adjusted for this cost starting October 15."
-advisor_talking_point_hi: "मैं UPI पेमेंट पर 0.4% MDR को लेकर वित्त मंत्री की स्पष्टीकरण की ओर आपका ध्यान दिलाना चाहता हूँ। यदि आप व्यवसाय करते हैं, तो सुनिश्चित करें कि 15 अक्टूबर से इस लागत के लिए आपके मार्जिन का हिसाब सही हो।"
-advisor_opportunity_en:   "Use this to advise MSME clients on optimizing their digital payment acceptance strategy and tax-deductible business expenses."
-advisor_opportunity_hi:   "इसका उपयोग MSME क्लाइंट्स को उनकी डिजिटल पेमेंट रणनीति को बेहतर बनाने और बिजनेस खर्चों को टैक्स-डिडक्टिबल बनाने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

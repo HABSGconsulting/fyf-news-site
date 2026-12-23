@@ -34,10 +34,6 @@ action_command_hi:  "प्रॉपर्टी सौदों के दौ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling regarding property valuation. It reinforces that tax authorities cannot simply rely on stamp duty values to claim undisclosed income without concrete evidence of extra payments."
-advisor_talking_point_hi: "मैं आपको प्रॉपर्टी वैल्यूएशन से जुड़े इस हालिया ITAT फैसले के बारे में बताना चाहता था। यह स्पष्ट करता है कि टैक्स अधिकारी केवल स्टैम्प ड्यूटी वैल्यू के आधार पर अतिरिक्त भुगतान का दावा नहीं कर सकते, जब तक कि उनके पास ठोस सबूत न हों।"
-advisor_opportunity_en:   "Use this case to advise clients on the importance of maintaining clean, documented trails for all high-value asset purchases to avoid future tax scrutiny."
-advisor_opportunity_hi:   "इस मामले का उपयोग क्लाइंट्स को सलाह देने के लिए करें कि भविष्य की टैक्स जांच से बचने के लिए सभी हाई-वैल्यू एसेट खरीदारी के लिए स्पष्ट और डॉक्यूमेंटेड ट्रेल बनाए रखना कितना महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

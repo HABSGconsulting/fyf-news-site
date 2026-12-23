@@ -33,10 +33,6 @@ action_command_hi:  "आगामी SEBI सर्कुलर पर नज़
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is working on making corporate bonds more accessible. This is a positive step for your fixed income diversification strategy."
-advisor_talking_point_hi: "SEBI कॉर्पोरेट बॉन्ड को अधिक सुलभ बनाने पर काम कर रहा है। यह आपकी फिक्स्ड इनकम डाइवर्सिफिकेशन रणनीति के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Educate HNI clients on the potential shift in debt market access and prepare them for future bond allocation opportunities."
-advisor_opportunity_hi:   "HNI ग्राहकों को डेट मार्केट एक्सेस में संभावित बदलाव के बारे में शिक्षित करें और उन्हें भविष्य के बॉन्ड आवंटन के अवसरों के लिए तैयार करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

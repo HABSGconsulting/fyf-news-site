@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा कैश एलोके�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the primary market is heating up with seven new SEBI approvals. We should keep an eye on these to see if they fit your long-term asset allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि प्राइमरी मार्केट में हलचल बढ़ रही है क्योंकि SEBI ने 7 नए IPO को मंजूरी दी है। हम इन पर नजर रखेंगे कि क्या ये आपके लॉन्ग-टर्म पोर्टफोलियो के लिए सही हैं।"
-advisor_opportunity_en:   "Use this news to initiate a portfolio review with clients to ensure they have liquidity ready for potential high-quality IPO subscriptions."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ पोर्टफोलियो रिव्यू करने के लिए करें ताकि वे संभावित हाई-क्वालिटी IPO के लिए लिक्विडिटी तैयार रख सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

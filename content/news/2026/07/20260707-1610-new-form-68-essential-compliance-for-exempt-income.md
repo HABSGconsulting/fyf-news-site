@@ -32,10 +32,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am flagging the introduction of Form 68. If you manage specified investment funds, we need to ensure your compliance process is updated immediately."
-advisor_talking_point_hi: "मैं Form 68 की शुरुआत के बारे में आपको सूचित कर रहा हूँ। यदि आप विशिष्ट निवेश फंड का प्रबंधन करते हैं, तो हमें यह सुनिश्चित करना होगा कि आपकी अनुपालन प्रक्रिया तुरंत अपडेट हो जाए।"
-advisor_opportunity_en:   "Reach out to HNI clients with offshore structures to offer advisory services on this new compliance."
-advisor_opportunity_hi:   "इस नए अनुपालन पर सलाह देने के लिए ऑफशोर स्ट्रक्चर वाले HNI ग्राहकों से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

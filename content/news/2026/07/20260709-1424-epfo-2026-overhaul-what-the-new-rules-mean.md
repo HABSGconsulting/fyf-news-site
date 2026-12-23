@@ -33,10 +33,6 @@ action_command_hi:  "अपनी नेट टेक-होम सैलरी 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new EPFO 2026 rules, I wanted to ensure you are aware of how your take-home pay might be affected. Let's discuss if we need to adjust your monthly investment plan accordingly."
-advisor_talking_point_hi: "EPFO 2026 के नए नियमों के साथ, मैं यह सुनिश्चित करना चाहता था कि आप जान लें कि आपकी टेक-होम सैलरी पर क्या असर पड़ सकता है। आइए चर्चा करें कि क्या हमें तदनुसार आपकी मासिक निवेश योजना को समायोजित करने की आवश्यकता है।"
-advisor_opportunity_en:   "This is a great time to offer a comprehensive financial planning review for salaried clients impacted by these changes."
-advisor_opportunity_hi:   "यह उन वेतनभोगी क्लाइंट्स के लिए एक व्यापक वित्तीय योजना समीक्षा प्रदान करने का सही समय है जो इन बदलावों से प्रभावित हुए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "जुर्माने की गणना करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you missed the July 31 deadline, please don't worry. We can still file a belated return, though it will attract a penalty. Let's get this sorted this week to avoid further issues."
-advisor_talking_point_hi: "यदि आप 31 जुलाई की समय सीमा से चूक गए हैं, तो कृपया चिंता न करें। हम अभी भी belated ITR फाइल कर सकते हैं, हालाँकि इसमें जुर्माना लगेगा। आइए इस सप्ताह इसे पूरा करें ताकि आगे की समस्याओं से बचा जा सके।"
-advisor_opportunity_en:   "Proactively reach out to clients who haven't shared their ITR acknowledgment to ensure compliance and prevent penalty accumulation."
-advisor_opportunity_hi:   "उन ग्राहकों से सक्रिय रूप से संपर्क करें जिन्होंने अपना ITR पावती साझा नहीं किया है ताकि अनुपालन सुनिश्चित हो सके और जुर्माना बढ़ने से रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

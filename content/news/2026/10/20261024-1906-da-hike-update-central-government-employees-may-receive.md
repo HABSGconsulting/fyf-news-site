@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट या निवे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the potential DA hike on the horizon, it is a good time to review your surplus cash flow and consider increasing your SIP contributions once the increment is credited."
-advisor_talking_point_hi: "DA में संभावित बढ़ोतरी को देखते हुए, यह आपके अधिशेष नकदी प्रवाह (surplus cash flow) की समीक्षा करने और वेतन वृद्धि मिलने के बाद अपने SIP योगदान को बढ़ाने पर विचार करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Reach out to government employee clients to discuss how to allocate the additional income towards their long-term financial goals or debt reduction."
-advisor_opportunity_hi:   "सरकारी कर्मचारी ग्राहकों से संपर्क करें और चर्चा करें कि इस अतिरिक्त आय को उनके दीर्घकालिक वित्तीय लक्ष्यों या कर्ज कम करने की दिशा में कैसे आवंटित किया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

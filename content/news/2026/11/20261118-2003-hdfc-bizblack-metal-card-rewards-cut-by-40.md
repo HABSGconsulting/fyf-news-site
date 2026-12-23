@@ -32,10 +32,6 @@ action_command_hi:  "अपने आगामी टैक्स भुगत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the reward structure for your HDFC BizBlack Metal card is changing on December 21. If you use this for large tax payments, you might want to re-evaluate your payment method."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 21 दिसंबर से आपके HDFC BizBlack Metal कार्ड के रिवॉर्ड स्ट्रक्चर में बदलाव हो रहा है। यदि आप इसका उपयोग बड़े टैक्स भुगतान के लिए करते हैं, तो आप अपने पेमेंट के तरीके पर फिर से विचार कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss optimizing business expenses and cash flow management with your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स के साथ बिज़नेस खर्चों और कैश फ्लो मैनेजमेंट को ऑप्टिमाइज़ करने पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

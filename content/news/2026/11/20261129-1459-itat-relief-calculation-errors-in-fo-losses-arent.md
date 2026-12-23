@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स फाइलिंग का �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this ITAT update regarding F&O loss reporting. It highlights the importance of having accurate documentation for your tax filings."
-advisor_talking_point_hi: "मैं F&O नुकसान की रिपोर्टिंग के संबंध में यह ITAT अपडेट साझा करना चाहता था। यह आपके टैक्स फाइलिंग के लिए सटीक दस्तावेज रखने के महत्व को उजागर करता है।"
-advisor_opportunity_en:   "Reach out to your trading clients to offer a review of their tax audit readiness and documentation processes."
-advisor_opportunity_hi:   "अपने ट्रेडिंग ग्राहकों से संपर्क करें और उन्हें उनकी टैक्स ऑडिट तैयारी और दस्तावेज़ीकरण प्रक्रियाओं की समीक्षा करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

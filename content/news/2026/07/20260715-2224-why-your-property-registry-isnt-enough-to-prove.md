@@ -34,10 +34,6 @@ action_command_hi:  "प्रॉपर्टी खरीदने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that a property registry doesn't guarantee absolute ownership. If you are looking at real estate investments, please ensure we conduct a thorough title search before you commit funds."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि केवल प्रॉपर्टी रजिस्ट्री से पूर्ण मालिकाना हक की गारंटी नहीं मिलती। यदि आप रियल एस्टेट में निवेश देख रहे हैं, तो कृपया सुनिश्चित करें कि हम निवेश करने से पहले पूरी टाइटल सर्च करवा लें।"
-advisor_opportunity_en:   "Use this to position yourself as a holistic advisor who protects clients beyond just financial products. Offer to connect them with legal experts for property due diligence."
-advisor_opportunity_hi:   "इसका उपयोग एक ऐसे सलाहकार के रूप में अपनी स्थिति मजबूत करने के लिए करें जो केवल फाइनेंशियल प्रोडक्ट्स से आगे बढ़कर क्लाइंट की सुरक्षा करता है। उन्हें प्रॉपर्टी ड्यू डिलिजेंस के लिए कानूनी विशेषज्ञों से जोड़ने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

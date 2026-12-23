@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले पार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Kotak Life has launched a new variable annuity plan linked to Nifty 50. It’s an interesting option for those looking to balance guaranteed income with some market participation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Kotak Life ने Nifty 50 से जुड़ा एक नया वेरिएबल एन्युटी प्लान लॉन्च किया है। यह उन लोगों के लिए एक अच्छा विकल्प हो सकता है जो गारंटीड इनकम के साथ मार्केट का लाभ भी चाहते हैं।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients nearing retirement to discuss their income needs versus inflation protection."
-advisor_opportunity_hi:   "रिटायरमेंट के करीब पहुंच रहे क्लाइंट्स के साथ इस पर चर्चा करें ताकि उनकी इनकम की जरूरतों और महंगाई से सुरक्षा पर बात की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

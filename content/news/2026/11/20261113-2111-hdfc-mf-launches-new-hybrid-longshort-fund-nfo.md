@@ -34,10 +34,6 @@ action_command_hi:  "27 नवंबर को NFO बंद होने से
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "HDFC MF has introduced a new hybrid long-short fund. If you are looking for non-directional market exposure, this might be worth evaluating for your portfolio."
-advisor_talking_point_hi: "HDFC MF ने एक नया हाइब्रिड लॉन्ग-शॉर्ट फंड पेश किया है। यदि आप बाजार के उतार-चढ़ाव से हटकर निवेश विकल्प देख रहे हैं, तो यह आपके पोर्टफोलियो के लिए विचार करने योग्य हो सकता है।"
-advisor_opportunity_en:   "Reach out to HNI clients who seek sophisticated investment products to discuss if this long-short strategy aligns with their current asset allocation."
-advisor_opportunity_hi:   "उन HNI क्लाइंट्स से संपर्क करें जो परिष्कृत निवेश उत्पादों की तलाश में हैं, ताकि यह चर्चा की जा सके कि क्या यह लॉन्ग-शॉर्ट रणनीति उनके वर्तमान एसेट एलोकेशन के साथ मेल खाती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

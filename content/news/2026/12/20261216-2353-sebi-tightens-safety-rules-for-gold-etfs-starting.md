@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI is strengthening safety norms for Gold ETFs from January 7. This is a positive move for your gold holdings, ensuring better transparency and security."
-advisor_talking_point_hi: "SEBI 7 जनवरी से Gold ETF के लिए सुरक्षा मानकों को मजबूत कर रहा है। यह आपके गोल्ड होल्डिंग्स के लिए एक सकारात्मक कदम है, जो बेहतर पारदर्शिता और सुरक्षा सुनिश्चित करेगा।"
-advisor_opportunity_en:   "Use this as an opportunity to reassure clients about the safety of their gold investments and discuss increasing allocations to gold as a hedge."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को उनके गोल्ड निवेश की सुरक्षा के बारे में आश्वस्त करने और हेज के रूप में गोल्ड में एलोकेशन बढ़ाने पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

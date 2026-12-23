@@ -34,10 +34,6 @@ action_command_hi:  "कभी भी OTP साझा न करें, आध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a quick reminder on staying vigilant against digital fraud. Please ensure you never share OTPs or click on suspicious links, as scams are becoming more sophisticated."
-advisor_talking_point_hi: "मैं आपको डिजिटल धोखाधड़ी के प्रति सतर्क रहने के लिए एक त्वरित रिमाइंडर देना चाहता था। कृपया सुनिश्चित करें कि आप कभी भी OTP साझा न करें या संदिग्ध लिंक पर क्लिक न करें, क्योंकि घोटाले अधिक परिष्कृत होते जा रहे हैं।"
-advisor_opportunity_en:   "Use this as a value-add service to educate clients on digital safety, strengthening the trust-based relationship."
-advisor_opportunity_hi:   "क्लाइंट्स को डिजिटल सुरक्षा के बारे में शिक्षित करने के लिए इसे एक वैल्यू-ऐड सेवा के रूप में उपयोग करें, जिससे विश्वास-आधारित संबंध मजबूत हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

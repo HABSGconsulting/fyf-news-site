@@ -33,10 +33,6 @@ action_command_hi:  "ग्लोबल एक्सपोजर के लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to update you on the current pause in international mutual fund SIPs. Let's discuss how we can adjust your global allocation strategy."
-advisor_talking_point_hi: "मैं आपको इंटरनेशनल म्यूचुअल फंड SIP में आई वर्तमान रुकावट के बारे में अपडेट करना चाहता था। आइए चर्चा करें कि हम आपकी ग्लोबल एलोकेशन रणनीति को कैसे एडजस्ट कर सकते हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on international ETFs and alternative routes for global diversification."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को इंटरनेशनल ETF और ग्लोबल डाइवर्सिफिकेशन के वैकल्पिक रास्तों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

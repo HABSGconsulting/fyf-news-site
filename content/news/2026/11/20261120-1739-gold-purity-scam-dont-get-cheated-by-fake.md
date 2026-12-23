@@ -34,10 +34,6 @@ action_command_hi:  "हमेशा प्रतिष्ठित ज्वे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a quick alert regarding gold purity scams. Please be cautious with your upcoming jewellery purchases and ensure you verify the HUID on the BIS app."
-advisor_talking_point_hi: "मैं सोने की शुद्धता से जुड़े एक घोटाले के बारे में आपको सतर्क करना चाहता था। कृपया अपनी आगामी ज्वेलरी खरीदारी में सावधानी बरतें और BIS ऐप पर HUID की जांच जरूर करें।"
-advisor_opportunity_en:   "Use this to reinforce the value of digital gold or sovereign gold bonds (SGBs) as a safer, purity-guaranteed alternative for investment purposes."
-advisor_opportunity_hi:   "इसका उपयोग निवेश के लिए डिजिटल गोल्ड या सॉवरेन गोल्ड बॉन्ड (SGBs) को एक सुरक्षित और शुद्धता की गारंटी वाले विकल्प के रूप में पेश करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "DRHP फाइल होने के बाद कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm keeping a close watch on the upcoming Jio IPO. Given it's an all-fresh issue, it could be a significant opportunity for long-term wealth creation."
-advisor_talking_point_hi: "मैं आने वाले Jio IPO पर कड़ी नजर रख रहा हूँ। चूंकि यह पूरी तरह से फ्रेश इश्यू है, इसलिए यह लॉन्ग-टर्म वेल्थ क्रिएशन के लिए एक महत्वपूर्ण अवसर हो सकता है।"
-advisor_opportunity_en:   "Use the anticipation around this IPO to review your clients' current telecom and tech sector exposure."
-advisor_opportunity_hi:   "इस IPO को लेकर बनी उत्सुकता का उपयोग अपने क्लाइंट्स के मौजूदा टेलीकॉम और टेक सेक्टर एक्सपोजर की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

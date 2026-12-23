@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन के लिए आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Optimystix Entertainment IPO is now open. Given it is an SME listing, please ensure it aligns with your risk appetite before considering an application."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Optimystix Entertainment का IPO अब खुल गया है। चूँकि यह एक SME लिस्टिंग है, कृपया आवेदन करने से पहले सुनिश्चित करें कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this to discuss the specific risks of SME IPOs versus mainboard listings with clients who show interest in high-growth, small-cap opportunities."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ SME IPO और मेनबोर्ड लिस्टिंग के बीच के जोखिमों पर चर्चा करने के लिए करें, जो हाई-ग्रोथ स्मॉल-कैप अवसरों में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

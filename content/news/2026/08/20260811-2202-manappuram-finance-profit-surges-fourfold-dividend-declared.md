@@ -33,10 +33,6 @@ action_command_hi:  "इस ग्रोथ के बाद अपने पो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the strong Q1 performance from Manappuram Finance, which shows significant AUM expansion. It is a good time to review your exposure to this sector."
-advisor_talking_point_hi: "मैं Manappuram Finance के शानदार Q1 प्रदर्शन को रेखांकित करना चाहता था, जिसमें AUM में बड़ी वृद्धि देखी गई है। इस सेक्टर में अपने एक्सपोजर की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this performance to discuss sector-specific allocation strategies with clients holding NBFC stocks."
-advisor_opportunity_hi:   "NBFC स्टॉक्स रखने वाले क्लाइंट्स के साथ सेक्टर-विशिष्ट एलोकेशन रणनीतियों पर चर्चा करने के लिए इस प्रदर्शन का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

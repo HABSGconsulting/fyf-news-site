@@ -34,10 +34,6 @@ action_command_hi:  "अवांछित प्राइस स्लिपे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the new Closing Auction Session is causing higher volatility in some stocks. Please be cautious with large orders during the last 20 minutes of the market."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूं कि नई Closing Auction Session के कारण कुछ स्टॉक्स में काफी उतार-चढ़ाव देखा जा रहा है। कृपया मार्केट के अंतिम 20 मिनटों में बड़े ऑर्डर देते समय सावधानी बरतें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss execution strategies with your high-frequency trading clients."
-advisor_opportunity_hi:   "इसे अपने हाई-फ्रीक्वेंसी ट्रेडिंग क्लाइंट्स के साथ एग्जीक्यूशन स्ट्रैटेजी पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

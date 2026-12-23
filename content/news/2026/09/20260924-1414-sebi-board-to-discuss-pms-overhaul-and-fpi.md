@@ -33,10 +33,6 @@ action_command_hi:  "SEBI के आगामी सर्कुलर पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is considering significant updates to PMS and FPI rules. I am tracking these developments to see how they might offer better diversification for your portfolio."
-advisor_talking_point_hi: "SEBI, PMS और FPI नियमों में बड़े बदलावों पर विचार कर रहा है। मैं इन अपडेट्स पर नजर रख रहा हूं ताकि देख सकूं कि ये आपके पोर्टफोलियो के लिए बेहतर डाइवर्सिफिकेशन के अवसर कैसे दे सकते हैं।"
-advisor_opportunity_en:   "Proactively inform HNI clients about potential global investment opportunities through PMS if these rules are passed."
-advisor_opportunity_hi:   "यदि ये नियम पास होते हैं, तो HNI क्लाइंट्स को PMS के माध्यम से संभावित ग्लोबल निवेश के अवसरों के बारे में पहले से सूचित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने IT सेक्टर के वेटेज �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The positive sentiment in the IT sector following TCS results is encouraging. I suggest we review your IT portfolio exposure to ensure we are well-positioned for the expected demand recovery."
-advisor_talking_point_hi: "TCS के नतीजों के बाद IT सेक्टर में सकारात्मक माहौल उत्साहजनक है। मेरा सुझाव है कि हम आपके IT पोर्टफोलियो एक्सपोजर की समीक्षा करें ताकि यह सुनिश्चित हो सके कि हम अपेक्षित डिमांड रिकवरी के लिए अच्छी तरह से तैयार हैं।"
-advisor_opportunity_en:   "Reach out to clients with underweight IT portfolios to discuss the potential for a sector turnaround driven by AI and margin resilience."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जिनका IT पोर्टफोलियो में वेटेज कम है, ताकि AI और मार्जिन रेजिलिएंस से प्रेरित सेक्टर टर्नअराउंड की संभावना पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that IT sector volatility is high, but the recent 16% surge shows domestic resilience. Let's ensure your portfolio isn't over-concentrated in IT."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि IT सेक्टर में काफी उतार-चढ़ाव है, लेकिन हालिया 16% की तेजी घरेलू मजबूती दिखाती है। आइए सुनिश्चित करें कि आपका पोर्टफोलियो IT में बहुत अधिक केंद्रित न हो।"
-advisor_opportunity_en:   "Use this as a trigger to rebalance client portfolios if they have become overweight in IT due to the recent rally."
-advisor_opportunity_hi:   "यदि हालिया तेजी के कारण क्लाइंट के पोर्टफोलियो में IT का वेटेज बढ़ गया है, तो इसे पोर्टफोलियो रीबैलेंसिंग के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "मार्केट क्लोजिंग के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed increased volatility in the final 20 minutes of trading recently. If you are active in intraday, ensure your stop-losses are well-placed during this window."
-advisor_talking_point_hi: "मैंने हाल ही में ट्रेडिंग के आखिरी 20 मिनटों में बढ़ती वोलेटिलिटी देखी है। यदि आप इंट्राडे में सक्रिय हैं, तो सुनिश्चित करें कि इस दौरान आपके स्टॉप-लॉस सही जगह पर हों।"
-advisor_opportunity_en:   "Educate clients on the mechanics of market closing to build trust as a market expert."
-advisor_opportunity_hi:   "मार्केट एक्सपर्ट के रूप में भरोसा बनाने के लिए क्लाइंट्स को मार्केट क्लोजिंग के मैकेनिज्म के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

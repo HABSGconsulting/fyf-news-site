@@ -33,10 +33,6 @@ action_command_hi:  "नियामक खबरों के बजाय इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your Adani group holdings as SEBI has cleared the promoters of MPS violation charges, which should reduce the regulatory overhang on these stocks."
-advisor_talking_point_hi: "आपके Adani group के निवेश के लिए अच्छी खबर है क्योंकि SEBI ने प्रमोटरों को MPS उल्लंघन के आरोपों से मुक्त कर दिया है, जिससे इन शेयरों पर नियामक दबाव कम होना चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to review the fundamental thesis of the client's holding in these companies and re-balance if necessary."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहक के इन कंपनियों में निवेश के fundamental thesis की समीक्षा करने और यदि आवश्यक हो तो portfolio को re-balance करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

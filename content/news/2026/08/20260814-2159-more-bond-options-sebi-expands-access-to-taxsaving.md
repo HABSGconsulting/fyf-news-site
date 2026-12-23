@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा डेट पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has expanded the scope of online bond platforms to include tax-saving and IFSCA-regulated products. This is a positive development for your fixed-income allocation, offering more variety for your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI ने ऑनलाइन बॉन्ड प्लेटफॉर्म्स के दायरे को बढ़ा दिया है, जिसमें अब टैक्स-सेविंग और IFSCA-रेगुलेटेड प्रोडक्ट्स भी शामिल हैं। यह आपके फिक्स्ड-इनकम एलोकेशन के लिए एक अच्छा कदम है, जो आपके पोर्टफोलियो में विविधता लाएगा।"
-advisor_opportunity_en:   "Use this update to discuss tax-efficient debt instruments with your clients and review their current fixed-income allocation for potential diversification."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स के साथ टैक्स-एफिशिएंट डेट इंस्ट्रूमेंट्स पर चर्चा करने और उनके मौजूदा फिक्स्ड-इनकम एलोकेशन में विविधता लाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

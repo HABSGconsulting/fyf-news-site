@@ -32,10 +32,6 @@ action_command_hi:  "किसी भी जरूरी PF-संबंधि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that the EPFO portal will be down for maintenance starting June 26. Please plan any urgent PF withdrawals or updates accordingly."
-advisor_talking_point_hi: "आपको बस एक छोटी सी जानकारी देनी थी कि 26 जून से मेंटेनेंस के कारण EPFO पोर्टल बंद रहेगा। कृपया PF से जुड़े किसी भी जरूरी काम की प्लानिंग उसी हिसाब से कर लें।"
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

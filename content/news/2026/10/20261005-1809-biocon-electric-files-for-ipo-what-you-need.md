@@ -34,10 +34,6 @@ action_command_hi:  "कंपनी के बिजनेस मॉडल औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Biocon Electric has filed its DRHP. We will monitor the valuation and offer price once the final prospectus is out."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Biocon Electric ने अपना DRHP दाखिल कर दिया है। अंतिम प्रॉस्पेक्टस आने पर हम इसके वैल्यूएशन और ऑफर प्राइस की समीक्षा करेंगे।"
-advisor_opportunity_en:   "Use this to educate clients on how to read a DRHP and assess IPO risks versus long-term equity potential."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को DRHP पढ़ने और IPO के जोखिमों बनाम लॉन्ग-टर्म इक्विटी क्षमता का आकलन करने के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

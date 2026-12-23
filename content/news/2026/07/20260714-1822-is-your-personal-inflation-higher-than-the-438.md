@@ -34,10 +34,6 @@ action_command_hi:  "बेहतर वित्तीय योजना क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this useful guide on calculating your personal inflation rate. It's a great way to refine your monthly budget."
-advisor_talking_point_hi: "मैं आपके साथ व्यक्तिगत महंगाई दर की गणना करने के लिए यह उपयोगी गाइड साझा करना चाहता था। यह आपके मासिक बजट को बेहतर बनाने का एक शानदार तरीका है।"
-advisor_opportunity_en:   "Use this as a conversation starter to help clients review their monthly cash flow and savings goals."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें ताकि उन्हें उनके मासिक कैश फ्लो और बचत लक्ष्यों की समीक्षा करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

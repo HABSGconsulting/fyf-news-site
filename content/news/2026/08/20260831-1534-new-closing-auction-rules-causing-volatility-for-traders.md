@@ -33,10 +33,6 @@ action_command_hi:  "दिन के अंत में ट्रेड कर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility during the new 20-minute closing auction. Please be cautious with market orders near the close of the session."
-advisor_talking_point_hi: "मैं आपको नई 20-मिनट की क्लोजिंग ऑक्शन के दौरान बढ़ी अस्थिरता के बारे में सचेत करना चाहता था। कृपया मार्केट बंद होने के समय ऑर्डर्स को लेकर सावधानी बरतें।"
-advisor_opportunity_en:   "Use this to discuss risk management and execution discipline with your active trading clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और अनुशासन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

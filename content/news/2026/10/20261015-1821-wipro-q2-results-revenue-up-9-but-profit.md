@@ -34,10 +34,6 @@ action_command_hi:  "मिश्रित गाइडेंस को दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Wipro's Q2 results show a balanced picture. I am monitoring their margin expansion to see if it sustains in the coming quarters."
-advisor_talking_point_hi: "Wipro के Q2 नतीजे एक संतुलित तस्वीर दिखाते हैं। मैं उनके मार्जिन विस्तार पर नज़र रख रहा हूँ ताकि देख सकूँ कि क्या यह आने वाली तिमाहियों में बना रहता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of margin expansion in IT companies during a period of moderate revenue growth."
-advisor_opportunity_hi:   "इसका उपयोग मध्यम रेवेन्यू ग्रोथ की अवधि के दौरान IT कंपनियों में मार्जिन विस्तार के महत्व पर चर्चा करने के लिए एक टचपॉइंट के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

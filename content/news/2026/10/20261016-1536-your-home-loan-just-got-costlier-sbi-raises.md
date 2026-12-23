@@ -32,10 +32,6 @@ action_command_hi:  "बैंक के पोर्टल पर अपनी 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent SBI rate hike, I suggest we review your debt obligations to see how this impacts your overall financial plan."
-advisor_talking_point_hi: "SBI द्वारा दरों में हालिया बढ़ोतरी के साथ, मेरा सुझाव है कि हम आपके कर्ज की समीक्षा करें ताकि यह देख सकें कि इसका आपके वित्तीय प्लान पर क्या असर पड़ेगा।"
-advisor_opportunity_en:   "Proactively reach out to clients with floating-rate loans to discuss debt restructuring or prepayment strategies."
-advisor_opportunity_hi:   "फ्लोटिंग-रेट लोन वाले क्लाइंट्स से संपर्क करें और उन्हें डेट रीस्ट्रक्चरिंग या प्रीपेमेंट रणनीतियों पर सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

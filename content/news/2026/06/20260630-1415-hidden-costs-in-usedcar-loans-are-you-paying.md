@@ -33,10 +33,6 @@ action_command_hi:  "एग्रीमेंट साइन करने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are considering a used-car loan, please be cautious of the effective interest rate. Many clients overlook hidden charges that significantly increase the total cost."
-advisor_talking_point_hi: "यदि आप पुरानी कार के लिए लोन लेने पर विचार कर रहे हैं, तो कृपया प्रभावी ब्याज दर के प्रति सावधान रहें। कई क्लाइंट्स उन छिपे हुए खर्चों को नजरअंदाज कर देते हैं जो लोन की कुल लागत को काफी बढ़ा देते हैं।"
-advisor_opportunity_en:   "Advise clients to check their credit score before applying to secure better rates and help them compare the total cost of ownership versus new car financing."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे बेहतर दरें पाने के लिए लोन के लिए आवेदन करने से पहले अपना क्रेडिट स्कोर चेक करें और उन्हें नई कार फाइनेंसिंग बनाम पुरानी कार की कुल लागत की तुलना करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी सैलरी स्लिप या Form 16
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that festive bonuses are often taxable. Please ensure your payroll team has deducted the correct TDS to avoid any shortfall at the end of the year."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि दिवाली बोनस अक्सर कर योग्य होता है। कृपया सुनिश्चित करें कि आपकी कंपनी ने सही TDS काटा है ताकि साल के अंत में आपको कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss tax-saving investments under 80C to offset the additional tax liability from bonuses."
-advisor_opportunity_hi:   "यह बोनस से होने वाली अतिरिक्त कर देनदारी को कम करने के लिए 80C के तहत कर-बचत निवेश पर चर्चा करने का एक अच्छा अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

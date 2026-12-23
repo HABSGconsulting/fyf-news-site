@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am tracking the upcoming Sahajanand Medical Technologies IPO. If you are considering an application, let's review the valuation together."
-advisor_talking_point_hi: "मैं आने वाले Sahajanand Medical Technologies IPO पर नजर रख रहा हूं। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए साथ मिलकर इसके वैल्यूएशन की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on how to analyze IPO valuations versus peer group performance."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि IPO वैल्यूएशन का विश्लेषण पियर ग्रुप के प्रदर्शन के मुकाबले कैसे किया जाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

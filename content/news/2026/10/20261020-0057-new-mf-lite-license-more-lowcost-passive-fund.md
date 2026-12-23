@@ -34,10 +34,6 @@ action_command_hi:  "पैसिव फंड बाजार पर नजर 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI's MF Lite framework is opening doors for more passive fund options. This is a positive trend for long-term investors looking to optimize costs."
-advisor_talking_point_hi: "SEBI का MF Lite फ्रेमवर्क पैसिव फंड के और अधिक विकल्पों के लिए दरवाजे खोल रहा है। लागत को अनुकूलित करने की तलाश कर रहे लॉन्ग-टर्म निवेशकों के लिए यह एक सकारात्मक रुझान है।"
-advisor_opportunity_en:   "Use this news to educate clients on the benefits of passive investing and the importance of monitoring expense ratios in their portfolios."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स को पैसिव इन्वेस्टिंग के फायदों और उनके पोर्टफोलियो में expense ratio की निगरानी के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

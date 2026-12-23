@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the SEBI order against Varanium Cloud. If you hold this stock, we should discuss your exit options immediately given the regulatory ban."
-advisor_talking_point_hi: "मैं आपको Varanium Cloud पर आए SEBI के आदेश के बारे में बताना चाहता था। यदि आपके पास यह शेयर है, तो हमें इस पर प्रतिबंध को देखते हुए तुरंत अपनी एग्जिट रणनीति पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a case study to emphasize the importance of corporate governance checks before investing in small-cap IPOs."
-advisor_opportunity_hi:   "इसे एक केस स्टडी के रूप में उपयोग करें ताकि क्लाइंट्स को स्मॉल-कैप IPO में निवेश करने से पहले कॉर्पोरेट गवर्नेंस की जांच के महत्व को समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent order wins for Jupiter Wagons, which signals strong growth in their BESS segment. It is a good time to evaluate if your current industrial holdings still fit your long-term strategy."
-advisor_talking_point_hi: "मैं Jupiter Wagons के हालिया ऑर्डर्स की ओर आपका ध्यान दिलाना चाहता हूँ, जो उनके BESS सेगमेंट में मजबूत ग्रोथ का संकेत है। यह सही समय है कि आप देखें कि क्या आपकी मौजूदा इंडस्ट्रियल होल्डिंग्स आपकी लॉन्ग-टर्म स्ट्रैटेजी के साथ मेल खाती हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss sector-specific allocation with clients interested in the energy transition theme."
-advisor_opportunity_hi:   "एनर्जी ट्रांजिशन थीम में रुचि रखने वाले क्लाइंट्स के साथ सेक्टर-स्पेसिफिक एलोकेशन पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

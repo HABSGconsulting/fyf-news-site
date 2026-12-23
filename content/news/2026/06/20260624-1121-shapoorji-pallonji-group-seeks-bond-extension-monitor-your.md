@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Shapoorji Pallonji Group is seeking a bond extension. If you hold any of their debt instruments, let's review the credit risk together."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूं कि Shapoorji Pallonji Group बॉन्ड विस्तार की मांग कर रहा है। यदि आपके पास उनके कोई डेट इंस्ट्रूमेंट्स हैं, तो आइए साथ मिलकर क्रेडिट रिस्क की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a credit audit of your clients' debt portfolios and shift towards higher-rated instruments."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के डेट पोर्टफोलियो का क्रेडिट ऑडिट करने और अधिक रेटिंग वाले इंस्ट्रूमेंट्स की ओर शिफ्ट करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

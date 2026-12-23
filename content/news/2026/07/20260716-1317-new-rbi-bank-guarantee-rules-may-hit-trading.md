@@ -34,10 +34,6 @@ action_command_hi:  "अपनी मार्जिन आवश्यकता
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that new RBI norms on bank guarantees might tighten liquidity for traders. If you hold exchange stocks, expect some short-term volatility."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि बैंक गारंटी पर RBI के नए नियमों से ट्रेडर्स के लिए लिक्विडिटी कम हो सकती है। यदि आपके पास एक्सचेंज के शेयर हैं, तो थोड़े समय के लिए उतार-चढ़ाव की उम्मीद रखें।"
-advisor_opportunity_en:   "Use this to discuss risk management with active trading clients and review the long-term thesis for exchange-related holdings."
-advisor_opportunity_hi:   "इसका उपयोग एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट पर चर्चा करने और एक्सचेंज से संबंधित होल्डिंग्स के लॉन्ग-टर्म थीसिस की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

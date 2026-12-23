@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the sharp rally in IT stocks today. While this is positive for your portfolio, it's a good time to ensure your sector allocation remains balanced."
-advisor_talking_point_hi: "मैं आज IT शेयरों में आई तेजी की ओर आपका ध्यान आकर्षित करना चाहता था। हालांकि यह आपके पोर्टफोलियो के लिए सकारात्मक है, लेकिन यह सुनिश्चित करने का सही समय है कि आपका सेक्टर एलोकेशन संतुलित बना रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification with clients who are over-exposed to IT."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें, जिनका IT सेक्टर में एक्सपोजर बहुत अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

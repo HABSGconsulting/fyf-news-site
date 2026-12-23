@@ -35,10 +35,6 @@ action_command_hi:  "अपने हालिया बड़े लेनद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the introduction of Form 141 for TDS reporting. If you have any property transactions or significant professional payments coming up, let's ensure we are aligned with these new requirements."
-advisor_talking_point_hi: "मैं आपको TDS रिपोर्टिंग के लिए आए नए Form 141 के बारे में बताना चाहता था। यदि आपके कोई संपत्ति लेनदेन या बड़े प्रोफेशनल भुगतान होने वाले हैं, तो आइए सुनिश्चित करें कि हम इन नई आवश्यकताओं का पालन कर रहे हैं।"
-advisor_opportunity_en:   "Use this update to reach out to HNI clients with real estate portfolios to offer tax compliance support and review their overall tax planning strategy."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जिनके पास real estate portfolio है, ताकि उन्हें टैक्स अनुपालन में सहायता दी जा सके और उनकी समग्र टैक्स प्लानिंग रणनीति की समीक्षा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

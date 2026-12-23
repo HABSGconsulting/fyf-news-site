@@ -34,10 +34,6 @@ action_command_hi:  "अपने लोन-टू-वैल्यू रेश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the RBI is tightening oversight on gold loans. If you have any outstanding gold-backed credit, it is a good time to review your LTV buffers."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि RBI गोल्ड लोन पर निगरानी बढ़ा रहा है। यदि आपका कोई गोल्ड लोन चल रहा है, तो अपने LTV बफर की समीक्षा कर लेना उचित होगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss debt restructuring or shifting high-cost gold loans to more stable credit lines for your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ डेट रीस्ट्रक्चरिंग पर चर्चा करने या महंगे गोल्ड लोन को अधिक स्थिर क्रेडिट लाइनों में शिफ्ट करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

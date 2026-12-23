@@ -33,10 +33,6 @@ action_command_hi:  "लोन एग्रीमेंट पर हस्त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are considering a car purchase, please check these comparative rates before finalizing your loan to ensure you get the best deal."
-advisor_talking_point_hi: "यदि आप कार खरीदने पर विचार कर रहे हैं, तो कृपया अपने लोन को अंतिम रूप देने से पहले इन तुलनात्मक दरों की जांच करें ताकि यह सुनिश्चित हो सके कि आपको सबसे अच्छा सौदा मिले।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of shopping for credit, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को क्रेडिट के लिए शॉपिंग करने के महत्व पर सलाह देने के लिए करें, जिससे एक व्यापक वित्तीय भागीदार के रूप में आपकी भूमिका मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

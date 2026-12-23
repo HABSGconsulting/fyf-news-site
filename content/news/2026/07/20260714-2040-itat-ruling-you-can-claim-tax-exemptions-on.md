@@ -34,10 +34,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that provides more flexibility for claiming capital gains exemptions when selling multiple properties. If you are planning a real estate exit, let's discuss how this impacts your tax strategy."
-advisor_talking_point_hi: "मैं आपका ध्यान ITAT के एक हालिया फैसले की ओर दिलाना चाहता हूँ, जो एक से अधिक प्रॉपर्टी बेचने पर capital gains की छूट के दावों में अधिक स्पष्टता देता है। यदि आप अपनी रियल एस्टेट संपत्ति बेचने की योजना बना रहे हैं, तो आइए इस पर चर्चा करें कि यह आपकी टैक्स रणनीति को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this ruling to proactively reach out to HNI clients who hold multiple properties and are considering liquidation to optimize their tax liability."
-advisor_opportunity_hi:   "इस फैसले का उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जिनके पास कई प्रॉपर्टीज हैं और जो अपनी टैक्स देनदारी को कम करने के लिए उन्हें बेचने पर विचार कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -39,10 +39,6 @@ action_command_hi:  "अपने डिजिटल रिकॉर्ड त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government is migrating the mAadhaar app to a new platform. Please ensure you update your app to avoid any issues with your KYC or digital document access."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार mAadhaar ऐप को एक नए प्लेटफॉर्म पर माइग्रेट कर रही है। कृपया सुनिश्चित करें कि आप अपना ऐप अपडेट कर लें ताकि आपके KYC या डिजिटल डॉक्यूमेंट एक्सेस में कोई समस्या न आए।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to keep their KYC documents updated, which is essential for smooth mutual fund and investment transactions."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को याद दिलाएं कि वे अपने KYC डॉक्यूमेंट्स अपडेट रखें, जो म्यूचुअल फंड और निवेश लेनदेन को सुचारू बनाने के लिए आवश्यक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

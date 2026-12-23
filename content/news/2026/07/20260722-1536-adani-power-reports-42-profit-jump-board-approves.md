@@ -32,10 +32,6 @@ action_command_hi:  "फंड जुटाने के तरीके से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Adani Power's strong Q1 results and the new fundraising plan are significant. I am monitoring how this capital deployment will affect the company's balance sheet."
-advisor_talking_point_hi: "Adani Power के मजबूत Q1 नतीजे और नई फंड जुटाने की योजना महत्वपूर्ण हैं। मैं इस बात पर नजर रख रहा हूँ कि यह कैपिटल डिप्लॉयमेंट कंपनी की बैलेंस शीट को कैसे प्रभावित करेगा।"
-advisor_opportunity_en:   "Discuss the implications of the capital raise with clients to manage expectations regarding potential equity dilution."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ फंड जुटाने के निहितार्थों पर चर्चा करें ताकि इक्विटी डाइल्यूशन की संभावनाओं को लेकर उम्मीदें स्पष्ट रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

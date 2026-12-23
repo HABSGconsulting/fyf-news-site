@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि सभी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of documenting fund trails if you are planning to buy property in a family member's name. It is crucial to avoid potential tax scrutiny under the Benami Act."
-advisor_talking_point_hi: "यदि आप परिवार के किसी सदस्य के नाम पर संपत्ति खरीदने की योजना बना रहे हैं, तो फंड ट्रेल को डॉक्यूमेंट करना बहुत जरूरी है। बेनामी कानून के तहत किसी भी आयकर जांच से बचने के लिए यह सावधानी आवश्यक है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' estate planning and ensure their asset ownership structure is tax-compliant."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की एस्टेट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनकी संपत्ति का स्वामित्व टैक्स के अनुकूल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपडेटेड रेड हेरिंग प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Atomberg has revised its IPO size downward ahead of the December 11 launch. It is worth reviewing the updated prospectus before we consider any allocation for your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Atomberg ने 11 दिसंबर को आने वाले अपने IPO के साइज को कम कर दिया है। आपके पोर्टफोलियो में इसके आवंटन पर विचार करने से पहले अपडेटेड प्रॉस्पेक्टस को एक बार देख लेना बेहतर होगा।"
-advisor_opportunity_en:   "Use this update to initiate a discussion with clients on IPO evaluation frameworks and the importance of reading revised offer documents."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स के साथ IPO मूल्यांकन के तरीकों और संशोधित ऑफर दस्तावेजों को पढ़ने के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

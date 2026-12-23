@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the latest AMFI data showing a strong preference for mid and small-caps. It's a good time to check if your current portfolio concentration matches your long-term goals."
-advisor_talking_point_hi: "मैं आपको AMFI का नवीनतम डेटा बताना चाहता था, जो mid और small-cap फंड्स में निवेशकों की बढ़ती रुचि को दर्शाता है। यह सही समय है कि हम यह देखें कि क्या आपका पोर्टफोलियो आपके दीर्घकालिक लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this data to initiate portfolio reviews with clients who may be over-exposed to small-caps, emphasizing the importance of large-cap stability."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जिनका small-caps में निवेश बहुत अधिक हो सकता है, और उन्हें large-cap की स्थिरता का महत्व समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

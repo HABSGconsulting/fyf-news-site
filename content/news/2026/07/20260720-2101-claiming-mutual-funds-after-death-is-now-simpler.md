@@ -34,10 +34,6 @@ action_command_hi:  "अपने म्यूचुअल फंड अका�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has simplified the transmission process for mutual funds. It is a good time to ensure your nominee details are current to avoid any future administrative hurdles for your family."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने म्यूचुअल फंड में ट्रांसमिशन प्रक्रिया को सरल बना दिया है। यह सही समय है कि आप अपने नॉमिनी का विवरण चेक कर लें ताकि भविष्य में आपके परिवार को कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this update as a touchpoint to conduct a 'Nomination Audit' for all your clients, ensuring their KYC and nominee records are perfectly aligned."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने सभी क्लाइंट्स के साथ 'नॉमिनेशन ऑडिट' करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनके KYC और नॉमिनी रिकॉर्ड पूरी तरह से अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

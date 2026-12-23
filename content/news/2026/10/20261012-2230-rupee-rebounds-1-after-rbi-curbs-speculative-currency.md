@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपका व्यवसाय आयात �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for the macro environment: the RBI's recent intervention has helped the rupee rebound by 1%. This should help ease some pressure on import costs in the short term."
-advisor_talking_point_hi: "मैक्रो वातावरण के लिए अच्छी खबर है: RBI के हालिया हस्तक्षेप से रुपये में 1% की रिकवरी हुई है। इससे अल्पावधि में आयात लागत पर कुछ दबाव कम होने में मदद मिलनी चाहिए।"
-advisor_opportunity_en:   "Advise business owner clients on hedging strategies to protect against future currency volatility."
-advisor_opportunity_hi:   "बिजनेस ओनर क्लाइंट्स को भविष्य में करेंसी अस्थिरता से बचने के लिए हेजिंग रणनीतियों पर सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

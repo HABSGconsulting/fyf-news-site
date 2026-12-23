@@ -33,10 +33,6 @@ action_command_hi:  "अपनी नकदी की जरूरतों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the upcoming bank strike, please note that digital services remain unaffected; I recommend using UPI or net banking for your transactions during these days."
-advisor_talking_point_hi: "आगामी बैंक हड़ताल को देखते हुए, कृपया ध्यान दें कि डिजिटल सेवाएं अप्रभावित रहेंगी; मैं इन दिनों अपने ट्रांजेक्शन के लिए UPI या नेट बैंकिंग का उपयोग करने की सलाह देता हूं।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the resilience and convenience of digital banking channels."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डिजिटल बैंकिंग चैनलों की मजबूती और सुविधा के बारे में शिक्षित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "बिड लगाने से पहले Offer for Sal
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The HD Fire Protect IPO is seeing strong demand. Remember that GMP is just market sentiment and not a guarantee of listing gains."
-advisor_talking_point_hi: "HD Fire Protect IPO में काफी मांग देखी जा रही है। याद रखें कि GMP केवल मार्केट का सेंटीमेंट है, यह लिस्टिंग गेन की कोई गारंटी नहीं है।"
-advisor_opportunity_en:   "Discuss the risks of OFS-only IPOs with clients to demonstrate your expertise in fundamental analysis."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ केवल OFS वाले IPO के जोखिमों पर चर्चा करें ताकि आप फंडामेंटल एनालिसिस में अपनी विशेषज्ञता दिखा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

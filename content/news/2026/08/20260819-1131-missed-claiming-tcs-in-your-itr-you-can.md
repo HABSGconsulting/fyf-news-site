@@ -34,10 +34,6 @@ action_command_hi:  "अपना छूटा हुआ TCS क्रेडि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you missed claiming any TCS credits in your recent ITR filing, don't worry. We can still rectify this by filing a revised return or using the correction process to ensure you get your refund."
-advisor_talking_point_hi: "यदि आप अपनी हालिया ITR फाइलिंग में कोई TCS क्रेडिट क्लेम करना भूल गए हैं, तो चिंता न करें। हम अभी भी रिवाइज्ड रिटर्न फाइल करके या सुधार प्रक्रिया का उपयोग करके इसे ठीक कर सकते हैं ताकि आपको अपना रिफंड मिल सके।"
-advisor_opportunity_en:   "Offer a tax-filing audit service to clients to identify missed credits and build trust through value-added tax management."
-advisor_opportunity_hi:   "क्लाइंट्स को टैक्स-फाइलिंग ऑडिट सर्विस ऑफर करें ताकि छूटे हुए क्रेडिट की पहचान की जा सके और वैल्यू-एडेड टैक्स मैनेजमेंट के जरिए भरोसा बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

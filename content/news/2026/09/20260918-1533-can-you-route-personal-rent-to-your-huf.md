@@ -32,10 +32,6 @@ action_command_hi:  "मौजूदा टैक्स नियमों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed some confusion regarding HUF tax planning. Please ensure your rental income is correctly attributed to avoid scrutiny under Section 96."
-advisor_talking_point_hi: "मुझे HUF टैक्स प्लानिंग को लेकर कुछ कन्फ्यूजन दिखा। कृपया सुनिश्चित करें कि आपकी रेंटल इनकम सही तरीके से रिपोर्ट की जा रही है ताकि धारा 96 के तहत कोई परेशानी न हो।"
-advisor_opportunity_en:   "Offer a tax audit review for clients with HUF structures to ensure they are not inadvertently violating clubbing of income provisions."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास HUF स्ट्रक्चर है, उन्हें टैक्स ऑडिट की पेशकश करें ताकि वे अनजाने में इनकम क्लबिंग के नियमों का उल्लंघन न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

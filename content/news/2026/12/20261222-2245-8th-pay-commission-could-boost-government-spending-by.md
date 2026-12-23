@@ -34,10 +34,6 @@ action_command_hi:  "मुद्रास्फीति और सरकार
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming 8th Pay Commission may increase government spending by up to 1% of GDP. This could influence inflation and fiscal policy, so we should keep this in mind for your long-term portfolio strategy."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि आगामी 8th Pay Commission से सरकारी खर्च GDP के 1% तक बढ़ सकता है। यह मुद्रास्फीति और राजकोषीय नीति को प्रभावित कर सकता है, इसलिए हमें अपनी दीर्घकालिक पोर्टफोलियो रणनीति में इसे ध्यान में रखना चाहिए।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients to discuss the impact of fiscal policy on inflation and the importance of equity-linked investments as a hedge."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ चर्चा शुरू करने के लिए करें कि कैसे राजकोषीय नीति मुद्रास्फीति को प्रभावित करती है और हेज के रूप में इक्विटी-लिंक्ड निवेश का महत्व क्या है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

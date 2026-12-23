@@ -32,10 +32,6 @@ action_command_hi:  "इन डीमर्ज्ड कंपनियों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm pleased to see the positive performance of the Vedanta demerged entities following their Q2 results. It validates the value unlocking potential we discussed."
-advisor_talking_point_hi: "मुझे Q2 नतीजों के बाद Vedanta की डीमर्ज्ड कंपनियों के सकारात्मक प्रदर्शन को देखकर खुशी है। यह उस वैल्यू अनलॉकिंग क्षमता को सही साबित करता है जिस पर हमने चर्चा की थी।"
-advisor_opportunity_en:   "Use this performance to discuss the benefits of corporate restructuring and value unlocking with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ कॉर्पोरेट रीस्ट्रक्चरिंग और वैल्यू अनलॉकिंग के फायदों पर चर्चा करने के लिए इस प्रदर्शन का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

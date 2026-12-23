@@ -33,10 +33,6 @@ action_command_hi:  "अपनी डेरिवेटिव ट्रेडि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is reviewing the derivative settlement process. This could reduce volatility during expiry sessions, which is a positive development for market stability."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI डेरिवेटिव सेटलमेंट प्रक्रिया की समीक्षा कर रहा है। इससे एक्सपायरी के दौरान अस्थिरता कम हो सकती है, जो बाजार की स्थिरता के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this regulatory clarity to discuss risk management with active trading clients who are sensitive to expiry-day volatility."
-advisor_opportunity_hi:   "इस विनियामक स्पष्टता का उपयोग उन सक्रिय ट्रेडिंग क्लाइंट्स के साथ जोखिम प्रबंधन पर चर्चा करने के लिए करें जो एक्सपायरी के दिन की अस्थिरता के प्रति संवेदनशील हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

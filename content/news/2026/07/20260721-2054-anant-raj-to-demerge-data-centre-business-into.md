@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा पोर्टफोलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming demerger of Anant Raj's data centre business. This is a strategic move to unlock value in their digital infrastructure arm."
-advisor_talking_point_hi: "मैं आपको Anant Raj के डेटा सेंटर बिजनेस के आगामी डीमर्जर के बारे में सूचित करना चाहता था। यह उनके डिजिटल इंफ्रास्ट्रक्चर आर्म में वैल्यू अनलॉक करने के लिए एक रणनीतिक कदम है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's exposure to real estate and infrastructure stocks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के रियल एस्टेट और इंफ्रास्ट्रक्चर स्टॉक्स में एक्सपोजर की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

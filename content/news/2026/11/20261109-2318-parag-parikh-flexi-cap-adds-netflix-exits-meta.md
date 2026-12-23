@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो का म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update on the Parag Parikh Flexi Cap portfolio changes. It's normal for fund managers to adjust holdings, and this doesn't require any action on your part."
-advisor_talking_point_hi: "Parag Parikh Flexi Cap के पोर्टफोलियो में हुए बदलावों पर एक छोटा अपडेट। फंड मैनेजरों के लिए होल्डिंग्स को एडजस्ट करना सामान्य है, और इसके लिए आपको कोई कदम उठाने की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's overall portfolio diversification and rebalance if necessary."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के कुल पोर्टफोलियो विविधीकरण (diversification) की समीक्षा करने और यदि आवश्यक हो तो उसे पुनर्संतुलित (rebalance) करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

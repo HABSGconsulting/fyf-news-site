@@ -32,10 +32,6 @@ action_command_hi:  "अपने F&O पोजीशन के लिए क्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the recent confusion regarding the Nifty closing price. The new auction mechanism is designed for better price discovery, not to create volatility."
-advisor_talking_point_hi: "मैं Nifty के क्लोजिंग प्राइस को लेकर हालिया भ्रम को स्पष्ट करना चाहता था। नई नीलामी प्रक्रिया बेहतर प्राइस डिस्कवरी के लिए है, न कि अस्थिरता पैदा करने के लिए।"
-advisor_opportunity_en:   "Proactively educate your trading clients on the new CAS mechanism to build trust and demonstrate market expertise."
-advisor_opportunity_hi:   "विश्वास बनाने और बाजार की विशेषज्ञता प्रदर्शित करने के लिए अपने ट्रेडिंग क्लाइंट्स को नए CAS तंत्र के बारे में सक्रिय रूप से शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

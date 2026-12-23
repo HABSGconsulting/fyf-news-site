@@ -34,10 +34,6 @@ action_command_hi:  "अपने कॉन्ट्रैक्टर का PA
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are currently undertaking any construction or renovation work, please ensure you are compliant with the latest TDS rules for contractor payments. It is a simple step that saves you from unnecessary tax notices later."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप अभी कोई निर्माण या नवीनीकरण कार्य करवा रहे हैं, तो कॉन्ट्रैक्टर भुगतान पर TDS के नियमों का पालन जरूर करें। यह एक छोटा सा कदम है जो आपको भविष्य में टैक्स नोटिस से बचा सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax compliance assistance to your HNI clients who are currently building properties or expanding their business infrastructure."
-advisor_opportunity_hi:   "इसे अपने उन HNI क्लाइंट्स के साथ जुड़ने के अवसर के रूप में उपयोग करें जो वर्तमान में प्रॉपर्टी बनवा रहे हैं या अपने बिजनेस इंफ्रास्ट्रक्चर का विस्तार कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

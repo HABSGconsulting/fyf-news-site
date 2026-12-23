@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा पोर्टफोलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that multi-asset allocation funds are seeing significant interest. It might be a good time to review if your current portfolio needs more diversification across asset classes."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि मल्टी-एसेट एलोकेशन फंड्स में काफी रुचि देखी जा रही है। यह समीक्षा करने का एक अच्छा समय हो सकता है कि क्या आपके मौजूदा पोर्टफोलियो को विभिन्न एसेट क्लासेस में और अधिक डाइवर्सिफिकेशन की आवश्यकता है।"
-advisor_opportunity_en:   "Use this trend to initiate portfolio reviews and suggest rebalancing into multi-asset funds for clients seeking lower volatility."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग पोर्टफोलियो समीक्षा शुरू करने और कम अस्थिरता चाहने वाले क्लाइंट्स के लिए मल्टी-एसेट फंड्स में रीबैलेंसिंग का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

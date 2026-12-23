@@ -34,10 +34,6 @@ action_command_hi:  "बिडिंग विंडो बंद होने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Annu Projects IPO closes today. If you are considering an application, please ensure you have reviewed the fundamentals as the current GMP suggests modest listing gains."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Annu Projects IPO आज बंद हो रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो कृपया फंडामेंटल्स की जांच कर लें क्योंकि वर्तमान GMP मामूली लिस्टिंग गेन का संकेत दे रहा है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the risks of SME IPOs versus mainboard IPOs and the importance of looking beyond GMP."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO और मेनबोर्ड IPO के बीच के जोखिमों और GMP से परे देखने के महत्व के बारे में शिक्षित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

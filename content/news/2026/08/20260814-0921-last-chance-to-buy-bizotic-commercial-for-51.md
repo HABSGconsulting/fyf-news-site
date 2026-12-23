@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इस कॉर्पोरेट एक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Bizotic Commercial has a bonus record date approaching. Ensure your holdings are settled in your demat account if you are planning to participate."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Bizotic Commercial के बोनस इश्यू की रिकॉर्ड डेट नजदीक है। यदि आप इसमें भाग लेने की योजना बना रहे हैं, तो सुनिश्चित करें कि आपके शेयर आपके डीमैट अकाउंट में समय पर सेटल हो जाएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's smallcap exposure and ensure their portfolio allocation remains within risk tolerance limits."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के स्मॉलकैप एक्सपोजर की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनका पोर्टफोलियो एलोकेशन जोखिम सीमा के भीतर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

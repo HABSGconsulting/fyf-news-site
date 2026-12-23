@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio के benchmark प्रदर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is exploring performance-linked fees for mutual funds. While it's still in the proposal stage, it could eventually align fund house incentives better with your portfolio's success."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI म्यूचुअल फंड के लिए प्रदर्शन-आधारित शुल्क पर विचार कर रहा है। हालाँकि यह अभी केवल एक प्रस्ताव है, लेकिन भविष्य में यह fund house के हितों को आपके portfolio की सफलता के साथ बेहतर ढंग से जोड़ सकता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of selecting high-alpha generating funds with clients, reinforcing the value of your active portfolio management."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ high-alpha generate करने वाले फंड चुनने के महत्व पर चर्चा करने के लिए करें, जिससे आपके active portfolio management का मूल्य और मजबूत हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

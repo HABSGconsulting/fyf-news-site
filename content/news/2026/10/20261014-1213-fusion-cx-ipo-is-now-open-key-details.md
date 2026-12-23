@@ -33,10 +33,6 @@ action_command_hi:  "16 अक्टूबर से पहले कंपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Fusion CX IPO is now open. While the 12% GMP looks interesting, please ensure it aligns with your risk appetite before applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Fusion CX IPO अब सब्सक्रिप्शन के लिए खुल गया है। हालाँकि 12% का GMP आकर्षक लग रहा है, लेकिन आवेदन करने से पहले सुनिश्चित करें कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this IPO window to educate clients on the difference between GMP and fundamental value to build long-term trust."
-advisor_opportunity_hi:   "इस IPO विंडो का उपयोग क्लाइंट्स को GMP और फंडामेंटल वैल्यू के बीच का अंतर समझाने के लिए करें, ताकि आप उनके साथ विश्वास का रिश्ता बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

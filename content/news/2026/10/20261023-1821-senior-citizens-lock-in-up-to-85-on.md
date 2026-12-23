@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मैच्योर हो रही FD क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that some small finance banks are offering up to 8.5% on FDs this month. If you have maturing deposits, let's review if shifting a portion to these higher-yielding instruments makes sense for your liquidity needs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कुछ स्मॉल फाइनेंस बैंक इस महीने FD पर 8.5% तक का ब्याज दे रहे हैं। यदि आपकी कोई FD मैच्योर हो रही है, तो आइए चर्चा करें कि क्या अपनी लिक्विडिटी जरूरतों के हिसाब से कुछ हिस्सा इन बेहतर रिटर्न वाले विकल्पों में डालना सही रहेगा।"
-advisor_opportunity_en:   "Use this rate comparison to initiate a portfolio review with senior clients and discuss the trade-off between higher FD yields and the safety of larger banks."
-advisor_opportunity_hi:   "इस ब्याज दर तुलना का उपयोग सीनियर क्लाइंट्स के साथ पोर्टफोलियो रिव्यू शुरू करने के लिए करें और अधिक FD यील्ड बनाम बड़े बैंकों की सुरक्षा के बीच के अंतर पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

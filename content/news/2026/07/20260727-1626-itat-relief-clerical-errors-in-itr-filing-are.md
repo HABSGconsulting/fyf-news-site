@@ -34,10 +34,6 @@ action_command_hi:  "अपने सभी ITR फाइलिंग के ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that provides protection against penalties for genuine clerical errors in ITR filing. It reinforces why keeping accurate records and working with a qualified CA is essential for your peace of mind."
-advisor_talking_point_hi: "मैं आपको ITAT के हालिया फैसले के बारे में बताना चाहता था, जो ITR फाइलिंग में हुई वास्तविक लिपिकीय गलतियों पर जुर्माने से सुरक्षा प्रदान करता है। यह इस बात पर जोर देता है कि आपकी मानसिक शांति के लिए सटीक रिकॉर्ड रखना और एक योग्य CA के साथ काम करना क्यों आवश्यक है।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to share their final ITR acknowledgments and audit reports for your records."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह याद दिलाने के लिए करें कि वे अपने रिकॉर्ड के लिए अपना अंतिम ITR एकनॉलेजमेंट और ऑडिट रिपोर्ट आपके साथ साझा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

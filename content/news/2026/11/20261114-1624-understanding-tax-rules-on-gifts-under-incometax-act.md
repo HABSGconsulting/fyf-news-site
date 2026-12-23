@@ -33,10 +33,6 @@ action_command_hi:  "प्राप्त किसी भी महत्व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on gift taxation. It is important to keep records of high-value transfers to avoid any issues during tax filing."
-advisor_talking_point_hi: "मैं उपहारों पर टैक्स के बारे में यह गाइड साझा करना चाहता था। टैक्स फाइलिंग के दौरान किसी भी समस्या से बचने के लिए उच्च-मूल्य वाले ट्रांसफर का रिकॉर्ड रखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this to offer tax-planning consultations for clients planning large family transfers or estate planning."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के लिए टैक्स-प्लानिंग परामर्श देने के लिए करें जो बड़े पारिवारिक ट्रांसफर या एस्टेट प्लानिंग की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

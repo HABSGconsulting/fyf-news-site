@@ -33,10 +33,6 @@ action_command_hi:  "ट्रेडिंग के अंतिम मिन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility caused by the new closing auction system. Please be cautious with your trades during the final minutes of the session, especially with the upcoming derivatives expiry."
-advisor_talking_point_hi: "मैं आपको नई क्लोजिंग ऑक्शन प्रणाली के कारण हाल ही में हुई अस्थिरता के बारे में सचेत करना चाहता हूँ। कृपया सेशन के अंतिम मिनटों के दौरान अपनी ट्रेडिंग में सावधानी बरतें, विशेष रूप से आगामी डेरिवेटिव्स एक्सपायरी को देखते हुए।"
-advisor_opportunity_en:   "Reach out to active trading clients to discuss risk management strategies amidst the new market closing mechanics."
-advisor_opportunity_hi:   "नई मार्केट क्लोजिंग प्रणाली के बीच रिस्क मैनेजमेंट रणनीतियों पर चर्चा करने के लिए अपने एक्टिव ट्रेडिंग क्लाइंट्स से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

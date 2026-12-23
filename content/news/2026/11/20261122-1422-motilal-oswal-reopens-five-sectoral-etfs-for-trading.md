@@ -34,10 +34,6 @@ action_command_hi:  "इन थीमेटिक ETF को अपने पो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Motilal Oswal sectoral ETFs are reopening for trading on Nov 26. If you were tracking these for your thematic allocation, now is the time to review your entry."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Motilal Oswal के सेक्टरल ETF 26 नवंबर से फिर से ट्रेडिंग के लिए खुल रहे हैं। यदि आप अपने थीमेटिक एलोकेशन के लिए इन्हें ट्रैक कर रहे थे, तो अब आप अपनी एंट्री की समीक्षा कर सकते हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the role of satellite thematic exposure within a core-satellite portfolio strategy."
-advisor_opportunity_hi:   "इसे कोर-सैटेलाइट पोर्टफोलियो रणनीति के भीतर थीमेटिक एक्सपोजर की भूमिका पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

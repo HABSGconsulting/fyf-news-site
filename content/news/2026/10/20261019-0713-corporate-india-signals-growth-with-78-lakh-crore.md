@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The recent data on corporate loan pipelines suggests a strong capex revival. This is a positive signal for long-term equity growth in manufacturing and energy sectors."
-advisor_talking_point_hi: "कॉर्पोरेट लोन पाइपलाइन पर हालिया डेटा एक मजबूत capex रिवाइवल का संकेत देता है। यह मैन्युफैक्चरिंग और एनर्जी सेक्टर में लॉन्ग-टर्म इक्विटी ग्रोथ के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this data to discuss thematic or sectoral fund opportunities with clients who have a long-term investment horizon."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ थीमैटिक या सेक्टरल फंड के अवसरों पर चर्चा करने के लिए करें जिनका निवेश क्षितिज लंबा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

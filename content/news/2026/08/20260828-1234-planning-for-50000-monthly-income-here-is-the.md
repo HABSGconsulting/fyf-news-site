@@ -34,10 +34,6 @@ action_command_hi:  "वर्तमान ब्याज दरों और T
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing your retirement goals. It's a good time to revisit your corpus requirements to ensure your monthly income targets remain on track."
-advisor_talking_point_hi: "मैं आपके रिटायरमेंट लक्ष्यों की समीक्षा कर रहा था। यह आपके कॉर्पस की जरूरतों को फिर से देखने का सही समय है ताकि यह सुनिश्चित हो सके कि आपके मासिक आय के लक्ष्य ट्रैक पर बने रहें।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review for clients nearing retirement and discuss tax-efficient alternatives to FDs."
-advisor_opportunity_hi:   "रिटायरमेंट के करीब पहुंच रहे क्लाइंट्स के साथ पोर्टफोलियो की समीक्षा शुरू करने और FD के टैक्स-कुशल विकल्पों पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

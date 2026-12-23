@@ -33,10 +33,6 @@ action_command_hi:  "पूंजी लगाने से पहले कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed interest in the ongoing IPO. Given the current GMP and valuation concerns, I suggest a cautious approach."
-advisor_talking_point_hi: "मैंने देखा कि आप चल रहे IPO में रुचि ले रहे हैं। मौजूदा GMP और वैल्यूएशन संबंधी चिंताओं को देखते हुए, मैं सावधानी बरतने की सलाह देता हूँ।"
-advisor_opportunity_en:   "Advise clients on the importance of fundamental analysis over listing gains in volatile markets."
-advisor_opportunity_hi:   "क्लाइंट्स को अस्थिर बाजार में लिस्टिंग गेन्स के बजाय फंडामेंटल एनालिसिस के महत्व पर सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

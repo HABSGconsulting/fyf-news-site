@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a favorable ITAT ruling regarding Section 54F, which confirms that investing capital gains into two residential flats can still qualify for tax exemption. This provides more flexibility for your real estate exit strategy."
-advisor_talking_point_hi: "मैं आपको Section 54F से जुड़े एक सकारात्मक ITAT फैसले के बारे में बताना चाहता था, जो पुष्टि करता है कि दो आवासीय फ्लैटों में निवेश करने पर भी टैक्स छूट का दावा किया जा सकता है। यह आपकी रियल एस्टेट एग्जिट रणनीति के लिए अधिक लचीलापन प्रदान करता है।"
-advisor_opportunity_en:   "Use this precedent to advise clients planning to sell commercial assets to optimize their tax liability through residential reinvestment."
-advisor_opportunity_hi:   "इस मिसाल का उपयोग उन क्लाइंट्स को सलाह देने के लिए करें जो अपनी टैक्स देनदारी को कम करने के लिए कमर्शियल एसेट बेचकर आवासीय संपत्ति में निवेश की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

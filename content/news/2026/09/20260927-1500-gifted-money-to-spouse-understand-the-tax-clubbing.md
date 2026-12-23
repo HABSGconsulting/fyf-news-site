@@ -33,10 +33,6 @@ action_command_hi:  "सभी उपहारों का स्पष्ट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of understanding clubbing provisions when gifting funds to your spouse. It is essential to ensure your tax planning remains compliant."
-advisor_talking_point_hi: "मैं आपको जीवनसाथी को फंड गिफ्ट करते समय क्लबिंग प्रावधानों को समझने के महत्व के बारे में बताना चाहता था। यह सुनिश्चित करना आवश्यक है कि आपकी टैक्स प्लानिंग नियमों के अनुरूप रहे।"
-advisor_opportunity_en:   "Proactively review your clients' family investment structures to ensure they are not inadvertently triggering clubbing provisions."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के पारिवारिक निवेश ढांचे की सक्रिय रूप से समीक्षा करें ताकि यह सुनिश्चित हो सके कि वे अनजाने में क्लबिंग प्रावधानों को ट्रिगर नहीं कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

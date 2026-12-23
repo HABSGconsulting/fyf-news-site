@@ -35,10 +35,6 @@ action_command_hi:  "निवेश का निर्णय लेते स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing a new unified advertising code that might allow celebrity endorsements again. While this may increase brand visibility for firms, I encourage you to remain focused on the underlying portfolio quality rather than marketing hype."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI एक नया विज्ञापन कोड प्रस्तावित कर रहा है, जिससे सेलिब्रिटी एंडोर्समेंट की वापसी हो सकती है। हालाँकि इससे ब्रांड की दृश्यता बढ़ेगी, लेकिन मेरा सुझाव है कि आप मार्केटिंग के शोर के बजाय हमेशा अपने portfolio की गुणवत्ता पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to reinforce your role as an unbiased advisor, emphasizing that your recommendations are based on data, not celebrity-driven marketing."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को याद दिलाएं कि आपकी सलाह डेटा-आधारित है, न कि सेलिब्रिटी-संचालित मार्केटिंग पर निर्भर।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

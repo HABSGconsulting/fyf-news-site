@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the recent DA hike for Telangana government employees provides a great opportunity to boost your monthly savings. Let’s review your current SIP contributions to see if we can step them up."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि तेलंगाना सरकार के कर्मचारियों के लिए हाल ही में हुई DA बढ़ोतरी आपकी बचत बढ़ाने का एक अच्छा अवसर है। आइए आपके मौजूदा SIP योगदान की समीक्षा करें ताकि हम इसे और बेहतर बना सकें।"
-advisor_opportunity_en:   "Reach out to your clients in the Telangana government sector to help them channel this incremental cash flow into tax-efficient mutual fund investments."
-advisor_opportunity_hi:   "तेलंगाना सरकार के क्षेत्र में कार्यरत अपने क्लाइंट्स से संपर्क करें और उन्हें इस अतिरिक्त आय को टैक्स-एफिशिएंट mutual fund निवेशों में लगाने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

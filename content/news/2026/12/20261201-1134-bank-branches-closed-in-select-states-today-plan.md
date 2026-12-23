@@ -33,10 +33,6 @@ action_command_hi:  "जरूरी काम के लिए शाखा ज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that some bank branches are closed today due to a local holiday. Please use digital channels for any urgent requirements."
-advisor_talking_point_hi: "आपको सूचित करना है कि आज स्थानीय छुट्टी के कारण कुछ बैंक शाखाएं बंद हैं। कृपया किसी भी जरूरी काम के लिए digital माध्यमों का उपयोग करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about the convenience and security of your digital investment platforms over traditional branch-based banking."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को पारंपरिक शाखा-आधारित बैंकिंग की तुलना में आपके digital investment प्लेटफॉर्म की सुविधा और सुरक्षा के बारे में याद दिलाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

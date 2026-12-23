@@ -34,10 +34,6 @@ action_command_hi:  "अपने रहने की अवधि की गण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to return to India, we should review your FCNR deposits to manage your tax liability effectively. Let's ensure your residency status is calculated correctly."
-advisor_talking_point_hi: "यदि आप भारत लौटने की योजना बना रहे हैं, तो हमें अपनी टैक्स लायबिलिटी को प्रभावी ढंग से मैनेज करने के लिए आपके FCNR डिपॉजिट की समीक्षा करनी चाहिए। आइए सुनिश्चित करें कि आपके रेजिडेंसी स्टेटस की गणना सही तरीके से की गई है।"
-advisor_opportunity_en:   "Proactively reach out to NRI clients planning to return to India to offer tax planning services."
-advisor_opportunity_hi:   "भारत लौटने की योजना बना रहे NRI क्लाइंट्स से संपर्क करें और उन्हें टैक्स प्लानिंग की सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

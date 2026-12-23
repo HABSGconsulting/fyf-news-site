@@ -34,10 +34,6 @@ action_command_hi:  "अपने e-Filing पोर्टल पर लॉग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Income Tax Department has launched a new foreign assets report on the e-Filing portal. Please verify your data to ensure there are no discrepancies before filing your ITR."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Income Tax Department ने e-Filing पोर्टल पर विदेशी संपत्ति की रिपोर्ट देखने की सुविधा शुरू की है। कृपया ITR फाइल करने से पहले अपने डेटा की जांच कर लें ताकि कोई विसंगति न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to review your HNI clients' foreign asset disclosures and ensure their tax filings are robust and compliant."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के विदेशी संपत्ति प्रकटीकरण की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनकी टैक्स फाइलिंग पूरी तरह से सही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "इस मजबूत तिमाही प्रदर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Nuvoco Vistas posted strong Q1 results today. It's a good time to review our cement sector exposure to ensure it still fits your growth targets."
-advisor_talking_point_hi: "Nuvoco Vistas ने आज शानदार Q1 नतीजे पेश किए हैं। यह हमारे सीमेंट सेक्टर के निवेश की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि यह आपके ग्रोथ लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a trigger to review the client's infrastructure theme allocation and discuss the impact of government spending on cement demand."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के इंफ्रास्ट्रक्चर थीम एलोकेशन की समीक्षा करने और सीमेंट की मांग पर सरकारी खर्च के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

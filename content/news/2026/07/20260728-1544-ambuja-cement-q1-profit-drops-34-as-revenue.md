@@ -33,10 +33,6 @@ action_command_hi:  "यह आकलन करें कि क्या सी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Ambuja Cement's Q1 results show a significant profit dip. I am monitoring the sector closely and suggest we review your portfolio's exposure to cement stocks."
-advisor_talking_point_hi: "Ambuja Cement के Q1 नतीजों में मुनाफे में बड़ी गिरावट दिखी है। मैं इस सेक्टर पर बारीकी से नजर रख रहा हूं और सुझाव देता हूं कि हम आपके पोर्टफोलियो में सीमेंट स्टॉक्स के एक्सपोजर की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a trigger to discuss sector-specific cyclicality and the importance of maintaining a balanced portfolio."
-advisor_opportunity_hi:   "इसका उपयोग सेक्टर-विशिष्ट चक्र और संतुलित पोर्टफोलियो बनाए रखने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

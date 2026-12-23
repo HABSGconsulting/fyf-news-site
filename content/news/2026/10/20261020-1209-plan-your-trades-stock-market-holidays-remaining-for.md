@@ -33,10 +33,6 @@ action_command_hi:  "आने वाले महीनों के लिए 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that there are three more market holidays left in 2026. Please plan your trade settlements accordingly to avoid any liquidity issues."
-advisor_talking_point_hi: "बस एक छोटी सी याद दिलाने के लिए कि 2026 में बाजार की तीन और छुट्टियां बची हैं। कृपया किसी भी लिक्विडिटी समस्या से बचने के लिए अपने ट्रेड सेटलमेंट की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to review their portfolios during the upcoming holiday breaks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को आने वाली छुट्टियों के दौरान अपने पोर्टफोलियो की समीक्षा करने के लिए याद दिलाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

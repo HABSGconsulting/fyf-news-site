@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अगली विदेश यात्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that HSBC has removed forex markup fees on their credit cards, which is a significant saving for your upcoming international travel. It is a good time to review your travel payment strategy to optimize costs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि HSBC ने अपने क्रेडिट कार्ड पर फॉरेक्स मार्कअप शुल्क हटा दिया है, जो आपकी आगामी अंतरराष्ट्रीय यात्रा के लिए एक बड़ी बचत है। अपनी यात्रा के दौरान खर्चों को कम करने के लिए अपनी पेमेंट रणनीति की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this update to initiate a conversation with HNI clients about their travel-related expenses and credit card portfolio optimization."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग HNI क्लाइंट्स के साथ उनकी यात्रा संबंधी खर्चों और क्रेडिट कार्ड पोर्टफोलियो को बेहतर बनाने के बारे में बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

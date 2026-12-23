@@ -33,10 +33,6 @@ action_command_hi:  "अपने मकान मालिक का PAN ले
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are paying rent over ₹50,000, you must deduct 2% TDS. It is a simple compliance step that prevents unnecessary tax notices."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप ₹50,000 से अधिक का किराया दे रहे हैं, तो आपको 2% TDS काटना अनिवार्य है। यह एक छोटा सा अनुपालन है जो आपको भविष्य में अनावश्यक टैक्स नोटिस से बचाएगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's tax compliance status and offer assistance with Form 26QC filing."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के टैक्स अनुपालन की स्थिति की समीक्षा करने और Form 26QC भरने में उनकी सहायता करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

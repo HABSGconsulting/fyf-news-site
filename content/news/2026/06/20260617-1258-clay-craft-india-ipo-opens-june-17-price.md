@@ -32,10 +32,6 @@ action_command_hi:  "आवेदन करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Clay Craft India's IPO is open today. With a modest price band, it may appeal to clients looking for small-cap exposure."
-advisor_talking_point_hi: "Clay Craft India का IPO आज खुला है। मामूली प्राइस बैंड के साथ, यह स्मॉल-कैप एक्सपोज़र चाहने वाले क्लाइंट्स को आकर्षित कर सकता है।"
-advisor_opportunity_en:   "Use this opportunity to discuss IPO investment strategies and risk assessment with interested clients."
-advisor_opportunity_hi:   "इच्छुक क्लाइंट्स के साथ IPO निवेश रणनीतियों और जोखिम मूल्यांकन पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

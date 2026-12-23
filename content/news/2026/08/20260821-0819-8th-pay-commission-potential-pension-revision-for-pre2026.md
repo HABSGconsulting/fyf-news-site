@@ -33,10 +33,6 @@ action_command_hi:  "पेंशन संरचना पर किसी भ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am tracking the 8th Pay Commission developments closely. If you are a government retiree, we should review your financial plan once the official terms are released."
-advisor_talking_point_hi: "मैं 8वें वेतन आयोग के घटनाक्रम पर बारीकी से नजर रख रहा हूँ। यदि आप एक सरकारी सेवानिवृत्त व्यक्ति हैं, तो आधिकारिक शर्तें जारी होने के बाद हमें आपकी वित्तीय योजना की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Reach out to retired government clients to discuss how potential pension hikes could impact their long-term corpus and asset allocation."
-advisor_opportunity_hi:   "सेवानिवृत्त सरकारी ग्राहकों से संपर्क करें और चर्चा करें कि संभावित पेंशन वृद्धि उनके दीर्घकालिक कॉर्पस और एसेट एलोकेशन को कैसे प्रभावित कर सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

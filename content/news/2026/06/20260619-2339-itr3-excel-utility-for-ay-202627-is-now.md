@@ -32,10 +32,6 @@ action_command_hi:  "टैक्स फाइलिंग के लिए अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The ITR-3 utility is now available; let's start organizing your business accounts to ensure a smooth filing process this year."
-advisor_talking_point_hi: "ITR-3 यूटिलिटी अब उपलब्ध है; आइए इस वर्ष फाइलिंग प्रक्रिया को सुचारू बनाने के लिए आपके व्यावसायिक खातों को व्यवस्थित करना शुरू करें।"
-advisor_opportunity_en:   "Use this as a trigger to offer tax planning services and audit readiness checks for your business-owning clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने व्यावसायिक ग्राहकों के लिए टैक्स प्लानिंग सेवाओं और ऑडिट तत्परता जांच की पेशकश करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

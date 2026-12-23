@@ -33,10 +33,6 @@ action_command_hi:  "अपनी स्थिति को समायोज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "PVR Inox is considering its first-ever buyback. I'll update you once the board confirms the details on August 31."
-advisor_talking_point_hi: "PVR Inox अपने पहले बायबैक पर विचार कर रहा है। 31 अगस्त को बोर्ड द्वारा विवरण की पुष्टि होते ही मैं आपको अपडेट कर दूँगा।"
-advisor_opportunity_en:   "Use this to discuss the tax implications of buybacks versus dividends with your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI ग्राहकों के साथ बायबैक बनाम डिविडेंड के टैक्स निहितार्थों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

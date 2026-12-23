@@ -35,10 +35,6 @@ action_command_hi:  "इश्यू बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Behari Lal Engineering IPO is closing today. Given the strong subscription, ensure your application is submitted if you intended to participate."
-advisor_talking_point_hi: "Behari Lal Engineering IPO आज बंद हो रहा है। मजबूत सब्सक्रिप्शन को देखते हुए, यदि आप भाग लेने का इरादा रखते हैं, तो सुनिश्चित करें कि आपका आवेदन जमा हो गया है।"
-advisor_opportunity_en:   "Remind clients that GMP is not a guarantee of listing gains and to focus on fundamentals."
-advisor_opportunity_hi:   "क्लाइंट्स को याद दिलाएं कि GMP लिस्टिंग गेन की गारंटी नहीं है और उन्हें फंडामेंटल्स पर ध्यान देना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

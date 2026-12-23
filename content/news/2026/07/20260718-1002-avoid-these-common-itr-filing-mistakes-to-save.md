@@ -33,10 +33,6 @@ action_command_hi:  "अपना टैक्स रिटर्न फाइ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach tax season, I wanted to remind you to carefully review your capital gains and deductions to avoid any compliance issues with the tax department."
-advisor_talking_point_hi: "टैक्स सीजन के करीब आते ही, मैं आपको याद दिलाना चाहता हूँ कि टैक्स विभाग के साथ किसी भी अनुपालन समस्या से बचने के लिए अपने कैपिटल गेन्स और डिडक्शन की सावधानीपूर्वक समीक्षा करें।"
-advisor_opportunity_en:   "Offer a tax-filing review service to your clients to ensure their portfolio data matches their ITR filings."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स-फाइलिंग रिव्यू सर्विस ऑफर करें ताकि यह सुनिश्चित हो सके कि उनका पोर्टफोलियो डेटा उनके ITR फाइलिंग से मेल खाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

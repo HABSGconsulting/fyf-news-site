@@ -34,10 +34,6 @@ action_command_hi:  "अपने ट्रांजैक्शन स्टे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "If you have any investments on the Dream Money platform, please let me know immediately. We need to ensure your assets are safely migrated before they shut down on July 30."
-advisor_talking_point_hi: "यदि आपके पास Dream Money प्लेटफॉर्म पर कोई निवेश है, तो कृपया मुझे तुरंत बताएं। हमें यह सुनिश्चित करने की आवश्यकता है कि 30 जुलाई को उनके बंद होने से पहले आपकी संपत्ति सुरक्षित रूप से माइग्रेट हो जाए।"
-advisor_opportunity_en:   "Reach out to prospects using such platforms to offer professional portfolio management and a more stable, long-term investment ecosystem."
-advisor_opportunity_hi:   "ऐसे प्लेटफॉर्म का उपयोग करने वाले संभावित क्लाइंट्स से संपर्क करें और उन्हें प्रोफेशनल पोर्टफोलियो मैनेजमेंट और एक अधिक स्थिर, दीर्घकालिक निवेश इकोसिस्टम प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

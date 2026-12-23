@@ -33,10 +33,6 @@ action_command_hi:  "नजर रखें कि ये कंपनिया�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent RBI proposal regarding NBFC lending models is creating some market noise. I am monitoring the situation closely to assess the long-term impact on your holdings."
-advisor_talking_point_hi: "NBFC लेंडिंग मॉडल को लेकर RBI का हालिया प्रस्ताव बाजार में चर्चा का विषय है। मैं आपकी होल्डिंग्स पर इसके लॉन्ग-टर्म असर का आकलन करने के लिए स्थिति पर बारीकी से नजर रख रहा हूँ।"
-advisor_opportunity_en:   "Proactively reach out to clients with high exposure to NBFCs to explain the regulatory landscape and maintain confidence."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का NBFCs में अधिक निवेश है, उनसे संपर्क करें और उन्हें रेगुलेटरी बदलावों के बारे में समझाकर उनका भरोसा बनाए रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

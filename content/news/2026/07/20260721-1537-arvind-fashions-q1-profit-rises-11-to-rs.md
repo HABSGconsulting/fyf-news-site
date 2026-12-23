@@ -32,10 +32,6 @@ action_command_hi:  "कंपनी के डायरेक्ट-टू-क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Arvind Fashions is showing steady growth through its digital channels. It's a good example of retail brands adapting to modern consumer habits."
-advisor_talking_point_hi: "Arvind Fashions अपने डिजिटल चैनल्स के माध्यम से स्थिर विकास दिखा रही है। यह रिटेल ब्रांड्स के आधुनिक उपभोक्ता आदतों के अनुकूल होने का एक अच्छा उदाहरण है।"
-advisor_opportunity_en:   "Use this to discuss the shift in retail business models toward D2C and online platforms with clients interested in consumer stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ रिटेल बिजनेस मॉडल्स के D2C और ऑनलाइन प्लेटफॉर्म्स की ओर बदलाव पर चर्चा करने के लिए करें जो कंज्यूमर स्टॉक्स में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

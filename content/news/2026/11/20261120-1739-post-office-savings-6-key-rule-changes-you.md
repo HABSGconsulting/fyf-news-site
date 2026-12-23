@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोस्ट ऑफिस खाते क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Department of Posts has updated their savings bank rules for 2026. If you hold any Post Office accounts, please ensure your minimum balance is maintained to avoid any issues."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि डाक विभाग ने 2026 के लिए अपने सेविंग्स बैंक नियमों को अपडेट किया है। यदि आपका कोई पोस्ट ऑफिस खाता है, तो कृपया सुनिश्चित करें कि न्यूनतम बैलेंस बना रहे ताकि कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to consolidate small savings into more efficient, tax-friendly investment products for your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की छोटी बचतों को अधिक कुशल और टैक्स-फ्रेंडली निवेश उत्पादों में बदलने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

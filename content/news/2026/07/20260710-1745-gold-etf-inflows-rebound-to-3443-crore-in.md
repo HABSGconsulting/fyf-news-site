@@ -34,10 +34,6 @@ action_command_hi:  "अपने गोल्ड एलोकेशन की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Gold ETFs have seen a strong rebound in June. It's a good time to check if your gold exposure is still aligned with your long-term goals."
-advisor_talking_point_hi: "Gold ETFs में जून में काफी रिकवरी देखी गई है। यह देखने का सही समय है कि क्या आपका गोल्ड एक्सपोजर अभी भी आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this data to discuss the role of gold as a hedge against global uncertainty with your clients."
-advisor_opportunity_hi:   "इस डेटा का उपयोग अपने ग्राहकों के साथ वैश्विक अनिश्चितता के खिलाफ गोल्ड की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

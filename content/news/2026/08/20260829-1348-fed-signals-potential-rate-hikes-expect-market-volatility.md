@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Fed commentary regarding potential rate hikes. It is a good time to remind clients that volatility is a natural part of the market cycle and staying invested remains the best strategy."
-advisor_talking_point_hi: "मैं आपको Fed के हालिया बयानों के बारे में बताना चाहता था। यह अपने क्लाइंट्स को याद दिलाने का सही समय है कि बाजार में उतार-चढ़ाव निवेश का एक सामान्य हिस्सा है और लंबे समय तक निवेशित रहना ही सबसे बेहतर रणनीति है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of asset allocation and rebalancing with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ एसेट एलोकेशन और पोर्टफोलियो रीबैलेंसिंग के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

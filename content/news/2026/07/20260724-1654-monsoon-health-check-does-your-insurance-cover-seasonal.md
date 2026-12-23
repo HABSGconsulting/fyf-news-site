@@ -35,10 +35,6 @@ action_command_hi:  "अपनी हेल्थ इंश्योरेंस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that with the monsoon season here, it is a good time to quickly review your health insurance policy to ensure you are covered for seasonal illnesses. Please check if your plan includes OPD coverage or if it is strictly for hospitalization."
-advisor_talking_point_hi: "मानसून का मौसम शुरू हो गया है, इसलिए मैं आपको सलाह दूंगा कि आप अपनी हेल्थ इंश्योरेंस पॉलिसी की समीक्षा कर लें ताकि मौसमी बीमारियों के लिए आप सुरक्षित रहें। कृपया जांच लें कि आपकी पॉलिसी में ओपीडी (OPD) कवर है या यह केवल अस्पताल में भर्ती होने तक सीमित है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' health insurance adequacy and cross-sell top-up plans if their current coverage is insufficient."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की हेल्थ इंश्योरेंस कवरेज की समीक्षा करने के एक अवसर के रूप में उपयोग करें और यदि उनका वर्तमान कवर अपर्याप्त है, तो उन्हें टॉप-अप प्लान का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

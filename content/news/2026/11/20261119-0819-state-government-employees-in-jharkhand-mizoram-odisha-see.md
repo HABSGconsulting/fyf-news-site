@@ -32,10 +32,6 @@ action_command_hi:  "अपनी अगली सैलरी स्लिप �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the DA hike in your state has been announced; please ensure your payroll department updates your records accordingly."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि आपके राज्य में DA बढ़ोतरी की घोषणा हो गई है; कृपया सुनिश्चित करें कि आपका पेरोल विभाग आपके रिकॉर्ड को अपडेट कर दे।"
-advisor_opportunity_en:   "Use the increased disposable income to suggest an increase in the client's monthly SIP contribution."
-advisor_opportunity_hi:   "बढ़ी हुई डिस्पोजेबल इनकम का उपयोग क्लाइंट के मासिक SIP योगदान को बढ़ाने का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

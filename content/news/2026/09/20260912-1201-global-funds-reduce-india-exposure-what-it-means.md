@@ -32,10 +32,6 @@ action_command_hi:  "घरेलू संस्थागत निवेशक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "You might see news about foreign funds exiting India. Please remember that domestic institutional buying remains a strong pillar for our markets."
-advisor_talking_point_hi: "आपने शायद सुना होगा कि विदेशी फंड्स भारत से बाहर निकल रहे हैं। कृपया ध्यान रखें कि घरेलू संस्थागत निवेश हमारे बाजारों के लिए एक मजबूत स्तंभ बना हुआ है।"
-advisor_opportunity_en:   "Reassure clients by highlighting the resilience of domestic flows and the long-term India growth story."
-advisor_opportunity_hi:   "घरेलू निवेश के लचीलेपन और भारत की लॉन्ग-टर्म ग्रोथ स्टोरी को उजागर करके क्लाइंट्स को आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

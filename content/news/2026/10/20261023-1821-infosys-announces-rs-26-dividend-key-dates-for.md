@@ -33,10 +33,6 @@ action_command_hi:  "पेआउट के लिए पात्र होन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio—Infosys has announced a dividend of Rs 26 per share. No action is required from your side if you already hold the stock."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—Infosys ने 26 रुपये प्रति शेयर का डिविडेंड घोषित किया है। यदि आपके पास पहले से ही शेयर हैं, तो आपको कोई कार्रवाई करने की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this dividend payout to discuss reinvestment strategies with clients to compound their wealth."
-advisor_opportunity_hi:   "इस डिविडेंड पेआउट का उपयोग क्लाइंट्स के साथ री-इन्वेस्टमेंट रणनीतियों पर चर्चा करने के लिए करें ताकि उनकी वेल्थ कंपाउंड हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

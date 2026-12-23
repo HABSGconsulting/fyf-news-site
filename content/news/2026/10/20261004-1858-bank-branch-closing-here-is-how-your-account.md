@@ -34,10 +34,6 @@ action_command_hi:  "अपनी नई ब्रांच की जानक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that if you receive a notice about your bank branch closing, there is no need for concern regarding your funds. Your account simply moves to a new location, though you may need to update your IFSC for future transactions."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता हूँ कि यदि आपको अपनी बैंक ब्रांच बंद होने का नोटिस मिलता है, तो अपने फंड को लेकर चिंता करने की कोई आवश्यकता नहीं है। आपका अकाउंट बस एक नई ब्रांच में शिफ्ट हो जाता है, बस भविष्य के ट्रांजैक्शन के लिए आपको अपना नया IFSC अपडेट करना पड़ सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall banking hygiene and ensure their KYC and contact details are updated across all financial institutions."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की बैंकिंग हाइजीन की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके KYC और संपर्क विवरण सभी वित्तीय संस्थानों में अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

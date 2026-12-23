@@ -34,10 +34,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          ""
-advisor_talking_point_en: ""
-advisor_talking_point_hi: ""
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

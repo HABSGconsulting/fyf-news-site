@@ -35,10 +35,6 @@ action_command_hi:  "अपनी टैक्स देनदारी को �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that there are no changes to equity taxation for the upcoming year. We can continue with our existing long-term strategy without worrying about new tax surprises."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि आगामी वर्ष के लिए इक्विटी टैक्स में कोई बदलाव नहीं है। हम बिना किसी नए टैक्स सरप्राइज की चिंता किए अपनी मौजूदा लॉन्ग-टर्म रणनीति के साथ आगे बढ़ सकते हैं।"
-advisor_opportunity_en:   "Use this stability to discuss tax-loss harvesting or systematic withdrawal plans (SWP) with clients who are looking to rebalance their portfolios."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग उन क्लाइंट्स के साथ टैक्स-लॉस हार्वेस्टिंग या सिस्टेमैटिक विड्रॉल प्लान (SWP) पर चर्चा करने के लिए करें जो अपने पोर्टफोलियो को रीबैलेंस करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

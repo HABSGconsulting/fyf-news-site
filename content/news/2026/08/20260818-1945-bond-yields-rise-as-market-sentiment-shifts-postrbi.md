@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that bond yields have risen slightly following recent market shifts. This is a normal market movement and does not require changes to your long-term debt allocation."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि हालिया बाजार बदलावों के बाद बॉन्ड यील्ड में थोड़ी वृद्धि हुई है। यह एक सामान्य बाजार गतिविधि है और इसके लिए आपके लॉन्ग-टर्म डेट एलोकेशन में किसी बदलाव की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Proactively reach out to clients with large debt portfolios to explain the impact of duration risk in a rising yield environment."
-advisor_opportunity_hi:   "बड़े डेट पोर्टफोलियो वाले क्लाइंट्स से संपर्क करें और उन्हें बढ़ती यील्ड के माहौल में ड्यूरेशन रिस्क के प्रभाव के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

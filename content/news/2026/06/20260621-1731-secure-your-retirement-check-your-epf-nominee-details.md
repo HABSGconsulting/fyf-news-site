@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर लॉग इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the importance of keeping your EPF nominations updated. It is a simple administrative step that ensures your retirement corpus reaches the right person without legal complications."
-advisor_talking_point_hi: "मैं आपको अपने EPF नॉमिनेशन को अपडेट रखने के महत्व के बारे में याद दिलाना चाहता था। यह एक सरल प्रशासनिक कदम है जो यह सुनिश्चित करता है कि आपका रिटायरमेंट फंड बिना किसी कानूनी जटिलता के सही व्यक्ति तक पहुंचे।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Financial Hygiene' review for your clients, helping them organize their EPF, NPS, and insurance nominations."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'Financial Hygiene' रिव्यू के अवसर के रूप में उपयोग करें, जिससे उन्हें अपने EPF, NPS और इंश्योरेंस नॉमिनेशन को व्यवस्थित करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

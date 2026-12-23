@@ -33,10 +33,6 @@ action_command_hi:  "इस पायलट प्रोजेक्ट पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that India is piloting tokenised bonds. While it is currently for a limited group, it represents a significant shift in how we might hold fixed income assets in the future."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि भारत टोकनाइज्ड बॉन्ड का पायलट प्रोजेक्ट शुरू कर रहा है। हालांकि यह अभी सीमित है, लेकिन यह भविष्य में फिक्स्ड इनकम एसेट्स को रखने के तरीके में एक बड़ा बदलाव ला सकता है।"
-advisor_opportunity_en:   "Position yourself as a forward-thinking advisor by discussing the potential of blockchain in reducing settlement risks for your clients."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ सेटलमेंट रिस्क को कम करने में ब्लॉकचेन की भूमिका पर चर्चा करके खुद को एक आधुनिक सलाहकार के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

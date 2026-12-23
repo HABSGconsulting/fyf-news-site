@@ -34,10 +34,6 @@ action_command_hi:  "FAST-DS योजना और अपडेटेड ITR �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new FAST-DS scheme for foreign asset disclosure. If you have any legacy overseas holdings, we should review your compliance strategy immediately to avoid the 60% penalty."
-advisor_talking_point_hi: "मैं आपको विदेशी संपत्ति के खुलासे के लिए नई FAST-DS योजना के बारे में बताना चाहता था। यदि आपके पास कोई पुरानी विदेशी संपत्ति है, तो हमें 60% के जुर्माने से बचने के लिए तुरंत आपकी अनुपालन रणनीति की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to HNI clients with international exposure to ensure their tax filings are updated and compliant."
-advisor_opportunity_hi:   "इसे उन HNI ग्राहकों से संपर्क करने के लिए एक अवसर के रूप में उपयोग करें जिनकी अंतरराष्ट्रीय निवेश में भागीदारी है, ताकि यह सुनिश्चित हो सके कि उनके टैक्स फाइलिंग अपडेटेड और अनुपालन के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

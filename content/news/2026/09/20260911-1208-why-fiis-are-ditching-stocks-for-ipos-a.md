@@ -33,10 +33,6 @@ action_command_hi:  "अपने अगले निवेश का निर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed you were curious about the recent FII activity. It's important to remember that institutional strategies often differ from retail long-term goals."
-advisor_talking_point_hi: "मैंने गौर किया कि आप हालिया FII गतिविधि के बारे में उत्सुक थे। यह याद रखना महत्वपूर्ण है कि संस्थागत रणनीतियाँ अक्सर retail निवेशकों के long-term लक्ष्यों से अलग होती हैं।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between primary and secondary market risks, reinforcing the value of diversified mutual funds."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को primary और secondary मार्केट के जोखिमों के बीच अंतर समझाने और diversified mutual funds के महत्व को सुदृढ़ करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

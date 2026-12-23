@@ -33,10 +33,6 @@ action_command_hi:  "निवेश का कोई भी निर्णय 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PhonePe is moving forward with its IPO plans for early 2024. I will keep you updated as more details on the offer price and dates become available."
-advisor_talking_point_hi: "PhonePe 2024 की शुरुआत के लिए अपनी IPO योजनाओं पर आगे बढ़ रहा है। जैसे ही ऑफर प्राइस और तारीखों के बारे में अधिक जानकारी मिलेगी, मैं आपको अपडेट करता रहूँगा।"
-advisor_opportunity_en:   "Use this news to discuss the fintech landscape with clients and assess their appetite for upcoming high-profile tech IPOs."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ फिनटेक परिदृश्य पर चर्चा करने और आगामी हाई-प्रोफाइल टेक IPO के लिए उनकी रुचि का आकलन करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

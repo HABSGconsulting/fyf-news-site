@@ -33,10 +33,6 @@ action_command_hi:  "अपनी ट्रेडिंग परफॉरमे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that recent regulatory curbs are effectively reducing retail losses in the F&O segment. It is a good time to ensure your portfolio is balanced with long-term equity holdings."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि हालिया रेगुलेटरी बदलावों से F&O सेगमेंट में रिटेल निवेशकों के नुकसान में कमी आई है। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो लॉन्ग-टर्म इक्विटी होल्डिंग्स के साथ संतुलित है।"
-advisor_opportunity_en:   "Use this data to steer clients away from speculative trading and toward systematic, goal-based investment plans."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स को सट्टा ट्रेडिंग से दूर करने और व्यवस्थित, लक्ष्य-आधारित निवेश योजनाओं की ओर मोड़ने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

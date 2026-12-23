@@ -34,10 +34,6 @@ action_command_hi:  "अपने कैपिटल गेन्स और र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With tax season approaching, I want to ensure you aren't caught off guard by advance tax liabilities due to your recent capital gains."
-advisor_talking_point_hi: "टैक्स सीजन नजदीक है, मैं यह सुनिश्चित करना चाहता हूं कि हाल ही में हुए आपके कैपिटल गेन्स के कारण आप एडवांस टैक्स देनदारियों को लेकर परेशान न हों।"
-advisor_opportunity_en:   "Review your clients' portfolios for realized capital gains and offer to calculate their advance tax liability to add value."
-advisor_opportunity_hi:   "अपने ग्राहकों के पोर्टफोलियो में रियलाइज्ड कैपिटल गेन्स की समीक्षा करें और उनकी एडवांस टैक्स देनदारी की गणना करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

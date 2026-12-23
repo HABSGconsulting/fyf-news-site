@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The government has provided a 4-month extension for renewable energy projects affected by West Asia disruptions, which should ease execution pressure for these companies."
-advisor_talking_point_hi: "सरकार ने वेस्ट एशिया में व्यवधानों से प्रभावित रिन्यूएबल एनर्जी प्रोजेक्ट्स के लिए 4 महीने की छूट दी है, जिससे इन कंपनियों पर काम पूरा करने का दबाव कम होगा।"
-advisor_opportunity_en:   "Discuss the resilience of your clients' green energy holdings with them, highlighting how policy support mitigates geopolitical risks."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ उनके ग्रीन एनर्जी होल्डिंग्स की मजबूती पर चर्चा करें और बताएं कि कैसे सरकारी नीतियां भू-राजनीतिक जोखिमों को कम करती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

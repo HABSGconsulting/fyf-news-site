@@ -34,10 +34,6 @@ action_command_hi:  "पूर्ण अनुपालन सुनिश्च
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With tax scrutiny increasing, I wanted to share these key compliance limits. Please ensure your recent high-value transactions are documented properly to avoid any unnecessary notices."
-advisor_talking_point_hi: "टैक्स जांच बढ़ने के साथ, मैं आपके साथ ये महत्वपूर्ण अनुपालन सीमाएं साझा करना चाहता था। कृपया सुनिश्चित करें कि आपके हालिया बड़े वित्तीय लेनदेन सही ढंग से दर्ज किए गए हैं ताकि किसी भी अनावश्यक नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a value-add service to review client financial habits and offer tax planning advice to ensure compliance."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहक की वित्तीय आदतों की समीक्षा करने और अनुपालन सुनिश्चित करने के लिए टैक्स प्लानिंग सलाह देने के लिए एक वैल्यू-ऐड सेवा के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

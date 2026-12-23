@@ -33,10 +33,6 @@ action_command_hi:  "फार्मा सेक्टर में अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the strong Q1 performance from Laurus Labs, which highlights the success of their CDMO strategy. It is a good time to review your pharma holdings to ensure they align with your risk appetite."
-advisor_talking_point_hi: "मैं Laurus Labs के शानदार Q1 नतीजों की ओर आपका ध्यान आकर्षित करना चाहता था, जो उनकी CDMO रणनीति की सफलता को दर्शाते हैं। अपने फार्मा होल्डिंग्स की समीक्षा करने का यह एक अच्छा समय है ताकि वे आपके रिस्क प्रोफाइल के अनुरूप रहें।"
-advisor_opportunity_en:   "Use this performance to discuss the shift in pharma business models from generic to CDMO with your clients."
-advisor_opportunity_hi:   "इस प्रदर्शन का उपयोग अपने क्लाइंट्स के साथ जेनेरिक से CDMO की ओर फार्मा बिजनेस मॉडल में हो रहे बदलाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

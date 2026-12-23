@@ -32,10 +32,6 @@ action_command_hi:  "अपनी शेयरहोल्डिंग स्थ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Bajaj Auto has set June 24 as the record date for its buyback. If you hold these shares, we should discuss whether tendering them aligns with your long-term portfolio goals."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Bajaj Auto ने अपने बायबैक के लिए 24 जून को रिकॉर्ड डेट तय किया है। यदि आपके पास ये शेयर हैं, तो हमें चर्चा करनी चाहिए कि क्या इन्हें टेंडर करना आपके पोर्टफोलियो के दीर्घकालिक लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this event to review the client's equity concentration and rebalance if the buyback proceeds are significant."
-advisor_opportunity_hi:   "इस घटना का उपयोग क्लाइंट के इक्विटी कंसंट्रेशन की समीक्षा करने और यदि बायबैक से प्राप्त राशि महत्वपूर्ण है, तो पोर्टफोलियो को रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

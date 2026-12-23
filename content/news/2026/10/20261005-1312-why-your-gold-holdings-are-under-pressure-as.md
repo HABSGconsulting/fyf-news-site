@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that gold is seeing some pressure due to rising US Treasury yields. It is a good time to ensure your gold allocation remains within your target asset allocation limits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि US Treasury yields बढ़ने के कारण सोने की कीमतों पर थोड़ा दबाव है। यह सुनिश्चित करने का अच्छा समय है कि आपके पोर्टफोलियो में सोने का आवंटन आपकी तय सीमा के भीतर ही रहे।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the role of gold as a hedge versus a return-generator in client portfolios."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो में सोने की भूमिका—एक हेज के रूप में बनाम रिटर्न जनरेटर के रूप में—पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

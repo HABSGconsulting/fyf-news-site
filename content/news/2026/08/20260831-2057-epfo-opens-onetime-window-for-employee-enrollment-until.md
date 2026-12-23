@@ -33,10 +33,6 @@ action_command_hi:  "पात्र कर्मचारियों की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the EPFO has opened a one-time enrollment window until October 31. Please ensure your firm is compliant to avoid future penalties."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO ने 31 अक्टूबर तक नामांकन के लिए एक विशेष विंडो खोली है। भविष्य में किसी भी जुर्माने से बचने के लिए कृपया सुनिश्चित करें कि आपकी फर्म नियमों का पालन कर रही है।"
-advisor_opportunity_en:   "Proactively reach out to your business owner clients to ensure they are aware of this compliance window and offer assistance with payroll audits."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से संपर्क करें ताकि वे इस कंप्लायंस विंडो के बारे में जान सकें और पेरोल ऑडिट में उनकी सहायता करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

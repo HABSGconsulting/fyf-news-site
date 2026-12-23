@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश की योजना बन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The potential listings of Jio and NSE could be landmark events for the market. Advise clients to start tracking these IPOs."
-advisor_talking_point_hi: "Jio और NSE की संभावित लिस्टिंग बाजार के लिए ऐतिहासिक घटनाएं हो सकती हैं। क्लाइंट्स को इन IPO पर नज़र रखने की सलाह दें।"
-advisor_opportunity_en:   "Use this to discuss IPO allocation strategies and the potential market impact of these large listings with clients."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ IPO आवंटन रणनीतियों और इन बड़ी लिस्टिंग के संभावित बाजार प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

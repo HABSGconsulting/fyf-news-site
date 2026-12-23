@@ -34,10 +34,6 @@ action_command_hi:  "अपनी पंजीकरण स्थिति स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the e-Shram portal update, as it is a key resource for your support staff or household help to access government social security benefits."
-advisor_talking_point_hi: "मैं e-Shram पोर्टल के इस अपडेट के बारे में बताना चाहता था, क्योंकि यह आपके सहायक कर्मचारियों या घरेलू मदद के लिए सरकारी सामाजिक सुरक्षा योजनाओं का लाभ उठाने का एक महत्वपूर्ण जरिया है।"
-advisor_opportunity_en:   "Use this to build goodwill by helping your clients' support staff or MSME employees navigate the registration process for social security benefits."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के सहायक कर्मचारियों या MSME कर्मचारियों को सामाजिक सुरक्षा लाभों के लिए पंजीकरण प्रक्रिया में मदद करके सद्भावना बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

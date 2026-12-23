@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN का उपयोग करके आध
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "It is a good time to ensure your KYC is updated on the EPFO portal to avoid any delays in future withdrawals or transfers."
-advisor_talking_point_hi: "यह सुनिश्चित करने का सही समय है कि आपका KYC EPFO पोर्टल पर अपडेट है, ताकि भविष्य में निकासी या ट्रांसफर में कोई देरी न हो।"
-advisor_opportunity_en:   "Remind clients that EPF is a core part of their debt portfolio; use this as a prompt to discuss their overall retirement asset allocation."
-advisor_opportunity_hi:   "ग्राहकों को याद दिलाएं कि EPF उनके डेट पोर्टफोलियो का मुख्य हिस्सा है; इसे उनके कुल रिटायरमेंट एसेट एलोकेशन पर चर्चा करने के लिए एक संकेत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

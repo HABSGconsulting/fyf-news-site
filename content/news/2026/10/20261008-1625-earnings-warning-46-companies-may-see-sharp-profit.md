@@ -33,10 +33,6 @@ action_command_hi:  "अपने सेक्टर-वार निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the earnings season closely. Some sectors are facing headwinds, so we should ensure your portfolio remains diversified."
-advisor_talking_point_hi: "मैं अर्निंग्स सीजन पर बारीकी से नजर रख रहा हूं। कुछ सेक्टर दबाव में हैं, इसलिए हमें यह सुनिश्चित करना चाहिए कि आपका पोर्टफोलियो डायवर्सिफाइड रहे।"
-advisor_opportunity_en:   "Conduct portfolio health checks for clients heavily invested in cyclical sectors to rebalance into defensive assets."
-advisor_opportunity_hi:   "साइक्लिकल सेक्टर में भारी निवेश वाले क्लाइंट्स के पोर्टफोलियो की हेल्थ चेक करें और उन्हें डिफेंसिव एसेट्स में रीबैलेंस करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

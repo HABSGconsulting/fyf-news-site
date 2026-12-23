@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that US bond yields have cooled off, which is a positive signal for emerging markets like India. This should help stabilize FII flows into our equity markets."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि US बॉन्ड यील्ड में गिरावट आई है, जो भारत जैसे उभरते बाजारों के लिए एक सकारात्मक संकेत है। इससे हमारे इक्विटी बाजारों में FII प्रवाह को स्थिर करने में मदद मिलेगी।"
-advisor_opportunity_en:   "Use this stability to reassure clients about the resilience of Indian equities against global macro shocks."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग क्लाइंट्स को ग्लोबल मैक्रो झटकों के खिलाफ भारतीय इक्विटी के लचीलेपन के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक record date की घोषणा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Chavda Infra has announced a 1:1 bonus. While this increases share count, remember it doesn't change the fundamental value of your holding."
-advisor_talking_point_hi: "Chavda Infra ने 1:1 बोनस की घोषणा की है। हालांकि इससे शेयरों की संख्या बढ़ जाती है, याद रखें कि यह आपकी होल्डिंग के मूल मूल्य को नहीं बदलता है।"
-advisor_opportunity_en:   "Educate clients on how corporate actions like bonus issues affect stock price and liquidity without adding intrinsic value."
-advisor_opportunity_hi:   "क्लाइंट्स को शिक्षित करें कि कैसे बोनस इश्यू जैसे कॉर्पोरेट एक्शन शेयर की कीमत और लिक्विडिटी को प्रभावित करते हैं, बिना किसी अतिरिक्त आंतरिक मूल्य को जोड़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

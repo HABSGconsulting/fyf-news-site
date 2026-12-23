@@ -33,10 +33,6 @@ action_command_hi:  "अपने केस की स्थिति की ज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government has extended the GST appeal deadline due to portal issues. If you have any pending tax litigation, please ensure your team is aware of the new timeline to avoid any procedural defaults."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि पोर्टल की समस्याओं के कारण सरकार ने GST अपील की समय सीमा बढ़ा दी है। यदि आपका कोई टैक्स विवाद लंबित है, तो कृपया सुनिश्चित करें कि आपकी टीम नई समय सीमा के बारे में जानती है ताकि कोई भी प्रक्रियात्मक चूक न हो।"
-advisor_opportunity_en:   "Use this update to reach out to your business owner clients, showing proactive care for their compliance health and building trust beyond just investment management."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने बिजनेस ओनर क्लाइंट्स से संपर्क करने के लिए करें। यह उनके अनुपालन (compliance) स्वास्थ्य के प्रति आपकी सक्रियता को दर्शाता है और निवेश प्रबंधन से परे विश्वास बनाने में मदद करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

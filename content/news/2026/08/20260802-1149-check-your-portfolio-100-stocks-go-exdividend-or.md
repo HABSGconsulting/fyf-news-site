@@ -33,10 +33,6 @@ action_command_hi:  "अपनी होल्डिंग्स को एक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several stocks in your portfolio are turning ex-date this week. This is a routine corporate action, and you will see the corresponding dividend credited to your bank account shortly."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो के कुछ शेयर इस हफ्ते एक्स-डेट पर आ रहे हैं। यह एक सामान्य कॉर्पोरेट प्रक्रिया है और आपको जल्द ही डिविडेंड की राशि आपके बैंक खाते में मिल जाएगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's dividend reinvestment strategy or discuss rebalancing if they hold stocks purely for yield."
-advisor_opportunity_hi:   "इसे क्लाइंट की डिविडेंड रीइन्वेस्टमेंट रणनीति की समीक्षा करने या यदि वे केवल यील्ड के लिए शेयर रखते हैं तो पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

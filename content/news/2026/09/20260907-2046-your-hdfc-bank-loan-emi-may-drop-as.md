@@ -33,10 +33,6 @@ action_command_hi:  "अपने लोन अकाउंट पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that HDFC Bank has reduced its MCLR rates. If you have a floating-rate loan with them, keep an eye on your next EMI statement for a potential decrease."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि HDFC Bank ने अपने MCLR रेट्स कम किए हैं। यदि आपका लोन उनके साथ फ्लोटिंग रेट पर है, तो अपनी अगली EMI स्टेटमेंट में संभावित कमी पर नज़र रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's overall debt structure and check if they are eligible for a balance transfer to a lower-interest lender."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट के कुल डेट स्ट्रक्चर की समीक्षा करने के लिए करें और देखें कि क्या वे किसी कम ब्याज वाले लेंडर के पास बैलेंस ट्रांसफर के लिए पात्र हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

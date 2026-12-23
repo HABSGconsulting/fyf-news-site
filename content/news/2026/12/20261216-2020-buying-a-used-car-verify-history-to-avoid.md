@@ -32,10 +32,6 @@ action_command_hi:  "गाड़ी खरीदने से पहले ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this consumer court update as a reminder to always conduct thorough due diligence on any high-value asset purchases."
-advisor_talking_point_hi: "मैं यह उपभोक्ता अदालत का अपडेट साझा करना चाहता था ताकि आप किसी भी बड़ी संपत्ति की खरीदारी से पहले पूरी सावधानी बरतें।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of verifying assets before making large financial commitments."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को बड़ी वित्तीय प्रतिबद्धताओं से पहले संपत्तियों के सत्यापन के महत्व के बारे में सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

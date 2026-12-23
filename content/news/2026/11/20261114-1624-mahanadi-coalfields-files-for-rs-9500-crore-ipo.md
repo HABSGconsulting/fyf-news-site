@@ -34,10 +34,6 @@ action_command_hi:  "निवेश का निर्णय लेने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Mahanadi Coalfields has filed its RHP for a major IPO. We will review the valuation once the price band is announced to see if it fits your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Mahanadi Coalfields ने अपने IPO के लिए RHP फाइल कर दिया है। जब प्राइस बैंड घोषित होगा, तो हम इसका मूल्यांकन करेंगे कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss asset allocation and the role of PSU stocks in a diversified portfolio."
-advisor_opportunity_hi:   "इसे एसेट एलोकेशन और डायवर्सिफाइड पोर्टफोलियो में PSU शेयरों की भूमिका पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

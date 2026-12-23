@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो का ग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Recent data highlights that several blue-chip stocks have lagged recently. I suggest we review your portfolio to ensure your capital is working efficiently."
-advisor_talking_point_hi: "हालिया डेटा से पता चलता है कि कई ब्लू-चिप शेयरों ने हाल के दिनों में खराब प्रदर्शन किया है। मेरा सुझाव है कि हम आपके पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका पैसा सही जगह लगा है।"
-advisor_opportunity_en:   "Initiate portfolio review meetings to discuss shifting from stagnant large-caps to high-growth potential opportunities."
-advisor_opportunity_hi:   "पोर्टफोलियो समीक्षा बैठकें शुरू करें ताकि सुस्त लार्ज-कैप शेयरों से हटकर उच्च विकास क्षमता वाले अवसरों की ओर बढ़ने पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

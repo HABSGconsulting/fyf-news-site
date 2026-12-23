@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Given the recent IT sector earnings, I have reviewed your portfolio. We remain well-diversified, but it is a good time to keep a long-term perspective on these holdings."
-advisor_talking_point_hi: "IT सेक्टर के हालिया नतीजों को देखते हुए, मैंने आपके पोर्टफोलियो की समीक्षा की है। हम अभी भी अच्छी तरह से डाइवर्सिफाइड हैं, लेकिन इन होल्डिंग्स पर लॉन्ग-टर्म नजरिया बनाए रखना सही रहेगा।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios for clients who are over-exposed to the IT sector."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के लिए करें जिनका IT सेक्टर में जरूरत से ज्यादा निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

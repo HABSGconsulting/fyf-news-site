@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप स्टॉक स्प्लिट क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that TD Power Systems is undergoing a 1:2 stock split. If you were planning to increase your position, today is the last day to buy to be eligible."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि TD Power Systems 1:2 के अनुपात में स्टॉक स्प्लिट कर रही है। यदि आप अपनी होल्डिंग बढ़ाना चाहते हैं, तो आज खरीदारी का आखिरी दिन है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's current exposure to mid-cap stocks and ensure their portfolio remains balanced."
-advisor_opportunity_hi:   "इसे क्लाइंट के मिड-कैप पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनका पोर्टफोलियो संतुलित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

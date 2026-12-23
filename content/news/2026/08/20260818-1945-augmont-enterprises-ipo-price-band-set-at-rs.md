@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Augmont Enterprises IPO opens on August 21 with a price band of Rs 750-788. Please review the offer documents if you are considering an application."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Augmont Enterprises का IPO 21 अगस्त को 750-788 रुपये के प्राइस बैंड के साथ खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो कृपया ऑफर डॉक्यूमेंट्स को ध्यान से देखें।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to review your client's current equity allocation and risk appetite."
-advisor_opportunity_hi:   "इस IPO का उपयोग अपने क्लाइंट के वर्तमान इक्विटी एलोकेशन और रिस्क प्रोफाइल की समीक्षा करने के लिए एक चर्चा के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

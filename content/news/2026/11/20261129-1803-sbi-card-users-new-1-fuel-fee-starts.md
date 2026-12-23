@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक फ्यूल खर्च �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SBI Card is introducing a 1% fee on high-value fuel spends starting December 1. If you use your card for these expenses, you may want to adjust your payment strategy."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SBI Card 1 दिसंबर से फ्यूल खर्च पर 1% शुल्क लगा रहा है। यदि आप इन खर्चों के लिए कार्ड का उपयोग करते हैं, तो अपनी भुगतान रणनीति में बदलाव करना बेहतर होगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's credit card portfolio and ensure they are maximizing rewards without incurring unnecessary fees."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के क्रेडिट कार्ड पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें ताकि वे अनावश्यक शुल्क दिए बिना रिवार्ड्स का अधिकतम लाभ उठा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

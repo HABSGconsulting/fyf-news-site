@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक पोर्टल पर नज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you were planning to apply for the solar subsidy, please note that registrations are currently paused. I will alert you once they reopen."
-advisor_talking_point_hi: "यदि आप सोलर सब्सिडी के लिए आवेदन करने की योजना बना रहे थे, तो कृपया ध्यान दें कि रजिस्ट्रेशन फिलहाल रुके हुए हैं। जैसे ही वे दोबारा खुलेंगे, मैं आपको सूचित कर दूंगा।"
-advisor_opportunity_en:   "Use this to discuss energy cost reduction strategies with clients while they wait for the subsidy portal to reopen."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ ऊर्जा लागत कम करने की रणनीतियों पर चर्चा करने के लिए करें, जब तक कि वे सब्सिडी पोर्टल के दोबारा खुलने का इंतजार कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

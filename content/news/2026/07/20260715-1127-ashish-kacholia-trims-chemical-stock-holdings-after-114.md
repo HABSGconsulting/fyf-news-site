@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that even seasoned investors like Ashish Kacholia are booking profits in the chemical sector. It’s a good reminder to review your own portfolio gains."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आशीष कचोलिया जैसे अनुभवी निवेशक भी केमिकल सेक्टर में प्रॉफिट बुकिंग कर रहे हैं। यह आपके पोर्टफोलियो के मुनाफे की समीक्षा करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss portfolio rebalancing with clients who are overweight on cyclical sectors."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें जिनका साइक्लिकल सेक्टर में निवेश अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

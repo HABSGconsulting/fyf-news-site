@@ -35,10 +35,6 @@ action_command_hi:  "हड़ताल शुरू होने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that bank branches will be closed from September 28-30 due to a union strike. Please ensure any urgent cheque clearances or physical documentation work is completed before the 28th."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि बैंक यूनियन की हड़ताल के कारण 28 से 30 सितंबर तक बैंक शाखाएं बंद रहेंगी। कृपया सुनिश्चित करें कि चेक क्लियरिंग या कोई भी जरूरी कागजी काम 28 तारीख से पहले पूरा कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to help clients transition to digital banking and UPI for their routine transactions to avoid future branch-dependency issues."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को नियमित लेनदेन के लिए डिजिटल बैंकिंग और UPI अपनाने में मदद करें ताकि भविष्य में शाखा पर निर्भरता कम हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

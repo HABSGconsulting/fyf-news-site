@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा रीपेमेंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this guide on loan defaults. It is a good reminder to keep your repayment discipline tight to protect your long-term credit health."
-advisor_talking_point_hi: "मैं आपके साथ लोन डिफॉल्ट पर यह गाइड साझा करना चाहता हूँ। यह एक अच्छा रिमाइंडर है कि अपने क्रेडिट हेल्थ को सुरक्षित रखने के लिए रीपेमेंट अनुशासन बनाए रखें।"
-advisor_opportunity_en:   "Proactively reach out to clients with high debt loads to offer debt restructuring advice before they face default issues."
-advisor_opportunity_hi:   "जिन क्लाइंट्स पर ज्यादा कर्ज है, उनसे संपर्क करें और डिफॉल्ट की स्थिति आने से पहले उन्हें डेट रीस्ट्रक्चरिंग की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

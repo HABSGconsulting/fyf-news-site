@@ -33,10 +33,6 @@ action_command_hi:  "उपलब्ध कॉर्पोरेट बॉन्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed growing interest in corporate bonds. It might be worth reviewing your debt allocation to see if these fit your risk profile."
-advisor_talking_point_hi: "मैंने कॉर्पोरेट बॉन्ड्स में बढ़ती रुचि देखी है। अपने डेट एलोकेशन की समीक्षा करना उचित हो सकता है ताकि यह देखा जा सके कि क्या ये आपके रिस्क प्रोफाइल के अनुकूल हैं।"
-advisor_opportunity_en:   "Proactively suggest high-quality corporate bonds to clients who are over-exposed to low-yield bank deposits."
-advisor_opportunity_hi:   "उन क्लाइंट्स को हाई-क्वालिटी कॉर्पोरेट बॉन्ड्स का सुझाव दें जो कम यील्ड वाली बैंक डिपॉजिट्स में बहुत अधिक निवेशित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

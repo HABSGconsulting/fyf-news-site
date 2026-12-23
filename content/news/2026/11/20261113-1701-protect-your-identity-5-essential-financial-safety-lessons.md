@@ -35,10 +35,6 @@ action_command_hi:  "किसी भी अनजान व्यक्ति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this important update on financial safety. Please ensure you never share your KYC documents like Aadhaar or PAN with unauthorized sources to prevent identity theft."
-advisor_talking_point_hi: "मैं आपके साथ वित्तीय सुरक्षा पर यह महत्वपूर्ण जानकारी साझा करना चाहता था। कृपया सुनिश्चित करें कि आप अपनी पहचान की चोरी रोकने के लिए Aadhaar या PAN जैसे KYC दस्तावेज कभी भी अनधिकृत स्रोतों के साथ साझा न करें।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to educate younger clients or the children of your HNI clients on basic financial hygiene."
-advisor_opportunity_hi:   "इसे अपने युवा क्लाइंट्स या अपने HNI क्लाइंट्स के बच्चों को बुनियादी वित्तीय स्वच्छता के बारे में शिक्षित करने के लिए एक विश्वास-निर्माण के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

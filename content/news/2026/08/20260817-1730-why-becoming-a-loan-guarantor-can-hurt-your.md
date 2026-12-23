@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी लोन गारंटी समझ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've noticed many clients are asked to be loan guarantors for relatives. Please remember that this makes you legally liable and directly impacts your credit profile if the borrower defaults."
-advisor_talking_point_hi: "मैंने देखा है कि कई क्लाइंट्स से रिश्तेदारों के लिए लोन गारंटर बनने को कहा जाता है। कृपया याद रखें कि यह आपको कानूनी रूप से उत्तरदायी बनाता है और उधारकर्ता के डिफॉल्ट करने पर सीधे आपके क्रेडिट प्रोफाइल को प्रभावित करता है।"
-advisor_opportunity_en:   "Educate clients on credit hygiene and the importance of protecting their CIBIL score as part of holistic financial planning."
-advisor_opportunity_hi:   "क्लाइंट्स को क्रेडिट हाइजीन और समग्र वित्तीय योजना के हिस्से के रूप में अपने CIBIL स्कोर की सुरक्षा के महत्व के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

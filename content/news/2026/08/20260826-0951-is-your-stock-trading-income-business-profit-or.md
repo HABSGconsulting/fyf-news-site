@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that your trading frequency might trigger a business income classification for tax purposes. Let's review your portfolio activity before you finalize your ITR."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि आपकी ट्रेडिंग फ्रीक्वेंसी के कारण टैक्स विभाग आपकी कमाई को business income मान सकता है। ITR फाइल करने से पहले आइए एक बार आपकी पोर्टफोलियो एक्टिविटी की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to offer tax-filing support or audit services to your active trading clients to ensure compliance."
-advisor_opportunity_hi:   "अपने सक्रिय ट्रेडिंग क्लाइंट्स को टैक्स फाइलिंग सपोर्ट या ऑडिट सेवाएं प्रदान करने के लिए इस अवसर का उपयोग करें ताकि वे नियमों का पालन कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

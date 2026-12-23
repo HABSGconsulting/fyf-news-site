@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अगली विदेश यात्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning an international trip soon, let's review your credit card portfolio to ensure you aren't overpaying on forex fees."
-advisor_talking_point_hi: "यदि आप जल्द ही विदेश यात्रा की योजना बना रहे हैं, तो आइए आपके क्रेडिट कार्ड पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आप फॉरेक्स शुल्क पर अधिक भुगतान नहीं कर रहे हैं।"
-advisor_opportunity_en:   "This is a great touchpoint to discuss overall expense management and credit card optimization with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ कुल खर्च प्रबंधन और क्रेडिट कार्ड ऑप्टिमाइज़ेशन पर चर्चा करने के लिए यह एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

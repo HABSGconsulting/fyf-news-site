@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा पोर्टफोलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that several international funds have paused new subscriptions due to regulatory limits. If you were planning to increase your global exposure, let's discuss alternative ways to achieve that diversification."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि रेगुलेटरी लिमिट्स के कारण कई इंटरनेशनल फंड्स ने नई सब्सक्रिप्शन रोक दी है। यदि आप अपना ग्लोबल एक्सपोजर बढ़ाना चाहते थे, तो आइए हम इस डाइवर्सिफिकेशन को हासिल करने के अन्य विकल्पों पर चर्चा करें।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a portfolio audit for clients with high international exposure and suggest rebalancing into domestic equity or debt funds."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के पोर्टफोलियो ऑडिट के अवसर के रूप में उपयोग करें जिनका इंटरनेशनल एक्सपोजर अधिक है, और उन्हें घरेलू इक्विटी या डेट फंड्स में रीबैलेंसिंग का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

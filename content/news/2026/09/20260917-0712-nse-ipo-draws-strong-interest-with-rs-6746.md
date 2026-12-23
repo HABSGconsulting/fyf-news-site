@@ -33,10 +33,6 @@ action_command_hi:  "पब्लिक इश्यू खुलने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The NSE IPO has seen strong anchor participation. I am reviewing the valuation and will share my view on whether this fits your portfolio strategy."
-advisor_talking_point_hi: "NSE IPO में एंकर निवेशकों की भागीदारी मजबूत रही है। मैं वैल्यूएशन की समीक्षा कर रहा हूं और जल्द ही अपना विचार साझा करूंगा कि क्या यह आपकी पोर्टफोलियो रणनीति के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Leverage the high visibility of the NSE IPO to conduct a portfolio review for clients interested in primary market exposure."
-advisor_opportunity_hi:   "NSE IPO की उच्च दृश्यता का लाभ उठाएं और प्राइमरी मार्केट में रुचि रखने वाले ग्राहकों के लिए पोर्टफोलियो समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने नेट बैंकिंग पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that your bank has increased lending rates following the recent RBI policy. Please review your loan statement to see if your EMI or tenure has been adjusted."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि RBI की हालिया पॉलिसी के बाद आपके बैंक ने लेंडिंग दरें बढ़ा दी हैं। कृपया अपने लोन स्टेटमेंट की जाँच करें कि क्या आपकी EMI या लोन की अवधि में कोई बदलाव हुआ है।"
-advisor_opportunity_en:   "Proactively reach out to clients with large outstanding loans to discuss potential prepayment options or refinancing if their current bank's rates are uncompetitive."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का लोन बकाया ज्यादा है, उनसे संपर्क करें और प्रीपेमेंट के विकल्पों या रिफाइनेंसिंग पर चर्चा करें, यदि उनके मौजूदा बैंक की दरें प्रतिस्पर्धी नहीं हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

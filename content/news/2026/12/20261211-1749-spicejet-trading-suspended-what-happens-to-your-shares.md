@@ -33,10 +33,6 @@ action_command_hi:  "एक्सचेंज के आधिकारिक �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the SpiceJet trading suspension. Please remain calm; your holdings remain in your demat account, and we are monitoring the situation for any regulatory updates."
-advisor_talking_point_hi: "मैं आपको SpiceJet के ट्रेडिंग सस्पेंशन के बारे में सूचित करना चाहता था। कृपया घबराएं नहीं; आपके शेयर आपके demat अकाउंट में सुरक्षित हैं और हम किसी भी रेगुलेटरी अपडेट पर नजर बनाए हुए हैं।"
-advisor_opportunity_en:   "Use this as a case study to discuss the importance of portfolio diversification and avoiding high-risk, volatile stocks with clients."
-advisor_opportunity_hi:   "इसे एक केस स्टडी के रूप में उपयोग करें ताकि क्लाइंट्स को पोर्टफोलियो डाइवर्सिफिकेशन के महत्व और हाई-रिस्क, वोलेटाइल शेयरों से बचने के बारे में समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

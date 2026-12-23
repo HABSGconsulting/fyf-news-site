@@ -34,10 +34,6 @@ action_command_hi:  "खरीद और बिक्री दोनों त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you hold foreign equity, please ensure your capital gains calculations account for the currency conversion rules to remain tax-compliant."
-advisor_talking_point_hi: "यदि आप विदेशी इक्विटी रखते हैं, तो कृपया सुनिश्चित करें कि आपके कैपिटल गेन्स की गणना में करेंसी कन्वर्जन के नियमों का पालन किया गया है ताकि आप टैक्स नियमों के दायरे में रहें।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with foreign portfolios to offer tax-efficient structuring advice."
-advisor_opportunity_hi:   "विदेशी पोर्टफोलियो वाले HNI क्लाइंट्स से संपर्क करें और उन्हें टैक्स-एफिशिएंट स्ट्रक्चरिंग के बारे में सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने टैक्स डैशबोर्ड त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this quick guide on Income Tax portal login issues, as many clients often face trouble with OTPs or locked accounts during filing season."
-advisor_talking_point_hi: "मैं आपके साथ Income Tax पोर्टल लॉगिन से जुड़ी यह गाइड साझा करना चाहता था, क्योंकि अक्सर फाइलिंग के दौरान क्लाइंट्स को OTP या अकाउंट लॉक होने की समस्या आती है।"
-advisor_opportunity_en:   "Use this as a value-add touchpoint to remind clients to keep their KYC and contact details updated for a smooth tax filing experience."
-advisor_opportunity_hi:   "इसे एक वैल्यू-ऐड के रूप में उपयोग करें और क्लाइंट्स को याद दिलाएं कि वे टैक्स फाइलिंग के सुचारू अनुभव के लिए अपना KYC और संपर्क विवरण अपडेट रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

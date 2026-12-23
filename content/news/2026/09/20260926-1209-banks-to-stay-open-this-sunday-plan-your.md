@@ -34,10 +34,6 @@ action_command_hi:  "strike के दौरान संभावित से�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that banks will be open this Sunday, September 27, despite it being a holiday. If you have any pending cheque clearances or urgent branch-related tasks, please plan to complete them then to avoid potential delays from the upcoming strike."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 27 सितंबर, रविवार को बैंक खुले रहेंगे। यदि आपके कोई cheque clearance या शाखा से जुड़े जरूरी काम पेंडिंग हैं, तो कृपया उन्हें रविवार को ही निपटा लें ताकि आगामी strike के कारण होने वाली संभावित देरी से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to move towards digital banking channels to mitigate the impact of future bank strikes."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को भविष्य में बैंक strike के प्रभाव को कम करने के लिए डिजिटल बैंकिंग चैनलों को अपनाने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

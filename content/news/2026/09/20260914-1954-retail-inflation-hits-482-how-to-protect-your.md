@@ -33,10 +33,6 @@ action_command_hi:  "अपने इमरजेंसी फंड का आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With inflation ticking up to 4.82%, I recommend we review your current portfolio to ensure your real returns remain positive. Let's ensure your cash reserves are adequate for the current environment."
-advisor_talking_point_hi: "महंगाई के 4.82% तक पहुंचने के साथ, मैं सुझाव देता हूं कि हम आपके पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपके वास्तविक रिटर्न सकारात्मक बने रहें। आइए सुनिश्चित करें कि आपके पास वर्तमान स्थिति के लिए पर्याप्त कैश रिजर्व है।"
-advisor_opportunity_en:   "Advise clients to shift idle savings from low-yield savings accounts into liquid or short-term debt funds to beat inflation."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे कम ब्याज वाले सेविंग अकाउंट से पैसा निकालकर लिक्विड या शॉर्ट-टर्म डेट फंड में लगाएं ताकि महंगाई को मात दी जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

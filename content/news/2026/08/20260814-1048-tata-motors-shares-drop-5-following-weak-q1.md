@@ -33,10 +33,6 @@ action_command_hi:  "इन नतीजों का आपके पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the recent dip in Tata Motors. Given the supply chain challenges, let's review your automotive sector exposure in our next call."
-advisor_talking_point_hi: "मैं Tata Motors में आई हालिया गिरावट पर नजर रख रहा हूँ। सप्लाई चेन की चुनौतियों को देखते हुए, आइए हमारी अगली बातचीत में ऑटोमोटिव सेक्टर में आपके एक्सपोजर की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to clients to discuss risk management and the importance of sector diversification during earnings volatility."
-advisor_opportunity_hi:   "अर्निंग्स में अस्थिरता के दौरान रिस्क मैनेजमेंट और सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए क्लाइंट्स से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

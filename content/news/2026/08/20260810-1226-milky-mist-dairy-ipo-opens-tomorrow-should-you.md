@@ -34,10 +34,6 @@ action_command_hi:  "Red Herring Prospectus को ध्यान से पढ़
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Milky Mist Dairy IPO opens tomorrow. If you are considering an application, please ensure your KYC and ASBA limits are in order."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Milky Mist Dairy का IPO कल खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो कृपया सुनिश्चित करें कि आपका KYC और ASBA लिमिट सही है।"
-advisor_opportunity_en:   "Use this IPO to discuss risk-reward ratios with clients who are overly focused on GMP-led listing gains."
-advisor_opportunity_hi:   "इस IPO का उपयोग उन क्लाइंट्स के साथ रिस्क-रिवॉर्ड अनुपात पर चर्चा करने के लिए करें जो केवल GMP-आधारित लिस्टिंग गेन पर ध्यान केंद्रित कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

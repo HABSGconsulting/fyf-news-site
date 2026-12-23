@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान रिटायरमे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that while EPF is a great foundation, adding NPS can provide the equity exposure needed for better long-term inflation-adjusted returns. It is a simple way to diversify your retirement strategy."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि EPF एक बेहतरीन आधार है, लेकिन NPS जोड़ने से आपको बेहतर long-term inflation-adjusted रिटर्न के लिए आवश्यक equity exposure मिल सकता है। यह आपकी रिटायरमेंट रणनीति में विविधता लाने का एक सरल तरीका है।"
-advisor_opportunity_en:   "Use this to initiate retirement planning conversations with young clients who are currently only relying on EPF. It is a perfect entry point to discuss asset allocation."
-advisor_opportunity_hi:   "इसका उपयोग उन युवा क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के लिए करें जो अभी केवल EPF पर निर्भर हैं। यह asset allocation पर चर्चा करने का एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

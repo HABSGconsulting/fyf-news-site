@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Several stocks in your portfolio have upcoming record dates for corporate actions. I've reviewed these and they align with our long-term strategy."
-advisor_talking_point_hi: "आपके पोर्टफोलियो में मौजूद कई शेयरों की कॉर्पोरेट एक्शन के लिए रिकॉर्ड डेट आने वाली है। मैंने इनकी समीक्षा कर ली है और ये हमारी लॉन्ग-टर्म रणनीति के अनुरूप हैं।"
-advisor_opportunity_en:   "Proactively inform clients about these events to demonstrate value-add and portfolio monitoring."
-advisor_opportunity_hi:   "क्लाइंट्स को इन इवेंट्स के बारे में पहले से सूचित करें ताकि आप अपनी वैल्यू और पोर्टफोलियो मॉनिटरिंग की क्षमता दिखा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

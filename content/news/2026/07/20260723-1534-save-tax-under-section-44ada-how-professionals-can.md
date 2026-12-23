@@ -33,10 +33,6 @@ action_command_hi:  "अपनी टैक्स लायबिलिटी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight Section 44ADA as a tax-saving opportunity for your professional income. It is a very efficient way to manage your tax liability this year."
-advisor_talking_point_hi: "मैं आपकी प्रोफेशनल इनकम के लिए Section 44ADA के तहत टैक्स बचाने के अवसर पर प्रकाश डालना चाहता था। यह इस साल आपकी टैक्स लायबिलिटी को मैनेज करने का एक बहुत ही प्रभावी तरीका है।"
-advisor_opportunity_en:   "Proactively reach out to your freelance and consultant clients to review their tax filing strategy before the deadline."
-advisor_opportunity_hi:   "डेडलाइन से पहले अपने फ्रीलांस और कंसल्टेंट क्लाइंट्स से संपर्क करें और उनकी टैक्स फाइलिंग रणनीति की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

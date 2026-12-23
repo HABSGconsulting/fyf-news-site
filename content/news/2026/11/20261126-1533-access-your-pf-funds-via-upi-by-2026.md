@@ -34,10 +34,6 @@ action_command_hi:  "भविष्य की डिजिटल सेवा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that EPFO is planning to introduce UPI-based withdrawals by late 2026. While this is a long-term update, it highlights the government's push toward digitizing retirement savings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO दिसंबर 2026 तक UPI-आधारित निकासी की सुविधा शुरू करने की योजना बना रहा है। यह एक लंबी अवधि का अपडेट है, जो रिटायरमेंट सेविंग्स को डिजिटल बनाने की सरकारी पहल को दर्शाता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to keep their KYC updated, which is essential for all future digital financial services."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को अपना KYC अपडेट रखने की याद दिलाने के लिए करें, जो भविष्य की सभी डिजिटल वित्तीय सेवाओं के लिए अनिवार्य है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

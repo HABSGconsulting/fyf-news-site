@@ -33,10 +33,6 @@ action_command_hi:  "इन नई डिजिटल सुविधाओं �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has streamlined FPI onboarding by allowing digital signatures. This is a positive step for market liquidity and ease of access."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने डिजिटल हस्ताक्षर की अनुमति देकर FPI ऑनबोर्डिंग को सरल बना दिया है। यह बाजार की तरलता और पहुंच के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to reassure international clients about the improving ease of doing business in India."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अंतरराष्ट्रीय ग्राहकों को भारत में व्यापार करने में आ रही आसानी के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "किसी भी प्लेटफॉर्म का S
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a critical reminder about digital safety. Please ensure you only trade through SEBI-registered brokers and never share your credentials or transfer funds to unknown accounts."
-advisor_talking_point_hi: "मैं आपको डिजिटल सुरक्षा के बारे में एक जरूरी बात याद दिलाना चाहता था। कृपया सुनिश्चित करें कि आप केवल SEBI-पंजीकृत ब्रोकर के माध्यम से ही निवेश करें और कभी भी अपने क्रेडेंशियल्स साझा न करें या अनजान खातों में पैसे न भेजें।"
-advisor_opportunity_en:   "Use this as a trust-building exercise to reinforce your role as a SEBI-registered advisor, contrasting your secure process with unregulated 'get-rich-quick' schemes."
-advisor_opportunity_hi:   "इसे एक विश्वास-निर्माण अभ्यास के रूप में उपयोग करें। अपने SEBI-पंजीकृत सलाहकार होने की भूमिका को दोहराएं और अनियंत्रित 'जल्दी अमीर बनने' वाली योजनाओं के खतरों के प्रति क्लाइंट्स को सचेत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

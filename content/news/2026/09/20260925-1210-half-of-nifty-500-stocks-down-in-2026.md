@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Given the current market correction, I recommend focusing on quality large-cap holdings. Let's ensure your portfolio is well-balanced for the current environment."
-advisor_talking_point_hi: "बाजार में मौजूदा गिरावट को देखते हुए, मैं गुणवत्तापूर्ण लार्ज-कैप होल्डिंग्स पर ध्यान केंद्रित करने की सलाह देता हूँ। आइए सुनिश्चित करें कि आपका पोर्टफोलियो मौजूदा माहौल के लिए संतुलित है।"
-advisor_opportunity_en:   "Use this market phase to rebalance client portfolios from over-extended mid/small-caps into stable large-cap funds or index funds."
-advisor_opportunity_hi:   "बाजार के इस चरण का उपयोग क्लाइंट्स के पोर्टफोलियो को ओवर-एक्सटेंडेड मिड/स्मॉल-कैप से स्थिर लार्ज-कैप फंड्स या इंडेक्स फंड्स में रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

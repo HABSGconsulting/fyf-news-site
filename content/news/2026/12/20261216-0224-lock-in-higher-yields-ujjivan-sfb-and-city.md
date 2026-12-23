@@ -33,10 +33,6 @@ action_command_hi:  "नई FD खोलने या पुरानी को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Ujjivan SFB has increased FD rates to 8.20%. If you have idle cash, this might be a good time to lock in these rates."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Ujjivan SFB ने FD दरें बढ़ाकर 8.20% कर दी हैं। यदि आपके पास अतिरिक्त नकदी है, तो इन दरों को लॉक करने का यह एक अच्छा समय हो सकता है।"
-advisor_opportunity_en:   "Use this to reach out to conservative clients who prefer FD over market-linked instruments to discuss their liquidity needs."
-advisor_opportunity_hi:   "इसका उपयोग उन रूढ़िवादी ग्राहकों तक पहुंचने के लिए करें जो बाजार से जुड़े उत्पादों के बजाय FD पसंद करते हैं, ताकि उनकी तरलता संबंधी जरूरतों पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

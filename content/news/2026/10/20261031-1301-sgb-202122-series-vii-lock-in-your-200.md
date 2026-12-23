@@ -33,10 +33,6 @@ action_command_hi:  "तय करें कि क्या आप अभी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your portfolio—the SGB 2021-22 Series VII is now eligible for redemption at a significant profit. Let's discuss if you want to book these gains or keep the gold exposure."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—SGB 2021-22 Series VII अब काफी मुनाफे पर रिडेम्पशन के लिए उपलब्ध है। आइए चर्चा करें कि क्या आप यह मुनाफा बुक करना चाहते हैं या सोने में अपना निवेश बनाए रखना चाहते हैं।"
-advisor_opportunity_en:   "Reach out to clients holding these bonds to discuss reinvestment strategies for the proceeds, such as moving into equity mutual funds or tax-efficient debt instruments."
-advisor_opportunity_hi:   "इन बॉन्ड्स को रखने वाले ग्राहकों से संपर्क करें और रिडेम्पशन से मिलने वाली राशि को इक्विटी mutual fund या टैक्स-कुशल डेट इंस्ट्रूमेंट्स में फिर से निवेश करने की रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "बैंकिंग सेक्टर में अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Supreme Court ruling on YES Bank's AT-1 bonds. It may impact the bank's book value, so we should review your exposure to this stock in your portfolio."
-advisor_talking_point_hi: "मैं आपको YES Bank के AT-1 bonds पर आए सुप्रीम कोर्ट के फैसले के बारे में बताना चाहता था। इससे बैंक की बुक वैल्यू प्रभावित हो सकती है, इसलिए हमें आपके पोर्टफोलियो में इस स्टॉक की होल्डिंग की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to rebalance client portfolios away from high-risk banking stocks into more stable, diversified financial instruments."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट के पोर्टफोलियो को हाई-रिस्क बैंकिंग स्टॉक से हटाकर अधिक स्थिर और डायवर्सिफाइड फाइनेंशियल इंस्ट्रूमेंट्स में शिफ्ट करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

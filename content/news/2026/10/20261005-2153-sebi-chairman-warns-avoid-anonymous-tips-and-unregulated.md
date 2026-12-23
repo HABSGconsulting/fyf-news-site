@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी स्टॉक सिफारिश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The SEBI Chairman has issued a strong warning against following anonymous stock tips. I encourage you to always consult with a registered professional for your portfolio decisions."
-advisor_talking_point_hi: "SEBI चेयरमैन ने गुमनाम स्टॉक टिप्स का पालन करने के खिलाफ कड़ी चेतावनी जारी की है। मैं आपको प्रोत्साहित करता हूँ कि अपने पोर्टफोलियो निर्णयों के लिए हमेशा एक पंजीकृत पेशेवर से परामर्श लें।"
-advisor_opportunity_en:   "Reinforce your value as a SEBI-registered advisor by highlighting the risks of unregulated tips and the importance of a structured investment process."
-advisor_opportunity_hi:   "अनियंत्रित टिप्स के जोखिमों और एक संरचित निवेश प्रक्रिया के महत्व पर प्रकाश डालकर एक SEBI-पंजीकृत सलाहकार के रूप में अपने मूल्य को सुदृढ़ करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

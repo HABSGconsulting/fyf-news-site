@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक पोर्टल पर अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you or your family members have pending Sahara claims, this is a positive development. Please ensure your documentation is ready to meet the extended 2027 deadline."
-advisor_talking_point_hi: "यदि आपके या आपके परिवार के सदस्यों के Sahara के दावे लंबित हैं, तो यह एक सकारात्मक खबर है। कृपया सुनिश्चित करें कि 2027 की विस्तारित समय सीमा को पूरा करने के लिए आपके दस्तावेज तैयार हैं।"
-advisor_opportunity_en:   "Help affected clients navigate the portal or verify their documentation, strengthening trust through proactive assistance."
-advisor_opportunity_hi:   "प्रभावित क्लाइंट्स को पोर्टल का उपयोग करने या उनके दस्तावेजों को सत्यापित करने में मदद करें, जिससे सक्रिय सहायता के माध्यम से विश्वास मजबूत हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

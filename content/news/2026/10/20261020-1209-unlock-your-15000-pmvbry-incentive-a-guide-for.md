@@ -33,10 +33,6 @@ action_command_hi:  "इंसेंटिव की किस्तों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the PM-VBRY incentive for your younger family members or junior staff who are new to the workforce. It is a great way for them to boost their initial savings."
-advisor_talking_point_hi: "मैं आपके परिवार के युवा सदस्यों या नए कर्मचारियों के लिए PM-VBRY इंसेंटिव के बारे में बताना चाहता था। यह उनके शुरुआती निवेश को बढ़ाने का एक शानदार तरीका है।"
-advisor_opportunity_en:   "Use this as a conversation starter to help young clients set up their first SIPs using the incentive money they receive."
-advisor_opportunity_hi:   "इसका उपयोग एक बातचीत शुरू करने के लिए करें ताकि युवा क्लाइंट्स को मिलने वाले इंसेंटिव के पैसे से उनकी पहली SIP शुरू करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

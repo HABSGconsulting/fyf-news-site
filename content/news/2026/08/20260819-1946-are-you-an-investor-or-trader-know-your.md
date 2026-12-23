@@ -36,10 +36,6 @@ action_command_hi:  "अपने ट्रांजैक्शन वॉल्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that your ITR filing classification depends on your trading frequency. Let's review your portfolio activity to ensure we choose the correct tax treatment."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आपकी ITR फाइलिंग का वर्गीकरण आपकी ट्रेडिंग फ्रीक्वेंसी पर निर्भर करता है। आइए आपकी पोर्टफोलियो गतिविधि की समीक्षा करें ताकि हम सही टैक्स ट्रीटमेंट चुन सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review client portfolios to ensure they aren't accidentally misclassifying income, which could trigger IT notices."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को टैक्स फाइलिंग में सहायता प्रदान करें। यह सुनिश्चित करें कि वे अपनी आय का गलत वर्गीकरण न करें, जिससे उन्हें IT नोटिस मिल सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

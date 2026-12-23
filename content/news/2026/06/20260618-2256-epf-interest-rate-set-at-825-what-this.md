@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान बैलेंस क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the government has officially approved the 8.25% interest rate for EPF. This is a stable return for your debt allocation, and you should see the credit in your accounts soon."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार ने EPF के लिए 8.25% ब्याज दर को आधिकारिक मंजूरी दे दी है। यह आपके डेट एलोकेशन के लिए एक स्थिर रिटर्न है, और जल्द ही यह राशि आपके खातों में दिखाई देगी।"
-advisor_opportunity_en:   "Use this as a conversation starter to review the client's overall debt-to-equity ratio, as EPF provides a solid base for their fixed-income portfolio."
-advisor_opportunity_hi:   "इसे क्लाइंट के कुल डेट-टू-इक्विटी रेशियो की समीक्षा करने के लिए एक चर्चा के रूप में उपयोग करें, क्योंकि EPF उनके फिक्स्ड-इनकम पोर्टफोलियो के लिए एक मजबूत आधार प्रदान करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "डिमांड को वेरिफाई करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you receive a Section 245 notice, please share it with me immediately. We need to verify if the tax demand is accurate before you accept or dispute it on the portal."
-advisor_talking_point_hi: "यदि आपको Section 245 का नोटिस मिलता है, तो कृपया इसे तुरंत मेरे साथ साझा करें। पोर्टल पर इसे स्वीकार करने या विवाद करने से पहले हमें यह वेरिफाई करना होगा कि टैक्स डिमांड सही है या नहीं।"
-advisor_opportunity_en:   "Proactively offer to review tax demand notices for your clients to build trust and ensure their tax compliance is error-free."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के टैक्स डिमांड नोटिस को रिव्यू करने की पेशकश करें ताकि भरोसा बढ़े और सुनिश्चित हो सके कि उनकी टैक्स कंप्लायंस में कोई गलती न हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

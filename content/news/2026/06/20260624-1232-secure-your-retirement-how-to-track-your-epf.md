@@ -32,10 +32,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to periodically check your EPF portal. It is a simple way to ensure your retirement corpus is growing as expected and that there are no gaps in employer contributions."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप समय-समय पर अपना EPF पोर्टल चेक करते रहें। यह सुनिश्चित करने का एक सरल तरीका है कि आपका रिटायरमेंट फंड उम्मीद के मुताबिक बढ़ रहा है और नियोक्ता के योगदान में कोई कमी नहीं है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall retirement strategy and discuss how their EPF fits into their broader asset allocation."
-advisor_opportunity_hi:   "इसे क्लाइंट की रिटायरमेंट रणनीति की समीक्षा करने के अवसर के रूप में उपयोग करें और चर्चा करें कि उनका EPF उनके व्यापक एसेट एलोकेशन में कैसे फिट बैठता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

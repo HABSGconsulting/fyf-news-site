@@ -34,10 +34,6 @@ action_command_hi:  "अपने portfolio की तुलना उसके 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI report regarding the rise in underperforming mutual fund schemes. It is a good time to review your portfolio to ensure we are still on track for your long-term objectives."
-advisor_talking_point_hi: "मैं SEBI की हालिया रिपोर्ट की ओर आपका ध्यान आकर्षित करना चाहता था जिसमें underperforming mutual fund स्कीम्स में वृद्धि देखी गई है। यह आपके portfolio की समीक्षा करने का सही समय है ताकि हम सुनिश्चित कर सकें कि हम आपके long-term लक्ष्यों की ओर सही दिशा में हैं।"
-advisor_opportunity_en:   "Use this data to initiate portfolio review meetings with clients, emphasizing the importance of diversification and sticking to the investment strategy despite market noise."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स के साथ portfolio समीक्षा बैठकें शुरू करने के लिए करें, जिसमें diversification के महत्व और बाजार के शोर के बावजूद निवेश रणनीति पर टिके रहने पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

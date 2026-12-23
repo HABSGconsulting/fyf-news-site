@@ -33,10 +33,6 @@ action_command_hi:  "नई FD खोलने या पुरानी को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several banks have hiked FD rates following the recent repo rate increase. It is a good time to review your cash allocation if you have maturing deposits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI के रेपो रेट बढ़ाने के बाद कई बैंकों ने FD की ब्याज दरें बढ़ा दी हैं। अगर आपकी कोई FD मैच्योर हो रही है, तो यह उसे री-इन्वेस्ट करने का अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss liquidity management with clients holding large idle cash balances."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास ज्यादा कैश पड़ा है, उनसे लिक्विडिटी मैनेजमेंट और FD के विकल्पों पर चर्चा करने के लिए इस मौके का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

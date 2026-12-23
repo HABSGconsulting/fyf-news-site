@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान लेवरेज स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the record rise in margin trading, which suggests increased market fragility. Please ensure your equity positions are not over-leveraged."
-advisor_talking_point_hi: "मैं आपको मार्जिन ट्रेडिंग में हुई रिकॉर्ड वृद्धि के बारे में सचेत करना चाहता था, जो बाजार में बढ़ती नाजुकता का संकेत है। कृपया सुनिश्चित करें कि आपकी इक्विटी पोजीशन में जरूरत से ज्यादा लेवरेज न हो।"
-advisor_opportunity_en:   "Use this data to advise clients to reduce leverage and shift towards high-quality, low-beta stocks for better risk management."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स को लेवरेज कम करने और बेहतर रिस्क मैनेजमेंट के लिए हाई-क्वालिटी, लो-बीटा स्टॉक्स की ओर शिफ्ट करने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

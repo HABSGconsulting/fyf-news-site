@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अगली ITR फाइलिंग के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the new ITR form for 2026 includes a specific section for exempt income like gifts and inheritance. Please ensure you keep these receipts documented to avoid any scrutiny."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 2026 के नए ITR फॉर्म में गिफ्ट और विरासत जैसी कर-मुक्त आय के लिए एक अलग सेक्शन जोड़ा गया है। कृपया इन प्राप्तियों के दस्तावेज संभाल कर रखें ताकि भविष्य में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' estate planning and ensure their documentation for gifts and inheritance is audit-ready."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स की एस्टेट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनके गिफ्ट और विरासत के दस्तावेज ऑडिट के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

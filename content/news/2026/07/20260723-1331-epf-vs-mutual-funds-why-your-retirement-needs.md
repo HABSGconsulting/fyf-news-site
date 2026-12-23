@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो का प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent EPFO guidance; while EPF is a great debt anchor, we should ensure your equity exposure via mutual funds remains on track for your long-term goals."
-advisor_talking_point_hi: "मैं हाल ही में आई EPFO की गाइडेंस के बारे में बताना चाहता था; EPF एक बेहतरीन debt आधार है, लेकिन हमें यह सुनिश्चित करना चाहिए कि आपके लंबी अवधि के लक्ष्यों के लिए mutual fund के जरिए equity निवेश सही बना रहे।"
-advisor_opportunity_en:   "Use this as a conversation starter to conduct a comprehensive retirement gap analysis for your salaried clients."
-advisor_opportunity_hi:   "इसे अपने वेतनभोगी ग्राहकों के साथ रिटायरमेंट गैप एनालिसिस करने के लिए एक बातचीत की शुरुआत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "स्टॉक में अपने मौजूदा �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Tips Music is considering a buyback on July 22. It's a positive signal for shareholder value, but let's wait for the official board outcome before making any portfolio adjustments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Tips Music 22 जुलाई को बायबैक पर विचार कर रही है। यह शेयरधारक मूल्य के लिए एक सकारात्मक संकेत है, लेकिन कोई भी पोर्टफोलियो बदलाव करने से पहले हमें आधिकारिक बोर्ड निर्णय का इंतज़ार करना चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss capital allocation strategies with clients holding mid-cap media stocks."
-advisor_opportunity_hi:   "मिड-कैप मीडिया स्टॉक्स रखने वाले क्लाइंट्स के साथ कैपिटल एलोकेशन रणनीतियों पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपनी मासिक YouTube कमाई का �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are earning from YouTube, ensure your tax filings account for currency conversion correctly to avoid scrutiny."
-advisor_talking_point_hi: "यदि आप YouTube से कमाई कर रहे हैं, तो सुनिश्चित करें कि आपकी टैक्स फाइलिंग में करेंसी कन्वर्जन सही हो ताकि भविष्य में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this to offer tax planning services to the growing segment of digital content creators."
-advisor_opportunity_hi:   "इसका उपयोग डिजिटल कंटेंट क्रिएटर्स के बढ़ते सेगमेंट को टैक्स प्लानिंग सेवाएं देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

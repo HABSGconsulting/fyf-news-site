@@ -33,10 +33,6 @@ action_command_hi:  "तुरंत अपने लोन-टू-वैल्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "Given the recent drop in gold prices, I'm reviewing your loan portfolio to ensure we avoid any unexpected margin calls."
-advisor_talking_point_hi: "सोने की कीमतों में हालिया गिरावट को देखते हुए, मैं आपके लोन पोर्टफोलियो की समीक्षा कर रहा हूँ ताकि हम किसी भी अप्रत्याशित मार्जिन कॉल से बच सकें।"
-advisor_opportunity_en:   "Proactively reach out to clients with gold loans to assess their liquidity and prevent default risks."
-advisor_opportunity_hi:   "गोल्ड लोन वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उनकी लिक्विडिटी का आकलन किया जा सके और डिफॉल्ट जोखिमों को रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

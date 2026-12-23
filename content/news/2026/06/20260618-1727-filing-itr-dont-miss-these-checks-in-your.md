@@ -33,10 +33,6 @@ action_command_hi:  "सबमिट बटन दबाने से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach the tax filing deadline, please ensure you review your AIS carefully. If you find any discrepancies, let me know so we can address them before you file."
-advisor_talking_point_hi: "जैसे-जैसे टैक्स फाइलिंग की समय सीमा नजदीक आ रही है, कृपया अपने AIS की सावधानीपूर्वक समीक्षा करें। यदि आपको कोई विसंगति मिलती है, तो मुझे बताएं ताकि हम फाइल करने से पहले उन्हें ठीक कर सकें।"
-advisor_opportunity_en:   "Offer tax filing assistance or review services to clients to deepen the relationship during the busy tax season."
-advisor_opportunity_hi:   "टैक्स सीजन के दौरान ग्राहकों के साथ संबंध मजबूत करने के लिए उन्हें टैक्स फाइलिंग में सहायता या रिव्यू सर्विस प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

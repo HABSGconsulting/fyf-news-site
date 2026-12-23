@@ -32,10 +32,6 @@ action_command_hi:  "कंपनी के कर्ज-मुक्त हो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "PC Jeweller's recent performance is encouraging. The focus on debt reduction and the upcoming QIP could be positive triggers for the stock."
-advisor_talking_point_hi: "PC Jeweller का हालिया प्रदर्शन उत्साहजनक है। कर्ज कम करने पर जोर और आने वाला QIP स्टॉक के लिए सकारात्मक ट्रिगर हो सकते हैं।"
-advisor_opportunity_en:   "Discuss the impact of corporate deleveraging on stock valuations with clients interested in retail sector turnarounds."
-advisor_opportunity_hi:   "रिटेल सेक्टर में सुधार की तलाश कर रहे क्लाइंट्स के साथ कॉर्पोरेट कर्ज कम होने के स्टॉक वैल्यूएशन पर पड़ने वाले प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

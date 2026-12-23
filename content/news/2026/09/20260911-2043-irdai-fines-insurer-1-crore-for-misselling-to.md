@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी बीमा दस्तावेज �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the recent IRDAI penalty regarding insurance mis-selling. It serves as a reminder to always review your policy documents carefully, especially for senior family members."
-advisor_talking_point_hi: "मैं हाल ही में IRDAI द्वारा बीमा मिस-सेलिंग पर लगाए गए जुर्माने के बारे में बताना चाहता था। यह हमें याद दिलाता है कि पॉलिसी दस्तावेजों को हमेशा ध्यान से देखें, विशेषकर वरिष्ठ पारिवारिक सदस्यों के लिए।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' existing insurance portfolios for suitability and transparency."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के मौजूदा बीमा पोर्टफोलियो की उपयुक्तता और पारदर्शिता की समीक्षा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

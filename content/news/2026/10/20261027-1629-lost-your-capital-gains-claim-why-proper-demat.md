@@ -33,10 +33,6 @@ action_command_hi:  "सभी कॉन्ट्रैक्ट नोट्स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling where a taxpayer lost a significant capital gains exemption due to poor record-keeping. Please ensure your demat and bank statements are archived properly."
-advisor_talking_point_hi: "मैं एक हालिया ITAT फैसले के बारे में बताना चाहता था जहाँ सही रिकॉर्ड न होने के कारण एक निवेशक को कैपिटल गेन्स पर टैक्स छूट नहीं मिली। कृपया सुनिश्चित करें कि आपके demat और बैंक स्टेटमेंट सही ढंग से आर्काइव किए गए हैं।"
-advisor_opportunity_en:   "Use this as a trigger to offer 'Digital Vault' services or audit-readiness reviews for HNI clients to deepen the relationship."
-advisor_opportunity_hi:   "इसे HNI क्लाइंट्स के लिए 'डिजिटल वॉल्ट' सेवाओं या ऑडिट-रेडीनेस रिव्यू की पेशकश करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

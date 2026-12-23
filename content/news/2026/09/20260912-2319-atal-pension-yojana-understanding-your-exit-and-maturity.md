@@ -33,10 +33,6 @@ action_command_hi:  "अपने PRAN विवरण की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these updated guidelines on the Atal Pension Yojana. It is a good time to ensure your clients have their KYC and bank details updated for their pension accounts."
-advisor_talking_point_hi: "मैं Atal Pension Yojana के इन नियमों को आपके साथ साझा करना चाहता था। यह सुनिश्चित करने का अच्छा समय है कि आपके पेंशन खाते में KYC और बैंक विवरण अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as an educational touchpoint to discuss retirement planning with clients who are looking for government-backed social security options."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ रिटायरमेंट प्लानिंग पर चर्चा करने के लिए करें जो सरकारी सुरक्षा योजनाओं की तलाश में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

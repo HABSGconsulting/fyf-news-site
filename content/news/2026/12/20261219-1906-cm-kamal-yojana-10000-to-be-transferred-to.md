@@ -32,10 +32,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the CM Kamal Yojana transfer date has been advanced to December 22. If you have clients eligible for this, it is a good time to remind them to ensure their bank KYC is updated."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि CM Kamal Yojana के तहत ट्रांसफर की तारीख 22 दिसंबर कर दी गई है। यदि आपके क्लाइंट्स इसके लिए पात्र हैं, तो उन्हें अपने बैंक KYC को अपडेट रखने की याद दिलाना एक अच्छा कदम होगा।"
-advisor_opportunity_en:   "Use this liquidity event to discuss the importance of systematic savings or starting a small SIP with clients who are receiving these funds."
-advisor_opportunity_hi:   "इस लिक्विडिटी इवेंट का उपयोग उन क्लाइंट्स के साथ व्यवस्थित बचत या छोटी SIP शुरू करने के महत्व पर चर्चा करने के लिए करें, जिन्हें यह राशि प्राप्त हो रही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

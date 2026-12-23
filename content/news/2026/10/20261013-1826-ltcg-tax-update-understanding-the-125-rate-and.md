@@ -33,10 +33,6 @@ action_command_hi:  "अपने दीर्घकालिक वित्त
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the current LTCG tax structure. With a 12.5% rate and a ₹1.25 lakh exemption, we should ensure your portfolio projections account for these tax implications."
-advisor_talking_point_hi: "मैं वर्तमान LTCG टैक्स स्ट्रक्चर को स्पष्ट करना चाहता था। 12.5% की दर और ₹1.25 लाख की छूट के साथ, हमें यह सुनिश्चित करना चाहिए कि आपके पोर्टफोलियो प्रोजेक्शन में इन टैक्स प्रभावों को शामिल किया गया है।"
-advisor_opportunity_en:   "Use this to explain tax-efficient withdrawal strategies or rebalancing to clients concerned about tax impact."
-advisor_opportunity_hi:   "इसका उपयोग टैक्स के प्रभाव को लेकर चिंतित क्लाइंट्स को टैक्स-कुशल निकासी रणनीतियों या रीबैलेंसिंग के बारे में समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

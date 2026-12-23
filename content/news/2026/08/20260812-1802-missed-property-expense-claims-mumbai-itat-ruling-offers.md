@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले प्रॉपर्टी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent Mumbai ITAT ruling that allows taxpayers to claim missed property expenses during reassessment. If you have any pending tax scrutiny cases regarding property sales, let's review your documentation."
-advisor_talking_point_hi: "मैं आपको मुंबई ITAT के हालिया फैसले के बारे में बताना चाहता था, जो करदाताओं को पुनर्मूल्यांकन के दौरान छूटे हुए प्रॉपर्टी खर्चों का दावा करने की अनुमति देता है। यदि आपकी प्रॉपर्टी बिक्री से संबंधित कोई टैक्स जांच लंबित है, तो आइए आपके दस्तावेजों की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to reach out to clients who have sold property recently to ensure their tax filings are optimized and to offer support during any tax scrutiny."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों से संपर्क करने के लिए करें जिन्होंने हाल ही में प्रॉपर्टी बेची है, ताकि यह सुनिश्चित हो सके कि उनकी टैक्स फाइलिंग अनुकूलित है और किसी भी टैक्स जांच के दौरान उन्हें सहायता मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपनी भूमि की नगरपालिक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that agricultural land sales aren't always tax-exempt. If you are planning a sale, let's review the location and classification to ensure we plan for any potential capital gains liability."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि कृषि भूमि की बिक्री हमेशा tax-exempt नहीं होती है। यदि आप बिक्री की योजना बना रहे हैं, तो आइए हम स्थान और वर्गीकरण की समीक्षा करें ताकि हम किसी भी संभावित capital gains टैक्स के लिए पहले से तैयारी कर सकें।"
-advisor_opportunity_en:   "Use this to initiate tax-planning conversations with clients holding real estate assets. Offer to help them calculate potential tax impact before they finalize a sale."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ टैक्स-प्लानिंग पर चर्चा शुरू करने के लिए करें जिनके पास real estate संपत्ति है। बिक्री को अंतिम रूप देने से पहले उन्हें संभावित टैक्स प्रभाव की गणना करने में मदद करने का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

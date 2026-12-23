@@ -33,10 +33,6 @@ action_command_hi:  "इन SME IPO में पैसा लगाने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Madhur Knit and ABH Healthcare SME IPOs are now open. Please exercise caution as SME stocks carry higher liquidity risks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Madhur Knit और ABH Healthcare के SME IPO खुल गए हैं। कृपया सावधानी बरतें क्योंकि SME स्टॉक्स में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between mainboard and SME IPO risks."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को मेनबोर्ड और SME IPO के जोखिमों के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

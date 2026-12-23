@@ -34,10 +34,6 @@ action_command_hi:  "अपने रेंटल एग्रीमेंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that the ITR-4 reporting requirements for rental income have changed this year; let's ensure your filings are compliant."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस साल रेंटल इनकम के लिए ITR-4 रिपोर्टिंग की आवश्यकताएं बदल गई हैं; आइए सुनिश्चित करें कि आपकी फाइलिंग नियमों के अनुसार हो।"
-advisor_opportunity_en:   "Reach out to business owner clients to review their property income disclosures before they file."
-advisor_opportunity_hi:   "अपने व्यावसायिक ग्राहकों से संपर्क करें ताकि फाइलिंग से पहले उनकी प्रॉपर्टी इनकम के खुलासों की समीक्षा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "परिवार के सदस्यों के प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify a common misconception regarding gold holdings. Even if you hold gold within the traditional limits, it is prudent to keep purchase records to ensure your tax documentation remains robust."
-advisor_talking_point_hi: "मैं सोने की होल्डिंग के बारे में एक आम गलतफहमी को दूर करना चाहता था। भले ही आप पारंपरिक सीमा के भीतर सोना रखते हों, फिर भी खरीद के रिकॉर्ड रखना समझदारी है ताकि आपका टैक्स डॉक्यूमेंटेशन मजबूत रहे।"
-advisor_opportunity_en:   "Advise clients to digitize their gold asset records and include them in their estate planning or net-worth statements."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे अपने सोने के एसेट रिकॉर्ड को डिजिटाइज़ करें और उन्हें अपनी एस्टेट प्लानिंग या नेट-वर्थ स्टेटमेंट में शामिल करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

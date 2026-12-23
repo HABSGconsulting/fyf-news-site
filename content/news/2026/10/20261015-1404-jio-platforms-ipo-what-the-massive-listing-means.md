@@ -33,10 +33,6 @@ action_command_hi:  "Reliance Industries में अपनी मौजूद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming Jio Platforms IPO. While it's a major milestone, remember that dilution is a standard part of the listing process and doesn't change your underlying share count."
-advisor_talking_point_hi: "मैं आपको आगामी Jio Platforms IPO के बारे में अपडेट करना चाहता था। यह एक बड़ा मील का पत्थर है, लेकिन ध्यान रखें कि डाइल्यूशन लिस्टिंग प्रक्रिया का एक सामान्य हिस्सा है और इससे आपकी शेयर संख्या नहीं बदलती है।"
-advisor_opportunity_en:   "Use this event to rebalance client portfolios that are overweight on Reliance Industries to maintain sector diversification."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रीबैलेंस करने के लिए करें जो Reliance Industries में बहुत अधिक निवेशित हैं, ताकि सेक्टर डाइवर्सिफिकेशन बना रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

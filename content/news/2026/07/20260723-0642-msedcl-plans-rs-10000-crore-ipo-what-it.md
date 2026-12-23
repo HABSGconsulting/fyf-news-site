@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के valuation और business fundamenta
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that MSEDCL is moving toward a major IPO. We will review the prospectus once available to see if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि MSEDCL एक बड़े IPO की तैयारी कर रही है। prospectus आने पर हम इसका विश्लेषण करेंगे कि क्या यह आपके portfolio के लिए सही है।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in PSU stocks to discuss their current allocation to state-run enterprises."
-advisor_opportunity_hi:   "PSU स्टॉक्स में रुचि रखने वाले क्लाइंट्स के साथ इस खबर का उपयोग उनके portfolio में सरकारी कंपनियों के allocation पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "जांचें कि क्या आपके शे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that several companies in your portfolio have upcoming record dates for dividends or bonuses. Please ensure your holdings are settled to capture these benefits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो में शामिल कुछ कंपनियों की डिविडेंड या बोनस के लिए रिकॉर्ड डेट आने वाली है। कृपया सुनिश्चित करें कि इन लाभों को प्राप्त करने के लिए आपकी होल्डिंग सेटल हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's portfolio performance and discuss reinvestment of dividend proceeds."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो प्रदर्शन की समीक्षा करने और डिविडेंड से प्राप्त राशि को फिर से निवेश करने पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

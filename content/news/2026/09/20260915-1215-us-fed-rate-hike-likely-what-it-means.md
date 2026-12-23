@@ -35,10 +35,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म एसेट ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the upcoming US Fed rate hike may cause some short-term volatility in global markets. Please stay focused on your long-term goals rather than reacting to daily news headlines."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि US Fed द्वारा ब्याज दरों में संभावित बढ़ोतरी से वैश्विक बाजारों में थोड़ी अस्थिरता आ सकती है। कृपया दैनिक समाचारों पर प्रतिक्रिया देने के बजाय अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of diversification and asset allocation with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ डाइवर्सिफिकेशन और एसेट एलोकेशन के महत्व को दोहराने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

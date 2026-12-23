@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इसमें निवेश करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Zetwerk is likely launching its IPO next week. If you are interested in the manufacturing space, let's review your current allocation to see if this fits your strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Zetwerk अगले हफ्ते अपना IPO ला सकता है। यदि आप मैन्युफैक्चरिंग सेक्टर में रुचि रखते हैं, तो आइए आपके मौजूदा पोर्टफोलियो की समीक्षा करें कि क्या यह आपकी रणनीति में फिट बैठता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss sector-specific allocation with clients interested in the 'Make in India' theme."
-advisor_opportunity_hi:   "इसे 'Make in India' थीम में रुचि रखने वाले क्लाइंट्स के साथ सेक्टर-विशिष्ट एलोकेशन पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

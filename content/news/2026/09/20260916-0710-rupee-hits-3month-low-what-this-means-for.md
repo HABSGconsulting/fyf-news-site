@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the recent Rupee depreciation is largely driven by global crude prices. It is a macro trend, and we should stay focused on our long-term asset allocation rather than reacting to short-term currency noise."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Rupee में हालिया गिरावट मुख्य रूप से ग्लोबल crude कीमतों के कारण है। यह एक मैक्रो ट्रेंड है, और हमें शॉर्ट-टर्म उतार-चढ़ाव पर प्रतिक्रिया देने के बजाय अपने लॉन्ग-टर्म पोर्टफोलियो पर ध्यान केंद्रित करना चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the benefits of international diversification in portfolios to hedge against currency risk."
-advisor_opportunity_hi:   "इसे करेंसी रिस्क से बचने के लिए पोर्टफोलियो में इंटरनेशनल डाइवर्सिफिकेशन के फायदों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

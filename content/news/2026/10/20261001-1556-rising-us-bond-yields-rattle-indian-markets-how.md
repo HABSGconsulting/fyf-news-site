@@ -34,10 +34,6 @@ action_command_hi:  "घबराहट में बिकवाली से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising US bond yields are causing some market volatility. This is a global trend, and we are monitoring your portfolio's risk exposure closely."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि US बॉन्ड यील्ड में तेजी के कारण बाजार में कुछ अस्थिरता है। यह एक ग्लोबल ट्रेंड है और हम आपके पोर्टफोलियो के रिस्क पर बारीकी से नजर रख रहे हैं।"
-advisor_opportunity_en:   "Reassure clients by reviewing their risk profile and explaining the difference between temporary volatility and fundamental portfolio health."
-advisor_opportunity_hi:   "क्लाइंट्स के रिस्क प्रोफाइल की समीक्षा करके और अस्थायी अस्थिरता तथा पोर्टफोलियो की मूलभूत मजबूती के बीच का अंतर समझाकर उन्हें आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

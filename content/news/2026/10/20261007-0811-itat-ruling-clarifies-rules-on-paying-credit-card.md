@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स असेसमेंट के दौर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share an important ITAT update regarding cash payments for credit card bills. It is crucial to maintain proper documentation for all large cash transactions to avoid tax scrutiny."
-advisor_talking_point_hi: "मैं क्रेडिट कार्ड बिलों के नकद भुगतान के संबंध में ITAT का एक महत्वपूर्ण अपडेट साझा करना चाहता हूँ। टैक्स जांच से बचने के लिए सभी बड़े नकद लेनदेन का उचित रिकॉर्ड रखना बहुत जरूरी है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the importance of digital payments and maintaining clean financial records for tax compliance."
-advisor_opportunity_hi:   "क्लाइंट्स को डिजिटल भुगतान के महत्व और टैक्स अनुपालन के लिए साफ-सुथरे वित्तीय रिकॉर्ड रखने के बारे में शिक्षित करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

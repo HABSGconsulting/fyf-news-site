@@ -32,10 +32,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI's decision on Tata Sons listing is a positive development for SP Group bondholders. We are monitoring the yield tightening to see if it impacts your current credit exposure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Tata Sons की लिस्टिंग पर RBI का निर्णय SP Group के बॉन्डधारकों के लिए एक सकारात्मक घटना है। हम यील्ड में हो रहे बदलावों पर नजर रख रहे हैं ताकि यह देख सकें कि क्या यह आपके क्रेडिट एक्सपोजर को प्रभावित करता है।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with exposure to corporate debt to discuss the improved credit outlook."
-advisor_opportunity_hi:   "कॉर्पोरेट डेट में एक्सपोजर रखने वाले HNI क्लाइंट्स से संपर्क करें और बेहतर क्रेडिट आउटलुक पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "एक्सचेंज शेयरों में अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in BSE shares following the new auction session rules. It is a short-term technical adjustment, so we should monitor the volume recovery before making any portfolio changes."
-advisor_talking_point_hi: "मैं आपको BSE शेयरों में हालिया उतार-चढ़ाव के बारे में बताना चाहता था, जो नए ऑक्शन सेशन नियमों के कारण हुआ है। यह एक शॉर्ट-टर्म तकनीकी बदलाव है, इसलिए हमें पोर्टफोलियो में कोई भी बदलाव करने से पहले वॉल्यूम रिकवरी पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the impact of regulatory changes on exchange business models with your equity clients."
-advisor_opportunity_hi:   "इसे अपने इक्विटी क्लाइंट्स के साथ एक्सचेंज बिजनेस मॉडल पर रेगुलेटरी बदलावों के प्रभाव पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

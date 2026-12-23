@@ -34,10 +34,6 @@ action_command_hi:  "अपने लेंडर से संपर्क क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "Given the sharp decline in gold prices, I recommend checking your gold loan collateral status immediately to avoid any unexpected auction notices from your bank."
-advisor_talking_point_hi: "सोने की कीमतों में भारी गिरावट को देखते हुए, मैं आपको सलाह देता हूँ कि आप तुरंत अपने गोल्ड लोन कोलैटरल की स्थिति की जाँच करें ताकि बैंक से किसी भी अप्रत्याशित नीलामी नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Reach out to clients with high-leverage positions to offer debt consolidation or alternative liquidity solutions."
-advisor_opportunity_hi:   "उच्च-लीवरेज वाले ग्राहकों से संपर्क करें और उन्हें डेट कंसोलिडेशन या वैकल्पिक लिक्विडिटी समाधान प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

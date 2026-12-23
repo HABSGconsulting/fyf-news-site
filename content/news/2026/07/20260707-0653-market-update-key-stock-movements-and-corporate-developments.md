@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that several large-cap stocks in your portfolio are seeing significant news flow today. It is a good time to ensure your allocation remains balanced."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो में शामिल कई लार्ज-कैप शेयरों से जुड़ी खबरें आज चर्चा में हैं। यह सही समय है कि हम सुनिश्चित करें कि आपका एलोकेशन संतुलित बना रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss rebalancing strategies with clients who are over-exposed to specific sectors."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग उन क्लाइंट्स के साथ रीबैलेंसिंग रणनीतियों पर चर्चा करने के लिए करें जिनका किसी विशेष सेक्टर में एक्सपोजर बहुत अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

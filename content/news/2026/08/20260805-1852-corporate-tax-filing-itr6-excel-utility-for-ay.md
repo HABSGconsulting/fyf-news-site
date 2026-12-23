@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक पोर्टल से यू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the ITR-6 utility for AY 2026-27 is now available. It is a good time to start your tax computation process to avoid any last-minute rush."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि AY 2026-27 के लिए ITR-6 यूटिलिटी अब उपलब्ध है। अंतिम समय की जल्दबाजी से बचने के लिए अपनी टैक्स गणना की प्रक्रिया अभी से शुरू करना सही रहेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind your corporate clients about upcoming tax deadlines and offer assistance in reviewing their preliminary tax liability."
-advisor_opportunity_hi:   "इसे अपने कॉर्पोरेट क्लाइंट्स को आगामी टैक्स डेडलाइन्स की याद दिलाने और उनकी प्रारंभिक टैक्स देनदारी की समीक्षा में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

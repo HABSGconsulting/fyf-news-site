@@ -34,10 +34,6 @@ action_command_hi:  "कॉर्पोरेट बॉन्ड में अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Reliance Capital insolvency case, which highlights how Section 31 of the IBC can impact statutory dues. It is a reminder that even secured or statutory claims face hurdles during complex corporate resolution processes."
-advisor_talking_point_hi: "मैं रिलायंस कैपिटल के हालिया दिवालियापन मामले की ओर आपका ध्यान आकर्षित करना चाहता हूँ, जो यह दर्शाता है कि IBC की धारा 31 वैधानिक बकाया को कैसे प्रभावित कर सकती है। यह एक याद दिलाने वाली बात है कि जटिल कॉर्पोरेट रेजोल्यूशन प्रक्रियाओं के दौरान दावों को लेकर चुनौतियाँ आ सकती हैं।"
-advisor_opportunity_en:   "Use this case to discuss the importance of credit quality and the risks associated with corporate debt instruments in client portfolios."
-advisor_opportunity_hi:   "इस मामले का उपयोग क्लाइंट पोर्टफोलियो में क्रेडिट क्वालिटी के महत्व और कॉर्पोरेट डेट इंस्ट्रूमेंट्स से जुड़े जोखिमों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

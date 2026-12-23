@@ -31,10 +31,6 @@ action_command_hi:  "अपनी स्थानीय J&K बैंक शा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that J&K Bank has significantly improved benefits for state government staff. If you are an employee, ensure your account is updated to avail of the ₹1 crore insurance cover."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि J&K बैंक ने राज्य सरकार के कर्मचारियों के लिए लाभों में काफी सुधार किया है। यदि आप कर्मचारी हैं, तो सुनिश्चित करें कि आपका खाता अपडेट है ताकि आप ₹1 करोड़ के बीमा कवर का लाभ उठा सकें।"
-advisor_opportunity_en:   "Use this to deepen relationships with government sector clients by proactively informing them of these banking perks."
-advisor_opportunity_hi:   "सरकारी क्षेत्र के ग्राहकों को इन बैंकिंग लाभों के बारे में सक्रिय रूप से सूचित करके उनके साथ अपने संबंधों को और मजबूत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपका क्लेम 20 दिनों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are facing any delays with your PF claims or KYC updates, you can now resolve these through the official EPFO grievance portal."
-advisor_talking_point_hi: "यदि आपको अपने PF क्लेम या KYC अपडेट में किसी देरी का सामना करना पड़ रहा है, तो आप अब आधिकारिक EPFO शिकायत पोर्टल के माध्यम से इनका समाधान कर सकते हैं।"
-advisor_opportunity_en:   "Help your salaried clients navigate these administrative tasks to build trust and demonstrate value beyond just investment advice."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स को इन प्रशासनिक कार्यों में मदद करें ताकि आप न केवल निवेश सलाह, बल्कि एक भरोसेमंद सलाहकार के रूप में अपनी वैल्यू साबित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

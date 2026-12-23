@@ -34,10 +34,6 @@ action_command_hi:  "IPO विंडो बंद होने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Lalithaa Jewellery Mart IPO is seeing decent retail interest. If you are considering applying, ensure it aligns with your portfolio's allocation limits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Lalithaa Jewellery Mart IPO में रिटेल निवेशकों की अच्छी रुचि दिख रही है। यदि आप इसमें आवेदन करने की सोच रहे हैं, तो सुनिश्चित करें कि यह आपके पोर्टफोलियो के एलोकेशन लिमिट के अनुसार हो।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between IPO hype and long-term fundamental value."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO के उत्साह और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

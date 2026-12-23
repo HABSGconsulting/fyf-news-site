@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is actively monitoring closing auction sessions for manipulation. It's a good reminder that market integrity remains a top priority for the regulator."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI क्लोजिंग ऑक्शन सत्रों में हेरफेर पर कड़ी नजर रख रहा है। यह एक अच्छा रिमाइंडर है कि बाजार की पारदर्शिता रेगुलेटर की प्राथमिकता है।"
-advisor_opportunity_en:   "Use this as a talking point to reinforce the importance of trading through regulated and transparent platforms."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को विनियमित और पारदर्शी प्लेटफॉर्म के माध्यम से ट्रेडिंग करने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "नया फिक्स्ड इनकम निवे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI's new credit risk-o-meter is a great step for transparency. I will be using this to help you better evaluate the risk profile of any new debt instruments we consider."
-advisor_talking_point_hi: "SEBI का नया क्रेडिट रिस्क-ओ-मीटर पारदर्शिता के लिए एक बेहतरीन कदम है। मैं इसका उपयोग आपको किसी भी नए डेट इंस्ट्रूमेंट के जोखिम प्रोफाइल को बेहतर ढंग से समझने में मदद करने के लिए करूँगा।"
-advisor_opportunity_en:   "Use this to reach out to conservative clients who were previously wary of corporate bonds, explaining how the new meter makes the process safer."
-advisor_opportunity_hi:   "इसका उपयोग उन रूढ़िवादी क्लाइंट्स तक पहुँचने के लिए करें जो पहले कॉर्पोरेट बॉन्ड से डरते थे, और उन्हें समझाएं कि नया मीटर निवेश प्रक्रिया को कैसे सुरक्षित बनाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

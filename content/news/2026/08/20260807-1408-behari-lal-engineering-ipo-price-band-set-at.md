@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Behari Lal Engineering's IPO is opening soon. If you are interested in the engineering space, let's review if this fits your current portfolio allocation."
-advisor_talking_point_hi: "Behari Lal Engineering का IPO जल्द ही खुल रहा है। यदि आप इंजीनियरिंग क्षेत्र में रुचि रखते हैं, तो आइए समीक्षा करें कि क्या यह आपके वर्तमान पोर्टफोलियो के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review and discuss the role of IPOs in a diversified equity strategy."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो समीक्षा शुरू करने और एक विविध इक्विटी रणनीति में IPO की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

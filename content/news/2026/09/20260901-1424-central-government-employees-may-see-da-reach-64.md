@@ -33,10 +33,6 @@ action_command_hi:  "अपनी टेक-होम सैलरी में 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the potential DA hike to 64%, it is a good time to review your SIP contributions or debt repayment plans."
-advisor_talking_point_hi: "DA के 64% तक बढ़ने की संभावना के साथ, यह आपके SIP योगदान या कर्ज चुकाने की योजनाओं की समीक्षा करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Encourage clients to channel the incremental salary into tax-saving instruments or long-term wealth creation."
-advisor_opportunity_hi:   "क्लाइंट्स को प्रोत्साहित करें कि वे बढ़ी हुई सैलरी को टैक्स-बचत वाले साधनों या लॉन्ग-टर्म वेल्थ क्रिएशन में निवेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

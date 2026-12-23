@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Pranav Constructions has announced its IPO price band. If you are tracking the real estate space, it might be worth looking into their redevelopment project pipeline."
-advisor_talking_point_hi: "Pranav Constructions ने अपने IPO का प्राइस बैंड घोषित कर दिया है। यदि आप रियल एस्टेट क्षेत्र पर नजर रख रहे हैं, तो उनके पुनर्विकास प्रोजेक्ट पाइपलाइन को देखना फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Discuss the risks and rewards of real estate-focused IPOs with clients who have a high-risk appetite."
-advisor_opportunity_hi:   "उच्च जोखिम क्षमता वाले ग्राहकों के साथ रियल एस्टेट-केंद्रित IPO के जोखिमों और लाभों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

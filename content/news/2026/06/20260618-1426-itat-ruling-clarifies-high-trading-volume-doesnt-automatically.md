@@ -34,10 +34,6 @@ action_command_hi:  "अपने CA के साथ अपनी ट्रे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling regarding stock market losses. It provides much-needed clarity on how tax authorities view high-volume trading versus long-term investing."
-advisor_talking_point_hi: "मैं आपको स्टॉक मार्केट के नुकसान से जुड़े ITAT के इस हालिया फैसले के बारे में बताना चाहता था। यह स्पष्ट करता है कि टैक्स अधिकारी हाई-वॉल्यूम ट्रेडिंग और लॉन्ग-टर्म निवेश को कैसे देखते हैं।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review with high-churn clients to ensure their tax filing strategy aligns with their actual investment intent."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जो बहुत अधिक ट्रेडिंग करते हैं, ताकि यह सुनिश्चित हो सके कि उनकी टैक्स फाइलिंग रणनीति उनके वास्तविक निवेश इरादे के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

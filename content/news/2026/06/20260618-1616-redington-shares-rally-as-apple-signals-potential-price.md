@@ -33,10 +33,6 @@ action_command_hi:  "स्टॉक में बढ़ती अस्थि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm monitoring the recent rally in Redington following Apple's news. While the sentiment is positive, we should focus on the underlying fundamentals rather than reacting to short-term price swings."
-advisor_talking_point_hi: "मैं Apple की खबर के बाद Redington में आई हालिया तेजी पर नज़र रख रहा हूँ। हालाँकि सेंटिमेंट सकारात्मक है, लेकिन हमें अल्पकालिक उतार-चढ़ाव पर प्रतिक्रिया देने के बजाय बुनियादी सिद्धांतों (fundamentals) पर ध्यान केंद्रित करना चाहिए।"
-advisor_opportunity_en:   "Use this as a talking point to educate clients on why sector-specific news should not trigger impulsive portfolio changes."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि सेक्टर-विशिष्ट समाचारों के आधार पर पोर्टफोलियो में जल्दबाजी में बदलाव क्यों नहीं करने चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

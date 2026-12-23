@@ -31,10 +31,6 @@ action_command_hi:  "जब तक अदालत Dearness Allowance जार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am monitoring the Punjab High Court proceedings regarding the DA release. If you are a state employee, please ensure your liquidity planning accounts for this potential delay."
-advisor_talking_point_hi: "मैं Dearness Allowance भुगतान के संबंध में पंजाब हाई कोर्ट की कार्यवाही पर नजर रख रहा हूँ। यदि आप राज्य सरकार के कर्मचारी हैं, तो कृपया सुनिश्चित करें कि आपकी लिक्विडिटी प्लानिंग में इस संभावित देरी का ध्यान रखा गया है।"
-advisor_opportunity_en:   "Proactively reach out to clients in the public sector to review their cash flow management during periods of payment uncertainty."
-advisor_opportunity_hi:   "भुगतान अनिश्चितता के दौरान अपने सार्वजनिक क्षेत्र के ग्राहकों से संपर्क करें और उनके कैश फ्लो मैनेजमेंट की समीक्षा करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

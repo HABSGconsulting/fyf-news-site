@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that rising bond yields might cause some short-term volatility in your debt funds. It is a good time to ensure your portfolio duration aligns with your investment horizon."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि बढ़ती बॉन्ड यील्ड के कारण आपके डेट फंड्स में थोड़ी शॉर्ट-टर्म अस्थिरता आ सकती है। यह सुनिश्चित करने का सही समय है कि आपके पोर्टफोलियो का ड्यूरेशन आपके निवेश के लक्ष्य के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of accrual-based debt funds versus duration-heavy funds with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग करके अपने क्लाइंट्स के साथ एक्रूअल-बेस्ड डेट फंड्स और ड्यूरेशन-हेवी फंड्स के बीच के अंतर पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

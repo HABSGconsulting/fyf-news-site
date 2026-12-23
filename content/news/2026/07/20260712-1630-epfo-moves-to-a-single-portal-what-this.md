@@ -34,10 +34,6 @@ action_command_hi:  "नए EPFO पोर्टल पर लॉग इन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the EPFO has migrated to a new centralized portal. It's a good time to ensure your clients' UAN and KYC details are synced to avoid delays in future withdrawals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO ने एक नए सेंट्रलाइज्ड पोर्टल पर माइग्रेशन पूरा कर लिया है। यह सही समय है कि आप अपने क्लाइंट्स का UAN और KYC स्टेटस चेक कर लें ताकि भविष्य में क्लेम में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' retirement planning and ensure their nominee details are updated in the new system."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा करने के बहाने के रूप में उपयोग करें और सुनिश्चित करें कि नए सिस्टम में नॉमिनी की जानकारी अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

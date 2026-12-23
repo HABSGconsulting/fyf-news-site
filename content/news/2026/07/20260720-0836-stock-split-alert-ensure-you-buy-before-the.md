@@ -33,10 +33,6 @@ action_command_hi:  "अपने demat अकाउंट की स्थि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are looking to add this smallcap stock, please ensure the trade is completed before the record date to benefit from the upcoming split."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि यदि आप इस smallcap स्टॉक को अपने पोर्टफोलियो में शामिल करना चाहते हैं, तो कृपया सुनिश्चित करें कि ट्रेड रिकॉर्ड डेट से पहले पूरा हो जाए ताकि आप आगामी स्प्लिट का लाभ उठा सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's smallcap exposure and ensure their portfolio allocation remains within risk limits."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के smallcap एक्सपोजर की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनका पोर्टफोलियो एलोकेशन जोखिम सीमा के भीतर बना रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

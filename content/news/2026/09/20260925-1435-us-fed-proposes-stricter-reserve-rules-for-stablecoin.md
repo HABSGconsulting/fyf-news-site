@@ -33,10 +33,6 @@ action_command_hi:  "वैश्विक नियामक ढांचे �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new US Fed proposals for stablecoins. While this is a draft, it signals a shift toward institutional-grade regulation for digital assets."
-advisor_talking_point_hi: "मैं आपको स्टेबलकॉइन के लिए US Fed के नए प्रस्तावों के बारे में बताना चाहता था। हालांकि यह अभी एक ड्राफ्ट है, लेकिन यह डिजिटल एसेट्स के लिए संस्थागत स्तर के विनियमन की ओर एक बदलाव का संकेत है।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the importance of regulated, transparent assets in a client's global portfolio."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के वैश्विक पोर्टफोलियो में विनियमित और पारदर्शी एसेट्स के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

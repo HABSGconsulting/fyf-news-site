@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मेडिकल रसीदें तै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach the ITR filing deadline, I wanted to remind you that preventive health checkups under Section 80D can help you save tax if you are in the old tax regime."
-advisor_talking_point_hi: "ITR फाइलिंग की समय सीमा नजदीक है, मैं आपको याद दिलाना चाहता हूँ कि यदि आप old tax regime में हैं, तो Section 80D के तहत प्रिवेंटिव हेल्थ चेकअप आपको टैक्स बचाने में मदद कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients organize their tax documents and confirm if they are on the right tax regime."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके टैक्स डॉक्यूमेंट्स व्यवस्थित करने में मदद करने और यह पुष्टि करने के लिए करें कि क्या वे सही tax regime में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

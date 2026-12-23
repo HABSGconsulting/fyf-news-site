@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपके पास विदेशी मु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the rupee is showing resilience due to recent RBI interventions, which may help stabilize import costs for your business."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI के हालिया हस्तक्षेप के कारण रुपया मजबूत हो रहा है, जिससे आपके व्यवसाय के लिए आयात लागत स्थिर रहने में मदद मिल सकती है।"
-advisor_opportunity_en:   "Use this to discuss currency hedging strategies with business owner clients who have significant import exposure."
-advisor_opportunity_hi:   "इसका उपयोग उन व्यवसाय के मालिकों के साथ मुद्रा हेजिंग रणनीतियों पर चर्चा करने के लिए करें जिनका आयात पर महत्वपूर्ण खर्च है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

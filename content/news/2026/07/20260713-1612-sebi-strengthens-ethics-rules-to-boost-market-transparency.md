@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म एसेट ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proactively strengthening its internal governance, which is a positive signal for long-term market integrity."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI अपनी आंतरिक शासन व्यवस्था को सक्रिय रूप से मजबूत कर रहा है, जो लॉन्ग-टर्म बाजार अखंडता के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this as a talking point to reassure clients about the robustness of the Indian regulatory framework."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को भारतीय नियामक ढांचे की मजबूती के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

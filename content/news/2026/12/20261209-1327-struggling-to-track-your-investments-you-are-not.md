@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो को ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that managing multiple accounts can lead to gaps in your financial planning. Let's review your entire portfolio together to ensure your asset allocation remains aligned with your goals."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि कई खाते होने से आपकी फाइनेंशियल प्लानिंग में गैप आ सकता है। आइए अपने पूरे पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका एसेट एलोकेशन आपके लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a comprehensive portfolio audit to your clients, positioning yourself as their primary financial aggregator."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को एक व्यापक पोर्टफोलियो ऑडिट की पेशकश करने के अवसर के रूप में उपयोग करें, और खुद को उनके मुख्य वित्तीय एग्रीगेटर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

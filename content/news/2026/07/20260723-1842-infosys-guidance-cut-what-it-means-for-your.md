@@ -34,10 +34,6 @@ action_command_hi:  "अपने IT सेक्टर के कुल allocat
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent guidance cut by Infosys. While the company remains profitable, the cautious outlook on discretionary spending suggests we should keep a close watch on our IT sector holdings."
-advisor_talking_point_hi: "मैं Infosys की हालिया guidance कटौती के बारे में बताना चाहता था। हालांकि कंपनी मुनाफे में है, लेकिन discretionary खर्च पर सतर्क दृष्टिकोण यह बताता है कि हमें अपनी IT सेक्टर होल्डिंग्स पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios that may have become overweight in IT stocks due to recent rallies."
-advisor_opportunity_hi:   "इसका उपयोग उन पोर्टफोलियो को rebalance करने के अवसर के रूप में करें जो हालिया तेजी के कारण IT स्टॉक्स में overweight हो गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

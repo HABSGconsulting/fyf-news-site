@@ -33,10 +33,6 @@ action_command_hi:  "IPO के लिए आवेदन करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Sunshine Pictures IPO has opened today. If you are considering an application for listing gains, please ensure your KYC is updated and funds are ready."
-advisor_talking_point_hi: "Sunshine Pictures का IPO आज खुल गया है। यदि आप लिस्टिंग लाभ के लिए आवेदन करने पर विचार कर रहे हैं, तो कृपया सुनिश्चित करें कि आपका KYC अपडेट है और फंड तैयार है।"
-advisor_opportunity_en:   "Help clients assess the IPO valuation relative to peers to ensure they aren't overpaying for listing hype."
-advisor_opportunity_hi:   "ग्राहकों को साथियों की तुलना में IPO के मूल्यांकन का आकलन करने में मदद करें ताकि यह सुनिश्चित हो सके कि वे लिस्टिंग के उत्साह में अधिक भुगतान न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

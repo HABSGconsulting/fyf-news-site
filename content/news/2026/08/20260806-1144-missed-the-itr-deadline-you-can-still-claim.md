@@ -34,10 +34,6 @@ action_command_hi:  "अपना रिफंड पाने में और 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you missed the July 31 ITR deadline, don't worry. You can still file a belated return to claim your refund, but it is best to act quickly to minimize complications."
-advisor_talking_point_hi: "यदि आप 31 जुलाई की ITR समय सीमा चूक गए हैं, तो चिंता न करें। आप अभी भी रिफंड के लिए belated return दाखिल कर सकते हैं, लेकिन जटिलताओं से बचने के लिए जल्द से जल्द कार्रवाई करना बेहतर है।"
-advisor_opportunity_en:   "Reach out to clients who haven't confirmed their filing status to offer assistance with belated returns, deepening your role as a trusted financial partner."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जिन्होंने अभी तक अपना ITR स्टेटस कन्फर्म नहीं किया है और belated return दाखिल करने में उनकी मदद करें, इससे आपका एक भरोसेमंद वित्तीय सलाहकार के रूप में रिश्ता और गहरा होगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

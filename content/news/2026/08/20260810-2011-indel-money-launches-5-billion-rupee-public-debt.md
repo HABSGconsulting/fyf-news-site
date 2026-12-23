@@ -32,10 +32,6 @@ action_command_hi:  "इस हाई-यील्ड डेट इंस्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that Indel Money has launched a new public debt offering with attractive coupon rates. If you are looking to diversify your income stream, let's review if this fits your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Indel Money ने आकर्षक कूपन रेट के साथ एक नया पब्लिक डेट ऑफर लॉन्च किया है। यदि आप अपनी आय के स्रोतों में विविधता लाना चाहते हैं, तो आइए देखें कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Reach out to clients currently holding low-yield FDs to discuss if a small allocation to rated corporate debt fits their portfolio."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जिनके पास वर्तमान में कम यील्ड वाली FD है, और चर्चा करें कि क्या रेटेड कॉरपोरेट डेट में थोड़ा आवंटन उनके पोर्टफोलियो के लिए सही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

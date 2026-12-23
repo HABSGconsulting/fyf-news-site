@@ -32,10 +32,6 @@ action_command_hi:  "क्लोजिंग सेशन के दौरा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for market stability: SEBI is addressing the CAS mechanism issues. This should help reduce the recent volatility in option premiums."
-advisor_talking_point_hi: "बाजार की स्थिरता के लिए अच्छी खबर है: SEBI, CAS मैकेनिज्म की समस्याओं को हल कर रहा है। इससे ऑप्शन प्रीमियम में हालिया अस्थिरता कम होनी चाहिए।"
-advisor_opportunity_en:   "Use this update to reassure clients concerned about recent market volatility and explain how regulatory oversight protects market integrity."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स को आश्वस्त करने के लिए करें जो हालिया बाजार की अस्थिरता को लेकर चिंतित हैं और उन्हें समझाएं कि कैसे रेगुलेटरी निगरानी बाजार की अखंडता की रक्षा करती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

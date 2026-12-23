@@ -33,10 +33,6 @@ action_command_hi:  "इन आगामी लेनदेन लागतो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the upcoming UPI MDR charges for 2026 so we can plan your business cash flow accordingly."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप 2026 के लिए आने वाले UPI MDR शुल्कों के बारे में जागरूक रहें ताकि हम आपके बिज़नेस कैश फ्लो की योजना बना सकें।"
-advisor_opportunity_en:   "Advise MSME clients on optimizing their digital payment acceptance to mitigate the impact of these new costs."
-advisor_opportunity_hi:   "MSME क्लाइंट्स को इन नई लागतों के प्रभाव को कम करने के लिए उनके डिजिटल भुगतान स्वीकार करने के तरीके को अनुकूलित करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

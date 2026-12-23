@@ -33,10 +33,6 @@ action_command_hi:  "मेटल सेक्टर में अपनी ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q1 performance from Hindustan Zinc. It’s a positive sign for the metal sector, but let's ensure your portfolio isn't over-concentrated."
-advisor_talking_point_hi: "मैं Hindustan Zinc के शानदार Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता था। यह मेटल सेक्टर के लिए सकारात्मक संकेत है, लेकिन हमें यह सुनिश्चित करना चाहिए कि आपके पोर्टफोलियो में इस सेक्टर का बहुत अधिक एक्सपोजर न हो।"
-advisor_opportunity_en:   "Use this performance to discuss sector-specific risks and rebalance portfolios for clients heavily invested in commodities."
-advisor_opportunity_hi:   "इस प्रदर्शन का उपयोग क्लाइंट्स के साथ सेक्टर-विशिष्ट जोखिमों पर चर्चा करने और कमोडिटी में अधिक निवेश वाले पोर्टफोलियो को रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent change in CGHS rules. If you are a central government employee, this might be a valuable addition to your health coverage."
-advisor_talking_point_hi: "मैं CGHS नियमों में हाल ही में हुए बदलाव पर प्रकाश डालना चाहता था। यदि आप केंद्र सरकार के कर्मचारी हैं, तो यह आपके हेल्थ कवरेज के लिए एक मूल्यवान अतिरिक्त लाभ हो सकता है।"
-advisor_opportunity_en:   "Use this to deepen relationships with government-sector clients by providing value-added updates on their employee benefits."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी क्षेत्र के क्लाइंट्स के साथ संबंधों को गहरा करने के लिए करें, उन्हें उनके कर्मचारी लाभों पर मूल्य-वर्धित अपडेट प्रदान करके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

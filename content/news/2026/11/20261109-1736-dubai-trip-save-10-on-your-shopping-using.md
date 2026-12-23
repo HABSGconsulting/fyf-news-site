@@ -33,10 +33,6 @@ action_command_hi:  "दुबई की यात्रा से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update for your upcoming travels: you can now get a 10% discount at Dubai Duty Free using UPI. It's a great example of how digital payment infrastructure is making international travel more convenient."
-advisor_talking_point_hi: "आपकी आगामी यात्राओं के लिए एक छोटी सी अपडेट: अब आप UPI का उपयोग करके दुबई ड्यूटी फ्री में 10% की छूट पा सकते हैं। यह एक बेहतरीन उदाहरण है कि कैसे डिजिटल पेमेंट इंफ्रास्ट्रक्चर अंतरराष्ट्रीय यात्रा को अधिक सुविधाजनक बना रहा है।"
-advisor_opportunity_en:   "Use this to build rapport with clients who travel frequently, showing you keep them updated on lifestyle benefits."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ संबंध बनाने के लिए करें जो अक्सर यात्रा करते हैं, यह दिखाते हुए कि आप उन्हें लाइफस्टाइल लाभों के बारे में अपडेट रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

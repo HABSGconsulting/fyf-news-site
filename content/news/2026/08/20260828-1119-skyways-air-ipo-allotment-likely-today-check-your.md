@@ -35,10 +35,6 @@ action_command_hi:  "अपने PAN का उपयोग करके अल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you applied for the Skyways Air IPO, the allotment status is expected today. Let me know if you need help checking it."
-advisor_talking_point_hi: "यदि आपने Skyways Air IPO के लिए आवेदन किया है, तो आज अलॉटमेंट स्टेटस आने की उम्मीद है। यदि आपको इसे चेक करने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's overall portfolio allocation and the role of IPOs in their strategy."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के समग्र पोर्टफोलियो एलोकेशन और उनकी रणनीति में IPO की भूमिका पर चर्चा करने के लिए एक टचपॉइंट के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंक की ब्याज दरो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm monitoring the recent dip in banking liquidity. While it's a short-term trend, we should keep an eye on how this affects your floating-rate debt costs."
-advisor_talking_point_hi: "मैं बैंकिंग लिक्विडिटी में हालिया गिरावट पर नजर रख रहा हूँ। हालाँकि यह एक शॉर्ट-टर्म ट्रेंड है, लेकिन हमें इस पर ध्यान देना चाहिए कि यह आपके फ्लोटिंग-रेट लोन की लागत को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Advise business owners to maintain adequate cash buffers to avoid high-cost short-term credit during liquidity crunches."
-advisor_opportunity_hi:   "बिजनेस ओनर्स को सलाह दें कि वे लिक्विडिटी की कमी के दौरान महंगे शॉर्ट-टर्म क्रेडिट से बचने के लिए पर्याप्त कैश बफर बनाए रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

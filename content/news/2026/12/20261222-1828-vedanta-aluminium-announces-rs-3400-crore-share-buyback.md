@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Vedanta Aluminium has announced a buyback at Rs 425. If you hold this stock, we should evaluate if tendering your shares aligns with your current exit strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूं कि Vedanta Aluminium ने 425 रुपये पर बायबैक की घोषणा की है। यदि आपके पास यह शेयर है, तो हमें यह देखना चाहिए कि क्या इसे टेंडर करना आपकी मौजूदा निवेश रणनीति के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall equity portfolio and rebalance if necessary."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के पूरे इक्विटी पोर्टफोलियो की समीक्षा करने और जरूरत पड़ने पर उसे रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

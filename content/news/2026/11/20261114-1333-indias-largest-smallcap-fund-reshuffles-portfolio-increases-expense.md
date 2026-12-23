@@ -32,10 +32,6 @@ action_command_hi:  "अपने फंड की नवीनतम fact sheet
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some changes in your small-cap fund's portfolio. It's a standard rebalancing, but I'm here if you want to discuss the impact on your returns."
-advisor_talking_point_hi: "मैंने आपके small-cap fund के पोर्टफोलियो में कुछ बदलाव देखे हैं। यह एक सामान्य rebalancing है, लेकिन यदि आप अपने returns पर इसके प्रभाव के बारे में चर्चा करना चाहते हैं तो मैं यहाँ हूँ।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a portfolio review and re-verify the client's risk profile for small-cap exposure."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो समीक्षा करने और small-cap exposure के लिए क्लाइंट के risk profile को फिर से सत्यापित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

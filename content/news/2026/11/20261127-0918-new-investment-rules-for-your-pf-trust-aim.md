@@ -33,10 +33,6 @@ action_command_hi:  "अपने नवीनतम PF स्टेटमें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Labour Ministry has updated investment norms for private PF trusts. It's a positive move to ensure your retirement corpus is managed with better risk-adjusted guardrails."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि श्रम मंत्रालय ने निजी PF ट्रस्टों के लिए निवेश नियमों को अपडेट किया है। यह आपके रिटायरमेंट फंड की सुरक्षा के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to initiate a 'Retirement Health Check' conversation with your salaried clients, highlighting the importance of diversifying beyond just PF."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने वेतनभोगी क्लाइंट्स के साथ 'रिटायरमेंट हेल्थ चेक' चर्चा शुरू करने के लिए करें, और PF से परे निवेश में विविधता लाने के महत्व पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

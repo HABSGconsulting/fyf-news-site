@@ -33,10 +33,6 @@ action_command_hi:  "बाजार निवेश पर सत्याप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI has launched new educational resources to help investors make informed decisions. It's a great time to revisit your investment goals."
-advisor_talking_point_hi: "SEBI ने निवेशकों को सूचित निर्णय लेने में मदद करने के लिए नए शैक्षिक संसाधन लॉन्च किए हैं। अपने निवेश लक्ष्यों की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use these official SEBI resources to reinforce your own educational content and build trust with new clients."
-advisor_opportunity_hi:   "अपनी स्वयं की शैक्षिक सामग्री को मजबूत करने और नए क्लाइंट्स के साथ विश्वास बनाने के लिए इन आधिकारिक SEBI संसाधनों का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

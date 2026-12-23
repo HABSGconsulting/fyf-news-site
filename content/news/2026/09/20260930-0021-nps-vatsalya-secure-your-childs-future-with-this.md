@@ -34,10 +34,6 @@ action_command_hi:  "अपने बच्चे के दीर्घका�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight NPS Vatsalya as a new, regulated tool to start your child's investment journey early with a very low entry barrier."
-advisor_talking_point_hi: "मैं NPS Vatsalya के बारे में बताना चाहता था, जो आपके बच्चे की निवेश यात्रा को कम निवेश के साथ जल्दी शुरू करने का एक नया और विनियमित तरीका है।"
-advisor_opportunity_en:   "Use this to initiate conversations with young parents about child education planning and the benefits of early compounding."
-advisor_opportunity_hi:   "इसका उपयोग युवा माता-पिता के साथ बच्चों की शिक्षा की योजना और जल्दी निवेश शुरू करने के लाभों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

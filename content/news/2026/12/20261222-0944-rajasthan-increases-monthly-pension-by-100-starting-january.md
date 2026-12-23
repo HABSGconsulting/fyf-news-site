@@ -31,10 +31,6 @@ action_command_hi:  "संशोधित राशि का निर्ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Rajasthan government has announced a ₹100 monthly pension hike starting January. Please ensure your records are updated to avoid any disbursement delays."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि राजस्थान सरकार ने जनवरी से मासिक पेंशन में ₹100 की बढ़ोतरी की घोषणा की है। कृपया सुनिश्चित करें कि आपके रिकॉर्ड अपडेटेड हैं ताकि भुगतान में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the overall financial health and liquidity needs of elderly clients in the region."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्षेत्र के वरिष्ठ नागरिकों के साथ उनके समग्र वित्तीय स्वास्थ्य और तरलता की जरूरतों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

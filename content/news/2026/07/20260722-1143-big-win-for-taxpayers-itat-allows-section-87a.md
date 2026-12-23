@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that allows Section 87A rebate on STCG. It might be relevant for your tax filing this year."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले के बारे में बताना चाहता था जो STCG पर Section 87A रिबेट की अनुमति देता है। यह इस साल आपके टैक्स फाइलिंग के लिए प्रासंगिक हो सकता है।"
-advisor_opportunity_en:   "Use this to offer tax-filing review services to your clients and demonstrate value beyond just investment management."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को टैक्स-फाइलिंग रिव्यू सेवाएं देने और निवेश प्रबंधन से परे अपनी वैल्यू दिखाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

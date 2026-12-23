@@ -33,10 +33,6 @@ action_command_hi:  "घर से निकलने से पहले ने
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that despite the bandh in Karnataka today, banking services are expected to remain operational. You should be able to complete your transactions as planned."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि कर्नाटक में आज बंद के बावजूद, बैंकिंग सेवाएं चालू रहने की उम्मीद है। आप अपनी योजना के अनुसार अपने लेनदेन पूरे कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about the convenience of digital banking channels to avoid physical branch visits during local disruptions."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को डिजिटल बैंकिंग चैनलों की सुविधा के बारे में याद दिलाएं ताकि स्थानीय व्यवधानों के दौरान उन्हें शाखा जाने की आवश्यकता न पड़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

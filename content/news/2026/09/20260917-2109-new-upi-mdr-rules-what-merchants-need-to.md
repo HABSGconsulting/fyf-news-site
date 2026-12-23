@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान पेमेंट ग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming UPI MDR changes for your business accounts. It is worth auditing your current payment processing costs to prepare for the October 2026 implementation."
-advisor_talking_point_hi: "मैं आपके बिजनेस अकाउंट्स के लिए आने वाले UPI MDR बदलावों के बारे में बताना चाहता था। अक्टूबर 2026 के कार्यान्वयन के लिए तैयार रहने हेतु अपने वर्तमान पेमेंट प्रोसेसिंग खर्चों का ऑडिट करना उचित रहेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss operational efficiency and cost-management strategies with your SME clients."
-advisor_opportunity_hi:   "इसे अपने SME क्लाइंट्स के साथ ऑपरेशनल एफिशिएंसी और कॉस्ट-मैनेजमेंट रणनीतियों पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

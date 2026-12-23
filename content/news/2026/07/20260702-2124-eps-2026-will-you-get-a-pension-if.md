@@ -32,10 +32,6 @@ action_command_hi:  "अपना अगला करियर कदम उठ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the new EPS 2026 rules, it is important to track your service tenure. Let's ensure your career moves align with your long-term retirement benefits."
-advisor_talking_point_hi: "EPS 2026 के नए नियमों के साथ, अपनी सेवा अवधि को ट्रैक करना महत्वपूर्ण है। आइए सुनिश्चित करें कि आपके करियर के फैसले आपके दीर्घकालिक रिटायरमेंट लाभों के अनुरूप हों।"
-advisor_opportunity_en:   "Position yourself as a holistic financial planner by helping clients understand the impact of job changes on their retirement benefits."
-advisor_opportunity_hi:   "क्लाइंट्स को यह समझने में मदद करके कि नौकरी बदलने का उनके रिटायरमेंट लाभों पर क्या असर पड़ता है, खुद को एक होलिस्टिक फाइनेंशियल प्लानर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

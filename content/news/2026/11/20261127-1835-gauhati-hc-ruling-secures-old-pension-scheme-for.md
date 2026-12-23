@@ -31,10 +31,6 @@ action_command_hi:  "अपनी नियुक्ति पत्र और �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this Gauhati HC ruling, which provides clarity on pension eligibility for those affected by recruitment delays. It is a positive development for those relying on the Old Pension Scheme."
-advisor_talking_point_hi: "मैं आपका ध्यान गुवाहाटी हाईकोर्ट के इस फैसले की ओर दिलाना चाहता हूँ, जो भर्ती में देरी से प्रभावित कर्मचारियों की पेंशन पात्रता को स्पष्ट करता है। पुरानी पेंशन योजना पर निर्भर लोगों के लिए यह एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this to initiate conversations with government-sector clients about their retirement corpus and pension security."
-advisor_opportunity_hi:   "सरकारी क्षेत्र के अपने क्लाइंट्स के साथ उनकी रिटायरमेंट प्लानिंग और पेंशन सुरक्षा पर चर्चा शुरू करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

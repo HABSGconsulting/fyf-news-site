@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the government is actively working to reduce compliance friction for honest taxpayers. It is a good time to ensure your tax documentation is perfectly organized to avoid any unnecessary scrutiny."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सरकार ईमानदार करदाताओं के लिए टैक्स अनुपालन को आसान बनाने पर काम कर रही है। यह सही समय है कि आप अपने सभी टैक्स दस्तावेजों को व्यवस्थित रखें ताकि किसी भी अनावश्यक जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax Health Check' for your clients, helping them organize their financial records and ensure 100% compliance."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'टैक्स हेल्थ चेक' ऑफर करने के अवसर के रूप में उपयोग करें, जिससे उन्हें अपने वित्तीय रिकॉर्ड व्यवस्थित करने और 100% अनुपालन सुनिश्चित करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

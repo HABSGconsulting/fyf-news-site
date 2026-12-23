@@ -33,10 +33,6 @@ action_command_hi:  "जब आप अपनी अगली क्रेडि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI is moving toward greater transparency in lending. This is a positive step for your future borrowing plans, ensuring you get the best possible rates."
-advisor_talking_point_hi: "RBI लेंडिंग में अधिक पारदर्शिता की ओर बढ़ रहा है। यह आपकी भविष्य की उधार योजनाओं के लिए एक सकारात्मक कदम है, जिससे यह सुनिश्चित होगा कि आपको सर्वोत्तम दरें मिलें।"
-advisor_opportunity_en:   "Position yourself as a consultant who helps clients navigate complex loan structures, even as transparency improves."
-advisor_opportunity_hi:   "खुद को एक ऐसे सलाहकार के रूप में स्थापित करें जो क्लाइंट्स को जटिल लोन संरचनाओं को समझने में मदद करता है, भले ही पारदर्शिता बढ़ रही हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

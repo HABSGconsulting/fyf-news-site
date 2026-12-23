@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपके मेडिकल रिइम्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are a Haryana government employee, please note this High Court ruling regarding medical reimbursements for parents. It is a positive development that could help you recover previously denied claims."
-advisor_talking_point_hi: "यदि आप हरियाणा सरकार के कर्मचारी हैं, तो कृपया माता-पिता के मेडिकल रिइम्बर्समेंट के संबंध में इस हाई कोर्ट के फैसले पर ध्यान दें। यह एक सकारात्मक बदलाव है जो आपको पहले खारिज किए गए दावों को प्राप्त करने में मदद कर सकता है।"
-advisor_opportunity_en:   "Reach out to your government employee client base to ensure they are aware of this ruling and help them process pending claims."
-advisor_opportunity_hi:   "अपने सरकारी कर्मचारी ग्राहकों से संपर्क करें ताकि उन्हें इस फैसले के बारे में पता चले और उनके लंबित दावों को प्रोसेस करने में उनकी मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

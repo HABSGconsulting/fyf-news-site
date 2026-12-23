@@ -33,10 +33,6 @@ action_command_hi:  "जांचें कि क्या इस तेज र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PNB's strong results are a positive sign for the PSU banking space. If you hold this, we can review your target price and exit strategy."
-advisor_talking_point_hi: "PNB के मजबूत नतीजे PSU बैंकिंग स्पेस के लिए एक सकारात्मक संकेत हैं। यदि आप इसे होल्ड करते हैं, तो हम आपके टारगेट प्राइस और एग्जिट स्ट्रैटेजी की समीक्षा कर सकते हैं।"
-advisor_opportunity_en:   "Use this momentum to review PSU bank holdings in client portfolios and rebalance if they have become overweight."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग क्लाइंट पोर्टफोलियो में PSU बैंक होल्डिंग्स की समीक्षा करने और यदि वे ओवरवेट हो गए हैं तो रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

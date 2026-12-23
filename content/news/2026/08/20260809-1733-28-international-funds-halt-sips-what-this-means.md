@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that your international fund SIPs might be impacted by the recent regulatory pause. Let's review your portfolio to ensure your global diversification goals remain on track despite these limits."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि हालिया रेगुलेटरी बदलावों के कारण आपकी इंटरनेशनल फंड SIP प्रभावित हो सकती हैं। आइए आपके पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपके ग्लोबल डाइवर्सिफिकेशन के लक्ष्य पूरे होते रहें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss rebalancing portfolios and introducing domestic index funds or ETFs that offer similar growth potential."
-advisor_opportunity_hi:   "इसे पोर्टफोलियो को रीबैलेंस करने और समान ग्रोथ पोटेंशियल वाले घरेलू इंडेक्स फंड या ETF को शामिल करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

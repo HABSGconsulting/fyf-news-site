@@ -34,10 +34,6 @@ action_command_hi:  "सभी बैंकिंग ऐप्स पर टू-
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With rising cyber fraud cases, I encourage you to review your digital security settings. Please ensure your contact details are updated and secure."
-advisor_talking_point_hi: "साइबर धोखाधड़ी के बढ़ते मामलों को देखते हुए, मैं आपको अपनी डिजिटल सुरक्षा सेटिंग्स की समीक्षा करने के लिए प्रोत्साहित करता हूं। कृपया सुनिश्चित करें कि आपकी संपर्क जानकारी अपडेटेड और सुरक्षित है।"
-advisor_opportunity_en:   "Use this to educate clients on cybersecurity, positioning yourself as a holistic wealth protector."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को साइबर सुरक्षा के बारे में शिक्षित करने के लिए करें, और खुद को एक समग्र धन रक्षक के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

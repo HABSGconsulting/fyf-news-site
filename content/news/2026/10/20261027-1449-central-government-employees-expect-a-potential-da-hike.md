@@ -31,10 +31,6 @@ action_command_hi:  "अपनी मासिक बजट और बचत य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that a DA hike is expected for central government employees. If this impacts your cash flow, we can review your SIP contributions accordingly."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि केंद्रीय कर्मचारियों के लिए DA बढ़ोतरी की उम्मीद है। यदि इससे आपके कैश फ्लो पर असर पड़ता है, तो हम आपकी SIP योगदान की समीक्षा कर सकते हैं।"
-advisor_opportunity_en:   "Use this liquidity boost to encourage clients to increase their monthly SIP amounts."
-advisor_opportunity_hi:   "इस अतिरिक्त लिक्विडिटी का उपयोग क्लाइंट्स को अपनी मासिक SIP राशि बढ़ाने के लिए प्रोत्साहित करने में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

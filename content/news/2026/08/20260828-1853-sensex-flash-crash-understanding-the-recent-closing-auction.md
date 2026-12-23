@@ -33,10 +33,6 @@ action_command_hi:  "हाई-वोलैटिलिटी क्लोजि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify the recent Sensex volatility. It was a technical issue during the closing auction, not a fundamental shift in the market."
-advisor_talking_point_hi: "मैं हाल ही में हुई Sensex की अस्थिरता को स्पष्ट करना चाहता था। यह क्लोजिंग ऑक्शन के दौरान एक तकनीकी समस्या थी, न कि बाजार में कोई फंडामेंटल बदलाव।"
-advisor_opportunity_en:   "Use this to educate clients on the importance of market depth and the risks of trading during thin-volume sessions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को मार्केट डेप्थ के महत्व और कम वॉल्यूम वाले सेशन में ट्रेडिंग के जोखिमों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

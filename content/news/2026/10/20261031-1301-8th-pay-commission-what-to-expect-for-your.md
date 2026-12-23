@@ -32,10 +32,6 @@ action_command_hi:  "अपने वर्तमान वित्तीय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the 8th Pay Commission process is underway, which may impact your long-term cash flow projections. We should factor this potential salary hike into your retirement planning during our next review."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि 8th Pay Commission की प्रक्रिया शुरू हो गई है, जो आपके भविष्य के कैश फ्लो पर असर डाल सकती है। हमें अपनी अगली समीक्षा के दौरान इस संभावित वेतन वृद्धि को आपकी रिटायरमेंट प्लानिंग में शामिल करना चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a comprehensive financial health check for government-employed clients to optimize their tax planning and investment allocation."
-advisor_opportunity_hi:   "सरकारी नौकरी वाले ग्राहकों के लिए इसे एक अवसर के रूप में उपयोग करें ताकि उनके टैक्स प्लानिंग और निवेश आवंटन को बेहतर बनाने के लिए एक व्यापक वित्तीय स्वास्थ्य जांच की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

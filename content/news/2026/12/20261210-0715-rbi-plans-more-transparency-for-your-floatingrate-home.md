@@ -33,10 +33,6 @@ action_command_hi:  "नए नियम लागू होने से पह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI is moving toward much stricter loan disclosure norms by 2027. This will make it significantly easier for you to compare loan costs across different banks in the future."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI 2027 तक लोन से जुड़े नियमों को और सख्त करने की तैयारी कर रहा है। इससे भविष्य में आपके लिए अलग-अलग बैंकों के लोन की तुलना करना काफी आसान हो जाएगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' current debt obligations and explain how future transparency will benefit their long-term financial planning."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के मौजूदा लोन का रिव्यू करने के अवसर के रूप में उपयोग करें और उन्हें समझाएं कि भविष्य में आने वाली पारदर्शिता उनके लॉन्ग-टर्म फाइनेंशियल प्लानिंग के लिए कैसे फायदेमंद होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "सभी वित्तीय ऐप्स पर टू-
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With rising digital fraud, I encourage you to review your account security settings. Ensuring your KYC and contact details are updated is a great first step."
-advisor_talking_point_hi: "डिजिटल धोखाधड़ी के बढ़ते मामलों को देखते हुए, मैं आपको अपने अकाउंट की सुरक्षा सेटिंग्स की समीक्षा करने की सलाह देता हूं। अपने KYC और संपर्क विवरण को अपडेट रखना एक अच्छा पहला कदम है।"
-advisor_opportunity_en:   "Use this to build trust by offering a security audit session for your clients' financial accounts."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के वित्तीय खातों के लिए सुरक्षा ऑडिट सत्र की पेशकश करके विश्वास बनाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

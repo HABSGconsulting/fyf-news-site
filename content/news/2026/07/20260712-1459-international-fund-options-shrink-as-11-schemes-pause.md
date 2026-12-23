@@ -33,10 +33,6 @@ action_command_hi:  "अपनी इंटरनेशनल एलोकेश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that several international mutual funds have paused fresh SIPs due to regulatory limits. If you have international exposure, let's review your portfolio to ensure it still aligns with your goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि रेगुलेटरी लिमिट्स के कारण कई इंटरनेशनल mutual fund ने नई SIP रोक दी हैं। यदि आपका इंटरनेशनल एक्सपोजर है, तो आइए अपने पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह अभी भी आपके लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Reach out to clients with international exposure to discuss alternative diversification strategies like domestic index funds or ETFs."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का इंटरनेशनल एक्सपोजर है, उनसे संपर्क करें और डोमेस्टिक इंडेक्स फंड या ETF जैसे वैकल्पिक डाइवर्सिफिकेशन रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

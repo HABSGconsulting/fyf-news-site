@@ -34,10 +34,6 @@ action_command_hi:  "किसी आधिकारिक ब्यूरो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on credit report errors; it's a great checklist to ensure your loan eligibility remains strong for future requirements."
-advisor_talking_point_hi: "मैं क्रेडिट रिपोर्ट में गलतियों पर यह गाइड साझा करना चाहता था; यह सुनिश्चित करने के लिए एक बेहतरीन चेकलिस्ट है कि भविष्य की जरूरतों के लिए आपकी लोन पात्रता मजबूत बनी रहे।"
-advisor_opportunity_en:   "Use this as a value-add touchpoint to help clients audit their financial health, which builds trust and positions you as a holistic wealth partner."
-advisor_opportunity_hi:   "इसे एक वैल्यू-ऐड टचपॉइंट के रूप में उपयोग करें ताकि क्लाइंट्स को उनके वित्तीय स्वास्थ्य का ऑडिट करने में मदद मिल सके, जिससे विश्वास बढ़ता है और आप एक समग्र वेल्थ पार्टनर के रूप में स्थापित होते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

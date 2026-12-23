@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा लीज एग्री�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: ""
-advisor_talking_point_hi: ""
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश प्लेटफॉर्म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that new UPI charges on mutual fund transactions start October 15. I am monitoring if our platforms will pass these on to you."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 15 अक्टूबर से mutual fund ट्रांजेक्शन पर नए UPI चार्ज लागू हो रहे हैं। मैं इस पर नजर रख रहा हूँ कि क्या हमारे प्लेटफॉर्म इसे आप पर लागू करेंगे।"
-advisor_opportunity_en:   "This is a great time to demonstrate value by clarifying which platforms are investor-friendly and absorbing these minor costs."
-advisor_opportunity_hi:   "यह अपनी वैल्यू साबित करने का अच्छा समय है, यह स्पष्ट करके कि कौन से प्लेटफॉर्म निवेशक-अनुकूल हैं और इन छोटे खर्चों को खुद वहन कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

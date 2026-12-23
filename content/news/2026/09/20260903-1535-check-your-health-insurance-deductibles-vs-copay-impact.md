@@ -34,10 +34,6 @@ action_command_hi:  "अगले रिन्यूअल से पहले �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the importance of reviewing your health insurance policy clauses. Understanding deductibles and co-pays is crucial to avoiding unexpected out-of-pocket costs during medical emergencies."
-advisor_talking_point_hi: "मैं आपको आपकी health insurance पॉलिसी के क्लॉज को दोबारा जांचने की सलाह देना चाहता था। मेडिकल इमरजेंसी के दौरान अचानक होने वाले खर्चों से बचने के लिए deductible और co-pay को समझना बहुत जरूरी है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Policy Audit' service for your clients, helping them optimize their coverage versus premium costs."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'पॉलिसी ऑडिट' सर्विस देने के एक अवसर के रूप में उपयोग करें, ताकि वे प्रीमियम और कवरेज के बीच सही संतुलन बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

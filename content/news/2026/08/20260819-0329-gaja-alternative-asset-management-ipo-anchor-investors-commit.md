@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की कर्ज चुकाने क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Gaja Alternative Asset Management has successfully closed its anchor book. If you are considering this IPO, let's review the valuation against your portfolio goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Gaja Alternative Asset Management ने अपना एंकर बुक सफलतापूर्वक बंद कर लिया है। यदि आप इस IPO में निवेश पर विचार कर रहे हैं, तो आइए आपके पोर्टफोलियो लक्ष्यों के आधार पर इसके वैल्यूएशन की समीक्षा करें।"
-advisor_opportunity_en:   "Use this anchor interest as a talking point to discuss the current IPO market sentiment with clients interested in high-growth financial services."
-advisor_opportunity_hi:   "इस एंकर रुचि का उपयोग उन ग्राहकों के साथ वर्तमान IPO बाजार के रुझान पर चर्चा करने के लिए करें जो हाई-ग्रोथ वित्तीय सेवाओं में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

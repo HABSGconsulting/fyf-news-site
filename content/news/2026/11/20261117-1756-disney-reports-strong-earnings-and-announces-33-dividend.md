@@ -31,10 +31,6 @@ action_command_hi:  "अपने इंटरनेशनल पोर्टफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Disney's positive earnings and dividend hike are a good sign for your international equity exposure. It reflects strong operational health in their core segments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Disney के अच्छे नतीजे और डिविडेंड में बढ़ोतरी आपके इंटरनेशनल इक्विटी एक्सपोजर के लिए एक अच्छा संकेत है। यह उनके मुख्य सेगमेंट में मजबूत ऑपरेशनल हेल्थ को दर्शाता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the benefits of geographic diversification with clients who have zero international exposure."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का इंटरनेशनल मार्केट में कोई निवेश नहीं है, उनके साथ जियोग्राफिक डाइवर्सिफिकेशन के फायदों पर चर्चा करने के लिए इस मौके का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

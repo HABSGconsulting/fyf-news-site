@@ -33,10 +33,6 @@ action_command_hi:  "अपने अलॉटमेंट स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you applied for the Steamhouse IPO, the allotment status is out today. Let me know if you need help checking your status."
-advisor_talking_point_hi: "यदि आपने Steamhouse IPO के लिए आवेदन किया है, तो अलॉटमेंट स्टेटस आज आ गया है। अगर आपको स्टेटस चेक करने में मदद चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between IPO listing gains and long-term fundamental investing."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO लिस्टिंग गेन और लॉन्ग-टर्म फंडामेंटल इन्वेस्टिंग के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "विभाग से किसी भी संचार 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the tax filing season over, please keep an eye on your email for any department notices. If you receive one, don't panic—send it to me immediately."
-advisor_talking_point_hi: "टैक्स फाइलिंग का सीजन खत्म हो गया है, कृपया विभाग के किसी भी नोटिस के लिए अपने ईमेल पर नजर रखें। यदि आपको कोई नोटिस मिले, तो घबराएं नहीं—इसे तुरंत मुझे भेजें।"
-advisor_opportunity_en:   "Offer tax notice resolution services to clients to build trust and demonstrate value beyond investment management."
-advisor_opportunity_hi:   "ग्राहकों का विश्वास जीतने और इन्वेस्टमेंट मैनेजमेंट से परे अपनी वैल्यू दिखाने के लिए उन्हें टैक्स नोटिस समाधान सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

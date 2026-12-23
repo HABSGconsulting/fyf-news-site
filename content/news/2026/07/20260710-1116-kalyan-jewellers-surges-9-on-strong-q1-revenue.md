@@ -33,10 +33,6 @@ action_command_hi:  "ज्वेलरी सेक्टर में अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Kalyan Jewellers' recent performance highlights the ongoing formalisation in the jewellery sector. It is a good time to review if your current sector allocation needs rebalancing based on these growth trends."
-advisor_talking_point_hi: "Kalyan Jewellers का हालिया प्रदर्शन ज्वेलरी सेक्टर में जारी फॉर्मलाइजेशन को दर्शाता है। यह समीक्षा करने का अच्छा समय है कि क्या इन ग्रोथ ट्रेंड्स के आधार पर आपके मौजूदा सेक्टर एलोकेशन को रीबैलेंस करने की आवश्यकता है।"
-advisor_opportunity_en:   "Use this momentum to discuss thematic investment opportunities in the formalising retail sector with your clients."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग अपने क्लाइंट्स के साथ फॉर्मलाइजिंग रिटेल सेक्टर में थीमैटिक निवेश के अवसरों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

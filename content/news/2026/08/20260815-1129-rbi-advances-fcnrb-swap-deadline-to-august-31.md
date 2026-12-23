@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान विदेशी म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI has advanced the FCNR(B) swap deadline to August 31. If your business has pending forex transactions, please ensure they are processed before this date."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि RBI ने FCNR(B) स्वैप की समय सीमा 31 अगस्त तक कर दी है। यदि आपके व्यवसाय में कोई विदेशी मुद्रा लेनदेन लंबित है, तो कृपया सुनिश्चित करें कि वे इस तारीख से पहले पूरे हो जाएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your corporate clients' liquidity management and hedging requirements for the upcoming quarter."
-advisor_opportunity_hi:   "इसका उपयोग अपने कॉर्पोरेट ग्राहकों की तरलता प्रबंधन और आगामी तिमाही के लिए हेजिंग आवश्यकताओं की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

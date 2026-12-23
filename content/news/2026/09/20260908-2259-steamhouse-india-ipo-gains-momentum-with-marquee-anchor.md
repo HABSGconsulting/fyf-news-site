@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इस IPO में निवेश क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Steamhouse India has seen strong anchor interest, which often signals institutional confidence ahead of the IPO."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Steamhouse India में एंकर निवेशकों ने काफी रुचि दिखाई है, जो अक्सर IPO से पहले संस्थागत विश्वास का संकेत होता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of anchor investor participation in evaluating IPO quality with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ IPO की गुणवत्ता का मूल्यांकन करने में एंकर निवेशकों की भागीदारी के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

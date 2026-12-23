@@ -34,10 +34,6 @@ action_command_hi:  "अपने इंटरनेशनल पोर्टफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent RBI measures strengthening the rupee, I wanted to discuss how this currency shift might impact the returns on your international equity holdings."
-advisor_talking_point_hi: "RBI के हालिया उपायों से रुपया मजबूत हुआ है, मैं आपसे चर्चा करना चाहता हूँ कि यह करेंसी बदलाव आपके इंटरनेशनल इक्विटी होल्डिंग्स के रिटर्न को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this volatility to educate clients on the importance of geographic diversification and the role of currency hedging in long-term portfolios."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट्स को भौगोलिक विविधीकरण (geographic diversification) के महत्व और लॉन्ग-टर्म पोर्टफोलियो में करेंसी हेजिंग की भूमिका के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

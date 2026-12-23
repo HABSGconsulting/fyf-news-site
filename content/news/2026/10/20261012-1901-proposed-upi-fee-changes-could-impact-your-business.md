@@ -34,10 +34,6 @@ action_command_hi:  "अपने व्यवसाय के खर्चो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the potential shift in UPI fee structures proposed by the IIT Bombay report. It is worth reviewing how your current business margins might be impacted if these merchant charges are restructured."
-advisor_talking_point_hi: "मैं आपको IIT बॉम्बे की रिपोर्ट में प्रस्तावित UPI शुल्क ढांचे में बदलाव के बारे में सचेत करना चाहता था। यदि ये शुल्क पुनर्गठित होते हैं, तो आपके व्यवसाय के मार्जिन पर पड़ने वाले प्रभाव की समीक्षा करना उचित होगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss operational cash flow management with your business-owner clients."
-advisor_opportunity_hi:   "अपने व्यवसाय के मालिक क्लाइंट्स के साथ परिचालन कैश फ्लो प्रबंधन पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

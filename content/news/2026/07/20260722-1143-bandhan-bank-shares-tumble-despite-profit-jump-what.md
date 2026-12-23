@@ -34,10 +34,6 @@ action_command_hi:  "शेयर की कीमतों में उता�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the volatility in Bandhan Bank today. The market is reacting to the lowered RoA guidance rather than the headline profit numbers."
-advisor_talking_point_hi: "मैं आज Bandhan Bank में आई गिरावट के बारे में बताना चाहता था। बाजार मुनाफे के आंकड़ों के बजाय बैंक द्वारा कम की गई RoA गाइडेंस पर प्रतिक्रिया दे रहा है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of forward-looking guidance over historical earnings with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ ऐतिहासिक मुनाफे के बजाय भविष्य के अनुमानों (guidance) के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

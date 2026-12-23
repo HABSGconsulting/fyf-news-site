@@ -33,10 +33,6 @@ action_command_hi:  "PF निकासी शुरू करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the upcoming UPI-based PF withdrawal feature, it is important to remember that tax rules for PF remain unchanged. Let's review your withdrawal plans to ensure tax efficiency."
-advisor_talking_point_hi: "आने वाली UPI-आधारित PF निकासी सुविधा के साथ, यह याद रखना महत्वपूर्ण है कि PF के लिए टैक्स नियम अपरिवर्तित हैं। टैक्स दक्षता सुनिश्चित करने के लिए आइए आपकी निकासी योजनाओं की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss long-term retirement planning and the importance of preserving the PF corpus."
-advisor_opportunity_hi:   "इसका उपयोग दीर्घकालिक सेवानिवृत्ति योजना और PF कॉर्पस को संरक्षित करने के महत्व पर चर्चा करने के लिए एक अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

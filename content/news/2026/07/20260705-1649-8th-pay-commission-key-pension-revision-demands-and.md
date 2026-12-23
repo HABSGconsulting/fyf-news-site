@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक सरकारी घोषणा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am tracking the 8th Pay Commission discussions closely. If these pension revisions are approved, we may need to revisit your retirement corpus projections."
-advisor_talking_point_hi: "मैं 8th Pay Commission की चर्चाओं पर बारीकी से नजर रख रहा हूँ। यदि ये पेंशन संशोधन मंजूर होते हैं, तो हमें आपके रिटायरमेंट कॉर्पस के अनुमानों पर दोबारा विचार करना पड़ सकता है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a comprehensive retirement health check for government-sector clients."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी क्षेत्र के क्लाइंट्स के लिए एक व्यापक रिटायरमेंट हेल्थ चेक करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

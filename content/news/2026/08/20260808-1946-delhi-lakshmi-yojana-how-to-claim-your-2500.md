@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the Delhi Lakshmi Yojana for your family members who might qualify for this monthly support."
-advisor_talking_point_hi: "मैं दिल्ली लक्ष्मी योजना के बारे में बताना चाहता था, जो आपके परिवार की उन महिलाओं के लिए उपयोगी हो सकती है जो इसके लिए पात्र हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss financial literacy and the importance of bank account maintenance with new beneficiaries."
-advisor_opportunity_hi:   "इसका उपयोग नए लाभार्थियों के साथ वित्तीय साक्षरता और बैंक खाते के रखरखाव के महत्व पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

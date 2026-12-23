@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that EPFO has streamlined the PF transfer process. If you are switching jobs, ensure your KYC is updated to avoid any delays."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO ने PF ट्रांसफर की प्रक्रिया को आसान बना दिया है। यदि आप नौकरी बदल रहे हैं, तो सुनिश्चित करें कि आपका KYC अपडेटेड है ताकि कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their old PF accounts, which often remain dormant and unlinked."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के पुराने PF खातों को समेकित करने में मदद करने के लिए करें, जो अक्सर निष्क्रिय और अनलिंक्ड रह जाते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने लोन एग्रीमेंट और �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent NCDRC ruling regarding life insurance policies pledged as collateral. Please check your loan documentation to ensure you understand the bank's rights to surrender your policy in case of default."
-advisor_talking_point_hi: "मैं आपको लाइफ इंश्योरेंस पॉलिसी को कोलैटरल के रूप में गिरवी रखने से जुड़े NCDRC के हालिया फैसले के बारे में बताना चाहता था। कृपया अपने लोन डॉक्यूमेंट्स की जांच करें ताकि आप समझ सकें कि डिफॉल्ट की स्थिति में बैंक के पास आपकी पॉलिसी सरेंडर करने के क्या अधिकार हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' debt structures and suggest safer collateral options or insurance-linked debt management strategies."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के डेट स्ट्रक्चर की समीक्षा करने और उन्हें सुरक्षित कोलैटरल विकल्पों या इंश्योरेंस-लिंक्ड डेट मैनेजमेंट रणनीतियों का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

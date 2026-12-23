@@ -33,10 +33,6 @@ action_command_hi:  "बिड करने का निर्णय लेन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Carlsberg India IPO opens on December 17. With strong anchor interest, it is worth reviewing if this fits your portfolio's risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Carlsberg India का IPO 17 दिसंबर को खुल रहा है। एंकर निवेशकों की मजबूत रुचि को देखते हुए, यह देखना उचित होगा कि क्या यह आपके पोर्टफोलियो के रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss asset allocation and the role of new listings in a diversified portfolio."
-advisor_opportunity_hi:   "इस IPO का उपयोग एसेट एलोकेशन और डाइवर्सिफाइड पोर्टफोलियो में नई लिस्टिंग की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

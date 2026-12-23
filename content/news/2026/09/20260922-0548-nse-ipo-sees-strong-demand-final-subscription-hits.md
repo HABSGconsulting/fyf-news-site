@@ -35,10 +35,6 @@ action_command_hi:  "अपने बैंक खाते में मैं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the NSE IPO received strong demand. We will monitor the listing on September 24 to assess market sentiment."
-advisor_talking_point_hi: "मैं आपको अपडेट करना चाहता था कि NSE IPO को बाजार में अच्छी प्रतिक्रिया मिली है। हम 24 सितंबर को होने वाली लिस्टिंग पर नजर रखेंगे ताकि बाजार के रुख को समझ सकें।"
-advisor_opportunity_en:   "Use the NSE listing as a conversation starter with clients about the health of the Indian primary market and broader equity participation."
-advisor_opportunity_hi:   "NSE की लिस्टिंग का उपयोग अपने क्लाइंट्स के साथ भारतीय प्राइमरी मार्केट की स्थिति और इक्विटी में बढ़ती भागीदारी पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

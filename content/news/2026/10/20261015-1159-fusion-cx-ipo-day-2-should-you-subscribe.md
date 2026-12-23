@@ -34,10 +34,6 @@ action_command_hi:  "इश्यू बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Fusion CX IPO is currently open. While the 12% GMP looks attractive, please ensure your decision aligns with your risk appetite and long-term portfolio goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Fusion CX IPO अभी खुला है। हालांकि 12% GMP आकर्षक लग रहा है, लेकिन कृपया सुनिश्चित करें कि आपका निर्णय आपके रिस्क प्रोफाइल और लॉन्ग-टर्म पोर्टफोलियो लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this IPO event to discuss the difference between 'listing gains' and 'fundamental investing' with your clients to deepen their financial literacy."
-advisor_opportunity_hi:   "इस IPO इवेंट का उपयोग अपने क्लाइंट्स के साथ 'लिस्टिंग गेन्स' और 'फंडामेंटल इन्वेस्टिंग' के बीच का अंतर समझाने के लिए करें, ताकि उनकी फाइनेंशियल समझ और गहरी हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

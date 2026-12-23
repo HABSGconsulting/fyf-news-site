@@ -32,10 +32,6 @@ action_command_hi:  "नई जारी DA किस्तों के शा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our clients in the Telangana government sector; the release of pending DA instalments will improve your liquidity."
-advisor_talking_point_hi: "तेलंगाना सरकार में कार्यरत हमारे क्लाइंट्स के लिए अच्छी खबर है; लंबित DA किस्तों के जारी होने से आपकी लिक्विडिटी में सुधार होगा।"
-advisor_opportunity_en:   "Suggest clients use the extra liquidity to top up their SIPs or clear high-interest debt."
-advisor_opportunity_hi:   "क्लाइंट्स को सुझाव दें कि वे इस अतिरिक्त लिक्विडिटी का उपयोग अपने SIP को बढ़ाने या महंगे कर्ज को चुकाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

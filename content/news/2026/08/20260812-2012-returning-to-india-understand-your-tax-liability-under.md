@@ -33,10 +33,6 @@ action_command_hi:  "भारत लौटने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning your return to India, let's discuss your RNOR status. It is crucial to structure your assets correctly to manage your tax liability effectively."
-advisor_talking_point_hi: "यदि आप भारत लौटने की योजना बना रहे हैं, तो आइए आपके RNOR स्टेटस पर चर्चा करें। अपनी टैक्स देनदारी को प्रभावी ढंग से प्रबंधित करने के लिए अपनी संपत्तियों को सही ढंग से व्यवस्थित करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Offer tax planning consultations for NRI clients to help them navigate the transition period and optimize their tax residency status."
-advisor_opportunity_hi:   "NRI क्लाइंट्स को ट्रांजिशन पीरियड को समझने और उनके टैक्स रेजिडेंसी स्टेटस को ऑप्टिमाइज़ करने में मदद करने के लिए टैक्स प्लानिंग कंसल्टेशन प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "SME स्टॉक्स के लिए अपनी र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing to make SME IPOs more accessible. We should wait for the final guidelines before considering any changes to your exposure in this segment."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI SME IPO को अधिक सुलभ बनाने का प्रस्ताव रख रहा है। इस सेगमेंट में अपने एक्सपोजर में कोई भी बदलाव करने से पहले हमें अंतिम दिशानिर्देशों का इंतज़ार करना चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the risks of SME IPOs versus mainboard IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO और मेनबोर्ड IPO के बीच के जोखिमों के बारे में शिक्षित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

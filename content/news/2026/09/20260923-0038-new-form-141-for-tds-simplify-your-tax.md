@@ -34,10 +34,6 @@ action_command_hi:  "अपने आगामी TDS भुगतान शे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Income Tax Act 2025 has introduced Form 141 for TDS. Please ensure your finance team is aware of this change to maintain seamless tax compliance."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि Income Tax Act 2025 के तहत TDS के लिए नया फॉर्म 141 पेश किया गया है। कृपया सुनिश्चित करें कि आपकी फाइनेंस टीम इस बदलाव से अवगत है ताकि टैक्स कंप्लायंस में कोई समस्या न आए।"
-advisor_opportunity_en:   "Use this update to offer a 'Tax Compliance Audit' to your business owner clients, helping them transition to the new filing system smoothly."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने बिजनेस ओनर क्लाइंट्स को 'टैक्स कंप्लायंस ऑडिट' की पेशकश करने के लिए करें, जिससे उन्हें नई फाइलिंग प्रणाली में आसानी से शिफ्ट होने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "SEBI के आगामी कंसल्टेशन प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Sebi is reviewing derivative settlement methods. Given the recent volatility, it is prudent to review your F&O exposure."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI डेरिवेटिव सेटलमेंट तरीकों की समीक्षा कर रहा है। हालिया उतार-चढ़ाव को देखते हुए, अपने F&O एक्सपोजर की समीक्षा करना समझदारी होगी।"
-advisor_opportunity_en:   "Advise clients to shift towards more robust risk management frameworks and reduce leverage during high-volatility periods."
-advisor_opportunity_hi:   "क्लाइंट्स को अधिक मजबूत रिस्क मैनेजमेंट फ्रेमवर्क अपनाने और उच्च उतार-चढ़ाव के दौरान लीवरेज कम करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक बैलेंस की जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With 11 IPOs coming next week, including the massive NSE issue, let's ensure we don't over-leverage your portfolio. We should be selective about which issues to apply for."
-advisor_talking_point_hi: "अगले हफ्ते 11 IPO आ रहे हैं, जिसमें NSE का बड़ा इश्यू भी शामिल है। हमें यह सुनिश्चित करना चाहिए कि हम आपके पोर्टफोलियो पर ज्यादा दबाव न डालें। हमें सोच-समझकर चुनना होगा कि किसमें आवेदन करना है।"
-advisor_opportunity_en:   "Help clients prioritize their capital allocation across these 11 IPOs based on their risk appetite."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके रिस्क प्रोफाइल के आधार पर इन 11 IPO में पूंजी आवंटित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

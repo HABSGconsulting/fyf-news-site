@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वार्षिक टैक्स दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've compiled a list of Section 80C eligible schemes to help with your tax planning. Let's ensure your investments are optimized for both safety and tax efficiency."
-advisor_talking_point_hi: "मैंने आपकी टैक्स प्लानिंग में मदद के लिए Section 80C के योग्य स्कीम्स की एक सूची तैयार की है। आइए सुनिश्चित करें कि आपके निवेश सुरक्षा और टैक्स दक्षता दोनों के लिए अनुकूलित हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's tax-saving portfolio and suggest a shift from low-yield savings to ELSS if appropriate."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के टैक्स-सेविंग पोर्टफोलियो की समीक्षा करने के लिए करें और यदि उचित हो, तो कम रिटर्न वाली सेविंग्स से ELSS में शिफ्ट करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

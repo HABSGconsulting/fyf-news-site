@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI is conducting a bond switch operation next week to extend the maturity profile of government debt. This is a standard debt management move and should not impact your current fixed income allocations."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI अगले हफ्ते सरकारी डेट की मैच्योरिटी प्रोफाइल को बढ़ाने के लिए बॉन्ड स्विच ऑपरेशन कर रहा है। यह एक सामान्य डेट मैनेजमेंट कदम है और इससे आपके मौजूदा फिक्स्ड इनकम एलोकेशन पर कोई असर नहीं पड़ेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of duration risk in the current interest rate environment with your HNI clients."
-advisor_opportunity_hi:   "मौजूदा इंटरेस्ट रेट माहौल में अपने HNI क्लाइंट्स के साथ ड्यूरेशन रिस्क के महत्व पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

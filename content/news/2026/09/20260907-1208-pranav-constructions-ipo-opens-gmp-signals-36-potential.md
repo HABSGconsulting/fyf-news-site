@@ -34,10 +34,6 @@ action_command_hi:  "अपने जोखिम लेने की क्ष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Pranav Constructions IPO has opened today with strong market sentiment. I advise caution as GMP is not a reliable indicator of long-term value."
-advisor_talking_point_hi: "Pranav Constructions IPO आज मजबूत बाजार धारणा के साथ खुला है। मैं सावधानी बरतने की सलाह देता हूँ क्योंकि GMP लंबी अवधि के मूल्य का विश्वसनीय संकेतक नहीं है।"
-advisor_opportunity_en:   "Discuss the risks of chasing listing gains versus long-term fundamental investing with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ लिस्टिंग गेन के पीछे भागने बनाम लंबी अवधि के फंडामेंटल निवेश के जोखिमों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

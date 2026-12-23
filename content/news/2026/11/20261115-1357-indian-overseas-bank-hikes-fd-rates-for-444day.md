@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पूंजी को लॉक करने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Indian Overseas Bank has slightly increased rates for their 444-day FD. If you have idle cash for this specific duration, it might be worth a look."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Indian Overseas Bank ने अपनी 444-दिन की FD पर ब्याज दरें थोड़ी बढ़ाई हैं। यदि आपके पास इस अवधि के लिए अतिरिक्त नकदी है, तो यह एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' cash allocation and ensure they aren't missing out on better yield opportunities in the current market."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के कैश एलोकेशन की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि वे वर्तमान बाजार में बेहतर यील्ड के अवसरों से चूक न जाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

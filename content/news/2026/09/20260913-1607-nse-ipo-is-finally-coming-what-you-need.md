@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा इक्विटी प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the long-awaited NSE IPO is finally moving forward. It's a significant milestone for our markets, and we should keep an eye on the valuation once the DRHP is filed."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि लंबे समय से प्रतीक्षित NSE IPO अब आगे बढ़ रहा है। यह हमारे मार्केट के लिए एक बड़ा मील का पत्थर है, और DRHP फाइल होने के बाद हमें इसके वैल्यूएशन पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients to discuss their interest in IPOs and ensure their KYC and demat accounts are ready for future opportunities."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ बातचीत शुरू करने के लिए उपयोग करें ताकि आप IPO में उनकी रुचि जान सकें और सुनिश्चित करें कि भविष्य के अवसरों के लिए उनके KYC और demat अकाउंट तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

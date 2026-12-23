@@ -32,10 +32,6 @@ action_command_hi:  "IPO के रेड हेरिंग प्रॉस्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Rentomojo has secured strong institutional backing in its anchor round, which is a positive signal for the upcoming IPO."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Rentomojo ने अपने एंकर राउंड में मजबूत संस्थागत समर्थन हासिल किया है, जो आगामी IPO के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this institutional interest as a talking point to discuss the importance of anchor investor participation in IPO analysis."
-advisor_opportunity_hi:   "इस संस्थागत रुचि का उपयोग IPO विश्लेषण में एंकर निवेशकों की भागीदारी के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

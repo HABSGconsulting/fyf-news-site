@@ -34,10 +34,6 @@ action_command_hi:  "बिल की प्रगति पर नजर रख
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The government has introduced a new Taxation Bill that may impact digital payment costs. I am monitoring this closely to see how it affects your business cash flow."
-advisor_talking_point_hi: "सरकार ने एक नया टैक्सेशन बिल पेश किया है जो डिजिटल पेमेंट की लागत को प्रभावित कर सकता है। मैं इस पर बारीकी से नजर रख रहा हूँ कि यह आपके बिजनेस के कैश फ्लो को कैसे प्रभावित करेगा।"
-advisor_opportunity_en:   "Discuss the impact of potential transaction costs with your MSME clients and help them optimize their digital payment strategy."
-advisor_opportunity_hi:   "अपने MSME क्लाइंट्स के साथ संभावित ट्रांजेक्शन लागत के प्रभाव पर चर्चा करें और उन्हें अपनी डिजिटल पेमेंट रणनीति को ऑप्टिमाइज़ करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

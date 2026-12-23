@@ -32,10 +32,6 @@ action_command_hi:  "अपनी वर्तमान PF अनुपालन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that EPFO has launched a new portal for compliance. If you have any pending notices, this is a good time to clear them up online."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO ने अनुपालन के लिए एक नया पोर्टल लॉन्च किया है। यदि आपके पास कोई लंबित नोटिस है, तो उन्हें ऑनलाइन हल करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this to reach out to your business owner clients to offer assistance in auditing their payroll compliance."
-advisor_opportunity_hi:   "इसका उपयोग अपने व्यवसाय के मालिक ग्राहकों तक पहुंचने और उनके पेरोल अनुपालन का ऑडिट करने में सहायता प्रदान करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

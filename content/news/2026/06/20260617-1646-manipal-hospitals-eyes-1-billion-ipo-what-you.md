@@ -32,10 +32,6 @@ action_command_hi:  "मणिपाल हॉस्पिटल्स IPO अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Manipal Hospitals IPO, if it proceeds, could be a significant healthcare sector investment opportunity worth tracking."
-advisor_talking_point_hi: "मणिपाल हॉस्पिटल्स IPO, यदि आगे बढ़ता है, तो स्वास्थ्य सेवा क्षेत्र में एक महत्वपूर्ण निवेश अवसर हो सकता है जिसे ट्रैक करना उचित है।"
-advisor_opportunity_en:   "Use this to discuss healthcare sector allocation in clients' portfolios."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के पोर्टफोलियो में स्वास्थ्य सेवा क्षेत्र के आवंटन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

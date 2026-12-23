@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to alert you to the recent deepfake fraud at Sky Gold. It highlights the importance of checking corporate governance and internal controls in your portfolio companies."
-advisor_talking_point_hi: "मैं आपको Sky Gold में हाल ही में हुए डीपफेक फ्रॉड के बारे में सचेत करना चाहता हूँ। यह आपके पोर्टफोलियो की कंपनियों में कॉर्पोरेट गवर्नेंस और इंटरनल कंट्रोल की जांच करने के महत्व को दर्शाता है।"
-advisor_opportunity_en:   "Use this as a case study to emphasize the importance of quality and governance in stock selection for your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के लिए स्टॉक सिलेक्शन में क्वालिटी और गवर्नेंस के महत्व पर जोर देने के लिए इसे एक केस स्टडी के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

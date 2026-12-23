@@ -33,10 +33,6 @@ action_command_hi:  "IPO के लिए आवेदन करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Varmora Granito has secured anchor funding ahead of its IPO. It shows institutional confidence, but ensure it aligns with your risk profile before applying."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Varmora Granito ने अपने IPO से पहले एंकर फंडिंग हासिल कर ली है। यह संस्थागत विश्वास को दर्शाता है, लेकिन आवेदन करने से पहले सुनिश्चित करें कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in IPOs to discuss the importance of checking institutional backing."
-advisor_opportunity_hi:   "IPO में रुचि रखने वाले ग्राहकों के साथ इस खबर का उपयोग संस्थागत समर्थन की जांच के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

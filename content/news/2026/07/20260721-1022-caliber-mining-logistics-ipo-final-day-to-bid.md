@@ -33,10 +33,6 @@ action_command_hi:  "Red Herring Prospectus को ध्यान से पढ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Caliber Mining & Logistics IPO closes today. While the GMP looks attractive, please ensure your decision aligns with your risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Caliber Mining & Logistics का IPO आज बंद हो रहा है। हालांकि GMP आकर्षक दिख रहा है, कृपया सुनिश्चित करें कि आपका निर्णय आपके रिस्क प्रोफाइल के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on the difference between listing gains and long-term fundamental value."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को लिस्टिंग गेन और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

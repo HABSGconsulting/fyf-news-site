@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Regarding the Prasol Chemicals IPO, it's worth noting the current subscription levels. Ensure any application aligns with your long-term risk profile rather than just chasing listing gains."
-advisor_talking_point_hi: "Prasol Chemicals IPO के संबंध में, वर्तमान सब्सक्रिप्शन लेवल पर ध्यान देना जरूरी है। सुनिश्चित करें कि कोई भी आवेदन केवल लिस्टिंग गेन के पीछे भागने के बजाय आपके लॉन्ग-टर्म रिस्क प्रोफाइल के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's overall IPO strategy and risk tolerance."
-advisor_opportunity_hi:   "इसे क्लाइंट की ओवरऑल IPO रणनीति और रिस्क टॉलरेंस पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

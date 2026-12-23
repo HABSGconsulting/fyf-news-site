@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in specific stocks like PB Fintech. Please stay calm and avoid knee-jerk reactions if your long-term thesis remains intact."
-advisor_talking_point_hi: "मैं PB Fintech जैसे शेयरों में आई हालिया अस्थिरता के बारे में बताना चाहता था। यदि आपका लॉन्ग-टर्म निवेश का नजरिया सही है, तो घबराएं नहीं और कोई भी जल्दबाजी में निर्णय न लें।"
-advisor_opportunity_en:   "Use this volatility to discuss portfolio diversification and rebalancing with clients who have high exposure to single sectors."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और रीबैलेंसिंग पर चर्चा करने के लिए करें, जिनका किसी एक सेक्टर में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

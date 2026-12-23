@@ -34,10 +34,6 @@ action_command_hi:  "अपने फार्मा सेक्टर के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the news regarding US tariffs on generic drugs. While it sounds alarming, the impact is phased until 2029, so we have time to evaluate our pharma holdings."
-advisor_talking_point_hi: "मैं आपको जेनेरिक दवाओं पर अमेरिकी टैरिफ के बारे में बताना चाहता था। हालांकि यह चिंताजनक लग सकता है, लेकिन इसका असर 2029 तक चरणों में होगा, इसलिए हमारे पास अपनी फार्मा होल्डिंग्स का मूल्यांकन करने का समय है।"
-advisor_opportunity_en:   "Proactively reach out to clients with high pharma concentration to discuss diversification strategies."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का फार्मा सेक्टर में अधिक निवेश है, उनसे संपर्क करें और डायवर्सिफिकेशन रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

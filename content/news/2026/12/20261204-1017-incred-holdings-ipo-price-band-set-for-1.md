@@ -34,10 +34,6 @@ action_command_hi:  "बिडिंग करने से पहले फ्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the InCred Holdings IPO is opening on December 9. If you are considering an allocation, let's review the updated issue size against your portfolio's risk appetite."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि InCred Holdings का IPO 9 दिसंबर से खुल रहा है। यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो आइए आपके पोर्टफोलियो के रिस्क प्रोफाइल के अनुसार इसके इश्यू साइज की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO event to initiate a conversation with HNI clients about their exposure to private lending and non-banking financial companies."
-advisor_opportunity_hi:   "इस IPO इवेंट का उपयोग HNI क्लाइंट्स के साथ प्राइवेट लेंडिंग और नॉन-बैंकिंग फाइनेंशियल कंपनियों में उनके एक्सपोजर पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इस डिविडेंड के ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that HAL has announced a Rs 10 dividend. If you hold these shares, you'll be eligible for the payout provided you hold them through the August 14 record date."
-advisor_talking_point_hi: "एक छोटी सी अपडेट कि HAL ने 10 रुपये के डिविडेंड की घोषणा की है। यदि आप ये शेयर रखते हैं, तो आप इस भुगतान के पात्र होंगे, बशर्ते आप 14 अगस्त की रिकॉर्ड डेट तक इन्हें अपने पास रखें।"
-advisor_opportunity_en:   "Use this to discuss cash flow planning for retired clients who rely on dividend income."
-advisor_opportunity_hi:   "रिटायर्ड क्लाइंट्स के लिए कैश फ्लो प्लानिंग पर चर्चा करने के लिए इसका उपयोग करें जो डिविडेंड इनकम पर निर्भर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

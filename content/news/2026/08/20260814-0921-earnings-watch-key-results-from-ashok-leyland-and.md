@@ -33,10 +33,6 @@ action_command_hi:  "नतीजे घोषित करने वाली �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that we are in the middle of a busy earnings week. I am monitoring the results for our holdings to ensure they align with our long-term thesis."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हम अर्निंग्स सीजन के बीच में हैं। मैं हमारी होल्डिंग्स के नतीजों पर नजर रख रहा हूँ ताकि यह सुनिश्चित हो सके कि वे हमारी लॉन्ग-टर्म थीसिस के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of focusing on long-term fundamentals rather than short-term earnings volatility."
-advisor_opportunity_hi:   "इसे अल्पकालिक अर्निंग्स अस्थिरता के बजाय लॉन्ग-टर्म फंडामेंटल्स पर ध्यान केंद्रित करने के महत्व को दोहराने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बिलों और नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that government salaries are being credited early on the 25th. If you have any SIPs or payments scheduled, please ensure your account is funded."
-advisor_talking_point_hi: "बस एक छोटी सी जानकारी कि सरकारी वेतन 25 तारीख को जल्दी आ रहा है। यदि आपकी कोई SIP या भुगतान निर्धारित है, तो कृपया सुनिश्चित करें कि आपके खाते में पर्याप्त बैलेंस हो।"
-advisor_opportunity_en:   "Proactively remind clients to check their bank balance for SIP debits, preventing potential bounce charges during the strike period."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को SIP डेबिट के लिए बैंक बैलेंस चेक करने की याद दिलाएं, ताकि स्ट्राइक के दौरान बाउंस चार्ज से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

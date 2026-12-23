@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको अपने रिकॉर्ड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing this update on Aadhaar DOB changes as it's a common query for KYC compliance."
-advisor_talking_point_hi: "मैं Aadhaar जन्म तिथि बदलावों पर यह अपडेट साझा कर रहा हूँ क्योंकि यह KYC अनुपालन के लिए एक सामान्य प्रश्न है।"
-advisor_opportunity_en:   "Use this to remind clients to ensure their KYC documents are consistent across all financial accounts."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को यह याद दिलाने के लिए करें कि वे सुनिश्चित करें कि उनके KYC दस्तावेज सभी वित्तीय खातों में एक समान हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

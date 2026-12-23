@@ -34,10 +34,6 @@ action_command_hi:  "अपना पैसा निवेश करने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent SEBI warning regarding unlisted securities. Please avoid any platforms not registered with SEBI to ensure your capital remains protected."
-advisor_talking_point_hi: "मैं आपको SEBI की हालिया चेतावनी के बारे में बताना चाहता था। कृपया अनलिस्टेड शेयरों के लिए किसी भी ऐसे प्लेटफॉर्म का उपयोग न करें जो SEBI के साथ पंजीकृत नहीं है, ताकि आपकी पूंजी सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this to reinforce your role as a trusted advisor who guides clients toward regulated, transparent investment avenues."
-advisor_opportunity_hi:   "इसका उपयोग एक विश्वसनीय सलाहकार के रूप में अपनी भूमिका को मजबूत करने के लिए करें, जो ग्राहकों को विनियमित और पारदर्शी निवेश विकल्पों की ओर मार्गदर्शन करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

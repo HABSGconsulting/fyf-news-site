@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent fundraising announcement by SpiceJet. Given the volatility, please ensure your exposure to such turnaround stocks remains within your defined risk limits."
-advisor_talking_point_hi: "मैं SpiceJet की हालिया फंड जुटाने की घोषणा के बारे में बताना चाहता था। बाजार में अस्थिरता को देखते हुए, कृपया सुनिश्चित करें कि ऐसे टर्नअराउंड शेयरों में आपका निवेश आपके जोखिम सीमा के भीतर ही रहे।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss portfolio diversification and the risks of betting on distressed assets with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ पोर्टफोलियो विविधीकरण और संकटग्रस्त संपत्तियों में निवेश के जोखिमों पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

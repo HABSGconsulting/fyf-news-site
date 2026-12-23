@@ -33,10 +33,6 @@ action_command_hi:  "अपना पैसा निवेश करने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that some small finance banks have recently hiked FD rates to 8.70%. If you have maturing FDs, we should review if these offer a better risk-adjusted return for your liquidity bucket."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कुछ स्मॉल फाइनेंस बैंकों ने हाल ही में FD की दरें बढ़ाकर 8.70% कर दी हैं। यदि आपकी कोई FD मैच्योर हो रही है, तो हमें यह देखना चाहिए कि क्या ये दरें आपके लिक्विडिटी बकेट के लिए बेहतर विकल्प हैं।"
-advisor_opportunity_en:   "Use this as a trigger to review your clients' 'safe money' allocation. It is a great time to discuss laddering strategies for those holding large cash balances in savings accounts."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के 'सुरक्षित निवेश' (safe money) आवंटन की समीक्षा करने के अवसर के रूप में उपयोग करें। जो क्लाइंट्स सेविंग अकाउंट में ज्यादा पैसा रखते हैं, उन्हें FD लैडरिंग रणनीति समझाने का यह सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

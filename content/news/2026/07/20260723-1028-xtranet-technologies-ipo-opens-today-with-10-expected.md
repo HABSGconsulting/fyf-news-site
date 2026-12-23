@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Xtranet Technologies IPO is open today. While grey market premiums are visible, please remember they are unofficial indicators."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Xtranet Technologies का IPO आज खुल गया है। हालांकि ग्रे मार्केट प्रीमियम दिख रहा है, लेकिन याद रखें कि यह अनौपचारिक संकेतक है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between listing gains and long-term fundamental value."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को लिस्टिंग गेन्स और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

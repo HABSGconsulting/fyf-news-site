@@ -32,10 +32,6 @@ action_command_hi:  "आने वाली तिमाही नतीजो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm tracking the recent order win for Diamond Power; it highlights the growing demand for infrastructure in the data center space."
-advisor_talking_point_hi: "मैं Diamond Power के हालिया ऑर्डर पर नजर रख रहा हूँ; यह डेटा सेंटर स्पेस में इंफ्रास्ट्रक्चर की बढ़ती मांग को दर्शाता है।"
-advisor_opportunity_en:   "Use this as a case study to explain how infrastructure-linked companies benefit from the digital transformation in India."
-advisor_opportunity_hi:   "इसका उपयोग एक केस स्टडी के रूप में करें कि कैसे भारत में डिजिटल ट्रांसफॉर्मेशन से इंफ्रास्ट्रक्चर से जुड़ी कंपनियों को लाभ होता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

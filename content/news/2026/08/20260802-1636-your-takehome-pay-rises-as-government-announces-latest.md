@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the recent DA hike will increase your monthly liquidity. It is a good time to ensure this surplus is directed toward your long-term goals rather than lifestyle inflation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हाल ही में हुई DA बढ़ोतरी से आपकी मासिक लिक्विडिटी बढ़ेगी। यह सुनिश्चित करने का अच्छा समय है कि इस अतिरिक्त राशि का उपयोग आपकी दीर्घकालिक वित्तीय योजनाओं के लिए हो, न कि केवल खर्चों के लिए।"
-advisor_opportunity_en:   "Use this increase in disposable income to initiate a new SIP or top-up existing investments for clients who are government employees."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स की डिस्पोजेबल इनकम में हुई इस बढ़ोतरी का उपयोग नई SIP शुरू करने या मौजूदा निवेश को बढ़ाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on home loan affordability to help you plan your property purchase without straining your monthly liquidity."
-advisor_talking_point_hi: "मैं आपके साथ होम लोन अफोर्डेबिलिटी पर यह गाइड साझा करना चाहता था, ताकि आप अपनी मासिक लिक्विडिटी पर दबाव डाले बिना प्रॉपर्टी खरीदने की योजना बना सकें।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients looking to buy property to discuss their overall debt-to-income ratio and financial readiness."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ बातचीत शुरू करने के लिए उपयोग करें जो प्रॉपर्टी खरीदने की सोच रहे हैं, ताकि उनके कुल डेट-टू-इनकम रेशियो और वित्तीय तैयारी पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

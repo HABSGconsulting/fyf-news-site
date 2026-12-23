@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट portfolio के duration की स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in bond yields due to oil prices and RBI liquidity changes. It is a good time to ensure your debt allocation matches your risk appetite."
-advisor_talking_point_hi: "मैं आपको तेल की कीमतों और RBI के लिक्विडिटी फैसलों के कारण बॉन्ड यील्ड में आई हालिया अस्थिरता के बारे में बताना चाहता था। यह सुनिश्चित करने का सही समय है कि आपका डेट allocation आपके जोखिम लेने की क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of laddering debt investments to mitigate interest rate risk for your HNI clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने HNI क्लाइंट्स के लिए ब्याज दर जोखिम को कम करने हेतु डेट निवेशों को लैडरिंग (laddering) करने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

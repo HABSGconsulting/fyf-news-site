@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI has taken action against Osiajee Texfab for market manipulation. If you have exposure to this stock, please let me know so we can discuss the next steps."
-advisor_talking_point_hi: "SEBI ने मार्केट मैनिपुलेशन के लिए Osiajee Texfab के खिलाफ कार्रवाई की है। यदि आपके पास यह स्टॉक है, तो कृपया मुझे बताएं ताकि हम अगले कदमों पर चर्चा कर सकें।"
-advisor_opportunity_en:   "Use this as a reminder to clients about the importance of fundamental research and avoiding 'tip-based' trading."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को फंडामेंटल रिसर्च के महत्व और 'टिप-आधारित' ट्रेडिंग से बचने की याद दिलाने के लिए उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "GIFT City इंश्योरेंस प्लान �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the growing interest in GIFT City insurance products. If you are considering these for your portfolio, let's discuss the currency and tax implications."
-advisor_talking_point_hi: "मैं आपको GIFT City इंश्योरेंस प्रोडक्ट्स में बढ़ती रुचि के बारे में बताना चाहता हूँ। यदि आप अपने पोर्टफोलियो के लिए इन पर विचार कर रहे हैं, तो आइए करेंसी और टैक्स के असर पर चर्चा करें।"
-advisor_opportunity_en:   "Use this to position yourself as an expert in cross-border financial planning for your NRI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने NRI क्लाइंट्स के लिए क्रॉस-बॉर्डर फाइनेंशियल प्लानिंग के विशेषज्ञ के रूप में अपनी स्थिति मजबूत करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

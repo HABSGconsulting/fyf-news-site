@@ -36,10 +36,6 @@ action_command_hi:  "अपने रियल एस्टेट पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick comparison on how different real estate investments are taxed. It is worth reviewing your current holdings to ensure your tax efficiency is optimized."
-advisor_talking_point_hi: "मैं आपके साथ रियल एस्टेट निवेश पर लगने वाले टैक्स की तुलना साझा करना चाहता था। अपने पोर्टफोलियो की टैक्स एफिशिएंसी को बेहतर बनाने के लिए इसे एक बार जरूर देखें।"
-advisor_opportunity_en:   "Use this comparison to initiate conversations with clients holding large physical real estate assets about the liquidity and tax benefits of REITs."
-advisor_opportunity_hi:   "इस तुलना का उपयोग उन क्लाइंट्स के साथ चर्चा शुरू करने के लिए करें जिनके पास फिजिकल रियल एस्टेट है, ताकि उन्हें REITs की लिक्विडिटी और टैक्स फायदों के बारे में समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

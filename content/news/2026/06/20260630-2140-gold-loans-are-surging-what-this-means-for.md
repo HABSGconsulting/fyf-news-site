@@ -33,10 +33,6 @@ action_command_hi:  "अपने कर्ज के पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the rapid growth in gold loans highlighted in the latest RBI report. It's a good time to ensure your debt strategy remains balanced and sustainable."
-advisor_talking_point_hi: "मैं RBI की नवीनतम रिपोर्ट में गोल्ड लोन की तेज वृद्धि की ओर आपका ध्यान आकर्षित करना चाहता था। यह सुनिश्चित करने का सही समय है कि आपकी कर्ज रणनीति संतुलित और टिकाऊ बनी रहे।"
-advisor_opportunity_en:   "Use this data to discuss debt consolidation with clients who may be over-leveraged on high-interest gold loans."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ कर्ज समेकन (debt consolidation) पर चर्चा करने के लिए करें जो हाई-इंटरेस्ट गोल्ड लोन के बोझ तले दबे हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

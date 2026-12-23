@@ -34,10 +34,6 @@ action_command_hi:  "4 सितंबर को अपने लेनदेन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up that SBI UPI services will be down on September 4 for maintenance. Please plan your payments to avoid any inconvenience."
-advisor_talking_point_hi: "बस एक छोटी सी जानकारी कि 4 सितंबर को रखरखाव के कारण SBI UPI सेवाएं बंद रहेंगी। कृपया किसी भी असुविधा से बचने के लिए अपने भुगतान की योजना पहले से बना लें।"
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

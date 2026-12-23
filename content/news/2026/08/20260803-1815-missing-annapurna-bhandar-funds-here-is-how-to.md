@@ -33,10 +33,6 @@ action_command_hi:  "अपने रजिस्टर्ड बैंक अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are waiting for your Annapurna Bhandar payment, don't panic. It is a phased release, but do verify your bank KYC."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि यदि आप अपने Annapurna Bhandar भुगतान का इंतजार कर रहे हैं, तो घबराएं नहीं। यह चरणों में जारी किया जा रहा है, लेकिन अपने बैंक KYC को जरूर वेरिफाई कर लें।"
-advisor_opportunity_en:   "Use this to build trust by helping your clients navigate government portal issues and KYC updates."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सरकारी पोर्टल की समस्याओं और KYC अपडेट्स को नेविगेट करने में मदद करके विश्वास बनाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

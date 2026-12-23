@@ -34,10 +34,6 @@ action_command_hi:  "कोई भी नया ट्रेड लेने स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the RBI's positive outlook on GDP and inflation provides a stable macro backdrop for your equity portfolio. We are watching the 24,800 level on Nifty closely for further direction."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI का GDP और inflation पर सकारात्मक रुख आपके इक्विटी पोर्टफोलियो के लिए एक स्थिर आधार प्रदान करता है। हम Nifty के 24,800 के लेवल पर बारीकी से नजर रख रहे हैं।"
-advisor_opportunity_en:   "Use this macro stability to reassure clients about their long-term SIPs and discuss rebalancing if their portfolio is heavily skewed towards sectors that have already outperformed."
-advisor_opportunity_hi:   "इस मैक्रो स्टेबिलिटी का उपयोग क्लाइंट्स को उनके लॉन्ग-टर्म SIP के बारे में आश्वस्त करने के लिए करें, और यदि पोर्टफोलियो उन सेक्टर्स की ओर झुका हुआ है जो पहले ही आउटपरफॉर्म कर चुके हैं, तो रीबैलेंसिंग पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

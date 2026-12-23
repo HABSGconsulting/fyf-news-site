@@ -34,10 +34,6 @@ action_command_hi:  "अपने debt fund portfolio के duration profile �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in the bond market due to RBI's policy stance. We should ensure your debt allocation remains balanced given the current interest rate environment."
-advisor_talking_point_hi: "RBI की हालिया monetary policy के कारण बॉन्ड मार्केट में थोड़ी अस्थिरता है। मैं चाहता हूँ कि हम आपके debt portfolio की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका निवेश सुरक्षित है।"
-advisor_opportunity_en:   "Use this volatility to educate clients on the importance of 'accrual' vs 'duration' strategies in debt funds."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग करके क्लाइंट्स को debt funds में 'accrual' बनाम 'duration' रणनीतियों के महत्व के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

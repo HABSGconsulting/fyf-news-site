@@ -33,10 +33,6 @@ action_command_hi:  "नई जमा राशि खोलने या पु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Shriram Finance has increased their FD rates. If you have maturing deposits, it might be worth reviewing these rates against your current options."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Shriram Finance ने अपनी FD दरों में वृद्धि की है। यदि आपकी कोई FD मैच्योर हो रही है, तो अपने मौजूदा विकल्पों के साथ इन दरों की तुलना करना फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall debt allocation and ensure they are capturing the best available yields."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट के कुल डेट एलोकेशन की समीक्षा करने के लिए करें और सुनिश्चित करें कि उन्हें उपलब्ध सर्वोत्तम यील्ड मिल रही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

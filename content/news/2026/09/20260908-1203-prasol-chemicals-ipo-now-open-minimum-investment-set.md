@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रोकर के माध्यम �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Prasol Chemicals IPO has opened for subscription. If you are considering an application, let's review the RHP together to see if it fits your risk profile."
-advisor_talking_point_hi: "Prasol Chemicals का IPO सब्सक्रिप्शन के लिए खुल गया है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो आइए RHP की समीक्षा करें ताकि यह देखा जा सके कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate new clients on the difference between fresh issue and OFS components in an IPO."
-advisor_opportunity_hi:   "नए क्लाइंट्स को IPO में फ्रेश इश्यू और OFS घटकों के बीच के अंतर के बारे में शिक्षित करने के अवसर के रूप में इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

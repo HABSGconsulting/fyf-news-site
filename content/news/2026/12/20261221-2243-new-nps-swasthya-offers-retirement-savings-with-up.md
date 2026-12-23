@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा हेल्थ इंश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new NPS Swasthya launch, which integrates health insurance with your retirement savings. It is a unique feature worth considering if you are looking to optimize your insurance and pension planning simultaneously."
-advisor_talking_point_hi: "मैं आपको NPS Swasthya के बारे में बताना चाहता था, जो आपकी रिटायरमेंट बचत के साथ हेल्थ इंश्योरेंस को जोड़ता है। यदि आप अपनी इंश्योरेंस और पेंशन प्लानिंग को एक साथ बेहतर बनाना चाहते हैं, तो यह एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this launch to initiate a comprehensive review of your clients' health insurance and retirement corpus, identifying gaps in their current protection strategy."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग अपने क्लाइंट्स के हेल्थ इंश्योरेंस और रिटायरमेंट पोर्टफोलियो की समीक्षा करने के लिए करें, ताकि उनकी सुरक्षा रणनीति में मौजूद कमियों को दूर किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

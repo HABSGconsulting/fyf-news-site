@@ -34,10 +34,6 @@ action_command_hi:  "जांचें कि क्या बैंकिं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in banking stocks following Q2 results. It is a good time to ensure your sector allocation remains balanced."
-advisor_talking_point_hi: "मैं आपको Q2 नतीजों के बाद बैंकिंग शेयरों में हालिया उतार-चढ़ाव के बारे में बताना चाहता हूँ। यह सुनिश्चित करने का अच्छा समय है कि आपका सेक्टर एलोकेशन संतुलित बना रहे।"
-advisor_opportunity_en:   "Reach out to clients to discuss if the current dip in banking stocks offers a buying opportunity for long-term wealth creation."
-advisor_opportunity_hi:   "क्लाइंट्स से बात करें कि क्या बैंकिंग शेयरों में आई यह गिरावट लॉन्ग-टर्म वेल्थ क्रिएशन के लिए खरीदारी का एक अच्छा अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

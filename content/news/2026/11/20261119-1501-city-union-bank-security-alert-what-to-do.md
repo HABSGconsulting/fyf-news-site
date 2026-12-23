@@ -34,10 +34,6 @@ action_command_hi:  "अपने हालिया बैंक स्टे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent security incident at City Union Bank. Please ensure your transaction alerts are active and monitor your account statements closely for any discrepancies."
-advisor_talking_point_hi: "मैं City Union Bank की हालिया सुरक्षा घटना के बारे में आपको सतर्क करना चाहता था। कृपया सुनिश्चित करें कि आपके ट्रांजेक्शन अलर्ट सक्रिय हैं और किसी भी विसंगति के लिए अपने अकाउंट स्टेटमेंट पर बारीकी से नज़र रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss digital hygiene and security best practices with your clients to build trust."
-advisor_opportunity_hi:   "विश्वास बनाने के लिए अपने ग्राहकों के साथ डिजिटल हाइजीन और सुरक्षा के सर्वोत्तम तरीकों पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

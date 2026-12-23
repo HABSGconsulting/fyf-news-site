@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Trent has delivered strong Q1 results, reflecting solid execution in their retail expansion. It is a good time to review if your current allocation to the retail sector remains appropriate."
-advisor_talking_point_hi: "ट्रेंट ने शानदार Q1 नतीजे पेश किए हैं, जो उनके रिटेल विस्तार की सफलता को दर्शाते हैं। यह सही समय है कि आप अपने पोर्टफोलियो में रिटेल सेक्टर के एलोकेशन की समीक्षा करें।"
-advisor_opportunity_en:   "Use this performance to discuss the benefits of sector-specific growth strategies with clients interested in consumption themes."
-advisor_opportunity_hi:   "कंजम्पशन थीम में रुचि रखने वाले क्लाइंट्स के साथ सेक्टर-स्पेसिफिक ग्रोथ स्ट्रेटजी के फायदों पर चर्चा करने के लिए इस परफॉरमेंस का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

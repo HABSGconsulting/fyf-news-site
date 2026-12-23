@@ -36,10 +36,6 @@ action_command_hi:  "अपने फेल हुए ट्रांजैक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this important update regarding UPI transaction failures. It's a great reminder of the consumer protections in place for your digital payments."
-advisor_talking_point_hi: "मैं आपके साथ UPI ट्रांजैक्शन फेल होने से जुड़ा यह महत्वपूर्ण अपडेट साझा करना चाहता था। यह डिजिटल पेमेंट के लिए उपलब्ध उपभोक्ता सुरक्षा नियमों की एक अच्छी जानकारी है।"
-advisor_opportunity_en:   "Use this to educate clients on digital safety and RBI's consumer-centric policies, reinforcing your role as a trusted financial guide."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डिजिटल सुरक्षा और RBI की उपभोक्ता-केंद्रित नीतियों के बारे में शिक्षित करने के लिए करें, जिससे एक भरोसेमंद वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

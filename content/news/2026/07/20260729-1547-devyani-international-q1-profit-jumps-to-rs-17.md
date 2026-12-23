@@ -33,10 +33,6 @@ action_command_hi:  "Sapphire Foods के साथ विलय की प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Devyani International's strong Q1 performance, combined with the Sapphire Foods merger, signals a consolidation phase in the QSR space that could offer long-term value."
-advisor_talking_point_hi: "Devyani International का मजबूत Q1 प्रदर्शन और Sapphire Foods के साथ विलय, QSR सेक्टर में एक कंसोलिडेशन के संकेत हैं जो लंबी अवधि में वैल्यू दे सकता है।"
-advisor_opportunity_en:   "Use this news to discuss the consolidation trend in the Indian QSR sector with clients interested in consumer discretionary stocks."
-advisor_opportunity_hi:   "कंज्यूमर डिस्क्रिशनरी स्टॉक्स में रुचि रखने वाले क्लाइंट्स के साथ भारतीय QSR सेक्टर में कंसोलिडेशन के ट्रेंड पर चर्चा करने के लिए इस खबर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

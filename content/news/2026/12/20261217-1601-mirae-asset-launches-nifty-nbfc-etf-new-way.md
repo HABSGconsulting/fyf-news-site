@@ -34,10 +34,6 @@ action_command_hi:  "NFO में भाग लेने से पहले �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "A new Nifty NBFC ETF is launching. I am reviewing if this adds value to your current sectoral exposure."
-advisor_talking_point_hi: "एक नया Nifty NBFC ETF लॉन्च हो रहा है। मैं समीक्षा कर रहा हूं कि क्या यह आपके वर्तमान सेक्टर एक्सपोजर में कोई मूल्य जोड़ता है।"
-advisor_opportunity_en:   "Use this launch to educate clients on the risks of sectoral concentration and the role of ETFs in tactical asset allocation."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग क्लाइंट्स को सेक्टर कंसंट्रेशन के जोखिमों और टैक्टिकल एसेट एलोकेशन में ETF की भूमिका के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

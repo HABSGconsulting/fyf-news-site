@@ -34,10 +34,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल से अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm advising all my clients to double-check their AIS and TIS statements this year. Even small discrepancies can lead to unnecessary tax notices."
-advisor_talking_point_hi: "मैं अपने सभी क्लाइंट्स को सलाह दे रहा हूं कि इस साल वे अपने AIS और TIS स्टेटमेंट को दोबारा जरूर चेक कर लें। छोटी सी विसंगति भी अनावश्यक इनकम टैक्स नोटिस का कारण बन सकती है।"
-advisor_opportunity_en:   "Offer a 'Tax Reconciliation Service' to help clients verify their AIS/TIS data, strengthening your role as a comprehensive wealth partner."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके AIS/TIS डेटा को वेरिफाई करने में मदद करने के लिए 'टैक्स रिकॉन्सिलिएशन सर्विस' ऑफर करें, जिससे एक व्यापक वेल्थ पार्टनर के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

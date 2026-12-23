@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान पॉलिसी क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that if you are changing jobs, you can port your group health insurance to an individual plan to keep your waiting period credits intact."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि यदि आप नौकरी बदल रहे हैं, तो आप अपनी ग्रुप हेल्थ इंश्योरेंस को इंडिविजुअल प्लान में पोर्ट कर सकते हैं ताकि आपके वेटिंग पीरियड के लाभ सुरक्षित रहें।"
-advisor_opportunity_en:   "Use this to initiate a conversation about comprehensive health coverage planning for clients transitioning between jobs."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ व्यापक हेल्थ कवरेज प्लानिंग पर चर्चा शुरू करने के लिए करें जो नौकरी बदल रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

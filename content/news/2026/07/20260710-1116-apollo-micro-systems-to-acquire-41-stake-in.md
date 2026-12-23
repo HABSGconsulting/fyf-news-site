@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप Premier Explosives के public sharehold
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This acquisition signals consolidation in the defence sector. It's a positive development for the indigenous manufacturing ecosystem."
-advisor_talking_point_hi: "यह अधिग्रहण defence सेक्टर में consolidation का संकेत है। यह स्वदेशी manufacturing ecosystem के लिए एक सकारात्मक विकास है।"
-advisor_opportunity_en:   "Use this to discuss the growth potential of the Indian defence sector with clients interested in thematic equity."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ भारतीय defence सेक्टर की growth potential पर चर्चा करने के लिए करें जो thematic equity में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

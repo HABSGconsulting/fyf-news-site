@@ -32,10 +32,6 @@ action_command_hi:  "रिटायरमेंट प्रक्रिया 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are helping a client with retirement planning, ensure they are aware of the new Bhavishya Portal process for their CGHS benefits."
-advisor_talking_point_hi: "यदि आप किसी क्लाइंट की रिटायरमेंट प्लानिंग में मदद कर रहे हैं, तो सुनिश्चित करें कि उन्हें CGHS लाभों के लिए नए Bhavishya Portal की प्रक्रिया के बारे में जानकारी हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall retirement health and medical insurance coverage."
-advisor_opportunity_hi:   "इसे क्लाइंट की रिटायरमेंट हेल्थ और मेडिकल इंश्योरेंस कवरेज की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

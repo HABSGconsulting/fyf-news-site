@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा मोटर इंश्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the shift to E20 fuel might impact your vehicle's insurance coverage. It's worth checking your policy to ensure you're adequately protected."
-advisor_talking_point_hi: "मैंने गौर किया कि E20 फ्यूल पर शिफ्ट होने से आपकी गाड़ी के इंश्योरेंस कवरेज पर असर पड़ सकता है। यह सुनिश्चित करने के लिए कि आप पूरी तरह सुरक्षित हैं, अपनी पॉलिसी की जांच करना उचित रहेगा।"
-advisor_opportunity_en:   "Proactively reach out to clients with vehicle assets to discuss insurance adequacy, deepening your role as a holistic financial advisor."
-advisor_opportunity_hi:   "वाहन संपत्ति वाले क्लाइंट्स से इंश्योरेंस की पर्याप्तता पर चर्चा करने के लिए सक्रिय रूप से संपर्क करें, जिससे एक समग्र वित्तीय सलाहकार के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

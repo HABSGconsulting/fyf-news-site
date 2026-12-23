@@ -33,10 +33,6 @@ action_command_hi:  "रिटर्न फाइल करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach the filing season, ensure you have your income documentation ready. Let me know if you need clarity on whether you qualify for ITR-4."
-advisor_talking_point_hi: "जैसे-जैसे फाइलिंग का समय नजदीक आ रहा है, सुनिश्चित करें कि आपके पास अपने आय के दस्तावेज तैयार हैं। यदि आपको इस पर स्पष्टता चाहिए कि क्या आप ITR-4 के लिए पात्र हैं, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this to reach out to your business owner clients to offer tax filing assistance or review their presumptive tax eligibility."
-advisor_opportunity_hi:   "अपने व्यावसायिक क्लाइंट्स से संपर्क करने के लिए इसका उपयोग करें और उन्हें टैक्स फाइलिंग में सहायता या उनकी presumptive tax पात्रता की समीक्षा करने का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

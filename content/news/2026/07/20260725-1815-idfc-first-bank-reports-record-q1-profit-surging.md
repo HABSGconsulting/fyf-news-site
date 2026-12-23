@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q1 results from IDFC First Bank. Their record profit growth is a positive sign for the bank's operational efficiency."
-advisor_talking_point_hi: "मैं आपको IDFC First Bank के मजबूत Q1 नतीजों के बारे में बताना चाहता था। उनका रिकॉर्ड मुनाफा बैंक की बेहतर कार्यक्षमता का संकेत है।"
-advisor_opportunity_en:   "Use this performance to discuss the bank's growth trajectory with clients holding the stock in their core portfolio."
-advisor_opportunity_hi:   "इस प्रदर्शन का उपयोग उन क्लाइंट्स के साथ बैंक की ग्रोथ पर चर्चा करने के लिए करें जिनके पोर्टफोलियो में यह शेयर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

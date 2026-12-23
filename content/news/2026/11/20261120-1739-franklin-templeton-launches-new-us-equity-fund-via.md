@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा इंटरनेशनल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new Franklin US Equity NFO via GIFT City as an option for your international allocation. It's a specialized route, so let's discuss if it fits your current risk profile."
-advisor_talking_point_hi: "मैं आपको Franklin US Equity NFO के बारे में बताना चाहता था जो GIFT City के जरिए आया है। यह आपके इंटरनेशनल एलोकेशन के लिए एक विकल्प हो सकता है, आइए चर्चा करें कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this launch to initiate conversations about geographic diversification with clients who have high domestic concentration."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग उन क्लाइंट्स के साथ भौगोलिक विविधता पर चर्चा शुरू करने के लिए करें जिनका पोर्टफोलियो केवल भारतीय बाजारों तक सीमित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

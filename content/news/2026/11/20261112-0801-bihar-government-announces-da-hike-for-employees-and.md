@@ -32,10 +32,6 @@ action_command_hi:  "अपडेट किए गए DA घटक को सत
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent DA hike for Bihar government employees, this is a great time to encourage your clients to increase their SIP contributions."
-advisor_talking_point_hi: "बिहार सरकार के कर्मचारियों के लिए हाल ही में हुई DA बढ़ोतरी के साथ, यह अपने क्लाइंट्स को अपनी SIP कॉन्ट्रिब्यूशन बढ़ाने के लिए प्रोत्साहित करने का एक शानदार समय है।"
-advisor_opportunity_en:   "Reach out to your government employee clients to discuss how they can channel this incremental income into long-term wealth creation."
-advisor_opportunity_hi:   "अपने सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और चर्चा करें कि वे इस अतिरिक्त आय को लंबी अवधि के वेल्थ क्रिएशन में कैसे निवेश कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

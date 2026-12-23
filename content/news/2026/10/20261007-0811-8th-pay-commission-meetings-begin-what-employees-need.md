@@ -33,10 +33,6 @@ action_command_hi:  "अपने भविष्य के मासिक व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission meetings underway, we should keep an eye on potential salary hikes. If your income increases, we can look at optimizing your tax-saving investments."
-advisor_talking_point_hi: "8th Pay Commission की बैठकें शुरू हो चुकी हैं, हमें संभावित वेतन वृद्धि पर नजर रखनी चाहिए। यदि आपकी आय बढ़ती है, तो हम आपके टैक्स-बचत निवेश को बेहतर बनाने पर विचार कर सकते हैं।"
-advisor_opportunity_en:   "Proactively reach out to salaried clients to discuss how a potential salary hike can be channeled into SIPs or NPS for long-term wealth creation."
-advisor_opportunity_hi:   "वेतनभोगी क्लाइंट्स से संपर्क करें और चर्चा करें कि कैसे संभावित वेतन वृद्धि को SIP या NPS में निवेश करके लॉन्ग-टर्म वेल्थ बनाई जा सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

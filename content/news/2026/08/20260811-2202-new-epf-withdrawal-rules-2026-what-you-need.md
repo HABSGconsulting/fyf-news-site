@@ -32,10 +32,6 @@ action_command_hi:  "अपनी इमरजेंसी फंड प्ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to bring the upcoming 2026 EPF withdrawal changes to your attention. We should ensure your emergency fund is sufficient outside of your EPF corpus."
-advisor_talking_point_hi: "मैं आपका ध्यान 2026 में होने वाले EPF निकासी के बदलावों की ओर आकर्षित करना चाहता हूँ। हमें यह सुनिश्चित करना चाहिए कि आपका इमरजेंसी फंड आपके EPF कॉर्पस से अलग पर्याप्त हो।"
-advisor_opportunity_en:   "Use this to emphasize the importance of building a liquid emergency fund (Liquid Funds/Savings) separate from long-term retirement savings."
-advisor_opportunity_hi:   "इसका उपयोग दीर्घकालिक रिटायरमेंट बचत से अलग एक लिक्विड इमरजेंसी फंड (लिक्विड फंड्स/सेविंग्स) बनाने के महत्व पर जोर देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

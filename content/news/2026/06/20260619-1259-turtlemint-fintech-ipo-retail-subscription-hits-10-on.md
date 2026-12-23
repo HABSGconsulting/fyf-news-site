@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Turtlemint IPO has opened with a 10% retail subscription. It's a cautious start, so let's review your risk appetite before considering an application."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Turtlemint IPO में पहले दिन 10% रिटेल सब्सक्रिप्शन देखा गया है। शुरुआत सतर्क रही है, इसलिए आवेदन करने से पहले आइए आपके रिस्क प्रोफाइल की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO opening to discuss the importance of fundamental analysis over grey market sentiment with your clients."
-advisor_opportunity_hi:   "इस IPO के माध्यम से अपने क्लाइंट्स को ग्रे मार्केट सेंटीमेंट के बजाय फंडामेंटल एनालिसिस के महत्व के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

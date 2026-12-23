@@ -35,10 +35,6 @@ action_command_hi:  "आवेदन करने से पहले उन क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With 16 IPOs launching this week, it is easy to get caught in the hype. Let's focus on quality rather than just the number of issues."
-advisor_talking_point_hi: "इस हफ्ते 16 IPO आ रहे हैं, ऐसे में उत्साह में बह जाना आसान है। आइए केवल इश्यू की संख्या के बजाय उनकी क्वालिटी पर ध्यान दें।"
-advisor_opportunity_en:   "Help clients filter these IPOs by providing research-backed insights to avoid speculative bets."
-advisor_opportunity_hi:   "क्लाइंट्स को रिसर्च-आधारित इनसाइट्स प्रदान करके इन IPOs को फिल्टर करने में मदद करें ताकि वे सट्टा लगाने से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

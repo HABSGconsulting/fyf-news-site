@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले UAN पो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that many EPF claims are getting rejected due to simple data mismatches. If you are planning a withdrawal, please ensure your KYC and exit dates are updated on the portal first."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि डेटा में छोटी गलतियों के कारण कई EPF क्लेम रिजेक्ट हो रहे हैं। यदि आप पैसे निकालने की योजना बना रहे हैं, तो कृपया सुनिश्चित करें कि आपकी KYC और exit date पोर्टल पर अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients audit their UAN portal, which builds trust and reinforces your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को उनके UAN पोर्टल को ऑडिट करने में मदद करें, इससे भरोसा बढ़ता है और एक व्यापक वित्तीय सलाहकार के रूप में आपकी भूमिका मजबूत होती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

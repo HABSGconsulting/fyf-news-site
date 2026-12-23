@@ -33,10 +33,6 @@ action_command_hi:  "अपने return का स्टेटस चेक क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder to check your ITR status on the portal to ensure everything is processed correctly. Let me know if you need any help navigating the site."
-advisor_talking_point_hi: "यह सुनिश्चित करने के लिए कि सब कुछ सही ढंग से process हो गया है, portal पर अपना ITR स्टेटस चेक करना न भूलें। यदि आपको साइट का उपयोग करने में कोई सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Offer assistance to clients who are not tech-savvy to build trust and ensure their tax compliance is up to date."
-advisor_opportunity_hi:   "उन ग्राहकों को सहायता प्रदान करें जो तकनीक के साथ सहज नहीं हैं, ताकि विश्वास बढ़े और यह सुनिश्चित हो सके कि उनका tax compliance अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

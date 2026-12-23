@@ -33,10 +33,6 @@ action_command_hi:  "बजट की आधिकारिक घोषणा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government is reviewing capital gains tax structures ahead of the budget. We should keep this in mind when planning your portfolio rebalancing and tax harvesting for this year."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सरकार बजट से पहले कैपिटल गेन्स टैक्स स्ट्रक्चर की समीक्षा कर रही है। इस साल के लिए अपने पोर्टफोलियो को रीबैलेंस करते समय और टैक्स हार्वेस्टिंग की योजना बनाते समय हमें इस बात का ध्यान रखना चाहिए।"
-advisor_opportunity_en:   "Use this news to initiate a portfolio review with clients, emphasizing the importance of tax-efficient investing regardless of potential policy shifts."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ पोर्टफोलियो रिव्यू शुरू करने के लिए करें, और पॉलिसी में संभावित बदलावों से परे टैक्स-एफिशिएंट इन्वेस्टमेंट के महत्व पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

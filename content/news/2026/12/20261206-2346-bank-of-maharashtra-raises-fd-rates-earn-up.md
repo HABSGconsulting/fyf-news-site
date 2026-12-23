@@ -33,10 +33,6 @@ action_command_hi:  "इन नई दरों की तुलना अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed Bank of Maharashtra has revised their FD rates upwards. If you have maturing deposits, it might be a good time to review your reinvestment strategy."
-advisor_talking_point_hi: "मैंने देखा कि Bank of Maharashtra ने अपनी FD दरों में बढ़ोतरी की है। यदि आपकी कोई डिपॉजिट मैच्योर हो रही है, तो अपनी री-इन्वेस्टमेंट रणनीति की समीक्षा करने का यह एक अच्छा समय हो सकता है।"
-advisor_opportunity_en:   "Use this news to reach out to conservative clients and discuss the benefits of laddering their FD investments to capture rising yields."
-advisor_opportunity_hi:   "इस खबर का उपयोग रूढ़िवादी क्लाइंट्स से संपर्क करने और बढ़ती यील्ड का लाभ उठाने के लिए उनकी FD इन्वेस्टमेंट्स की लैडरिंग के फायदों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

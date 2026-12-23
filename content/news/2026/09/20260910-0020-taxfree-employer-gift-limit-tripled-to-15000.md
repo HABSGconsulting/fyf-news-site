@@ -33,10 +33,6 @@ action_command_hi:  "अपनी सैलरी स्ट्रक्चर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update for your tax planning: the tax-free limit for employer gifts has been raised to ₹15,000."
-advisor_talking_point_hi: "आपकी टैक्स प्लानिंग के लिए एक छोटी सी जानकारी: एम्प्लॉयर गिफ्ट्स के लिए टैक्स-फ्री लिमिट को बढ़ाकर ₹15,000 कर दिया गया है।"
-advisor_opportunity_en:   "Use this to initiate a conversation about comprehensive tax planning with your salaried clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने salaried क्लाइंट्स के साथ व्यापक टैक्स प्लानिंग पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

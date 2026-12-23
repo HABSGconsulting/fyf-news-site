@@ -33,10 +33,6 @@ action_command_hi:  "अपनी कॉर्पोरेट स्वास्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing this to ensure you are aware of common pitfalls in health insurance claims. Please keep your documentation thorough for any medical procedures."
-advisor_talking_point_hi: "मैं इसे इसलिए साझा कर रहा हूं ताकि आप स्वास्थ्य बीमा दावों में आने वाली सामान्य समस्याओं के प्रति जागरूक रहें। कृपया किसी भी चिकित्सा प्रक्रिया के लिए अपने दस्तावेज पूरी तरह तैयार रखें।"
-advisor_opportunity_en:   "Use this to offer a comprehensive review of your clients' health insurance coverage, including both corporate and personal policies."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के स्वास्थ्य बीमा कवरेज की व्यापक समीक्षा करने के लिए इसका उपयोग करें, जिसमें कॉर्पोरेट और व्यक्तिगत दोनों पॉलिसियां शामिल हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

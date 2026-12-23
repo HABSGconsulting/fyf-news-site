@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that the Bajaj Auto buyback window opens on July 1. If you hold these shares, please let me know if you intend to participate."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि Bajaj Auto का बायबैक 1 जुलाई से शुरू हो रहा है। यदि आपके पास ये शेयर हैं, तो कृपया मुझे बताएं कि क्या आप इसमें भाग लेना चाहते हैं।"
-advisor_opportunity_en:   "Use this liquidity event to discuss rebalancing the client's portfolio into higher-growth opportunities."
-advisor_opportunity_hi:   "इस लिक्विडिटी इवेंट का उपयोग क्लाइंट के पोर्टफोलियो को बेहतर ग्रोथ अवसरों में रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "आप अपने वित्तीय कार्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update that the bank strike is off. Your banking services will be fully operational this Monday."
-advisor_talking_point_hi: "एक छोटा अपडेट कि बैंक हड़ताल टल गई है। इस सोमवार को आपकी बैंकिंग सेवाएं पूरी तरह से चालू रहेंगी।"
-advisor_opportunity_en:   "Reach out to your clients to ensure they are aware of the operational status and can proceed with their planned financial tasks."
-advisor_opportunity_hi:   "अपने ग्राहकों से संपर्क करें ताकि वे परिचालन स्थिति के बारे में जान सकें और अपने नियोजित वित्तीय कार्यों को पूरा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "CIBIL या अन्य ब्यूरो से अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With rising identity theft cases, I recommend checking your credit report once a quarter. It is a simple way to ensure your financial identity remains secure."
-advisor_talking_point_hi: "आइडेंटिटी थेफ्ट के बढ़ते मामलों को देखते हुए, मैं आपको हर तिमाही अपनी क्रेडिट रिपोर्ट चेक करने की सलाह देता हूं। यह सुनिश्चित करने का एक आसान तरीका है कि आपकी वित्तीय पहचान सुरक्षित रहे।"
-advisor_opportunity_en:   "Offer to help clients understand their credit reports as part of a comprehensive financial health check-up."
-advisor_opportunity_hi:   "क्लाइंट्स को व्यापक वित्तीय स्वास्थ्य जांच के हिस्से के रूप में उनकी क्रेडिट रिपोर्ट समझने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

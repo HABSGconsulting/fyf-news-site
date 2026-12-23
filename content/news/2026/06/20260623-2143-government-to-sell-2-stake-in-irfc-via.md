@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IR
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government is launching an OFS for IRFC this Wednesday. If you have significant exposure to this stock, we should monitor the price movement closely."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार बुधवार से IRFC के लिए OFS ला रही है। यदि आपके पोर्टफोलियो में इस स्टॉक का बड़ा हिस्सा है, तो हमें इसकी कीमतों पर नज़र रखनी चाहिए।"
-advisor_opportunity_en:   "Use this event to rebalance client portfolios if IRFC has become overweight due to recent rallies, or to suggest entry if they were waiting for a dip."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के पोर्टफोलियो को रीबैलेंस करने के लिए करें, यदि हालिया तेजी के कारण IRFC का वेटेज बढ़ गया है, या यदि वे गिरावट का इंतजार कर रहे थे तो प्रवेश का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

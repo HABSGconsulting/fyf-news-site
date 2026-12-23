@@ -35,10 +35,6 @@ action_command_hi:  "तुरंत अपने AIS पोर्टल की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Income Tax department has updated the AIS with foreign asset details for 2022-24. Please check your portal to ensure your past ITR filings align with this data to avoid any potential scrutiny."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Income Tax विभाग ने 2022-24 के लिए विदेशी संपत्ति के विवरण के साथ AIS को अपडेट किया है। कृपया अपने पोर्टल की जांच करें ताकि यह सुनिश्चित हो सके कि आपकी पिछली ITR फाइलिंग इस डेटा के अनुरूप है और आप किसी भी नोटिस से बच सकें।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Tax Health Check' for HNI clients. Offer to reconcile their AIS data with their historical filings to ensure full compliance."
-advisor_opportunity_hi:   "इसे HNI क्लाइंट्स के लिए 'टैक्स हेल्थ चेक' करने के अवसर के रूप में उपयोग करें। उनके AIS डेटा का उनके पिछले ITR के साथ मिलान करने में उनकी मदद करें ताकि पूरी तरह से अनुपालन सुनिश्चित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

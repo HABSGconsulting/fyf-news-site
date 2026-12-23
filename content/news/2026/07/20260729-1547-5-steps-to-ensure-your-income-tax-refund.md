@@ -32,10 +32,6 @@ action_command_hi:  "सबमिट करने से पहले ई-फा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "To ensure your tax refund is processed without issues, please double-check your bank validation and TDS data before we finalize your ITR."
-advisor_talking_point_hi: "आपका इनकम टैक्स रिफंड बिना किसी समस्या के प्रोसेस हो, इसके लिए कृपया ITR फाइल करने से पहले अपना बैंक वैलिडेशन और TDS डेटा जरूर चेक कर लें।"
-advisor_opportunity_en:   "Use this checklist as a value-add service to help clients avoid common filing errors."
-advisor_opportunity_hi:   "इस चेकलिस्ट का उपयोग एक वैल्यू-ऐड सर्विस के रूप में करें ताकि क्लाइंट्स को फाइलिंग की सामान्य गलतियों से बचाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

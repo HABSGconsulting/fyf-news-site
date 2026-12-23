@@ -34,10 +34,6 @@ action_command_hi:  "ITR सबमिट करने से पहले इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that you have the flexibility to choose the most tax-efficient regime while filing your ITR, even if your employer deducted TDS based on a different one. Let's review your tax computation to ensure you aren't overpaying."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि ITR फाइल करते समय आपके पास सबसे टैक्स-एफिशिएंट रिजीम चुनने की सुविधा है, भले ही आपके एम्प्लॉयर ने TDS किसी और रिजीम के हिसाब से काटा हो। आइए आपकी टैक्स गणना की समीक्षा करें ताकि आप अतिरिक्त टैक्स न भरें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a tax-planning review for your clients, helping them compare the old and new regimes to optimize their tax outflow."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ टैक्स-प्लानिंग रिव्यू करने के एक अवसर के रूप में उपयोग करें, जिससे उन्हें पुराने और नए टैक्स रिजीम की तुलना करने और टैक्स बचाने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

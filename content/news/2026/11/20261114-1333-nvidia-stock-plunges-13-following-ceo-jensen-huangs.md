@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में US tech के concentrati
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Nvidia following the CEO's departure. It is a good time to review if your US tech exposure remains within your risk tolerance."
-advisor_talking_point_hi: "मैं आपको Nvidia में हालिया अस्थिरता के बारे में बताना चाहता था। यह सही समय है यह देखने का कि क्या आपका US tech exposure अभी भी आपकी risk tolerance के दायरे में है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of geographic and sectoral diversification with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ geographic और sectoral diversification के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

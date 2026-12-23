@@ -35,10 +35,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is moving toward a unified view of your financial life by adding insurance to your CAS. It's a great step toward simplified portfolio tracking."
-advisor_talking_point_hi: "SEBI आपके CAS में इंश्योरेंस को जोड़कर आपके वित्तीय जीवन का एक एकीकृत दृश्य प्रदान करने की दिशा में बढ़ रहा है। यह पोर्टफोलियो ट्रैकिंग को आसान बनाने की दिशा में एक बड़ा कदम है।"
-advisor_opportunity_en:   "Use this to initiate a 'financial health check' with clients, ensuring all their assets are mapped correctly under one umbrella."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ 'वित्तीय स्वास्थ्य जांच' शुरू करने के लिए करें, यह सुनिश्चित करते हुए कि उनकी सभी संपत्तियां एक ही अंब्रेला के तहत सही ढंग से मैप की गई हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

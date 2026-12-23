@@ -34,10 +34,6 @@ action_command_hi:  "भविष्य में अपने परिवा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing this guide on EPF death claims as it is a critical piece of financial planning. Please ensure your nominee details are current."
-advisor_talking_point_hi: "मैं EPF डेथ क्लेम पर यह गाइड साझा कर रहा हूं क्योंकि यह वित्तीय नियोजन का एक महत्वपूर्ण हिस्सा है। कृपया सुनिश्चित करें कि आपके नॉमिनी विवरण अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'nomination audit' for all your clients' financial accounts."
-advisor_opportunity_hi:   "अपने सभी ग्राहकों के वित्तीय खातों के लिए 'नॉमिनेशन ऑडिट' करने के लिए इसे एक ट्रिगर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "बाजार की अल्पकालिक अस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio—retail SIP inflows hit a record high in September. It confirms that long-term investors remain committed to their goals despite market noise."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—सितंबर में रिटेल SIP निवेश रिकॉर्ड स्तर पर पहुंच गया है। यह पुष्टि करता है कि लंबी अवधि के निवेशक बाजार के शोर के बावजूद अपने लक्ष्यों के प्रति प्रतिबद्ध हैं।"
-advisor_opportunity_en:   "Use this data to reinforce the 'stay invested' message with clients who are worried about market volatility."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ 'निवेशित बने रहने' के संदेश को मजबूत करने के लिए करें जो बाजार की अस्थिरता को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

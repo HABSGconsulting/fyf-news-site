@@ -33,10 +33,6 @@ action_command_hi:  "अपनी टैक्स फाइलिंग की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As we approach the tax season, I wanted to remind you that choosing the right professional for your ITR is crucial for compliance."
-advisor_talking_point_hi: "जैसे-जैसे टैक्स सीजन नजदीक आ रहा है, मैं आपको याद दिलाना चाहता था कि अनुपालन के लिए सही पेशेवर का चुनाव करना बहुत महत्वपूर्ण है।"
-advisor_opportunity_en:   "Offer to coordinate with the client's CA or tax consultant to ensure their investment data is accurately reflected in their ITR."
-advisor_opportunity_hi:   "क्लाइंट के CA या टैक्स सलाहकार के साथ समन्वय करने की पेशकश करें ताकि यह सुनिश्चित हो सके कि उनका निवेश डेटा उनके ITR में सही ढंग से दर्ज हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

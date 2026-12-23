@@ -32,10 +32,6 @@ action_command_hi:  "45 दिनों के बाद अपनी नवी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you've recently closed a loan, don't worry if your score hasn't jumped immediately; it takes about 45 days for the bureaus to reflect the change."
-advisor_talking_point_hi: "यदि आपने हाल ही में कोई लोन बंद किया है, तो चिंता न करें यदि आपका क्रेडिट स्कोर तुरंत नहीं बढ़ा है; ब्यूरो को बदलाव अपडेट करने में लगभग 45 दिन लगते हैं।"
-advisor_opportunity_en:   "Offer to help clients pull their credit reports as a value-add service to build trust."
-advisor_opportunity_hi:   "विश्वास बनाने के लिए क्लाइंट्स को उनकी क्रेडिट रिपोर्ट निकालने में मदद करने की पेशकश करें, यह एक वैल्यू-ऐड सर्विस है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

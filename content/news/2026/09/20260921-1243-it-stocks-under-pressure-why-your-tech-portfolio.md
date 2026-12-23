@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो का र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in IT stocks due to US visa policy changes. It is a good time to check if your portfolio's IT exposure is still within your risk appetite."
-advisor_talking_point_hi: "मैं आपको IT शेयरों में हालिया उतार-चढ़ाव के बारे में बताना चाहता था, जो US वीजा नीति में बदलाव के कारण है। यह सही समय है कि आप अपने पोर्टफोलियो में IT सेक्टर के एक्सपोजर को चेक कर लें।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification with your clients."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग अपने क्लाइंट्स के साथ सेक्टर डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

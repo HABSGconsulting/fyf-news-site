@@ -32,10 +32,6 @@ action_command_hi:  "अपनी सैलरी स्लिप या एच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that festive cash bonuses are fully taxable, unlike gift vouchers which have a ₹15,000 exemption limit. Please keep this in mind for your tax planning."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता था कि फेस्टिव कैश बोनस पूरी तरह से टैक्सेबल होते हैं, जबकि गिफ्ट वाउचर पर ₹15,000 तक की छूट मिलती है। अपनी टैक्स प्लानिंग करते समय इसे ध्यान में रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall tax-saving investments before the financial year ends."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के साथ वित्तीय वर्ष के अंत से पहले उनके टैक्स-सेविंग निवेशों की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

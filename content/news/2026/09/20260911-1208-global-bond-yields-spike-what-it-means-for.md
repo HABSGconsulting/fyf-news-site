@@ -34,10 +34,6 @@ action_command_hi:  "अपने एसेट एलोकेशन को ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent global bond yield surge. It is causing some market noise, but our long-term strategy remains intact."
-advisor_talking_point_hi: "मैं आपको ग्लोबल बॉन्ड यील्ड में आई हालिया तेजी के बारे में बताना चाहता था। इससे बाजार में थोड़ी हलचल है, लेकिन हमारी लॉन्ग-टर्म रणनीति बिल्कुल सही है।"
-advisor_opportunity_en:   "Use this to reinforce the importance of a diversified portfolio and the danger of reacting to short-term macro noise."
-advisor_opportunity_hi:   "इसका उपयोग एक विविधीकृत पोर्टफोलियो के महत्व और शॉर्ट-टर्म मैक्रो शोर पर प्रतिक्रिया देने के खतरों को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

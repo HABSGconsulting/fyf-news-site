@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Q1 earnings have come in stronger than expected with 22% revenue growth. This confirms that the underlying corporate fundamentals remain robust despite some margin pressure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Q1 के नतीजे उम्मीद से बेहतर रहे हैं और रेवेन्यू में 22% की ग्रोथ देखी गई है। यह दर्शाता है कि मार्जिन के दबाव के बावजूद कॉर्पोरेट फंडामेंटल्स मजबूत बने हुए हैं।"
-advisor_opportunity_en:   "Use this data to reassure clients concerned about market volatility that corporate India is growing."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स को आश्वस्त करने के लिए करें जो बाजार की अस्थिरता को लेकर चिंतित हैं, कि कॉर्पोरेट इंडिया का विकास जारी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अक्टूबर में अपने बैंक �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your fixed income portfolio—RBI is bringing more transparency to FD rates in Small Finance Banks starting October. I will keep an eye on your holdings to ensure you benefit."
-advisor_talking_point_hi: "आपके फिक्स्ड इनकम पोर्टफोलियो के लिए अच्छी खबर है—RBI अक्टूबर से स्मॉल फाइनेंस बैंकों में FD दरों में अधिक पारदर्शिता ला रहा है। मैं आपकी होल्डिंग्स पर नजर रखूंगा ताकि आपको इसका लाभ मिल सके।"
-advisor_opportunity_en:   "Proactively reach out to clients with SFB deposits to review their yield and compare against other liquid instruments."
-advisor_opportunity_hi:   "SFB डिपॉजिट वाले क्लाइंट्स से संपर्क करें और उनकी यील्ड की समीक्षा करके अन्य लिक्विड इंस्ट्रूमेंट्स के साथ तुलना करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

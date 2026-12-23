@@ -34,10 +34,6 @@ action_command_hi:  "अपने विदेशी बैंक स्टे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that if you hold any foreign stocks or bank accounts, we must ensure Schedule FA is accurately filled in your ITR. It is better to be transparent to avoid any scrutiny under the Black Money Act."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आपके पास कोई विदेशी शेयर या बैंक खाते हैं, तो हमें यह सुनिश्चित करना होगा कि आपके ITR में Schedule FA सही ढंग से भरा गया हो। Black Money Act के तहत किसी भी जांच से बचने के लिए पारदर्शिता बरतना बेहतर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's global asset holdings and ensure their tax compliance is up to date."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट की वैश्विक संपत्ति होल्डिंग्स की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनका टैक्स अनुपालन अपडेट है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

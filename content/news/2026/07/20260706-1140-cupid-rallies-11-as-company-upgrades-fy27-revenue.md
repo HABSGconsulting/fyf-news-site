@@ -32,10 +32,6 @@ action_command_hi:  "हालिया तेजी के बाद अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Cupid's recent rally is backed by a positive revision in their FY27 guidance. It's a good time to check if your position size is still aligned with your original investment thesis."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Cupid में हालिया तेजी उनके FY27 गाइडेंस में सुधार के कारण है। यह देखने का सही समय है कि क्या आपकी होल्डिंग अभी भी आपके निवेश के लक्ष्य के अनुरूप है।"
-advisor_opportunity_en:   "Use this momentum to discuss profit-booking strategies with clients who have seen significant gains in small-cap holdings."
-advisor_opportunity_hi:   "इस तेजी का उपयोग उन क्लाइंट्स के साथ प्रॉफिट-बुकिंग रणनीतियों पर चर्चा करने के लिए करें जिन्होंने स्मॉल-कैप होल्डिंग्स में अच्छा मुनाफा देखा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

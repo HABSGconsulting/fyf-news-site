@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको केवल तीसरे पक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling, which provides strong protection if you ever face a tax notice based on third-party evidence. It confirms that the department must provide independent proof, not just loose documents."
-advisor_talking_point_hi: "मैं आपको ITAT के इस हालिया फैसले के बारे में बताना चाहता था, जो आपको तीसरे पक्ष के सबूतों के आधार पर मिलने वाले टैक्स नोटिस से सुरक्षा देता है। यह स्पष्ट करता है कि विभाग को केवल कागजों के बजाय स्वतंत्र सबूत देने होंगे।"
-advisor_opportunity_en:   "Use this to reassure clients who are anxious about tax scrutiny and offer a review of their documentation processes to ensure they are audit-ready."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को आश्वस्त करने के लिए करें जो टैक्स स्क्रूटनी को लेकर चिंतित हैं, और उन्हें ऑडिट के लिए तैयार रहने हेतु उनके डॉक्यूमेंटेशन प्रोसेस की समीक्षा करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "टैक्स में संभावित बदल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this SBI report regarding the potential fiscal impact of abolishing LTCG, which suggests it might be more feasible than previously thought."
-advisor_talking_point_hi: "मैं आपके साथ LTCG को खत्म करने के संभावित वित्तीय प्रभाव पर यह SBI रिपोर्ट साझा करना चाहता था, जो बताता है कि यह पहले की तुलना में अधिक संभव हो सकता है।"
-advisor_opportunity_en:   "Use this to reinforce the benefits of long-term holding periods with clients who are currently concerned about tax drag."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ लॉन्ग-टर्म होल्डिंग के फायदों को समझाने के लिए करें जो वर्तमान में टैक्स के बोझ को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

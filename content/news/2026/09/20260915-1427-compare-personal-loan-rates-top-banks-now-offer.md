@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कम स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that personal loan rates are currently competitive at 8.90%. If you are considering debt for any planned expenses, let's review your cash flow first to ensure it fits your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि पर्सनल लोन की दरें अभी 8.90% पर प्रतिस्पर्धी हैं। यदि आप किसी नियोजित खर्च के लिए कर्ज लेने पर विचार कर रहे हैं, तो आइए पहले आपके कैश फ्लो की समीक्षा करें ताकि यह आपके दीर्घकालिक लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this data to initiate a 'debt health check' with clients, helping them consolidate high-interest debt or plan for upcoming liquidity needs."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स के साथ 'डेट हेल्थ चेक' शुरू करने के लिए करें, जिससे उन्हें उच्च-ब्याज वाले कर्ज को समेकित करने या आगामी तरलता आवश्यकताओं की योजना बनाने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

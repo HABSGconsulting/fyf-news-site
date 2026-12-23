@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान निवेश रण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this SEBI proposal regarding tax-free switching. It could significantly improve our ability to rebalance your portfolio efficiently once implemented."
-advisor_talking_point_hi: "मैं आपको SEBI के टैक्स-फ्री स्विचिंग प्रस्ताव के बारे में बताना चाहता था। यदि यह लागू होता है, तो हम आपके पोर्टफोलियो को और अधिक कुशलता से रीबैलेंस कर पाएंगे।"
-advisor_opportunity_en:   "Use this to discuss the importance of periodic portfolio rebalancing with clients who have been hesitant due to tax implications."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ समय-समय पर पोर्टफोलियो रीबैलेंसिंग के महत्व पर चर्चा करने के लिए करें, जो टैक्स के डर से ऐसा करने में हिचकिचाते थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

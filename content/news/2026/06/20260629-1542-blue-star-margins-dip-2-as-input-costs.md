@@ -33,10 +33,6 @@ action_command_hi:  "कंज्यूमर ड्यूरेबल्स स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Blue Star has reported a 2% margin dip due to rising costs. While the long-term data centre strategy is promising, we should keep a close watch on their next few quarters."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि लागत बढ़ने के कारण Blue Star के मार्जिन में 2% की गिरावट आई है। हालांकि डेटा सेंटर की लॉन्ग-टर्म रणनीति अच्छी है, लेकिन हमें अगली कुछ तिमाहियों पर बारीकी से नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to rebalance sector exposure if the client is over-allocated to consumer durables."
-advisor_opportunity_hi:   "यदि क्लाइंट का कंज्यूमर ड्यूरेबल्स सेक्टर में बहुत अधिक निवेश है, तो इसे पोर्टफोलियो को रीबैलेंस करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

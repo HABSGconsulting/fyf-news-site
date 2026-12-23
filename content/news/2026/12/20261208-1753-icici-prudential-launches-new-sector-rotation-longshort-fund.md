@@ -33,10 +33,6 @@ action_command_hi:  "पूंजी निवेश करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "ICICI Prudential has launched a new sector rotation long-short fund. It's a specialized product, so let's discuss if it aligns with your current risk appetite before considering an allocation."
-advisor_talking_point_hi: "ICICI Prudential ने एक नया सेक्टर रोटेशन लॉन्ग-शॉर्ट फंड लॉन्च किया है। यह एक विशेष प्रोडक्ट है, इसलिए निवेश पर विचार करने से पहले आइए चर्चा करें कि क्या यह आपके मौजूदा रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this launch to educate clients on how long-short strategies can hedge portfolio volatility during uncertain market cycles."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि कैसे लॉन्ग-शॉर्ट रणनीतियाँ अनिश्चित बाजार चक्रों के दौरान पोर्टफोलियो की अस्थिरता को कम कर सकती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

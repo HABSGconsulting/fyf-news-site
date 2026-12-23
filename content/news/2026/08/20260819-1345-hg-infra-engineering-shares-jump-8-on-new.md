@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य की कमाई पर इस नए
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "HG Infra Engineering has secured a new order from REC, which is a positive sign for their order book and revenue visibility."
-advisor_talking_point_hi: "HG Infra Engineering ने REC से एक नया ऑर्डर हासिल किया है, जो उनकी ऑर्डर बुक और रेवेन्यू विजिबिलिटी के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this to review the infrastructure portfolio of clients and discuss the importance of order book quality in construction firms."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के इंफ्रास्ट्रक्चर पोर्टफोलियो की समीक्षा करने और निर्माण कंपनियों में ऑर्डर बुक की गुणवत्ता के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

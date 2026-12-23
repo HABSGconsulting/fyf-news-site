@@ -34,10 +34,6 @@ action_command_hi:  "घबराहट में बिकवाली न क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent market dip due to geopolitical news. While volatility is high, remember that your long-term investment thesis remains unchanged."
-advisor_talking_point_hi: "मैं आपको भू-राजनीतिक खबरों के कारण बाजार में आई हालिया गिरावट के बारे में बताना चाहता हूँ। हालांकि वोलेटिलिटी अधिक है, लेकिन याद रखें कि आपका लॉन्ग-टर्म निवेश का लक्ष्य वही है।"
-advisor_opportunity_en:   "Reach out to clients who are prone to panic-selling to reinforce the importance of staying invested during geopolitical shocks."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जो घबराहट में बिकवाली कर सकते हैं, ताकि उन्हें भू-राजनीतिक झटकों के दौरान निवेशित रहने का महत्व समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

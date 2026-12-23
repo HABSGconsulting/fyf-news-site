@@ -34,10 +34,6 @@ action_command_hi:  "टैक्स नोटिस से बचने के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to ensure your ITR matches your AIS data, specifically regarding bank interest and LTCG, to avoid any unnecessary tax notices."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप यह सुनिश्चित करें कि आपका ITR आपके AIS डेटा से मेल खाता हो, विशेष रूप से बैंक ब्याज और LTCG के संबंध में, ताकि किसी भी अनावश्यक टैक्स नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review their capital gains statement for accuracy."
-advisor_opportunity_hi:   "इसका उपयोग टैक्स फाइलिंग में सहायता प्रदान करने या उनके कैपिटल गेन्स स्टेटमेंट की सटीकता की समीक्षा करने के लिए एक अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

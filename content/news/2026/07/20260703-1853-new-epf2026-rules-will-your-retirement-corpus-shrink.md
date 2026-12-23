@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटायरमेंट फंड म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to discuss the potential impact of the proposed EPF-2026 rules on your retirement planning. If the contribution cap is implemented, we may need to adjust your SIPs to bridge the gap."
-advisor_talking_point_hi: "मैं आपके रिटायरमेंट प्लानिंग पर प्रस्तावित EPF-2026 नियमों के संभावित प्रभाव के बारे में चर्चा करना चाहता था। यदि योगदान की सीमा लागू होती है, तो हमें उस अंतर को भरने के लिए आपकी SIP को एडजस्ट करना पड़ सकता है।"
-advisor_opportunity_en:   "Use this to initiate a retirement planning review and pivot clients toward tax-efficient equity or debt mutual funds to compensate for the EPF cap."
-advisor_opportunity_hi:   "इसका उपयोग रिटायरमेंट प्लानिंग की समीक्षा शुरू करने और क्लाइंट्स को EPF कैप की भरपाई के लिए टैक्स-एफिशिएंट इक्विटी या डेट mutual fund की ओर मोड़ने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

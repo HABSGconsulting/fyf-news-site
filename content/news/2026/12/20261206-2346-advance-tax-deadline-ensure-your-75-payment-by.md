@@ -33,10 +33,6 @@ action_command_hi:  "वर्ष के लिए अपनी आय का �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that the December 15 deadline for your third instalment of advance tax is approaching. Please ensure your calculations are updated to avoid any interest penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि एडवांस टैक्स की तीसरी किस्त के लिए 15 दिसंबर की समय सीमा नजदीक है। कृपया सुनिश्चित करें कि आपकी गणना अपडेटेड है ताकि किसी भी तरह के ब्याज जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's annual income projections and offer tax planning services for the remainder of the financial year."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की वार्षिक आय के अनुमानों की समीक्षा करने और वित्तीय वर्ष के शेष भाग के लिए टैक्स प्लानिंग सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

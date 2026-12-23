@@ -34,10 +34,6 @@ action_command_hi:  "नया फंड जोड़ने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "TRUST Mutual Fund has launched a new Balanced Advantage Fund. I am reviewing the scheme's mandate to see if it adds value to your current asset allocation."
-advisor_talking_point_hi: "TRUST Mutual Fund ने एक नया Balanced Advantage Fund लॉन्च किया है। मैं इस स्कीम के मैंडेट की समीक्षा कर रहा हूँ ताकि देख सकूँ कि क्या यह आपके पोर्टफोलियो के लिए फायदेमंद है।"
-advisor_opportunity_en:   "Use this launch to discuss the benefits of dynamic asset allocation with clients who are worried about market volatility."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग उन क्लाइंट्स के साथ डायनामिक एसेट एलोकेशन के फायदों पर चर्चा करने के लिए करें जो बाजार की अस्थिरता को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

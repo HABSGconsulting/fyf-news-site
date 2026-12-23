@@ -33,10 +33,6 @@ action_command_hi:  "Reliance Industries में अपने मौजूद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Jio IPO news is gaining traction. We will wait for the official RHP to assess if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको Jio IPO की खबरों के बारे में बताना चाहता था। हम आधिकारिक RHP आने का इंतज़ार करेंगे ताकि यह देख सकें कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review client portfolios for over-concentration in the telecom sector."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के पोर्टफोलियो में टेलीकॉम सेक्टर के ओवर-कॉन्सेंट्रेशन की समीक्षा करने के लिए एक चर्चा के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

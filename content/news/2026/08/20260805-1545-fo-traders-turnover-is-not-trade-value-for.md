@@ -33,10 +33,6 @@ action_command_hi:  "अपने ITR-3 फाइलिंग को अंत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've noticed some confusion regarding F&O turnover calculation for tax purposes. Please ensure your turnover is calculated based on the sum of absolute profit and loss, not the total trade value, to avoid audit risks."
-advisor_talking_point_hi: "मैंने टैक्स उद्देश्यों के लिए F&O टर्नओवर गणना के संबंध में कुछ भ्रम देखा है। कृपया सुनिश्चित करें कि आपका टर्नओवर कुल ट्रेड वैल्यू के बजाय लाभ और हानि के पूर्ण योग के आधार पर गणना किया गया है, ताकि ऑडिट जोखिमों से बचा जा सके।"
-advisor_opportunity_en:   "Offer a specialized tax-filing service for active traders to ensure their F&O turnover and audit requirements are handled correctly."
-advisor_opportunity_hi:   "सक्रिय ट्रेडर्स के लिए एक विशेष टैक्स-फाइलिंग सेवा प्रदान करें ताकि यह सुनिश्चित हो सके कि उनके F&O टर्नओवर और ऑडिट आवश्यकताओं को सही ढंग से संभाला गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

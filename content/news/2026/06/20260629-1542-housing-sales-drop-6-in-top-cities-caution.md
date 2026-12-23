@@ -33,10 +33,6 @@ action_command_hi:  "अपने रियल एस्टेट पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm monitoring the recent data showing a 6% dip in housing sales. It's a good time to review our real estate exposure to ensure it aligns with your risk appetite."
-advisor_talking_point_hi: "मैं हाउसिंग सेल्स में आई 6% की गिरावट के आंकड़ों पर नजर रख रहा हूँ। यह हमारे रियल एस्टेट एक्सपोजर की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Discuss the risks of over-concentration in real estate stocks and suggest diversifying into other sectors."
-advisor_opportunity_hi:   "रियल एस्टेट शेयरों में अत्यधिक निवेश के जोखिमों पर चर्चा करें और अन्य क्षेत्रों में विविधीकरण (diversification) का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

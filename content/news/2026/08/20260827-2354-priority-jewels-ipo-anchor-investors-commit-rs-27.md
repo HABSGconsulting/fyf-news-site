@@ -34,10 +34,6 @@ action_command_hi:  "निवेश करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Priority Jewels IPO has completed its anchor round. If you are tracking SME IPOs, let's review the financials before the subscription opens on August 28."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Priority Jewels IPO का एंकर राउंड पूरा हो गया है। यदि आप SME IPO पर नजर रख रहे हैं, तो 28 अगस्त को सब्सक्रिप्शन खुलने से पहले आइए इसके फाइनेंशियल्स की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on the risks and rewards of SME IPOs compared to mainboard listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को मेनबोर्ड लिस्टिंग की तुलना में SME IPO के जोखिमों और फायदों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

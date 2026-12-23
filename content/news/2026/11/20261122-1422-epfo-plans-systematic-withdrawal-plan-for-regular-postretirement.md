@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान रिटायरमे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The government is proposing an SWP for EPFO, which is a great step for retirement cash flow. Let's review your current retirement plan to see how this might fit in once implemented."
-advisor_talking_point_hi: "सरकार EPFO के लिए SWP का प्रस्ताव रख रही है, जो रिटायरमेंट के दौरान कैश फ्लो के लिए एक बेहतरीन कदम है। आइए आपकी वर्तमान रिटायरमेंट योजना की समीक्षा करें ताकि यह देख सकें कि लागू होने पर यह कैसे फिट हो सकती है।"
-advisor_opportunity_en:   "Use this to initiate comprehensive retirement planning conversations with clients, focusing on the importance of cash-flow management."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ व्यापक रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के लिए करें, जिसमें कैश-फ्लो प्रबंधन के महत्व पर ध्यान केंद्रित किया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

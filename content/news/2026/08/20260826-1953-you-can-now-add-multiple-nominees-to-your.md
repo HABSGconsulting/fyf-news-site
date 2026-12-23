@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा बैंक खातो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that you can now add multiple nominees to your bank accounts following the recent amendment. It is a great time to review your estate planning documents."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हालिया संशोधन के बाद अब आप अपने बैंक खातों में एक से अधिक नॉमिनी जोड़ सकते हैं। यह अपनी एस्टेट प्लानिंग दस्तावेजों की समीक्षा करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this update to initiate a conversation about comprehensive estate planning and the importance of having a valid will alongside bank nominations."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग व्यापक एस्टेट प्लानिंग और बैंक नॉमिनेशन के साथ-साथ एक वैध वसीयत (Will) होने के महत्व पर बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

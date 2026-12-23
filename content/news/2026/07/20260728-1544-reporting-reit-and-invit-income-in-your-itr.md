@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रोकर या डिपॉजि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check your tax statement for any REIT or InvIT income before we finalize your ITR filing. Getting the classification right is key to avoiding any unnecessary tax notices."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि अपना ITR फाइल करने से पहले REIT या InvIT से हुई किसी भी आय के लिए अपना टैक्स स्टेटमेंट जरूर चेक कर लें। टैक्स नोटिस से बचने के लिए आय का सही वर्गीकरण बहुत जरूरी है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer ITR filing assistance to clients holding alternative assets, reinforcing your role as a comprehensive wealth manager."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स को ITR फाइलिंग में सहायता देने के अवसर के रूप में उपयोग करें जिनके पास अल्टरनेटिव एसेट्स हैं, ताकि एक व्यापक वेल्थ मैनेजर के रूप में आपकी भूमिका और मजबूत हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

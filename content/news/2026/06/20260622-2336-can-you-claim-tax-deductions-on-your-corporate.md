@@ -33,10 +33,6 @@ action_command_hi:  "अपने Form 16 और वेतन संरचना
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify a common query regarding Section 80D deductions for corporate health insurance. Remember, you can only claim a deduction if you personally contribute to the premium, not if it's fully employer-funded."
-advisor_talking_point_hi: "मैं Section 80D के तहत कॉर्पोरेट हेल्थ इंश्योरेंस पर टैक्स छूट को लेकर एक सामान्य शंका स्पष्ट करना चाहता था। ध्यान रखें, आप केवल तभी छूट का दावा कर सकते हैं यदि आप स्वयं प्रीमियम का भुगतान करते हैं, न कि तब जब यह पूरी तरह से नियोक्ता द्वारा दिया जाता है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' total health insurance coverage and suggest a personal top-up policy to maximize their 80D tax benefits."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के हेल्थ इंश्योरेंस कवरेज की समीक्षा करने और उनके 80D टैक्स लाभों को अधिकतम करने के लिए एक व्यक्तिगत टॉप-अप पॉलिसी का सुझाव देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "इन कॉर्पोरेट एक्शन का �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several stocks in your portfolio are turning ex-date this week for dividends and bonuses. It is a good time to review your holdings to ensure you are capturing these corporate actions."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि आपके पोर्टफोलियो के कुछ शेयरों में इस सप्ताह डिविडेंड और बोनस के लिए एक्स-डेट है। यह सुनिश्चित करने के लिए कि आप इन कॉर्पोरेट एक्शन का लाभ उठा सकें, अपने पोर्टफोलियो की समीक्षा करना एक अच्छा विचार है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's equity portfolio and discuss reinvestment strategies for the dividend payouts."
-advisor_opportunity_hi:   "इसे क्लाइंट के इक्विटी पोर्टफोलियो की समीक्षा करने और डिविडेंड से मिलने वाली राशि को फिर से निवेश करने की रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

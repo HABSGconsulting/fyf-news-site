@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Millworks Tech IPO anchor book is now set, which often signals institutional confidence. If you're considering this for your portfolio, let's review the valuation against your risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Millworks Tech IPO का एंकर बुक अब तय हो गया है, जो अक्सर संस्थागत निवेशकों के भरोसे को दर्शाता है। यदि आप इसे अपने पोर्टफोलियो के लिए देख रहे हैं, तो आइए आपके जोखिम लेने की क्षमता के अनुसार इसके वैल्यूएशन की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss IPO allocation strategies with clients who have a high-risk appetite."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ IPO आवंटन रणनीतियों पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें जिनकी जोखिम लेने की क्षमता अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

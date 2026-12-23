@@ -33,10 +33,6 @@ action_command_hi:  "जरूरी ट्रांजेक्शन के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that if you are based in Gangtok, bank branches are closed today for a regional holiday. Please plan any physical banking visits for tomorrow."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप गंगटोक में हैं, तो क्षेत्रीय त्योहार के कारण आज बैंक शाखाएं बंद हैं। कृपया अपनी फिजिकल बैंकिंग विजिट को कल के लिए प्लान करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to encourage clients to shift from physical branch dependency to digital banking channels for better convenience."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को बेहतर सुविधा के लिए फिजिकल ब्रांच पर निर्भरता कम करके डिजिटल बैंकिंग चैनलों को अपनाने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "देखें कि करेंसी की स्थ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The RBI's recent interventions have successfully stabilized the rupee. This is a positive sign for macro stability in your equity portfolio."
-advisor_talking_point_hi: "RBI के हालिया हस्तक्षेपों ने रुपये को सफलतापूर्वक स्थिर किया है। यह आपके इक्विटी पोर्टफोलियो के लिए मैक्रो स्थिरता का एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Discuss the impact of currency stability on inflation and corporate margins with your clients during your next portfolio review."
-advisor_opportunity_hi:   "अपने अगले पोर्टफोलियो रिव्यू के दौरान क्लाइंट्स के साथ इन्फ्लेशन और कॉर्पोरेट मार्जिन पर करेंसी स्थिरता के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

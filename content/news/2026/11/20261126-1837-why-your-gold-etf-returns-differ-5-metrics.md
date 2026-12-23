@@ -34,10 +34,6 @@ action_command_hi:  "नया निवेश करने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some questions regarding Gold ETF performance. It is important to remember that tracking error and expense ratio play a significant role in the final returns, beyond just the gold price."
-advisor_talking_point_hi: "मैंने Gold ETF के प्रदर्शन को लेकर कुछ सवाल देखे हैं। यह याद रखना महत्वपूर्ण है कि सोने की कीमतों के अलावा, tracking error और expense ratio अंतिम रिटर्न में बड़ी भूमिका निभाते हैं।"
-advisor_opportunity_en:   "Review your clients' gold holdings and suggest switching to ETFs with lower tracking errors or higher liquidity if their current funds are underperforming."
-advisor_opportunity_hi:   "अपने क्लाइंट्स की गोल्ड होल्डिंग्स की समीक्षा करें और यदि उनके वर्तमान फंड्स का प्रदर्शन खराब है, तो उन्हें कम tracking error या बेहतर लिक्विडिटी वाले ETFs में स्विच करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

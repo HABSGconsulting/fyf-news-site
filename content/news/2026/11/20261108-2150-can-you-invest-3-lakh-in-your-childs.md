@@ -34,10 +34,6 @@ action_command_hi:  "अपने परिवार के कुल वार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify a common query regarding PPF contributions for children. Please remember that the ₹1.5 lakh limit applies to the account, not the contributor, to avoid any tax complications."
-advisor_talking_point_hi: "मैं बच्चों के लिए PPF योगदान से संबंधित एक सामान्य प्रश्न स्पष्ट करना चाहता था। कृपया ध्यान रखें कि ₹1.5 लाख की सीमा खाते पर लागू होती है, योगदानकर्ता पर नहीं, ताकि किसी भी टैक्स संबंधी समस्या से बचा जा सके।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' overall tax-saving strategy and ensure their children's education funds are being allocated efficiently across PPF and other instruments."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की समग्र टैक्स-सेविंग रणनीति की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके बच्चों के शिक्षा फंड को PPF और अन्य साधनों में कुशलतापूर्वक आवंटित किया जा रहा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

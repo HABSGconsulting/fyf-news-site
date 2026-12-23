@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी खरीद या बिक्री क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Orient Electric's latest results show strong operational efficiency. It's a good time to assess if this fits your current thematic allocation."
-advisor_talking_point_hi: "Orient Electric के नवीनतम परिणाम मजबूत परिचालन दक्षता दिखाते हैं। यह आकलन करने का अच्छा समय है कि क्या यह आपके वर्तमान थीमैटिक एलोकेशन के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a case study to discuss the importance of earnings growth in selecting quality mid-cap stocks."
-advisor_opportunity_hi:   "क्वालिटी मिड-कैप स्टॉक्स चुनने में अर्निंग्स ग्रोथ के महत्व पर चर्चा करने के लिए इसे एक केस स्टडी के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने commodity सेक्टर के exposure �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Hindustan Zinc's earnings are quite strong this quarter. I am reviewing our commodity exposure to see if we should rebalance."
-advisor_talking_point_hi: "Hindustan Zinc के नतीजे इस तिमाही में काफी मजबूत रहे हैं। मैं हमारे commodity exposure की समीक्षा कर रहा हूँ ताकि यह तय कर सकें कि rebalancing की जरूरत है या नहीं।"
-advisor_opportunity_en:   "Reach out to clients interested in cyclical stocks to discuss the sustainability of these earnings in the current commodity cycle."
-advisor_opportunity_hi:   "Cyclical स्टॉक्स में रुचि रखने वाले clients से संपर्क करें और मौजूदा commodity cycle में इन नतीजों की निरंतरता पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

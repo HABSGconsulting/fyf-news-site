@@ -33,10 +33,6 @@ action_command_hi:  "ट्रेडिंग सत्र के अंति�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the new closing auction session is now active. This is a positive step for transparency in price discovery for your equity holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि नई क्लोजिंग ऑक्शन व्यवस्था अब लागू हो गई है। यह आपके इक्विटी होल्डिंग्स के लिए प्राइस डिस्कवरी में पारदर्शिता लाने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to demonstrate market expertise to active clients who may be concerned about end-of-day price fluctuations."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन सक्रिय क्लाइंट्स के सामने अपनी मार्केट विशेषज्ञता दिखाने के लिए करें, जो दिन के अंत में होने वाले उतार-चढ़ाव को लेकर चिंतित हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

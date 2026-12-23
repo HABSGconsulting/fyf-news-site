@@ -33,10 +33,6 @@ action_command_hi:  "अगली बार फिजिकल गोल्ड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the removal of the IGST exemption on precious metal imports will likely lead to higher retail prices for gold and silver. It is a good time to review your asset allocation if you were planning significant physical purchases."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि कीमती धातुओं के आयात पर IGST छूट खत्म होने से गोल्ड और सिल्वर की खुदरा कीमतें बढ़ सकती हैं। यदि आप फिजिकल गोल्ड में बड़ा निवेश करने की योजना बना रहे थे, तो अभी अपने पोर्टफोलियो एलोकेशन की समीक्षा करना सही रहेगा।"
-advisor_opportunity_en:   "Use this news to discuss the benefits of Gold ETFs or Sovereign Gold Bonds (SGBs) as a more cost-efficient and tax-transparent way to hold gold compared to physical bullion."
-advisor_opportunity_hi:   "इस खबर का उपयोग गोल्ड ETF या सॉवरेन गोल्ड बॉन्ड (SGB) के लाभों पर चर्चा करने के लिए करें, जो फिजिकल गोल्ड की तुलना में अधिक लागत-कुशल और टैक्स-पारदर्शी विकल्प हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

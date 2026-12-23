@@ -33,10 +33,6 @@ action_command_hi:  "इस नतीजों के बाद अपने ए
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Adani Energy's significant profit growth reflects strong operational efficiency. I recommend checking your portfolio's energy allocation."
-advisor_talking_point_hi: "Adani Energy का बड़ा मुनाफा उनकी ऑपरेशनल एफिशिएंसी को दर्शाता है। मैं सलाह दूंगा कि आप अपने पोर्टफोलियो के एनर्जी एलोकेशन की जांच करें।"
-advisor_opportunity_en:   "Discuss the impact of smart meter adoption and transmission growth on long-term energy sector valuations."
-advisor_opportunity_hi:   "स्मार्ट मीटर एडॉप्शन और ट्रांसमिशन ग्रोथ का लॉन्ग-टर्म एनर्जी सेक्टर वैल्यूएशन पर प्रभाव के बारे में चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

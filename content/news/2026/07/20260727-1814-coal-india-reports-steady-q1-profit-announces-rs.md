@@ -33,10 +33,6 @@ action_command_hi:  "डिविडेंड क्रेडिट की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Coal India has declared an interim dividend of Rs 5.5. It remains a stable component of your income-generating portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Coal India ने Rs 5.5 का अंतरिम डिविडेंड घोषित किया है। यह आपके पोर्टफोलियो का एक स्थिर हिस्सा बना हुआ है।"
-advisor_opportunity_en:   "Use this dividend announcement to discuss the role of high-dividend-yield PSUs in a balanced retirement portfolio."
-advisor_opportunity_hi:   "इस डिविडेंड की घोषणा का उपयोग संतुलित रिटायरमेंट पोर्टफोलियो में हाई-डिविडेंड-यील्ड वाले PSU के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

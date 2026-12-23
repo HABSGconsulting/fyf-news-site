@@ -34,10 +34,6 @@ action_command_hi:  "अपने नाम पर रजिस्टर्ड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this important update regarding SIM card security. Please take a moment to verify your connections on the Sanchar Saathi portal to stay safe."
-advisor_talking_point_hi: "मैं सिम कार्ड सुरक्षा से जुड़ा यह महत्वपूर्ण अपडेट आपके साथ साझा करना चाहता था। कृपया सुरक्षित रहने के लिए संचार साथी पोर्टल पर अपने कनेक्शन वेरिफाई करने के लिए थोड़ा समय निकालें।"
-advisor_opportunity_en:   "Use this as a trust-building exercise by helping clients secure their digital identity, which is crucial for financial transactions."
-advisor_opportunity_hi:   "क्लाइंट्स को उनकी डिजिटल पहचान सुरक्षित करने में मदद करके इसे विश्वास बनाने के एक अवसर के रूप में उपयोग करें, जो वित्तीय लेनदेन के लिए बहुत महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

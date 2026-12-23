@@ -34,10 +34,6 @@ action_command_hi:  "नेतृत्व परिवर्तन और ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm monitoring the developments at Nazara Tech. With the loss and CEO transition, it's a good time to re-evaluate if this fits your risk profile."
-advisor_talking_point_hi: "मैं Nazara Tech के घटनाक्रम पर नज़र रख रहा हूँ। नुकसान और CEO के इस्तीफे को देखते हुए, यह सही समय है कि हम दोबारा जांच लें कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to discuss whether to hold, trim, or exit based on their original investment goals."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और उनके मूल निवेश लक्ष्यों के आधार पर इसे होल्ड करने, कम करने या बाहर निकलने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

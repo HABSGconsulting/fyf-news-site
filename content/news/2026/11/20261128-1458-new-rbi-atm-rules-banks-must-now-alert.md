@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक की नोटिफिके�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick heads-up on the new RBI ATM rules coming in November; it's a good time to review your banking alerts."
-advisor_talking_point_hi: "नवंबर में आने वाले RBI के नए ATM नियमों के बारे में एक छोटी सी जानकारी; अपने बैंकिंग अलर्ट की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss digital banking habits and security with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ डिजिटल बैंकिंग आदतों और सुरक्षा पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

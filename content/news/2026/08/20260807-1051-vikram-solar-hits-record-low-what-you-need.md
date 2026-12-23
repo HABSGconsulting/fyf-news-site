@@ -32,10 +32,6 @@ action_command_hi:  "अपने निवेश के मूल कारण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Vikram Solar. Given the earnings miss and macro headwinds, let's review your position in this stock during our next call."
-advisor_talking_point_hi: "मैं Vikram Solar में आई हालिया गिरावट के बारे में बताना चाहता था। कमजोर नतीजों और बाहरी चुनौतियों को देखते हुए, अगली बातचीत में हम इस स्टॉक पर चर्चा करेंगे।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios and shift focus from volatile thematic bets to core, diversified holdings."
-advisor_opportunity_hi:   "इसे पोर्टफोलियो को रिबैलेंस करने और अस्थिर थीमैटिक दांव से हटकर मुख्य, डायवर्सिफाइड होल्डिंग्स पर ध्यान केंद्रित करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

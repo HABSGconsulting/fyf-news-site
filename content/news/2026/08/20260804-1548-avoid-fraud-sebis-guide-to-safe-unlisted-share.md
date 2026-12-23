@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी व्यक्तिगत या वि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag SEBI's latest warning regarding unlisted share platforms. Please ensure you only use regulated channels for any off-market transactions to protect your capital."
-advisor_talking_point_hi: "मैं आपको अनलिस्टेड शेयर प्लेटफॉर्म के बारे में SEBI की नवीनतम चेतावनी के प्रति सचेत करना चाहता था। कृपया सुनिश्चित करें कि आप अपनी पूंजी की सुरक्षा के लिए किसी भी ऑफ-मार्केट लेनदेन के लिए केवल विनियमित चैनलों का ही उपयोग करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the risks of 'grey market' investing and reinforce the value of your regulated advisory services."
-advisor_opportunity_hi:   "इसका उपयोग 'ग्रे मार्केट' निवेश के जोखिमों पर चर्चा करने और अपनी विनियमित सलाहकार सेवाओं के महत्व को सुदृढ़ करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

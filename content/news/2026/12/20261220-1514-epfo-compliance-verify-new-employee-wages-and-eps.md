@@ -33,10 +33,6 @@ action_command_hi:  "अपनी ऑनबोर्डिंग चेकलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are managing payroll, please ensure you are verifying EPS membership for new hires to avoid any compliance issues with EPFO."
-advisor_talking_point_hi: "यदि आप पेरोल का प्रबंधन कर रहे हैं, तो कृपया सुनिश्चित करें कि आप नए कर्मचारियों की EPS सदस्यता को वेरिफाई कर रहे हैं ताकि EPFO के साथ अनुपालन संबंधी कोई समस्या न हो।"
-advisor_opportunity_en:   "Offer payroll audit services to MSME clients to ensure they are compliant with the latest EPFO guidelines."
-advisor_opportunity_hi:   "अपने MSME क्लाइंट्स को पेरोल ऑडिट सेवाएं प्रदान करें ताकि वे नवीनतम EPFO दिशानिर्देशों का पालन कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

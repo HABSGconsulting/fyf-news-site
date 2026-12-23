@@ -34,10 +34,6 @@ action_command_hi:  "अपनी लॉन्ग-टर्म निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "There was some confusion regarding FPI tax exemptions, but the government has clarified that the 12.5% LTCG rate remains uniform. Your current tax planning remains valid."
-advisor_talking_point_hi: "FPI टैक्स छूट को लेकर कुछ भ्रम था, लेकिन सरकार ने स्पष्ट कर दिया है कि 12.5% LTCG दर सभी के लिए समान है। आपकी वर्तमान टैक्स प्लानिंग पूरी तरह वैध है।"
-advisor_opportunity_en:   "Reassure clients that the tax regime is stable and consistent, reinforcing the importance of staying invested for the long term without worrying about regulatory arbitrage."
-advisor_opportunity_hi:   "क्लाइंट्स को आश्वस्त करें कि टैक्स व्यवस्था स्थिर और सुसंगत है, और उन्हें बिना किसी नियामक मध्यस्थता की चिंता किए लॉन्ग-टर्म निवेशित रहने के महत्व को समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

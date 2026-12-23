@@ -33,10 +33,6 @@ action_command_hi:  "संभावित एकमुश्त एरियर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are expecting arrears from the 8th Pay Commission, let's discuss how to allocate that lump sum toward your long-term goals or debt reduction."
-advisor_talking_point_hi: "यदि आप 8वें वेतन आयोग से एरियर की उम्मीद कर रहे हैं, तो आइए चर्चा करें कि उस एकमुश्त राशि को आपके दीर्घकालिक लक्ष्यों या कर्ज कम करने के लिए कैसे आवंटित किया जाए।"
-advisor_opportunity_en:   "Proactively reach out to government employee clients to plan their tax and investment strategy for the expected windfall."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें ताकि वे अपेक्षित अतिरिक्त आय (windfall) के लिए अपनी टैक्स और निवेश रणनीति की योजना बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने अकाउंट को सक्रिय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to alert you to a new SEBI proposal regarding dormant demat accounts; if you have an old account you haven't used, it might be worth checking its status."
-advisor_talking_point_hi: "मैं आपको निष्क्रिय demat अकाउंट्स के संबंध में SEBI के एक नए प्रस्ताव के बारे में सचेत करना चाहता हूँ; यदि आपके पास कोई पुराना अकाउंट है जिसका आपने उपयोग नहीं किया है, तो उसकी स्थिति की जांच करना उचित होगा।"
-advisor_opportunity_en:   "Proactively reach out to clients with inactive accounts to reactivate them, potentially uncovering dormant assets or consolidating portfolios."
-advisor_opportunity_hi:   "निष्क्रिय अकाउंट वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें फिर से चालू किया जा सके, जिससे संभावित रूप से निष्क्रिय एसेट्स का पता चल सके या पोर्टफोलियो को कंसोलिडेट किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

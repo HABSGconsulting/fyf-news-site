@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Following the recent Supreme Court ruling on AT-1 bonds, I recommend we review your debt holdings to ensure they align with your risk tolerance for capital safety."
-advisor_talking_point_hi: "AT-1 बॉन्ड्स पर हालिया सुप्रीम कोर्ट के फैसले के बाद, मैं सलाह देता हूँ कि हम आपके डेट होल्डिंग्स की समीक्षा करें ताकि यह सुनिश्चित हो सके कि वे आपकी जोखिम लेने की क्षमता के अनुरूप हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients holding high-yield debt to discuss the risks of AT-1 bonds versus safer alternatives like high-quality corporate bonds or G-Secs."
-advisor_opportunity_hi:   "उच्च यील्ड वाले डेट रखने वाले क्लाइंट्स से संपर्क करें और AT-1 बॉन्ड्स के जोखिमों की तुलना सुरक्षित विकल्पों जैसे हाई-क्वालिटी कॉर्पोरेट बॉन्ड्स या G-Secs से करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to ensure you are aware of the new wage rules in Maharashtra. If you manage a team, please review your current payroll structure for compliance."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप महाराष्ट्र में नए वेतन नियमों के बारे में जानते हैं। यदि आप एक टीम का प्रबंधन करते हैं, तो कृपया अनुपालन के लिए अपनी वर्तमान पेरोल संरचना की समीक्षा करें।"
-advisor_opportunity_en:   "Offer payroll compliance advisory services to MSME clients to help them navigate these new labor code requirements."
-advisor_opportunity_hi:   "MSME क्लाइंट्स को इन नए श्रम कोड आवश्यकताओं को पूरा करने में मदद करने के लिए पेरोल अनुपालन सलाहकार सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वर्तमान हेजिंग र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is planning to expand the list of stocks available for short selling. This could provide better hedging opportunities for your portfolio in the coming months."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI शॉर्ट सेलिंग के लिए उपलब्ध स्टॉक की सूची का विस्तार करने की योजना बना रहा है। इससे आने वाले महीनों में आपके पोर्टफोलियो के लिए बेहतर हेजिंग के अवसर मिल सकते हैं।"
-advisor_opportunity_en:   "Use this update to discuss risk management and hedging strategies with your active trading clients."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और हेजिंग रणनीतियों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

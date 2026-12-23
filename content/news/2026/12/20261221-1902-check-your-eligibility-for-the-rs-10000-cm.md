@@ -34,10 +34,6 @@ action_command_hi:  "ऑनलाइन अपना आवेदन स्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you or your family members are eligible for the CM Kamal Yojana, please check your status immediately to ensure timely receipt of the funds."
-advisor_talking_point_hi: "यदि आप या आपके परिवार के सदस्य CM कमल योजना के लिए पात्र हैं, तो कृपया तुरंत अपना स्टेटस चेक करें ताकि समय पर फंड मिल सके।"
-advisor_opportunity_en:   "Help clients ensure their KYC and bank records are updated, which is a foundational step for all financial planning."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके KYC और बैंक रिकॉर्ड अपडेट करने में मदद करें, जो किसी भी फाइनेंशियल प्लानिंग के लिए एक बुनियादी कदम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि भवि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "RBI has proposed new guidelines for NBFC FDs to improve safety and transparency. It is a good time to ensure your KYC and bank details are current."
-advisor_talking_point_hi: "RBI ने सुरक्षा और पारदर्शिता बढ़ाने के लिए NBFC FD के लिए नए दिशा-निर्देश प्रस्तावित किए हैं। यह सुनिश्चित करने का अच्छा समय है कि आपकी KYC और बैंक जानकारी अपडेटेड है।"
-advisor_opportunity_en:   "Use this to review your clients' fixed income portfolios and ensure they are compliant with upcoming regulatory standards."
-advisor_opportunity_hi:   "इसका उपयोग अपने ग्राहकों के फिक्स्ड इनकम पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि वे आगामी नियामक मानकों के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

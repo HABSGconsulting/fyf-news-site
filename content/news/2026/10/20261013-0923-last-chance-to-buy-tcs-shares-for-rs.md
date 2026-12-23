@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इस डिविडेंड भुग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that today is the last day to buy TCS shares to be eligible for the Rs 12 interim dividend."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि 12 रुपये के अंतरिम डिविडेंड के लिए पात्र होने हेतु TCS के शेयर खरीदने का आज आखिरी दिन है।"
-advisor_opportunity_en:   "Use this to review the client's IT sector exposure and discuss the role of dividend-paying blue chips in a stable portfolio."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के IT सेक्टर एक्सपोजर की समीक्षा करने और एक स्थिर पोर्टफोलियो में डिविडेंड देने वाले ब्लू-चिप शेयरों की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

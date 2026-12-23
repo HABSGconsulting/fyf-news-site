@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश को लॉक करने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that PNB has introduced a new 444-day FD offering up to 7.45% for senior citizens. If you have idle cash for this specific duration, it might be worth considering as part of your conservative allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि PNB ने एक नई 444-दिन की FD शुरू की है, जिसमें सीनियर सिटीजन्स को 7.45% तक ब्याज मिल रहा है। यदि आपके पास इस अवधि के लिए अतिरिक्त नकदी है, तो आप इसे अपने सुरक्षित निवेश पोर्टफोलियो में शामिल करने पर विचार कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a trigger to review your clients' FD ladders and ensure they are capturing the best available rates across public and private sector banks."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की FD लैडर की समीक्षा करने के लिए करें और सुनिश्चित करें कि उन्हें पब्लिक और प्राइवेट सेक्टर के बैंकों में उपलब्ध सर्वोत्तम ब्याज दरें मिल रही हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

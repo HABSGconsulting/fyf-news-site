@@ -34,10 +34,6 @@ action_command_hi:  "अपने इमरजेंसी फंड को अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed many clients keep their entire emergency fund in a low-yield savings account. Let's look at optimizing this for better returns without sacrificing liquidity."
-advisor_talking_point_hi: "मैंने देखा है कि कई क्लाइंट्स अपना पूरा इमरजेंसी फंड कम ब्याज वाले सेविंग्स अकाउंट में रखते हैं। आइए लिक्विडिटी से समझौता किए बिना बेहतर रिटर्न के लिए इसे ऑप्टिमाइज़ करने पर बात करें।"
-advisor_opportunity_en:   "This is a perfect opportunity to introduce liquid funds to clients who are over-exposed to idle savings accounts."
-advisor_opportunity_hi:   "यह उन क्लाइंट्स को लिक्विड mutual fund से परिचित कराने का एक सही अवसर है जो अपने सेविंग्स अकाउंट में बहुत अधिक पैसा बेकार रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

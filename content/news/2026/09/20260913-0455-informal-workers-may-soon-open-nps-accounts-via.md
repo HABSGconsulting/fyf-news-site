@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप असंगठित क्षेत्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that PFRDA is simplifying pension access for the informal sector. This is a positive move toward broader social security coverage."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि PFRDA असंगठित क्षेत्र के लिए पेंशन प्रक्रिया को सरल बना रहा है। यह सामाजिक सुरक्षा के दायरे को बढ़ाने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this to educate your MSME clients on the importance of NPS for their staff, positioning yourself as a comprehensive financial wellness partner."
-advisor_opportunity_hi:   "अपने MSME क्लाइंट्स को उनके कर्मचारियों के लिए NPS के महत्व के बारे में शिक्षित करने के लिए इसका उपयोग करें, और खुद को एक व्यापक वित्तीय कल्याण भागीदार के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

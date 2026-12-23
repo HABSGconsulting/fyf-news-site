@@ -33,10 +33,6 @@ action_command_hi:  "अपने पेंशन नामांकन दस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the government's recent clarification on family pension rules, specifically the ₹9,000 income threshold. It is a good time to review your estate planning documents to ensure your family's future security is aligned with these guidelines."
-advisor_talking_point_hi: "मैं सरकार द्वारा फैमिली पेंशन नियमों पर हाल ही में दी गई स्पष्टता, विशेष रूप से ₹9,000 की आय सीमा के बारे में बताना चाहता था। यह आपके एस्टेट प्लानिंग दस्तावेजों की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि आपके परिवार का भविष्य इन दिशानिर्देशों के अनुरूप सुरक्षित है।"
-advisor_opportunity_en:   "Use this as a touchpoint to initiate a comprehensive estate planning conversation with your senior clients to ensure their nominations and beneficiary details are current."
-advisor_opportunity_hi:   "इसे अपने वरिष्ठ क्लाइंट्स के साथ एस्टेट प्लानिंग पर व्यापक चर्चा शुरू करने के लिए एक अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके नॉमिनेशन और लाभार्थी विवरण अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

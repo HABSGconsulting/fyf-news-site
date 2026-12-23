@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा डेट एलोके�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the delay in index inclusion might cause some temporary volatility in bond yields. We are monitoring your debt portfolio closely."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि इंडेक्स में शामिल होने में देरी के कारण बॉन्ड यील्ड में अस्थायी अस्थिरता आ सकती है। हम आपके डेट पोर्टफोलियो पर बारीकी से नजर रख रहे हैं।"
-advisor_opportunity_en:   "This is a great time to re-educate clients on the role of accrual-based debt funds versus duration-heavy funds in a volatile rate environment."
-advisor_opportunity_hi:   "यह क्लाइंट्स को अस्थिर ब्याज दर के माहौल में एक्रूअल-बेस्ड डेट फंड्स बनाम ड्यूरेशन-हैवी फंड्स की भूमिका के बारे में फिर से शिक्षित करने का सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

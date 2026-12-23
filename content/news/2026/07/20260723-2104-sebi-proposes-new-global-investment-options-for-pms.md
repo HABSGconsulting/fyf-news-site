@@ -32,10 +32,6 @@ action_command_hi:  "अपने वर्तमान PMS मैंडेट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI is proposing to allow PMS providers to invest in overseas markets. This could be a great way to add geographical diversification to your portfolio in the future."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI ने PMS प्रदाताओं को विदेशी बाजारों में निवेश करने की अनुमति देने का प्रस्ताव दिया है। भविष्य में आपके पोर्टफोलियो में भौगोलिक विविधीकरण जोड़ने का यह एक शानदार तरीका हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss global asset allocation with your HNI clients and gauge their interest in international exposure."
-advisor_opportunity_hi:   "अपने HNI ग्राहकों के साथ वैश्विक परिसंपत्ति आवंटन (global asset allocation) पर चर्चा करने और अंतरराष्ट्रीय निवेश में उनकी रुचि जानने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

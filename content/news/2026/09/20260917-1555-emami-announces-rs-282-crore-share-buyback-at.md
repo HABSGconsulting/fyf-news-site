@@ -31,10 +31,6 @@ action_command_hi:  "अपने पोर्टफोलियो का म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the Emami buyback announcement. If you hold this stock, we should discuss whether to tender your shares based on your current holding period and tax position."
-advisor_talking_point_hi: "मैं आपको Emami के बायबैक की घोषणा के बारे में बताना चाहता था। यदि आपके पास यह शेयर है, तो हमें चर्चा करनी चाहिए कि क्या आपके होल्डिंग पीरियड और टैक्स स्थिति के आधार पर शेयरों को टेंडर करना सही रहेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's direct equity portfolio and rebalance if necessary."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के डायरेक्ट इक्विटी पोर्टफोलियो की समीक्षा करने और यदि आवश्यक हो तो उसे रिबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

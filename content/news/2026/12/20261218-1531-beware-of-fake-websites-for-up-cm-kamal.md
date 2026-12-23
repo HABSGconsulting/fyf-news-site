@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी व्यक्तिगत विवर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Please be cautious of fake websites regarding the CM Kamal Yojana; always verify official government links before sharing any sensitive financial data."
-advisor_talking_point_hi: "कृपया CM Kamal Yojana से संबंधित फर्जी वेबसाइटों के प्रति सावधान रहें; कोई भी संवेदनशील वित्तीय डेटा साझा करने से पहले हमेशा आधिकारिक सरकारी लिंक की पुष्टि करें।"
-advisor_opportunity_en:   "Educate your clients on digital hygiene and the importance of verifying sources before applying for any government benefits."
-advisor_opportunity_hi:   "अपने ग्राहकों को डिजिटल सुरक्षा और किसी भी सरकारी लाभ के लिए आवेदन करने से पहले स्रोतों की पुष्टि करने के महत्व के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

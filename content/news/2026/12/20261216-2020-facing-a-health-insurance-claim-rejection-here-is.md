@@ -32,10 +32,6 @@ action_command_hi:  "अपने बीमाकर्ता से विस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this guide on handling health insurance claim rejections, as it is a common concern for many policyholders."
-advisor_talking_point_hi: "मैं हेल्थ इंश्योरेंस क्लेम रिजेक्शन से निपटने के लिए यह गाइड साझा करना चाहता था, क्योंकि यह कई पॉलिसीधारकों के लिए एक आम चिंता है।"
-advisor_opportunity_en:   "Use this to build trust by helping clients navigate complex insurance disputes."
-advisor_opportunity_hi:   "ग्राहकों को जटिल बीमा विवादों को हल करने में मदद करके विश्वास बनाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

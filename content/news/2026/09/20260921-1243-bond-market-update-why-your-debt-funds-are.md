@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा डेट फंड एल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am monitoring the bond market closely given the RBI's liquidity stance. Your debt portfolio remains well-positioned for the current environment."
-advisor_talking_point_hi: "मैं RBI के लिक्विडिटी रुख को देखते हुए बॉन्ड मार्केट पर कड़ी नजर रख रहा हूं। आपका डेट पोर्टफोलियो मौजूदा माहौल के लिए सही स्थिति में है।"
-advisor_opportunity_en:   "Educate clients on how macro factors like oil prices impact their debt fund NAVs."
-advisor_opportunity_hi:   "क्लाइंट्स को समझाएं कि कैसे कच्चे तेल जैसी मैक्रो स्थितियां उनके डेट फंड NAV को प्रभावित करती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

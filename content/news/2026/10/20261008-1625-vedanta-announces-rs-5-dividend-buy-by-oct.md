@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इस डिविडेंड के ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Vedanta has announced a dividend. If you hold this stock, you will receive the payout shortly after the record date."
-advisor_talking_point_hi: "Vedanta ने डिविडेंड की घोषणा की है। यदि आपके पास यह स्टॉक है, तो रिकॉर्ड डेट के बाद आपको जल्द ही भुगतान मिल जाएगा।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss cash-flow-generating stocks with clients who prioritize regular income."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ कैश-फ्लो जेनरेट करने वाले स्टॉक्स पर चर्चा करने के अवसर के रूप में उपयोग करें जो नियमित आय को प्राथमिकता देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

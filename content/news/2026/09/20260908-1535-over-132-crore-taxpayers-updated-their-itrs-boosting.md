@@ -33,10 +33,6 @@ action_command_hi:  "अपने पिछले ITR फाइलिंग क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the importance of accurate tax reporting given the recent CBDT update. Please ensure all your income sources are correctly disclosed in your upcoming filings."
-advisor_talking_point_hi: "CBDT के हालिया अपडेट को देखते हुए, मैं टैक्स रिपोर्टिंग में सटीकता के महत्व पर जोर देना चाहता हूँ। कृपया सुनिश्चित करें कि आपकी आगामी फाइलिंग में आय के सभी स्रोत सही ढंग से घोषित किए गए हैं।"
-advisor_opportunity_en:   "Offer tax-filing assistance or audit services to clients to ensure their compliance and peace of mind."
-advisor_opportunity_hi:   "क्लाइंट्स को टैक्स फाइलिंग सहायता या ऑडिट सेवाएं प्रदान करें ताकि उनका अनुपालन सुनिश्चित हो सके और वे निश्चिंत रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

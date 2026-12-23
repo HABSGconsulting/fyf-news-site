@@ -34,10 +34,6 @@ action_command_hi:  "अपने रजिस्टर्ड ईमेल य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that missing a KYC deadline doesn't lead to an immediate account freeze, as RBI mandates a reminder process. Please ensure your contact details are updated to receive these alerts promptly."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि KYC की समय सीमा चूकने पर बैंक अकाउंट तुरंत फ्रीज नहीं होता, क्योंकि RBI ने बैंकों के लिए रिमाइंडर प्रक्रिया अनिवार्य की है। कृपया सुनिश्चित करें कि आपकी संपर्क जानकारी अपडेटेड है ताकि आपको समय पर अलर्ट मिल सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to help elderly or non-tech-savvy clients update their KYC, strengthening your role as a trusted advisor."
-advisor_opportunity_hi:   "इसे अपने बुजुर्ग या कम तकनीक-प्रेमी क्लाइंट्स की मदद करने के अवसर के रूप में उपयोग करें, जिससे एक भरोसेमंद सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

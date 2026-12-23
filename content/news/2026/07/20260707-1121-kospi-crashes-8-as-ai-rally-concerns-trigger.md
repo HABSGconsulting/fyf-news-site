@@ -33,10 +33,6 @@ action_command_hi:  "घबराहट में बिकवाली न क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Global markets are seeing volatility due to concerns over AI valuations. I am monitoring the situation closely and suggest staying calm as this is a regional correction."
-advisor_talking_point_hi: "AI वैल्यूएशन को लेकर चिंताओं के कारण ग्लोबल मार्केट्स में अस्थिरता है। मैं स्थिति पर बारीकी से नजर रख रहा हूँ और आपको सलाह देता हूँ कि शांत रहें, क्योंकि यह एक क्षेत्रीय सुधार है।"
-advisor_opportunity_en:   "Use this volatility to educate clients on the importance of geographic diversification and the dangers of chasing momentum."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट्स को भौगोलिक विविधता (geographic diversification) के महत्व और मोमेंटम के पीछे भागने के खतरों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

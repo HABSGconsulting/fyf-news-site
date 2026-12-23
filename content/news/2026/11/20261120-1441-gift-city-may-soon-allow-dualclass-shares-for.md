@@ -33,10 +33,6 @@ action_command_hi:  "GIFT City लिस्टिंग फ्रेमवर्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that regulators are exploring a dual-class share model for GIFT City, which could eventually open new avenues for global equity exposure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि रेगुलेटर्स GIFT City के लिए डुअल-क्लास शेयर मॉडल पर विचार कर रहे हैं, जो भविष्य में ग्लोबल इक्विटी में निवेश के नए रास्ते खोल सकता है।"
-advisor_opportunity_en:   "Use this to discuss the evolution of GIFT City as a financial hub with HNI clients interested in international diversification."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ GIFT City के एक फाइनेंशियल हब के रूप में विकास और इंटरनेशनल डाइवर्सिफिकेशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

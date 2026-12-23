@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI board decisions, which aim to improve market efficiency and simplify processes like securities transmission. These changes are positive for the overall health of your portfolio."
-advisor_talking_point_hi: "मैं आपको SEBI के हालिया फैसलों के बारे में बताना चाहता था, जिनका उद्देश्य बाजार की दक्षता में सुधार करना और securities transmission जैसी प्रक्रियाओं को सरल बनाना है। ये बदलाव आपके पोर्टफोलियो के लिए सकारात्मक हैं।"
-advisor_opportunity_en:   "Use the simplified securities transmission rule to initiate estate planning conversations with your HNI clients."
-advisor_opportunity_hi:   "अपने HNI क्लाइंट्स के साथ estate planning पर चर्चा शुरू करने के लिए सरल securities transmission नियम का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

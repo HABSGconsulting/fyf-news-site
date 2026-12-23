@@ -34,10 +34,6 @@ action_command_hi:  "अपने इंश्योरेंस स्टॉक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that LIC's Q1 results show a solid 23% growth in profit, reflecting stable operational health. It's a good time to review your exposure to the insurance sector within your broader equity portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि LIC के Q1 नतीजे 23% की मजबूत प्रॉफिट ग्रोथ दर्शाते हैं, जो कंपनी की स्थिर ऑपरेशनल हेल्थ को दिखाता है। अपने ब्रॉड इक्विटी पोर्टफोलियो में इंश्योरेंस सेक्टर के एक्सपोजर की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this performance update to initiate a portfolio health check-up with clients who have high concentration in PSU or insurance stocks."
-advisor_opportunity_hi:   "इस परफॉरमेंस अपडेट का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो हेल्थ चेक-अप शुरू करने के लिए करें, जिनका PSU या इंश्योरेंस स्टॉक्स में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पुरानी EMI की राशि क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Congratulations on nearing the end of your home loan! Let's discuss how we can redirect your upcoming EMI surplus into your retirement or child's education corpus."
-advisor_talking_point_hi: "होम लोन खत्म होने के लिए आपको बधाई! आइए चर्चा करें कि कैसे हम आपकी आने वाली EMI की बचत को आपके रिटायरमेंट या बच्चों की शिक्षा के लिए निवेश कर सकते हैं।"
-advisor_opportunity_en:   "This is a perfect time to pitch a new SIP or top-up an existing one to capture the client's newly available cash flow."
-advisor_opportunity_hi:   "क्लाइंट के पास उपलब्ध हुए नए कैश फ्लो को कैप्चर करने के लिए नई SIP शुरू करने या मौजूदा SIP को टॉप-अप करने का यह सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

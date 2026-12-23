@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी में अपने निवेश क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to bring the recent news regarding PVR Inox to your attention. We are monitoring the situation closely to see how it impacts the long-term outlook for the company."
-advisor_talking_point_hi: "मैं PVR Inox से जुड़ी हालिया खबरों की ओर आपका ध्यान दिलाना चाहता हूँ। हम स्थिति पर बारीकी से नजर रख रहे हैं ताकि यह देख सकें कि यह कंपनी के लॉन्ग-टर्म आउटलुक को कैसे प्रभावित करती है।"
-advisor_opportunity_en:   "Use this event to reinforce the importance of corporate governance checks in portfolio construction and risk management."
-advisor_opportunity_hi:   "इस घटना का उपयोग पोर्टफोलियो निर्माण और रिस्क मैनेजमेंट में कॉर्पोरेट गवर्नेंस की जांच के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

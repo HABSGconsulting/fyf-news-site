@@ -33,10 +33,6 @@ action_command_hi:  "अपना इनकम टैक्स रिटर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the I-T department has provided relief to charitable trusts regarding 80G approvals. If you have made donations, please ensure the trust has successfully updated its status to avoid any issues with your tax filing."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि I-T विभाग ने 80G अप्रूवल को लेकर चैरिटेबल ट्रस्टों को राहत दी है। यदि आपने दान दिया है, तो कृपया सुनिश्चित करें कि ट्रस्ट ने अपना स्टेटस अपडेट कर लिया है ताकि आपके टैक्स फाइलिंग में कोई समस्या न आए।"
-advisor_opportunity_en:   "Use this update to proactively reach out to HNI clients who engage in philanthropy to ensure their tax planning remains accurate for the current financial year."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स से संपर्क करने के लिए करें जो परोपकारी कार्यों में शामिल हैं, ताकि यह सुनिश्चित हो सके कि उनकी टैक्स प्लानिंग चालू वित्त वर्ष के लिए सटीक बनी रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

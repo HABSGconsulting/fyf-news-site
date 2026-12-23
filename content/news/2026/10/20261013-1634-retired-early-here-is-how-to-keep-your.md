@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर स्टेट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have recently retired, I recommend checking your EPF account status to ensure it remains operative and continues to earn interest."
-advisor_talking_point_hi: "यदि आप हाल ही में रिटायर हुए हैं, तो मैं आपको अपना EPF अकाउंट स्टेटस चेक करने की सलाह देता हूँ ताकि यह सुनिश्चित हो सके कि यह ऑपरेटिव रहे और उस पर ब्याज मिलता रहे।"
-advisor_opportunity_en:   "Help clients consolidate their retirement assets by assisting with EPF transfers to their current bank accounts or NPS."
-advisor_opportunity_hi:   "EPF को उनके वर्तमान बैंक अकाउंट या NPS में ट्रांसफर करने में सहायता करके क्लाइंट्स को अपने रिटायरमेंट एसेट्स को व्यवस्थित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

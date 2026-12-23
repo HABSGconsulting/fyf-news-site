@@ -34,10 +34,6 @@ action_command_hi:  "ब्याज के बोझ से बचने के
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the risks of credit card debt. If you have any outstanding balances, let's prioritize clearing those before allocating more to investments."
-advisor_talking_point_hi: "मैं आपको क्रेडिट कार्ड के कर्ज के जोखिमों के बारे में सचेत करना चाहता हूँ। यदि आपका कोई बकाया है, तो निवेश में और पैसा लगाने से पहले उसे चुकाने को प्राथमिकता दें।"
-advisor_opportunity_en:   "Use this to conduct a 'debt audit' for clients and suggest debt consolidation or repayment strategies as part of financial planning."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के लिए 'डेट ऑडिट' करने और वित्तीय नियोजन के हिस्से के रूप में ऋण समेकन या पुनर्भुगतान रणनीतियों का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

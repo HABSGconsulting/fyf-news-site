@@ -33,10 +33,6 @@ action_command_hi:  "समय-समय पर अपने e-Filing पोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that if you ever receive an Income Tax notice, you can handle it entirely through the e-Filing portal. It is a secure and efficient way to stay compliant without any physical paperwork."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आपको कभी कोई Income Tax नोटिस मिलता है, तो आप उसे पूरी तरह से e-Filing पोर्टल के माध्यम से संभाल सकते हैं। यह बिना किसी कागजी कार्रवाई के अनुपालन (compliance) बनाए रखने का एक सुरक्षित और कुशल तरीका है।"
-advisor_opportunity_en:   "Use this to educate clients on digital hygiene. Offer to help them navigate the portal if they are anxious about a received notice."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को डिजिटल स्वच्छता के बारे में शिक्षित करने के लिए करें। यदि वे प्राप्त नोटिस को लेकर चिंतित हैं, तो पोर्टल पर नेविगेट करने में उनकी मदद करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "SEBI के आगामी कंसल्टेशन प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI is tightening the framework for SME IPOs; I am keeping a close watch on these developments to protect your portfolio."
-advisor_talking_point_hi: "SEBI SME IPO के लिए फ्रेमवर्क को सख्त कर रहा है; मैं आपके पोर्टफोलियो की सुरक्षा के लिए इन घटनाक्रमों पर बारीकी से नजर रख रहा हूँ।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the quality of SME stocks in client portfolios and discuss the risks of the SME segment."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में SME स्टॉक्स की क्वालिटी की समीक्षा करने और SME सेगमेंट के जोखिमों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

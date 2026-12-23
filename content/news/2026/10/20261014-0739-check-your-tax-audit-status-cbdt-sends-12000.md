@@ -34,10 +34,6 @@ action_command_hi:  "अपने tax audit फाइलिंग स्टे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the CBDT is actively sending reminders for tax audit filings. Please ensure your documentation is ready to meet the October 21 deadline."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि CBDT tax audit फाइलिंग के लिए रिमाइंडर भेज रहा है। कृपया सुनिश्चित करें कि आप 21 अक्टूबर की समय सीमा से पहले अपनी सभी फाइलिंग पूरी कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to business owner clients, offering to review their tax compliance status and provide value-added tax planning advice."
-advisor_opportunity_hi:   "इसे अपने business owner क्लाइंट्स से संपर्क करने के एक अवसर के रूप में उपयोग करें, ताकि आप उनके tax compliance स्टेटस की समीक्षा कर सकें और उन्हें बेहतर tax planning की सलाह दे सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

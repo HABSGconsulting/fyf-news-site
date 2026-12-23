@@ -33,10 +33,6 @@ action_command_hi:  "पूंजी लगाने से पहले 8% य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Hawkins Cookers is launching an FD with an 8% yield. While it offers a higher rate than many banks, remember to weigh the credit risk of a corporate deposit against your safety requirements."
-advisor_talking_point_hi: "Hawkins Cookers 8% यील्ड के साथ एक FD लॉन्च कर रहा है। हालाँकि यह कई बैंकों की तुलना में अधिक दर प्रदान करता है, लेकिन कॉर्पोरेट डिपॉजिट के क्रेडिट रिस्क को अपनी सुरक्षा आवश्यकताओं के साथ तौलना याद रखें।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review for conservative clients, ensuring they have a balanced mix of bank FDs and high-quality corporate debt."
-advisor_opportunity_hi:   "इसका उपयोग रूढ़िवादी क्लाइंट्स के लिए पोर्टफोलियो समीक्षा शुरू करने के लिए करें, यह सुनिश्चित करते हुए कि उनके पास बैंक FD और उच्च गुणवत्ता वाले कॉर्पोरेट डेट का संतुलित मिश्रण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

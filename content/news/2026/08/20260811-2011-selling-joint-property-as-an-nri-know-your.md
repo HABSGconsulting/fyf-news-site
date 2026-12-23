@@ -33,10 +33,6 @@ action_command_hi:  "संपत्ति की बिक्री को अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed you might be considering a property sale. Since tax rules for NRIs and residents differ on joint assets, let's plan the transaction to optimize your capital gains tax."
-advisor_talking_point_hi: "मैंने गौर किया कि आप संपत्ति बेचने पर विचार कर रहे हैं। चूंकि संयुक्त संपत्ति पर NRI और निवासी भारतीयों के लिए टैक्स के नियम अलग हैं, इसलिए आइए capital gains टैक्स को ऑप्टिमाइज़ करने के लिए ट्रांजेक्शन की योजना बनाएं।"
-advisor_opportunity_en:   "Proactively identify NRI clients with joint property holdings to offer tax-efficient exit strategies."
-advisor_opportunity_hi:   "टैक्स-एफिशिएंट एग्जिट रणनीतियों की पेशकश करने के लिए उन NRI क्लाइंट्स की पहचान करें जिनके पास संयुक्त संपत्ति है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

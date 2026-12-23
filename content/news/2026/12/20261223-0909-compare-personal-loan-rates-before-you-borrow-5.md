@@ -33,10 +33,6 @@ action_command_hi:  "लोन फाइनल करने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are considering a personal loan, the variance in processing fees and rates is quite high right now. Please check with me before signing any loan agreement so we can ensure it fits your cash flow."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप पर्सनल लोन लेने पर विचार कर रहे हैं, तो अभी प्रोसेसिंग फीस और ब्याज दरों में काफी अंतर है। किसी भी लोन एग्रीमेंट पर हस्ताक्षर करने से पहले मुझसे बात करें ताकि हम यह सुनिश्चित कर सकें कि यह आपके कैश फ्लो के अनुकूल है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss debt consolidation or emergency fund planning with clients who frequently rely on high-interest credit."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ डेट कंसोलिडेशन या इमरजेंसी फंड प्लानिंग पर चर्चा करने के अवसर के रूप में उपयोग करें जो अक्सर हाई-इंटरेस्ट क्रेडिट पर निर्भर रहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

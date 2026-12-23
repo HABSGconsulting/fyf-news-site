@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रोकर के अपडेटे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new SEBI rules regarding unpaid securities. It's a positive move for transparency, and you might see new pledge notifications in your demat account."
-advisor_talking_point_hi: "मैं आपको SEBI द्वारा अनपेड सिक्योरिटीज के लिए लाए गए नए नियमों के बारे में बताना चाहता था। यह पारदर्शिता के लिए एक अच्छा कदम है, और आपको अपने demat अकाउंट में नए प्लेज नोटिफिकेशन दिख सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's current margin utilization and ensure they understand the risks of unpaid positions."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के वर्तमान मार्जिन उपयोग की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि वे अनपेड पोजीशन के जोखिमों को समझते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

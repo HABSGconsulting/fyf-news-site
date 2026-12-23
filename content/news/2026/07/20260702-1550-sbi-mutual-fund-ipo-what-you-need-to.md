@@ -33,10 +33,6 @@ action_command_hi:  "इस नए issue में भाग लेने का
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the SBI Mutual Fund IPO is scheduled for July 13. It's a significant development in the asset management space."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SBI Mutual Fund का IPO 13 जुलाई के लिए निर्धारित है। यह asset management क्षेत्र में एक महत्वपूर्ण घटना है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your client's existing exposure to financial sector stocks and mutual funds."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के financial sector के stocks और mutual fund में मौजूदा exposure की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

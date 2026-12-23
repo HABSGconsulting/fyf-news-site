@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Kanohar Electricals is launching its IPO soon. If you are considering an application, let's review the RHP together first."
-advisor_talking_point_hi: "Kanohar Electricals जल्द ही अपना IPO ला रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए पहले RHP की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on how to analyze IPO valuations versus peer companies."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि IPO वैल्यूएशन की तुलना पियर कंपनियों से कैसे की जाती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

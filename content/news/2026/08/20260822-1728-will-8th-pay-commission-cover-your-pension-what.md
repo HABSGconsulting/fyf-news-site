@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान रिटायरमे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the ongoing discussions around the 8th Pay Commission. It is prudent to plan your retirement cash flows conservatively until there is official clarity on pension revisions."
-advisor_talking_point_hi: "मैं 8th Pay Commission को लेकर चल रही चर्चाओं के बारे में आपको बताना चाहता था। जब तक पेंशन संशोधन पर आधिकारिक स्पष्टता नहीं आती, तब तक अपने रिटायरमेंट कैश फ्लो की योजना सावधानीपूर्वक बनाना ही समझदारी है।"
-advisor_opportunity_en:   "Use this uncertainty to discuss the importance of building a diversified retirement portfolio beyond just pension income to ensure long-term financial independence."
-advisor_opportunity_hi:   "इस अनिश्चितता का उपयोग करके क्लाइंट्स को पेंशन के अलावा एक विविध रिटायरमेंट पोर्टफोलियो बनाने के महत्व पर चर्चा करें, ताकि उनकी वित्तीय स्वतंत्रता बनी रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

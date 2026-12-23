@@ -33,10 +33,6 @@ action_command_hi:  "फाइल करने से पहले अपनी 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the July 31 deadline approaching, I wanted to remind you that you don't need to wait for Form 16 to file your ITR. We can use your AIS and Form 26AS to ensure you stay compliant."
-advisor_talking_point_hi: "31 जुलाई की समय सीमा नजदीक है, मैं आपको याद दिलाना चाहता था कि ITR फाइल करने के लिए आपको Form 16 का इंतजार करने की जरूरत नहीं है। हम अनुपालन सुनिश्चित करने के लिए आपके AIS और Form 26AS का उपयोग कर सकते हैं।"
-advisor_opportunity_en:   "Offer ITR filing assistance as a value-added service to deepen client trust and gather data on their total income and investments."
-advisor_opportunity_hi:   "ग्राहकों का विश्वास गहरा करने और उनकी कुल आय और निवेश पर डेटा एकत्र करने के लिए एक मूल्य वर्धित सेवा के रूप में ITR फाइलिंग सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी आखिरी वर्किंग डे �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning a job change, remember to secure your health coverage. Converting your group policy is a smart way to avoid new waiting periods for pre-existing conditions."
-advisor_talking_point_hi: "यदि आप नौकरी बदलने की योजना बना रहे हैं, तो अपने हेल्थ इंश्योरेंस को सुरक्षित करना न भूलें। अपनी ग्रुप पॉलिसी को इंडिविजुअल प्लान में बदलना एक समझदारी भरा कदम है ताकि आपको वेटिंग पीरियड का सामना न करना पड़े।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's overall health insurance adequacy and suggest top-up plans if needed."
-advisor_opportunity_hi:   "इसे क्लाइंट की हेल्थ इंश्योरेंस की जरूरतों को रिव्यू करने के अवसर के रूप में उपयोग करें और जरूरत पड़ने पर टॉप-अप प्लान का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

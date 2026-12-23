@@ -32,10 +32,6 @@ action_command_hi:  "अपने ब्रोकर के अपडेटे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI's new margin relief for early pay-in will help improve your capital efficiency during active trading days. This change allows you to utilize your funds more effectively without extra margin blocks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI द्वारा अर्ली पे-इन पर दी गई नई मार्जिन राहत से आपकी ट्रेडिंग के दौरान कैपिटल एफिशिएंसी बेहतर होगी। अब आप बिना अतिरिक्त मार्जिन ब्लॉक किए अपने फंड का अधिक प्रभावी ढंग से उपयोग कर पाएंगे।"
-advisor_opportunity_en:   "Use this update to reach out to active trading clients and demonstrate how your platform/brokerage integration helps them maximize their available trading capital."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने सक्रिय ट्रेडिंग क्लाइंट्स से संपर्क करने के लिए करें और उन्हें दिखाएं कि कैसे आपका प्लेटफॉर्म/ब्रोकरेज इंटीग्रेशन उन्हें उपलब्ध ट्रेडिंग कैपिटल को अधिकतम करने में मदद करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

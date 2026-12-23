@@ -33,10 +33,6 @@ action_command_hi:  "यह जांचने के लिए कि क्य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent reports regarding SpiceJet's unpaid statutory dues. If you are currently employed there, please ensure you verify your PF and tax filings to avoid future discrepancies."
-advisor_talking_point_hi: "मैं SpiceJet के बकाया वैधानिक भुगतानों के बारे में हालिया रिपोर्टों की ओर आपका ध्यान आकर्षित करना चाहता था। यदि आप वहां कार्यरत हैं, तो कृपया भविष्य की विसंगतियों से बचने के लिए अपने PF और टैक्स फाइलिंग की जांच अवश्य करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients audit their financial records and ensure their employer compliance is in order."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके वित्तीय रिकॉर्ड की ऑडिट करने और यह सुनिश्चित करने में मदद करने के लिए करें कि उनके नियोक्ता का अनुपालन सही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

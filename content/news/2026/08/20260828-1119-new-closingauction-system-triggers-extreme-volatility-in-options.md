@@ -33,10 +33,6 @@ action_command_hi:  "अपने स्टॉप-लॉस सेटिंग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the extreme volatility observed during the new closing-auction system. Please ensure your risk management protocols are tight during expiry days."
-advisor_talking_point_hi: "मैं आपको नए क्लोजिंग-ऑक्शन सिस्टम के दौरान देखी गई अत्यधिक अस्थिरता के बारे में सचेत करना चाहता था। कृपया सुनिश्चित करें कि एक्सपायरी के दिनों में आपके रिस्क मैनेजमेंट प्रोटोकॉल सख्त हों।"
-advisor_opportunity_en:   "Use this to educate clients on the risks of intraday F&O and pivot them toward more stable, long-term wealth creation strategies."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को इंट्राडे F&O के जोखिमों के बारे में शिक्षित करने और उन्हें अधिक स्थिर, लॉन्ग-टर्म वेल्थ क्रिएशन रणनीतियों की ओर मोड़ने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

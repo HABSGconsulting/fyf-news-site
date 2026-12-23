@@ -35,10 +35,6 @@ action_command_hi:  "आगामी सभी TDS deductions के लिए �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Income Tax Department has introduced Form 141 to streamline TDS compliance. This should make your property and rent-related tax filings much smoother moving forward."
-advisor_talking_point_hi: "Income Tax Department ने TDS compliance को आसान बनाने के लिए Form 141 पेश किया है। इससे आपके property और rent से संबंधित tax filings भविष्य में काफी सरल हो जाएंगे।"
-advisor_opportunity_en:   "Educate your clients on this change to position yourself as a proactive advisor who stays on top of regulatory updates."
-advisor_opportunity_hi:   "अपने clients को इस बदलाव के बारे में शिक्षित करें ताकि आप एक ऐसे proactive advisor के रूप में पहचाने जाएं जो regulatory updates पर नजर रखता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

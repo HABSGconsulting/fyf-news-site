@@ -33,10 +33,6 @@ action_command_hi:  "अपने दैनिक लेनदेन में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick note to ensure you're aware that all coin designs are valid legal tender, as per the latest RBI clarification."
-advisor_talking_point_hi: "यह सुनिश्चित करने के लिए एक त्वरित नोट कि आप जानते हैं कि RBI के नवीनतम स्पष्टीकरण के अनुसार सभी सिक्कों के डिजाइन वैध मुद्रा हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on RBI's role in maintaining financial stability and trust in the currency."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को वित्तीय स्थिरता और मुद्रा में विश्वास बनाए रखने में RBI की भूमिका के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

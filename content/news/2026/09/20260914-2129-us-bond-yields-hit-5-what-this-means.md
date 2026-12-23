@@ -35,10 +35,6 @@ action_command_hi:  "अपने एसेट एलोकेशन की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising US Treasury yields are causing some market volatility. It is a good time to stay disciplined and avoid reactive changes to your equity portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि US Treasury yields में बढ़ोतरी से बाजार में थोड़ी अस्थिरता है। यह समय धैर्य रखने और अपने इक्विटी पोर्टफोलियो में बिना सोचे-समझे बदलाव न करने का है।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios for clients who are overweight on high-beta stocks."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रीबैलेंस करने के लिए करें जिनका हाई-बीटा स्टॉक्स में ज्यादा निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

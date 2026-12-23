@@ -34,10 +34,6 @@ action_command_hi:  "लॉन्ग-टर्म सरकारी योज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that premature withdrawals from government schemes often carry hidden costs. Please consult me before liquidating these to ensure we don't erode your long-term capital."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि सरकारी योजनाओं से समय से पहले पैसा निकालने पर अक्सर छिपे हुए शुल्क लगते हैं। कृपया इन्हें लिक्विडेट करने से पहले मुझसे बात करें ताकि आपके लॉन्ग-टर्म कैपिटल को नुकसान न हो।"
-advisor_opportunity_en:   "Use this to discuss liquidity planning with clients and ensure their emergency funds are separate from long-term retirement corpus."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ लिक्विडिटी प्लानिंग पर चर्चा करने के लिए करें और सुनिश्चित करें कि उनका इमरजेंसी फंड उनके रिटायरमेंट कॉर्पस से अलग हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

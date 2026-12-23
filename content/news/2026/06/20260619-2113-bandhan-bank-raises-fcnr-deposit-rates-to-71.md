@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा विदेशी मु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Bandhan Bank has increased FCNR deposit rates to 7.1% for 3-5 year tenures, which could be a good option for your foreign currency liquidity."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Bandhan Bank ने 3-5 साल की अवधि के लिए FCNR डिपॉजिट रेट्स को 7.1% तक बढ़ा दिया है, जो आपकी विदेशी मुद्रा लिक्विडिटी के लिए एक अच्छा विकल्प हो सकता है।"
-advisor_opportunity_en:   "Reach out to your NRI clients who hold idle foreign currency and discuss if this rate hike aligns with their current fixed income allocation."
-advisor_opportunity_hi:   "अपने उन NRI क्लाइंट्स से संपर्क करें जिनके पास विदेशी मुद्रा खाली पड़ी है और चर्चा करें कि क्या यह दर वृद्धि उनके मौजूदा फिक्स्ड इनकम एलोकेशन के साथ मेल खाती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have foreign income, filing Form 67 is essential to avoid double taxation. Let's ensure your ITR is prepared correctly this year."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आपकी विदेशी आय है, तो दोहरे टैक्स से बचने के लिए फॉर्म 67 भरना अनिवार्य है। आइए सुनिश्चित करें कि इस साल आपका ITR सही तरीके से तैयार हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the tax efficiency of your clients' global income streams and offer tax planning services."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की ग्लोबल इनकम स्ट्रीम्स की टैक्स दक्षता की समीक्षा करने और टैक्स प्लानिंग सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

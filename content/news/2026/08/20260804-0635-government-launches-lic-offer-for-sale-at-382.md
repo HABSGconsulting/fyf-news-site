@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो एलोक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the LIC OFS is opening this Wednesday at a floor price of ₹382. If you have been looking to increase your exposure to the insurance sector, this is a relevant development to consider."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि LIC का OFS इस बुधवार को ₹382 के फ्लोर प्राइस पर खुल रहा है। यदि आप इंश्योरेंस सेक्टर में अपना एक्सपोजर बढ़ाना चाह रहे हैं, तो यह एक महत्वपूर्ण घटना है जिस पर विचार किया जा सकता है।"
-advisor_opportunity_en:   "Use this event to discuss long-term value in the insurance sector with clients who have been waiting for a better entry point in LIC."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के साथ इंश्योरेंस सेक्टर में लॉन्ग-टर्म वैल्यू पर चर्चा करने के लिए करें जो LIC में बेहतर एंट्री पॉइंट का इंतजार कर रहे थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "इन इकाइयों की परिचालन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Following the Q1 updates for the demerged Vedanta entities, we are seeing some volatility. I am monitoring the operational performance closely to see if any adjustments are needed for your portfolio."
-advisor_talking_point_hi: "Vedanta की अलग हुई इकाइयों के Q1 अपडेट के बाद हम कुछ अस्थिरता देख रहे हैं। मैं परिचालन प्रदर्शन पर बारीकी से नजर रख रहा हूं ताकि यह देख सकूं कि आपके पोर्टफोलियो में किसी बदलाव की जरूरत है या नहीं।"
-advisor_opportunity_en:   "Reach out to clients holding these stocks to provide context on the demerger performance and manage potential panic selling."
-advisor_opportunity_hi:   "इन शेयरों को रखने वाले क्लाइंट्स से संपर्क करें ताकि उन्हें डीमर्जर के प्रदर्शन के बारे में जानकारी दी जा सके और पैनिक सेलिंग को रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

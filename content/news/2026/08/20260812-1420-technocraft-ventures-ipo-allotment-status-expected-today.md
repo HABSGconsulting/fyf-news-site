@@ -33,10 +33,6 @@ action_command_hi:  "रजिस्ट्रार की वेबसाइट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you applied for the Technocraft Ventures IPO, keep an eye on your inbox today for the allotment status. The current GMP suggests a decent listing gain."
-advisor_talking_point_hi: "यदि आपने Technocraft Ventures IPO के लिए आवेदन किया है, तो आज अलॉटमेंट स्टेटस के लिए अपना इनबॉक्स चेक करते रहें। वर्तमान GMP एक अच्छे लिस्टिंग गेन का संकेत दे रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to guide new investors on the IPO allotment process and how to manage listing day volatility."
-advisor_opportunity_hi:   "इसे नए निवेशकों को IPO अलॉटमेंट प्रक्रिया समझाने और लिस्टिंग के दिन की अस्थिरता को मैनेज करने के तरीके बताने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

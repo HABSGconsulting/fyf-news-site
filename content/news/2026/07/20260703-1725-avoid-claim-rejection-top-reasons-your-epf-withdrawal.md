@@ -33,10 +33,6 @@ action_command_hi:  "क्लेम फाइल करने से पहल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on EPFO claims. If you or your family are planning a withdrawal, checking these details now will save you a lot of paperwork later."
-advisor_talking_point_hi: "मैं आपके साथ EPFO क्लेम से जुड़ी यह जानकारी साझा करना चाहता था। यदि आप या आपका परिवार विड्रॉल की योजना बना रहे हैं, तो इन विवरणों को अभी चेक कर लेने से बाद में होने वाली परेशानी से बचा जा सकता है।"
-advisor_opportunity_en:   "Use this to offer a 'financial health check' for clients, ensuring their KYC and nominations are updated across all financial accounts, not just EPF."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के लिए 'फाइनेंशियल हेल्थ चेक' के रूप में करें, ताकि यह सुनिश्चित हो सके कि उनके KYC और नॉमिनेशन केवल EPF ही नहीं, बल्कि सभी फाइनेंशियल अकाउंट्स में अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

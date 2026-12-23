@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले वैल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Jio Platforms IPO is a significant event. If you are interested, let's review the RHP together to see if it fits your portfolio goals."
-advisor_talking_point_hi: "Jio Platforms का IPO एक महत्वपूर्ण घटना है। यदि आप इसमें रुचि रखते हैं, तो आइए RHP की समीक्षा करें ताकि यह देखा जा सके कि क्या यह आपके पोर्टफोलियो लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this IPO to engage clients on their IPO application strategy and portfolio diversification."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट्स को उनकी IPO आवेदन रणनीति और पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

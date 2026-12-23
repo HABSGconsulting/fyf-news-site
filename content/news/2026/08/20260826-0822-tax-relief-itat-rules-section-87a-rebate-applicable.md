@@ -34,10 +34,6 @@ action_command_hi:  "अपने ITR प्रोसेसिंग स्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding Section 87A rebates on STCG. If you faced issues with your tax assessment, we should review your filing."
-advisor_talking_point_hi: "मैं आपको STCG पर Section 87A की छूट से जुड़े हालिया ITAT फैसले के बारे में बताना चाहता था। यदि आपको अपने टैक्स असेसमेंट में कोई समस्या आई है, तो हमें आपकी फाइलिंग की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients who have significant STCG to offer tax audit or rectification services."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का STCG अधिक है, उनसे संपर्क करें और उन्हें टैक्स ऑडिट या सुधार (rectification) सेवाएं प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

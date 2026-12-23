@@ -32,10 +32,6 @@ action_command_hi:  "समय से पहले क्लोजर का व
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these updated guidelines for KVP, as I know you hold these certificates for your fixed income allocation."
-advisor_talking_point_hi: "मैं आपके साथ KVP के नियमों की जानकारी साझा करना चाहता था, क्योंकि मुझे पता है कि आपने अपने फिक्स्ड इनकम पोर्टफोलियो में इसे शामिल किया है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall debt allocation and see if they need more liquid instruments."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के कुल डेट एलोकेशन की समीक्षा करने के लिए करें और देखें कि क्या उन्हें अधिक लिक्विड विकल्पों की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

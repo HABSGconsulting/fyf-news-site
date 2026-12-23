@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान एसेट एलो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that international funds are gaining traction as a way to hedge domestic market volatility. It might be worth discussing if a small allocation fits your risk profile."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि इंटरनेशनल फंड्स घरेलू मार्केट की अस्थिरता को कम करने के लिए एक अच्छे विकल्प के रूप में उभर रहे हैं। क्या आपके रिस्क प्रोफाइल के हिसाब से इसमें थोड़ा एलोकेशन करना सही रहेगा, इस पर बात की जा सकती है।"
-advisor_opportunity_en:   "Use this trend to initiate conversations about geographic diversification and risk-adjusted returns with your HNI clients."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग अपने HNI क्लाइंट्स के साथ जियोग्राफिक डायवर्सिफिकेशन और रिस्क-एडजस्टेड रिटर्न पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

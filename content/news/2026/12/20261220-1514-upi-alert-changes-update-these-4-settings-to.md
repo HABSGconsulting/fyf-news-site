@@ -34,10 +34,6 @@ action_command_hi:  "आज ही अपने बैंकिंग ऐप म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that banks are changing SMS alert rules for UPI transactions starting January. Please ensure your email and app notifications are enabled to keep tracking your spends seamlessly."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि बैंक जनवरी से UPI ट्रांजेक्शन के लिए SMS अलर्ट के नियमों में बदलाव कर रहे हैं। अपने खर्चों को ट्रैक करने के लिए सुनिश्चित करें कि आपकी ईमेल और ऐप नोटिफिकेशन चालू हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help elderly clients navigate their banking apps and ensure their security settings are up to date."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने वरिष्ठ क्लाइंट्स को बैंकिंग ऐप इस्तेमाल करने में मदद करें ताकि उनकी सुरक्षा सेटिंग्स अपडेट रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

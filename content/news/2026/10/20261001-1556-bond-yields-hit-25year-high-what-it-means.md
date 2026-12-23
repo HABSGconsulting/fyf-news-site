@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट mutual fund के एवरेज �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising bond yields are putting pressure on debt funds. We should review your current debt allocation to ensure your portfolio remains resilient."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि बढ़ती बॉन्ड यील्ड का असर डेट फंड्स पर पड़ रहा है। हमें आपके वर्तमान डेट एलोकेशन की समीक्षा करनी चाहिए ताकि आपका पोर्टफोलियो सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of short-duration or floating-rate funds with clients concerned about interest rate risk."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ शॉर्ट-ड्यूरेशन या फ्लोटिंग-रेट फंड्स के लाभों पर चर्चा करने के लिए करें जो ब्याज दर के जोखिम को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

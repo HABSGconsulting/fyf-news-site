@@ -35,10 +35,6 @@ action_command_hi:  "अपना टैक्स रिटर्न फाइ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that for any property sales this year, the new tax rules offer a choice between 12.5% flat LTCG and 20% with indexation. We should run a quick simulation to see which option minimizes your tax outgo before you file."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस वर्ष प्रॉपर्टी बिक्री पर नए टैक्स नियमों के तहत 12.5% फ्लैट LTCG और इंडेक्सेशन के साथ 20% LTCG का विकल्प है। टैक्स फाइल करने से पहले हमें एक बार गणना कर लेनी चाहिए कि आपके लिए कौन सा विकल्प बेहतर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients who have recently sold property, offering a tax-optimization review as a value-add service."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स से संपर्क करने के अवसर के रूप में उपयोग करें जिन्होंने हाल ही में प्रॉपर्टी बेची है, और उन्हें टैक्स-ऑप्टिमाइज़ेशन रिव्यू की सेवा प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

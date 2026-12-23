@@ -34,10 +34,6 @@ action_command_hi:  "नुकसान को carry forward करने का
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have booked any losses in your portfolio this year, filing your ITR on time is crucial to carry those losses forward for future tax benefits."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आपने इस वर्ष अपने पोर्टफोलियो में कोई नुकसान उठाया है, तो भविष्य में टैक्स लाभ पाने के लिए समय पर ITR फाइल करना बहुत जरूरी है ताकि आप उस नुकसान को carry forward कर सकें।"
-advisor_opportunity_en:   "Use this to reach out to clients who have had a rough year in the markets, offering to help them file ITRs to optimize their tax position."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनका बाजार में साल खराब रहा है, और उन्हें अपनी टैक्स स्थिति को अनुकूलित करने के लिए ITR फाइल करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

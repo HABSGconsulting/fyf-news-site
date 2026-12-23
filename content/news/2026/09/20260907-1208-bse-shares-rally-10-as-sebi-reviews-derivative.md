@@ -33,10 +33,6 @@ action_command_hi:  "SEBI के आने वाले कंसल्टेश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am closely monitoring the regulatory developments regarding derivative settlement. These changes could impact market structure, and I will keep you updated on any implications for your trading activity."
-advisor_talking_point_hi: "मैं डेरिवेटिव सेटलमेंट से जुड़े रेगुलेटरी बदलावों पर बारीकी से नजर रख रहा हूँ। ये बदलाव मार्केट स्ट्रक्चर को प्रभावित कर सकते हैं, और मैं आपकी ट्रेडिंग एक्टिविटी पर पड़ने वाले किसी भी असर के बारे में आपको अपडेट रखूँगा।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the importance of regulatory risk and how it influences exchange valuations."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को रेगुलेटरी रिस्क के महत्व के बारे में शिक्षित करने के लिए करें और बताएं कि यह कैसे एक्सचेंज की वैल्यूएशन को प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

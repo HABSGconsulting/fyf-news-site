@@ -33,10 +33,6 @@ action_command_hi:  "देरी से बचने के लिए शुक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that banks are closed this Friday for Gandhi Jayanti; please plan your transfers accordingly."
-advisor_talking_point_hi: "बस एक छोटी सी याद दिलाने के लिए कि गांधी जयंती के कारण इस शुक्रवार बैंक बंद हैं; कृपया अपने ट्रांसफर की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "None."
-advisor_opportunity_hi:   "कोई नहीं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

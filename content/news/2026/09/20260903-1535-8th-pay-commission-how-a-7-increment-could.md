@@ -32,10 +32,6 @@ action_command_hi:  "अपनी डिस्पोजेबल इनकम �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With talks of the 8th Pay Commission, it is a good time to revisit your long-term financial goals and see how a potential salary increase can accelerate your wealth creation."
-advisor_talking_point_hi: "8th Pay Commission की चर्चाओं के साथ, यह आपके लॉन्ग-टर्म फाइनेंशियल लक्ष्यों को दोबारा देखने का सही समय है। देखें कि संभावित सैलरी बढ़ोतरी आपकी वेल्थ क्रिएशन को कैसे तेज कर सकती है।"
-advisor_opportunity_en:   "Reach out to government employee clients to discuss how to allocate potential surplus income into tax-efficient investment vehicles."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और चर्चा करें कि संभावित अतिरिक्त आय को tax-efficient निवेश विकल्पों में कैसे निवेश किया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

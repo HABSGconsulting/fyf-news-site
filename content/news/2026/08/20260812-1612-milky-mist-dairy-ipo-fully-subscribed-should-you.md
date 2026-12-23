@@ -34,10 +34,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Milky Mist IPO has seen strong demand. While the GMP is attractive, please ensure your decision aligns with your long-term portfolio goals rather than just listing gains."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Milky Mist IPO में काफी मांग देखी जा रही है। हालाँकि GMP आकर्षक है, लेकिन कृपया सुनिश्चित करें कि आपका निर्णय केवल लिस्टिंग गेन के बजाय आपके पोर्टफोलियो के दीर्घकालिक लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this opportunity to educate clients on the difference between 'listing gains' and 'fundamental value' in the dairy sector."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को डेयरी क्षेत्र में 'लिस्टिंग गेन' और 'फंडामेंटल वैल्यू' के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

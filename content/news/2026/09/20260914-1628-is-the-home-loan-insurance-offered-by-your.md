@@ -32,10 +32,6 @@ action_command_hi:  "बैंक के ऑफर की तुलना एक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are considering a home loan, don't just sign up for the bank's bundled insurance. A separate term plan is often more cost-effective and provides better coverage for your family."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि यदि आप home loan लेने की सोच रहे हैं, तो बैंक द्वारा दिए जाने वाले insurance को आँख बंद करके न लें। एक अलग term plan अक्सर ज्यादा किफायती होता है और आपके परिवार को बेहतर सुरक्षा देता है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's existing protection portfolio and suggest a comprehensive term insurance plan instead of bank-linked products."
-advisor_opportunity_hi:   "इस मौके का उपयोग अपने क्लाइंट के मौजूदा protection portfolio की समीक्षा करने और उन्हें बैंक-लिंक्ड उत्पादों के बजाय एक व्यापक term insurance प्लान सुझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

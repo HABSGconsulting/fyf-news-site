@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो अनुश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these common pitfalls. Staying disciplined with your SIP and ignoring market noise is the most effective way to reach your financial goals."
-advisor_talking_point_hi: "मैं आपके साथ ये सामान्य गलतियाँ साझा करना चाहता था। अपनी SIP के साथ अनुशासित रहना और मार्केट के शोर को नजरअंदाज करना ही आपके वित्तीय लक्ष्यों तक पहुँचने का सबसे प्रभावी तरीका है।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a portfolio review and reinforce the importance of long-term holding."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो रिव्यू करने और लॉन्ग-टर्म होल्डिंग के महत्व को समझाने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

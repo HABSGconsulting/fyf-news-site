@@ -32,10 +32,6 @@ action_command_hi:  "अपनी होल्डिंग की जांच �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that TCS has announced an interim dividend of Rs 12 per share. If you hold this stock, please ensure your records are updated to receive the payout."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि TCS ने 12 रुपये प्रति शेयर का interim dividend घोषित किया है। यदि आपके पास यह शेयर है, तो कृपया सुनिश्चित करें कि payout प्राप्त करने के लिए आपके रिकॉर्ड अपडेटेड हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's IT sector exposure and discuss if they wish to reinvest the dividend into their existing SIPs."
-advisor_opportunity_hi:   "इसे क्लाइंट के IT sector exposure की समीक्षा करने के अवसर के रूप में उपयोग करें और चर्चा करें कि क्या वे इस dividend को अपने मौजूदा SIP में reinvest करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

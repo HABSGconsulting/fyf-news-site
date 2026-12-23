@@ -33,10 +33,6 @@ action_command_hi:  "क्रॉप लोन रीस्ट्रक्चर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Maharashtra drought relief measures. If you have exposure to agricultural loans or rural business assets in the state, let's review your eligibility for these concessions to manage your cash flow effectively."
-advisor_talking_point_hi: "मैं आपको महाराष्ट्र में हाल ही में घोषित सूखा राहत उपायों के बारे में बताना चाहता था। यदि आपके पास राज्य में कृषि लोन या ग्रामीण व्यावसायिक संपत्ति है, तो आइए अपनी कैश फ्लो को बेहतर ढंग से प्रबंधित करने के लिए इन रियायतों के लिए अपनी पात्रता की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to clients with rural business exposure to assist them in navigating the documentation for loan restructuring, strengthening your role as a trusted advisor."
-advisor_opportunity_hi:   "ग्रामीण व्यावसायिक एक्सपोजर वाले ग्राहकों से सक्रिय रूप से संपर्क करें और लोन रीस्ट्रक्चरिंग के लिए आवश्यक दस्तावेजों को समझने में उनकी सहायता करें, जिससे एक विश्वसनीय सलाहकार के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

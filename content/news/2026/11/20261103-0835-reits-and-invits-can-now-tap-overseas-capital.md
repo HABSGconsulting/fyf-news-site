@@ -34,10 +34,6 @@ action_command_hi:  "नज़र रखें कि आपके मौजू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI's new framework for REITs and InvITs to access global capital is a positive step for sector liquidity. It may lead to better valuation and growth for these trusts."
-advisor_talking_point_hi: "REITs और InvITs के लिए वैश्विक पूंजी तक पहुँचने का SEBI का नया ढांचा सेक्टर की लिक्विडिटी के लिए एक सकारात्मक कदम है। इससे इन ट्रस्टों के लिए बेहतर वैल्यूएशन और विकास हो सकता है।"
-advisor_opportunity_en:   "Use this news to discuss the maturity of the Indian REIT market with HNI clients and potential for global portfolio integration."
-advisor_opportunity_hi:   "इस खबर का उपयोग HNI क्लाइंट्स के साथ भारतीय REIT मार्केट की परिपक्वता और वैश्विक पोर्टफोलियो एकीकरण की संभावनाओं पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

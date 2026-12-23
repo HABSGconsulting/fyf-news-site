@@ -34,10 +34,6 @@ action_command_hi:  "आज आवेदन जमा करने से पह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Hy-Tech Engineers IPO is closing today with massive oversubscription. Please ensure your application is submitted if you have decided to participate."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Hy-Tech Engineers IPO आज बंद हो रहा है और इसमें बहुत अधिक सब्सक्रिप्शन है। यदि आपने इसमें भाग लेने का निर्णय लिया है, तो कृपया सुनिश्चित करें कि आपका आवेदन आज जमा हो जाए।"
-advisor_opportunity_en:   "Use this high-demand IPO as a conversation starter to educate clients on the risks of chasing listing gains versus long-term fundamental investing."
-advisor_opportunity_hi:   "इस उच्च मांग वाले IPO का उपयोग क्लाइंट्स को लिस्टिंग गेन्स के पीछे भागने बनाम लॉन्ग-टर्म फंडामेंटल इन्वेस्टिंग के जोखिमों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

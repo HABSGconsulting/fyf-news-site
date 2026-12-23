@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that 10-year bond yields have crossed the 7% mark due to global cues. While this creates short-term volatility, it is a good time to ensure your debt portfolio is aligned with your risk profile."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि वैश्विक संकेतों के कारण 10-वर्षीय बॉन्ड यील्ड 7% के स्तर को पार कर गई है। हालांकि इससे अल्पकालिक अस्थिरता बढ़ सकती है, लेकिन यह सुनिश्चित करने का सही समय है कि आपका डेट पोर्टफोलियो आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of short-duration debt funds with clients who are worried about interest rate risk."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन ग्राहकों के साथ शॉर्ट-ड्यूरेशन डेट फंड्स के लाभों पर चर्चा करने के लिए करें जो ब्याज दर जोखिम को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

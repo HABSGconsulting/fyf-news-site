@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन विंडो खु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Bonfiglioli Transmissions IPO is opening soon. If you are interested in applying, let's review the company fundamentals together."
-advisor_talking_point_hi: "Bonfiglioli Transmissions का IPO जल्द ही खुल रहा है। यदि आप इसमें आवेदन करने के इच्छुक हैं, तो आइए कंपनी के फंडामेंटल्स की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO as an educational touchpoint to explain the IPO subscription process to new investors."
-advisor_opportunity_hi:   "नए निवेशकों को IPO सब्सक्रिप्शन प्रक्रिया समझाने के लिए इस IPO का उपयोग एक शैक्षिक अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

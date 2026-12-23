@@ -33,10 +33,6 @@ action_command_hi:  "अतिरिक्त लागत की चिंत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that UPI remains free, so you can continue your digital payment habits without concern."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता था कि UPI मुफ्त बना रहेगा, इसलिए आप बिना किसी चिंता के अपनी डिजिटल भुगतान की आदतें जारी रख सकते हैं।"
-advisor_opportunity_en:   "Use this to reinforce the benefits of digital adoption for small business clients."
-advisor_opportunity_hi:   "इसका उपयोग छोटे व्यावसायिक ग्राहकों के लिए डिजिटल अपनाने के लाभों को सुदृढ़ करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

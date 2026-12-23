@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स-फ्री कंपाउंडिंग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that SSY remains one of the most tax-efficient tools for your daughter's future. Let's ensure your annual contributions are on track."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि SSY आपकी बेटी के भविष्य के लिए सबसे अधिक टैक्स-कुशल साधनों में से एक है। आइए सुनिश्चित करें कि आपका वार्षिक योगदान सही ट्रैक पर है।"
-advisor_opportunity_en:   "Use this to review the education corpus of clients with young daughters and suggest topping up their SSY accounts."
-advisor_opportunity_hi:   "इसका उपयोग छोटी बेटियों वाले क्लाइंट्स के एजुकेशन कॉर्पस की समीक्षा करने और उनके SSY अकाउंट्स में टॉप-अप का सुझाव देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "ड्राफ्ट सर्कुलर की सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing a more rationalized approach to settlement penalties. If you have any ongoing compliance matters, this could be a significant development for your case."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI सेटलमेंट पेनल्टी के लिए अधिक तर्कसंगत दृष्टिकोण का प्रस्ताव दे रही है। यदि आपके कोई चल रहे अनुपालन मामले हैं, तो यह आपके लिए एक महत्वपूर्ण बदलाव हो सकता है।"
-advisor_opportunity_en:   "Reach out to clients with pending regulatory issues to discuss how this proposal might benefit their specific legal strategy."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के कानूनी मामले लंबित हैं, उनसे संपर्क करें और चर्चा करें कि यह प्रस्ताव उनकी कानूनी रणनीति के लिए कैसे फायदेमंद हो सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "जॉइंट लोन के लिए आवेदन 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you're considering a joint home loan, remember that while it boosts eligibility, it also means shared liability. Let's discuss the tax implications for both of you."
-advisor_talking_point_hi: "यदि आप जॉइंट होम लोन पर विचार कर रहे हैं, तो याद रखें कि यह पात्रता तो बढ़ाता है, लेकिन इसका मतलब साझा जिम्मेदारी भी है। आइए आप दोनों के लिए इसके टैक्स प्रभावों पर चर्चा करें।"
-advisor_opportunity_en:   "Offer to help clients calculate the optimal split of loan liability to maximize tax benefits under Section 80C and Section 24(b)."
-advisor_opportunity_hi:   "क्लाइंट्स को सेक्शन 80C और सेक्शन 24(b) के तहत टैक्स लाभ को अधिकतम करने के लिए लोन लायबिलिटी के सही बंटवारे की गणना करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

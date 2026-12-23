@@ -33,10 +33,6 @@ action_command_hi:  "अपने EPFO पोर्टल पर लॉग इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are an EPFO member, you might be eligible for a ₹7,500 incentive under the PM Viksit Bharat Rozgar Yojana. It's worth checking your status today."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि यदि आप EPFO सदस्य हैं, तो आप PM Viksit Bharat Rozgar Yojana के तहत ₹7,500 के प्रोत्साहन के लिए पात्र हो सकते हैं। आज ही अपनी स्थिति की जांच करना उचित रहेगा।"
-advisor_opportunity_en:   "Help your salaried clients navigate this claim process to build trust and suggest investing the extra cash into a liquid fund or SIP."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स को इस दावा प्रक्रिया में मदद करें ताकि विश्वास बढ़े और अतिरिक्त नकदी को लिक्विड फंड या SIP में निवेश करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "इन कॉर्पोरेट लाभों के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that several companies in your portfolio, like TCS and Vedanta, have upcoming ex-dates for dividends or bonuses this week."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि आपके पोर्टफोलियो की कुछ कंपनियों जैसे TCS और Vedanta में इस सप्ताह डिविडेंड या बोनस के लिए ex-date है।"
-advisor_opportunity_en:   "Reach out to clients to explain how dividends and bonuses affect their portfolio value and tax implications."
-advisor_opportunity_hi:   "क्लाइंट्स को समझाएं कि डिविडेंड और बोनस उनके पोर्टफोलियो वैल्यू और टैक्स पर कैसे असर डालते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

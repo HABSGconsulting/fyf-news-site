@@ -34,10 +34,6 @@ action_command_hi:  "अप्लाई करने से पहले कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Fusion CX IPO is opening soon. If you are considering an application, let's review if it fits your risk profile and current portfolio allocation."
-advisor_talking_point_hi: "Fusion CX का IPO जल्द ही आ रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए देखें कि क्या यह आपके रिस्क प्रोफाइल और मौजूदा पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this IPO to initiate a conversation with clients about their primary market strategy and risk appetite."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट्स के साथ उनकी प्राइमरी मार्केट स्ट्रैटेजी और रिस्क लेने की क्षमता पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

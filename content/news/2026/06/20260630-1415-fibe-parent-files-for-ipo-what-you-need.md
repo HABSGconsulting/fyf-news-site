@@ -34,10 +34,6 @@ action_command_hi:  "कंपनी के बिजनेस मॉडल औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Fibe has filed its DRHP for an IPO. It is an interesting development in the fintech space that we should monitor as the valuation details emerge."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Fibe ने IPO के लिए अपना DRHP फाइल कर दिया है। फिनटेक स्पेस में यह एक महत्वपूर्ण घटना है, जिस पर हमें नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in fintech to discuss the broader digital lending landscape and risks associated with new-age tech IPOs."
-advisor_opportunity_hi:   "फिनटेक में रुचि रखने वाले क्लाइंट्स के साथ इस खबर का उपयोग डिजिटल लेंडिंग लैंडस्केप और नए जमाने के टेक IPO से जुड़े जोखिमों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

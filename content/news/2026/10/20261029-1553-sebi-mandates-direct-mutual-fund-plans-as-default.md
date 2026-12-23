@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा रेगुलर प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is moving towards direct plans as the default, which highlights the importance of understanding your investment costs."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI अब डायरेक्ट प्लान्स को डिफॉल्ट बनाने की ओर बढ़ रहा है, जो यह दर्शाता है कि अपने निवेश की लागत को समझना कितना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this to explain the value of your advisory services vs. the cost of direct plans to retain clients who might be confused by the change."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डायरेक्ट प्लान्स बनाम आपकी एडवाइजरी सेवाओं के मूल्य को समझाने के लिए करें ताकि आप उन क्लाइंट्स को बनाए रख सकें जो इस बदलाव से भ्रमित हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

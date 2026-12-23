@@ -35,10 +35,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that tax filing season is approaching; please ensure your capital gains data is reconciled with your AIS to avoid any discrepancies. Let me know if you need help pulling your consolidated tax reports."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि ITR फाइलिंग का समय नज़दीक है; कृपया सुनिश्चित करें कि आपके कैपिटल गेन्स का डेटा AIS के साथ मेल खाता हो ताकि कोई विसंगति न हो। यदि आपको अपने टैक्स रिपोर्ट निकालने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-harvesting reviews or to assist clients in organizing their investment statements for the upcoming filing season."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप क्लाइंट्स को टैक्स-हार्वेस्टिंग की समीक्षा करने या आगामी फाइलिंग सीजन के लिए उनके निवेश स्टेटमेंट व्यवस्थित करने में मदद कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

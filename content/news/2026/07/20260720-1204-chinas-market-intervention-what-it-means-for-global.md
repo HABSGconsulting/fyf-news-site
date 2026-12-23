@@ -32,10 +32,6 @@ action_command_hi:  "अपने इंटरनेशनल फंड पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm monitoring the situation in China. While it's causing some global noise, it shouldn't fundamentally change your long-term asset allocation strategy."
-advisor_talking_point_hi: "मैं चीन की स्थिति पर नज़र रख रहा हूँ। हालांकि इससे ग्लोबल स्तर पर कुछ हलचल है, लेकिन इससे आपकी लॉन्ग-टर्म एसेट एलोकेशन रणनीति में कोई बुनियादी बदलाव नहीं आना चाहिए।"
-advisor_opportunity_en:   "Use this to educate clients on the importance of geographic diversification and the risks of emerging market volatility."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को भौगोलिक विविधता (geographic diversification) के महत्व और इमर्जिंग मार्केट की अस्थिरता के जोखिमों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

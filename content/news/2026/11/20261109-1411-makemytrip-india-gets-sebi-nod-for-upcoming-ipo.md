@@ -35,10 +35,6 @@ action_command_hi:  "निवेश का कोई भी निर्णय 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that MakeMyTrip India has received SEBI approval for its IPO. It is a well-known consumer brand, and we should monitor the RHP once it is released to assess if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि MakeMyTrip India को अपने IPO के लिए SEBI की मंजूरी मिल गई है। यह एक जाना-माना कंज्यूमर ब्रांड है, और हमें इसके RHP के आने का इंतज़ार करना चाहिए ताकि हम देख सकें कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this news to engage clients interested in the travel and tech sector. Discuss the pros and cons of IPO investing versus established mutual funds."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ जुड़ने के लिए करें जो ट्रैवल और टेक सेक्टर में रुचि रखते हैं। उन्हें IPO में निवेश करने और म्यूचुअल फंड के जरिए निवेश करने के अंतर को समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

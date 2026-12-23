@@ -32,10 +32,6 @@ action_command_hi:  "घबराकर शेयर न बेचें; डी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify the price drop in Triveni Engineering. It is purely a technical adjustment due to the demerger, so your total investment value remains intact."
-advisor_talking_point_hi: "मैं Triveni Engineering के शेयर की कीमतों में आई गिरावट को स्पष्ट करना चाहता था। यह डीमर्जर के कारण एक तकनीकी समायोजन है, इसलिए आपके निवेश का कुल मूल्य सुरक्षित है।"
-advisor_opportunity_en:   "Proactively reach out to affected clients to prevent panic selling and explain the value unlocking potential of the demerger."
-advisor_opportunity_hi:   "घबराहट में बिकवाली रोकने के लिए प्रभावित क्लाइंट्स से सक्रिय रूप से संपर्क करें और डीमर्जर से वैल्यू अनलॉक होने की संभावना के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

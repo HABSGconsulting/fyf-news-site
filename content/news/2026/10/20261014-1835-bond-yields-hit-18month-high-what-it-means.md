@@ -34,10 +34,6 @@ action_command_hi:  "अपने debt पोर्टफोलियो की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising bond yields are putting pressure on debt funds. We should review your portfolio's duration to ensure it aligns with your risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि बढ़ती bond yields का असर debt funds पर पड़ रहा है। हमें आपके पोर्टफोलियो की duration की समीक्षा करनी चाहिए ताकि यह सुनिश्चित हो सके कि यह आपके जोखिम लेने की क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to educate clients on the inverse relationship between yields and prices, and shift them to accrual-based funds if they are risk-averse."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट्स को yields और कीमतों के बीच के विपरीत संबंध के बारे में शिक्षित करने के लिए करें, और यदि वे जोखिम से बचना चाहते हैं तो उन्हें accrual-based funds में शिफ्ट करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "इश्यू खुलने से पहले वै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Master Chains N Jewels has filed for an IPO. We will review the financials once the red herring prospectus is finalized."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Master Chains N Jewels ने IPO के लिए आवेदन किया है। रेड हेरिंग प्रॉस्पेक्टस आने के बाद हम इसके फाइनेंशियल्स की समीक्षा करेंगे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss your client's current exposure to the jewellery sector and their appetite for new listings."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के साथ ज्वैलरी सेक्टर में उनके मौजूदा एक्सपोजर और नई लिस्टिंग में रुचि पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

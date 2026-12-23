@@ -35,10 +35,6 @@ action_command_hi:  "अपने बैंक के साथ लंबित 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that RBI has tightened rules on bank service delays. If you have any pending issues with property documents or credit card closures, you may be entitled to daily compensation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI ने बैंक की सेवाओं में देरी को लेकर नियम सख्त कर दिए हैं। यदि आपके पास संपत्ति के दस्तावेज या क्रेडिट कार्ड बंद करने से संबंधित कोई लंबित मामला है, तो आप दैनिक मुआवजे के हकदार हो सकते हैं।"
-advisor_opportunity_en:   "Use this to proactively reach out to clients who have complained about banking service issues, helping them draft formal complaints to claim their dues."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों से संपर्क करने के लिए करें जिन्होंने बैंकिंग सेवाओं में देरी की शिकायत की है, और उन्हें अपना बकाया दावा करने के लिए औपचारिक शिकायत लिखने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

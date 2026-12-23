@@ -35,10 +35,6 @@ action_command_hi:  "अपने debt fund की average maturity और credi
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that 10-year bond yields have risen to 7.19%. This may cause some short-term volatility in your debt fund NAVs, but it is a standard market adjustment."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि 10-year bond yields बढ़कर 7.19% हो गए हैं। इससे आपके debt fund NAV में कुछ अल्पकालिक उतार-चढ़ाव हो सकते हैं, लेकिन यह एक सामान्य बाजार समायोजन है।"
-advisor_opportunity_en:   "Use this environment to explain the concept of duration risk to clients and discuss the benefits of moving to shorter-duration funds if they are risk-averse."
-advisor_opportunity_hi:   "इस माहौल का उपयोग ग्राहकों को duration risk की अवधारणा समझाने के लिए करें और यदि वे जोखिम से बचना चाहते हैं, तो उन्हें shorter-duration funds में जाने के लाभों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

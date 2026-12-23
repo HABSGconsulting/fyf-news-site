@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंश्योरेंस दस्ता
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "IRDAI is taking strong steps to curb insurance mis-selling. It is a good time to review your existing insurance coverage to ensure it is the right fit for your needs."
-advisor_talking_point_hi: "IRDAI इंश्योरेंस मिस-सेलिंग को रोकने के लिए कड़े कदम उठा रहा है। यह सही समय है कि आप अपनी मौजूदा इंश्योरेंस कवरेज की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह आपकी जरूरतों के लिए सही है।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a 'Policy Audit' service to clients to build trust and identify gaps in their insurance coverage."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के लिए 'पॉलिसी ऑडिट' सर्विस देने के अवसर के रूप में उपयोग करें, ताकि भरोसा बढ़े और उनकी इंश्योरेंस कवरेज में कमियों की पहचान हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

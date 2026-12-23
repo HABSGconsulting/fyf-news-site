@@ -33,10 +33,6 @@ action_command_hi:  "बिडिंग विंडो बंद होने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Waterways Leisure Tourism IPO is seeing low institutional interest. Please be cautious if you are considering an application for listing gains."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Waterways Leisure Tourism IPO में संस्थागत निवेशकों की रुचि कम है। यदि आप लिस्टिंग गेन्स के लिए आवेदन करने पर विचार कर रहे हैं, तो कृपया सावधानी बरतें।"
-advisor_opportunity_en:   "Use this as a teaching moment to explain the importance of institutional subscription in IPOs to your retail clients."
-advisor_opportunity_hi:   "अपने रिटेल क्लाइंट्स को IPO में संस्थागत सब्सक्रिप्शन के महत्व को समझाने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

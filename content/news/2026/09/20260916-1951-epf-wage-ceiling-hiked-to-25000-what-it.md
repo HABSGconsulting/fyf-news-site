@@ -34,10 +34,6 @@ action_command_hi:  "अपनी नई सैलरी स्लिप दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government has raised the EPF wage ceiling to ₹25,000. This will slightly reduce your monthly take-home pay but will significantly boost your long-term retirement corpus."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार ने EPF वेज सीलिंग को बढ़ाकर ₹25,000 कर दिया है। इससे आपकी मासिक टेक-होम सैलरी में थोड़ी कमी आएगी, लेकिन आपके रिटायरमेंट कॉर्पस में लंबी अवधि में बड़ी वृद्धि होगी।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's retirement plan and demonstrate how increased EPF contributions improve their long-term financial security."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के रिटायरमेंट प्लान की समीक्षा करने के अवसर के रूप में उपयोग करें और उन्हें दिखाएं कि कैसे बढ़ा हुआ EPF योगदान उनकी लंबी अवधि की वित्तीय सुरक्षा को बेहतर बनाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

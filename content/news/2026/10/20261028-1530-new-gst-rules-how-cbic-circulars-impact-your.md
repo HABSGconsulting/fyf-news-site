@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वर्तमान GST फाइलिं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new CBIC circulars regarding GST compliance. It is a good time to review your tax documentation to ensure you are fully aligned with these updated procedures."
-advisor_talking_point_hi: "मैं आपको GST अनुपालन से जुड़े नए CBIC सर्कुलर के बारे में बताना चाहता था। यह सही समय है कि आप अपने टैक्स दस्तावेजों की समीक्षा कर लें ताकि यह सुनिश्चित हो सके कि आप इन अपडेटेड प्रक्रियाओं का पूरी तरह पालन कर रहे हैं।"
-advisor_opportunity_en:   "Use this update to offer a 'GST Compliance Health Check' to your business owner clients, strengthening your role as a trusted financial partner."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने बिजनेस ओनर क्लाइंट्स को 'GST कंप्लायंस हेल्थ चेक' की सुविधा देने के लिए करें, जिससे एक भरोसेमंद वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

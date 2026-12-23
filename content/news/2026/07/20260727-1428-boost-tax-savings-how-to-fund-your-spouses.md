@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स अनुपालन के लिए अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are looking to optimize your tax liability this year, we can look at funding your spouse's PPF account. It is a great way to utilize the Section 80C limit effectively."
-advisor_talking_point_hi: "यदि आप इस वर्ष अपनी टैक्स देनदारी को कम करना चाहते हैं, तो हम आपके जीवनसाथी के PPF खाते में निवेश करने पर विचार कर सकते हैं। यह Section 80C की सीमा का प्रभावी ढंग से उपयोग करने का एक शानदार तरीका है।"
-advisor_opportunity_en:   "Use this to initiate a tax-planning discussion with clients and help them structure their family investments for better tax efficiency."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ टैक्स-प्लानिंग पर चर्चा शुरू करने और उन्हें बेहतर टैक्स दक्षता के लिए अपने पारिवारिक निवेश को व्यवस्थित करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप डिविडेंड का लाभ 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that today is the record date deadline for several stocks including Wipro. If you are holding these for income, ensure your trades are settled in time."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि आज Wipro सहित कई शेयरों के लिए डिविडेंड की रिकॉर्ड डेट है। यदि आप आय के लिए इन्हें होल्ड कर रहे हैं, तो सुनिश्चित करें कि आपके ट्रेड समय पर सेटल हो गए हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios for dividend-yielding stocks and discuss their cash flow requirements."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो में डिविडेंड देने वाले शेयरों की समीक्षा करने और उनकी कैश फ्लो जरूरतों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

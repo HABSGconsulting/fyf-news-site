@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा NPS एलोकेशन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on NPS allocation. It's a great time to check if your current choice still matches your long-term retirement strategy."
-advisor_talking_point_hi: "मैं आपके साथ NPS एलोकेशन पर यह गाइड शेयर करना चाहता था। यह चेक करने का सही समय है कि क्या आपका मौजूदा विकल्प अभी भी आपकी लॉन्ग-टर्म रिटायरमेंट स्ट्रैटेजी से मेल खाता है।"
-advisor_opportunity_en:   "Help clients switch their NPS allocation if their risk profile has changed since they first opened the account."
-advisor_opportunity_hi:   "अगर अकाउंट खोलने के बाद से क्लाइंट का रिस्क प्रोफाइल बदल गया है, तो उन्हें अपना NPS एलोकेशन बदलने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

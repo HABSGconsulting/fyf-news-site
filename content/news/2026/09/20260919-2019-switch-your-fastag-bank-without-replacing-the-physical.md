@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप अपनी वर्तमान सर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick update: you can now switch your FASTag bank account through the Rajmargyatra app without needing to replace your physical tag. It's a convenient way to manage your toll payments if you've been facing service issues with your current bank."
-advisor_talking_point_hi: "मैं आपको एक जरूरी अपडेट देना चाहता था: अब आप Rajmargyatra ऐप के जरिए अपना FASTag बैंक बदल सकते हैं, इसके लिए आपको नया टैग लेने की जरूरत नहीं है। अगर आपको अपने मौजूदा बैंक के साथ सर्विस में दिक्कत आ रही है, तो यह एक आसान समाधान है।"
-advisor_opportunity_en:   "Use this as a touchpoint to engage with clients who own vehicles, reinforcing your role as a helpful financial guide for their daily digital transactions."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ जुड़ने के एक मौके के रूप में इस्तेमाल करें जिनके पास वाहन हैं, ताकि आप उनके दैनिक डिजिटल ट्रांजेक्शन के लिए एक मददगार सलाहकार के रूप में अपनी भूमिका को और मजबूत कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

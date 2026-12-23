@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is reviewing the open-market buyback mechanism. This could be a positive signal for companies in your portfolio that have been sitting on excess cash."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ओपन-मार्केट बायबैक मैकेनिज्म की समीक्षा कर रहा है। यह आपके पोर्टफोलियो की उन कंपनियों के लिए एक सकारात्मक संकेत हो सकता है जिनके पास अतिरिक्त कैश है।"
-advisor_opportunity_en:   "Use this news to discuss capital allocation strategies with HNI clients who hold cash-rich stocks."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन HNI क्लाइंट्स के साथ कैपिटल एलोकेशन रणनीतियों पर चर्चा करने के लिए करें जिनके पास कैश-रिच स्टॉक्स हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

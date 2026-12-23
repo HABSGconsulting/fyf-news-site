@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के एग्जिट ऑफर प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you hold shares in a company announcing delisting, please let me know. We need to evaluate the exit offer price to decide the best course of action for your portfolio."
-advisor_talking_point_hi: "यदि आपके पास ऐसी किसी कंपनी के शेयर हैं जो डीलिस्टिंग की घोषणा कर रही है, तो कृपया मुझे बताएं। हमें आपके पोर्टफोलियो के लिए सही निर्णय लेने हेतु एग्जिट ऑफर प्राइस का मूल्यांकन करना होगा।"
-advisor_opportunity_en:   "Proactively audit client portfolios for exposure to companies with low market cap or regulatory issues to mitigate delisting risks."
-advisor_opportunity_hi:   "डीलिस्टिंग के जोखिम को कम करने के लिए क्लाइंट पोर्टफोलियो में कम मार्केट कैप या रेगुलेटरी समस्याओं वाली कंपनियों की सक्रिय रूप से जांच करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

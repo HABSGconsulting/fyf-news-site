@@ -33,10 +33,6 @@ action_command_hi:  "अपना लोन आवेदन फाइनल क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With home loan rates starting at 7%, it might be a good time to review your existing debt obligations. If you are paying a higher rate, we should discuss if refinancing makes sense for your cash flow."
-advisor_talking_point_hi: "होम लोन की दरें 7% से शुरू होने के साथ, यह आपके मौजूदा कर्ज की समीक्षा करने का अच्छा समय हो सकता है। यदि आप अधिक ब्याज दर दे रहे हैं, तो हमें चर्चा करनी चाहिए कि क्या आपके कैश फ्लो के लिए रिफाइनेंसिंग सही विकल्प है।"
-advisor_opportunity_en:   "Proactively reach out to clients with high-interest loans to discuss refinancing options, adding value beyond just investment advice."
-advisor_opportunity_hi:   "अपने उन क्लाइंट्स से सक्रिय रूप से संपर्क करें जिनके पास उच्च ब्याज वाले लोन हैं और उन्हें रिफाइनेंसिंग विकल्पों पर चर्चा करने के लिए प्रोत्साहित करें, जिससे निवेश सलाह के अलावा भी आप उन्हें अतिरिक्त मूल्य प्रदान कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

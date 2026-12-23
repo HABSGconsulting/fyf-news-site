@@ -34,10 +34,6 @@ action_command_hi:  "अपना Form 16 और बैंक स्टेटम
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you missed the ITR deadline, you still have until 31 December to file. Please ensure this is prioritized to avoid further penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आप ITR डेडलाइन चूक गए हैं, तो आपके पास अभी भी 31 दिसंबर तक का समय है। कृपया इसे प्राथमिकता दें ताकि आगे के जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax filing assistance services to your clients and ensure their compliance records are up to date."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को टैक्स फाइलिंग सहायता प्रदान करने और उनके अनुपालन रिकॉर्ड को अपडेट रखने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

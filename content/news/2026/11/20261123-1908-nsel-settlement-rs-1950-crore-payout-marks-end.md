@@ -33,10 +33,6 @@ action_command_hi:  "सेटलमेंट में अपना हिस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the long-standing NSEL crisis is finally seeing a resolution with the NCLT-approved payout. If you were impacted by this, please check your eligibility status immediately."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि NSEL संकट का लंबे समय से प्रतीक्षित समाधान NCLT द्वारा स्वीकृत भुगतान के साथ हो रहा है। यदि आप इससे प्रभावित थे, तो कृपया अपनी पात्रता की स्थिति की तुरंत जांच करें।"
-advisor_opportunity_en:   "Use this as a reminder to clients about the importance of counterparty risk and regulatory oversight in alternative investment platforms."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को वैकल्पिक निवेश प्लेटफॉर्म में काउंटरपार्टी रिस्क और रेगुलेटरी निगरानी के महत्व के बारे में याद दिलाने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

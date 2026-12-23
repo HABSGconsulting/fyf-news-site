@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Skyways Air IPO opens on August 24. It is a mid-sized issue, so please review the DRHP if you are considering an application."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Skyways Air का IPO 24 अगस्त से खुल रहा है। यह एक मिड-साइज इश्यू है, इसलिए यदि आप आवेदन करने पर विचार कर रहे हैं, तो कृपया DRHP को ध्यान से पढ़ें।"
-advisor_opportunity_en:   "Use this launch to discuss the role of IPOs in a diversified portfolio with your new clients."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग अपने नए क्लाइंट्स के साथ एक डायवर्सिफाइड पोर्टफोलियो में IPO की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

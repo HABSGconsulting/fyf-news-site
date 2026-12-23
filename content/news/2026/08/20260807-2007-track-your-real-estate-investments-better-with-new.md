@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा रियल एस्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The launch of the BSE REITs Index is a positive step for transparency in the real estate space. It provides a clearer benchmark for the REITs we have in your portfolio."
-advisor_talking_point_hi: "BSE REITs इंडेक्स का लॉन्च रियल एस्टेट क्षेत्र में पारदर्शिता के लिए एक सकारात्मक कदम है। यह आपके पोर्टफोलियो में मौजूद REITs के लिए एक स्पष्ट बेंचमार्क प्रदान करता है।"
-advisor_opportunity_en:   "Use this index to educate clients on the performance of REITs and suggest them as a diversification tool for income-seeking portfolios."
-advisor_opportunity_hi:   "क्लाइंट्स को REITs के प्रदर्शन के बारे में शिक्षित करने के लिए इस इंडेक्स का उपयोग करें और उन्हें आय-केंद्रित पोर्टफोलियो के लिए विविधीकरण उपकरण के रूप में सुझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

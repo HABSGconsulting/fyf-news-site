@@ -33,10 +33,6 @@ action_command_hi:  "SEBI की आधिकारिक सूचनाओं 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI order regarding Avadhut Sathe Academy. If you or anyone you know has engaged with them, please monitor official SEBI circulars for refund eligibility."
-advisor_talking_point_hi: "मैं Avadhut Sathe Academy के खिलाफ SEBI के हालिया आदेश के बारे में आपको सूचित करना चाहता था। यदि आपने या आपके किसी परिचित ने उनकी सेवाएं ली हैं, तो कृपया रिफंड पात्रता के लिए SEBI के आधिकारिक सर्कुलर पर नजर रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the importance of verifying SEBI registration before paying for investment advice."
-advisor_opportunity_hi:   "निवेश सलाह के लिए भुगतान करने से पहले SEBI रजिस्ट्रेशन की जांच करने के महत्व पर क्लाइंट्स को शिक्षित करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

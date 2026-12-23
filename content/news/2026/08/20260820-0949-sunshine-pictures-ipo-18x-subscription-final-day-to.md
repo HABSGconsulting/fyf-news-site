@@ -34,10 +34,6 @@ action_command_hi:  "अंतिम घंटों में बोली ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Sunshine Pictures IPO has seen strong subscription. If you are considering an application, remember to balance the 21% GMP potential against the company's long-term fundamentals."
-advisor_talking_point_hi: "Sunshine Pictures IPO को काफी अच्छा रिस्पॉन्स मिला है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो 21% GMP की संभावना और कंपनी के लॉन्ग-टर्म फंडामेंटल्स के बीच संतुलन बनाए रखें।"
-advisor_opportunity_en:   "This is a good time to review the client's media sector exposure and discuss if this IPO fits their risk appetite."
-advisor_opportunity_hi:   "यह क्लाइंट के मीडिया सेक्टर एक्सपोजर की समीक्षा करने और यह चर्चा करने का अच्छा समय है कि क्या यह IPO उनके रिस्क प्रोफाइल के अनुकूल है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

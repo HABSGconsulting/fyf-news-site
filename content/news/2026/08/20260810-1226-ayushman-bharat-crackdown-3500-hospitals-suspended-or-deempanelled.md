@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी उपचार की योजना 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your family rely on Ayushman Bharat, please verify your hospital's status on the official portal to avoid any last-minute issues during medical emergencies."
-advisor_talking_point_hi: "यदि आप या आपका परिवार Ayushman Bharat पर निर्भर है, तो कृपया चिकित्सा आपात स्थिति के दौरान अंतिम समय में होने वाली समस्याओं से बचने के लिए आधिकारिक पोर्टल पर अपने अस्पताल की स्थिति की पुष्टि करें।"
-advisor_opportunity_en:   "Use this to discuss the importance of having a comprehensive private health insurance top-up alongside government schemes."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी योजनाओं के साथ-साथ एक व्यापक निजी स्वास्थ्य बीमा टॉप-अप रखने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

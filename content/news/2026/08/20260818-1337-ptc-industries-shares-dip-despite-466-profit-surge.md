@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक मूल्य उतार-�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio: PTC Industries reported strong Q1 growth. The recent price dip might be a technical correction rather than a fundamental issue."
-advisor_talking_point_hi: "आपके portfolio के लिए अच्छी खबर है: PTC Industries ने मजबूत Q1 ग्रोथ दर्ज की है। हालिया गिरावट एक तकनीकी सुधार हो सकती है, न कि कोई बुनियादी समस्या।"
-advisor_opportunity_en:   "Use this as a case study to educate clients on why strong fundamentals don't always guarantee immediate stock price appreciation."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि मजबूत फंडामेंटल हमेशा तत्काल शेयर मूल्य वृद्धि की गारंटी क्यों नहीं देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

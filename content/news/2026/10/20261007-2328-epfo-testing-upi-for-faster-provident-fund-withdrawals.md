@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य की डिजिटल निका�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the EPFO is testing UPI-based withdrawals, which will significantly improve liquidity access for your retirement savings in the future. It is a positive step toward digitizing your long-term assets."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO अब UPI-आधारित निकासी का परीक्षण कर रहा है, जिससे भविष्य में आपकी रिटायरमेंट बचत तक पहुँच और आसान हो जाएगी। यह आपकी लंबी अवधि की संपत्ति को डिजिटल बनाने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients update their KYC and UAN details, ensuring their financial records are clean and accessible."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को उनके KYC और UAN विवरण अपडेट करने में मदद करें, ताकि उनके वित्तीय रिकॉर्ड सही और सुलभ रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

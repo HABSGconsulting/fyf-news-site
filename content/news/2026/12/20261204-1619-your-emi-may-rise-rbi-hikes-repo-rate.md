@@ -35,10 +35,6 @@ action_command_hi:  "अपने लोन के पुनर्भुगत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent 50 bps repo rate hike will likely increase your floating-rate loan EMIs. It is a prudent time to review your debt obligations and ensure your emergency fund remains intact."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि हाल ही में हुई 50 bps की repo rate बढ़ोतरी से आपके फ्लोटिंग-रेट लोन की EMI बढ़ सकती है। यह अपने कर्ज की समीक्षा करने और यह सुनिश्चित करने का सही समय है कि आपका इमरजेंसी फंड सुरक्षित है।"
-advisor_opportunity_en:   "Use this rate hike to discuss debt restructuring with clients or pivot them toward high-yield short-term debt funds for their liquid cash."
-advisor_opportunity_hi:   "इस दर वृद्धि का उपयोग ग्राहकों के साथ कर्ज पुनर्गठन पर चर्चा करने या उनके लिक्विड कैश के लिए उन्हें उच्च-उपज वाले शॉर्ट-टर्म डेट फंड की ओर ले जाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

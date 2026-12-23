@@ -34,10 +34,6 @@ action_command_hi:  "ऑफर डॉक्यूमेंट को ध्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the upcoming Cube Highways Trust IPO as a potential addition for clients seeking stable, infrastructure-backed income. It's worth reviewing if this aligns with your current asset allocation."
-advisor_talking_point_hi: "मैं आपको आगामी Cube Highways Trust IPO के बारे में बताना चाहता था, जो स्थिर इंफ्रास्ट्रक्चर-आधारित आय चाहने वाले निवेशकों के लिए एक विकल्प हो सकता है। यह देखना उचित होगा कि क्या यह आपके पोर्टफोलियो के साथ मेल खाता है।"
-advisor_opportunity_en:   "Use this IPO to discuss the role of InvITs in diversifying a portfolio beyond traditional FDs and equity."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट्स के साथ पारंपरिक FD और इक्विटी से परे पोर्टफोलियो में विविधता लाने के लिए InvITs की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

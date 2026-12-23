@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा GST कंप्लाय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The GST Council has announced significant reforms regarding prosecution thresholds. I recommend we review your business's compliance status to ensure you are well-positioned for these upcoming changes."
-advisor_talking_point_hi: "GST काउंसिल ने अभियोजन सीमा के संबंध में महत्वपूर्ण सुधारों की घोषणा की है। मैं सलाह देता हूँ कि हम आपके बिजनेस के कंप्लायंस स्टेटस की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आप इन आगामी बदलावों के लिए तैयार हैं।"
-advisor_opportunity_en:   "Use this to offer a 'Compliance Audit' service to your business owner clients to deepen the relationship and provide value beyond investments."
-advisor_opportunity_hi:   "इसे अपने बिजनेस ओनर क्लाइंट्स को 'कंप्लायंस ऑडिट' सेवा प्रदान करने के लिए उपयोग करें, ताकि आप निवेश के अलावा भी उन्हें मूल्य प्रदान कर सकें और संबंध गहरे कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

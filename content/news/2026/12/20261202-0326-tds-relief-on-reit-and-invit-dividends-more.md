@@ -34,10 +34,6 @@ action_command_hi:  "अपने कैश फ्लो का आकलन क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that CBDT has removed TDS on REIT and InvIT dividends. You will now receive the full dividend amount directly, which improves your immediate liquidity."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि CBDT ने REIT और InvIT डिविडेंड पर TDS हटा दिया है। अब आपको पूरी डिविडेंड राशि सीधे प्राप्त होगी, जिससे आपकी लिक्विडिटी बेहतर होगी।"
-advisor_opportunity_en:   "Use this update to reach out to clients holding REITs/InvITs to discuss their cash flow management and reinforce the benefits of these assets for income-focused portfolios."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनके पास REITs/InvITs हैं, ताकि उनके कैश फ्लो मैनेजमेंट पर चर्चा की जा सके और इनकम-फोकस्ड पोर्टफोलियो के लिए इन एसेट्स के लाभों को समझाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

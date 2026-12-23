@@ -33,10 +33,6 @@ action_command_hi:  "अपनी फंड हाउस की वेबसा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm reviewing the recent RBI stress test results for debt funds. Rest assured, we are monitoring your portfolio to ensure it remains liquid and well-positioned."
-advisor_talking_point_hi: "मैं डेट फंड्स के लिए हालिया RBI स्ट्रेस टेस्ट परिणामों की समीक्षा कर रहा हूँ। निश्चिंत रहें, हम आपके पोर्टफोलियो की निगरानी कर रहे हैं ताकि यह सुनिश्चित हो सके कि यह लिक्विड और सही स्थिति में है।"
-advisor_opportunity_en:   "Proactively reach out to clients to review their debt fund allocations and reassure them about the quality of their holdings."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करके उनके डेट फंड आवंटन की समीक्षा करें और उन्हें उनकी होल्डिंग्स की क्वालिटी के बारे में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

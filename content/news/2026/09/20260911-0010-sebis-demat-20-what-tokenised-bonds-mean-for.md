@@ -35,10 +35,6 @@ action_command_hi:  "पायलट प्रोजेक्ट के पर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has launched a pilot for tokenised corporate bonds. It is a significant step toward modernising debt markets, though it currently does not require any change to your existing holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने टोकनाइज्ड कॉर्पोरेट बॉन्ड्स के लिए एक पायलट प्रोजेक्ट शुरू किया है। यह डेट मार्केट को आधुनिक बनाने की दिशा में एक बड़ा कदम है, हालाँकि अभी आपको अपनी मौजूदा होल्डिंग्स में कोई बदलाव करने की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this as a talking point to demonstrate your expertise in market infrastructure and keep clients engaged with the future of digital assets."
-advisor_opportunity_hi:   "इसका उपयोग अपनी मार्केट इंफ्रास्ट्रक्चर की विशेषज्ञता दिखाने के लिए करें और क्लाइंट्स को डिजिटल एसेट्स के भविष्य के बारे में अपडेट रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

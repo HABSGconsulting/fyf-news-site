@@ -33,10 +33,6 @@ action_command_hi:  "नया SIP शुरू करने से पहले
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that international diversification options are currently limited due to regulatory caps. If you are planning to start a new SIP in this space, please check the current list of open funds."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि regulatory caps के कारण international diversification के विकल्प अभी सीमित हैं। यदि आप इस क्षेत्र में नया SIP शुरू करने की योजना बना रहे हैं, तो कृपया खुले फंडों की वर्तमान सूची देख लें।"
-advisor_opportunity_en:   "Use this to discuss the importance of asset allocation and offer alternative domestic funds that provide global exposure through domestic indices."
-advisor_opportunity_hi:   "इसका उपयोग asset allocation के महत्व पर चर्चा करने और ऐसे वैकल्पिक domestic फंडों का सुझाव देने के लिए करें जो domestic indices के माध्यम से global exposure प्रदान करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

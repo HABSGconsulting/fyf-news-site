@@ -33,10 +33,6 @@ action_command_hi:  "इस स्टॉक में अपने पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent surge in Vedanta Iron & Steel is largely driven by institutional buying. If you hold this, it's a good time to review your profit-booking strategy."
-advisor_talking_point_hi: "Vedanta Iron & Steel में हालिया तेजी मुख्य रूप से संस्थागत खरीदारी के कारण है। यदि आपके पास यह शेयर है, तो अपनी प्रॉफिट-बुकिंग रणनीति की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Advise clients on the importance of disciplined profit booking in stocks that show rapid, news-driven appreciation."
-advisor_opportunity_hi:   "क्लाइंट्स को उन स्टॉक्स में अनुशासित प्रॉफिट बुकिंग के महत्व पर सलाह दें जो तेजी से, समाचार-संचालित प्रशंसा दिखाते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

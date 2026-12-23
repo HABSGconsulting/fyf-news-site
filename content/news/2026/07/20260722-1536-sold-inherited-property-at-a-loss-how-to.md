@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have sold inherited property recently, please ensure we document any capital loss correctly in your ITR-2 to help with future tax planning."
-advisor_talking_point_hi: "यदि आपने हाल ही में विरासत में मिली प्रॉपर्टी बेची है, तो कृपया सुनिश्चित करें कि हम आपके ITR-2 में किसी भी कैपिटल लॉस को सही ढंग से डॉक्यूमेंट करें ताकि भविष्य की टैक्स प्लानिंग में मदद मिल सके।"
-advisor_opportunity_en:   "Proactively reach out to clients who may have sold property this year to offer tax filing assistance."
-advisor_opportunity_hi:   "उन क्लाइंट्स से सक्रिय रूप से संपर्क करें जिन्होंने इस साल प्रॉपर्टी बेची हो सकती है और उन्हें टैक्स फाइलिंग में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

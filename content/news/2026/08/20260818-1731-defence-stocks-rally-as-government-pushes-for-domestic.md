@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent rally in defence stocks following the new government indigenisation list. It is a good time to check if your sector exposure remains within your target limits."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि सरकार की नई इंडिजनाइजेशन लिस्ट के बाद डिफेंस स्टॉक्स में अच्छी तेजी देखी गई है। यह सही समय है कि आप अपने पोर्टफोलियो में सेक्टर एक्सपोजर की जांच कर लें।"
-advisor_opportunity_en:   "Use this momentum to discuss thematic diversification with clients who are over-concentrated in specific sectors."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के साथ थीमेटिक डाइवर्सिफिकेशन पर चर्चा करने के लिए करें जिनका पोर्टफोलियो किसी एक सेक्टर में बहुत अधिक केंद्रित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

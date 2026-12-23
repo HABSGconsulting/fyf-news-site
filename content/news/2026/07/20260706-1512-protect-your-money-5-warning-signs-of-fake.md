@@ -39,10 +39,6 @@ action_command_hi:  "कोई भी संवेदनशील वित्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With rising digital fraud, I wanted to share these 5 tips from PIB to help you stay safe online. Please ensure you only use official portals for your transactions."
-advisor_talking_point_hi: "डिजिटल धोखाधड़ी के बढ़ते मामलों को देखते हुए, मैं आपके साथ PIB के ये 5 सुझाव साझा करना चाहता था ताकि आप ऑनलाइन सुरक्षित रहें। कृपया सुनिश्चित करें कि आप अपने लेनदेन के लिए केवल आधिकारिक पोर्टल्स का ही उपयोग करें।"
-advisor_opportunity_en:   "Reinforce your role as a trusted partner by proactively educating clients on digital security, strengthening the advisor-client bond."
-advisor_opportunity_hi:   "डिजिटल सुरक्षा पर ग्राहकों को शिक्षित करके एक विश्वसनीय भागीदार के रूप में अपनी भूमिका को मजबूत करें, जिससे सलाहकार-ग्राहक संबंध और गहरे होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

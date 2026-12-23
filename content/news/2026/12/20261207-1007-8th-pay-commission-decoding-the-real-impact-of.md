@@ -34,10 +34,6 @@ action_command_hi:  "बढ़ी हुई उम्मीदों के बज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this analysis on the 8th Pay Commission. It is important to base your long-term financial planning on realistic salary growth projections rather than market rumors."
-advisor_talking_point_hi: "मैं आपके साथ 8th Pay Commission पर यह विश्लेषण साझा करना चाहता था। अपनी लॉन्ग-टर्म वित्तीय योजना को बाजार की अफवाहों के बजाय यथार्थवादी वेतन वृद्धि अनुमानों पर आधारित करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this to conduct a 'Financial Health Check' for government employee clients, ensuring their SIPs and insurance coverage align with realistic income growth."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी कर्मचारियों के लिए 'फाइनेंशियल हेल्थ चेक' करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनके SIP और इंश्योरेंस कवर उनकी वास्तविक आय वृद्धि के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

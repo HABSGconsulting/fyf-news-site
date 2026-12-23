@@ -32,10 +32,6 @@ action_command_hi:  "अपने बैंक अकाउंट नॉमि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the new Kerala Senior Citizens Bill, it is a good time to ensure your financial assets and estate plans are fully protected and documented."
-advisor_talking_point_hi: "केरल के नए सीनियर सिटीजन बिल के साथ, यह सुनिश्चित करने का सही समय है कि आपकी वित्तीय संपत्ति और एस्टेट प्लान पूरी तरह से सुरक्षित और डॉक्यूमेंटेड हैं।"
-advisor_opportunity_en:   "Offer a complimentary estate planning review for senior clients to ensure their assets are protected under the new rules."
-advisor_opportunity_hi:   "वरिष्ठ क्लाइंट्स को एस्टेट प्लानिंग की मुफ्त समीक्षा ऑफर करें ताकि यह सुनिश्चित हो सके कि उनकी संपत्ति नए नियमों के तहत सुरक्षित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

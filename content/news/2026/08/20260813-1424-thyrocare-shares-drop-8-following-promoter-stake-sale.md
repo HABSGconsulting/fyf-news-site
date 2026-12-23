@@ -32,10 +32,6 @@ action_command_hi:  "जांचें कि क्या प्रमोट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the dip in Thyrocare due to the promoter stake sale. While this creates short-term volatility, the promoter remains the majority stakeholder."
-advisor_talking_point_hi: "मैंने Thyrocare में प्रमोटर द्वारा हिस्सेदारी बेचने के कारण आई गिरावट देखी है। हालांकि इससे शॉर्ट-टर्म में उतार-चढ़ाव हो सकता है, लेकिन प्रमोटर अभी भी बहुमत शेयरधारक बने हुए हैं।"
-advisor_opportunity_en:   "Reach out to clients holding this stock to discuss if they want to hold, trim, or exit based on their original investment rationale."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और चर्चा करें कि क्या वे अपने मूल निवेश तर्क के आधार पर इसे होल्ड करना चाहते हैं, कम करना चाहते हैं या बाहर निकलना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

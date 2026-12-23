@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent rally in defence stocks following the ₹1.10 lakh crore order approval. While this is positive for long-term growth, please ensure your portfolio remains diversified."
-advisor_talking_point_hi: "मैं आपको डिफेंस स्टॉक्स में आई हालिया तेजी के बारे में बताना चाहता था, जो ₹1.10 लाख करोड़ के ऑर्डर्स की मंजूरी के बाद आई है। हालांकि यह लॉन्ग-टर्म ग्रोथ के लिए अच्छा है, लेकिन सुनिश्चित करें कि आपका पोर्टफोलियो डायवर्सिफाइड रहे।"
-advisor_opportunity_en:   "Use this momentum to discuss sector-specific exposure with clients and rebalance portfolios if they have become overweight on defence."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग क्लाइंट्स के साथ सेक्टर-स्पेसिफिक एक्सपोजर पर चर्चा करने के लिए करें और यदि उनका पोर्टफोलियो डिफेंस में ओवरवेट हो गया है, तो उसे रीबैलेंस करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

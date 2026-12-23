@@ -31,10 +31,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've noticed some FII selling in specific stocks. If you hold any of these, let's review if the core investment thesis remains intact."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ विशिष्ट शेयरों में FII की बिकवाली हुई है। यदि आपके पास इनमें से कोई भी शेयर है, तो आइए समीक्षा करें कि क्या मुख्य निवेश थीसिस अभी भी बरकरार है।"
-advisor_opportunity_en:   "Proactively reach out to clients to review their holdings and provide clarity on institutional selling trends."
-advisor_opportunity_hi:   "क्लाइंट्स से उनकी होल्डिंग्स की समीक्षा करने के लिए सक्रिय रूप से संपर्क करें और संस्थागत बिकवाली के रुझानों पर स्पष्टता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

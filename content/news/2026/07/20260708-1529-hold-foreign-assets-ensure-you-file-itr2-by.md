@@ -34,10 +34,6 @@ action_command_hi:  "अपनी विदेशी आय या संपत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have any foreign assets or overseas income, you must file ITR-2 this year. Please ensure we review your foreign disclosures before the July 31 deadline to avoid any compliance issues."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आपके पास कोई विदेशी संपत्ति या विदेशी आय है, तो आपको इस वर्ष ITR-2 फाइल करना होगा। कृपया 31 जुलाई की समय सीमा से पहले अपने विदेशी डिस्क्लोजर की समीक्षा सुनिश्चित करें ताकि किसी भी अनुपालन समस्या से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance to HNI clients who may have overlooked their foreign asset reporting requirements."
-advisor_opportunity_hi:   "इसे उन HNI क्लाइंट्स को टैक्स-फाइलिंग सहायता प्रदान करने के अवसर के रूप में उपयोग करें, जिन्होंने शायद अपनी विदेशी संपत्ति की रिपोर्टिंग आवश्यकताओं को नजरअंदाज कर दिया हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

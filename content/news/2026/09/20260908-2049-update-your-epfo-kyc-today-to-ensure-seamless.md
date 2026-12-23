@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक EPFO मेंबर पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that EPFO has made KYC mandatory for all services. Please ensure your clients have their Aadhaar and PAN updated on the portal to avoid any issues with future withdrawals."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि EPFO ने सभी सेवाओं के लिए KYC अनिवार्य कर दिया है। कृपया सुनिश्चित करें कि आपके क्लाइंट्स ने पोर्टल पर अपना Aadhaar और PAN अपडेट कर लिया है ताकि भविष्य में निकासी में कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' overall financial hygiene and ensure their nominee details are also updated alongside KYC."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ जुड़ने के एक अवसर के रूप में उपयोग करें। KYC के साथ-साथ यह भी सुनिश्चित करें कि उनके नॉमिनी विवरण भी अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Indo MIM IPO is opening on July 23. It is a precision engineering play, and we should review your current allocation to primary market issues before participating."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Indo MIM का IPO 23 जुलाई से खुल रहा है। यह एक प्रिसिजन इंजीनियरिंग कंपनी है, और इसमें निवेश करने से पहले हमें आपके पोर्टफोलियो में प्राइमरी मार्केट के एक्सपोजर की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this IPO as a trigger to review your client's primary market exposure and ensure their portfolio remains diversified."
-advisor_opportunity_hi:   "इस IPO का उपयोग अपने क्लाइंट के प्राइमरी मार्केट एक्सपोजर की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनका पोर्टफोलियो डायवर्सिफाइड बना रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

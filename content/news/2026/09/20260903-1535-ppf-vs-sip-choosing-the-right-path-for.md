@@ -35,10 +35,6 @@ action_command_hi:  "अपनी जोखिम लेने की क्ष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I often see clients choosing between PPF and SIP. It is not about one or the other; it is about balancing safety and growth within your overall portfolio."
-advisor_talking_point_hi: "मैं अक्सर क्लाइंट्स को PPF और SIP के बीच उलझते देखता हूं। यह किसी एक को चुनने के बारे में नहीं है, बल्कि आपके पूरे पोर्टफोलियो में सुरक्षा और विकास के बीच संतुलन बनाने के बारे में है।"
-advisor_opportunity_en:   "Use this to conduct a portfolio review and suggest a hybrid asset allocation strategy that includes both debt and equity."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो रिव्यू करने और एक ऐसी हाइब्रिड एसेट एलोकेशन रणनीति सुझाने के लिए करें जिसमें debt और equity दोनों शामिल हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

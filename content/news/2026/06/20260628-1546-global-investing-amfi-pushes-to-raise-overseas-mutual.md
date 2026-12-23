@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान SIP जारी रख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am keeping a close watch on the AMFI proposal to raise the overseas investment cap. If approved, it could open up more opportunities for global diversification in your portfolio."
-advisor_talking_point_hi: "मैं ओवरसीज निवेश सीमा बढ़ाने के AMFI के प्रस्ताव पर बारीकी से नजर रख रहा हूँ। यदि इसे मंजूरी मिलती है, तो यह आपके पोर्टफोलियो में ग्लोबल डाइवर्सिफिकेशन के और अधिक अवसर खोल सकता है।"
-advisor_opportunity_en:   "Discuss the benefits of global diversification with clients now to prepare them for potential new fund launches or increased capacity in existing international funds."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ ग्लोबल डाइवर्सिफिकेशन के लाभों पर चर्चा करें ताकि उन्हें संभावित नए फंड लॉन्च या मौजूदा अंतरराष्ट्रीय फंडों में बढ़ी हुई क्षमता के लिए तैयार किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

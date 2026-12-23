@@ -33,10 +33,6 @@ action_command_hi:  "अपने ऑटो सेक्टर के आवं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Maruti Suzuki's Q1 results show margin pressure due to rising input costs. I am monitoring the impact on the broader auto sector and will update you if any portfolio adjustments are needed."
-advisor_talking_point_hi: "Maruti Suzuki के Q1 परिणाम इनपुट लागत बढ़ने के कारण मार्जिन पर दबाव दिखाते हैं। मैं व्यापक ऑटो सेक्टर पर इसके प्रभाव की निगरानी कर रहा हूँ और यदि किसी पोर्टफोलियो समायोजन की आवश्यकता होगी तो आपको अपडेट करूँगा।"
-advisor_opportunity_en:   "Use this to review sector-specific exposure for clients and discuss the impact of global supply chain volatility on their equity holdings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के लिए सेक्टर-विशिष्ट एक्सपोजर की समीक्षा करने और उनकी इक्विटी होल्डिंग्स पर वैश्विक आपूर्ति श्रृंखला की अस्थिरता के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

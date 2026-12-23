@@ -34,10 +34,6 @@ action_command_hi:  "छुट्टी के दौरान सेटलम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that the markets are closed tomorrow for Muharram. Please ensure your margin positions are managed accordingly."
-advisor_talking_point_hi: "बस एक त्वरित रिमाइंडर कि मुहर्रम के कारण कल बाजार बंद हैं। कृपया सुनिश्चित करें कि आपकी मार्जिन पोजीशन तदनुसार प्रबंधित हैं।"
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

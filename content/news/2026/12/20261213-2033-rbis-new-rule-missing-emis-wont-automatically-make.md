@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप रीपेमेंट में कठ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the RBI is proposing more borrower-friendly norms for loan defaults. This is a positive step for retail borrowers facing genuine financial distress."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI लोन डिफॉल्ट के लिए उधारकर्ता-अनुकूल नियमों का प्रस्ताव दे रहा है। यह उन रिटेल उधारकर्ताओं के लिए एक सकारात्मक कदम है जो वास्तविक वित्तीय संकट का सामना कर रहे हैं।"
-advisor_opportunity_en:   "Use this to build trust with clients by explaining how to manage communication with banks during periods of financial stress."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ विश्वास बनाने के लिए करें, उन्हें समझाएं कि वित्तीय तनाव के दौरान बैंकों के साथ बातचीत कैसे मैनेज करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

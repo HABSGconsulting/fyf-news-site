@@ -33,10 +33,6 @@ action_command_hi:  "इन म्युनिसिपल बॉन्ड्स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Municipal bonds are becoming a viable fixed income alternative; I am monitoring the upcoming Bihar issue for potential inclusion in your debt portfolio."
-advisor_talking_point_hi: "म्युनिसिपल बॉन्ड्स एक बेहतर फिक्स्ड इनकम विकल्प बन रहे हैं; मैं आपके डेट पोर्टफोलियो में शामिल करने के लिए बिहार के आगामी इश्यू पर नज़र रख रहा हूँ।"
-advisor_opportunity_en:   "Educate HNI clients on the tax benefits and security of municipal bonds compared to traditional FDs."
-advisor_opportunity_hi:   "HNI क्लाइंट्स को पारंपरिक FD की तुलना में म्युनिसिपल बॉन्ड्स के टैक्स लाभ और सुरक्षा के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

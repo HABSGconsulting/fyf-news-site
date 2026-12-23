@@ -32,10 +32,6 @@ action_command_hi:  "यह जांचें कि क्या ग्लो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm tracking the developments at GIFT IFSC, which is making global investing more accessible. It's a great time to discuss if adding international exposure could improve your portfolio's risk-adjusted returns."
-advisor_talking_point_hi: "मैं GIFT IFSC के घटनाक्रमों पर नजर रख रहा हूँ, जो ग्लोबल इन्वेस्टिंग को और सुलभ बना रहे हैं। यह चर्चा करने का सही समय है कि क्या इंटरनेशनल एक्सपोजर जोड़ने से आपके पोर्टफोलियो का रिस्क-एडजस्टेड रिटर्न बेहतर हो सकता है।"
-advisor_opportunity_en:   "Proactively pitch global diversification to HNI clients as a hedge against domestic market volatility."
-advisor_opportunity_hi:   "घरेलू बाजार की अस्थिरता के खिलाफ बचाव के रूप में HNI क्लाइंट्स को ग्लोबल डाइवर्सिफिकेशन का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -31,10 +31,6 @@ action_command_hi:  "अपने पोर्टफोलियो का म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Ola Electric has announced a rights issue. If you hold this stock, we should discuss whether to participate or let your rights lapse based on your current exposure."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Ola Electric ने राइट्स इश्यू की घोषणा की है। यदि आपके पास यह स्टॉक है, तो हमें चर्चा करनी चाहिए कि क्या आपको इसमें भाग लेना चाहिए या अपनी वर्तमान होल्डिंग के आधार पर इसे छोड़ देना चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's direct equity portfolio and rebalance if the EV sector exposure has become too high."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के डायरेक्ट इक्विटी पोर्टफोलियो की समीक्षा करने और यदि EV सेक्टर का एक्सपोजर बहुत अधिक हो गया है, तो उसे रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

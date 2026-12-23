@@ -33,10 +33,6 @@ action_command_hi:  "अपनी बढ़ी हुई मासिक सैल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent 3% DA hike for central government employees. Since your take-home pay will increase, it is a great time to review your monthly SIPs and ensure your savings rate keeps pace with your income."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि केंद्रीय कर्मचारियों के लिए DA में 3% की बढ़ोतरी हुई है। चूँकि आपकी टेक-होम सैलरी बढ़ेगी, तो यह अपनी SIP राशि की समीक्षा करने और उसे अपनी बढ़ती इनकम के अनुसार एडजस्ट करने का सही समय है।"
-advisor_opportunity_en:   "Use this salary hike as a trigger to reach out to government employee clients to top-up their existing SIPs or start new tax-saving investments like ELSS."
-advisor_opportunity_hi:   "इस सैलरी बढ़ोतरी का उपयोग सरकारी नौकरी वाले क्लाइंट्स से संपर्क करने के लिए करें, ताकि आप उनकी मौजूदा SIP को टॉप-अप करवा सकें या ELSS जैसे नए टैक्स-सेविंग निवेश शुरू करवा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

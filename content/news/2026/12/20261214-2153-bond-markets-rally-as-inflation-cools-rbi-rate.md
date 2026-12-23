@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट फंड पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With inflation cooling, we are seeing a positive shift in bond yields. This is a good time to ensure your debt allocation is optimized for the current interest rate cycle."
-advisor_talking_point_hi: "महंगाई में कमी के साथ, हम बॉन्ड यील्ड में सकारात्मक बदलाव देख रहे हैं। यह सुनिश्चित करने का अच्छा समय है कि आपका डेट एलोकेशन वर्तमान ब्याज दर चक्र के लिए अनुकूल है।"
-advisor_opportunity_en:   "Advise clients to lock in current yields in high-quality corporate bond funds before the rate cycle potentially turns."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे ब्याज दर चक्र बदलने से पहले उच्च गुणवत्ता वाले कॉर्पोरेट बॉन्ड फंड में वर्तमान यील्ड को लॉक करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

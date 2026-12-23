@@ -33,10 +33,6 @@ action_command_hi:  "अपनी भूमि के वर्गीकरण �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have recently sold agricultural land, please let me know. We need to ensure your tax reporting is accurate to avoid any future notices."
-advisor_talking_point_hi: "यदि आपने हाल ही में कृषि भूमि बेची है, तो कृपया मुझे बताएं। हमें यह सुनिश्चित करना होगा कि आपकी टैक्स रिपोर्टिंग सटीक हो ताकि भविष्य में किसी नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a trigger to offer tax planning services and help clients reinvest proceeds into tax-efficient instruments."
-advisor_opportunity_hi:   "इसका उपयोग टैक्स प्लानिंग सेवाओं की पेशकश करने के लिए करें और क्लाइंट्स को टैक्स-एफिशिएंट इंस्ट्रूमेंट्स में निवेश करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

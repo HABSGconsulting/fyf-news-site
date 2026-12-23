@@ -35,10 +35,6 @@ action_command_hi:  "यदि आप साइबर फ्रॉड के श
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this Supreme Court ruling regarding cyber fraud funds. It adds a layer of accountability for banks that should help protect your liquidity if you ever face a fraudulent transaction."
-advisor_talking_point_hi: "मैं आपको साइबर फ्रॉड फंड्स पर आए सुप्रीम कोर्ट के इस फैसले के बारे में बताना चाहता था। यह बैंकों की जवाबदेही बढ़ाता है, जिससे यदि कभी कोई फ्रॉड ट्रांजैक्शन होता है, तो आपकी लिक्विडिटी सुरक्षित रहेगी।"
-advisor_opportunity_en:   "Use this to discuss cyber-security hygiene with clients and reinforce the value of proactive financial planning and emergency fund management."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ साइबर-सुरक्षा पर चर्चा करने और इमरजेंसी फंड मैनेजमेंट के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

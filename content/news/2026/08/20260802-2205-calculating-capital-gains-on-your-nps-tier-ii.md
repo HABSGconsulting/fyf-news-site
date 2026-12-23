@@ -33,10 +33,6 @@ action_command_hi:  "eNPS पोर्टल से अपना ट्रां
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that NPS Tier II withdrawals require manual capital gains calculation as the portal doesn't provide a consolidated statement. Please keep your transaction history handy for your tax filing."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NPS Tier II विड्रॉल के लिए कैपिटल गेन्स की गणना खुद करनी होगी क्योंकि पोर्टल पर कंसोलिडेटेड स्टेटमेंट उपलब्ध नहीं है। कृपया टैक्स फाइलिंग के लिए अपना ट्रांजैक्शन हिस्ट्री तैयार रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance to your clients, reinforcing your role as a comprehensive wealth manager."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को टैक्स फाइलिंग में सहायता देने के एक अवसर के रूप में उपयोग करें, जिससे एक व्यापक वेल्थ मैनेजर के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

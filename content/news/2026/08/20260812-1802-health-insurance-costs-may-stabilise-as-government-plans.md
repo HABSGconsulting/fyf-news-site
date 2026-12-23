@@ -34,10 +34,6 @@ action_command_hi:  "अपना वर्तमान हेल्थ कव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The government is working on major insurance reforms, including standardised hospital rates. This is a positive step toward making healthcare costs more predictable for your family."
-advisor_talking_point_hi: "सरकार बीमा क्षेत्र में बड़े सुधारों पर काम कर रही है, जिसमें अस्पतालों के लिए मानकीकृत दरें शामिल हैं। यह आपके परिवार के लिए स्वास्थ्य देखभाल लागत को अधिक अनुमानित बनाने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the importance of adequate health insurance coverage with clients, positioning yourself as an expert on industry trends."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ पर्याप्त हेल्थ इंश्योरेंस कवरेज के महत्व पर चर्चा करने के लिए एक बातचीत की शुरुआत के रूप में करें, और खुद को उद्योग के रुझानों पर एक विशेषज्ञ के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

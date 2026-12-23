@@ -34,10 +34,6 @@ action_command_hi:  "कंसल्टेशन पेपर का विव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is reviewing FII compliance norms. While this is a regulatory update, it's worth watching for any impact on market liquidity in the coming months."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI FII अनुपालन नियमों की समीक्षा कर रहा है। हालांकि यह एक रेगुलेटरी अपडेट है, लेकिन आने वाले महीनों में मार्केट लिक्विडिटी पर इसके किसी भी प्रभाव पर नजर रखना उचित होगा।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the importance of staying invested in high-quality, domestic-focused stocks that are less sensitive to FII flow volatility."
-advisor_opportunity_hi:   "इसे एक चर्चा के बिंदु के रूप में उपयोग करें कि कैसे उन हाई-क्वालिटी, घरेलू-केंद्रित स्टॉक्स में निवेशित रहना महत्वपूर्ण है जो FII फ्लो की अस्थिरता के प्रति कम संवेदनशील हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

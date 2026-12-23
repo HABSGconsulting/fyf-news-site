@@ -32,10 +32,6 @@ action_command_hi:  "अपनी पात्रता अनुपात (enti
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Kajaria Ceramics has opened its buyback window. If you hold this stock, check if you wish to tender your shares at the Rs 1,380 offer price."
-advisor_talking_point_hi: "Kajaria Ceramics का बायबैक विंडो खुल गया है। यदि आपके पास यह स्टॉक है, तो जांच लें कि क्या आप 1,380 रुपये के ऑफर मूल्य पर अपने शेयर टेंडर करना चाहते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's portfolio concentration in mid-cap stocks."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो में मिड-कैप शेयरों के कंसंट्रेशन की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

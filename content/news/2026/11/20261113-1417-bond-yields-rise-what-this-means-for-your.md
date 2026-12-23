@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड पोर्टफोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With bond yields rising due to inflation concerns, I am closely monitoring your debt fund allocations. We may look at shifting to shorter-duration instruments to protect your capital from interest rate volatility."
-advisor_talking_point_hi: "महंगाई की चिंताओं के कारण बॉन्ड यील्ड बढ़ रही है, इसलिए मैं आपके डेट फंड एलोकेशन पर बारीकी से नजर रख रहा हूँ। हम आपकी पूंजी को ब्याज दर की अस्थिरता से बचाने के लिए शॉर्ट-ड्यूरेशन इंस्ट्रूमेंट्स में शिफ्ट करने पर विचार कर सकते हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients with large debt fund holdings to discuss the impact of rising yields and the benefits of dynamic bond funds."
-advisor_opportunity_hi:   "बड़े डेट फंड होल्डिंग्स वाले क्लाइंट्स से संपर्क करें और बढ़ती यील्ड के प्रभाव और डायनामिक बॉन्ड फंड्स के लाभों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

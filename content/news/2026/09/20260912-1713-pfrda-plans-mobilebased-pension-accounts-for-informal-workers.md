@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप असंगठित क्षेत्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PFRDA is working on simplifying pension access for informal workers via UPI. This is a great step toward financial inclusion that you might want to share with your staff or household help."
-advisor_talking_point_hi: "PFRDA UPI के जरिए असंगठित क्षेत्र के कामगारों के लिए पेंशन प्रक्रिया को सरल बनाने पर काम कर रहा है। यह वित्तीय समावेशन की दिशा में एक बड़ा कदम है, जिसे आप अपने स्टाफ या घरेलू सहायकों के साथ साझा कर सकते हैं।"
-advisor_opportunity_en:   "Use this to educate business owners on the importance of facilitating retirement benefits for their support staff, strengthening long-term relationships."
-advisor_opportunity_hi:   "इसका उपयोग बिजनेस ओनर्स को उनके सपोर्ट स्टाफ के लिए रिटायरमेंट लाभों को सुविधाजनक बनाने के महत्व के बारे में शिक्षित करने के लिए करें, जिससे आपके संबंध और मजबूत होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

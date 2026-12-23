@@ -33,10 +33,6 @@ action_command_hi:  "NPS के लिए रजिस्टर करने औ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your retirement planning—NPS is now accessible via PhonePe and BHIM. It's a great time to streamline your tax-saving investments."
-advisor_talking_point_hi: "आपकी रिटायरमेंट प्लानिंग के लिए अच्छी खबर है—NPS अब PhonePe और BHIM के जरिए उपलब्ध है। अपने टैक्स-बचत निवेश को व्यवस्थित करने का यह एक शानदार समय है।"
-advisor_opportunity_en:   "Encourage clients who have been procrastinating on NPS to use this digital ease to complete their registration."
-advisor_opportunity_hi:   "उन क्लाइंट्स को प्रोत्साहित करें जो NPS में निवेश करने में देरी कर रहे थे, ताकि वे इस डिजिटल सुविधा का लाभ उठाकर अपना रजिस्ट्रेशन पूरा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने म्यूचुअल फंड पोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Bajaj Finance's Q1 results are out and show solid growth. It's a good time to review your overall financial sector allocation."
-advisor_talking_point_hi: "Bajaj Finance के Q1 नतीजे आ गए हैं और वे मजबूत ग्रोथ दिखा रहे हैं। अपने ओवरऑल फाइनेंशियल सेक्टर एलोकेशन की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review the performance of financial sector funds in client portfolios."
-advisor_opportunity_hi:   "क्लाइंट के पोर्टफोलियो में फाइनेंशियल सेक्टर फंड्स के प्रदर्शन की समीक्षा करने के लिए इसे एक बातचीत की शुरुआत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

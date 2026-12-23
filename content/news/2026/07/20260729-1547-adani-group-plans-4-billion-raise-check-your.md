@@ -33,10 +33,6 @@ action_command_hi:  "अपने डायरेक्ट इक्विटी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Adani Group is planning further capital raises. It is a good time to review your portfolio concentration in these stocks."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Adani Group और पूंजी जुटाने की योजना बना रहा है। यह आपके पोर्टफोलियो में इन स्टॉक्स के एक्सपोजर की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss portfolio diversification and risk management with clients who have high exposure to the group."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और रिस्क मैनेजमेंट पर चर्चा करने के लिए करें जिनका इस ग्रुप में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

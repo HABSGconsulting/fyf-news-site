@@ -33,10 +33,6 @@ action_command_hi:  "ऑडिट के दौरान अपने इनक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding commission income. It reinforces the importance of maintaining clear documentation for all business-related earnings to avoid tax disputes."
-advisor_talking_point_hi: "मैं कमीशन आय से जुड़े हालिया ITAT फैसले के बारे में बताना चाहता था। यह टैक्स विवादों से बचने के लिए सभी व्यावसायिक आय के लिए स्पष्ट दस्तावेज रखने के महत्व को पुष्ट करता है।"
-advisor_opportunity_en:   "Use this to advise business owner clients on the necessity of professional tax documentation and audit readiness."
-advisor_opportunity_hi:   "इसका उपयोग बिजनेस क्लाइंट्स को प्रोफेशनल टैक्स डॉक्यूमेंटेशन और ऑडिट के लिए तैयार रहने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

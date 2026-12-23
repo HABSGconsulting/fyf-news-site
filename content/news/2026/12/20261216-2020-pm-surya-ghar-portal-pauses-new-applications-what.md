@@ -32,10 +32,6 @@ action_command_hi:  "नए आवेदकों के लिए पंजी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you were planning to apply for the solar subsidy, please note the current pause in the portal; I will keep you posted on when it reopens."
-advisor_talking_point_hi: "यदि आप सोलर सब्सिडी के लिए आवेदन करने की योजना बना रहे थे, तो कृपया ध्यान दें कि पोर्टल अभी बंद है; जैसे ही यह फिर से खुलेगा, मैं आपको सूचित कर दूंगा।"
-advisor_opportunity_en:   "Help clients track government schemes and plan their capital expenditure accordingly."
-advisor_opportunity_hi:   "ग्राहकों को सरकारी योजनाओं को ट्रैक करने और तदनुसार अपने पूंजीगत व्यय की योजना बनाने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

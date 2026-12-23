@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा इक्विटी ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Yes Bank is initiating a significant capital raise. It's a move to strengthen their balance sheet, though we should monitor the dilution impact on your equity holdings."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Yes Bank एक बड़ी पूंजी जुटाने की प्रक्रिया शुरू कर रहा है। यह उनकी बैलेंस शीट को मजबूत करने का कदम है, हालांकि हमें आपकी इक्विटी होल्डिंग्स पर होने वाले डाइल्यूशन के प्रभाव पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's banking sector exposure and rebalance if the risk-reward profile has shifted."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के बैंकिंग सेक्टर एक्सपोजर की समीक्षा करने और यदि रिस्क-रिवॉर्ड प्रोफाइल बदल गया है, तो पोर्टफोलियो को रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सबमिट करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that the tax filing season is active. Please ensure you have your Form 16 ready to complete your ITR-1 filing on the portal."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि टैक्स फाइलिंग का सीजन शुरू हो गया है। कृपया अपना ITR-1 फाइल करने के लिए अपना Form 16 तैयार रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer assistance with tax documentation or to review their investment portfolio for tax-saving opportunities."
-advisor_opportunity_hi:   "इसे टैक्स डॉक्यूमेंटेशन में सहायता प्रदान करने या टैक्स-बचत के अवसरों के लिए उनके पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

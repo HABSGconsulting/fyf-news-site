@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Goodluck India has announced a 2:1 bonus issue. While the stock price has rallied, please note the dividend has been adjusted to Re 1 per share, which is standard practice."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Goodluck India ने 2:1 बोनस इश्यू की घोषणा की है। हालांकि शेयर की कीमत बढ़ी है, लेकिन डिविडेंड को घटाकर Re 1 प्रति शेयर कर दिया गया है, जो कि एक सामान्य प्रक्रिया है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's mid-cap exposure and ensure their portfolio remains aligned with their long-term growth objectives."
-advisor_opportunity_hi:   "इस मौके का उपयोग अपने क्लाइंट के मिड-कैप एक्सपोजर की समीक्षा करने के लिए करें और सुनिश्चित करें कि उनका पोर्टफोलियो उनके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

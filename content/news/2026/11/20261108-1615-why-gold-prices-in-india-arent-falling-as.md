@@ -33,10 +33,6 @@ action_command_hi:  "अस्थायी कीमतों के अंत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify why your gold holdings might not show the same dip as international news headlines. It is primarily due to import duties and currency impacts, which act as a buffer for domestic prices."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता था कि आपके गोल्ड होल्डिंग्स में अंतरराष्ट्रीय खबरों जैसी गिरावट क्यों नहीं दिख रही है। यह मुख्य रूप से आयात शुल्क और मुद्रा के प्रभाव के कारण है, जो घरेलू कीमतों के लिए एक बफर के रूप में कार्य करते हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between global commodity prices and domestic landed costs for gold."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को सोने की वैश्विक कमोडिटी कीमतों और घरेलू लैंडेड लागत के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

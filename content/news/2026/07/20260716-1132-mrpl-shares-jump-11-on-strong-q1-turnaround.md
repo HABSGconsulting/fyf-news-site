@@ -33,10 +33,6 @@ action_command_hi:  "इस टर्नअराउंड के पीछे �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your portfolio if you hold MRPL; the company has shown a strong turnaround in Q1 with a return to profitability."
-advisor_talking_point_hi: "यदि आपके पास MRPL है तो आपके पोर्टफोलियो के लिए अच्छी खबर है; कंपनी ने Q1 में मुनाफे में वापसी के साथ शानदार टर्नअराउंड दिखाया है।"
-advisor_opportunity_en:   "Use this momentum to discuss the importance of tracking operational metrics in cyclical stocks with your clients."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग अपने क्लाइंट्स के साथ साइक्लिकल शेयरों में ऑपरेशनल मेट्रिक्स को ट्रैक करने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

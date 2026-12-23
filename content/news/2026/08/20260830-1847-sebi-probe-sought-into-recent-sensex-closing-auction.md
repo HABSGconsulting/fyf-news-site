@@ -34,10 +34,6 @@ action_command_hi:  "अपनी लंबी अवधि की निवे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the news regarding the SEBI probe into recent market volatility. Please rest assured that this is a regulatory review of market mechanics and does not impact your long-term portfolio fundamentals."
-advisor_talking_point_hi: "मैं आपको हालिया बाजार अस्थिरता पर SEBI की जांच के बारे में बताना चाहता था। आप निश्चिंत रहें, यह बाजार की कार्यप्रणाली की एक नियामक समीक्षा है और आपके पोर्टफोलियो के फंडामेंटल्स पर इसका कोई असर नहीं पड़ेगा।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of long-term asset allocation over short-term market timing."
-advisor_opportunity_hi:   "इसे बाजार के उतार-चढ़ाव के बजाय लंबी अवधि के एसेट एलोकेशन के महत्व को समझाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

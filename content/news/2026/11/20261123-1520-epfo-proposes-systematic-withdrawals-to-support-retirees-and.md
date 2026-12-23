@@ -33,10 +33,6 @@ action_command_hi:  "अपनी आपातकालीन निधि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the proposed EPFO systematic withdrawal plan. It could be a useful tool for managing liquidity during career transitions."
-advisor_talking_point_hi: "मैं EPFO की प्रस्तावित व्यवस्थित निकासी योजना पर नजर रख रहा हूं। करियर में बदलाव के दौरान लिक्विडिटी मैनेज करने के लिए यह एक उपयोगी टूल हो सकता है।"
-advisor_opportunity_en:   "Reach out to clients in the tech sector to discuss their financial resilience and the importance of maintaining a liquid contingency fund."
-advisor_opportunity_hi:   "टेक सेक्टर के क्लाइंट्स से संपर्क करें और उनकी वित्तीय मजबूती और लिक्विड इमरजेंसी फंड बनाए रखने के महत्व पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

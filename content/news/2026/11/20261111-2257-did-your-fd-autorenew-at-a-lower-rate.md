@@ -33,10 +33,6 @@ action_command_hi:  "अपनी बैंक शाखा से संपर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to keep an eye on your FD maturity dates. If an auto-renewal happens at a rate you aren't happy with, you usually have a short window to reverse it."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि अपनी FD की मैच्योरिटी तारीखों पर नज़र रखें। यदि ऑटो-रिन्यूअल ऐसी दर पर हो जाता है जिससे आप खुश नहीं हैं, तो आमतौर पर आपके पास इसे रिवर्स करने के लिए थोड़ा समय होता है।"
-advisor_opportunity_en:   "Use this as a trigger to review your client's liquid cash and suggest more tax-efficient alternatives like Arbitrage Funds or Liquid Funds for better post-tax returns."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की लिक्विड कैश स्थिति की समीक्षा करने के अवसर के रूप में उपयोग करें और बेहतर टैक्स-एफिशिएंट रिटर्न के लिए आर्बिट्राज फंड या लिक्विड फंड जैसे विकल्पों का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

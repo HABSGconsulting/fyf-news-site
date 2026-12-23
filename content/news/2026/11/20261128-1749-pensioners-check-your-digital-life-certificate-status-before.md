@@ -32,10 +32,6 @@ action_command_hi:  "जीवन प्रमाण पोर्टल पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder to ensure your life certificate is not just submitted but accepted by the authorities before the November 30 deadline."
-advisor_talking_point_hi: "आपको बस याद दिलाना था कि 30 नवंबर की समय सीमा से पहले यह सुनिश्चित कर लें कि आपका लाइफ सर्टिफिकेट न केवल जमा हो गया है, बल्कि अधिकारियों द्वारा स्वीकार भी कर लिया गया है।"
-advisor_opportunity_en:   "Use this as a proactive client service touchpoint to build trust with your retired client base."
-advisor_opportunity_hi:   "अपने रिटायर्ड क्लाइंट्स के साथ विश्वास बनाने के लिए इसे एक प्रोएक्टिव सर्विस टचपॉइंट के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

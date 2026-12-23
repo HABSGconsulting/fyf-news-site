@@ -34,10 +34,6 @@ action_command_hi:  "अपने हर बड़े नकद जमा के
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to keep documentation for any significant cash transactions. The IT department is increasingly scrutinizing the source of funds, even for amounts below the standard reporting thresholds."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि किसी भी बड़े नकद लेनदेन के लिए दस्तावेज संभाल कर रखें। इनकम टैक्स विभाग अब मानक रिपोर्टिंग सीमा से कम राशि के लिए भी फंड के स्रोत की जांच कर रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's financial records and ensure their tax filing documentation is organized."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के वित्तीय रिकॉर्ड की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके टैक्स फाइलिंग दस्तावेज व्यवस्थित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने मासिक वेतन में सं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission consultations underway, it is a good time to revisit your financial goals. If your income increases, we should plan how to allocate the surplus effectively."
-advisor_talking_point_hi: "8th Pay Commission पर चर्चा चल रही है, तो यह आपके वित्तीय लक्ष्यों की समीक्षा करने का सही समय है। यदि आपकी आय बढ़ती है, तो हमें उस अतिरिक्त राशि को प्रभावी ढंग से निवेश करने की योजना बनानी चाहिए।"
-advisor_opportunity_en:   "Reach out to government employee clients to discuss increasing their SIP contributions once the salary hike is implemented."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और वेतन वृद्धि लागू होने के बाद उनके SIP योगदान को बढ़ाने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

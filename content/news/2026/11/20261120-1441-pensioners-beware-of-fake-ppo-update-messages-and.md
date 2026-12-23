@@ -32,10 +32,6 @@ action_command_hi:  "किसी भी संदिग्ध SMS या ईम
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a rise in phishing attempts targeting pensioners. Please remind your parents or elderly clients to never share their PAN, Aadhaar, or banking OTPs via links received in SMS."
-advisor_talking_point_hi: "पेंशनभोगियों को निशाना बनाने वाले फर्जी मैसेज बढ़ रहे हैं। कृपया अपने बुजुर्ग क्लाइंट्स को याद दिलाएं कि वे SMS में आए किसी भी लिंक पर क्लिक न करें और अपनी बैंकिंग जानकारी साझा न करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your elderly clients' digital security and ensure their nomination details are updated."
-advisor_opportunity_hi:   "इसे अपने बुजुर्ग क्लाइंट्स के साथ डिजिटल सुरक्षा पर चर्चा करने और उनके नॉमिनेशन डिटेल्स को अपडेट करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "भुगतान करने से पहले BIS Car
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick checklist for your festive gold purchases to ensure you get the purity you pay for."
-advisor_talking_point_hi: "मैं आपके साथ त्योहारों पर सोने की खरीदारी के लिए एक चेकलिस्ट साझा करना चाहता था ताकि आपको पूरी शुद्धता मिले।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint with clients who value transparency in their asset purchases."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ विश्वास बनाने के लिए उपयोग करें जो अपनी संपत्ति की खरीदारी में पारदर्शिता को महत्व देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

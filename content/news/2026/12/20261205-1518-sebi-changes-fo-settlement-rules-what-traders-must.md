@@ -32,10 +32,6 @@ action_command_hi:  "अपने एक्सपायरी-डे ट्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Please note the change in F&O settlement rules effective December 7. If you are active in derivatives, ensure your exit strategies are aligned with the new VWAP calculation window."
-advisor_talking_point_hi: "कृपया ध्यान दें कि 7 दिसंबर से F&O सेटलमेंट के नियमों में बदलाव हो रहा है। यदि आप डेरिवेटिव्स में एक्टिव हैं, तो सुनिश्चित करें कि आपकी एग्जिट स्ट्रैटेजी नए VWAP कैलकुलेशन विंडो के अनुरूप हो।"
-advisor_opportunity_en:   "Proactively reach out to your active trading clients to explain the impact of VWAP settlement on their P&L to build trust and demonstrate expertise."
-advisor_opportunity_hi:   "अपने एक्टिव ट्रेडिंग क्लाइंट्स से संपर्क करें और उन्हें समझाएं कि VWAP सेटलमेंट का उनके P&L पर क्या असर पड़ेगा, इससे आपका भरोसा और एक्सपर्ट इमेज बढ़ेगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

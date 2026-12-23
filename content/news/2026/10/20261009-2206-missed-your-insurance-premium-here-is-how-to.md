@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पॉलिसी के दस्ताव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some clients occasionally miss premium payments. Please check your policy status and ensure your auto-debit mandates are active to keep your protection intact."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ क्लाइंट्स कभी-कभी प्रीमियम भुगतान चूक जाते हैं। कृपया अपनी पॉलिसी का स्टेटस चेक करें और सुनिश्चित करें कि आपके ऑटो-डेबिट मैंडेट एक्टिव हैं ताकि आपका इंश्योरेंस कवर बना रहे।"
-advisor_opportunity_en:   "Proactively reach out to clients to check their insurance status and offer to help set up auto-debits for their policies."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करके उनके इंश्योरेंस स्टेटस की जांच करें और उनकी पॉलिसी के लिए ऑटो-डेबिट सेट करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

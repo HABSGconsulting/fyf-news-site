@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप इस स्टॉक को होल्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm monitoring the sharp correction in ESDS Software. If you hold this, let's review your exit strategy and overall portfolio risk."
-advisor_talking_point_hi: "मैं ESDS Software में आई तेज गिरावट पर नजर रख रहा हूं। यदि आप इसे होल्ड करते हैं, तो आइए आपकी एग्जिट स्ट्रैटेजी और पोर्टफोलियो रिस्क की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to clients holding small-cap software stocks to review their stop-loss discipline."
-advisor_opportunity_hi:   "स्मॉल-कैप सॉफ्टवेयर स्टॉक्स रखने वाले क्लाइंट्स से संपर्क करें और उनके स्टॉप-लॉस अनुशासन की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

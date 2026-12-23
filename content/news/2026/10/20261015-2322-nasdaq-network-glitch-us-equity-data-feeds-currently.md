@@ -32,10 +32,6 @@ action_command_hi:  "अपने ट्रेडिंग प्लेटफॉ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a technical disruption at Nasdaq affecting US equity data feeds. If you are actively trading US stocks today, please ensure you are using backup feeds to avoid execution errors."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Nasdaq में तकनीकी खराबी के कारण US इक्विटी डेटा फीड प्रभावित है। यदि आप आज US स्टॉक्स में ट्रेड कर रहे हैं, तो कृपया सुनिश्चित करें कि आप बैकअप फीड का उपयोग कर रहे हैं ताकि कोई गलती न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of robust trading infrastructure with clients who trade international markets."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ मजबूत ट्रेडिंग इंफ्रास्ट्रक्चर के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें जो अंतरराष्ट्रीय बाजारों में ट्रेड करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

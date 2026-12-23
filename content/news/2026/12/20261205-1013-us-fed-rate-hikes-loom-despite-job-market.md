@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो के इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that US Fed rate hike expectations remain firm despite recent weak employment data. This may cause some short-term volatility in global markets, but your long-term strategy remains intact."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हालिया कमजोर रोजगार डेटा के बावजूद US Fed द्वारा ब्याज दरें बढ़ाने की उम्मीदें बनी हुई हैं। इससे ग्लोबल मार्केट में थोड़ी अस्थिरता हो सकती है, लेकिन आपकी लॉन्ग-टर्म निवेश रणनीति बिल्कुल सही है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of asset allocation and diversification with clients who are worried about global market trends."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ एसेट एलोकेशन और डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें, जो ग्लोबल मार्केट के रुझानों को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

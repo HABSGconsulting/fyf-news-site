@@ -33,10 +33,6 @@ action_command_hi:  "अपने कुल EMI बोझ की समीक्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that personal loan growth is accelerating significantly. It is a good time to review your overall debt structure to ensure you aren't over-leveraged."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि पर्सनल लोन की वृद्धि काफी तेजी से हो रही है। यह आपके कुल कर्ज ढांचे की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि आप पर अधिक कर्ज का बोझ न हो।"
-advisor_opportunity_en:   "Use this trend to initiate conversations about debt consolidation or emergency fund planning with clients who have multiple high-interest loans."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग उन क्लाइंट्स के साथ डेट कंसोलिडेशन या इमरजेंसी फंड प्लानिंग पर चर्चा शुरू करने के लिए करें, जिनके पास कई उच्च-ब्याज वाले लोन हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

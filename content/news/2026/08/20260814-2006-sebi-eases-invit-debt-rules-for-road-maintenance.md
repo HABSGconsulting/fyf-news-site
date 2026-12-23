@@ -33,10 +33,6 @@ action_command_hi:  "अपने InvIT के डिस्क्लोजर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI has updated the framework for InvITs, which could improve operational efficiency for road assets. I'm monitoring how this affects your current holdings."
-advisor_talking_point_hi: "SEBI ने InvITs के लिए फ्रेमवर्क अपडेट किया है, जिससे रोड एसेट्स की ऑपरेशनल एफिशिएंसी बेहतर हो सकती है। मैं देख रहा हूँ कि यह आपकी होल्डिंग्स को कैसे प्रभावित करेगा।"
-advisor_opportunity_en:   "Discuss the improved operational outlook of road-focused InvITs with clients seeking stable, yield-generating assets."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ रोड-फोक्स्ड InvITs के बेहतर ऑपरेशनल आउटलुक पर चर्चा करें जो स्थिर और यील्ड देने वाले एसेट्स की तलाश में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

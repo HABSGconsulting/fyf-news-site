@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटर्न को अधिकतम �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent hike in repo rate, NBFCs have increased FD rates significantly. It is a good time to review your idle cash and consider these higher-yield options."
-advisor_talking_point_hi: "Repo rate में हालिया बढ़ोतरी के साथ, NBFCs ने FD दरों में काफी वृद्धि की है। अपने खाली पड़े कैश की समीक्षा करने और इन उच्च-रिटर्न विकल्पों पर विचार करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Proactively reach out to conservative clients to help them ladder their FDs into these higher-yielding instruments."
-advisor_opportunity_hi:   "रूढ़िवादी ग्राहकों से सक्रिय रूप से संपर्क करें और उन्हें अपनी FD को इन उच्च-रिटर्न वाले साधनों में व्यवस्थित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको वेबसाइट पर को�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the government has launched helpline numbers for the CM Kamal Yojana. If you or your family members are having trouble with the portal, please use these contacts to resolve your application issues."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि CM Kamal Yojana के लिए सरकार ने हेल्पलाइन नंबर जारी किए हैं। यदि आपको या आपके परिवार के सदस्यों को पोर्टल पर फॉर्म भरने में कोई समस्या आ रही है, तो आप इन नंबरों पर संपर्क कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to assist clients with their administrative queries, reinforcing your role as a helpful financial partner."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को प्रशासनिक सहायता प्रदान करें, जिससे एक विश्वसनीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

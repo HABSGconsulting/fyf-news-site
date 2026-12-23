@@ -33,10 +33,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म SIP और कर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "While the 8th Pay Commission is still in the proposal stage, it's a good time to review your long-term financial plan to accommodate potential future income increases."
-advisor_talking_point_hi: "हालाँकि 8th Pay Commission अभी केवल प्रस्ताव के स्तर पर है, लेकिन भविष्य में होने वाली संभावित आय वृद्धि को ध्यान में रखते हुए अपनी लॉन्ग-टर्म वित्तीय योजना की समीक्षा करना सही रहेगा।"
-advisor_opportunity_en:   "Discuss how increased disposable income in 2027 can be used to boost SIP contributions or prepay high-interest loans."
-advisor_opportunity_hi:   "चर्चा करें कि 2027 में बढ़ी हुई डिस्पोजेबल इनकम का उपयोग SIP योगदान बढ़ाने या महंगे लोन को समय से पहले चुकाने के लिए कैसे किया जा सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -31,10 +31,6 @@ action_command_hi:  "संभावित बढ़ी हुई आय को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that a 2% DA hike is being considered for Kerala state employees. It is a good time to review your festive savings plan."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि केरल के सरकारी कर्मचारियों के लिए 2% DA बढ़ोतरी पर विचार किया जा रहा है। अपने त्योहारों के बचत प्लान की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this extra liquidity to encourage clients to increase their SIP contributions."
-advisor_opportunity_hi:   "इस अतिरिक्त नकदी का उपयोग ग्राहकों को अपनी SIP राशि बढ़ाने के लिए प्रोत्साहित करने हेतु करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

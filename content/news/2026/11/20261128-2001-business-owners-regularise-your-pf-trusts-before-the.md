@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान PF ट्रस्ट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the EPFO has opened an amnesty window for PF trusts until December 28. If you manage a private trust, it is a good time to ensure your compliance is in order."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि EPFO ने 28 दिसंबर तक PF ट्रस्ट के लिए एक एमनेस्टी विंडो खोली है। यदि आप एक प्राइवेट ट्रस्ट का प्रबंधन करते हैं, तो यह सुनिश्चित करने का सही समय है कि आपका अनुपालन सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to corporate clients and business owners to offer assistance in auditing their employee benefit compliance."
-advisor_opportunity_hi:   "इसे अपने कॉर्पोरेट क्लाइंट्स और बिज़नेस मालिकों से संपर्क करने के एक अवसर के रूप में उपयोग करें और उन्हें कर्मचारी लाभ अनुपालन (employee benefit compliance) की ऑडिटिंग में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

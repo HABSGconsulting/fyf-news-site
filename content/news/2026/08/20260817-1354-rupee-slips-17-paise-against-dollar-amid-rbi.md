@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपके पास डॉलर में भ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The rupee is seeing some pressure today due to RBI policy shifts. If your business has dollar exposure, let's ensure your hedging is aligned."
-advisor_talking_point_hi: "RBI की नीति में बदलाव के कारण आज रुपये पर दबाव है। यदि आपके बिजनेस में डॉलर का जोखिम है, तो सुनिश्चित करें कि आपकी हेजिंग रणनीति सही है।"
-advisor_opportunity_en:   "Use this to offer currency hedging advisory services to MSME clients who are vulnerable to forex volatility."
-advisor_opportunity_hi:   "इसका उपयोग उन MSME क्लाइंट्स को करेंसी हेजिंग एडवाइजरी सेवाएं देने के लिए करें जो विदेशी मुद्रा की अस्थिरता के प्रति संवेदनशील हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

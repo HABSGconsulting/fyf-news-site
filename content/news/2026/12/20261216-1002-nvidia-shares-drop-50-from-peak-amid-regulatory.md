@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में US
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Nvidia. While the price drop is significant, it is a good time to review if your global tech exposure remains within your risk limits."
-advisor_talking_point_hi: "मैं Nvidia में हालिया उतार-चढ़ाव की ओर आपका ध्यान आकर्षित करना चाहता था। हालांकि गिरावट बड़ी है, लेकिन यह समीक्षा करने का सही समय है कि क्या आपका ग्लोबल टेक एक्सपोजर अभी भी आपके रिस्क लिमिट के भीतर है।"
-advisor_opportunity_en:   "Use this volatility to discuss rebalancing portfolios for clients who are over-indexed on US tech stocks."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रीबैलेंस करने के लिए करें जो US टेक स्टॉक्स में जरूरत से ज्यादा निवेशित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

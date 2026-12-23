@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपके पास fintech क्षेत्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that fintech stocks are reacting to the delay in UPI fee implementation; we should monitor this for any impact on your holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि UPI फीस लागू होने में देरी के कारण fintech शेयरों में प्रतिक्रिया देखी जा रही है; हमें आपके पोर्टफोलियो पर इसके किसी भी प्रभाव के लिए इसकी निगरानी करनी चाहिए।"
-advisor_opportunity_en:   "Use this to discuss the impact of regulatory uncertainty on fintech business models with clients interested in the sector."
-advisor_opportunity_hi:   "इसका उपयोग इस क्षेत्र में रुचि रखने वाले ग्राहकों के साथ fintech बिजनेस मॉडल पर नियामक अनिश्चितता के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

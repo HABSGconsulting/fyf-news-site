@@ -35,10 +35,6 @@ action_command_hi:  "आवेदन करने से पहले उन क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the IPO market is quite active this week with 7 new issues. If you are considering applying, let's review the fundamentals together to ensure it aligns with your portfolio goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस हफ्ते IPO बाजार में काफी हलचल है और 7 नए इश्यू आ रहे हैं। यदि आप आवेदन करने पर विचार कर रहे हैं, तो आइए फंडामेंटल्स की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह आपके पोर्टफोलियो के लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this high-activity period to educate clients on the difference between SME and mainboard IPOs to manage their risk expectations."
-advisor_opportunity_hi:   "इस सक्रियता के दौर का उपयोग क्लाइंट्स को SME और मेनबोर्ड IPO के बीच के अंतर के बारे में शिक्षित करने के लिए करें ताकि उनके जोखिम की उम्मीदों को प्रबंधित किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

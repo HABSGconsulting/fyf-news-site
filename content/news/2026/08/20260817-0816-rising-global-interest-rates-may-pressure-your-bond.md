@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that global interest rate trends are shifting, which may impact bond yields. We should review your current debt exposure to ensure it aligns with your goals."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि वैश्विक ब्याज दरों के रुझान बदल रहे हैं, जिसका असर बॉन्ड यील्ड पर पड़ सकता है। हमें आपके वर्तमान डेट एक्सपोजर की समीक्षा करनी चाहिए ताकि यह सुनिश्चित हो सके कि यह आपके लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss shifting from long-duration debt to short-duration or liquid funds to mitigate interest rate risk for your clients."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को ब्याज दर जोखिम को कम करने के लिए लॉन्ग-ड्यूरेशन डेट फंड से शॉर्ट-ड्यूरेशन या लिक्विड फंड में शिफ्ट करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

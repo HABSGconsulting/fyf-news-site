@@ -34,10 +34,6 @@ action_command_hi:  "अपने EPF स्टेटस की समीक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent development regarding EPF interest taxation for those between jobs. It is worth checking your tax status if you have been on a career break to avoid any surprises during filing."
-advisor_talking_point_hi: "मैं आपको EPF ब्याज पर टैक्स से जुड़े एक हालिया अपडेट के बारे में बताना चाहता था, जो उन लोगों के लिए महत्वपूर्ण है जो नौकरी के बीच में ब्रेक ले रहे हैं। यदि आप करियर ब्रेक पर हैं, तो टैक्स फाइलिंग के दौरान किसी भी परेशानी से बचने के लिए अपने टैक्स स्टेटस की जांच करना उचित रहेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' overall tax planning and retirement corpus strategy during their transition periods."
-advisor_opportunity_hi:   "इस जानकारी का उपयोग अपने क्लाइंट्स की टैक्स प्लानिंग और उनके ट्रांजिशन पीरियड के दौरान रिटायरमेंट कॉर्पस रणनीति की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

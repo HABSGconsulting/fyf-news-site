@@ -33,10 +33,6 @@ action_command_hi:  "अपनी कुल ब्याज लागत की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that even small prepayments on your home loan can significantly reduce your total interest burden. Let's look at your loan schedule to see how we can optimize your repayment."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके होम लोन पर छोटे-छोटे प्री-पेमेंट भी आपके कुल ब्याज के बोझ को काफी कम कर सकते हैं। आइए आपके लोन शेड्यूल को देखें कि हम आपके पुनर्भुगतान को कैसे बेहतर बना सकते हैं।"
-advisor_opportunity_en:   "Proactively review your clients' debt obligations to suggest a balance between debt repayment and investment growth."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के कर्ज की सक्रिय रूप से समीक्षा करें ताकि उन्हें कर्ज चुकाने और निवेश बढ़ाने के बीच संतुलन बनाने का सुझाव दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने नियोजित विदेशी न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am closely monitoring the proposed LRS sub-limit. If you have active plans for overseas transfers, let's discuss how to structure them efficiently before any final notification."
-advisor_talking_point_hi: "मैं प्रस्तावित LRS उप-सीमा पर बारीकी से नजर रख रहा हूं। यदि आपकी विदेशी ट्रांसफर की कोई सक्रिय योजना है, तो आइए चर्चा करें कि किसी भी अंतिम नोटिफिकेशन से पहले उन्हें कुशलतापूर्वक कैसे व्यवस्थित किया जाए।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with global portfolios to offer tax and regulatory planning advice regarding their remittance strategy."
-advisor_opportunity_hi:   "ग्लोबल पोर्टफोलियो वाले HNI क्लाइंट्स से सक्रिय रूप से संपर्क करें और उन्हें उनकी रेमिटेंस रणनीति के संबंध में टैक्स और रेगुलेटरी प्लानिंग की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

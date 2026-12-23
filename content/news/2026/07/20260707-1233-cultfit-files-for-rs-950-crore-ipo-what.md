@@ -34,10 +34,6 @@ action_command_hi:  "IPO आने से पहले कंपनी के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Cult.fit has filed its DRHP for an upcoming IPO. It is a good time to review your current exposure to consumer-discretionary stocks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Cult.fit ने अपने आगामी IPO के लिए DRHP फाइल कर दिया है। यह आपके कंज्यूमर-डिस्क्रीशनरी स्टॉक्स के एक्सपोजर की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this news to initiate conversations with clients about their interest in new-age consumer brands and IPO participation strategies."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ नई पीढ़ी के कंज्यूमर ब्रांड्स और IPO में भागीदारी की रणनीतियों पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

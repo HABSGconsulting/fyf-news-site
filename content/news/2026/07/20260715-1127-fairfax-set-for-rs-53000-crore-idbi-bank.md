@@ -33,10 +33,6 @@ action_command_hi:  "बैंकिंग सेक्टर पर नजर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The IDBI Bank deal is a landmark event for the Indian banking sector. It validates the long-term value in our banking holdings."
-advisor_talking_point_hi: "IDBI बैंक का सौदा भारतीय बैंकिंग सेक्टर के लिए एक ऐतिहासिक घटना है। यह हमारी बैंकिंग होल्डिंग्स में लॉन्ग-टर्म वैल्यू की पुष्टि करता है।"
-advisor_opportunity_en:   "Use this news to reinforce the thesis of holding high-quality banking stocks for the long term."
-advisor_opportunity_hi:   "इस खबर का उपयोग लॉन्ग-टर्म के लिए उच्च गुणवत्ता वाले बैंकिंग स्टॉक्स को होल्ड करने के नजरिए को मजबूत करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

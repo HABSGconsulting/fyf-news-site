@@ -35,10 +35,6 @@ action_command_hi:  "किसी भी सलाह पर अमल करन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI is actively using AI to clean up the social media space. It is a great time to remind your network that professional, registered advice is safer than unverified social media tips."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि SEBI अब सोशल मीडिया पर गलत सलाह को रोकने के लिए AI का उपयोग कर रहा है। यह अपने नेटवर्क को याद दिलाने का अच्छा समय है कि अनवेरिफाइड सोशल मीडिया टिप्स की तुलना में प्रोफेशनल और रजिस्टर्ड सलाह लेना हमेशा सुरक्षित होता है।"
-advisor_opportunity_en:   "Use this as a trust-building exercise to showcase your SEBI registration and professional credentials to prospects."
-advisor_opportunity_hi:   "इसे एक विश्वास-निर्माण अभ्यास के रूप में उपयोग करें और संभावित ग्राहकों को अपना SEBI रजिस्ट्रेशन और प्रोफेशनल क्रेडेंशियल्स दिखाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने आगामी वित्तीय अन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this upcoming change to TDS filing procedures under the new Income Tax Act, which will simplify your tax compliance starting in 2026."
-advisor_talking_point_hi: "मैं आपको नए इनकम टैक्स एक्ट के तहत TDS फाइलिंग प्रक्रियाओं में होने वाले इस बदलाव के बारे में बताना चाहता था, जो 2026 से आपके टैक्स अनुपालन को आसान बना देगा।"
-advisor_opportunity_en:   "Proactively reach out to business owner clients to help them audit their current TDS processes and prepare for the transition to the new filing system."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से संपर्क करें और उन्हें उनकी वर्तमान TDS प्रक्रियाओं का ऑडिट करने और नई फाइलिंग प्रणाली के लिए तैयार होने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

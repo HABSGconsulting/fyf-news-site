@@ -34,10 +34,6 @@ action_command_hi:  "लिस्टिंग के समय शेयर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SRIT India is listing today with a strong 42% GMP. If you were allotted shares, ensure you have a clear plan on whether to book profits at the opening or hold for the long term."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SRIT India आज 42% GMP के साथ लिस्ट हो रहा है। यदि आपको शेयर मिले हैं, तो सुनिश्चित करें कि आपके पास स्पष्ट योजना है कि लिस्टिंग पर मुनाफा बुक करना है या लंबे समय के लिए होल्ड करना है।"
-advisor_opportunity_en:   "Use this listing to discuss the importance of having an exit strategy for IPOs with your clients."
-advisor_opportunity_hi:   "इस लिस्टिंग का उपयोग अपने क्लाइंट्स के साथ IPO के लिए एग्जिट स्ट्रैटेजी (exit strategy) रखने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

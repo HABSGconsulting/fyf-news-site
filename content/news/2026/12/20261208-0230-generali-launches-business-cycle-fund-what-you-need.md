@@ -33,10 +33,6 @@ action_command_hi:  "इस ULIP के एक्सपेंस स्ट्र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Generali has launched a new Business Cycle Fund under their Prestige Plan. I am reviewing the product structure to see if it offers any unique value compared to our existing portfolio holdings."
-advisor_talking_point_hi: "Generali ने अपने Prestige Plan के तहत एक नया बिजनेस साइकिल फंड लॉन्च किया है। मैं इस प्रोडक्ट स्ट्रक्चर की समीक्षा कर रहा हूँ ताकि देख सकूँ कि क्या यह हमारे मौजूदा पोर्टफोलियो की तुलना में कोई अनूठा लाभ देता है।"
-advisor_opportunity_en:   "Use this to initiate a review of client insurance portfolios and check if they are over-relying on insurance-linked investment products."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के इंश्योरेंस पोर्टफोलियो की समीक्षा शुरू करने के लिए करें और देखें कि क्या वे इंश्योरेंस-लिंक्ड निवेश उत्पादों पर बहुत अधिक निर्भर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने मासिक टेक-होम वेत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the EPF wage ceiling hike coming in 2026, your take-home pay will adjust. I recommend we review your cash flow planning to ensure your goals remain on track."
-advisor_talking_point_hi: "2026 में EPF वेतन सीमा में बढ़ोतरी के साथ, आपकी टेक-होम सैलरी में बदलाव आएगा। मेरा सुझाव है कि हम आपकी कैश फ्लो प्लानिंग की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपके लक्ष्य सही दिशा में हैं।"
-advisor_opportunity_en:   "Use this to help clients re-evaluate their monthly SIP commitments and overall financial planning."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनकी मासिक SIP प्रतिबद्धताओं और समग्र वित्तीय योजना का पुनर्मूल्यांकन करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

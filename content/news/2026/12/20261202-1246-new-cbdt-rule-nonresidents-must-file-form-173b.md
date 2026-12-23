@@ -32,10 +32,6 @@ action_command_hi:  "अपनी विदेशी आय को भारत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reaching out to ensure you are aware of the new Form 173B filing requirement. Please let me know if you need assistance coordinating with your tax team to ensure compliance."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करने के लिए संपर्क कर रहा हूँ कि आप Form 173B दाखिल करने की नई आवश्यकता से अवगत हैं। यदि आपको अनुपालन सुनिश्चित करने के लिए अपनी टैक्स टीम के साथ समन्वय करने में सहायता की आवश्यकता हो, तो कृपया मुझे बताएं।"
-advisor_opportunity_en:   "Proactively reach out to NRI or expat clients to offer tax compliance support, strengthening the advisory relationship."
-advisor_opportunity_hi:   "NRI या विदेशी क्लाइंट्स से संपर्क करके उन्हें टैक्स अनुपालन में सहायता प्रदान करें, जिससे आपके सलाहकार संबंध और मजबूत होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

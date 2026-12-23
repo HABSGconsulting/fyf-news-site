@@ -33,10 +33,6 @@ action_command_hi:  "अपनी AMC की वेबसाइट पर जा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reviewing the latest risk-o-meter updates for your portfolio. If any of your holdings have seen a risk rating shift, I will reach out to discuss if adjustments are needed."
-advisor_talking_point_hi: "मैं आपके पोर्टफोलियो के लिए नवीनतम रिस्क-ओ-मीटर अपडेट की समीक्षा कर रहा हूँ। यदि आपकी किसी होल्डिंग की रिस्क रेटिंग में बदलाव हुआ है, तो मैं आपसे चर्चा करने के लिए संपर्क करूँगा कि क्या किसी बदलाव की आवश्यकता है।"
-advisor_opportunity_en:   "Proactively reach out to clients to explain risk-o-meter changes, demonstrating your active monitoring and commitment to their risk management."
-advisor_opportunity_hi:   "रिस्क-ओ-मीटर परिवर्तनों को समझाने के लिए क्लाइंट्स से सक्रिय रूप से संपर्क करें, जो आपकी सक्रिय निगरानी और उनके रिस्क मैनेजमेंट के प्रति प्रतिबद्धता को दर्शाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

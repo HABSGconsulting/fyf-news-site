@@ -33,10 +33,6 @@ action_command_hi:  "IPO खुलने से पहले कंपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Atomberg Technologies has filed for an IPO. We will review their DRHP once available to see if it fits your portfolio's growth allocation."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Atomberg Technologies ने IPO के लिए आवेदन किया है। हम उनके DRHP का विश्लेषण करेंगे ताकि यह देख सकें कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in the consumer discretionary and ESG-aligned themes."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ चर्चा शुरू करने के लिए उपयोग करें जो कंज्यूमर डिस्क्रिशनरी और ESG-थीम में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

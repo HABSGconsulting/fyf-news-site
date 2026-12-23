@@ -35,10 +35,6 @@ action_command_hi:  "आधिकारिक UIDAI मोबाइल ऐप �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that UIDAI is currently allowing free email updates on Aadhaar via their app. It is a good time to ensure your KYC records are current to avoid any transaction delays."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि UIDAI अभी अपने ऐप के जरिए Aadhaar पर ईमेल अपडेट करने की सुविधा मुफ्त दे रहा है। यह सुनिश्चित करने का अच्छा समय है कि आपके KYC रिकॉर्ड अपडेटेड हैं ताकि भविष्य में ट्रांजेक्शन में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients and ensure their KYC is up to date, which helps in seamless mutual fund and bank account operations."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स से संपर्क करने के एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनका KYC अपडेटेड है, जिससे mutual fund और बैंक अकाउंट ऑपरेशंस में आसानी होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

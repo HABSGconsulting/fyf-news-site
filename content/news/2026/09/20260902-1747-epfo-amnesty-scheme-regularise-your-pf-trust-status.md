@@ -33,10 +33,6 @@ action_command_hi:  "अपने ट्रस्ट की वर्तमा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new EPFO amnesty scheme for your PF trust. It is a great opportunity to clear any pending compliance issues before the December 2026 deadline."
-advisor_talking_point_hi: "मैं आपके PF ट्रस्ट के लिए नई EPFO माफी योजना के बारे में बताना चाहता था। दिसंबर 2026 की समय सीमा से पहले किसी भी लंबित अनुपालन मुद्दों को हल करने का यह एक शानदार अवसर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer compliance audit services to your business owner clients."
-advisor_opportunity_hi:   "अपने व्यावसायिक ग्राहकों को अनुपालन ऑडिट सेवाएं प्रदान करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

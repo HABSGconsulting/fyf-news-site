@@ -33,10 +33,6 @@ action_command_hi:  "DRHP जारी होने से पहले कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to bring the upcoming Milky Mist IPO to your attention. It's a significant development in the dairy sector that we should evaluate once the prospectus is out."
-advisor_talking_point_hi: "मैं आपका ध्यान आने वाले Milky Mist IPO की ओर आकर्षित करना चाहता हूँ। यह डेयरी सेक्टर में एक महत्वपूर्ण डेवलपमेंट है, जिसका मूल्यांकन हमें प्रॉस्पेक्टस आने के बाद करना चाहिए।"
-advisor_opportunity_en:   "Use this to educate clients on how to analyze IPOs and the importance of waiting for the DRHP before making investment decisions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि IPO का विश्लेषण कैसे करें और निवेश का निर्णय लेने से पहले DRHP का इंतजार करना क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

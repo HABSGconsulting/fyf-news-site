@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर जाकर स
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a quick update on the revised EPFO withdrawal rules, which now offer better liquidity if you are between jobs. It is a good reminder to keep your UAN and KYC details updated for any emergency needs."
-advisor_talking_point_hi: "मैं EPFO के संशोधित निकासी नियमों पर एक अपडेट साझा करना चाहता था, जो अब नौकरी बदलने के दौरान बेहतर लिक्विडिटी प्रदान करते हैं। यह सुनिश्चित करने का अच्छा समय है कि आपका UAN और KYC विवरण अपडेटेड है ताकि किसी भी आपातकालीन स्थिति में कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's emergency fund corpus and ensure they aren't relying solely on PF for liquidity during career transitions."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के इमरजेंसी फंड कॉर्पस की समीक्षा करने के अवसर के रूप में उपयोग करें और सुनिश्चित करें कि वे करियर ट्रांजिशन के दौरान लिक्विडिटी के लिए केवल PF पर निर्भर न रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

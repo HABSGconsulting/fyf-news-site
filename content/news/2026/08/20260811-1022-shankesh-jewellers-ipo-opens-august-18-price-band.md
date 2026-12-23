@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Shankesh Jewellers IPO opens on August 18. If you are considering an application, let's review your current portfolio allocation first."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Shankesh Jewellers का IPO 18 अगस्त से खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए पहले आपके मौजूदा पोर्टफोलियो एलोकेशन की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO launch to discuss the role of primary market investments in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट्स के साथ एक डायवर्सिफाइड पोर्टफोलियो में प्राइमरी मार्केट निवेश की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

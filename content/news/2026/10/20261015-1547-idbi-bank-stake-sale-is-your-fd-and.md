@@ -33,10 +33,6 @@ action_command_hi:  "अपनी बैंकिंग सामान्य �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the IDBI Bank stake sale is a corporate transition and does not impact the safety of your deposits. Your capital remains secure under current regulatory frameworks."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि IDBI Bank की हिस्सेदारी बिक्री एक कॉर्पोरेट बदलाव है और इससे आपकी जमा राशि की सुरक्षा पर कोई असर नहीं पड़ेगा। आपका पैसा RBI के नियमों के तहत पूरी तरह सुरक्षित है।"
-advisor_opportunity_en:   "Use this to reassure clients about the robustness of the Indian banking system and review their overall liquidity allocation."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को भारतीय बैंकिंग प्रणाली की मजबूती के प्रति आश्वस्त करने और उनके कुल लिक्विडिटी एलोकेशन की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -31,10 +31,6 @@ action_command_hi:  "प्रस्तावित अधिग्रहण म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in IDBI Bank shares following the news of the Fairfax deal. If you hold this stock, let's discuss if this valuation aligns with your original investment goals."
-advisor_talking_point_hi: "मैं IDBI Bank के शेयरों में हालिया उतार-चढ़ाव के बारे में आपको बताना चाहता था, जो Fairfax डील की खबर के बाद आया है। यदि आपके पास यह स्टॉक है, तो आइए चर्चा करें कि क्या यह वैल्यूएशन आपके मूल निवेश लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance client portfolios that may be over-exposed to banking sector volatility."
-advisor_opportunity_hi:   "इसे उन क्लाइंट पोर्टफोलियो को रीबैलेंस करने के अवसर के रूप में उपयोग करें जो बैंकिंग सेक्टर के उतार-चढ़ाव के प्रति अधिक संवेदनशील हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

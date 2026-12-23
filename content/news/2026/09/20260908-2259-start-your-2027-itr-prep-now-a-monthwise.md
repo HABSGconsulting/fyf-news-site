@@ -33,10 +33,6 @@ action_command_hi:  "अपने सभी निवेश प्रमाण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm encouraging all my clients to start maintaining a digital tax file now; it makes the annual filing process much smoother for everyone."
-advisor_talking_point_hi: "मैं अपने सभी क्लाइंट्स को अभी से एक डिजिटल टैक्स फाइल बनाए रखने के लिए प्रोत्साहित कर रहा हूँ; इससे सभी के लिए वार्षिक फाइलिंग प्रक्रिया बहुत आसान हो जाती है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax Health Check' for your clients' portfolios."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के पोर्टफोलियो के लिए 'टैक्स हेल्थ चेक' ऑफर करने के एक अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

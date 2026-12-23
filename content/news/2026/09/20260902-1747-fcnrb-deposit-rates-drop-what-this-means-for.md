@@ -33,10 +33,6 @@ action_command_hi:  "अपनी परिपक्व हो रही वि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to inform you that FCNR(B) rates have softened. If you have deposits maturing soon, let's review the current market rates together."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि FCNR(B) दरों में नरमी आई है। यदि आपकी जमा राशि जल्द ही परिपक्व हो रही है, तो आइए वर्तमान बाजार दरों की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to NRI clients to discuss alternative investment avenues if FCNR(B) yields no longer meet their goals."
-advisor_opportunity_hi:   "यदि FCNR(B) यील्ड अब उनके लक्ष्यों को पूरा नहीं करती है, तो वैकल्पिक निवेश विकल्पों पर चर्चा करने के लिए NRI ग्राहकों से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

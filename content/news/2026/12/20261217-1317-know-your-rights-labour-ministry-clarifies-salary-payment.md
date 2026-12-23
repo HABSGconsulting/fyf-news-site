@@ -32,10 +32,6 @@ action_command_hi:  "अपने रोजगार अनुबंध और �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update on wage payment rules; it's a good reminder for clients to ensure their cash flow planning aligns with these statutory timelines."
-advisor_talking_point_hi: "मैं वेतन भुगतान नियमों पर यह अपडेट साझा करना चाहता था; यह ग्राहकों के लिए एक अच्छा रिमाइंडर है कि वे सुनिश्चित करें कि उनकी कैश फ्लो प्लानिंग इन वैधानिक समय-सीमाओं के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss emergency fund adequacy with salaried clients who may face irregular payment cycles."
-advisor_opportunity_hi:   "इसका उपयोग उन वेतनभोगी ग्राहकों के साथ इमरजेंसी फंड की पर्याप्तता पर चर्चा करने के लिए करें, जो अनियमित भुगतान चक्र का सामना कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

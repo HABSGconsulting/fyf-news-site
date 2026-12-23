@@ -34,10 +34,6 @@ action_command_hi:  "अपने निवेश की यील्ड बन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are considering breaking an FD for liquidity, please call me first. We can explore an FD-backed loan or other options to protect your capital growth."
-advisor_talking_point_hi: "यदि आप तरलता के लिए FD तोड़ने पर विचार कर रहे हैं, तो कृपया पहले मुझे कॉल करें। हम आपकी पूंजी वृद्धि की रक्षा के लिए FD के बदले लोन या अन्य विकल्पों पर विचार कर सकते हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients to discuss liquidity management and offer FD-backed loans as a superior alternative to breaking deposits."
-advisor_opportunity_hi:   "तरलता प्रबंधन पर चर्चा करने के लिए ग्राहकों से सक्रिय रूप से संपर्क करें और FD तोड़ने के बेहतर विकल्प के रूप में FD के बदले लोन का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

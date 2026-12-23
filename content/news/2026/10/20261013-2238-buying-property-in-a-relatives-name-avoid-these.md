@@ -35,10 +35,6 @@ action_command_hi:  "प्रॉपर्टी खरीद के लिए �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of documentation if you are considering buying property in a family member's name. It is crucial to ensure the source of funds is transparent to avoid any issues under the Benami Transactions Act."
-advisor_talking_point_hi: "यदि आप परिवार के किसी सदस्य के नाम पर प्रॉपर्टी खरीदने पर विचार कर रहे हैं, तो मैं आपको दस्तावेजों के महत्व के बारे में सचेत करना चाहता हूँ। Benami Transactions Act के तहत किसी भी समस्या से बचने के लिए फंड का स्रोत पारदर्शी होना बहुत जरूरी है।"
-advisor_opportunity_en:   "Use this as a trigger to review your clients' estate planning and asset holding structures to ensure they are compliant with current tax laws."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स की एस्टेट प्लानिंग और एसेट होल्डिंग स्ट्रक्चर की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि वे वर्तमान टैक्स कानूनों का पालन कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

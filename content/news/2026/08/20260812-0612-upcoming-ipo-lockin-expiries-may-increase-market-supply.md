@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that several recent IPOs in your portfolio are approaching their lock-in expiry dates. While this doesn't guarantee selling, we should be prepared for potential volatility in these specific stocks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आपके पोर्टफोलियो में हाल के कई IPO अपनी लॉक-इन समाप्ति तिथि के करीब हैं। हालांकि यह बिकवाली की गारंटी नहीं देता है, लेकिन हमें इन विशिष्ट शेयरों में संभावित अस्थिरता के लिए तैयार रहना चाहिए।"
-advisor_opportunity_en:   "Proactively review client portfolios for exposure to these 45 companies and advise on risk management if necessary."
-advisor_opportunity_hi:   "क्लाइंट पोर्टफोलियो में इन 45 कंपनियों के एक्सपोजर की सक्रिय रूप से समीक्षा करें और यदि आवश्यक हो तो जोखिम प्रबंधन पर सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

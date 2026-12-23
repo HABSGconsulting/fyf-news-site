@@ -34,10 +34,6 @@ action_command_hi:  "अपने वित्तीय दस्तावेज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that the ITR filing deadline for business income is August 31. Please ensure your documents are ready to avoid any last-minute stress or penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि व्यावसायिक आय के लिए ITR फाइल करने की अंतिम तिथि 31 अगस्त है। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि अंतिम समय में कोई परेशानी या जुर्माना न हो।"
-advisor_opportunity_en:   "Use this deadline to reach out to business owner clients to offer assistance with tax documentation or to review their tax planning for the current year."
-advisor_opportunity_hi:   "इस समय सीमा का उपयोग अपने व्यावसायिक ग्राहकों से संपर्क करने के लिए करें ताकि उन्हें टैक्स डॉक्यूमेंटेशन में सहायता दी जा सके या चालू वर्ष के लिए उनकी टैक्स प्लानिंग की समीक्षा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

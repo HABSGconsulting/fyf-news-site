@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Hindustan Copper OFS is open for retail today at Rs 514. If you have been tracking this PSU stock, ensure your broker account is ready for the bid."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Hindustan Copper का OFS आज रिटेल निवेशकों के लिए 514 रुपये पर खुला है। यदि आप इस PSU स्टॉक पर नजर रख रहे हैं, तो सुनिश्चित करें कि आपका ब्रोकर अकाउंट बोली लगाने के लिए तैयार है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's current exposure to PSU stocks and mining sector cyclicality."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के PSU स्टॉक और माइनिंग सेक्टर में निवेश पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

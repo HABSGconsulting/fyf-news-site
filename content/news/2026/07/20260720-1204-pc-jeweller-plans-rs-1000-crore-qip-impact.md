@@ -32,10 +32,6 @@ action_command_hi:  "अपनी होल्डिंग्स पर सं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "PC Jeweller's QIP announcement is a major development. While the capital raise helps debt reduction, please be mindful of the potential dilution effect on your existing equity stake."
-advisor_talking_point_hi: "PC Jeweller की QIP घोषणा एक बड़ा घटनाक्रम है। हालांकि यह कैपिटल जुटाना कर्ज कम करने में मदद करेगा, लेकिन कृपया अपनी मौजूदा इक्विटी हिस्सेदारी पर संभावित डाइल्यूशन के असर का ध्यान रखें।"
-advisor_opportunity_en:   "Advise clients on the trade-offs between debt reduction and equity dilution in turnaround stories."
-advisor_opportunity_hi:   "टर्नअराउंड कंपनियों में कर्ज कम करने और इक्विटी डाइल्यूशन के बीच के संतुलन पर क्लाइंट्स को सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

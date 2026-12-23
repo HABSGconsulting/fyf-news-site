@@ -33,10 +33,6 @@ action_command_hi:  "अपने IPO आवेदन पर निर्णय 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Prasol Chemicals has seen decent institutional interest with its anchor book subscription. If you are considering applying for this IPO, ensure it aligns with your portfolio's risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Prasol Chemicals के एंकर बुक सब्सक्रिप्शन में संस्थागत निवेशकों ने अच्छी रुचि दिखाई है। यदि आप इस IPO में आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि यह आपके पोर्टफोलियो के रिस्क प्रोफाइल के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's current IPO strategy and ensure they aren't over-allocating to primary market issues."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की वर्तमान IPO रणनीति पर चर्चा करने के लिए करें और सुनिश्चित करें कि वे प्राइमरी मार्केट में बहुत अधिक निवेश न कर रहे हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

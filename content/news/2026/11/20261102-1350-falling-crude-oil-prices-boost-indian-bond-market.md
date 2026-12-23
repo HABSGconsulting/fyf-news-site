@@ -33,10 +33,6 @@ action_command_hi:  "डेट फंड में अपनी SIP जारी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your debt portfolio: cooling oil prices are helping bond yields, which is a positive sign for your fixed income investments."
-advisor_talking_point_hi: "आपके डेट पोर्टफोलियो के लिए अच्छी खबर है: कच्चे तेल की कीमतों में गिरावट से बॉन्ड यील्ड में सुधार हो रहा है, जो आपके फिक्स्ड इनकम निवेश के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this to explain the correlation between macro factors and debt fund performance to clients."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को मैक्रो फैक्टर्स और डेट फंड परफॉरमेंस के बीच के संबंध को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

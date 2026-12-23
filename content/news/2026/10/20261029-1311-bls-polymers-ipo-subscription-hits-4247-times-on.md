@@ -33,10 +33,6 @@ action_command_hi:  "अंतिम दिन बोली लगाने क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "BLS Polymers IPO has seen significant subscription. If you are planning to apply, ensure you have reviewed the risks associated with high-demand IPOs."
-advisor_talking_point_hi: "BLS Polymers IPO में काफी सब्सक्रिप्शन देखा गया है। यदि आप आवेदन करने की योजना बना रहे हैं, तो सुनिश्चित करें कि आपने हाई-डिमांड IPO से जुड़े जोखिमों की समीक्षा कर ली है।"
-advisor_opportunity_en:   "Educate clients on the difference between listing gains and long-term fundamental value in oversubscribed IPOs."
-advisor_opportunity_hi:   "क्लाइंट्स को ओवरसब्सक्राइब IPO में लिस्टिंग गेन्स और लॉन्ग-टर्म फंडामेंटल वैल्यू के बीच के अंतर के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

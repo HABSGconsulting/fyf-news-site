@@ -35,10 +35,6 @@ action_command_hi:  "IPO के लिए आवेदन करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the NSE IPO is now open. It is a significant market event, so please review the RHP carefully before making any subscription decisions."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि NSE IPO अब खुल गया है। यह एक महत्वपूर्ण मार्केट इवेंट है, इसलिए किसी भी सब्सक्रिप्शन निर्णय से पहले RHP को ध्यान से देखें।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss portfolio diversification and the importance of fundamental analysis with your clients."
-advisor_opportunity_hi:   "इस IPO का उपयोग अपने क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और फंडामेंटल एनालिसिस के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

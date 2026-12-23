@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप एक विदेशी संस्थ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the I-T department is reviewing KYC norms for foreign investors. While there is no immediate action required, we should ensure your documentation remains compliant with evolving standards."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि I-T विभाग विदेशी निवेशकों के लिए KYC नियमों की समीक्षा कर रहा है। अभी कोई तत्काल कार्रवाई की आवश्यकता नहीं है, लेकिन हमें यह सुनिश्चित करना चाहिए कि आपके दस्तावेज बदलते मानकों के अनुरूप रहें।"
-advisor_opportunity_en:   "Use this as a touchpoint to audit the KYC status of your NRI and HNI clients to ensure they are ahead of potential regulatory changes."
-advisor_opportunity_hi:   "अपने NRI और HNI क्लाइंट्स के KYC स्टेटस का ऑडिट करने के लिए इसे एक अवसर के रूप में उपयोग करें ताकि वे संभावित नियामक परिवर्तनों के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

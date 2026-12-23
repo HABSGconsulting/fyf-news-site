@@ -33,10 +33,6 @@ action_command_hi:  "शॉर्ट-टर्म प्राइस वोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent dip in HCL Tech following their Q1 results. While profit is up, the conservative guidance is weighing on the stock price."
-advisor_talking_point_hi: "मैं HCL Tech के Q1 नतीजों के बाद आई हालिया गिरावट के बारे में बताना चाहता था। हालांकि मुनाफा बढ़ा है, लेकिन कंजर्वेटिव गाइडेंस शेयर की कीमत पर दबाव डाल रही है।"
-advisor_opportunity_en:   "Use this to re-evaluate the IT sector allocation in client portfolios and discuss if rebalancing is needed."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में IT सेक्टर के एलोकेशन का पुनर्मूल्यांकन करने और यह चर्चा करने के लिए करें कि क्या रीबैलेंसिंग की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

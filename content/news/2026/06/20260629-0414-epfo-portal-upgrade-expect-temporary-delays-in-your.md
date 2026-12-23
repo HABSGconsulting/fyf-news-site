@@ -32,10 +32,6 @@ action_command_hi:  "पोर्टल के पूरी तरह से ब
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the current EPFO portal downtime is a planned upgrade and not a security breach. Please advise your clients to hold off on any new claim submissions until July 1st."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि वर्तमान EPFO पोर्टल डाउनटाइम एक नियोजित अपग्रेड है, न कि कोई सुरक्षा चूक। कृपया अपने क्लाइंट्स को सलाह दें कि वे 1 जुलाई तक कोई भी नया क्लेम सबमिट न करें।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' overall retirement corpus and ensure their UAN and KYC details are updated for when the portal resumes."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के कुल रिटायरमेंट कॉर्पस की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि पोर्टल के फिर से शुरू होने पर उनके UAN और KYC विवरण अपडेट रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

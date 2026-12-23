@@ -34,10 +34,6 @@ action_command_hi:  "अपने इंटरनेशनल पोर्टफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Anthropic IPO is seeing significant demand. If you have exposure to US-tech feeder funds, we should monitor how this listing impacts your portfolio volatility."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Anthropic IPO में काफी मांग देखी जा रही है। यदि आपके पास US-tech feeder funds में निवेश है, तो हमें यह देखना चाहिए कि यह लिस्टिंग आपके पोर्टफोलियो की अस्थिरता को कैसे प्रभावित करती है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the role of global diversification and AI-sector exposure in a client's long-term portfolio."
-advisor_opportunity_hi:   "इसे एक बातचीत शुरू करने के माध्यम के रूप में उपयोग करें ताकि क्लाइंट के लॉन्ग-टर्म पोर्टफोलियो में ग्लोबल डाइवर्सिफिकेशन और AI-सेक्टर एक्सपोजर के महत्व पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

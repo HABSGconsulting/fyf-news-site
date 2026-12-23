@@ -33,10 +33,6 @@ action_command_hi:  "प्रस्तावित अधिग्रहण म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the unusual rally in TBZ shares. With the market price trading well above the open offer price, it is a good time to review your exposure to this stock."
-advisor_talking_point_hi: "मैं TBZ शेयरों में आई असामान्य तेजी की ओर आपका ध्यान दिलाना चाहता था। चूंकि बाजार भाव ओपन ऑफर प्राइस से काफी ऊपर ट्रेड कर रहा है, इसलिए इस स्टॉक में अपनी होल्डिंग की समीक्षा करना उचित होगा।"
-advisor_opportunity_en:   "Use this volatility to discuss portfolio rebalancing and profit-booking strategies with clients holding high-beta stocks."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन ग्राहकों के साथ पोर्टफोलियो पुनर्संतुलन और प्रॉफिट-बुकिंग रणनीतियों पर चर्चा करने के लिए करें जिनके पास हाई-बीटा स्टॉक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

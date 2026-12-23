@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक पोर्टल पर अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have family members in Delhi, you might want to check their eligibility for the new Lakshmi Yojana to ensure they don't miss out on the assistance."
-advisor_talking_point_hi: "यदि आपके परिवार के सदस्य दिल्ली में हैं, तो आप नई लक्ष्मी योजना के लिए उनकी पात्रता की जांच कर सकते हैं ताकि वे इस सहायता से वंचित न रहें।"
-advisor_opportunity_en:   "Use this to build rapport with clients by providing helpful, non-investment related administrative guidance."
-advisor_opportunity_hi:   "उपयोगी और गैर-निवेश संबंधी प्रशासनिक मार्गदर्शन प्रदान करके क्लाइंट्स के साथ संबंध मजबूत करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

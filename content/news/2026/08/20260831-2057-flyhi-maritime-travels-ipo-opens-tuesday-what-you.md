@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Fly-Hi Maritime Travels SME IPO opens this Tuesday. Please review the offer document carefully if you are considering participation, as SME stocks carry higher liquidity risks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Fly-Hi Maritime Travels का SME IPO मंगलवार से खुल रहा है। यदि आप इसमें भाग लेने पर विचार कर रहे हैं, तो कृपया ऑफर डॉक्यूमेंट को ध्यान से पढ़ें, क्योंकि SME शेयरों में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the specific risks associated with SME IPOs versus mainboard listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO और मेनबोर्ड लिस्टिंग के बीच के जोखिमों के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

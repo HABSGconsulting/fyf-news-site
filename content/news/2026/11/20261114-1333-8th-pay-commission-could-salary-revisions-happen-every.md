@@ -32,10 +32,6 @@ action_command_hi:  "अपनी वर्तमान financial planning ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission discussions gaining momentum, it's a good time to revisit your long-term savings goals if you are a government employee."
-advisor_talking_point_hi: "8th Pay Commission पर चर्चा तेज हो रही है, यदि आप सरकारी कर्मचारी हैं तो यह आपके long-term savings लक्ष्यों की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Reach out to government employee clients to discuss how potential salary hikes can be channeled into SIPs or NPS."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और चर्चा करें कि संभावित वेतन वृद्धि को कैसे SIP या NPS में निवेश किया जा सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "ट्रांजेक्शन के स्क्री
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this important update regarding failed digital payments. If you ever face a delay in refunds, remember that RBI rules entitle you to compensation."
-advisor_talking_point_hi: "मैं डिजिटल पेमेंट फेल होने के संबंध में यह महत्वपूर्ण अपडेट साझा करना चाहता था। यदि आपको कभी रिफंड में देरी का सामना करना पड़े, तो याद रखें कि RBI के नियमों के अनुसार आप मुआवजे के हकदार हैं।"
-advisor_opportunity_en:   "Position yourself as a comprehensive financial guide by helping clients navigate digital banking grievances."
-advisor_opportunity_hi:   "डिजिटल बैंकिंग संबंधी समस्याओं को सुलझाने में क्लाइंट्स की मदद करके खुद को एक व्यापक वित्तीय मार्गदर्शक के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

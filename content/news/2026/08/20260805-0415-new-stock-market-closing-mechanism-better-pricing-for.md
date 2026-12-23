@@ -36,10 +36,6 @@ action_command_hi:  "बेहतर प्राइस डिस्कवरी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the new stock market closing auction mechanism is now live. This is a positive move that will likely reduce tracking errors in your index and arbitrage funds."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि स्टॉक मार्केट का नया क्लोजिंग ऑक्शन मैकेनिज्म अब लागू हो गया है। यह एक सकारात्मक बदलाव है जो आपके इंडेक्स और आर्बिट्राज फंड में ट्रैकिंग एरर को कम करने में मदद करेगा।"
-advisor_opportunity_en:   "Use this update to reassure clients about the improved efficiency and transparency of passive investment products in their portfolio."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स को उनके पोर्टफोलियो में पैसिव इन्वेस्टमेंट प्रोडक्ट्स की बेहतर दक्षता और पारदर्शिता के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

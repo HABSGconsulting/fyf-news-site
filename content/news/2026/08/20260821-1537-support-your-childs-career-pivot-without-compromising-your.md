@@ -33,10 +33,6 @@ action_command_hi:  "अपने बच्चे की शिक्षा क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that education inflation is often higher than standard CPI. Let's review your child's education corpus to ensure it remains robust against changing career paths."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि शिक्षा की महंगाई दर अक्सर सामान्य महंगाई से अधिक होती है। आइए आपके बच्चे के शिक्षा फंड की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह करियर के बदलते रास्तों के लिए पर्याप्त है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Goal Review' meeting with clients who have children approaching college age."
-advisor_opportunity_hi:   "जिन ग्राहकों के बच्चे कॉलेज जाने की उम्र के करीब हैं, उनके साथ 'गोल रिव्यू' मीटिंग करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

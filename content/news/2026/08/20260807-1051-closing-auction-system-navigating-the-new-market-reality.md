@@ -32,10 +32,6 @@ action_command_hi:  "क्लोजिंग सेशन के दौरा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "You might have noticed some volatility at the market close recently due to the new auction system. It's a transition phase, and we expect stability as the system matures."
-advisor_talking_point_hi: "आपने हाल ही में नए ऑक्शन सिस्टम के कारण बाजार बंद होते समय कुछ अस्थिरता देखी होगी। यह एक ट्रांजिशन फेज है और जैसे-जैसे सिस्टम परिपक्व होगा, स्थिरता आने की उम्मीद है।"
-advisor_opportunity_en:   "Use this to educate clients on market infrastructure changes, reinforcing your role as a well-informed advisor."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को बाजार के बुनियादी ढांचे में बदलाव के बारे में शिक्षित करने के लिए करें, जिससे एक जानकार सलाहकार के रूप में आपकी भूमिका मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

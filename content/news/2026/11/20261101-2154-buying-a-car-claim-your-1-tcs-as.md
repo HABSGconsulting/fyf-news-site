@@ -33,10 +33,6 @@ action_command_hi:  "डीलर से अपना TCS सर्टिफि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning a high-value car purchase, remember that the 1% TCS paid is not an expense but a tax credit. I can help you ensure this is correctly accounted for during your next tax filing."
-advisor_talking_point_hi: "यदि आप महंगी कार खरीदने की योजना बना रहे हैं, तो याद रखें कि भुगतान किया गया 1% TCS खर्च नहीं बल्कि एक टैक्स क्रेडिट है। मैं यह सुनिश्चित करने में आपकी मदद कर सकता हूँ कि अगले ITR फाइलिंग के दौरान इसका सही हिसाब रखा जाए।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning assistance to clients making major festive purchases, reinforcing your role in their holistic financial health."
-advisor_opportunity_hi:   "त्योहारी सीजन में बड़ी खरीदारी करने वाले ग्राहकों को टैक्स प्लानिंग में सहायता प्रदान करने के लिए इसे एक अवसर के रूप में उपयोग करें, जिससे उनके वित्तीय स्वास्थ्य में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

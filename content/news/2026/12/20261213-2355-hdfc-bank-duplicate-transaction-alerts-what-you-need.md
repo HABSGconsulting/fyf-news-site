@@ -32,10 +32,6 @@ action_command_hi:  "अपने नेट बैंकिंग या मो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are an HDFC Bank customer, please don't worry about the recent duplicate transaction alerts. If you blocked your card, check your mobile app to see if you can reactivate it easily."
-advisor_talking_point_hi: "यदि आप HDFC Bank के ग्राहक हैं, तो हाल ही में मिले डुप्लीकेट ट्रांजैक्शन अलर्ट को लेकर चिंता न करें। यदि आपने अपना कार्ड ब्लॉक कर दिया है, तो अपने मोबाइल ऐप में देखें कि क्या आप उसे आसानी से फिर से सक्रिय कर सकते हैं।"
-advisor_opportunity_en:   "This is a great time to offer assistance with banking app navigation and security settings, reinforcing your role as a trusted financial guide."
-advisor_opportunity_hi:   "यह बैंकिंग ऐप नेविगेशन और सुरक्षा सेटिंग्स में सहायता प्रदान करने का एक अच्छा समय है, जो एक विश्वसनीय वित्तीय मार्गदर्शक के रूप में आपकी भूमिका को मजबूत करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

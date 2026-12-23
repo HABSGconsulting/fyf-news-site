@@ -33,10 +33,6 @@ action_command_hi:  "क्रिप्टो एसेट्स गिफ्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this guide on crypto gifting tax rules. If you have any digital assets in your portfolio, let's ensure your tax reporting is compliant this year."
-advisor_talking_point_hi: "मैं आपके साथ क्रिप्टो गिफ्टिंग के टैक्स नियमों पर यह गाइड साझा करना चाहता था। यदि आपके पोर्टफोलियो में कोई डिजिटल एसेट्स हैं, तो आइए सुनिश्चित करें कि इस साल आपकी टैक्स रिपोर्टिंग सही है।"
-advisor_opportunity_en:   "Use this to initiate a broader tax planning conversation with clients who are active in the digital asset space."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ व्यापक टैक्स प्लानिंग पर चर्चा शुरू करने के लिए करें जो डिजिटल एसेट स्पेस में सक्रिय हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के मूल कारण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent block deal in Lenskart. While a 3% dip can be unsettling, it is a liquidity event and doesn't change the company's long-term fundamentals."
-advisor_talking_point_hi: "मैं आपको Lenskart में हुई हालिया ब्लॉक डील के बारे में बताना चाहता था। हालांकि 3% की गिरावट चिंताजनक लग सकती है, लेकिन यह केवल एक लिक्विडिटी इवेंट है और इससे कंपनी के लॉन्ग-टर्म फंडामेंटल्स पर कोई असर नहीं पड़ता।"
-advisor_opportunity_en:   "Use this volatility to reconnect with clients holding the stock and reinforce the importance of focusing on business performance over daily price action."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिनके पास यह स्टॉक है, और उन्हें दैनिक मूल्य उतार-चढ़ाव के बजाय बिजनेस परफॉरमेंस पर ध्यान केंद्रित करने का महत्व समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

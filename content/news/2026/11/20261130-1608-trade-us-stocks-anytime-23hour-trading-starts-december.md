@@ -33,10 +33,6 @@ action_command_hi:  "अपने international portfolio की रणनीत
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that US markets are moving toward 23-hour trading by late 2026. This will eventually offer more flexibility for managing your international equity exposure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि US markets 2026 के अंत तक 23-घंटे की ट्रेडिंग की ओर बढ़ रहे हैं। इससे भविष्य में आपके international equity exposure को मैनेज करने में अधिक लचीलापन मिलेगा।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the benefits of geographic diversification in client portfolios."
-advisor_opportunity_hi:   "इसे क्लाइंट के पोर्टफोलियो में geographic diversification के लाभों पर चर्चा करने के लिए एक शुरुआती बिंदु के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

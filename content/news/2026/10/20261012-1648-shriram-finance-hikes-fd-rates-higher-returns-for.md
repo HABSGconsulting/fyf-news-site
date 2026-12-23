@@ -33,10 +33,6 @@ action_command_hi:  "इन नई दरों की तुलना अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Shriram Finance has updated their FD rates. If you have maturing deposits, we should compare these against other options to maximize your yield."
-advisor_talking_point_hi: "Shriram Finance ने अपनी FD दरें अपडेट की हैं। यदि आपकी कोई FD मैच्योर हो रही है, तो हमें अपने रिटर्न को अधिकतम करने के लिए अन्य विकल्पों के साथ इनकी तुलना करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with maturing FDs to discuss reinvestment opportunities in higher-yielding instruments."
-advisor_opportunity_hi:   "मैच्योर हो रही FD वाले क्लाइंट्स से संपर्क करें और उन्हें बेहतर रिटर्न वाले विकल्पों में पुनर्निवेश करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

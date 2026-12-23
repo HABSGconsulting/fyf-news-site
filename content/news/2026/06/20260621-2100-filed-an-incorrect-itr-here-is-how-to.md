@@ -33,10 +33,6 @@ action_command_hi:  "अपने फाइल किए गए ITR की त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you noticed any discrepancies in your recently filed ITR, please note that you can file a revised return by March 31 to avoid any future tax notices."
-advisor_talking_point_hi: "यदि आपने अपने हाल ही में फाइल किए गए ITR में कोई विसंगति देखी है, तो कृपया ध्यान दें कि आप भविष्य में किसी भी टैक्स नोटिस से बचने के लिए 31 मार्च तक रिवाइज्ड रिटर्न फाइल कर सकते हैं।"
-advisor_opportunity_en:   "Proactively offer a tax audit review for your clients to ensure their filings are accurate and compliant."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स ऑडिट रिव्यू की पेशकश करें ताकि यह सुनिश्चित हो सके कि उनकी फाइलिंग सटीक और नियमों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

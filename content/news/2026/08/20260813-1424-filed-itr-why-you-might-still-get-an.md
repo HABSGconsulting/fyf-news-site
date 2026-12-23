@@ -34,10 +34,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल पर ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that filing your ITR isn't the final step. Please ensure your AIS matches your filed return to avoid any unnecessary notices."
-advisor_talking_point_hi: "मैं आपका ध्यान इस ओर दिलाना चाहता था कि ITR फाइल करना अंतिम चरण नहीं है। कृपया सुनिश्चित करें कि आपका AIS आपके फाइल किए गए रिटर्न से मेल खाता है ताकि किसी भी अनावश्यक नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Provide a value-add service by helping clients reconcile their AIS/26AS with their ITR to prevent compliance issues."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके AIS/26AS का ITR के साथ मिलान करने में मदद करके एक वैल्यू-ऐड सर्विस प्रदान करें ताकि अनुपालन संबंधी समस्याओं को रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

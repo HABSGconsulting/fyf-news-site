@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Glass Wall Systems IPO opens on September 8. If you are considering this, let's review the RHP together to see if it fits your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Glass Wall Systems का IPO 8 सितंबर से खुल रहा है। यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो आइए RHP को साथ में देखें कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on how to evaluate IPOs beyond just the price band."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि IPO का मूल्यांकन केवल प्राइस बैंड से परे कैसे किया जाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

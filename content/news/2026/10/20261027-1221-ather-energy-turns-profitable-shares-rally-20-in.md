@@ -32,10 +32,6 @@ action_command_hi:  "तेजी के बाद अपने पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q2 performance from Ather Energy. While the 20% rally is encouraging, it's a good time to rebalance if your exposure has become overweight."
-advisor_talking_point_hi: "मैं Ather Energy के शानदार Q2 प्रदर्शन की ओर आपका ध्यान दिलाना चाहता हूँ। हालांकि 20% की तेजी उत्साहजनक है, लेकिन अगर आपका निवेश सीमा से अधिक हो गया है तो पोर्टफोलियो को रिबैलेंस करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this momentum to discuss sector rotation with clients who are over-exposed to EV stocks."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग उन क्लाइंट्स के साथ सेक्टर रोटेशन पर चर्चा करने के लिए करें जो EV स्टॉक्स में बहुत अधिक निवेशित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

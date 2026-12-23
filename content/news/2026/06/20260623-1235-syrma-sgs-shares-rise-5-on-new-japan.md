@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की तिमाही नतीजो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The JV between Syrma and Kaga Electronics is a positive strategic development for the company's long-term manufacturing capabilities in India."
-advisor_talking_point_hi: "Syrma और Kaga Electronics के बीच जॉइंट वेंचर भारत में कंपनी की दीर्घकालिक मैन्युफैक्चरिंग क्षमताओं के लिए एक सकारात्मक रणनीतिक विकास है।"
-advisor_opportunity_en:   "Use this to discuss the 'China Plus One' strategy and how it benefits Indian electronics manufacturing stocks in your clients' portfolios."
-advisor_opportunity_hi:   "इसका उपयोग 'China Plus One' रणनीति पर चर्चा करने के लिए करें और बताएं कि यह आपके ग्राहकों के पोर्टफोलियो में भारतीय इलेक्ट्रॉनिक्स मैन्युफैक्चरिंग शेयरों को कैसे लाभ पहुंचाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

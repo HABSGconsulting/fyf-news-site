@@ -33,10 +33,6 @@ action_command_hi:  "अपनी संशोधित EMI शेड्यू�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to alert you that SBI has increased its lending rates. If you have a floating-rate loan, please expect your EMI to increase from the next cycle."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि SBI ने अपनी लेंडिंग रेट्स बढ़ा दी हैं। यदि आपका लोन फ्लोटिंग-रेट पर है, तो अगली साइकिल से आपकी EMI बढ़ने की उम्मीद है।"
-advisor_opportunity_en:   "Proactively reach out to clients with large floating-rate loans to discuss debt restructuring or partial prepayments."
-advisor_opportunity_hi:   "जिन क्लाइंट्स पर बड़े फ्लोटिंग-रेट लोन हैं, उनसे संपर्क करें और डेट रीस्ट्रक्चरिंग या आंशिक प्रीपेमेंट (partial prepayment) पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

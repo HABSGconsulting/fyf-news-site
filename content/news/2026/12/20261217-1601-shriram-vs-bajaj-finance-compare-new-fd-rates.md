@@ -33,10 +33,6 @@ action_command_hi:  "नवीनीकरण (renew) करने से पह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that NBFC FD rates have been revised upwards. It might be a good time to review your liquid cash allocations."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NBFC FD दरों में वृद्धि हुई है। अपनी लिक्विड कैश एलोकेशन की समीक्षा करने का यह एक अच्छा समय हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's overall asset allocation and whether a portion of their emergency fund should be moved to higher-yielding FDs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के कुल एसेट एलोकेशन पर चर्चा करने के लिए करें, और यह देखें कि क्या उनके आपातकालीन फंड का एक हिस्सा उच्च रिटर्न वाली FD में ले जाया जाना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपने स्टोर या व्यवसाय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am closely monitoring the Supreme Court hearing regarding UPI charges. This could impact how your business handles digital payments starting October 15."
-advisor_talking_point_hi: "मैं UPI शुल्कों के संबंध में सुप्रीम कोर्ट की सुनवाई पर बारीकी से नज़र रख रहा हूँ। यह 15 अक्टूबर से आपके व्यवसाय द्वारा डिजिटल भुगतान संभालने के तरीके को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Advise business clients to prepare for potential cost adjustments in their digital payment infrastructure depending on the court's verdict."
-advisor_opportunity_hi:   "अपने व्यावसायिक क्लाइंट्स को सलाह दें कि वे अदालत के फैसले के आधार पर अपने डिजिटल भुगतान बुनियादी ढांचे में संभावित लागत समायोजन के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

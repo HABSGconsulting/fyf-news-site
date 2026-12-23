@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ट्रेडिंग रणनीति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this recent SEBI data regarding F&O trading risks. It highlights why we prioritize a disciplined, long-term approach to your portfolio rather than speculative trading."
-advisor_talking_point_hi: "मैं आपके साथ F&O ट्रेडिंग के जोखिमों पर SEBI का यह हालिया डेटा साझा करना चाहता था। यह बताता है कि हम सट्टा ट्रेडिंग के बजाय आपके पोर्टफोलियो के लिए अनुशासित और लॉन्ग-टर्म दृष्टिकोण को प्राथमिकता क्यों देते हैं।"
-advisor_opportunity_en:   "Use this data to initiate conversations with clients who are over-allocating to trading, steering them toward core mutual fund investments."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें जो ट्रेडिंग में बहुत अधिक निवेश कर रहे हैं, और उन्हें मुख्य म्यूचुअल फंड निवेशों की ओर प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

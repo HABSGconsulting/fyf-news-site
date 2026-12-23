@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा बीमा पॉलि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that IRDAI is planning to reform insurance commissions. This is a positive move for transparency in your policies."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि IRDAI बीमा कमीशन में सुधार की योजना बना रहा है। यह आपकी पॉलिसियों में पारदर्शिता के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this news to build trust by offering a transparent audit of your clients' current insurance portfolios."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के मौजूदा बीमा पोर्टफोलियो का पारदर्शी ऑडिट पेश करके विश्वास बनाने के लिए इस खबर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

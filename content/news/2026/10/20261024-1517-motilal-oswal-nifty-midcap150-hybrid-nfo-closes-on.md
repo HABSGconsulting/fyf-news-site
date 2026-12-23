@@ -34,10 +34,6 @@ action_command_hi:  "अपने एसेट एलोकेशन की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Motilal Oswal hybrid NFO closes on October 26. It is a unique 70:30 mix of midcaps and G-Secs if you are looking for a balanced index approach."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Motilal Oswal का हाइब्रिड NFO 26 अक्टूबर को बंद हो रहा है। यदि आप एक बैलेंस्ड इंडेक्स अप्रोच देख रहे हैं, तो यह मिडकैप और G-Secs का 70:30 का मिश्रण है।"
-advisor_opportunity_en:   "Use this NFO to discuss the benefits of automated rebalancing between equity and debt with your clients."
-advisor_opportunity_hi:   "इस NFO का उपयोग अपने क्लाइंट्स के साथ इक्विटी और डेट के बीच ऑटोमेटेड रीबैलेंसिंग के लाभों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

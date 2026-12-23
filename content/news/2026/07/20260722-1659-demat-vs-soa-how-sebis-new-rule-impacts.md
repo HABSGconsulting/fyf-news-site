@@ -35,10 +35,6 @@ action_command_hi:  "Demat के जरिए पोर्टफोलियो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI's latest move makes Demat accounts more functional for your mutual fund investments. Let's discuss if consolidating your portfolio into a single Demat account aligns with your goals."
-advisor_talking_point_hi: "SEBI का नया कदम आपके mutual fund निवेश के लिए Demat अकाउंट को और अधिक उपयोगी बनाता है। आइए चर्चा करें कि क्या अपने पोर्टफोलियो को एक ही Demat अकाउंट में कंसोलिडेट करना आपके लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio consolidation exercise for clients with scattered folios, potentially moving them to a single platform."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के लिए पोर्टफोलियो कंसोलिडेशन शुरू करने के लिए करें जिनके पास अलग-अलग फोलियो बिखरे हुए हैं, और उन्हें एक ही प्लेटफॉर्म पर लाने का प्रयास करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

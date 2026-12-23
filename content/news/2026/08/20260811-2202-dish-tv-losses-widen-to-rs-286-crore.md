@@ -32,10 +32,6 @@ action_command_hi:  "सब्सक्रिप्शन रेवेन्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to bring the recent Dish TV results to your attention, as the widening losses indicate structural challenges in the subscription model."
-advisor_talking_point_hi: "मैं आपका ध्यान Dish TV के हालिया परिणामों की ओर आकर्षित करना चाहता था, क्योंकि बढ़ता हुआ नुकसान सब्सक्रिप्शन मॉडल में संरचनात्मक चुनौतियों का संकेत देता है।"
-advisor_opportunity_en:   "Use this as a case study to discuss the risks of legacy media business models with clients."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ लेगेसी मीडिया बिजनेस मॉडल के जोखिमों पर चर्चा करने के लिए इसे एक केस स्टडी के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

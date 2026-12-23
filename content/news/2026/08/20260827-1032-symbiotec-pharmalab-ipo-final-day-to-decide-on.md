@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Symbiotec Pharmalab IPO is closing today. Given the moderate subscription levels, it is important to look at the fundamentals rather than just the GMP."
-advisor_talking_point_hi: "Symbiotec Pharmalab IPO आज बंद हो रहा है। मध्यम सब्सक्रिप्शन स्तरों को देखते हुए, केवल GMP के बजाय फंडामेंटल्स पर ध्यान देना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Educate clients on the importance of checking the 'Objects of the Issue'—specifically debt repayment—before investing in IPOs."
-advisor_opportunity_hi:   "क्लाइंट्स को IPO में निवेश करने से पहले 'ऑब्जेक्ट्स ऑफ द इश्यू'—विशेष रूप से कर्ज चुकाने—की जांच करने के महत्व के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

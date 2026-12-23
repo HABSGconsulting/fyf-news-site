@@ -35,10 +35,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new RBI rules on account security, I recommend ensuring your KYC and contact details are current to avoid any service disruptions."
-advisor_talking_point_hi: "RBI के नए सुरक्षा नियमों के मद्देनजर, मैं आपको सलाह दूँगा कि आप अपना KYC और संपर्क विवरण अपडेट रखें ताकि बैंकिंग सेवाओं में कोई बाधा न आए।"
-advisor_opportunity_en:   "Use this as a proactive client touchpoint to offer assistance with KYC updates and digital security best practices."
-advisor_opportunity_hi:   "इसे एक सक्रिय क्लाइंट टचपॉइंट के रूप में उपयोग करें और KYC अपडेट करने तथा डिजिटल सुरक्षा के सर्वोत्तम तरीकों के बारे में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

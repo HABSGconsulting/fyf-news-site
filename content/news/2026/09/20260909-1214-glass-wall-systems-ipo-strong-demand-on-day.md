@@ -33,10 +33,6 @@ action_command_hi:  "प्रोस्पेक्टस की समीक्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Glass Wall Systems IPO is seeing strong retail interest. If you are considering applying, let's ensure it fits within your allocated 'high-risk' bucket for IPOs."
-advisor_talking_point_hi: "Glass Wall Systems IPO में रिटेल निवेशकों की काफी रुचि दिख रही है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए सुनिश्चित करें कि यह आपके IPO के लिए आवंटित 'हाई-रिस्क' बकेट के भीतर है।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between listing gains and long-term value creation."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को लिस्टिंग गेन और लॉन्ग-टर्म वैल्यू क्रिएशन के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

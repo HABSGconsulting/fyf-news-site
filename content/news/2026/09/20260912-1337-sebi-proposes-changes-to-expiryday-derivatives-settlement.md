@@ -33,10 +33,6 @@ action_command_hi:  "SEBI के कंसल्टेशन पेपर को
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm tracking the new SEBI proposal regarding expiry-day settlement prices. If you trade derivatives, it's worth noting that the settlement logic might shift to a VWAP-based model soon."
-advisor_talking_point_hi: "मैं एक्सपायरी-डे सेटलमेंट प्राइस को लेकर SEBI के नए प्रस्ताव पर नज़र रख रहा हूँ। यदि आप डेरिवेटिव्स ट्रेड करते हैं, तो यह ध्यान रखना महत्वपूर्ण है कि सेटलमेंट लॉजिक जल्द ही VWAP-आधारित मॉडल में बदल सकता है।"
-advisor_opportunity_en:   "Reach out to your active trading clients to discuss how these potential changes might affect their risk management and expiry day execution."
-advisor_opportunity_hi:   "अपने एक्टिव ट्रेडिंग क्लाइंट्स से संपर्क करें और चर्चा करें कि ये संभावित बदलाव उनके रिस्क मैनेजमेंट और एक्सपायरी डे निष्पादन को कैसे प्रभावित कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

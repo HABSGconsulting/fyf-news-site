@@ -33,10 +33,6 @@ action_command_hi:  "इन शेयरों में संभावित �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the upcoming MSCI rebalancing will likely drive institutional inflows into Lenskart and Adani Energy. It is a positive indicator for these companies' liquidity."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आगामी MSCI रीबैलेंसिंग से Lenskart और Adani Energy में संस्थागत निवेश आने की संभावना है। यह इन कंपनियों की लिक्विडिटी के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Discuss the impact of index inclusion on stock liquidity and valuation with clients who hold these names or are looking for entry points."
-advisor_opportunity_hi:   "जिन क्लाइंट्स के पास ये शेयर हैं या जो निवेश के अवसर तलाश रहे हैं, उनके साथ इंडेक्स में शामिल होने से स्टॉक की लिक्विडिटी और वैल्यूएशन पर पड़ने वाले प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

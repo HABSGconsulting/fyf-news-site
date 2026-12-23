@@ -34,10 +34,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "With the December 31 deadline for FAST-DS approaching, please ensure all your foreign assets are correctly reported to avoid potential penalties."
-advisor_talking_point_hi: "FAST-DS के लिए 31 दिसंबर की डेडलाइन नजदीक है, कृपया सुनिश्चित करें कि आपकी सभी विदेशी संपत्तियों की सही रिपोर्टिंग हो गई है ताकि किसी भी संभावित जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with global exposure to ensure their tax filings are compliant and avoid last-minute panic."
-advisor_opportunity_hi:   "ग्लोबल एक्सपोजर वाले HNI क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि यह सुनिश्चित हो सके कि उनकी टैक्स फाइलिंग सही है और अंतिम समय की घबराहट से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपनी मासिक आय की जरूरत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share an update on the Post Office Monthly Income Scheme, which remains a reliable option for your regular income needs. Let's discuss if this fits into your overall portfolio alongside your existing debt mutual fund allocations."
-advisor_talking_point_hi: "मैं आपके साथ Post Office Monthly Income Scheme का अपडेट साझा करना चाहता था, जो आपकी नियमित आय की जरूरतों के लिए एक सुरक्षित विकल्प है। आइए चर्चा करें कि क्या यह आपके मौजूदा debt mutual fund पोर्टफोलियो के साथ सही बैठता है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review for retired clients, comparing sovereign-backed schemes with tax-efficient debt mutual fund strategies."
-advisor_opportunity_hi:   "इसका उपयोग रिटायर्ड क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के लिए करें, और सरकारी स्कीमों की तुलना tax-efficient debt mutual fund रणनीतियों से करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

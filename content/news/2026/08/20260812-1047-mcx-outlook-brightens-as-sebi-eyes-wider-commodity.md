@@ -34,10 +34,6 @@ action_command_hi:  "अंतिम रेगुलेटरी नोटिफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the positive regulatory development for MCX. The potential entry of FPIs into commodity derivatives could significantly improve trading volumes over the medium term."
-advisor_talking_point_hi: "मैं आपको MCX के लिए आए सकारात्मक रेगुलेटरी अपडेट के बारे में बताना चाहता था। कमोडिटी डेरिवेटिव्स में FPI की संभावित एंट्री से मीडियम टर्म में ट्रेडिंग वॉल्यूम में काफी सुधार हो सकता है।"
-advisor_opportunity_en:   "Use this news to discuss the importance of regulatory tailwinds in exchange-traded businesses with your clients."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ एक्सचेंज-ट्रेडेड व्यवसायों में रेगुलेटरी बदलावों के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

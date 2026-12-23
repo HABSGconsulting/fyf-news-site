@@ -32,10 +32,6 @@ action_command_hi:  "खरीद को अंतिम रूप देने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Clients planning home purchases should be aware that rising construction costs are widening the gap between loan approvals and actual property costs."
-advisor_talking_point_hi: "घर खरीदने की योजना बना रहे ग्राहकों को पता होना चाहिए कि बढ़ती निर्माण लागत ऋण स्वीकृति और वास्तविक संपत्ति लागत के बीच की खाई को चौड़ा कर रही है।"
-advisor_opportunity_en:   "Use this to review clients' home purchase plans and help them reassess their financing needs."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों की घर खरीद योजनाओं की समीक्षा करने और उन्हें उनकी वित्तपोषण आवश्यकताओं का पुनर्मूल्यांकन करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

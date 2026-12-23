@@ -33,10 +33,6 @@ action_command_hi:  "मौजूदा लिक्विडिटी चुन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "BSE is currently adjusting its closing auction mechanism. If you are an active trader, please be mindful of potential volatility during the final minutes of the session."
-advisor_talking_point_hi: "BSE वर्तमान में अपने क्लोजिंग ऑक्शन मैकेनिज्म में सुधार कर रहा है। यदि आप एक सक्रिय ट्रेडर हैं, तो कृपया सत्र के अंतिम मिनटों के दौरान संभावित अस्थिरता के प्रति सावधान रहें।"
-advisor_opportunity_en:   "Use this as a touchpoint to advise active clients on risk management during periods of exchange-level technical transitions."
-advisor_opportunity_hi:   "एक्सचेंज-स्तर के तकनीकी बदलावों के दौरान सक्रिय ग्राहकों को जोखिम प्रबंधन पर सलाह देने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

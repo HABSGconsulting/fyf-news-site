@@ -32,10 +32,6 @@ action_command_hi:  "अपनी नवीनतम क्रेडिट र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some clients face issues with loan closures reflecting on credit reports. Please ensure you keep your 'No Dues Certificate' safe, as it is essential for maintaining a clean credit profile."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ क्लाइंट्स को लोन बंद होने के बाद क्रेडिट रिपोर्ट में अपडेट न होने की समस्या आती है। कृपया अपना 'No Dues Certificate' संभाल कर रखें, क्योंकि यह एक साफ क्रेडिट प्रोफाइल बनाए रखने के लिए जरूरी है।"
-advisor_opportunity_en:   "Offer a 'Credit Health Check' service to clients to help them audit their credit reports and resolve discrepancies."
-advisor_opportunity_hi:   "क्लाइंट्स को 'क्रेडिट हेल्थ चेक' सर्विस ऑफर करें ताकि उन्हें अपनी क्रेडिट रिपोर्ट ऑडिट करने और विसंगतियों को दूर करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

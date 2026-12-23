@@ -34,10 +34,6 @@ action_command_hi:  "रजिस्ट्री लॉन्च होने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the upcoming Public Insurance Registry, which will make tracking your insurance portfolio much easier. It's a great step toward transparency and will help us manage your coverage more effectively."
-advisor_talking_point_hi: "मैं आपको आने वाली पब्लिक इंश्योरेंस रजिस्ट्री के बारे में बताना चाहता था, जिससे आपके इंश्योरेंस पोर्टफोलियो को ट्रैक करना बहुत आसान हो जाएगा। यह पारदर्शिता की दिशा में एक बड़ा कदम है और इससे हमें आपके कवरेज को बेहतर तरीके से मैनेज करने में मदद मिलेगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to conduct a comprehensive insurance audit for your clients, ensuring their coverage is adequate and policies are correctly mapped."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए एक व्यापक इंश्योरेंस ऑडिट करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनका कवरेज पर्याप्त है और पॉलिसी सही ढंग से मैप की गई हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

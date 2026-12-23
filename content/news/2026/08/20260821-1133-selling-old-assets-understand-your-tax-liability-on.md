@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी महंगी वस्तु को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify a common query regarding the sale of personal assets. While most household items are exempt, please keep in mind that jewellery and certain collectibles do attract capital gains tax."
-advisor_talking_point_hi: "मैं व्यक्तिगत संपत्ति की बिक्री से संबंधित एक सामान्य प्रश्न स्पष्ट करना चाहता था। हालांकि अधिकांश घरेलू सामान टैक्स-फ्री हैं, कृपया ध्यान रखें कि ज्वेलरी और कुछ विशेष वस्तुओं पर capital gains टैक्स लगता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss comprehensive tax planning with clients who are liquidating assets for reinvestment."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ व्यापक टैक्स प्लानिंग पर चर्चा करने के अवसर के रूप में उपयोग करें जो पुनर्निवेश (reinvestment) के लिए अपनी संपत्ति बेच रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

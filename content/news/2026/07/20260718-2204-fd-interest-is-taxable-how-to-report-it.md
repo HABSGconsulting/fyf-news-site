@@ -33,10 +33,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that all FD interest is taxable. Please ensure we account for this when we finalize your tax filings."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि FD पर मिलने वाला सारा ब्याज टैक्सेबल होता है। कृपया सुनिश्चित करें कि हम आपकी टैक्स फाइलिंग को अंतिम रूप देते समय इसे शामिल करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss tax-efficient alternatives like debt mutual funds for clients in higher tax brackets."
-advisor_opportunity_hi:   "इसे उच्च टैक्स ब्रैकेट वाले क्लाइंट्स के साथ डेट म्यूचुअल फंड जैसे टैक्स-एफिशिएंट विकल्पों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

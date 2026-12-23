@@ -32,10 +32,6 @@ action_command_hi:  "अपनी समस्याओं के त्वर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Pension Adalat in Gurugram this weekend is a great opportunity to clear any pending administrative hurdles regarding your retirement benefits."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि इस सप्ताहांत गुरुग्राम में आयोजित होने वाली पेंशन अदालत आपके पेंशन संबंधी लंबित मामलों को सुलझाने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to check if your retired clients have their documentation in order and offer assistance in organizing their financial records."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप अपने सेवानिवृत्त ग्राहकों के दस्तावेजों की स्थिति की जांच कर सकें और उनके वित्तीय रिकॉर्ड को व्यवस्थित करने में सहायता प्रदान कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

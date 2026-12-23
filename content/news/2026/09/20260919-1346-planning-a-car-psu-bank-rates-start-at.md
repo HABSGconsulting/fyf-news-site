@@ -33,10 +33,6 @@ action_command_hi:  "लोन आवेदन को अंतिम रूप 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning to buy a car, current PSU bank rates are quite competitive at 7.35%. Let me know if you need help comparing the total cost of borrowing."
-advisor_talking_point_hi: "यदि आप कार खरीदने की योजना बना रहे हैं, तो वर्तमान में PSU बैंकों की दरें 7.35% पर काफी प्रतिस्पर्धी हैं। यदि आपको उधार लेने की कुल लागत की तुलना करने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Proactively reach out to clients who have expressed interest in large purchases to offer debt-structuring advice."
-advisor_opportunity_hi:   "उन क्लाइंट्स से सक्रिय रूप से संपर्क करें जिन्होंने बड़ी खरीदारी में रुचि दिखाई है, ताकि उन्हें डेट-स्ट्रक्चरिंग संबंधी सलाह दी जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

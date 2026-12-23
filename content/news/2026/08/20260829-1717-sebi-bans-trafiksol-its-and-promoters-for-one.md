@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has taken action against Trafiksol ITS. If you have exposure to this specific SME stock, please let me know so we can review it."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने Trafiksol ITS के खिलाफ कार्रवाई की है। यदि आपके पोर्टफोलियो में यह SME स्टॉक है, तो कृपया मुझे बताएं ताकि हम इसकी समीक्षा कर सकें।"
-advisor_opportunity_en:   "Use this as a reminder to clients about the higher risks associated with SME IPOs and the importance of due diligence."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO से जुड़े उच्च जोखिमों और उचित जांच (due diligence) के महत्व के बारे में याद दिलाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR जमा करने से पहले
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the August 31 deadline approaching, I wanted to ensure your tax filing is on track. Please double-check your AIS and TDS data to avoid any unnecessary scrutiny."
-advisor_talking_point_hi: "31 अगस्त की समय सीमा नजदीक आ रही है, मैं यह सुनिश्चित करना चाहता था कि आपकी टैक्स फाइलिंग सही दिशा में है। कृपया किसी भी अनावश्यक जांच से बचने के लिए अपने AIS और TDS डेटा की दोबारा जांच कर लें।"
-advisor_opportunity_en:   "Offer a tax-filing review service to your clients to ensure accuracy and build trust during the busy tax season."
-advisor_opportunity_hi:   "अपने ग्राहकों को टैक्स-फाइलिंग समीक्षा सेवा प्रदान करें ताकि सटीकता सुनिश्चित हो सके और टैक्स सीजन के दौरान विश्वास मजबूत हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

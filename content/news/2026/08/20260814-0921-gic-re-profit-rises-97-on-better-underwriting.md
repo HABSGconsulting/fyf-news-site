@@ -32,10 +32,6 @@ action_command_hi:  "अपने इंश्योरेंस सेक्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that GIC Re's latest results show improved operational efficiency. It's a positive signal for the insurance space."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि GIC Re के हालिया नतीजे बेहतर ऑपरेशनल दक्षता दिखाते हैं। यह इंश्योरेंस सेक्टर के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the broader insurance sector outlook with clients holding PSU stocks."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ इंश्योरेंस सेक्टर के आउटलुक पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें जो PSU स्टॉक्स रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

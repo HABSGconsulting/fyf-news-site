@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PRISM has filed for a large IPO. We should watch the valuation closely once the price band is announced to see if it fits your risk profile."
-advisor_talking_point_hi: "PRISM ने एक बड़े IPO के लिए फाइल किया है। जब प्राइस बैंड घोषित हो जाए, तो हमें इसके वैल्यूएशन पर बारीकी से नजर रखनी चाहिए कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this to educate clients on how to read DRHPs and evaluate the purpose of IPO proceeds (debt repayment vs. growth)."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि DRHP कैसे पढ़ें और IPO से मिलने वाली राशि के उद्देश्य (कर्ज चुकाना बनाम विकास) का मूल्यांकन कैसे करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी लिंक पर क्लिक क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Please be extra cautious with any messages claiming to be from EPFO. Ensure you only use the official portal for any UAN or KYC updates."
-advisor_talking_point_hi: "कृपया EPFO के नाम से आने वाले किसी भी संदेश के प्रति अतिरिक्त सतर्क रहें। सुनिश्चित करें कि आप UAN या KYC अपडेट के लिए केवल आधिकारिक पोर्टल का ही उपयोग करें।"
-advisor_opportunity_en:   "This is a great touchpoint to help clients review their digital security hygiene and build trust as a proactive advisor."
-advisor_opportunity_hi:   "यह क्लाइंट्स की डिजिटल सुरक्षा स्वच्छता की समीक्षा करने और एक सक्रिय सलाहकार के रूप में विश्वास बनाने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

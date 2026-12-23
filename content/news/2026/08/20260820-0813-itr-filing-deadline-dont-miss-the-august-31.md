@@ -33,10 +33,6 @@ action_command_hi:  "अपने वित्तीय दस्तावेज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a friendly reminder that the ITR filing deadline for your category is August 31; please ensure your filing is completed."
-advisor_talking_point_hi: "आपको बस एक फ्रेंडली रिमाइंडर देना था कि आपकी कैटेगरी के लिए ITR फाइलिंग की डेडलाइन 31 अगस्त है; कृपया सुनिश्चित करें कि आपकी फाइलिंग पूरी हो गई है।"
-advisor_opportunity_en:   "Offer tax filing assistance or review services to clients to deepen the relationship during the tax season."
-advisor_opportunity_hi:   "टैक्स सीजन के दौरान क्लाइंट्स के साथ संबंध मजबूत करने के लिए उन्हें टैक्स फाइलिंग सहायता या रिव्यू सर्विसेज ऑफर करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the news regarding a potential OFS in Hindustan Zinc. This is a supply-side event and does not change the fundamental value of the company."
-advisor_talking_point_hi: "मैं आपको Hindustan Zinc में संभावित OFS की खबर के बारे में बताना चाहता था। यह सप्लाई से जुड़ी घटना है और कंपनी के फंडामेंटल वैल्यू को प्रभावित नहीं करती है।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios if the stock weightage has exceeded your risk parameters."
-advisor_opportunity_hi:   "यदि स्टॉक का वेटेज आपके जोखिम मानकों से अधिक हो गया है, तो पोर्टफोलियो को रीबैलेंस करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपनी पॉलिसी के एक्सक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this guide on health insurance claim rejections. It's a useful resource to share with your family to ensure they understand their policy terms."
-advisor_talking_point_hi: "मैं आपको हेल्थ इंश्योरेंस क्लेम रिजेक्शन पर यह गाइड भेजना चाहता हूँ। यह आपके परिवार के साथ साझा करने के लिए एक उपयोगी संसाधन है ताकि वे अपनी पॉलिसी की शर्तों को अच्छी तरह समझ सकें।"
-advisor_opportunity_en:   "Use this to offer a 'policy audit' service to your clients, helping them understand their coverage gaps and documentation requirements."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को 'पॉलिसी ऑडिट' सेवा प्रदान करने के लिए करें, जिससे उन्हें अपनी कवरेज कमियों और दस्तावेज़ीकरण आवश्यकताओं को समझने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

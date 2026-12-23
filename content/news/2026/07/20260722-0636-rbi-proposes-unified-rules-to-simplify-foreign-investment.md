@@ -35,10 +35,6 @@ action_command_hi:  "अंतिम अधिसूचना पर नजर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the RBI is streamlining foreign investment rules. This is a positive step toward transparency and could improve market stability in the medium term."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RBI विदेशी निवेश के नियमों को सरल बना रहा है। यह पारदर्शिता की दिशा में एक सकारात्मक कदम है और मध्यम अवधि में बाजार की स्थिरता में सुधार कर सकता है।"
-advisor_opportunity_en:   "Use this as a talking point to reassure clients about the maturing regulatory environment in India, reinforcing the case for long-term equity holding."
-advisor_opportunity_hi:   "इसे एक चर्चा के बिंदु के रूप में उपयोग करें ताकि ग्राहकों को भारत के परिपक्व होते नियामक वातावरण के बारे में आश्वस्त किया जा सके और लंबे समय के लिए इक्विटी रखने के पक्ष को मजबूत किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

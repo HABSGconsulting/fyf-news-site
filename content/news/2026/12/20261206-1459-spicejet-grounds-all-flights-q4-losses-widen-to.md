@@ -33,10 +33,6 @@ action_command_hi:  "एविएशन सेक्टर में अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent news regarding SpiceJet's flight suspension. If you hold this stock, we should discuss the impact on your overall portfolio risk."
-advisor_talking_point_hi: "मैं SpiceJet की उड़ानों के निलंबन के बारे में हालिया समाचार की ओर आपका ध्यान आकर्षित करना चाहता था। यदि आपके पास यह स्टॉक है, तो हमें आपके पोर्टफोलियो जोखिम पर इसके प्रभाव पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Use this event to rebalance portfolios away from high-risk, distressed aviation assets into more stable, diversified equity funds."
-advisor_opportunity_hi:   "इस घटना का उपयोग पोर्टफोलियो को उच्च-जोखिम वाली, संकटग्रस्त एविएशन संपत्तियों से हटाकर अधिक स्थिर, विविध इक्विटी फंडों में पुनर्संतुलित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

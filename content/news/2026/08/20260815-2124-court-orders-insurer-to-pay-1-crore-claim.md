@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा बीमा पॉलि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent court ruling regarding life insurance claims. It is a good reminder to ensure your policy disclosures are 100% accurate to avoid any issues for your family in the future."
-advisor_talking_point_hi: "मैं जीवन बीमा क्लेम से जुड़े हालिया कोर्ट के फैसले पर आपका ध्यान आकर्षित करना चाहता था। यह सुनिश्चित करने के लिए एक अच्छा रिमाइंडर है कि आपकी पॉलिसी में दी गई सभी जानकारियां पूरी तरह सटीक हैं, ताकि भविष्य में आपके परिवार को कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a 'Policy Audit' for your clients, ensuring their nominations and disclosures are updated and accurate."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'पॉलिसी ऑडिट' करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके नॉमिनेशन और खुलासे अपडेटेड और सटीक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

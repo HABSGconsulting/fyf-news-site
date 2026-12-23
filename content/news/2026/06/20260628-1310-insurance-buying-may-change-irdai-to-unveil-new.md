@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा इंश्योरें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that IRDAI is planning significant reforms in insurance distribution. We will monitor the draft to see how it impacts your existing policies and future planning."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि IRDAI इंश्योरेंस डिस्ट्रीब्यूशन में बड़े सुधार लाने की योजना बना रहा है। हम इस ड्राफ्ट पर नज़र रखेंगे ताकि देख सकें कि यह आपकी मौजूदा पॉलिसी और भविष्य की प्लानिंग को कैसे प्रभावित करेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' insurance portfolios and ensure they are adequately covered before new regulations potentially alter product offerings."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के इंश्योरेंस पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि नए रेगुलेशन के आने से पहले वे पर्याप्त रूप से कवर्ड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "देखें कि क्या यह ग्रोथ 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Senco Gold's strong Q1 update is a positive indicator for consumer spending trends in the jewellery segment."
-advisor_talking_point_hi: "Senco Gold का मजबूत Q1 अपडेट ज्वेलरी सेगमेंट में कंज्यूमर स्पेंडिंग ट्रेंड्स के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Discuss the resilience of the consumer discretionary sector with clients who prefer stable, growth-oriented stocks."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ कंज्यूमर डिस्क्रीशनरी सेक्टर की मजबूती पर चर्चा करें जो स्टेबल और ग्रोथ-ओरिएंटेड स्टॉक्स पसंद करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

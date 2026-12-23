@@ -33,10 +33,6 @@ action_command_hi:  "अपने severance agreement की समीक्ष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the tax implications of severance packages, as recent layoffs have made this a critical planning point. Let's ensure your tax liability is calculated correctly to avoid any surprises."
-advisor_talking_point_hi: "हाल ही में हुई छंटनी को देखते हुए, मैं severance packages पर लगने वाले टैक्स के बारे में आपको बताना चाहता था। आइए सुनिश्चित करें कि आपकी tax liability की गणना सही ढंग से हो ताकि बाद में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to help affected clients manage their lump sum severance inflows through tax-efficient investment planning."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और प्रभावित क्लाइंट्स को tax-efficient investment planning के माध्यम से अपने lump sum severance inflows को मैनेज करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

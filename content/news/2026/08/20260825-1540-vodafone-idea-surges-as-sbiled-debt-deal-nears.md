@@ -33,10 +33,6 @@ action_command_hi:  "पोर्टफोलियो में कोई भ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Vodafone Idea is seeing positive movement on debt resolution news. We are tracking this closely for any impact on your exposure."
-advisor_talking_point_hi: "कर्ज समाधान की खबरों के कारण Vodafone Idea में सकारात्मक हलचल दिख रही है। हम आपके पोर्टफोलियो पर इसके किसी भी प्रभाव के लिए इस पर बारीकी से नजर रख रहे हैं।"
-advisor_opportunity_en:   "This is a good time to discuss risk management for high-beta stocks with clients who have exposure to telecom."
-advisor_opportunity_hi:   "जिन ग्राहकों का टेलीकॉम सेक्टर में एक्सपोजर है, उनके साथ हाई-बीटा स्टॉक्स के रिस्क मैनेजमेंट पर चर्चा करने का यह सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

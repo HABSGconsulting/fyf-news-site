@@ -35,10 +35,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that bond yields have hit a 3-year high of 7.39%. This volatility may impact your debt mutual fund NAVs in the short term, so we should monitor your portfolio duration closely."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि बॉन्ड यील्ड 7.39% के 3-वर्षीय उच्च स्तर पर पहुँच गई है। इस अस्थिरता का असर शॉर्ट टर्म में आपके डेट mutual fund के NAV पर पड़ सकता है, इसलिए हमें आपके पोर्टफोलियो के ड्यूरेशन पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this environment to discuss the benefits of short-duration or floating-rate funds with clients who are worried about interest rate risk."
-advisor_opportunity_hi:   "इस माहौल का उपयोग उन क्लाइंट्स के साथ शॉर्ट-ड्यूरेशन या फ्लोटिंग-रेट फंड्स के लाभों पर चर्चा करने के लिए करें, जो इंटरेस्ट रेट रिस्क को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

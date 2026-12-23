@@ -31,10 +31,6 @@ action_command_hi:  "आने वाले दिनों में क्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update regarding the Annapurna Yojana payment schedule to keep you informed."
-advisor_talking_point_hi: "अन्नपूर्णा योजना के भुगतान कार्यक्रम के संबंध में एक संक्षिप्त अपडेट, ताकि आप सूचित रहें।"
-advisor_opportunity_en:   "Help clients track their government benefits to ensure their household cash flow remains stable."
-advisor_opportunity_hi:   "ग्राहकों को उनके सरकारी लाभों को ट्रैक करने में मदद करें ताकि यह सुनिश्चित हो सके कि उनके घर का कैश फ्लो स्थिर रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

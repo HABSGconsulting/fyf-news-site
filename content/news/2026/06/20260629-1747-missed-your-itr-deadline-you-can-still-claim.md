@@ -33,10 +33,6 @@ action_command_hi:  "बिलेटेड रिटर्न फाइल क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you missed your ITR filing last year, don't panic. We can still explore options to claim your refund through a belated return."
-advisor_talking_point_hi: "यदि आप पिछले साल अपना ITR फाइल करना भूल गए थे, तो घबराएं नहीं। हम अभी भी बिलेटेड रिटर्न के माध्यम से आपके रिफंड का दावा करने के विकल्पों पर विचार कर सकते हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients to help them rectify tax filing errors, building trust and demonstrating value."
-advisor_opportunity_hi:   "क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें टैक्स फाइलिंग की गलतियों को सुधारने में मदद मिल सके, जिससे विश्वास बढ़ेगा और आपकी वैल्यू दिखेगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

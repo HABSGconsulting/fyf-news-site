@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that bond yields have hit a two-year high. This volatility in the debt market means we should be cautious with long-duration debt funds and monitor your loan interest rates closely."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि बॉन्ड यील्ड दो साल के उच्चतम स्तर पर पहुँच गई है। डेट मार्केट में इस अस्थिरता का मतलब है कि हमें लॉन्ग-ड्यूरेशन डेट फंड्स के साथ सतर्क रहना चाहिए और आपके लोन की ब्याज दरों पर बारीकी से नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with large debt portfolios to discuss duration risk and suggest shifting to shorter-duration or liquid funds if necessary."
-advisor_opportunity_hi:   "बड़े डेट पोर्टफोलियो वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि ड्यूरेशन रिस्क पर चर्चा की जा सके और जरूरत पड़ने पर शॉर्ट-ड्यूरेशन या लिक्विड फंड्स में शिफ्ट करने का सुझाव दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

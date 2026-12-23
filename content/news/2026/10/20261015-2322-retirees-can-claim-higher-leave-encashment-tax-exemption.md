@@ -33,10 +33,6 @@ action_command_hi:  "अपने पुराने टैक्स रिट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling that may benefit retired clients who received leave encashment before the April 2023 limit hike. It is worth reviewing your past tax filings to see if you are eligible for a refund."
-advisor_talking_point_hi: "मैं एक हालिया ITAT फैसले के बारे में बताना चाहता था, जिससे उन रिटायर क्लाइंट्स को फायदा हो सकता है जिन्हें अप्रैल 2023 से पहले लीव एनकैशमेंट मिला था। अपने पुराने टैक्स रिटर्न की समीक्षा करना फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to retired clients for a portfolio review and tax audit."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने रिटायर क्लाइंट्स से संपर्क करने और उनके पोर्टफोलियो व टैक्स ऑडिट की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

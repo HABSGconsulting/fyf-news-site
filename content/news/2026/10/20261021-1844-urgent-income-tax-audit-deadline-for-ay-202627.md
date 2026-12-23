@@ -34,10 +34,6 @@ action_command_hi:  "आज दिन खत्म होने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I am sending a quick reminder that the tax audit deadline is today. Please ensure your documentation is submitted to avoid any late filing penalties."
-advisor_talking_point_hi: "मैं आपको एक जरूरी रिमाइंडर भेज रहा हूँ कि टैक्स ऑडिट की डेडलाइन आज है। कृपया सुनिश्चित करें कि आपके दस्तावेज जमा हो गए हैं ताकि किसी भी तरह के लेट फाइलिंग जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Proactively reach out to all business owner clients to confirm their filing status and offer assistance if they are stuck."
-advisor_opportunity_hi:   "सभी बिजनेस ओनर क्लाइंट्स से संपर्क करें और उनकी फाइलिंग स्थिति की पुष्टि करें, और यदि उन्हें कोई समस्या हो तो सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

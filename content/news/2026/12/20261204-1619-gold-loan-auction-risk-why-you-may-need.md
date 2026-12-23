@@ -33,10 +33,6 @@ action_command_hi:  "आज ही अपने लेंडर के साथ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the recent volatility in gold prices, I advise checking your current gold loan LTV ratios. If you have any outstanding gold loans, let's review them to ensure you aren't at risk of an auction notice."
-advisor_talking_point_hi: "सोने की कीमतों में हालिया अस्थिरता को देखते हुए, मैं आपको अपने मौजूदा गोल्ड लोन के LTV अनुपात की जांच करने की सलाह देता हूँ। यदि आपका कोई गोल्ड लोन बकाया है, तो आइए उसकी समीक्षा करें ताकि आप नीलामी नोटिस के जोखिम में न हों।"
-advisor_opportunity_en:   "Proactively reach out to clients with gold loans to help them manage their LTV ratios, preventing potential asset loss and strengthening the advisory relationship."
-advisor_opportunity_hi:   "गोल्ड लोन वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें उनके LTV अनुपात को प्रबंधित करने में मदद मिल सके, जिससे संपत्ति के नुकसान को रोका जा सके और सलाहकार संबंध मजबूत हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "IPO की तारीखों और रिटेल क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Jio IPO filing is a major market event. While the wealth creation story is impressive, we will evaluate the valuation once the price band is announced."
-advisor_talking_point_hi: "Jio का IPO फाइलिंग एक बड़ी बाजार घटना है। हालांकि वेल्थ क्रिएशन की कहानी प्रभावशाली है, लेकिन हम प्राइस बैंड घोषित होने के बाद ही वैल्यूएशन का मूल्यांकन करेंगे।"
-advisor_opportunity_en:   "Start building a watchlist of clients interested in IPOs to ensure they have their demat accounts ready."
-advisor_opportunity_hi:   "IPO में रुचि रखने वाले क्लाइंट्स की एक वॉचलिस्ट तैयार करना शुरू करें ताकि यह सुनिश्चित हो सके कि उनके डीमैट खाते तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

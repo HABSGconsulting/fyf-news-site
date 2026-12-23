@@ -33,10 +33,6 @@ action_command_hi:  "अपने दीर्घकालिक वित्त
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent 8th Pay Commission proposals, as they could significantly boost your disposable income. We should review your current investment plan once these changes are officially notified."
-advisor_talking_point_hi: "मैं आपको 8th Pay Commission के हालिया प्रस्तावों के बारे में बताना चाहता था, क्योंकि इससे आपकी डिस्पोजेबल इनकम में काफी बढ़ोतरी हो सकती है। एक बार आधिकारिक अधिसूचना आने के बाद हमें आपकी निवेश योजना की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a trigger to initiate a financial goal-setting conversation with government employee clients to capture potential surplus liquidity."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स के साथ वित्तीय लक्ष्य निर्धारण पर बातचीत शुरू करने के लिए इसका उपयोग करें ताकि संभावित अतिरिक्त लिक्विडिटी का निवेश कराया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

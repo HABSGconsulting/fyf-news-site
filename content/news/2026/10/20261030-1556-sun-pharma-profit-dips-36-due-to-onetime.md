@@ -32,10 +32,6 @@ action_command_hi:  "कंपनी के मुख्य बिजनेस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Sun Pharma's profit dip is primarily due to exceptional charges rather than operational weakness. The 12% revenue growth confirms the core business remains robust."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Sun Pharma के मुनाफे में गिरावट का मुख्य कारण एकमुश्त खर्चे हैं, न कि बिजनेस की कमजोरी। 12% की रेवेन्यू ग्रोथ बताती है कि कंपनी का मुख्य कारोबार मजबूत है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of separating one-time accounting events from long-term business fundamentals with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ इस बात पर चर्चा करने का अवसर लें कि कैसे एकमुश्त अकाउंटिंग इवेंट्स को लॉन्ग-टर्म बिजनेस फंडामेंटल्स से अलग करके देखना चाहिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

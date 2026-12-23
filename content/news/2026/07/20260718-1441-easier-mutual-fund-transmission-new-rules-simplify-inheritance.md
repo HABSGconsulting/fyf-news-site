@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your estate planning—AMFI has simplified the transmission process for your mutual funds. I recommend we quickly verify your nominee details to ensure your family has a seamless experience in the future."
-advisor_talking_point_hi: "आपकी एस्टेट प्लानिंग के लिए अच्छी खबर है—AMFI ने mutual fund ट्रांसमिशन प्रक्रिया को सरल बना दिया है। मैं सलाह दूँगा कि हम एक बार आपके नॉमिनी की जानकारी चेक कर लें ताकि भविष्य में आपके परिवार को कोई परेशानी न हो।"
-advisor_opportunity_en:   "Reach out to clients to update their nominations; it's a great trust-building exercise for long-term relationships."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करके उनके नॉमिनेशन अपडेट करवाएं; यह लॉन्ग-टर्म रिश्तों में विश्वास बढ़ाने का एक बेहतरीन तरीका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

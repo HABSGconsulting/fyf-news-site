@@ -34,10 +34,6 @@ action_command_hi:  "अपने लॉन्ग-टर्म फाइने�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission discussions underway, it is a good time to revisit your cash flow projections. If your salary increases, we should plan to scale up your SIPs accordingly."
-advisor_talking_point_hi: "8th Pay Commission पर चर्चा चल रही है, ऐसे में अपने कैश फ्लो प्रोजेक्शन को फिर से देखने का यह सही समय है। यदि आपकी सैलरी बढ़ती है, तो हमें उसके अनुसार अपनी SIP को बढ़ाने की योजना बनानी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to salaried clients to help them plan for potential surplus income by increasing their SIPs or tax-saving investments."
-advisor_opportunity_hi:   "सैलरी पाने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें अपनी SIP या टैक्स-सेविंग निवेश बढ़ाकर संभावित अतिरिक्त आय की योजना बनाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

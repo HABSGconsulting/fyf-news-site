@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन का निर्ण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the ARCIL IPO is opening on September 9. It is worth reviewing their recent growth metrics if you are looking for exposure to the financial services sector."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि ARCIL का IPO 9 सितंबर से खुल रहा है। यदि आप वित्तीय सेवा क्षेत्र में निवेश करना चाहते हैं, तो इसके हालिया ग्रोथ आंकड़ों को देखना उचित रहेगा।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to discuss portfolio diversification with clients interested in financial services."
-advisor_opportunity_hi:   "इस IPO का उपयोग उन ग्राहकों के साथ पोर्टफोलियो विविधीकरण पर चर्चा करने के लिए करें जो वित्तीय सेवाओं में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -31,10 +31,6 @@ action_command_hi:  "अपने बैंक खाते का स्टे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Annapurna Bhandar Yojana disbursements start on December 14. If you have family members who are eligible, please ensure their bank accounts are active and KYC compliant."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि अन्नपूर्णा भंडार योजना के तहत भुगतान 14 दिसंबर से शुरू हो रहे हैं। यदि आपके परिवार में कोई पात्र है, तो सुनिश्चित करें कि उनका बैंक खाता सक्रिय और KYC पूर्ण है।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients or their family members organize their financial documentation and ensure their bank accounts are linked for DBT."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप अपने क्लाइंट्स या उनके परिवार के सदस्यों को वित्तीय दस्तावेज व्यवस्थित करने और बैंक खातों को DBT के लिए लिंक करने में मदद कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

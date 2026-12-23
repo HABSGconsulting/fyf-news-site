@@ -34,10 +34,6 @@ action_command_hi:  "अपनी सभी संपत्तियों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing our succession planning checklist. It's a great time to ensure all your nominations are updated and your asset list is accessible to your family."
-advisor_talking_point_hi: "मैं हमारी सक्सेशन प्लानिंग चेकलिस्ट की समीक्षा कर रहा था। यह सुनिश्चित करने का सही समय है कि आपके सभी नॉमिनेशन अपडेटेड हैं और आपकी संपत्ति की सूची आपके परिवार के लिए सुलभ है।"
-advisor_opportunity_en:   "Offer a 'Wealth Consolidation' service to help clients map their assets and streamline their nomination process."
-advisor_opportunity_hi:   "क्लाइंट्स को उनकी संपत्ति को मैप करने और नॉमिनेशन प्रक्रिया को सरल बनाने में मदद करने के लिए 'वेल्थ कंसोलिडेशन' सेवा प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

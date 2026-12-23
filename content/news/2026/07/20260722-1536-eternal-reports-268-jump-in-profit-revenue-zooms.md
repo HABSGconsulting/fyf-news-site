@@ -33,10 +33,6 @@ action_command_hi:  "इस ग्रोथ की निरंतरता क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Eternal has posted stellar results this quarter. I am reviewing its weightage in your portfolio to ensure we capture this momentum while managing risk."
-advisor_talking_point_hi: "Eternal ने इस तिमाही में शानदार नतीजे दिए हैं। मैं आपके पोर्टफोलियो में इसके वेटेज की समीक्षा कर रहा हूं ताकि रिस्क को मैनेज करते हुए हम इस ग्रोथ का लाभ उठा सकें।"
-advisor_opportunity_en:   "Highlight this growth to clients looking for alpha-generating opportunities in mid-cap or growth-oriented portfolios."
-advisor_opportunity_hi:   "जो क्लाइंट्स मिड-कैप या ग्रोथ-ओरिएंटेड पोर्टफोलियो में अल्फा की तलाश कर रहे हैं, उन्हें इस ग्रोथ के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

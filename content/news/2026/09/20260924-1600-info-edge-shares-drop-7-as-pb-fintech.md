@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Info Edge due to the PB Fintech sell-off. It's a good time to ensure your portfolio isn't over-exposed to single-sector regulatory risks."
-advisor_talking_point_hi: "मैं आपको Info Edge में हालिया अस्थिरता के बारे में बताना चाहता था, जो PB Fintech में गिरावट के कारण है। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो किसी एक सेक्टर के रेगुलेटरी जोखिमों के प्रति बहुत अधिक एक्सपोज्ड न हो।"
-advisor_opportunity_en:   "Use this as a trigger to discuss the importance of portfolio diversification and rebalancing with clients holding high-growth tech stocks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और रीबैलेंसिंग के महत्व पर चर्चा करने के लिए करें, विशेषकर उन क्लाइंट्स के साथ जिनके पास हाई-ग्रोथ टेक स्टॉक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

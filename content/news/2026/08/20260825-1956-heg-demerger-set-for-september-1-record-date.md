@@ -32,10 +32,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a reminder that HEG's demerger record date is September 7. You will receive shares in the new entity automatically in your portfolio."
-advisor_talking_point_hi: "आपको याद दिलाना चाहता था कि HEG के डिमर्जर की रिकॉर्ड डेट 7 सितंबर है। आपको नई कंपनी के शेयर अपने पोर्टफोलियो में अपने आप मिल जाएंगे।"
-advisor_opportunity_en:   "Review the client's portfolio post-demerger to see if the new entity aligns with their long-term investment thesis."
-advisor_opportunity_hi:   "डिमर्जर के बाद क्लाइंट के पोर्टफोलियो की समीक्षा करें कि क्या नई कंपनी उनके लॉन्ग-टर्म निवेश लक्ष्यों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

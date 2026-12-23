@@ -33,10 +33,6 @@ action_command_hi:  "उभरते बाजारों में संभ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that China's central bank is actively managing liquidity, which helps maintain global market stability for now."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि चीन का सेंट्रल बैंक सक्रिय रूप से लिक्विडिटी का प्रबंधन कर रहा है, जो फिलहाल वैश्विक बाजार में स्थिरता बनाए रखने में मदद कर रहा है।"
-advisor_opportunity_en:   "Use this as a talking point to explain how global liquidity flows impact domestic market sentiment."
-advisor_opportunity_hi:   "इसका उपयोग इस बात को समझाने के लिए करें कि कैसे वैश्विक लिक्विडिटी प्रवाह घरेलू बाजार की धारणा को प्रभावित करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

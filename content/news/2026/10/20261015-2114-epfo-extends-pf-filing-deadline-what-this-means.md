@@ -34,10 +34,6 @@ action_command_hi:  "नवंबर की शुरुआत में अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the EPFO has extended the PF filing deadline to October 31st. It is a good practice to check your passbook in the first week of November to confirm your employer has processed the contribution."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि EPFO ने PF फाइलिंग की समय सीमा 31 अक्टूबर तक बढ़ा दी है। नवंबर के पहले सप्ताह में अपनी पासबुक चेक करना एक अच्छी आदत है, ताकि आप सुनिश्चित कर सकें कि आपके नियोक्ता ने योगदान जमा कर दिया है।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about the importance of tracking their retirement corpus and reviewing their overall financial health."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को उनके रिटायरमेंट कॉर्पस को ट्रैक करने और उनके समग्र वित्तीय स्वास्थ्य की समीक्षा करने के महत्व की याद दिलाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

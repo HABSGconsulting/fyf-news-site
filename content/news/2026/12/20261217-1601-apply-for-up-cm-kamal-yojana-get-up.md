@@ -32,10 +32,6 @@ action_command_hi:  "22 दिसंबर, 2026 की समय सीमा �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have clients in UP, this is a great opportunity to help them access low-cost capital for their business ventures."
-advisor_talking_point_hi: "यदि आपके क्लाइंट उत्तर प्रदेश में हैं, तो यह उनके व्यावसायिक उपक्रमों के लिए कम लागत वाली पूंजी तक पहुंचने में उनकी मदद करने का एक शानदार अवसर है।"
-advisor_opportunity_en:   "Assist your MSME clients in preparing their business plans to qualify for these government-backed credit facilities."
-advisor_opportunity_hi:   "अपने MSME क्लाइंट्स को इन सरकारी क्रेडिट सुविधाओं के लिए अर्हता प्राप्त करने हेतु उनके बिजनेस प्लान तैयार करने में सहायता करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

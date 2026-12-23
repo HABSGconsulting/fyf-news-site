@@ -34,10 +34,6 @@ action_command_hi:  "इन SME इश्यूज को सब्सक्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Two new SME IPOs have opened. Given the higher risk profile of SME stocks, please review the offer documents carefully before deciding."
-advisor_talking_point_hi: "दो नए SME IPO खुल गए हैं। SME स्टॉक्स के उच्च जोखिम प्रोफाइल को देखते हुए, कृपया निर्णय लेने से पहले ऑफर डॉक्यूमेंट्स को ध्यान से देखें।"
-advisor_opportunity_en:   "Educate clients on the liquidity and volatility risks inherent in SME IPOs compared to mainboard listings."
-advisor_opportunity_hi:   "क्लाइंट्स को मेनबोर्ड लिस्टिंग की तुलना में SME IPO में निहित लिक्विडिटी और अस्थिरता के जोखिमों के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

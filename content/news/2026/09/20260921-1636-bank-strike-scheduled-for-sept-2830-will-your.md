@@ -33,10 +33,6 @@ action_command_hi:  "लेट फीस से बचने के लिए �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that the upcoming bank strike from Sept 28-30 might delay payment processing. Please ensure your EMI and credit card dues are cleared in advance to avoid any unnecessary late fees."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि 28-30 सितंबर तक होने वाली बैंक हड़ताल के कारण भुगतान में देरी हो सकती है। कृपया सुनिश्चित करें कि आपकी EMI और क्रेडिट कार्ड का भुगतान समय से पहले हो जाए ताकि कोई लेट फीस न लगे।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to set up auto-pay mandates, reducing their operational risk for future disruptions."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को ऑटो-पे मैंडेट सेट करने की सलाह दें, ताकि भविष्य में ऐसी बाधाओं का जोखिम कम हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

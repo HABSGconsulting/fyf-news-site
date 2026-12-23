@@ -32,10 +32,6 @@ action_command_hi:  "अपने मौजूदा पोर्टफोलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that major global firms are now offering hybrid funds that mix private and public assets. It's an interesting trend for diversifying portfolios beyond traditional Nifty-linked instruments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि बड़ी ग्लोबल कंपनियां अब ऐसे हाइब्रिड फंड ला रही हैं जो प्राइवेट और पब्लिक एसेट्स को मिलाते हैं। यह पारंपरिक Nifty-लिंक्ड इंस्ट्रूमेंट्स से अलग पोर्टफोलियो में विविधता लाने का एक दिलचस्प तरीका है।"
-advisor_opportunity_en:   "Use this as a conversation starter with HNI clients about the importance of non-correlated assets in a long-term portfolio."
-advisor_opportunity_hi:   "इसे HNI क्लाइंट्स के साथ लॉन्ग-टर्म पोर्टफोलियो में नॉन-कोरिलेटेड एसेट्स के महत्व पर चर्चा शुरू करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने portfolio में सेक्टरल फ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Tata Mutual Fund has launched two new sectoral index funds. While NFOs are tempting, ensure these align with your long-term asset allocation before committing capital."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Tata Mutual Fund ने दो नए सेक्टरल index fund लॉन्च किए हैं। NFO आकर्षक लग सकते हैं, लेकिन निवेश करने से पहले यह सुनिश्चित करें कि ये आपके long-term asset allocation के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this launch to initiate a portfolio review with clients to discuss the role of thematic vs. core holdings in their strategy."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग क्लाइंट्स के साथ portfolio review शुरू करने के लिए करें, ताकि उनकी रणनीति में thematic और core holdings की भूमिका पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

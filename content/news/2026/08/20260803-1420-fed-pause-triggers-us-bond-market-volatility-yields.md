@@ -34,10 +34,6 @@ action_command_hi:  "अपने डेट फंड के ड्यूरे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm monitoring the recent volatility in US bond yields. It's a good time to ensure your debt portfolio remains aligned with your risk appetite."
-advisor_talking_point_hi: "मैं US बॉन्ड यील्ड में हालिया अस्थिरता पर नजर रख रहा हूँ। यह सुनिश्चित करने का अच्छा समय है कि आपका डेट पोर्टफोलियो आपके रिस्क प्रोफाइल के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Educate HNI clients on how global yield shifts impact domestic debt funds and the importance of credit quality."
-advisor_opportunity_hi:   "HNI ग्राहकों को शिक्षित करें कि कैसे ग्लोबल यील्ड में बदलाव घरेलू डेट फंडों को प्रभावित करते हैं और क्रेडिट क्वालिटी का क्या महत्व है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

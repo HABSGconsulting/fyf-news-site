@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान ट्रेडिंग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is tightening rules around AI in trading. It is a positive step for market stability, ensuring that automated systems don't cause flash crashes."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ट्रेडिंग में AI के उपयोग को लेकर नियम सख्त कर रहा है। यह मार्केट की स्थिरता के लिए एक अच्छा कदम है, ताकि ऑटोमेटेड सिस्टम के कारण कोई बड़ी गिरावट न आए।"
-advisor_opportunity_en:   "Use this as a talking point to reassure HNI clients about the safety of the Indian market ecosystem compared to global peers."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स को यह भरोसा दिलाने के लिए करें कि भारतीय मार्केट इकोसिस्टम वैश्विक स्तर पर कितना सुरक्षित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

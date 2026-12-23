@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको अपना EPF नॉमिने�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick tip: if you're planning to update your EPF nominee, you can now use your Aadhaar Virtual ID for the e-sign process. It makes the documentation much easier."
-advisor_talking_point_hi: "एक छोटी सी सलाह: यदि आप अपना EPF नॉमिनी अपडेट करने की योजना बना रहे हैं, तो अब आप e-sign प्रक्रिया के लिए अपने Aadhaar Virtual ID का उपयोग कर सकते हैं। इससे डॉक्यूमेंटेशन बहुत आसान हो जाता है।"
-advisor_opportunity_en:   "Help your clients ensure their financial legacy is secure by assisting them with EPF nomination updates."
-advisor_opportunity_hi:   "EPF नॉमिनेशन अपडेट करने में सहायता करके अपने क्लाइंट्स को यह सुनिश्चित करने में मदद करें कि उनकी वित्तीय विरासत सुरक्षित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

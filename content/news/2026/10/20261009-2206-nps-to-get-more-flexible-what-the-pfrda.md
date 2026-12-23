@@ -35,10 +35,6 @@ action_command_hi:  "NPS में अपना निवेश जारी र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The PFRDA is working on significant enhancements to the NPS, including better annuity options. It's a great time to review your retirement corpus and ensure your NPS contributions are aligned with your goals."
-advisor_talking_point_hi: "PFRDA, NPS में बड़े सुधारों पर काम कर रहा है, जिसमें बेहतर एन्युटी विकल्प भी शामिल हैं। अपने रिटायरमेंट कॉर्पस की समीक्षा करने और यह सुनिश्चित करने का यह सही समय है कि आपका NPS निवेश आपके लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this news to initiate retirement planning conversations with clients and discuss the benefits of increasing their NPS allocation."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा शुरू करने और उनके NPS एलोकेशन को बढ़ाने के फायदों के बारे में बात करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

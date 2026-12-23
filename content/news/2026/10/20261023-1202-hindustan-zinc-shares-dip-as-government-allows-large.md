@@ -33,10 +33,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the recent dip in Hindustan Zinc shares. The government's decision to allow silver imports is a short-term supply-side factor that may impact domestic margins, but we should look at the long-term fundamentals."
-advisor_talking_point_hi: "मैं Hindustan Zinc के शेयरों में आई हालिया गिरावट पर नजर रख रहा हूँ। सरकार का चांदी के आयात की अनुमति देने का फैसला एक अल्पकालिक सप्लाई-साइड कारक है जो घरेलू मार्जिन को प्रभावित कर सकता है, लेकिन हमें कंपनी के लॉन्ग-टर्म फंडामेंटल्स पर ध्यान देना चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to review commodity-heavy portfolios and suggest rebalancing if the client's risk profile has changed."
-advisor_opportunity_hi:   "इसका उपयोग कमोडिटी-हैवी पोर्टफोलियो की समीक्षा करने और यदि क्लाइंट का रिस्क प्रोफाइल बदल गया है तो रीबैलेंसिंग का सुझाव देने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

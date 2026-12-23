@@ -35,10 +35,6 @@ action_command_hi:  "अपने policy document की जांच करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that with rising pollution levels, it is a good time to review your health insurance coverage. Ensure your policy has adequate restoration benefits and covers respiratory conditions."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि बढ़ते प्रदूषण के स्तर को देखते हुए, अपने health insurance coverage की समीक्षा करना सही रहेगा। सुनिश्चित करें कि आपकी policy में पर्याप्त restoration benefits हों और वह सांस संबंधी बीमारियों को कवर करती हो।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Health Cover Audit' for your clients to identify gaps in their current medical insurance plans."
-advisor_opportunity_hi:   "इसे अपने clients के लिए 'Health Cover Audit' करने के एक अवसर के रूप में उपयोग करें ताकि उनके वर्तमान medical insurance plans में कमियों की पहचान की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

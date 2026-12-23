@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप अपने business रजिस्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning to update your business details or GST registration, the process has become more streamlined following the recent Council meeting."
-advisor_talking_point_hi: "यदि आप अपने business विवरण या GST रजिस्ट्रेशन को अपडेट करने की योजना बना रहे हैं, तो हालिया काउंसिल मीटिंग के बाद प्रक्रिया अब और भी सरल हो गई है।"
-advisor_opportunity_en:   "Reach out to your MSME clients to offer assistance with their GST compliance or registration updates as a value-added service."
-advisor_opportunity_hi:   "अपने MSME क्लाइंट्स से संपर्क करें और उन्हें GST अनुपालन या रजिस्ट्रेशन अपडेट में सहायता प्रदान करके वैल्यू-एडेड सर्विस दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

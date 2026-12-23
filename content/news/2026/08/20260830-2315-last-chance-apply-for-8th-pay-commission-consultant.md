@@ -31,10 +31,6 @@ action_command_hi:  "आधिकारिक वेबसाइट पर प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the application deadline for the 8th Pay Commission consultant roles is tomorrow. If you or someone in your network is looking for this opportunity, please ensure the application is submitted today."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि 8th Pay Commission में कंसल्टेंट भूमिकाओं के लिए आवेदन की अंतिम तिथि कल है। यदि आप या आपके नेटवर्क में कोई इस अवसर की तलाश में है, तो कृपया सुनिश्चित करें कि आवेदन आज ही जमा कर दिया जाए।"
-advisor_opportunity_en:   "Use this to engage with clients who are nearing retirement or are looking for post-retirement consulting assignments to build deeper professional rapport."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ जुड़ने के लिए करें जो सेवानिवृत्ति के करीब हैं या सेवानिवृत्ति के बाद के कंसल्टिंग असाइनमेंट की तलाश में हैं, ताकि उनके साथ गहरे पेशेवर संबंध बनाए जा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

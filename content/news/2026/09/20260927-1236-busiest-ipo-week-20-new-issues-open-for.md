@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी IPO के लिए आवेदन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With 20 IPOs hitting the market this week, I suggest we remain cautious and focus on fundamentals rather than just the hype."
-advisor_talking_point_hi: "इस सप्ताह बाजार में 20 IPO आ रहे हैं, मेरा सुझाव है कि हम सतर्क रहें और केवल हाइप के बजाय फंडामेंटल्स पर ध्यान दें।"
-advisor_opportunity_en:   "Help clients filter the noise by providing professional analysis on the quality of these 20 IPOs."
-advisor_opportunity_hi:   "इन 20 IPO की गुणवत्ता पर पेशेवर विश्लेषण प्रदान करके क्लाइंट्स को सही निर्णय लेने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

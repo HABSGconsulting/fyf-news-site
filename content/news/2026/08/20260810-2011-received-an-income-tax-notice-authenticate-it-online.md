@@ -34,10 +34,6 @@ action_command_hi:  "कोई भी कदम उठाने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you receive an income tax notice, please do not respond immediately. Send me the DIN so we can authenticate it on the official portal to ensure it is genuine."
-advisor_talking_point_hi: "यदि आपको कोई इनकम टैक्स नोटिस मिलता है, तो कृपया तुरंत प्रतिक्रिया न दें। मुझे DIN भेजें ताकि हम आधिकारिक पोर्टल पर इसकी प्रामाणिकता की जांच कर सकें और सुनिश्चित कर सकें कि यह असली है।"
-advisor_opportunity_en:   "Offer tax notice verification as a value-added service to build trust and protect clients from fraud."
-advisor_opportunity_hi:   "विश्वास बनाने और क्लाइंट्स को धोखाधड़ी से बचाने के लिए वैल्यू-एडेड सर्विस के रूप में टैक्स नोटिस वेरिफिकेशन की सुविधा प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "बढ़े हुए कैश फ्लो के अन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent 20% DA hike, many of our clients in the state sector will see an increase in disposable income. It is a great time to review your SIPs and ensure this surplus is working for your long-term goals."
-advisor_talking_point_hi: "हाल ही में हुई 20% DA वृद्धि के साथ, राज्य क्षेत्र के हमारे कई क्लाइंट्स की डिस्पोजेबल इनकम में बढ़ोतरी होगी। यह अपनी SIP की समीक्षा करने और यह सुनिश्चित करने का एक अच्छा समय है कि यह अतिरिक्त राशि आपके दीर्घकालिक लक्ष्यों के लिए काम कर रही है।"
-advisor_opportunity_en:   "Reach out to state government clients to discuss increasing their SIP contributions or starting a new goal-based investment."
-advisor_opportunity_hi:   "राज्य सरकार के क्लाइंट्स से संपर्क करें और उनके SIP योगदान को बढ़ाने या नए लक्ष्य-आधारित निवेश शुरू करने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

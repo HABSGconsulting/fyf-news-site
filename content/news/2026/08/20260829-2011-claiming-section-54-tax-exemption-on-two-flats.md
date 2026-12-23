@@ -35,10 +35,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling regarding Section 54. If you are planning to reinvest your capital gains into multiple adjacent units, this could be a significant tax-saving opportunity if documented correctly."
-advisor_talking_point_hi: "मैं आपको Section 54 से जुड़े इस हालिया ITAT फैसले के बारे में बताना चाहता था। यदि आप अपने capital gains को दो सटे हुए फ्लैट्स में निवेश करने की सोच रहे हैं, तो सही दस्तावेजों के साथ यह आपके लिए टैक्स बचाने का एक बड़ा अवसर हो सकता है।"
-advisor_opportunity_en:   "Use this ruling to proactively reach out to clients who have recently sold property or are planning to, helping them structure their real estate investments for maximum tax efficiency."
-advisor_opportunity_hi:   "इस फैसले का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने हाल ही में प्रॉपर्टी बेची है या बेचने वाले हैं, ताकि उन्हें टैक्स बचाने के लिए सही निवेश संरचना बनाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

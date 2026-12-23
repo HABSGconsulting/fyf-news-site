@@ -32,10 +32,6 @@ action_command_hi:  "अपने लोन की रीसेट तारी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Karur Vysya Bank has increased its MCLR. If you have a floating-rate loan with them, expect a slight adjustment in your EMI at your next reset date."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Karur Vysya Bank ने अपनी MCLR बढ़ा दी है। यदि आपका उनके साथ फ्लोटिंग-रेट लोन है, तो अगली रीसेट तारीख पर आपकी EMI में थोड़ी वृद्धि हो सकती है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' total debt obligations and discuss potential prepayment strategies if their interest burden becomes too high."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के कुल कर्ज का विश्लेषण करने के अवसर के रूप में उपयोग करें और यदि ब्याज का बोझ अधिक हो रहा है, तो प्रीपेमेंट रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

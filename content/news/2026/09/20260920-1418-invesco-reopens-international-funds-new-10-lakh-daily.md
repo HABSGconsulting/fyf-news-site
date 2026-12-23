@@ -35,10 +35,6 @@ action_command_hi:  "अपने इंटरनेशनल एलोकेश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Invesco has reopened their international FoFs. If you were looking to increase your global exposure, this is a good time to review your allocation."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Invesco ने अपने इंटरनेशनल FoFs को फिर से खोल दिया है। यदि आप अपना ग्लोबल एक्सपोजर बढ़ाना चाहते थे, तो यह अपने एलोकेशन की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this reopening to rebalance client portfolios that were underweight on international assets due to previous investment caps."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रीबैलेंस करने के लिए करें, जिनका इंटरनेशनल एसेट्स में निवेश पिछली सीमाओं के कारण कम था।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

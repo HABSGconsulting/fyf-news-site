@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक खाते के सत्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are still waiting for your tax refund, please check your e-filing portal. Often, a simple bank validation error is the cause."
-advisor_talking_point_hi: "यदि आप अभी भी अपने टैक्स रिफंड का इंतजार कर रहे हैं, तो कृपया अपना ई-फाइलिंग पोर्टल देखें। अक्सर, एक साधारण बैंक सत्यापन त्रुटि ही इसका कारण होती है।"
-advisor_opportunity_en:   "Offer to help clients audit their e-filing profiles to ensure all KYC and bank details are current."
-advisor_opportunity_hi:   "ग्राहकों को उनके ई-फाइलिंग प्रोफाइल का ऑडिट करने में मदद करें ताकि यह सुनिश्चित हो सके कि सभी KYC और बैंक विवरण अद्यतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

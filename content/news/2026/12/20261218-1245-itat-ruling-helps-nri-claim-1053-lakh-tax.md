@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपने ITR डेडलाइन मिस 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this ITAT ruling regarding Section 54 exemptions for NRIs. If you have any pending tax disputes related to property sales, this precedent might be helpful."
-advisor_talking_point_hi: "मैं आपको Section 54 की छूट से जुड़े इस ITAT फैसले के बारे में बताना चाहता था। यदि आपकी प्रॉपर्टी बिक्री से जुड़ा कोई टैक्स विवाद लंबित है, तो यह फैसला आपके काम आ सकता है।"
-advisor_opportunity_en:   "Use this to reach out to NRI clients who may have missed ITR deadlines to review their tax compliance and potential refund opportunities."
-advisor_opportunity_hi:   "इसका उपयोग उन NRI क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने ITR डेडलाइन मिस की है, ताकि उनके टैक्स कंप्लायंस और रिफंड के अवसरों की समीक्षा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

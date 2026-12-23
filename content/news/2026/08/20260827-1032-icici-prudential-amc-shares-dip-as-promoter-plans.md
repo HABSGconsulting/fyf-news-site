@@ -34,10 +34,6 @@ action_command_hi:  "शेयर की कीमतों में उता�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the news regarding the ICICI Prudential AMC stake sale. While this is a regulatory compliance move, expect some short-term price fluctuations in your holdings."
-advisor_talking_point_hi: "मैं ICICI Prudential AMC की हिस्सेदारी बिक्री से जुड़ी खबरों पर नज़र रख रहा हूँ। हालाँकि यह एक रेगुलेटरी अनुपालन कदम है, लेकिन अपने होल्डिंग्स में कुछ शॉर्ट-टर्म उतार-चढ़ाव की उम्मीद रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's equity portfolio and rebalance if the AMC stock weightage has become skewed due to recent gains."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के इक्विटी पोर्टफोलियो की समीक्षा करने और यदि हालिया लाभ के कारण AMC स्टॉक का वेटेज असंतुलित हो गया है, तो उसे रीबैलेंस करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

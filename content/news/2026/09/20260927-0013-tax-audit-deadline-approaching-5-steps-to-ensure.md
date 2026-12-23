@@ -34,10 +34,6 @@ action_command_hi:  "अंतिम समय में होने वाल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that the 30 September tax audit deadline is approaching fast. Please ensure your documentation is shared with your auditor this week to avoid any last-minute stress or potential penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि 30 सितंबर की tax audit की समय सीमा तेजी से नजदीक आ रही है। कृपया सुनिश्चित करें कि आप इस सप्ताह अपने auditor के साथ सभी दस्तावेज साझा कर दें ताकि अंतिम समय में किसी भी तनाव या जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning reviews for the next financial year once the audit is complete."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और audit पूरा होने के बाद अगले वित्तीय वर्ष के लिए tax-planning समीक्षा की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

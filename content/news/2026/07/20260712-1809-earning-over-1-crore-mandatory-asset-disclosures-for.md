@@ -34,10 +34,6 @@ action_command_hi:  "अगले टैक्स फाइलिंग के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if your income exceeds ₹1 crore, the new Schedule AL disclosure requirements for ITR are now mandatory. Please ensure your documentation is ready to avoid any filing errors."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आपकी आय ₹1 करोड़ से अधिक है, तो ITR के लिए Schedule AL का खुलासा अनिवार्य हो गया है। कृपया सुनिश्चित करें कि आपके दस्तावेज़ तैयार हैं ताकि फाइलिंग में कोई त्रुटि न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your HNI clients' financial statements and offer tax-planning assistance for the upcoming filing season."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के वित्तीय विवरणों की समीक्षा करने और आगामी फाइलिंग सीजन के लिए टैक्स-प्लानिंग में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

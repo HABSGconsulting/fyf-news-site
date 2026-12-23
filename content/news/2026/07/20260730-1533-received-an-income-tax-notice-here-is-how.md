@@ -34,10 +34,6 @@ action_command_hi:  "Income Tax पोर्टल पर लॉग इन क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that receiving an IT notice is common but requires prompt action. Please share any notice you receive immediately so we can ensure your response is accurate and timely."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Income Tax नोटिस मिलना सामान्य है, लेकिन इस पर तुरंत कार्रवाई करना आवश्यक है। यदि आपको कोई नोटिस मिले, तो कृपया उसे तुरंत साझा करें ताकि हम समय पर और सही जवाब दे सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax filing review services for clients who manage their own taxes."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के लिए टैक्स फाइलिंग रिव्यू सेवा प्रदान करने के अवसर के रूप में उपयोग करें जो अपना टैक्स स्वयं मैनेज करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

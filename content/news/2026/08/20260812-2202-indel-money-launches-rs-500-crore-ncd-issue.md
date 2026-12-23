@@ -33,10 +33,6 @@ action_command_hi:  "अपने फिक्स्ड इनकम पोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Indel Money has opened an NCD issue. If you are looking for yield, we should review if this fits your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Indel Money का NCD इश्यू खुल गया है। यदि आप बेहतर रिटर्न की तलाश में हैं, तो हमें यह देखना चाहिए कि क्या यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this as a trigger to review your client's fixed income allocation and discuss the trade-off between yield and credit risk."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के फिक्स्ड इनकम एलोकेशन की समीक्षा करने और यील्ड बनाम क्रेडिट रिस्क के बीच संतुलन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

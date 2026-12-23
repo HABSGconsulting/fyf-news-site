@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पूंजी को पांच साल 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some small finance banks are offering attractive rates for senior citizens. If you have idle cash, let's discuss if these fit your liquidity needs."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ स्मॉल फाइनेंस बैंक वरिष्ठ नागरिकों के लिए आकर्षक दरें दे रहे हैं। यदि आपके पास अतिरिक्त नकदी है, तो आइए चर्चा करें कि क्या ये आपकी तरलता की जरूरतों के लिए उपयुक्त हैं।"
-advisor_opportunity_en:   "Use this to discuss the trade-off between higher yields in small finance banks versus the safety of larger commercial banks for senior clients."
-advisor_opportunity_hi:   "इसका उपयोग वरिष्ठ क्लाइंट्स के लिए स्मॉल फाइनेंस बैंकों में उच्च रिटर्न और बड़े कमर्शियल बैंकों की सुरक्षा के बीच के अंतर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

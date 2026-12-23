@@ -34,10 +34,6 @@ action_command_hi:  "अपने KYC डॉक्यूमेंट्स क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I recommend downloading the new Aadhaar app to keep your KYC documents organized. It makes the onboarding process for new investments much smoother."
-advisor_talking_point_hi: "मैं आपको अपने KYC डॉक्यूमेंट्स को व्यवस्थित रखने के लिए नया Aadhaar ऐप डाउनलोड करने की सलाह देता हूँ। यह नए इन्वेस्टमेंट्स के लिए ऑनबोर्डिंग प्रक्रिया को बहुत आसान बना देता है।"
-advisor_opportunity_en:   "Encourage clients to use the app to ensure their Aadhaar details are updated, which reduces rejection rates for new mutual fund or loan applications."
-advisor_opportunity_hi:   "क्लाइंट्स को ऐप का उपयोग करने के लिए प्रोत्साहित करें ताकि यह सुनिश्चित हो सके कि उनकी Aadhaar डिटेल्स अपडेटेड हैं, जिससे नए mutual fund या लोन एप्लीकेशन के रिजेक्शन रेट कम हो जाते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "IPO की तारीखों की घोषणा ह
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The upcoming NSE IPO is attracting significant global interest. I will keep you updated on the timeline for your potential consideration."
-advisor_talking_point_hi: "आगामी NSE IPO में ग्लोबल स्तर पर काफी रुचि देखी जा रही है। मैं आपको इसकी समयसीमा के बारे में अपडेट रखूंगा ताकि आप इस पर विचार कर सकें।"
-advisor_opportunity_en:   "Use this to build anticipation for one of the biggest IPOs in Indian history and discuss portfolio allocation strategy."
-advisor_opportunity_hi:   "इसका उपयोग भारतीय इतिहास के सबसे बड़े IPO में से एक के लिए उत्साह बनाने और पोर्टफोलियो एलोकेशन रणनीति पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "IPO के लिए आवेदन करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are considering the Aastha Spintex IPO, remember that GMP is only an indicator and not a guarantee of listing gains."
-advisor_talking_point_hi: "यदि आप आस्था स्पिनटेक्स IPO पर विचार कर रहे हैं, तो याद रखें कि GMP केवल एक संकेतक है, लिस्टिंग गेन की गारंटी नहीं।"
-advisor_opportunity_en:   "Use this to educate clients on the risks of chasing IPOs based solely on grey market premiums."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को केवल GMP के आधार पर IPO के पीछे भागने के जोखिमों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

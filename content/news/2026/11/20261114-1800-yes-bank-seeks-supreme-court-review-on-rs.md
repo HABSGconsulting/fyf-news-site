@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Yes Bank has filed a review petition regarding the AT-1 bond write-off. We are monitoring this closely as it impacts the legal precedent for high-risk bank debt."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूं कि Yes Bank ने AT-1 बॉन्ड राइट-ऑफ के संबंध में समीक्षा याचिका दायर की है। हम इस पर बारीकी से नजर रख रहे हैं क्योंकि यह उच्च-जोखिम वाले बैंक डेट के लिए कानूनी मिसाल को प्रभावित करता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk-adjusted returns and the importance of credit quality in debt portfolios with your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स के साथ रिस्क-एडजस्टेड रिटर्न और डेट पोर्टफोलियो में क्रेडिट क्वालिटी के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

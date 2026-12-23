@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "There are five new IPOs opening next week. If you are considering applying, let's review the RHP together to see if they fit your risk profile."
-advisor_talking_point_hi: "अगले सप्ताह पांच नए IPO आ रहे हैं। यदि आप आवेदन करने पर विचार कर रहे हैं, तो आइए RHP की समीक्षा करें ताकि यह देखा जा सके कि क्या वे आपके रिस्क प्रोफाइल के अनुकूल हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to educate new investors on the risks of IPOs versus established stocks."
-advisor_opportunity_hi:   "इसका उपयोग नए निवेशकों को IPO के जोखिमों और स्थापित शेयरों के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

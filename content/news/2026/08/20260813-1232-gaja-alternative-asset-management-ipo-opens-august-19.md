@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Gaja Alternative Asset Management is launching its IPO next week. If you are looking to add new equity to your portfolio, we can review the prospectus together."
-advisor_talking_point_hi: "Gaja Alternative Asset Management अगले हफ्ते अपना IPO ला रही है। यदि आप अपने पोर्टफोलियो में नई इक्विटी जोड़ना चाहते हैं, तो हम साथ मिलकर इसके प्रॉस्पेक्टस की समीक्षा कर सकते हैं।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review and assess if the client's asset allocation allows for participation in new IPOs."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो की समीक्षा करने और यह आकलन करने के लिए करें कि क्या क्लाइंट का एसेट एलोकेशन नए IPO में भाग लेने की अनुमति देता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

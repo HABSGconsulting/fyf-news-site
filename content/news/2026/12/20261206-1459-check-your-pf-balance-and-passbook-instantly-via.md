@@ -33,10 +33,6 @@ action_command_hi:  "आधिकारिक EPFO WhatsApp नंबर को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that EPFO has simplified access to your retirement savings. You can now check your PF balance and recent transactions directly on WhatsApp for better tracking."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO ने आपकी रिटायरमेंट सेविंग्स को ट्रैक करना आसान बना दिया है। अब आप WhatsApp पर ही अपना PF बैलेंस और हालिया ट्रांजेक्शन देख सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to check their UAN status and ensure their KYC is updated for seamless retirement planning."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को याद दिलाएं कि वे अपना UAN स्टेटस चेक करें और रिटायरमेंट प्लानिंग के लिए अपना KYC अपडेट रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अंतिम घंटों में निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Lohia Corp IPO is seeing a muted response; it's a good reminder to prioritize quality over just participating in every new issue."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Lohia Corp IPO को सुस्त रिस्पॉन्स मिल रहा है; यह याद रखने का अच्छा मौका है कि हर नए इश्यू में भाग लेने के बजाय क्वालिटी को प्राथमिकता दें।"
-advisor_opportunity_en:   "Use this as a case study to teach clients about analyzing subscription data before investing in IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO में निवेश करने से पहले सब्सक्रिप्शन डेटा का विश्लेषण करना सिखाने के लिए एक केस स्टडी के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

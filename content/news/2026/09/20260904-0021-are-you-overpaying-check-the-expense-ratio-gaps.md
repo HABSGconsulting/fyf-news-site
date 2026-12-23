@@ -34,10 +34,6 @@ action_command_hi:  "अपने portfolio के TER की तुलना pe
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this analysis on expense ratios. It's a good time to review your portfolio to ensure we are balancing costs and performance effectively."
-advisor_talking_point_hi: "मैं आपके साथ expense ratio पर यह विश्लेषण साझा करना चाहता था। यह आपके portfolio की समीक्षा करने का एक अच्छा समय है ताकि यह सुनिश्चित हो सके कि हम लागत और performance के बीच सही संतुलन बनाए हुए हैं।"
-advisor_opportunity_en:   "Use this data to conduct a 'Portfolio Health Check' for clients, justifying the value of your active management or suggesting cost-efficient alternatives where performance lags."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स के लिए 'Portfolio Health Check' करने के लिए करें, ताकि आप अपनी active management की वैल्यू को सही ठहरा सकें या जहाँ performance कम है, वहां cost-efficient विकल्प सुझा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

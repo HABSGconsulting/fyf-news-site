@@ -32,10 +32,6 @@ action_command_hi:  "जांचें कि आपकी सभी विर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are an NRI managing inherited Indian assets, I have a guide that simplifies the transmission process and documentation requirements."
-advisor_talking_point_hi: "यदि आप भारत में विरासत में मिली संपत्तियों का प्रबंधन करने वाले NRI हैं, तो मेरे पास एक गाइड है जो ट्रांसमिशन प्रक्रिया और आवश्यक दस्तावेजों को सरल बनाती है।"
-advisor_opportunity_en:   "Offer to act as a facilitator for NRI clients to coordinate with RTA and banks for asset transmission."
-advisor_opportunity_hi:   "NRI क्लाइंट्स के लिए RTA और बैंकों के साथ समन्वय करके एसेट ट्रांसमिशन में सुविधा प्रदान करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

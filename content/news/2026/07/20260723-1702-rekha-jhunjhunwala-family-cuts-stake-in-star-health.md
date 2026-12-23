@@ -33,10 +33,6 @@ action_command_hi:  "promoter holding में आए इस बड़े बद�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to bring to your attention the significant stake sale by the Jhunjhunwala family in Star Health. It is a good time to review why you hold this stock and if the original investment thesis still holds."
-advisor_talking_point_hi: "मैं आपका ध्यान Star Health में Jhunjhunwala परिवार द्वारा की गई बड़ी हिस्सेदारी बिक्री की ओर दिलाना चाहता था। यह सही समय है कि हम समीक्षा करें कि आपने यह शेयर क्यों रखा है और क्या आपका मूल निवेश का तर्क अभी भी सही है।"
-advisor_opportunity_en:   "Use this event to educate clients on monitoring shareholding patterns and promoter activity as part of fundamental analysis."
-advisor_opportunity_hi:   "इस घटना का उपयोग ग्राहकों को fundamental analysis के हिस्से के रूप में shareholding pattern और promoter activity पर नजर रखने के लिए शिक्षित करने हेतु करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

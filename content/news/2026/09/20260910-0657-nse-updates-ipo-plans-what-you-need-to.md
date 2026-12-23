@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इस IPO में भाग लेन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the NSE has revised its IPO size. It's a major upcoming event, so let's keep an eye on the final dates if you are interested in participating."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि NSE ने अपने IPO के आकार में बदलाव किया है। यह एक बड़ा आगामी इवेंट है, इसलिए यदि आप इसमें भाग लेने के इच्छुक हैं, तो हम अंतिम तारीखों पर नज़र रखेंगे।"
-advisor_opportunity_en:   "Use this update to initiate conversations with clients about their IPO allocation strategy and liquidity management."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स के साथ उनके IPO एलोकेशन रणनीति और लिक्विडिटी मैनेजमेंट पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

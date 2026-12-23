@@ -33,10 +33,6 @@ action_command_hi:  "कार्ड बंद करने की प्रक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that closing a credit card with active EMIs can lead to unexpected charges. Please check your outstanding dues before you proceed."
-advisor_talking_point_hi: "मैं आपको सचेत करना चाहता हूँ कि एक्टिव EMI वाले क्रेडिट कार्ड को बंद करने से अनपेक्षित शुल्क लग सकते हैं। कृपया प्रक्रिया शुरू करने से पहले अपना बकाया चेक कर लें।"
-advisor_opportunity_en:   "Advise clients on debt consolidation to avoid high-interest credit card debt."
-advisor_opportunity_hi:   "क्लाइंट्स को हाई-इंटरेस्ट क्रेडिट कार्ड डेट से बचने के लिए डेट कंसोलिडेशन की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

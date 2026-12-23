@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान मासिक EPF य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming BMS strike on August 17. If their demands for higher EPF wage ceilings are met, it could impact your monthly take-home pay and retirement savings structure."
-advisor_talking_point_hi: "मैं आपको 17 अगस्त को होने वाली BMS हड़ताल के बारे में बताना चाहता था। यदि EPF वेतन सीमा बढ़ाने की उनकी मांगें मान ली जाती हैं, तो यह आपके मासिक टेक-होम वेतन और रिटायरमेंट सेविंग स्ट्रक्चर को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as a conversation starter with salaried clients to review their retirement planning and ensure their NPS or voluntary PF contributions are aligned with potential changes."
-advisor_opportunity_hi:   "इसे वेतनभोगी क्लाइंट्स के साथ रिटायरमेंट प्लानिंग की समीक्षा करने के लिए एक अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनका NPS या स्वैच्छिक PF योगदान संभावित बदलावों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

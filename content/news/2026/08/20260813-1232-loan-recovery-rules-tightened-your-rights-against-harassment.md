@@ -34,10 +34,6 @@ action_command_hi:  "यदि कोई रिकवरी एजेंट इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the new RBI guidelines on loan recovery. It is a positive step for borrower protection, ensuring that the recovery process remains professional and dignified."
-advisor_talking_point_hi: "मैं लोन रिकवरी पर RBI के नए दिशानिर्देशों के बारे में बताना चाहता था। यह उधारकर्ताओं की सुरक्षा के लिए एक सकारात्मक कदम है, जो यह सुनिश्चित करता है कि रिकवरी प्रक्रिया पेशेवर और गरिमापूर्ण बनी रहे।"
-advisor_opportunity_en:   "Use this to build trust with clients by proactively educating them on their rights, positioning yourself as a comprehensive financial partner beyond just investments."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ विश्वास बनाने के लिए करें, उन्हें उनके अधिकारों के बारे में शिक्षित करें और खुद को केवल निवेश से परे एक व्यापक वित्तीय भागीदार के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा इंश्योरें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a reminder about the importance of full disclosure when applying for life insurance. Please ensure all your existing policies are correctly listed to avoid any claim settlement issues for your family."
-advisor_talking_point_hi: "मैं आपको लाइफ इंश्योरेंस लेते समय पूरी जानकारी देने के महत्व के बारे में याद दिलाना चाहता था। कृपया सुनिश्चित करें कि आपकी सभी मौजूदा पॉलिसियों का विवरण सही है ताकि आपके परिवार को क्लेम सेटलमेंट में कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to conduct a 'Portfolio Audit' for your clients, ensuring their insurance nominations and disclosures are up to date."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ 'पोर्टफोलियो ऑडिट' करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके इंश्योरेंस नॉमिनेशन और खुलासे अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

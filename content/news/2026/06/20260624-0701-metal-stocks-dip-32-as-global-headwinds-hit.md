@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent 3.2% dip in the Nifty Metal index. It is a good time to review your portfolio to ensure your sector exposure remains aligned with your long-term goals."
-advisor_talking_point_hi: "मैं आपका ध्यान Nifty Metal इंडेक्स में आई 3.2% की हालिया गिरावट की ओर दिलाना चाहता हूँ। यह अपने पोर्टफोलियो की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि आपका सेक्टर एक्सपोजर आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of portfolio diversification beyond cyclical sectors with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ साइक्लिकल सेक्टर से हटकर पोर्टफोलियो डाइवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

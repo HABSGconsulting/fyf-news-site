@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding the sale of flat booking rights. If you have recently exited a property investment before possession, we should review your tax filing to ensure capital gains are reported correctly."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के उस फैसले के बारे में बताना चाहता था जो फ्लैट बुकिंग राइट्स की बिक्री से संबंधित है। यदि आपने हाल ही में पजेशन से पहले किसी प्रॉपर्टी इन्वेस्टमेंट से एग्जिट किया है, तो हमें यह सुनिश्चित करने के लिए आपके टैक्स फाइलिंग की समीक्षा करनी चाहिए कि कैपिटल गेन्स सही तरीके से रिपोर्ट किए गए हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients who have recently exited real estate projects to ensure their tax compliance and offer tax-efficient reinvestment strategies."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जिन्होंने हाल ही में रियल एस्टेट प्रोजेक्ट्स से एग्जिट किया है, ताकि उनकी टैक्स कंप्लायंस सुनिश्चित हो सके और उन्हें टैक्स-एफिशिएंट री-इन्वेस्टमेंट रणनीतियों का सुझाव दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

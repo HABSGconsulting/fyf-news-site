@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा पोर्टफोलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that RailTel has secured another significant order worth Rs 108 crore, which reinforces their strong order book position. This is a positive development for your long-term holding in the company."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि RailTel को 108 करोड़ रुपये का एक और बड़ा ऑर्डर मिला है, जो उनके मजबूत ऑर्डर बुक को दर्शाता है। यह कंपनी में आपके लॉन्ग-टर्म निवेश के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this news to discuss the importance of order book visibility and execution track record with clients holding PSU stocks."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ ऑर्डर बुक की दृश्यता और कंपनी के ट्रैक रिकॉर्ड पर चर्चा करने के लिए करें, जिनके पास PSU स्टॉक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने portfolio की जांच करें त
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that some of your funds might have high portfolio overlap, which reduces the benefit of diversification. Let's review your holdings to ensure your asset allocation remains robust."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि आपके कुछ funds में portfolio overlap अधिक हो सकता है, जिससे diversification का लाभ कम हो जाता है। आइए आपके portfolio की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका asset allocation सही बना रहे।"
-advisor_opportunity_en:   "Use this as an opportunity to conduct a 'Portfolio Health Check' for clients, reinforcing your value as an advisor who optimizes for genuine diversification rather than just fund count."
-advisor_opportunity_hi:   "इसे ग्राहकों के लिए 'Portfolio Health Check' करने के अवसर के रूप में उपयोग करें, और एक ऐसे advisor के रूप में अपनी भूमिका को मजबूत करें जो केवल funds की संख्या बढ़ाने के बजाय वास्तविक diversification पर ध्यान देता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

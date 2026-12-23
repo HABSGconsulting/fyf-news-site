@@ -31,10 +31,6 @@ action_command_hi:  "यदि आप एक अंतरराष्ट्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is moving towards digital onboarding for foreign investors. This could make it much easier for your international contacts to invest directly in India."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI विदेशी निवेशकों के लिए डिजिटल ऑनबोर्डिंग की दिशा में कदम उठा रही है। इससे आपके अंतरराष्ट्रीय संपर्कों के लिए भारत में सीधे निवेश करना बहुत आसान हो सकता है।"
-advisor_opportunity_en:   "Use this to reach out to NRI or foreign-based clients who have previously struggled with complex Indian KYC processes."
-advisor_opportunity_hi:   "इसका उपयोग उन NRI या विदेशी क्लाइंट्स से संपर्क करने के लिए करें, जिन्हें पहले भारतीय KYC प्रक्रियाओं में कठिनाई हुई थी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

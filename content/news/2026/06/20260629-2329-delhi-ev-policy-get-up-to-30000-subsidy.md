@@ -33,10 +33,6 @@ action_command_hi:  "वाहन खरीदने का निर्णय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new Delhi EV policy, which provides significant subsidies for two-wheelers and trucks. If you are planning a vehicle purchase, this could be a great time to optimize your cash flow."
-advisor_talking_point_hi: "मैं आपको दिल्ली की नई EV पॉलिसी के बारे में बताना चाहता था, जिसमें टू-व्हीलर और ट्रकों पर अच्छी सब्सिडी मिल रही है। यदि आप वाहन खरीदने की योजना बना रहे हैं, तो यह आपके बजट के लिए एक अच्छा अवसर हो सकता है।"
-advisor_opportunity_en:   "Use this to discuss asset financing and cash flow management with clients planning large purchases."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ एसेट फाइनेंसिंग और कैश फ्लो मैनेजमेंट पर चर्चा करने के लिए करें जो बड़े खर्च की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

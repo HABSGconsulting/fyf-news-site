@@ -34,10 +34,6 @@ action_command_hi:  "असुविधा से बचने के लिए 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that a bank strike is scheduled for September 28-30; please ensure you have sufficient cash and complete any pending branch-related tasks before then."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि 28-30 सितंबर के लिए बैंक हड़ताल निर्धारित है; कृपया सुनिश्चित करें कि आपके पास पर्याप्त नकदी है और उससे पहले शाखा संबंधी कोई भी लंबित कार्य पूरा कर लें।"
-advisor_opportunity_en:   "Proactively inform your clients to prevent panic and reinforce the importance of digital banking adoption."
-advisor_opportunity_hi:   "घबराहट को रोकने के लिए अपने ग्राहकों को सक्रिय रूप से सूचित करें और डिजिटल बैंकिंग अपनाने के महत्व पर जोर दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपनी टेक-होम सैलरी में 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "There is a lot of discussion regarding the 8th Pay Commission. If you are a government employee, let's look at how a potential salary hike might impact your SIP contributions."
-advisor_talking_point_hi: "8th Pay Commission को लेकर काफी चर्चा है। यदि आप सरकारी कर्मचारी हैं, तो आइए देखें कि संभावित वेतन वृद्धि आपके SIP योगदान को कैसे प्रभावित कर सकती है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss increasing SIP amounts or starting new investments with clients who expect a salary hike."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ SIP राशि बढ़ाने या नए निवेश शुरू करने पर चर्चा करने के अवसर के रूप में करें जो वेतन वृद्धि की उम्मीद कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा हेल्थ इंश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that rising healthcare costs are becoming a major concern. It's a good time to review if your current health insurance is sufficient."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि हेल्थकेयर का बढ़ता खर्च एक बड़ी चिंता बनता जा रहा है। यह जांचने का सही समय है कि क्या आपका मौजूदा हेल्थ इंश्योरेंस पर्याप्त है।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review and pitch comprehensive health insurance plans to clients who are under-insured."
-advisor_opportunity_hi:   "इसका उपयोग पोर्टफोलियो समीक्षा शुरू करने और उन क्लाइंट्स को व्यापक हेल्थ इंश्योरेंस प्लान सुझाने के लिए करें जो कम इंश्योर्ड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

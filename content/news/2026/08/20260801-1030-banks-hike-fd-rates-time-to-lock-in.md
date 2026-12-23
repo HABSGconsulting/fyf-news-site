@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मैच्योर हो रही डि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With banks actively raising FD rates, it is a good time to review your cash holdings and consider locking in these higher yields."
-advisor_talking_point_hi: "चूँकि बैंक सक्रिय रूप से FD दरें बढ़ा रहे हैं, यह आपकी कैश होल्डिंग्स की समीक्षा करने और इन उच्च यील्ड्स को लॉक करने पर विचार करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Advise clients to ladder their FDs to capture current high rates while maintaining liquidity."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे लिक्विडिटी बनाए रखते हुए वर्तमान उच्च दरों का लाभ उठाने के लिए अपनी FD को लैडर (ladder) करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

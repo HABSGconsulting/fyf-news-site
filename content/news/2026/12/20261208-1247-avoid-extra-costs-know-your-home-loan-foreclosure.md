@@ -32,10 +32,6 @@ action_command_hi:  "प्रीपेमेंट क्लॉज के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are considering prepaying your home loan, let's review your current interest rate and foreclosure terms to ensure it makes financial sense."
-advisor_talking_point_hi: "यदि आप अपने होम लोन का प्रीपेमेंट करने पर विचार कर रहे हैं, तो आइए आपके वर्तमान इंटरेस्ट रेट और फोरक्लोजर शर्तों की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह आर्थिक रूप से सही निर्णय है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' debt structure and advise on whether to use surplus cash for loan repayment or investment."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के डेट स्ट्रक्चर की समीक्षा करने और उन्हें यह सलाह देने के लिए करें कि सरप्लस कैश का उपयोग लोन चुकाने में करना चाहिए या निवेश में।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

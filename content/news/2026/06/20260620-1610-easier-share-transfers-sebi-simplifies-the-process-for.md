@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has simplified the transmission process for legal heirs. It is a good time to ensure your nomination records are current across all your investments."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI ने कानूनी उत्तराधिकारियों के लिए निवेश ट्रांसफर की प्रक्रिया को सरल बना दिया है। यह सुनिश्चित करने का सही समय है कि आपके सभी निवेशों में नॉमिनी का विवरण अपडेटेड है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Nomination Audit' for your clients, strengthening your role as a holistic wealth manager."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'नॉमिनी ऑडिट' करने के अवसर के रूप में उपयोग करें, जिससे एक होलिस्टिक वेल्थ मैनेजर के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने Form 16, AIS और TIS दस्तावे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a friendly reminder that the ITR filing deadline is approaching on 31 July. Please ensure your documents are ready to avoid any last-minute stress."
-advisor_talking_point_hi: "एक छोटा सा रिमाइंडर कि ITR फाइलिंग की डेडलाइन 31 जुलाई है। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि आखिरी समय में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer assistance with tax documentation or to review the client's overall tax efficiency for the year."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को टैक्स डॉक्यूमेंटेशन में सहायता देने या साल के लिए उनकी कुल टैक्स दक्षता की समीक्षा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

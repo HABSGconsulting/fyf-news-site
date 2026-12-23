@@ -34,10 +34,6 @@ action_command_hi:  "कोई भी नया SIP या lump sum ट्रा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that international mutual fund investment windows are shifting again. If you have been looking to add global exposure, please check with me before placing an order as limits are highly dynamic."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि international mutual fund में निवेश के अवसर फिर से बदल रहे हैं। यदि आप अपने portfolio में global exposure जोड़ना चाहते हैं, तो कृपया कोई भी ऑर्डर देने से पहले मुझसे संपर्क करें क्योंकि निवेश की सीमाएं लगातार बदलती रहती हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's global asset allocation and explain the regulatory reasons behind these intermittent investment caps."
-advisor_opportunity_hi:   "इसे क्लाइंट के global asset allocation की समीक्षा करने और इन निवेश सीमाओं के पीछे के विनियामक कारणों को समझाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

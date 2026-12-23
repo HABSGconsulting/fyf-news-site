@@ -33,10 +33,6 @@ action_command_hi:  "शुल्क से बचने के लिए दू
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a heads-up that SBI is introducing a 1% fee on high-value fuel and transport spends from December. Please review your card usage to avoid these extra charges."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि SBI दिसंबर से फ्यूल और ट्रांसपोर्ट के बड़े ट्रांजेक्शन पर 1% का शुल्क लगा रहा है। कृपया इन अतिरिक्त शुल्कों से बचने के लिए अपने कार्ड के उपयोग की समीक्षा करें।"
-advisor_opportunity_en:   "Advise business owners to switch to corporate cards or alternate payment modes for high-value operational expenses to save on these fees."
-advisor_opportunity_hi:   "बिजनेस ओनर्स को सलाह दें कि वे अपने बड़े ऑपरेशनल खर्चों के लिए कॉर्पोरेट कार्ड या अन्य पेमेंट मोड का उपयोग करें ताकि इन शुल्कों से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

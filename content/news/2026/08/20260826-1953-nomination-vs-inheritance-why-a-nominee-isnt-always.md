@@ -34,10 +34,6 @@ action_command_hi:  "एक औपचारिक Will तैयार करे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed we haven't discussed your estate planning recently. It's important to clarify that while nominations are in place, a Will is essential to avoid future disputes among legal heirs."
-advisor_talking_point_hi: "मैंने गौर किया कि हमने हाल ही में आपकी एस्टेट प्लानिंग पर चर्चा नहीं की है। यह स्पष्ट करना महत्वपूर्ण है कि हालांकि नॉमिनेशन मौजूद हैं, लेकिन कानूनी वारिसों के बीच भविष्य के विवादों से बचने के लिए एक Will बनाना आवश्यक है।"
-advisor_opportunity_en:   "Use this to initiate a conversation about comprehensive estate planning and offer to connect clients with legal experts for drafting a Will."
-advisor_opportunity_hi:   "इसका उपयोग व्यापक एस्टेट प्लानिंग के बारे में बातचीत शुरू करने के लिए करें और क्लाइंट्स को Will तैयार करने के लिए कानूनी विशेषज्ञों से जुड़ने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

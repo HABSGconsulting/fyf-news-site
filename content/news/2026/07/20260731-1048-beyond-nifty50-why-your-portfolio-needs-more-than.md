@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that profit growth is broadening beyond the Nifty50. It is a good time to review your portfolio to ensure we have sufficient exposure to mid-cap opportunities."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि मुनाफा कमाने वाली कंपनियों का दायरा Nifty50 से बाहर निकलकर बढ़ रहा है। यह अपने पोर्टफोलियो की समीक्षा करने का सही समय है ताकि हम मिड-कैप अवसरों का लाभ उठा सकें।"
-advisor_opportunity_en:   "Use this data to justify rebalancing portfolios towards multi-cap or mid-cap funds for better long-term performance."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स के पोर्टफोलियो को बेहतर लॉन्ग-टर्म प्रदर्शन के लिए मल्टी-कैप या मिड-कैप फंड्स में रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

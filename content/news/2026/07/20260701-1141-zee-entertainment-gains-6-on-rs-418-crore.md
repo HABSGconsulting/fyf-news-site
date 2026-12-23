@@ -33,10 +33,6 @@ action_command_hi:  "अपने मीडिया सेक्टर के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the positive development for Zee Entertainment regarding the recent FDI approval. It is a sign of renewed institutional interest in the media space."
-advisor_talking_point_hi: "मैं Zee Entertainment के लिए हालिया FDI मंजूरी के सकारात्मक घटनाक्रम के बारे में बताना चाहता था। यह मीडिया सेक्टर में संस्थागत निवेशकों की बढ़ती रुचि का संकेत है।"
-advisor_opportunity_en:   "Use this news to discuss the importance of institutional backing in volatile sectors with your clients."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ अस्थिर क्षेत्रों में संस्थागत समर्थन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

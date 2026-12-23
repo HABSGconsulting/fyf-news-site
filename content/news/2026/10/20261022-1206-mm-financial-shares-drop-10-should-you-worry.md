@@ -33,10 +33,6 @@ action_command_hi:  "अपने इन्वेस्टमेंट थीस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the volatility in M&M Financial today. While profit growth is strong, the market is reacting to rising funding costs and asset quality concerns, so we should monitor this closely."
-advisor_talking_point_hi: "मैं आज M&M Financial में आई गिरावट के बारे में बताना चाहता था। हालांकि प्रॉफिट ग्रोथ अच्छी है, लेकिन मार्केट फंडिंग कॉस्ट और एसेट क्वालिटी को लेकर सतर्क है, इसलिए हमें इस पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this volatility to discuss portfolio diversification and rebalancing for clients heavily exposed to NBFCs."
-advisor_opportunity_hi:   "इस उतार-चढ़ाव का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और रीबैलेंसिंग पर चर्चा करने के लिए करें, जिनका NBFCs में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

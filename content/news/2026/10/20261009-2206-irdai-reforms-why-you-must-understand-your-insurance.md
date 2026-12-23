@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा इंश्योरें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Irdai is pushing for more transparency in insurance. It’s a great time to audit your current insurance covers to ensure they align with your actual needs."
-advisor_talking_point_hi: "Irdai इंश्योरेंस में अधिक पारदर्शिता लाने पर जोर दे रहा है। यह आपके वर्तमान इंश्योरेंस कवर की जांच करने का एक अच्छा समय है ताकि यह सुनिश्चित हो सके कि वे आपकी वास्तविक जरूरतों के अनुरूप हैं।"
-advisor_opportunity_en:   "Offer an 'Insurance Audit' service to clients to review their existing policies for gaps and unnecessary costs."
-advisor_opportunity_hi:   "ग्राहकों को 'इंश्योरेंस ऑडिट' सेवा प्रदान करें ताकि उनकी मौजूदा पॉलिसियों में कमियों और अनावश्यक खर्चों की समीक्षा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

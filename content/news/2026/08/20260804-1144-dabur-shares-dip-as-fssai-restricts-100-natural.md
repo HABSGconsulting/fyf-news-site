@@ -31,10 +31,6 @@ action_command_hi:  "अपने पोर्टफोलियो में FM
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent FSSAI ruling on FMCG product claims. While this creates short-term volatility for companies like Dabur, it is a standard regulatory compliance check."
-advisor_talking_point_hi: "मैं आपको FMCG उत्पादों के दावों पर FSSAI के हालिया फैसले के बारे में बताना चाहता था। हालांकि इससे डाबर जैसी कंपनियों में शॉर्ट-टर्म अस्थिरता आ सकती है, लेकिन यह एक सामान्य नियामक अनुपालन प्रक्रिया है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of ESG and regulatory risk assessment in your client's equity portfolio."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के इक्विटी पोर्टफोलियो में ESG और नियामक जोखिम मूल्यांकन के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

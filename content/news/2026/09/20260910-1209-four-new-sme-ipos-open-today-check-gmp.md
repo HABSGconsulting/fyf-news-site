@@ -33,10 +33,6 @@ action_command_hi:  "SME इश्यूज में निवेश करन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Several SME IPOs have opened today. If you are considering these, let's review your portfolio allocation to ensure you aren't over-exposed to high-risk SME stocks."
-advisor_talking_point_hi: "आज कई SME IPO खुले हैं। यदि आप इनमें निवेश करने पर विचार कर रहे हैं, तो आइए अपने पोर्टफोलियो एलोकेशन की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आप हाई-रिस्क SME स्टॉक्स में ओवर-एक्सपोज़्ड न हों।"
-advisor_opportunity_en:   "Discuss the speculative nature of SME IPOs to build trust and demonstrate your risk-management expertise."
-advisor_opportunity_hi:   "विश्वास बनाने और अपनी रिस्क-मैनेजमेंट विशेषज्ञता प्रदर्शित करने के लिए SME IPO की सट्टा प्रकृति पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

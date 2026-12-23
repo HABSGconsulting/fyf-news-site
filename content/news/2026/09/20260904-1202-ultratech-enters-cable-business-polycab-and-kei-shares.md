@@ -33,10 +33,6 @@ action_command_hi:  "केबल सेक्टर के शेयरों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent entry of UltraTech into the wires and cables space. While this creates short-term noise, we should focus on the long-term competitive moat of our existing holdings."
-advisor_talking_point_hi: "मैं आपको वायर और केबल क्षेत्र में UltraTech के हालिया प्रवेश के बारे में बताना चाहता हूँ। हालाँकि इससे अल्पकालिक शोर पैदा हो रहा है, हमें अपनी मौजूदा होल्डिंग्स की दीर्घकालिक प्रतिस्पर्धात्मक मजबूती पर ध्यान देना चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to review portfolio concentration in the manufacturing sector and discuss diversification strategies."
-advisor_opportunity_hi:   "इसका उपयोग मैन्युफैक्चरिंग सेक्टर में पोर्टफोलियो एकाग्रता की समीक्षा करने और विविधीकरण रणनीतियों पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

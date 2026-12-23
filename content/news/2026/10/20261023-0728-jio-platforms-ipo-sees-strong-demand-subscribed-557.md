@@ -33,10 +33,6 @@ action_command_hi:  "फैसला लेने से पहले केव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Jio Platforms IPO is seeing significant traction. While the subscription numbers are strong, remember that IPOs should be evaluated based on your long-term financial goals."
-advisor_talking_point_hi: "Jio Platforms IPO में काफी हलचल है। हालांकि सब्सक्रिप्शन के आंकड़े मजबूत हैं, लेकिन याद रखें कि IPO का मूल्यांकन आपके लॉन्ग-टर्म वित्तीय लक्ष्यों के आधार पर किया जाना चाहिए।"
-advisor_opportunity_en:   "Educate clients on the difference between 'listing gains' and 'long-term value' to prevent impulsive FOMO-driven investment decisions."
-advisor_opportunity_hi:   "क्लाइंट्स को 'लिस्टिंग गेन्स' और 'लॉन्ग-टर्म वैल्यू' के बीच के अंतर के बारे में शिक्षित करें ताकि वे FOMO के कारण जल्दबाजी में निवेश का फैसला न लें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने InvIT पोर्टफोलियो की
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI has reduced the cooling-off period for private InvITs to 8 weeks, which should improve liquidity management for these assets. This is a positive step for investors looking for more flexibility in their alternative investment holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने प्राइवेट InvITs के लिए कूलिंग-ऑफ अवधि को घटाकर 8 सप्ताह कर दिया है, जिससे इन एसेट्स की लिक्विडिटी मैनेजमेंट में सुधार होगा। यह उन निवेशकों के लिए एक सकारात्मक कदम है जो अपने अल्टरनेटिव इन्वेस्टमेंट होल्डिंग्स में अधिक फ्लेक्सिबिलिटी चाहते हैं।"
-advisor_opportunity_en:   "Use this update to discuss liquidity management with HNI clients currently holding private InvITs and assess if their exit strategy needs adjustment."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स के साथ लिक्विडिटी मैनेजमेंट पर चर्चा करने के लिए करें जो वर्तमान में प्राइवेट InvITs रखते हैं, और देखें कि क्या उनकी एग्जिट स्ट्रैटेजी में बदलाव की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

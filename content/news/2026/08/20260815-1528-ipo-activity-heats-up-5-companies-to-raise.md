@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी IPO में आवेदन करन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that we have a busy week ahead for IPOs. If you are considering any of these, let's review the fundamentals together before you apply."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि अगले हफ्ते कई IPO आ रहे हैं। यदि आप इनमें से किसी में निवेश करने की सोच रहे हैं, तो आवेदन करने से पहले आइए हम साथ में इनके फंडामेंटल्स की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on the difference between listing gains and long-term value creation."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को लिस्टिंग गेन्स और लॉन्ग-टर्म वैल्यू क्रिएशन के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

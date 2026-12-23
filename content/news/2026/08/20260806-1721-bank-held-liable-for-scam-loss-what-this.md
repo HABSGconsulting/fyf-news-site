@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी संदिग्ध ट्रां�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ruling regarding bank liability in fraud cases. It reinforces the importance of reporting any suspicious activity to your bank immediately to protect your rights."
-advisor_talking_point_hi: "मैं आपको फ्रॉड मामलों में बैंक की जिम्मेदारी पर आए इस हालिया फैसले के बारे में बताना चाहता था। यह इस बात पर जोर देता है कि अपने अधिकारों की रक्षा के लिए किसी भी संदिग्ध गतिविधि की सूचना तुरंत बैंक को देना कितना जरूरी है।"
-advisor_opportunity_en:   "Use this to discuss cybersecurity best practices with your clients, reinforcing your role as a trusted advisor who keeps them informed on financial safety."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ साइबर सुरक्षा के सर्वोत्तम तरीकों पर चर्चा करने के लिए करें, और एक भरोसेमंद सलाहकार के रूप में अपनी भूमिका को मजबूत करें जो उन्हें वित्तीय सुरक्षा के बारे में सूचित रखता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

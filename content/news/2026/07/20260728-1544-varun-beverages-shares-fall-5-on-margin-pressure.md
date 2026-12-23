@@ -33,10 +33,6 @@ action_command_hi:  "आने वाली तिमाहियों मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Varun Beverages is seeing temporary margin pressure due to the Twizza acquisition. It's a classic case of short-term pain for long-term integration benefits."
-advisor_talking_point_hi: "Varun Beverages में Twizza अधिग्रहण के कारण अस्थायी मार्जिन दबाव दिख रहा है। यह दीर्घकालिक एकीकरण लाभों के लिए अल्पकालिक दर्द का एक क्लासिक मामला है।"
-advisor_opportunity_en:   "Use this to explain the impact of inorganic growth on margins to clients holding consumer stocks."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को यह समझाने के लिए करें कि कैसे अकार्बनिक विकास (inorganic growth) मार्जिन को प्रभावित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

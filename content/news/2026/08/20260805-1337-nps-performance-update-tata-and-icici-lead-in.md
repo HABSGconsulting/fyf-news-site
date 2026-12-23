@@ -33,10 +33,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've reviewed the latest NPS performance data. While your current fund is performing well, it's a good time to ensure it aligns with your long-term retirement goals."
-advisor_talking_point_hi: "मैंने नवीनतम NPS प्रदर्शन डेटा की समीक्षा की है। हालांकि आपका मौजूदा फंड अच्छा प्रदर्शन कर रहा है, लेकिन यह सुनिश्चित करने का सही समय है कि यह आपके लॉन्ग-टर्म रिटायरमेंट लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this data to offer a comprehensive NPS portfolio review for your clients, potentially switching managers if underperformance is persistent."
-advisor_opportunity_hi:   "इस डेटा का उपयोग अपने क्लाइंट्स के लिए एक व्यापक NPS पोर्टफोलियो समीक्षा की पेशकश करने के लिए करें, और यदि प्रदर्शन लगातार खराब है तो मैनेजर बदलने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

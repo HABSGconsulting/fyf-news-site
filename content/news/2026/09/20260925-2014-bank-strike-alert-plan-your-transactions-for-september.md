@@ -33,10 +33,6 @@ action_command_hi:  "चेक क्लियरिंग या नकद ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that bank branches will be closed from Sept 28-30 due to a strike. Please ensure any urgent cheque payments or cash requirements are handled by the 27th."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि हड़ताल के कारण 28-30 सितंबर तक बैंक शाखाएं बंद रहेंगी। कृपया सुनिश्चित करें कि कोई भी जरूरी चेक भुगतान या नकद संबंधी काम 27 तारीख तक पूरे हो जाएं।"
-advisor_opportunity_en:   "Use this as a reminder to encourage clients to shift to digital banking channels for future convenience."
-advisor_opportunity_hi:   "इसे एक रिमाइंडर के रूप में उपयोग करें और ग्राहकों को भविष्य की सुविधा के लिए डिजिटल बैंकिंग चैनलों पर शिफ्ट होने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

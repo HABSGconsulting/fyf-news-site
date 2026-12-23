@@ -33,10 +33,6 @@ action_command_hi:  "शॉर्ट-टर्म प्राइस वोल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Reliance's profit growth is a positive sign for the broader market sentiment."
-advisor_talking_point_hi: "Reliance के मुनाफे में वृद्धि व्यापक बाजार धारणा के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Discuss the impact of index heavyweights on client portfolios during your next review meeting."
-advisor_opportunity_hi:   "अपनी अगली समीक्षा बैठक के दौरान क्लाइंट के पोर्टफोलियो पर इंडेक्स हैवीवेट्स के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent market dip following the RBI policy announcement. It is a good time to review your portfolio to ensure your risk exposure remains aligned with your long-term goals."
-advisor_talking_point_hi: "RBI की पॉलिसी घोषणा के बाद बाजार में आई गिरावट पर मैं आपका ध्यान आकर्षित करना चाहता हूँ। यह अपने पोर्टफोलियो की समीक्षा करने का सही समय है ताकि यह सुनिश्चित हो सके कि आपका रिस्क एक्सपोजर आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss rebalancing portfolios for clients who have become overweight in equities."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रीबैलेंस करने के लिए करें जिनका इक्विटी एक्सपोजर बहुत अधिक हो गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

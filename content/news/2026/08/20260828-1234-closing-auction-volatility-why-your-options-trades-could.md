@@ -33,10 +33,6 @@ action_command_hi:  "Closing auction के दौरान market orders दे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the extreme volatility observed during the new closing auction system. Please be cautious with your end-of-day positions to avoid unexpected losses."
-advisor_talking_point_hi: "मैं आपको नए closing auction सिस्टम के दौरान देखी गई भारी अस्थिरता के बारे में सचेत करना चाहता था। कृपया अपने end-of-day पोजीशंस को लेकर सावधान रहें ताकि किसी भी अप्रत्याशित नुकसान से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and the importance of limit orders with your active trading clients."
-advisor_opportunity_hi:   "अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और limit orders के महत्व पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

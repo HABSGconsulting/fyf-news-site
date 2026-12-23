@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a common issue with credit card autopay settings. Please ensure your payments are set to 'Total Amount Due' to avoid unnecessary interest costs."
-advisor_talking_point_hi: "मैं क्रेडिट कार्ड ऑटोपे सेटिंग्स के साथ एक आम समस्या की ओर ध्यान दिलाना चाहता था। कृपया सुनिश्चित करें कि आपका पेमेंट 'टोटल अमाउंट ड्यू' पर सेट है ताकि अनावश्यक ब्याज से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' overall debt management and credit health."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के ओवरऑल डेट मैनेजमेंट और क्रेडिट हेल्थ की समीक्षा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

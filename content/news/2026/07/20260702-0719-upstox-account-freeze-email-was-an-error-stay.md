@@ -33,10 +33,6 @@ action_command_hi:  "जल्दबाजी में कोई भी फै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the recent confusion regarding Upstox account alerts. Please rest assured that your funds and securities are safe, and always reach out to me before reacting to such emails."
-advisor_talking_point_hi: "मैंने Upstox अकाउंट अलर्ट्स को लेकर हालिया भ्रम देखा है। कृपया निश्चिंत रहें कि आपके फंड्स और सिक्योरिटीज सुरक्षित हैं, और ऐसे ईमेल पर प्रतिक्रिया देने से पहले हमेशा मुझसे संपर्क करें।"
-advisor_opportunity_en:   "Reinforce your role as a trusted advisor by helping clients navigate technical panic and avoid impulsive trading."
-advisor_opportunity_hi:   "क्लाइंट्स को तकनीकी घबराहट से निपटने और जल्दबाजी में ट्रेडिंग से बचने में मदद करके एक भरोसेमंद सलाहकार के रूप में अपनी भूमिका को मजबूत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

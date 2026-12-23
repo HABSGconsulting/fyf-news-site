@@ -32,10 +32,6 @@ action_command_hi:  "सब्सक्रिप्शन के लिए ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "ARCIL has successfully completed its anchor round, showing institutional interest ahead of the public issue opening on September 9."
-advisor_talking_point_hi: "ARCIL ने अपना एंकर राउंड सफलतापूर्वक पूरा कर लिया है, जो 9 सितंबर को खुलने वाले पब्लिक इश्यू से पहले संस्थागत रुचि को दर्शाता है।"
-advisor_opportunity_en:   "Discuss the role of Asset Reconstruction Companies in the financial ecosystem when clients ask about this IPO."
-advisor_opportunity_hi:   "जब क्लाइंट इस IPO के बारे में पूछें, तो उन्हें वित्तीय इकोसिस्टम में एसेट रिकंस्ट्रक्शन कंपनियों की भूमिका के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

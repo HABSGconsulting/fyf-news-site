@@ -33,10 +33,6 @@ action_command_hi:  "इस NFO में निवेश करने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "HDFC has launched a new Long-Short fund. It's a niche strategy, so let's discuss if this fits your current portfolio's risk appetite before you consider it."
-advisor_talking_point_hi: "HDFC ने एक नया Long-Short फंड लॉन्च किया है। यह एक विशेष रणनीति है, इसलिए निवेश करने से पहले आइए चर्चा करें कि क्या यह आपके पोर्टफोलियो के रिस्क प्रोफाइल के लिए सही है।"
-advisor_opportunity_en:   "Use this launch to educate HNI clients on how long-short strategies can help manage volatility in mid and small-cap portfolios."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग HNI क्लाइंट्स को यह समझाने के लिए करें कि कैसे लॉन्ग-शॉर्ट रणनीतियां मिड और स्मॉल-कैप पोर्टफोलियो में उतार-चढ़ाव को मैनेज करने में मदद कर सकती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

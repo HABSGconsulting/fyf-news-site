@@ -32,10 +32,6 @@ action_command_hi:  "अपने loan statement की जांच करे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the recent 50 bps repo rate hike will likely increase your home loan EMI. Let's review your current loan structure to see if a partial prepayment or tenure adjustment makes sense for your cash flow."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि RBI द्वारा 50 bps की repo rate बढ़ोतरी से आपकी home loan EMI बढ़ सकती है। आइए आपके loan structure की समीक्षा करें ताकि यह देख सकें कि क्या partial prepayment या tenure adjustment आपके लिए सही विकल्प है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss debt management with clients. Proactively reach out to clients with high-interest debt to discuss refinancing or consolidation."
-advisor_opportunity_hi:   "इसे ग्राहकों के साथ debt management पर चर्चा करने के अवसर के रूप में उपयोग करें। अधिक ब्याज वाले कर्ज वाले ग्राहकों से संपर्क करें और refinancing या consolidation पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

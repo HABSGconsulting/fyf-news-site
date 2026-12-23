@@ -33,10 +33,6 @@ action_command_hi:  "शादी या विशिष्ट अवसरो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a quick note on tax planning regarding gifts. There are specific ways to structure them to ensure you remain tax-efficient."
-advisor_talking_point_hi: "मैं उपहारों के संबंध में टैक्स प्लानिंग पर एक छोटा सा नोट साझा करना चाहता हूँ। इन्हें स्ट्रक्चर करने के कुछ विशिष्ट तरीके हैं ताकि आप टैक्स-कुशल बने रहें।"
-advisor_opportunity_en:   "Use this to initiate a broader tax-planning conversation with clients, especially during wedding seasons or estate planning discussions."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ व्यापक टैक्स-प्लानिंग चर्चा शुरू करने के लिए करें, विशेष रूप से शादी के सीजन या एस्टेट प्लानिंग के दौरान।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

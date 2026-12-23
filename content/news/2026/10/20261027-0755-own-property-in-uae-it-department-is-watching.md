@@ -34,10 +34,6 @@ action_command_hi:  "अपने ITR फाइलिंग की जांच 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I am reaching out to ensure your foreign asset disclosures are up to date, especially given the I-T department's current focus on UAE properties. Let's verify your records before the December 31 deadline."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करने के लिए संपर्क कर रहा हूँ कि आपके विदेशी संपत्ति डिस्क्लोजर अपडेटेड हैं, विशेष रूप से UAE संपत्तियों पर I-T विभाग के वर्तमान फोकस को देखते हुए। आइए 31 दिसंबर की समय सीमा से पहले अपने रिकॉर्ड की पुष्टि करें।"
-advisor_opportunity_en:   "Use this to offer a comprehensive tax compliance audit for HNI clients and strengthen your role as a trusted wealth advisor."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के लिए व्यापक टैक्स अनुपालन ऑडिट की पेशकश करने और एक विश्वसनीय वेल्थ एडवाइजर के रूप में अपनी भूमिका को मजबूत करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

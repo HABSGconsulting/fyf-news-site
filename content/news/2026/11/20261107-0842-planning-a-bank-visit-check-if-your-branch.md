@@ -33,10 +33,6 @@ action_command_hi:  "जरूरी काम के लिए बैंक श
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that bank branches are closed today for the holiday. Please use digital banking for any urgent requirements."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आज बैंक की छुट्टी है। कृपया किसी भी जरूरी काम के लिए डिजिटल बैंकिंग का उपयोग करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to encourage clients to adopt digital banking tools for better convenience."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को बेहतर सुविधा के लिए डिजिटल बैंकिंग टूल्स अपनाने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

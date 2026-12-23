@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स अनुपालन सुनिश्च
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing a note on gold documentation. It is a good practice to ensure your family's gold assets are properly documented to avoid any future tax queries."
-advisor_talking_point_hi: "मैं गोल्ड डॉक्यूमेंटेशन पर एक नोट साझा कर रहा हूँ। भविष्य में किसी भी टैक्स संबंधी पूछताछ से बचने के लिए यह सुनिश्चित करना एक अच्छी आदत है कि आपके परिवार की गोल्ड एसेट्स के दस्तावेज सही तरीके से रखे गए हैं।"
-advisor_opportunity_en:   "Use this to initiate conversations about moving from physical gold to Sovereign Gold Bonds (SGBs) for better tax efficiency."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों के साथ फिजिकल गोल्ड से सॉवरेन गोल्ड बॉन्ड (SGB) में शिफ्ट होने और बेहतर टैक्स दक्षता पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

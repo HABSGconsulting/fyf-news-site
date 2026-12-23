@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको गलती का संदेह 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a quick reminder: if you've filed your ITR but haven't verified it yet and noticed an error, you can still discard it and file a fresh one. It's much easier than filing a revised return later."
-advisor_talking_point_hi: "एक छोटी सी याद दिलाने के लिए: यदि आपने अपना ITR फाइल कर दिया है लेकिन अभी तक वेरीफाई नहीं किया है और कोई गलती देखी है, तो आप अभी भी उसे हटाकर नया फाइल कर सकते हैं। यह बाद में रिवाइज्ड रिटर्न फाइल करने से कहीं ज्यादा आसान है।"
-advisor_opportunity_en:   "Use this to offer a 'tax health check' service to clients, ensuring their filings are accurate before the verification deadline."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को 'टैक्स हेल्थ चेक' सेवा प्रदान करने के लिए करें, ताकि यह सुनिश्चित हो सके कि वेरिफिकेशन की समय सीमा से पहले उनकी फाइलिंग सटीक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको अपने पुराने ITR 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This case highlights that transparency during tax scrutiny is your best defense against heavy penalties."
-advisor_talking_point_hi: "यह केस बताता है कि टैक्स स्क्रूटनी के दौरान पारदर्शिता बरतना ही भारी पेनल्टी से बचने का सबसे अच्छा तरीका है।"
-advisor_opportunity_en:   "Use this to encourage clients to conduct a 'tax health check' to identify and rectify any past omissions before they become a legal issue."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को 'टैक्स हेल्थ चेक' करने के लिए प्रोत्साहित करने में करें, ताकि किसी भी कानूनी समस्या से पहले पुरानी गलतियों को सुधारा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट को अपडे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the 3% DA hike now effective, you have a small surplus in your monthly cash flow. Let's discuss how to allocate this towards your financial goals."
-advisor_talking_point_hi: "DA में 3% की बढ़ोतरी अब प्रभावी हो गई है, जिससे आपकी मासिक आय में थोड़ी वृद्धि हुई है। आइए चर्चा करें कि इस अतिरिक्त राशि को आपके वित्तीय लक्ष्यों के लिए कैसे निवेश किया जाए।"
-advisor_opportunity_en:   "Proactively reach out to clients in these states to suggest increasing their SIPs by the exact amount of the DA hike."
-advisor_opportunity_hi:   "इन राज्यों के क्लाइंट्स से संपर्क करें और उन्हें DA बढ़ोतरी के बराबर राशि से अपनी SIP बढ़ाने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

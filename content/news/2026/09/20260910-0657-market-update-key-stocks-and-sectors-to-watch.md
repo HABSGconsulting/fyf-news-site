@@ -33,10 +33,6 @@ action_command_hi:  "बाजार में गिरावट के दौ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Markets are seeing some correction today. I recommend staying calm and focusing on your long-term goals rather than reacting to daily volatility."
-advisor_talking_point_hi: "बाजार में आज कुछ गिरावट देखी जा रही है। मेरी सलाह है कि आप शांत रहें और दैनिक उतार-चढ़ाव पर प्रतिक्रिया देने के बजाय अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान दें।"
-advisor_opportunity_en:   "Reach out to clients concerned about the dip to reinforce the value of their long-term asset allocation."
-advisor_opportunity_hi:   "गिरावट को लेकर चिंतित क्लाइंट्स से संपर्क करें और उनके लॉन्ग-टर्म एसेट एलोकेशन के महत्व को दोहराएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

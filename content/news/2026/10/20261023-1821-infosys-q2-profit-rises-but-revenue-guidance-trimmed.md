@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Infosys has lowered its revenue guidance. While profits are steady, we should monitor the IT sector's growth trajectory in your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Infosys ने अपना रेवेन्यू गाइडेंस कम कर दिया है। हालांकि मुनाफा स्थिर है, हमें आपके पोर्टफोलियो में IT सेक्टर की ग्रोथ पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance IT-heavy portfolios toward more defensive sectors if the client is risk-averse."
-advisor_opportunity_hi:   "यदि क्लाइंट रिस्क-एवर्स है, तो इस अवसर का उपयोग IT-हेवी पोर्टफोलियो को अधिक डिफेंसिव सेक्टर की ओर रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

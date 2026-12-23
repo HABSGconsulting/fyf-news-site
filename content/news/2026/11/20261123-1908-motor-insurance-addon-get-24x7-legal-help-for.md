@@ -33,10 +33,6 @@ action_command_hi:  "अपनी वर्तमान मोटर इंश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that some motor insurance providers are now offering 24x7 legal assistance add-ons. It's a useful feature to consider for your next policy renewal."
-advisor_talking_point_hi: "मैं साझा करना चाहता हूँ कि कुछ मोटर इंश्योरेंस प्रदाता अब 24x7 कानूनी सहायता ऐड-ऑन की पेशकश कर रहे हैं। अपने अगले पॉलिसी रिन्यूअल के समय इस पर विचार करना एक उपयोगी फीचर हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate a general review of your clients' insurance portfolios, ensuring they have adequate coverage beyond just the mandatory third-party cover."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के इंश्योरेंस पोर्टफोलियो की सामान्य समीक्षा शुरू करने के लिए करें, यह सुनिश्चित करते हुए कि उनके पास अनिवार्य थर्ड-पार्टी कवर से परे पर्याप्त कवरेज है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

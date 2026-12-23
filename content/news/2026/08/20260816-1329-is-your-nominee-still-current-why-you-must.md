@@ -36,10 +36,6 @@ action_command_hi:  "अपने ऑनलाइन पोर्टल्स �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to review your nominee details across your mutual fund and bank accounts. It is a simple step that ensures your family faces no legal hurdles in the future."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप अपने mutual fund और बैंक अकाउंट्स में नॉमिनी विवरण की समीक्षा कर लें। यह एक छोटा सा कदम है जो यह सुनिश्चित करता है कि भविष्य में आपके परिवार को किसी भी कानूनी परेशानी का सामना न करना पड़े।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Financial Health Check' service to your clients, helping them organize their documentation and succession planning."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को 'Financial Health Check' सेवा प्रदान करने के एक अवसर के रूप में उपयोग करें, जिससे उन्हें अपने डॉक्यूमेंटेशन और सक्सेशन प्लानिंग को व्यवस्थित करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

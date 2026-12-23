@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Sigma Advanced Systems' new NATO order is a major milestone; it highlights the growing global demand for Indian defence manufacturing."
-advisor_talking_point_hi: "Sigma Advanced Systems का नया NATO ऑर्डर एक बड़ा मील का पत्थर है; यह भारतीय डिफेंस मैन्युफैक्चरिंग के लिए बढ़ती वैश्विक मांग को दर्शाता है।"
-advisor_opportunity_en:   "Discuss the 'Make in India' defence theme with clients looking for long-term growth opportunities in the manufacturing sector."
-advisor_opportunity_hi:   "मैन्युफैक्चरिंग सेक्टर में लॉन्ग टर्म ग्रोथ के अवसरों की तलाश कर रहे क्लाइंट्स के साथ 'मेक इन इंडिया' डिफेंस थीम पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

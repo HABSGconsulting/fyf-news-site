@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा निवेश को ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government is planning to bring digital gold under formal regulation. This is a positive step for transparency and security in your portfolio."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार डिजिटल गोल्ड को औपचारिक विनियमन के दायरे में लाने की योजना बना रही है। यह आपके पोर्टफोलियो में पारदर्शिता और सुरक्षा के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of regulated assets versus unregulated digital products with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ विनियमित संपत्तियों बनाम अनियमित डिजिटल उत्पादों के महत्व पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

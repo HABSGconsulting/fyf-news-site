@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा पोर्टफोलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new SEBI proposal for an MF-only PMS with a ₹25 lakh entry. It's a potential game-changer for clients who want professional management without the complexity of direct equity PMS."
-advisor_talking_point_hi: "मैं आपको SEBI के नए MF-only PMS प्रस्ताव के बारे में बताना चाहता था, जिसमें ₹25 लाख की एंट्री लिमिट है। यह उन क्लाइंट्स के लिए एक अच्छा विकल्प हो सकता है जो डायरेक्ट इक्विटी PMS की जटिलता के बिना प्रोफेशनल मैनेजमेंट चाहते हैं।"
-advisor_opportunity_en:   "Use this as a conversation starter with HNI clients currently holding large mutual fund portfolios to discuss the benefits of professional oversight once the framework is finalized."
-advisor_opportunity_hi:   "इसे उन HNI क्लाइंट्स के साथ चर्चा शुरू करने के लिए उपयोग करें जिनके पास बड़े mutual fund पोर्टफोलियो हैं, ताकि फ्रेमवर्क फाइनल होने पर प्रोफेशनल ओवरसाइट के लाभों पर बात की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

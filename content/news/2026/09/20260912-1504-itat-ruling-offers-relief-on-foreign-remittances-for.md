@@ -34,10 +34,6 @@ action_command_hi:  "अपने सभी विदेशी रेमिट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding foreign remittances, which underscores the importance of keeping clear documentation for all cross-border transfers. Please ensure your records are updated to avoid any unnecessary scrutiny from the tax department."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले की ओर आपका ध्यान आकर्षित करना चाहता हूँ, जो विदेशी रेमिटेंस के लिए स्पष्ट दस्तावेज रखने की महत्ता को दर्शाता है। कृपया सुनिश्चित करें कि आपके सभी रिकॉर्ड अपडेटेड हैं ताकि टैक्स विभाग की ओर से किसी भी अनावश्यक जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this case to advise NRI clients on the importance of maintaining a 'Remittance File' containing FIRC and bank statements to ensure seamless tax compliance."
-advisor_opportunity_hi:   "इस मामले का उपयोग NRI क्लाइंट्स को FIRC और बैंक स्टेटमेंट के साथ एक 'रेमिटेंस फाइल' बनाए रखने की सलाह देने के लिए करें, ताकि टैक्स कंप्लायंस में कोई समस्या न आए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

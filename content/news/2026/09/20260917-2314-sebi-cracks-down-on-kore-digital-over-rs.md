@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI order against Kore Digital. If you hold this stock, we should discuss the implications of the forensic audit and the current regulatory restrictions."
-advisor_talking_point_hi: "मैं आपको Kore Digital के खिलाफ हाल ही में आए SEBI के आदेश के बारे में सूचित करना चाहता था। यदि आपके पास यह स्टॉक है, तो हमें फॉरेंसिक ऑडिट और नियामक प्रतिबंधों के प्रभावों पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as a case study to emphasize the importance of corporate governance checks and forensic analysis in small-cap portfolio construction."
-advisor_opportunity_hi:   "इसे एक केस स्टडी के रूप में उपयोग करें ताकि स्मॉल-कैप पोर्टफोलियो बनाते समय कॉर्पोरेट गवर्नेंस की जांच और फॉरेंसिक विश्लेषण के महत्व पर जोर दिया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

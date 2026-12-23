@@ -34,10 +34,6 @@ action_command_hi:  "अपनी जेब से होने वाले व
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a quick note on health insurance. Many clients overlook sub-limits and room-rent caps; it's a good time to review your policy to avoid surprises during a claim."
-advisor_talking_point_hi: "मैं हेल्थ इंश्योरेंस पर एक छोटी सी बात साझा करना चाहता था। कई क्लाइंट्स सब-लिमिट और रूम-रेंट कैप को नजरअंदाज कर देते हैं; क्लेम के समय किसी भी आश्चर्य से बचने के लिए अपनी पॉलिसी की समीक्षा करना एक अच्छा विचार है।"
-advisor_opportunity_en:   "Offer a 'Policy Audit' service to your clients to help them identify gaps in their current health insurance coverage."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को 'पॉलिसी ऑडिट' सेवा प्रदान करें ताकि उन्हें उनके वर्तमान हेल्थ इंश्योरेंस कवरेज में कमियों को पहचानने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

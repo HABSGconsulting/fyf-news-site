@@ -34,10 +34,6 @@ action_command_hi:  "अपनी अगली काउंटर टिकट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that starting October 2026, travel insurance will be mandatory for all train tickets booked at station counters. It is a positive step toward ensuring passenger safety."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि अक्टूबर 2026 से स्टेशन काउंटर पर बुक किए गए सभी ट्रेन टिकटों के लिए यात्रा बीमा अनिवार्य होगा। यह यात्रियों की सुरक्षा सुनिश्चित करने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to initiate conversations about the importance of adequate insurance coverage, even for small-ticket items, to build trust with clients."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग ग्राहकों के साथ विश्वास बनाने के लिए करें और उन्हें छोटी-छोटी चीजों के लिए भी पर्याप्त बीमा कवरेज के महत्व के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Sona Comstar's strong Q2 results confirm the growth trend in the EV space; it's a good time to review if your portfolio's auto-ancillary exposure needs adjustment."
-advisor_talking_point_hi: "Sona Comstar के मजबूत Q2 नतीजे EV स्पेस में ग्रोथ ट्रेंड की पुष्टि करते हैं; यह समीक्षा करने का अच्छा समय है कि क्या आपके पोर्टफोलियो के ऑटो-एंसिलरी एक्सपोजर में किसी बदलाव की जरूरत है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss the long-term potential of the EV supply chain with clients interested in thematic equity exposure."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ EV सप्लाई चेन की लॉन्ग टर्म क्षमता पर चर्चा करने के लिए करें जो थीमेटिक इक्विटी एक्सपोजर में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

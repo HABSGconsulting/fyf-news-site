@@ -33,10 +33,6 @@ action_command_hi:  "यह आकलन करें कि क्या कं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Apollo Hospitals delivered strong Q1 numbers. It confirms the sector's resilience and supports our long-term view on the stock."
-advisor_talking_point_hi: "Apollo Hospitals ने शानदार Q1 नतीजे पेश किए हैं। यह सेक्टर की मजबूती की पुष्टि करता है और स्टॉक पर हमारे लॉन्ग-टर्म नजरिए का समर्थन करता है।"
-advisor_opportunity_en:   "Use this to reinforce the importance of holding quality healthcare stocks during market volatility."
-advisor_opportunity_hi:   "बाजार की अस्थिरता के दौरान क्वालिटी हेल्थकेयर स्टॉक्स को होल्ड करने के महत्व को समझाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

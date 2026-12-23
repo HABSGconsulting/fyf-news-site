@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान बॉन्ड पो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The RBI has streamlined rules for government securities. I am reviewing how these changes to settlement timelines affect your current bond holdings."
-advisor_talking_point_hi: "RBI ने सरकारी प्रतिभूतियों के लिए नियमों को सरल बनाया है। मैं यह देख रहा हूँ कि सेटलमेंट समयसीमा में हुए ये बदलाव आपके वर्तमान बॉन्ड होल्डिंग्स को कैसे प्रभावित करेंगे।"
-advisor_opportunity_en:   "Position yourself as an expert by explaining these regulatory nuances to clients who are shifting from FDs to G-Secs for safety."
-advisor_opportunity_hi:   "सुरक्षा के लिए FD से G-Secs की ओर रुख करने वाले ग्राहकों को इन विनियामक बारीकियों को समझाकर अपनी विशेषज्ञता प्रदर्शित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

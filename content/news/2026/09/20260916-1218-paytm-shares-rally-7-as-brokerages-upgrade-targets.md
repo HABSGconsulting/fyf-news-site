@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप इस स्टॉक में सक्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent brokerage upgrades for Paytm following the new UPI charge structure. It’s a positive development for the stock, but keep an eye on volatility as the market digests these changes."
-advisor_talking_point_hi: "मैं Paytm के शेयरों में हालिया ब्रोकरेज अपग्रेड के बारे में बताना चाहता था, जो नए UPI चार्ज स्ट्रक्चर के बाद आए हैं। यह स्टॉक के लिए एक सकारात्मक संकेत है, लेकिन बाजार में होने वाली हलचल पर नजर रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss sector-specific regulatory impacts with clients interested in fintech stocks."
-advisor_opportunity_hi:   "फिनटेक शेयरों में रुचि रखने वाले क्लाइंट्स के साथ सेक्टर-विशिष्ट रेगुलेटरी प्रभावों पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

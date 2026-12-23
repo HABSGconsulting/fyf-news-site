@@ -35,10 +35,6 @@ action_command_hi:  "अभी अपनी वार्षिक आय का 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the advance tax deadline approaching, I recommend we review your estimated income for the year to ensure your tax payments are on track and avoid any interest penalties."
-advisor_talking_point_hi: "एडवांस टैक्स की डेडलाइन नजदीक है, मैं अनुशंसा करता हूं कि हम वर्ष के लिए आपकी अनुमानित आय की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपके टैक्स भुगतान सही ट्रैक पर हैं और किसी भी ब्याज दंड से बचा जा सके।"
-advisor_opportunity_en:   "Proactively reach out to business owner clients to assist with tax planning and cash flow management for advance tax payments."
-advisor_opportunity_hi:   "एडवांस टैक्स भुगतान के लिए टैक्स प्लानिंग और कैश फ्लो प्रबंधन में सहायता करने हेतु बिजनेस ओनर क्लाइंट्स से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

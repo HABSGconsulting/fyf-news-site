@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR फाइल करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on LTCG and STT to help you better understand your tax obligations for this year. It is a good time to review your portfolio's tax efficiency."
-advisor_talking_point_hi: "मैं आपके साथ LTCG और STT पर यह गाइड साझा कर रहा हूँ ताकि आप इस साल की अपनी टैक्स देनदारियों को बेहतर ढंग से समझ सकें। अपने पोर्टफोलियो की टैक्स दक्षता की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this to initiate a tax-harvesting discussion with clients who have significant unrealized gains."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ टैक्स-हार्वेस्टिंग पर चर्चा शुरू करने के लिए करें जिनके पास काफी अनरियलाइज्ड गेन्स हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

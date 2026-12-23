@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that rising commodity costs may lead to price hikes, so it is wise to keep your budget flexible."
-advisor_talking_point_hi: "मैं यह साझा करना चाहता हूँ कि कमोडिटी की बढ़ती लागत से कीमतों में बढ़ोतरी हो सकती है, इसलिए अपने बजट को लचीला रखना समझदारी होगी।"
-advisor_opportunity_en:   "Use this as a prompt to discuss inflation-adjusted financial planning with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ इन्फ्लेशन-एडजस्टेड फाइनेंशियल प्लानिंग पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

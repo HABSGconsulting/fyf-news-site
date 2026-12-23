@@ -34,10 +34,6 @@ action_command_hi:  "अपने फिक्स्ड इनकम पोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing to increase the ISIN limit for debt securities, which should improve liquidity for corporate bonds. This is a positive development for the stability of your fixed income holdings."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि SEBI डेट सिक्योरिटीज के लिए ISIN सीमा बढ़ाने का प्रस्ताव दे रहा है, जिससे कॉरपोरेट बॉन्ड्स की लिक्विडिटी में सुधार होगा। यह आपके फिक्स्ड इनकम होल्डिंग्स की स्थिरता के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to discuss the importance of liquidity in debt portfolios with HNI clients who hold significant corporate bond exposure."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स के साथ डेट पोर्टफोलियो में लिक्विडिटी के महत्व पर चर्चा करने के लिए करें, जिनके पास कॉरपोरेट बॉन्ड का बड़ा एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

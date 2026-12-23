@@ -33,10 +33,6 @@ action_command_hi:  "सुचारू फाइलिंग सुनिश्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the August 31 ITR deadline approaching, I wanted to ensure you have your documentation in order. If you need help identifying the correct ITR form for your freelance income, let me know."
-advisor_talking_point_hi: "ITR फाइल करने की 31 अगस्त की समय सीमा नजदीक है, मैं यह सुनिश्चित करना चाहता था कि आपके पास सभी दस्तावेज तैयार हैं। यदि आपको अपनी फ्रीलांस आय के लिए सही ITR फॉर्म चुनने में मदद चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Offer a tax-filing checklist or a consultation session to help clients organize their freelance income, deepening the advisory relationship."
-advisor_opportunity_hi:   "क्लाइंट्स को उनकी फ्रीलांस आय को व्यवस्थित करने में मदद करने के लिए एक टैक्स-फाइलिंग चेकलिस्ट या परामर्श सत्र प्रदान करें, जिससे आपके संबंध और मजबूत होंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

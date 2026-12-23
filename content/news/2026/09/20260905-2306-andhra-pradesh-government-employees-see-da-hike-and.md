@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the recent DA hike for Andhra Pradesh government employees. It is a good opportunity to review your surplus cash flow and ensure it is working efficiently in your portfolio."
-advisor_talking_point_hi: "मैं आंध्र प्रदेश के सरकारी कर्मचारियों के लिए हाल ही में हुई DA बढ़ोतरी के बारे में बताना चाहता था। यह आपके पास आने वाली अतिरिक्त राशि की समीक्षा करने और उसे अपने पोर्टफोलियो में सही तरीके से निवेश करने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this liquidity event to reach out to state government clients and suggest topping up their existing SIPs or building an emergency fund."
-advisor_opportunity_hi:   "इस अवसर का उपयोग राज्य सरकार के अपने क्लाइंट्स से संपर्क करने के लिए करें और उन्हें अपनी मौजूदा SIP को बढ़ाने या इमरजेंसी फंड बनाने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

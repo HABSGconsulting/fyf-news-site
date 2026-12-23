@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी निर्णय लेने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The auto sector is seeing some pressure following the latest sales figures. I am monitoring the situation to see if this is a temporary blip or a broader demand concern."
-advisor_talking_point_hi: "नवीनतम सेल्स आंकड़ों के बाद ऑटो सेक्टर में कुछ दबाव दिख रहा है। मैं स्थिति पर नजर रख रहा हूं कि क्या यह एक अस्थायी गिरावट है या मांग को लेकर कोई बड़ी चिंता।"
-advisor_opportunity_en:   "Reach out to clients holding auto stocks to discuss the difference between cyclical volatility and structural demand shifts."
-advisor_opportunity_hi:   "ऑटो शेयरों वाले क्लाइंट्स से संपर्क करें और उन्हें साइक्लिकल उतार-चढ़ाव और स्ट्रक्चरल मांग में बदलाव के बीच का अंतर समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

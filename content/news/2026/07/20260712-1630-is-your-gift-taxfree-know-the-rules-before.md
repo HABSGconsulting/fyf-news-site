@@ -35,10 +35,6 @@ action_command_hi:  "टैक्स फाइलिंग के दौरा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that if you've received significant gifts recently, we should ensure they are documented correctly to avoid any issues during your ITR filing."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि यदि आपको हाल ही में कोई बड़ा गिफ्ट मिला है, तो हमें यह सुनिश्चित करना चाहिए कि उसके दस्तावेज सही हों ताकि ITR फाइलिंग के समय कोई समस्या न हो।"
-advisor_opportunity_en:   "This is a great opportunity to offer tax-planning services and help clients structure family wealth transfers efficiently."
-advisor_opportunity_hi:   "यह टैक्स-प्लानिंग सेवाओं की पेशकश करने और क्लाइंट्स को परिवार की संपत्ति ट्रांसफर को कुशलतापूर्वक व्यवस्थित करने में मदद करने का एक शानदार अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

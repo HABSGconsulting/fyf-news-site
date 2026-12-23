@@ -32,10 +32,6 @@ action_command_hi:  "एनालिस्ट्स की 'स्ट्रा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your holding in Mrs Bectors Food; the recent block deal by a marquee investor like Sunil Singhania validates the company's long-term potential."
-advisor_talking_point_hi: "Mrs Bectors Food में आपकी होल्डिंग के लिए अच्छी खबर है; सुनील सिंघानिया जैसे बड़े निवेशक द्वारा हाल ही में की गई ब्लॉक डील कंपनी की लॉन्ग-टर्म क्षमता को साबित करती है।"
-advisor_opportunity_en:   "Use this to discuss the importance of tracking institutional 'smart money' movements in your clients' portfolios."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के पोर्टफोलियो में संस्थागत 'स्मार्ट मनी' की गतिविधियों को ट्रैक करने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

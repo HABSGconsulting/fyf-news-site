@@ -33,10 +33,6 @@ action_command_hi:  "अपनी चल रही कानूनी या न
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing a faster settlement route for smaller cases. If you have any pending regulatory matters, this could potentially reduce your legal overhead in the future."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI छोटे मामलों के लिए एक तेज निपटान प्रक्रिया का प्रस्ताव दे रहा है। यदि आपका कोई नियामक मामला लंबित है, तो भविष्य में इससे आपकी कानूनी प्रक्रिया आसान हो सकती है।"
-advisor_opportunity_en:   "Use this update to reach out to clients who may have had past regulatory friction, demonstrating that you stay updated on all compliance-related developments."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जो अतीत में नियामक समस्याओं का सामना कर चुके हैं, ताकि उन्हें पता चले कि आप अनुपालन संबंधी सभी बदलावों पर नजर रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

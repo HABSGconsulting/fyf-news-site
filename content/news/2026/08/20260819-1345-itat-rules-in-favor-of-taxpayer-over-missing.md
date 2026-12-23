@@ -34,10 +34,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling regarding TDS credit disputes. It's a good reminder to verify your Form 26AS annually to ensure your tax credits are correctly captured."
-advisor_talking_point_hi: "मैं आपका ध्यान TDS क्रेडिट विवादों पर आए हालिया ITAT फैसले की ओर दिलाना चाहता हूँ। यह याद रखने के लिए एक अच्छा उदाहरण है कि आपको अपने Form 26AS की वार्षिक जांच करनी चाहिए ताकि यह सुनिश्चित हो सके कि आपके टैक्स क्रेडिट सही ढंग से दर्ज हैं।"
-advisor_opportunity_en:   "Use this case to offer a 'Tax Reconciliation Audit' service to your HNI clients, helping them identify and rectify TDS mismatches before filing returns."
-advisor_opportunity_hi:   "इस केस का उपयोग अपने HNI क्लाइंट्स को 'टैक्स रिकॉन्सिलिएशन ऑडिट' सेवा प्रदान करने के लिए करें, जिससे उन्हें रिटर्न फाइल करने से पहले TDS विसंगतियों की पहचान करने और उन्हें ठीक करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "इन कंपनियों को अपनी वॉ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that two new companies have received SEBI approval for their IPOs. We will review their filings once the details are public to see if they fit your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि दो नई कंपनियों को अपने IPO के लिए SEBI की मंजूरी मिल गई है। विवरण सार्वजनिक होने पर हम उनके दस्तावेजों की समीक्षा करेंगे कि क्या वे आपकी पोर्टफोलियो रणनीति के लिए उपयुक्त हैं।"
-advisor_opportunity_en:   "Use this to initiate a conversation with clients about their interest in the primary market and assess their risk appetite for new listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ प्राथमिक बाजार में उनकी रुचि के बारे में बातचीत शुरू करने और नई लिस्टिंग के लिए उनके जोखिम उठाने की क्षमता का आकलन करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने विशिष्ट रेजिडेंस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are planning to move back to India, we should discuss your tax residency status to ensure compliance during the RNOR period."
-advisor_talking_point_hi: "यदि आप भारत वापस आने की योजना बना रहे हैं, तो हमें RNOR अवधि के दौरान अनुपालन सुनिश्चित करने के लिए आपके टैक्स रेजिडेंसी स्टेटस पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Offer tax advisory services to NRI clients planning their relocation to ensure they structure their assets correctly."
-advisor_opportunity_hi:   "भारत वापस आने की योजना बना रहे NRI क्लाइंट्स को टैक्स एडवाइजरी सेवाएं प्रदान करें ताकि वे अपनी संपत्ति को सही ढंग से व्यवस्थित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

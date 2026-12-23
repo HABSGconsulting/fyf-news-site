@@ -33,10 +33,6 @@ action_command_hi:  "अपने अकाउंटेंट के साथ �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that if your business requires a tax audit, the ITR deadline is October 31. Let's ensure your documentation is ready to avoid last-minute rush."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आपके बिजनेस के लिए टैक्स ऑडिट अनिवार्य है, तो ITR फाइल करने की डेडलाइन 31 अक्टूबर है। आइए सुनिश्चित करें कि आपके सभी डॉक्यूमेंट्स तैयार हैं ताकि अंतिम समय में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax planning services or audit support to your business owner clients."
-advisor_opportunity_hi:   "इसे अपने बिजनेस ओनर क्लाइंट्स को टैक्स प्लानिंग सर्विसेज या ऑडिट सपोर्ट ऑफर करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

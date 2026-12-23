@@ -34,10 +34,6 @@ action_command_hi:  "अपनी FD रिन्यू करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some banks are offering competitive FD rates. It might be a good time to review your idle cash and see if we can optimize your fixed income bucket."
-advisor_talking_point_hi: "मैंने देखा कि कुछ बैंक FD पर आकर्षक ब्याज दरें दे रहे हैं। यह आपके खाली पड़े कैश की समीक्षा करने और फिक्स्ड इनकम बकेट को ऑप्टिमाइज़ करने का सही समय हो सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to move idle savings account balances into higher-yielding FDs or suggest liquid funds for better tax efficiency."
-advisor_opportunity_hi:   "इसका उपयोग सेविंग अकाउंट में पड़े खाली कैश को अधिक यील्ड वाली FD में शिफ्ट करने या बेहतर टैक्स एफिशिएंसी के लिए लिक्विड फंड्स का सुझाव देने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

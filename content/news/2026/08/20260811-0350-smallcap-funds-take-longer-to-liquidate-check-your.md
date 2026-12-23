@@ -34,10 +34,6 @@ action_command_hi:  "अपने asset allocation की समीक्षा 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the latest SEBI stress-test data regarding small-cap liquidity. It is a good time to ensure your portfolio remains balanced and that your small-cap exposure is strictly aligned with your long-term goals."
-advisor_talking_point_hi: "मैं आपको small-cap लिक्विडिटी पर SEBI के नवीनतम stress-test डेटा के बारे में बताना चाहता था। यह सुनिश्चित करने का सही समय है कि आपका पोर्टफोलियो संतुलित रहे और आपका small-cap exposure आपके दीर्घकालिक लक्ष्यों के अनुरूप हो।"
-advisor_opportunity_en:   "Use this data to initiate portfolio reviews with clients who are over-exposed to small-caps, emphasizing the importance of diversification and liquidity management."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जिनका small-cap में बहुत अधिक निवेश है, और उन्हें डाइवर्सिफिकेशन और लिक्विडिटी मैनेजमेंट के महत्व के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

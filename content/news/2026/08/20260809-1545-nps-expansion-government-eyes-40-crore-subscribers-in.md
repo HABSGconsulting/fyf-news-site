@@ -33,10 +33,6 @@ action_command_hi:  "यह जांचें कि क्या NPS आपक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The government is making a major push for NPS, which highlights its importance as a core retirement vehicle. It's a good time to review your current retirement corpus and see if NPS can add value."
-advisor_talking_point_hi: "सरकार NPS को लेकर काफी सक्रिय है, जो इसे एक मुख्य रिटायरमेंट टूल के रूप में स्थापित करता है। अपने मौजूदा रिटायरमेंट कॉर्पस की समीक्षा करने और यह देखने का यह सही समय है कि क्या NPS आपके लिए फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this news to re-engage clients who haven't started their retirement planning or are looking for tax-efficient investment avenues."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ फिर से जुड़ने के लिए करें जिन्होंने अभी तक अपनी रिटायरमेंट प्लानिंग शुरू नहीं की है या जो टैक्स-एफिशिएंट निवेश के विकल्प तलाश रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

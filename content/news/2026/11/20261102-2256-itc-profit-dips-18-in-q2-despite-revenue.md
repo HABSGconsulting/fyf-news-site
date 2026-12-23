@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent earnings dip in ITC. While the profit decline is notable, the growth in FMCG and agriculture segments provides some stability to the long-term outlook."
-advisor_talking_point_hi: "मैं ITC के हालिया नतीजों में आई गिरावट की ओर आपका ध्यान दिलाना चाहता था। हालांकि मुनाफे में कमी ध्यान देने योग्य है, लेकिन FMCG और एग्रीकल्चर सेगमेंट में वृद्धि लॉन्ग-टर्म नजरिए के लिए कुछ स्थिरता प्रदान करती है।"
-advisor_opportunity_en:   "Use this as an opportunity to review portfolio diversification for clients who are heavily overweight on single-stock blue chips."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के लिए पोर्टफोलियो डाइवर्सिफिकेशन की समीक्षा करने के अवसर के रूप में करें, जिनका निवेश कुछ चुनिंदा ब्लू-चिप शेयरों में बहुत अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

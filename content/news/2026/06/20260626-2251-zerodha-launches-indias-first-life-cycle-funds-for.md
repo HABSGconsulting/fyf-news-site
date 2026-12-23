@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा लक्ष्य-आध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Zerodha has launched the first life cycle funds in India. These are interesting for clients looking for automated, goal-based rebalancing."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Zerodha ने भारत में पहले लाइफ साइकिल फंड्स लॉन्च किए हैं। यह उन क्लाइंट्स के लिए दिलचस्प है जो ऑटोमेटेड और लक्ष्य-आधारित रीबैलेंसिंग की तलाश में हैं।"
-advisor_opportunity_en:   "Use this launch to initiate conversations about goal-based investing and the importance of automated asset allocation with your clients."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग अपने क्लाइंट्स के साथ लक्ष्य-आधारित निवेश और ऑटोमेटेड एसेट एलोकेशन के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

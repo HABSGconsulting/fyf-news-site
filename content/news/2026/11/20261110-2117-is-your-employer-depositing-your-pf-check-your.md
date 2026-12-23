@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN का उपयोग करके EPFO �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to periodically check your EPF passbook on the EPFO portal. It is a good practice to ensure your employer is depositing the full amount deducted from your salary."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि समय-समय पर EPFO पोर्टल पर अपनी EPF पासबुक जरूर चेक करें। यह सुनिश्चित करना एक अच्छी आदत है कि आपका नियोक्ता आपकी salary से काटी गई पूरी राशि जमा कर रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss comprehensive retirement planning beyond just EPF, such as NPS or voluntary contributions to other retirement-focused instruments."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स के साथ EPF से परे व्यापक retirement planning, जैसे NPS या अन्य retirement-focused instruments में स्वैच्छिक योगदान पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

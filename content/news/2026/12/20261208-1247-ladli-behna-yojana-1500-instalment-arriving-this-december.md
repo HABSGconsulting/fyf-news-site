@@ -31,10 +31,6 @@ action_command_hi:  "अपना पेमेंट स्टेटस चे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: ""
-advisor_talking_point_hi: ""
-advisor_opportunity_en:   ""
-advisor_opportunity_hi:   ""
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

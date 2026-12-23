@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के ड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the volatility in global markets like Korea today. Please remember that these international events are noise for your long-term portfolio, so let's stay focused on your goals."
-advisor_talking_point_hi: "मैं आज कोरिया जैसे ग्लोबल मार्केट्स में आई अस्थिरता के बारे में बताना चाहता था। कृपया ध्यान रखें कि ये अंतरराष्ट्रीय घटनाएं आपके लॉन्ग-टर्म पोर्टफोलियो के लिए केवल शोर हैं, इसलिए हमें अपने लक्ष्यों पर केंद्रित रहना चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to reassure clients about the importance of geographic diversification and staying invested during global market corrections."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को भौगोलिक डाइवर्सिफिकेशन के महत्व और ग्लोबल मार्केट करेक्शन के दौरान निवेशित रहने के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

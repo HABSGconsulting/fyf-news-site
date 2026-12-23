@@ -33,10 +33,6 @@ action_command_hi:  "अपने रेजिडेंसी स्टेटस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed many professionals are unclear about tax residency rules for remote work. If you have any foreign income, let's ensure your tax filings are compliant to avoid future scrutiny."
-advisor_talking_point_hi: "मैंने देखा है कि कई पेशेवर रिमोट वर्क के लिए टैक्स रेजिडेंसी नियमों को लेकर स्पष्ट नहीं हैं। यदि आपकी कोई विदेशी आय है, तो आइए सुनिश्चित करें कि आपकी टैक्स फाइलिंग सही है ताकि भविष्य में कोई परेशानी न हो।"
-advisor_opportunity_en:   "Proactively reach out to clients working in tech/consulting to offer tax planning services and ensure DTAA benefits are correctly claimed."
-advisor_opportunity_hi:   "टेक या कंसल्टिंग में काम करने वाले क्लाइंट्स से संपर्क करें और उन्हें टैक्स प्लानिंग सेवाएं प्रदान करें, साथ ही सुनिश्चित करें कि DTAA लाभों का सही दावा किया गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "इन नई डिजिटल सुविधाओं �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that EPFO 3.0 is rolling out, which will significantly improve liquidity for your retirement corpus. Please ensure your KYC is current to avoid any delays in future claims."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EPFO 3.0 लागू हो रहा है, जिससे आपके रिटायरमेंट फंड की लिक्विडिटी बेहतर होगी। भविष्य में क्लेम में किसी भी देरी से बचने के लिए कृपया अपना KYC अपडेट रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall retirement planning and ensure their NPS or other long-term assets are aligned with their goals."
-advisor_opportunity_hi:   "इसे क्लाइंट के साथ रिटायरमेंट प्लानिंग की समीक्षा करने के एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनके NPS या अन्य लॉन्ग-टर्म एसेट उनके लक्ष्यों के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

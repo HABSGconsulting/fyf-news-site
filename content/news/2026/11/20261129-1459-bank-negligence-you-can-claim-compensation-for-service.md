@@ -32,10 +32,6 @@ action_command_hi:  "अपने बैंक स्टेटमेंट क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent consumer commission ruling. It serves as a good reminder to always keep an eye on your account statements for any irregularities."
-advisor_talking_point_hi: "मैं आपका ध्यान इस हालिया उपभोक्ता आयोग के फैसले की ओर दिलाना चाहता था। यह हमें याद दिलाता है कि अपने अकाउंट स्टेटमेंट में किसी भी अनियमितता के लिए हमेशा सतर्क रहना चाहिए।"
-advisor_opportunity_en:   "Use this as a trust-building touchpoint to remind clients that you are their partner in financial hygiene and monitoring."
-advisor_opportunity_hi:   "इसे एक विश्वास बनाने वाले अवसर के रूप में उपयोग करें और ग्राहकों को याद दिलाएं कि आप उनकी वित्तीय स्वच्छता और निगरानी में उनके भागीदार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

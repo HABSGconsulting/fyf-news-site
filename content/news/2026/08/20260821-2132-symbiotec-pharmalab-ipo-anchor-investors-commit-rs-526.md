@@ -33,10 +33,6 @@ action_command_hi:  "बिडिंग करने से पहले कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Symbiotec Pharmalab has secured strong anchor backing for its upcoming IPO. It's worth reviewing if this fits your portfolio's sector allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Symbiotec Pharmalab के IPO को एंकर निवेशकों से अच्छी प्रतिक्रिया मिली है। आप देख सकते हैं कि क्या यह आपके पोर्टफोलियो के सेक्टर एलोकेशन के लिए सही है।"
-advisor_opportunity_en:   "Use this anchor interest as a talking point to discuss IPO evaluation frameworks with clients interested in pharma."
-advisor_opportunity_hi:   "फार्मा सेक्टर में रुचि रखने वाले क्लाइंट्स के साथ IPO मूल्यांकन के तरीकों पर चर्चा करने के लिए इस एंकर इंटरेस्ट का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

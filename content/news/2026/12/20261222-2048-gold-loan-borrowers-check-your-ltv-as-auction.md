@@ -33,10 +33,6 @@ action_command_hi:  "अपने लोन-टू-वैल्यू (LTV) अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "Given the recent volatility in gold prices, I advise checking the status of any gold-backed loans you may have to ensure you aren't at risk of a margin call."
-advisor_talking_point_hi: "सोने की कीमतों में हालिया उतार-चढ़ाव को देखते हुए, मेरी सलाह है कि यदि आपने गोल्ड लोन लिया है, तो उसकी स्थिति की जांच कर लें ताकि मार्जिन कॉल का जोखिम न हो।"
-advisor_opportunity_en:   "Proactively reach out to clients with high debt exposure to discuss collateral management and liquidity planning."
-advisor_opportunity_hi:   "उच्च ऋण वाले क्लाइंट्स से संपर्क करें और उन्हें कोलैटरल मैनेजमेंट और लिक्विडिटी प्लानिंग के बारे में सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

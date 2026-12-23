@@ -35,10 +35,6 @@ action_command_hi:  "आने वाले कुछ महीनों मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI's new ETF framework is a positive step toward reducing tracking error. This should make your ETF investments more efficient in the long run."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI का नया ETF फ्रेमवर्क ट्रैकिंग एरर को कम करने की दिशा में एक सकारात्मक कदम है। इससे लंबे समय में आपके ETF इन्वेस्टमेंट्स और अधिक कुशल हो जाएंगे।"
-advisor_opportunity_en:   "Use this update to educate clients on why ETFs are becoming a more reliable tool for core portfolio allocation compared to older structures."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि पुराने स्ट्रक्चर्स की तुलना में ETF अब कोर पोर्टफोलियो एलोकेशन के लिए एक अधिक विश्वसनीय टूल क्यों बन रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

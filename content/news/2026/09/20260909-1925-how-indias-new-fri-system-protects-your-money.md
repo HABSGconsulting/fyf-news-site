@@ -35,10 +35,6 @@ action_command_hi:  "ट्रांजैक्शन अलर्ट चाल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this important update on the government's FRI system, which is helping secure digital transactions. Please ensure your contact details are updated with your bank to receive real-time alerts."
-advisor_talking_point_hi: "मैं सरकार के FRI सिस्टम पर यह महत्वपूर्ण जानकारी आपके साथ साझा करना चाहता हूँ, जो डिजिटल ट्रांजैक्शन को सुरक्षित बनाने में मदद कर रहा है। कृपया सुनिश्चित करें कि आपके बैंक में आपके कांटेक्ट डिटेल्स अपडेटेड हैं ताकि आपको रियल-टाइम अलर्ट्स मिलते रहें।"
-advisor_opportunity_en:   "Use this to conduct a 'Digital Security Audit' for your clients, reinforcing your role as a guardian of their total financial well-being."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के लिए 'डिजिटल सिक्योरिटी ऑडिट' करने के लिए करें, जिससे उनके कुल वित्तीय कल्याण के संरक्षक के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

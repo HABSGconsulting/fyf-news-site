@@ -33,10 +33,6 @@ action_command_hi:  "प्रॉपर्टी के कागजों म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that adding a spouse to property deeds isn't just a simple name addition; it has significant tax and legal implications. Please ensure we review the source of funds to avoid any compliance issues under the Benami Act."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता हूँ कि प्रॉपर्टी के कागजों में जीवनसाथी का नाम जोड़ना केवल एक सामान्य प्रक्रिया नहीं है, इसके महत्वपूर्ण टैक्स और कानूनी परिणाम हो सकते हैं। कृपया सुनिश्चित करें कि हम फंड के स्रोत की समीक्षा कर लें ताकि बेनामी कानून के तहत किसी भी तरह की अनुपालन समस्या से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a trigger to discuss estate planning and asset structuring with your HNI clients."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ एस्टेट प्लानिंग और एसेट स्ट्रक्चरिंग पर चर्चा शुरू करने के एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

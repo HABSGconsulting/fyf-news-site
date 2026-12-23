@@ -34,10 +34,6 @@ action_command_hi:  "भारी पेनल्टी और कानून�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that all significant capital transactions, especially property sales, must be accurately reflected in your ITR to avoid scrutiny."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि सभी बड़े कैपिटल ट्रांजेक्शन, विशेष रूप से प्रॉपर्टी की बिक्री, को ITR में सही ढंग से दिखाना अनिवार्य है ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Proactively reach out to clients who have recently sold assets to ensure their tax filings are up to date."
-advisor_opportunity_hi:   "जिन क्लाइंट्स ने हाल ही में एसेट्स बेचे हैं, उनसे संपर्क करें और सुनिश्चित करें कि उनकी टैक्स फाइलिंग अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

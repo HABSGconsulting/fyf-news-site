@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपको अनपेड TDS के लिए
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this important ITAT ruling for your records. If you ever receive a tax demand notice due to a deductor's error, you are legally protected from double taxation."
-advisor_talking_point_hi: "मैं आपके रिकॉर्ड के लिए ITAT के इस महत्वपूर्ण फैसले को साझा करना चाहता था। यदि कभी डिडक्टर की गलती के कारण आपको टैक्स डिमांड नोटिस मिलता है, तो आप कानूनी रूप से डबल टैक्सेशन से सुरक्षित हैं।"
-advisor_opportunity_en:   "Use this to reassure clients who are anxious about tax notices. It builds trust by demonstrating your knowledge of tax protection laws."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को आश्वस्त करने के लिए करें जो टैक्स नोटिस को लेकर चिंतित हैं। यह टैक्स सुरक्षा कानूनों के बारे में आपकी जानकारी प्रदर्शित करके विश्वास बनाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -36,10 +36,6 @@ action_command_hi:  "अपने बैंक के अपडेटेड श�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that several banking and utility rules are changing this October. Please review your account status and KYC documents to ensure you aren't hit by unexpected fees."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि इस अक्टूबर से बैंकिंग और उपयोगिता सेवाओं के कई नियम बदल रहे हैं। कृपया अपने अकाउंट स्टेटस और KYC दस्तावेजों की जाँच कर लें ताकि आपको किसी भी तरह के अतिरिक्त शुल्क का सामना न करना पड़े।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'financial health check' for clients, helping them consolidate accounts and update KYC records."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ 'फाइनेंशियल हेल्थ चेक' के बहाने संपर्क करने के अवसर के रूप में उपयोग करें, जिससे उन्हें अपने अकाउंट्स को व्यवस्थित करने और KYC रिकॉर्ड अपडेट करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने अकाउंट की सुरक्ष�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for those with exposure to Binance; withdrawals are set to resume next week. Please ensure your 2FA is active before accessing your funds."
-advisor_talking_point_hi: "जिन लोगों का निवेश Binance पर है, उनके लिए अच्छी खबर है; अगले हफ्ते से विड्रॉल फिर से शुरू हो जाएंगे। कृपया अपने फंड को एक्सेस करने से पहले सुनिश्चित करें कि आपका 2FA सक्रिय है।"
-advisor_opportunity_en:   "Advise clients to diversify their crypto holdings across cold wallets or regulated exchanges to mitigate platform-specific risk."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे प्लेटफॉर्म-विशिष्ट जोखिम को कम करने के लिए अपनी क्रिप्टो होल्डिंग्स को कोल्ड वॉलेट या विनियमित एक्सचेंजों में डायवर्सिफाई करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

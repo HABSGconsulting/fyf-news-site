@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent spike in crude oil prices to $100. We are monitoring how this affects inflation and your portfolio's oil-sensitive holdings."
-advisor_talking_point_hi: "मैं आपको क्रूड ऑयल की कीमतों में $100 तक की हालिया बढ़ोतरी के बारे में बताना चाहता था। हम इस बात पर नज़र रख रहे हैं कि यह महंगाई और आपके पोर्टफोलियो की तेल-संवेदनशील होल्डिंग्स को कैसे प्रभावित करेगा।"
-advisor_opportunity_en:   "Use this volatility to discuss defensive asset allocation and the importance of sector diversification with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ डिफेंसिव एसेट एलोकेशन और सेक्टर डायवर्सिफिकेशन के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

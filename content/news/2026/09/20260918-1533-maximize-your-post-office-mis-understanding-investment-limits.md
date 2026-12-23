@@ -34,10 +34,6 @@ action_command_hi:  "अपने सभी MIS अकाउंट्स के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the rules for Post Office MIS investments. While you can hold multiple accounts, please ensure your total exposure stays within the ₹9 lakh/₹15 lakh limit to avoid regulatory issues."
-advisor_talking_point_hi: "मैं Post Office MIS निवेश के नियमों को स्पष्ट करना चाहता था। आप एक से अधिक अकाउंट रख सकते हैं, लेकिन कृपया सुनिश्चित करें कि आपका कुल निवेश ₹9 लाख या ₹15 लाख की सीमा के भीतर रहे ताकि कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this to help clients consolidate their fixed-income assets and ensure they aren't inadvertently violating investment caps."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनकी निश्चित आय वाली संपत्तियों को व्यवस्थित करने और निवेश सीमा का पालन सुनिश्चित करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

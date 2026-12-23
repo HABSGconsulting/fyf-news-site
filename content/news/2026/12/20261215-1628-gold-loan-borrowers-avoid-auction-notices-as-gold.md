@@ -32,10 +32,6 @@ action_command_hi:  "नीलामी नोटिस की अवधि स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that recent gold price volatility may impact your gold loan collateral. Please check your LTV ratio to avoid any unexpected auction notices from your lender."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सोने की कीमतों में हालिया उतार-चढ़ाव आपके गोल्ड लोन कोलेटरल को प्रभावित कर सकता है। कृपया अपने लेंडर से किसी भी अप्रत्याशित नीलामी नोटिस से बचने के लिए अपने LTV रेशियो की जाँच करें।"
-advisor_opportunity_en:   "Proactively reach out to clients with high-leverage gold loans to discuss debt restructuring or liquidity management."
-advisor_opportunity_hi:   "उच्च-लीवरेज वाले गोल्ड लोन वाले क्लाइंट्स से संपर्क करें और उन्हें डेट रीस्ट्रक्चरिंग या लिक्विडिटी मैनेजमेंट के विकल्पों पर सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "कीमतों में उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With gold and silver prices correcting significantly, many clients are asking if it's time to add to their holdings. I recommend a disciplined, staggered approach for any new allocation."
-advisor_talking_point_hi: "सोना और चांदी की कीमतों में बड़ी गिरावट के साथ, कई क्लाइंट पूछ रहे हैं कि क्या यह निवेश बढ़ाने का सही समय है। मैं किसी भी नए एलोकेशन के लिए अनुशासित और टुकड़ों में निवेश (staggered approach) की सलाह देता हूँ।"
-advisor_opportunity_en:   "Use this price correction to discuss asset allocation and the role of gold as a hedge in a diversified portfolio."
-advisor_opportunity_hi:   "इस मूल्य सुधार का उपयोग एसेट एलोकेशन और एक विविध पोर्टफोलियो में गोल्ड की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

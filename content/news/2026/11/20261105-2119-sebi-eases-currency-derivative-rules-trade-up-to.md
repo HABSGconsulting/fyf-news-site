@@ -34,10 +34,6 @@ action_command_hi:  "अपनी मौजूदा डेरिवेटिव
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new SEBI guidelines on currency derivatives. If you are active in this space, ensure your positions are aligned with the new USD 5 million non-hedged limit."
-advisor_talking_point_hi: "मैं आपको करेंसी डेरिवेटिव्स पर SEBI के नए दिशानिर्देशों के बारे में बताना चाहता था। यदि आप इस क्षेत्र में सक्रिय हैं, तो सुनिश्चित करें कि आपकी पोजीशन 5 मिलियन USD की नई बिना-हेजिंग सीमा के अनुरूप हों।"
-advisor_opportunity_en:   "Use this update to reach out to HNI clients or business owners who manage forex risk, offering to audit their current derivative exposure for compliance."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स या बिजनेस ओनर्स से संपर्क करने के लिए करें जो फॉरेक्स रिस्क मैनेज करते हैं, और उन्हें अनुपालन के लिए अपनी मौजूदा डेरिवेटिव पोजीशन की ऑडिट करने की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की वित्तीय स्थि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Muthoot Fincorp is moving forward with its IPO plans. We will keep a close watch on their DRHP filing to evaluate if this fits into your long-term investment strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Muthoot Fincorp अपनी IPO योजनाओं के साथ आगे बढ़ रही है। हम उनकी DRHP फाइलिंग पर कड़ी नजर रखेंगे ताकि यह मूल्यांकन किया जा सके कि क्या यह आपकी लॉन्ग-टर्म निवेश रणनीति में फिट बैठता है।"
-advisor_opportunity_en:   "Use this as a conversation starter to educate clients on how to analyze an IPO prospectus before investing."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि निवेश करने से पहले IPO प्रॉस्पेक्टस का विश्लेषण कैसे किया जाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

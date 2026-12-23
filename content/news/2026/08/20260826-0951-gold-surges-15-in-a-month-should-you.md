@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा गोल्ड एलो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With gold rallying 15% recently, I wanted to remind you that it serves best as a portfolio stabilizer. Let's ensure your allocation remains within your target range."
-advisor_talking_point_hi: "हाल ही में गोल्ड में 15% की तेजी को देखते हुए, मैं आपको याद दिलाना चाहता था कि यह पोर्टफोलियो को स्थिर रखने के लिए सबसे अच्छा है। आइए सुनिश्चित करें कि आपका एलोकेशन आपके लक्ष्य के दायरे में रहे।"
-advisor_opportunity_en:   "Use this to rebalance portfolios that have become overweight in gold due to the recent rally."
-advisor_opportunity_hi:   "इसका उपयोग उन पोर्टफोलियो को रीबैलेंस करने के लिए करें जिनमें हालिया तेजी के कारण गोल्ड का हिस्सा बढ़ गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

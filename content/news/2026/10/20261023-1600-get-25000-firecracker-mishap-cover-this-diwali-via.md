@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप दिवाली पर बड़े प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight this low-cost, short-term insurance option available on PhonePe for firecracker-related risks this Diwali. It is a simple way to add a layer of protection for your family during the festivities."
-advisor_talking_point_hi: "मैं आपको इस दिवाली पर PhonePe पर उपलब्ध फायरक्रैकर से जुड़ी जोखिमों के लिए इस कम लागत वाले, अल्पकालिक इंश्योरेंस विकल्प के बारे में बताना चाहता था। यह त्योहारों के दौरान आपके परिवार के लिए सुरक्षा की एक अतिरिक्त परत जोड़ने का एक सरल तरीका है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the importance of comprehensive personal accident insurance beyond festive-specific covers."
-advisor_opportunity_hi:   "इसे एक बातचीत शुरू करने के माध्यम के रूप में उपयोग करें ताकि आप क्लाइंट्स को त्योहार-विशिष्ट कवर से परे व्यापक पर्सनल एक्सीडेंट इंश्योरेंस के महत्व के बारे में समझा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने ऑटो सेक्टर के एलो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "TVS Motor's strong Q1 performance highlights the resilience of the two-wheeler segment. It's a good time to review your auto sector exposure."
-advisor_talking_point_hi: "TVS Motor के शानदार Q1 नतीजे टू-व्हीलर सेगमेंट की मजबूती को दर्शाते हैं। अपने ऑटो सेक्टर एक्सपोजर की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this momentum to discuss sector-specific rotation strategies with clients overweight on auto."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग उन क्लाइंट्स के साथ सेक्टर-स्पेसिफिक रोटेशन रणनीतियों पर चर्चा करने के लिए करें जिनका ऑटो सेक्टर में ओवरवेट एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने म्यूचुअल फंड पोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "HDFC Bank's latest business update shows steady growth, reinforcing the stability of the banking sector in your portfolio."
-advisor_talking_point_hi: "HDFC Bank का लेटेस्ट बिजनेस अपडेट स्थिर ग्रोथ दिखा रहा है, जो आपके पोर्टफोलियो में बैंकिंग सेक्टर की मजबूती को दर्शाता है।"
-advisor_opportunity_en:   "Reassure clients about the health of large-cap banking stocks and discuss the role of financial sector funds in a diversified portfolio."
-advisor_opportunity_hi:   "क्लाइंट्स को लार्ज-कैप बैंकिंग स्टॉक्स की मजबूती के बारे में आश्वस्त करें और डाइवर्सिफाइड पोर्टफोलियो में फाइनेंशियल सेक्टर फंड्स की भूमिका पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

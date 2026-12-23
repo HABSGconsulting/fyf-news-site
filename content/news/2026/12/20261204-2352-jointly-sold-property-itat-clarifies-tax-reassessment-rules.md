@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले संपत्ति बि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that protects co-owners from unfair tax reassessment. If you have sold joint property, we should ensure your individual share is clearly documented."
-advisor_talking_point_hi: "मैं एक हालिया ITAT फैसले के बारे में बताना चाहता था जो सह-मालिकों को अनुचित टैक्स रीअसेसमेंट से बचाता है। यदि आपने संयुक्त संपत्ति बेची है, तो हमें यह सुनिश्चित करना चाहिए कि आपका व्यक्तिगत हिस्सा स्पष्ट रूप से दर्ज हो।"
-advisor_opportunity_en:   "Use this to reach out to clients who have recently sold property to review their tax compliance and offer tax-saving investment planning for their capital gains."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों तक पहुँचने के लिए करें जिन्होंने हाल ही में संपत्ति बेची है, ताकि उनके टैक्स अनुपालन की समीक्षा की जा सके और कैपिटल गेन्स के लिए टैक्स-बचत निवेश योजना की पेशकश की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

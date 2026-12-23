@@ -33,10 +33,6 @@ action_command_hi:  "डिजिटल सुविधा शुरू हो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI's move to simplify KYC for NRIs is a great development. If you have friends or family abroad looking to invest in India, this will soon make the process much smoother."
-advisor_talking_point_hi: "NRIs के लिए KYC को सरल बनाने का SEBI का कदम एक बेहतरीन विकास है। यदि आपके विदेश में रहने वाले मित्र या परिवार के सदस्य भारत में निवेश करना चाहते हैं, तो यह प्रक्रिया जल्द ही बहुत आसान हो जाएगी।"
-advisor_opportunity_en:   "Reach out to your existing NRI client base to discuss how this will simplify their future portfolio additions and onboarding."
-advisor_opportunity_hi:   "अपने मौजूदा NRI क्लाइंट्स से संपर्क करें और चर्चा करें कि यह उनके भविष्य के पोर्टफोलियो निवेश को कैसे सरल बनाएगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

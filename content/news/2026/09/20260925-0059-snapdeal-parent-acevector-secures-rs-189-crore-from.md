@@ -33,10 +33,6 @@ action_command_hi:  "बोली लगाने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the AceVector IPO has successfully closed its anchor book. This indicates institutional interest ahead of the public issue opening on September 25."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि AceVector IPO ने अपना एंकर बुक सफलतापूर्वक बंद कर लिया है। यह 25 सितंबर को खुलने वाले पब्लिक इश्यू से पहले संस्थागत रुचि का संकेत है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's current IPO allocation strategy and risk appetite for new-age tech stocks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की वर्तमान IPO आवंटन रणनीति और नई-जेन टेक शेयरों के लिए उनके जोखिम लेने की क्षमता पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

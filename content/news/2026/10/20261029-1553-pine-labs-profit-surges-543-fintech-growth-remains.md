@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य की valuation के लिए कं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Pine Labs has delivered a stellar performance this quarter. It highlights the continued strength in digital payments and UPI adoption in India."
-advisor_talking_point_hi: "Pine Labs ने इस तिमाही में शानदार प्रदर्शन किया है। यह भारत में digital payments और UPI के बढ़ते उपयोग को दर्शाता है।"
-advisor_opportunity_en:   "Discuss the broader growth of the digital economy with clients who are underweight on technology and fintech stocks."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ digital economy के विकास पर चर्चा करें जिनका technology और fintech stocks में निवेश कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

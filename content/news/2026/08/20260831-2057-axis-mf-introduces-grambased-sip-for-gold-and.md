@@ -34,10 +34,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Axis MF has launched a unique gram-based SIP for gold and silver, which helps in better quantity-based accumulation for your portfolio."
-advisor_talking_point_hi: "Axis MF ने गोल्ड और सिल्वर के लिए एक अनूठी ग्राम-आधारित SIP शुरू की है, जो आपके portfolio के लिए मात्रा-आधारित संचय में मदद करती है।"
-advisor_opportunity_en:   "Pitch this to clients who want to hedge against inflation using gold/silver but prefer a disciplined, quantity-focused approach."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स को बताएं जो सोने/चांदी के माध्यम से inflation के खिलाफ बचाव करना चाहते हैं लेकिन एक अनुशासित और मात्रा-केंद्रित दृष्टिकोण पसंद करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

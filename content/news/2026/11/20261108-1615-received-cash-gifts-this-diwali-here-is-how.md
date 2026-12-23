@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स असेसमेंट के दौर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have received significant gifts this festive season, please ensure you have a clear paper trail. It is a simple step that saves you from potential tax notices later."
-advisor_talking_point_hi: "यदि आपको इस त्योहारी सीजन में बड़े उपहार मिले हैं, तो कृपया सुनिश्चित करें कि आपके पास एक स्पष्ट पेपर ट्रेल है। यह एक सरल कदम है जो आपको बाद में संभावित टैक्स नोटिस से बचाता है।"
-advisor_opportunity_en:   "Proactively advise your clients to share gift details for their upcoming ITR filing to build trust and demonstrate tax planning expertise."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को आगामी ITR फाइलिंग के लिए उपहार का विवरण साझा करने की सलाह दें, ताकि विश्वास बढ़े और आपकी टैक्स प्लानिंग विशेषज्ञता प्रदर्शित हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

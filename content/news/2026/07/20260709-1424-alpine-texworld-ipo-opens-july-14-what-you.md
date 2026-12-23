@@ -33,10 +33,6 @@ action_command_hi:  "IPO में निवेश करने का निर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Alpine Texworld IPO opens on July 14. If you are considering participating, let's review the prospectus together to see if it fits your risk profile."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Alpine Texworld का IPO 14 जुलाई से खुल रहा है। यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो आइए प्रोस्पेक्टस की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this IPO as an opportunity to educate clients on the difference between primary and secondary market risks."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट्स को प्राइमरी और सेकेंडरी मार्केट के जोखिमों के बीच अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

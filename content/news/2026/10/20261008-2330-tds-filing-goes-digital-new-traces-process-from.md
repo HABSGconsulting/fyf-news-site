@@ -33,10 +33,6 @@ action_command_hi:  "अपने आंतरिक अकाउंटिंग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new TDS filing requirements on TRACES, I recommend checking your compliance setup early to avoid last-minute penalties."
-advisor_talking_point_hi: "TRACES पर नई TDS फाइलिंग आवश्यकताओं के साथ, मैं सलाह देता हूं कि अंतिम समय में पेनल्टी से बचने के लिए अपने अनुपालन सेटअप की जल्दी जांच कर लें।"
-advisor_opportunity_en:   "Offer a 'compliance health check' service to your SME clients to help them transition to the new TRACES filing system."
-advisor_opportunity_hi:   "अपने SME क्लाइंट्स को नई TRACES फाइलिंग प्रणाली में शिफ्ट होने में मदद करने के लिए 'अनुपालन स्वास्थ्य जांच' (compliance health check) सेवा प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

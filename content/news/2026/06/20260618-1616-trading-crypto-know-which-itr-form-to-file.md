@@ -36,10 +36,6 @@ action_command_hi:  "अपने क्रिप्टो एक्सचें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have traded in crypto this year, your ITR filing needs specific attention to VDA schedules. Please share your exchange statements so we can ensure accurate reporting."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि यदि आपने इस वर्ष क्रिप्टो में ट्रेडिंग की है, तो आपके ITR फाइलिंग में VDA शेड्यूल पर विशेष ध्यान देने की आवश्यकता है। कृपया अपने एक्सचेंज स्टेटमेंट साझा करें ताकि हम सटीक रिपोर्टिंग सुनिश्चित कर सकें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review services for clients who may be confused by complex digital asset reporting."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और उन क्लाइंट्स को टैक्स फाइलिंग सहायता प्रदान करें जो डिजिटल एसेट की जटिल रिपोर्टिंग को लेकर भ्रमित हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

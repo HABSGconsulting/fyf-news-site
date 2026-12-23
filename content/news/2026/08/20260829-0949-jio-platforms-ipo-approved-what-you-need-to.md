@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा इक्विटी प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Jio Platforms IPO has received SEBI approval. It is a significant event, and we should discuss how it fits into your broader portfolio strategy once the price band is announced."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Jio Platforms IPO को SEBI से मंजूरी मिल गई है। यह एक महत्वपूर्ण घटना है, और जब इसका प्राइस बैंड घोषित होगा, तो हम चर्चा करेंगे कि यह आपके पोर्टफोलियो के लिए कैसे उपयुक्त है।"
-advisor_opportunity_en:   "Use this news to initiate a portfolio review with clients who have high exposure to the telecom or tech sector."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जिनका टेलीकॉम या टेक सेक्टर में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

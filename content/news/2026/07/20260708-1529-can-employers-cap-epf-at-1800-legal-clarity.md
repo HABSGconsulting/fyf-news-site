@@ -33,10 +33,6 @@ action_command_hi:  "नवीनतम सोशल सिक्योरिट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am flagging this update regarding EPF contribution caps to ensure your payroll processes remain fully compliant. It is important to verify that your current structure aligns with the latest legal interpretations."
-advisor_talking_point_hi: "मैं EPF योगदान कैप के संबंध में इस अपडेट को फ्लैग कर रहा हूँ ताकि यह सुनिश्चित हो सके कि आपकी पेरोल प्रक्रियाएं पूरी तरह से अनुपालन में हैं। यह सत्यापित करना महत्वपूर्ण है कि आपका वर्तमान ढांचा नवीनतम कानूनी व्याख्याओं के अनुरूप है।"
-advisor_opportunity_en:   "Offer a payroll compliance audit service to your MSME clients to help them avoid potential legal disputes."
-advisor_opportunity_hi:   "अपने MSME ग्राहकों को पेरोल अनुपालन ऑडिट सेवा प्रदान करें ताकि उन्हें संभावित कानूनी विवादों से बचने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

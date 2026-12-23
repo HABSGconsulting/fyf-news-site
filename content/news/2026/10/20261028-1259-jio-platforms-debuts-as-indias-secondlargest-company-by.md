@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंडेक्स फंड पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Jio Platforms' massive debut will likely increase its weightage in major indices. We should review your index fund exposure to ensure it aligns with your risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Jio Platforms की बड़ी लिस्टिंग से प्रमुख इंडेक्स में इसका वेटेज बढ़ सकता है। हमें आपके इंडेक्स फंड एक्सपोजर की समीक्षा करनी चाहिए ताकि यह आपके रिस्क प्रोफाइल के अनुरूप रहे।"
-advisor_opportunity_en:   "Use this event to initiate a portfolio review with clients who have high exposure to Nifty/Sensex index funds."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जिनका Nifty/Sensex इंडेक्स फंड में अधिक एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

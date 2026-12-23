@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स रेजिडेंसी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to alert you about the stricter DTAA residency checks. If you have pending tax assessments, we should review your documentation to ensure compliance with these new CBDT requirements."
-advisor_talking_point_hi: "मैं आपको सख्त DTAA रेजिडेंसी जांच के बारे में सतर्क करना चाहता हूँ। यदि आपके कोई टैक्स असेसमेंट पेंडिंग हैं, तो हमें CBDT की इन नई जरूरतों के अनुसार अपने दस्तावेजों की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Offer a tax documentation audit service to your NRI and business owner clients to help them navigate these new, complex verification requirements."
-advisor_opportunity_hi:   "अपने NRI और बिजनेस ओनर क्लाइंट्स को टैक्स डॉक्यूमेंटेशन ऑडिट सर्विस ऑफर करें ताकि वे इन नई और जटिल वेरिफिकेशन जरूरतों को आसानी से पूरा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

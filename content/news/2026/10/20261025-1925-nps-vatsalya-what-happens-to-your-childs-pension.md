@@ -34,10 +34,6 @@ action_command_hi:  "स्कीम के कन्वर्जन निय�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the transition rules for NPS Vatsalya as your child approaches adulthood. It is a seamless process, but keeping KYC ready will ensure no disruption to their long-term corpus."
-advisor_talking_point_hi: "मैं NPS Vatsalya के ट्रांजिशन नियमों के बारे में बताना चाहता था क्योंकि आपका बच्चा जल्द ही 18 वर्ष का होने वाला है। यह एक आसान प्रक्रिया है, लेकिन KYC तैयार रखने से उनके लॉन्ग-टर्म कॉर्पस में कोई रुकावट नहीं आएगी।"
-advisor_opportunity_en:   "Use this to initiate a broader conversation about child education and retirement planning with your existing clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने मौजूदा क्लाइंट्स के साथ बच्चों की शिक्षा और रिटायरमेंट प्लानिंग पर व्यापक चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

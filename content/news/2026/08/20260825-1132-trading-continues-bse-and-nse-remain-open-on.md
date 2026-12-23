@@ -34,10 +34,6 @@ action_command_hi:  "अपने फंड ट्रांसफर और प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that markets are open on August 26. While trading continues, please note that settlement will be impacted by the holiday."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता था कि 26 अगस्त को मार्केट खुले रहेंगे। हालांकि ट्रेडिंग जारी रहेगी, कृपया ध्यान दें कि छुट्टी के कारण सेटलमेंट पर असर पड़ेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about the importance of liquidity management during settlement holidays."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को सेटलमेंट छुट्टियों के दौरान लिक्विडिटी मैनेजमेंट के महत्व की याद दिलाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

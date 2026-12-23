@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक के साथ संपर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share that the RBI is working on new rules to limit how long your bank account can be frozen during cyber fraud investigations. It's a positive step for customer protection."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI नए नियमों पर काम कर रहा है ताकि cyber fraud की जांच के दौरान आपके बैंक अकाउंट को फ्रीज करने की अवधि सीमित की जा सके। यह ग्राहकों की सुरक्षा के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to reach out to clients and emphasize the importance of keeping their KYC and contact information updated to avoid unnecessary account issues."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने क्लाइंट्स से संपर्क करने और उन्हें अकाउंट से जुड़ी समस्याओं से बचने के लिए अपना KYC और संपर्क विवरण अपडेट रखने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

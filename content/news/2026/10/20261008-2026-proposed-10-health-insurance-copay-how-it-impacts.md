@@ -35,10 +35,6 @@ action_command_hi:  "अपने मौजूदा पॉलिसी डॉ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the potential introduction of a mandatory 10% co-pay in health insurance. Let's review your current policy to see if your coverage remains adequate."
-advisor_talking_point_hi: "मैं आपको हेल्थ इंश्योरेंस में अनिवार्य 10% को-पे के संभावित प्रस्ताव के बारे में बताना चाहता हूँ। आइए आपकी वर्तमान पॉलिसी की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका कवर पर्याप्त है।"
-advisor_opportunity_en:   "Proactively reach out to clients to review their health insurance adequacy and suggest top-up plans to mitigate the impact of potential co-pay rules."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करके उनके हेल्थ इंश्योरेंस की पर्याप्तता की समीक्षा करें और को-पे नियमों के प्रभाव को कम करने के लिए टॉप-अप प्लान का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

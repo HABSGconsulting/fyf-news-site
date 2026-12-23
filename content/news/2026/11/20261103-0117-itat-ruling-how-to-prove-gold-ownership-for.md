@@ -34,10 +34,6 @@ action_command_hi:  "घर में रखे सभी सोने के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that clarifies how families can document gold ownership. It is a good reminder to keep your family's gold purchase records organized for tax compliance."
-advisor_talking_point_hi: "मैं आपके साथ ITAT का एक हालिया फैसला साझा करना चाहता था, जो स्पष्ट करता है कि परिवार सोने के स्वामित्व को कैसे प्रमाणित कर सकते हैं। यह टैक्स अनुपालन के लिए आपके परिवार के सोने की खरीद के रिकॉर्ड को व्यवस्थित रखने की एक अच्छी याद दिलाता है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss estate planning and the importance of maintaining digital records for all physical assets, including gold."
-advisor_opportunity_hi:   "इसका उपयोग एस्टेट प्लानिंग पर चर्चा करने और सोने सहित सभी भौतिक संपत्तियों के लिए डिजिटल रिकॉर्ड बनाए रखने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

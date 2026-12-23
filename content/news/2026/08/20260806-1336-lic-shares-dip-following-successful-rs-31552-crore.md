@@ -33,10 +33,6 @@ action_command_hi:  "हिस्सेदारी बिक्री के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "LIC's OFS has concluded successfully. Don't be concerned by the minor price dip; it is a common post-OFS reaction."
-advisor_talking_point_hi: "LIC का OFS सफलतापूर्वक संपन्न हो गया है। शेयरों में आई मामूली गिरावट से परेशान न हों; यह OFS के बाद की एक सामान्य प्रतिक्रिया है।"
-advisor_opportunity_en:   "Reassure clients about the long-term value of LIC and use this to discuss the importance of holding quality stocks through volatility."
-advisor_opportunity_hi:   "क्लाइंट्स को LIC की दीर्घकालिक वैल्यू के बारे में आश्वस्त करें और इसका उपयोग अस्थिरता के दौरान क्वालिटी स्टॉक्स को होल्ड करने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

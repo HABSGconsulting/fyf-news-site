@@ -32,10 +32,6 @@ action_command_hi:  "फंडिंग की बढ़ती लागत क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new RBI collateral rules effective July 1, we should review your current margin utilization to ensure your trading strategy remains cost-efficient."
-advisor_talking_point_hi: "1 जुलाई से प्रभावी RBI के नए कोलेटरल नियमों के साथ, हमें आपके मौजूदा मार्जिन उपयोग की समीक्षा करनी चाहिए ताकि आपकी ट्रेडिंग रणनीति कॉस्ट-एफिशिएंट बनी रहे।"
-advisor_opportunity_en:   "Proactively reach out to active trading clients to help them restructure their collateral to avoid liquidity crunches."
-advisor_opportunity_hi:   "एक्टिव ट्रेडिंग क्लाइंट्स से संपर्क करें और लिक्विडिटी की समस्या से बचने के लिए उन्हें अपना कोलेटरल पुनर्गठित करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

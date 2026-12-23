@@ -34,10 +34,6 @@ action_command_hi:  "आज बोली लगाने से पहले क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Kanohar Electricals IPO closes today. While the 35% GMP looks attractive, please remember that SME IPOs carry higher liquidity risks."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Kanohar Electricals IPO आज बंद हो रहा है। हालाँकि 35% का GMP आकर्षक लग रहा है, लेकिन कृपया ध्यान रखें कि SME IPO में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between mainboard and SME IPO risks."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को मेनबोर्ड और SME IPO के जोखिमों के अंतर के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

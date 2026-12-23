@@ -35,10 +35,6 @@ action_command_hi:  "अपनी विदेशी क्रिप्टो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm reaching out to ensure you're aware of the new FAST-DS 2026 scheme. If you hold any overseas assets or crypto, let's review your compliance status to avoid potential issues."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करने के लिए संपर्क कर रहा हूँ कि आप नई FAST-DS 2026 स्कीम के बारे में जानते हैं। यदि आपके पास कोई विदेशी एसेट्स या क्रिप्टो है, तो आइए संभावित समस्याओं से बचने के लिए आपकी कंप्लायंस स्थिति की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with global portfolios to offer tax advisory services regarding this disclosure scheme."
-advisor_opportunity_hi:   "इस डिस्क्लोजर स्कीम के संबंध में टैक्स एडवाइजरी सेवाएं प्रदान करने के लिए ग्लोबल पोर्टफोलियो वाले HNI क्लाइंट्स से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

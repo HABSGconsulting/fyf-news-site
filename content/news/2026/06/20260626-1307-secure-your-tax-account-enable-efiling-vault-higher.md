@@ -34,10 +34,6 @@ action_command_hi:  "अपने इनकम टैक्स पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new e-Filing Vault security feature on the Income Tax portal. It's a simple, proactive step to ensure your tax data remains secure against unauthorized access."
-advisor_talking_point_hi: "मैं आपको इनकम टैक्स पोर्टल पर आए नए e-Filing Vault सुरक्षा फीचर के बारे में बताना चाहता था। यह आपके टैक्स डेटा को अनधिकृत पहुंच से सुरक्षित रखने के लिए एक सरल और जरूरी कदम है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients and offer assistance with their tax portal security settings, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स से संपर्क करने के एक अवसर के रूप में उपयोग करें और उन्हें उनके टैक्स पोर्टल सुरक्षा सेटिंग्स में सहायता प्रदान करें, जिससे एक व्यापक वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

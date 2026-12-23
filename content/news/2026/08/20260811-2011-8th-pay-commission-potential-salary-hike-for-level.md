@@ -33,10 +33,6 @@ action_command_hi:  "संभावित अतिरिक्त आय क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the ongoing discussions around the 8th Pay Commission. If you are a central government employee, it is a good time to review your investment strategy to deploy any potential salary surplus effectively."
-advisor_talking_point_hi: "मैं 8th Pay Commission को लेकर चल रही चर्चाओं की ओर आपका ध्यान आकर्षित करना चाहता था। यदि आप केंद्र सरकार के कर्मचारी हैं, तो यह अपनी निवेश रणनीति की समीक्षा करने का सही समय है ताकि संभावित वेतन वृद्धि का बेहतर उपयोग किया जा सके।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss increasing SIP contributions or clearing high-interest debt for clients expecting a salary hike."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ SIP योगदान बढ़ाने या उच्च-ब्याज वाले कर्ज को चुकाने पर चर्चा करने के अवसर के रूप में उपयोग करें, जिन्हें वेतन वृद्धि की उम्मीद है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

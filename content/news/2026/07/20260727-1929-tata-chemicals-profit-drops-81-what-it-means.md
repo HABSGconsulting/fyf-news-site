@@ -32,10 +32,6 @@ action_command_hi:  "अपने निवेश के नजरिए की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Q1 results for Tata Chemicals, which showed a sharp 81% dip in profits due to rising expenses. It is a good time to review your position in this stock to ensure it still aligns with your long-term goals."
-advisor_talking_point_hi: "मैं Tata Chemicals के हालिया Q1 नतीजों की ओर आपका ध्यान दिलाना चाहता था, जहां खर्च बढ़ने के कारण मुनाफे में 81% की गिरावट आई है। यह आपके पोर्टफोलियो में इस शेयर की स्थिति की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of sector diversification and fundamental analysis with your clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ सेक्टर डायवर्सिफिकेशन और फंडामेंटल एनालिसिस के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

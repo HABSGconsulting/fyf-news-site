@@ -33,10 +33,6 @@ action_command_hi:  "हमेशा अपना ITR फाइलिंग अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This recent ITAT ruling is a reminder of the importance of procedural compliance in tax matters. If you ever receive a notice, please share it with me immediately so we can check the timelines."
-advisor_talking_point_hi: "यह हालिया ITAT फैसला टैक्स मामलों में प्रक्रियात्मक अनुपालन के महत्व की याद दिलाता है। यदि आपको कभी कोई नोटिस मिले, तो कृपया उसे तुरंत मेरे साथ साझा करें ताकि हम समय सीमा की जांच कर सकें।"
-advisor_opportunity_en:   "Use this to emphasize the value of professional tax filing and the importance of organized financial documentation for your clients."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के लिए प्रोफेशनल टैक्स फाइलिंग और व्यवस्थित वित्तीय दस्तावेजों के महत्व पर जोर देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

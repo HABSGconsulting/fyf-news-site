@@ -35,10 +35,6 @@ action_command_hi:  "ग्रामीण-निर्भर क्षेत्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the monsoon situation closely as it could impact rural consumption and specific sectors in your portfolio."
-advisor_talking_point_hi: "मैं मानसून की स्थिति पर बारीकी से नजर रख रहा हूँ क्योंकि यह ग्रामीण खपत और आपके पोर्टफोलियो के विशिष्ट क्षेत्रों को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Proactively discuss portfolio resilience and the importance of sector diversification with your clients."
-advisor_opportunity_hi:   "अपने ग्राहकों के साथ पोर्टफोलियो की मजबूती और सेक्टर विविधीकरण के महत्व पर सक्रिय रूप से चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

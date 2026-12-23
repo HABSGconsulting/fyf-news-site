@@ -33,10 +33,6 @@ action_command_hi:  "अपने फॉर्म 16 या पेस्लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that your upcoming Diwali bonus will be treated as part of your taxable salary. Please ensure your tax planning accounts for this additional income to avoid any shortfall at year-end."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि आपका आने वाला दिवाली बोनस आपकी टैक्सेबल सैलरी का हिस्सा माना जाएगा। कृपया सुनिश्चित करें कि आपकी टैक्स प्लानिंग में इस अतिरिक्त आय को शामिल किया गया है ताकि साल के अंत में कोई कमी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's annual tax projection and suggest tax-saving investments if the bonus pushes them into a higher bracket."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के वार्षिक टैक्स प्रोजेक्शन की समीक्षा करने के लिए करें और यदि बोनस उन्हें उच्च टैक्स ब्रैकेट में ले जाता है, तो टैक्स-बचत निवेश का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो में FM
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent regulatory news regarding Nestle India. While this creates short-term volatility, it does not fundamentally change the company's long-term value proposition."
-advisor_talking_point_hi: "मैं Nestle India से जुड़ी हालिया रेगुलेटरी खबर के बारे में बताना चाहता था। हालांकि इससे शॉर्ट-टर्म में उतार-चढ़ाव हो सकता है, लेकिन यह कंपनी के लॉन्ग-टर्म वैल्यू पर कोई बड़ा असर नहीं डालता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of sector diversification with clients who have high exposure to single FMCG stocks."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का FMCG स्टॉक्स में ज्यादा एक्सपोजर है, उनके साथ सेक्टर डाइवर्सिफिकेशन के महत्व पर चर्चा करने का यह सही मौका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "निजी संपत्तियों पर नु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify a recent ITAT ruling regarding personal vehicle sales. Please note that losses on personal cars cannot be claimed as capital losses, regardless of how they are recorded."
-advisor_talking_point_hi: "मैं निजी वाहन बिक्री के संबंध में हाल ही में आए ITAT के फैसले पर स्पष्टता देना चाहता था। कृपया ध्यान दें कि पर्सनल कार पर हुए नुकसान को कैपिटल लॉस के रूप में क्लेम नहीं किया जा सकता, चाहे उन्हें कैसे भी रिकॉर्ड किया गया हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' asset classification and ensure their tax filings are accurate."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के एसेट क्लासिफिकेशन की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनकी टैक्स फाइलिंग सटीक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

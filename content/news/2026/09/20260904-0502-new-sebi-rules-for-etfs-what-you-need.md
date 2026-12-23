@@ -35,10 +35,6 @@ action_command_hi:  "अपने लिमिट ऑर्डर्स की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI has updated the trading framework for ETFs effective September 7. These changes aim to improve price discovery, so you might notice slight differences in how your orders execute during the pre-open session."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने 7 सितंबर से ETF के लिए ट्रेडिंग नियमों में बदलाव किया है। ये बदलाव प्राइस डिस्कवरी को बेहतर बनाने के लिए हैं, इसलिए आप प्री-ओपन सेशन के दौरान अपने ऑर्डर्स के निष्पादन में मामूली अंतर देख सकते हैं।"
-advisor_opportunity_en:   "Use this update to reach out to active clients and demonstrate your proactive monitoring of regulatory changes. It's a great time to discuss the benefits of ETFs versus direct stocks."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने सक्रिय क्लाइंट्स से संपर्क करने और नियामक परिवर्तनों पर अपनी सतर्कता दिखाने के लिए करें। यह डायरेक्ट स्टॉक्स की तुलना में ETF के लाभों पर चर्चा करने का एक अच्छा अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

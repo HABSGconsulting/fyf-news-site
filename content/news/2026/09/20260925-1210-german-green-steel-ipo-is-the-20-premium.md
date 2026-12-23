@@ -34,10 +34,6 @@ action_command_hi:  "केवल ग्रे मार्केट की ध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am monitoring the German Green Steel IPO for clients interested in the green energy space. While the 20% GMP looks attractive, we should evaluate if the valuation aligns with our long-term portfolio goals."
-advisor_talking_point_hi: "मैं ग्रीन एनर्जी क्षेत्र में रुचि रखने वाले ग्राहकों के लिए German Green Steel IPO पर नजर रख रहा हूँ। हालांकि 20% का GMP आकर्षक लग रहा है, लेकिन हमें यह मूल्यांकन करना चाहिए कि क्या इसका वैल्यूएशन हमारे दीर्घकालिक पोर्टफोलियो लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this IPO as a conversation starter to educate clients on the difference between 'listing gains' and 'long-term value creation' in green energy."
-advisor_opportunity_hi:   "इस IPO का उपयोग ग्राहकों को ग्रीन एनर्जी में 'लिस्टिंग गेन' और 'दीर्घकालिक मूल्य निर्माण' के बीच के अंतर के बारे में शिक्षित करने के लिए एक बातचीत की शुरुआत के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप इस डिविडेंड के ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that Bharti Airtel has announced a record dividend. If you are looking to capture this, please ensure your buy orders are executed by July 23."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि Bharti Airtel ने रिकॉर्ड डिविडेंड की घोषणा की है। यदि आप इसका लाभ उठाना चाहते हैं, तो सुनिश्चित करें कि आपके बाय ऑर्डर 23 जुलाई तक पूरे हो जाएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's dividend income strategy and reinvestment plans for the upcoming payout."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट की डिविडेंड इनकम स्ट्रैटेजी और आगामी भुगतान के लिए री-इन्वेस्टमेंट प्लान की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

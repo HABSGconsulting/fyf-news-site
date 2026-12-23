@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक PFRDA अपडेट्स पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "PFRDA is looking to simplify NPS access through new digital routes. This is a positive step for your long-term retirement planning."
-advisor_talking_point_hi: "PFRDA नए डिजिटल रास्तों के माध्यम से NPS एक्सेस को सरल बनाने पर विचार कर रहा है। यह आपकी दीर्घकालिक रिटायरमेंट प्लानिंग के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this update to re-engage clients on their retirement goals and the importance of NPS in their portfolio."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग क्लाइंट्स के साथ उनके रिटायरमेंट लक्ष्यों और उनके पोर्टफोलियो में NPS के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

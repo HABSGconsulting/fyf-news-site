@@ -34,10 +34,6 @@ action_command_hi:  "NFO बंद होने से पहले अपने
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Abakkus has launched a new dynamic asset allocation NFO. It's an option for those looking to automate their equity-debt balancing, but let's review your current portfolio before making any changes."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Abakkus ने एक नया dynamic asset allocation NFO लॉन्च किया है। यह उन लोगों के लिए एक विकल्प है जो अपने equity-debt संतुलन को automate करना चाहते हैं, लेकिन कोई भी बदलाव करने से पहले आइए आपके मौजूदा portfolio की समीक्षा करें।"
-advisor_opportunity_en:   "Use this launch to initiate a portfolio review with clients who have been asking for lower volatility options in their equity-heavy portfolios."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग उन ग्राहकों के साथ portfolio समीक्षा शुरू करने के लिए करें जो अपने equity-heavy portfolios में कम अस्थिरता वाले विकल्पों के बारे में पूछ रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले रिट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Behari Lal Engineering IPO has opened. If you are considering an application, let's review if it fits your current portfolio allocation."
-advisor_talking_point_hi: "Behari Lal Engineering IPO खुल गया है। यदि आप आवेदन करने पर विचार कर रहे हैं, तो आइए देखें कि क्या यह आपके पोर्टफोलियो एलोकेशन के लिए सही है।"
-advisor_opportunity_en:   "Engage clients on their IPO strategy and ensure they aren't over-allocating to high-risk primary market issues."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ उनकी IPO रणनीति पर चर्चा करें और सुनिश्चित करें कि वे हाई-रिस्क प्राइमरी मार्केट इश्यू में बहुत अधिक निवेश न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

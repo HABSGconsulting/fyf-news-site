@@ -33,10 +33,6 @@ action_command_hi:  "डिजिटल एसेट्स को लेकर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that US regulatory progress on crypto might influence global sentiment. It is a space to watch for long-term portfolio diversification."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि क्रिप्टो पर US में रेगुलेटरी प्रगति ग्लोबल सेंटीमेंट को प्रभावित कर सकती है। लॉन्ग-टर्म पोर्टफोलियो डाइवर्सिफिकेशन के लिए इस पर नज़र रखना ज़रूरी है।"
-advisor_opportunity_en:   "Use this to discuss the evolving nature of global asset classes with HNI clients interested in high-risk, high-reward sectors."
-advisor_opportunity_hi:   "हाई-रिस्क, हाई-रिवॉर्ड सेक्टर में रुचि रखने वाले HNI क्लाइंट्स के साथ ग्लोबल एसेट क्लासेस की बदलती प्रकृति पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

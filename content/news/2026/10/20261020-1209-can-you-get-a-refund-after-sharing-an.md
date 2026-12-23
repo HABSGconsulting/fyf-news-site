@@ -34,10 +34,6 @@ action_command_hi:  "अपना OTP कभी किसी के साथ �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this important update regarding cyber fraud. While the court ruled in favor of the customer, please remember that sharing an OTP is the biggest risk to your account safety."
-advisor_talking_point_hi: "मैं साइबर धोखाधड़ी के संबंध में यह महत्वपूर्ण अपडेट साझा करना चाहता था। हालांकि अदालत ने ग्राहक के पक्ष में फैसला सुनाया, लेकिन कृपया याद रखें कि OTP साझा करना आपके अकाउंट की सुरक्षा के लिए सबसे बड़ा जोखिम है।"
-advisor_opportunity_en:   "Use this to educate clients on digital hygiene and the importance of securing their banking credentials."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डिजिटल स्वच्छता और उनके बैंकिंग क्रेडेंशियल्स को सुरक्षित रखने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

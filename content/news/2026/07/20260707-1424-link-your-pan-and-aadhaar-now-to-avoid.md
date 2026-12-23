@@ -35,10 +35,6 @@ action_command_hi:  "Income tax e-filing पोर्टल पर लॉग इ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you to ensure your PAN and Aadhaar are linked. An inactive PAN can cause significant delays in your tax refunds and financial transactions."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि आप अपना PAN और Aadhaar लिंक सुनिश्चित कर लें। निष्क्रिय PAN होने से आपके tax refunds और financial transactions में बड़ी बाधा आ सकती है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'tax health check' for your clients, ensuring their KYC and tax documentation are up to date."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'tax health check' के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके KYC और tax documentation अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

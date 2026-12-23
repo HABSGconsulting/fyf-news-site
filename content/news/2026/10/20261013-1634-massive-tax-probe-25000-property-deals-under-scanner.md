@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent IT department crackdown on property transactions in Gurugram. It is a good reminder to ensure all your real estate records and PAN filings are perfectly aligned."
-advisor_talking_point_hi: "मैं आपको गुरुग्राम में प्रॉपर्टी लेनदेन पर इनकम टैक्स विभाग की हालिया कार्रवाई के बारे में बताना चाहता था। यह सुनिश्चित करने का एक अच्छा समय है कि आपके सभी रियल एस्टेट रिकॉर्ड और PAN फाइलिंग पूरी तरह से सही हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax Compliance Audit' for HNI clients with diversified real estate portfolios."
-advisor_opportunity_hi:   "इसे अपने उन HNI क्लाइंट्स के लिए 'टैक्स कंप्लायंस ऑडिट' की पेशकश करने के अवसर के रूप में उपयोग करें जिनके पास रियल एस्टेट पोर्टफोलियो है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

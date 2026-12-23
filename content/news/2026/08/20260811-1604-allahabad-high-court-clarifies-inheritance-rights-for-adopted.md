@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वसीयत और उत्तराध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this recent court ruling regarding inheritance. It is a good reminder to keep your estate planning documents updated."
-advisor_talking_point_hi: "मैं विरासत के संबंध में इस हालिया अदालती फैसले की ओर ध्यान दिलाना चाहता था। यह अपनी एस्टेट प्लानिंग के दस्तावेजों को अपडेट रखने की याद दिलाने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this news to initiate conversations about estate planning and the importance of a well-drafted Will with your clients."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ एस्टेट प्लानिंग और एक अच्छी तरह से तैयार की गई वसीयत के महत्व पर बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

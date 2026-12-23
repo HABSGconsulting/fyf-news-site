@@ -33,10 +33,6 @@ action_command_hi:  "अपने सलाहकारों के साथ �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that provides clarity on TDS liabilities for contractual staff. It is a good time to review your current service contracts."
-advisor_talking_point_hi: "मैं आपके साथ ITAT का एक हालिया फैसला साझा करना चाहता हूँ जो कॉन्ट्रैक्ट स्टाफ के लिए TDS देनदारियों पर स्पष्टता देता है। अपने वर्तमान सर्विस कॉन्ट्रैक्ट्स की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Reach out to your business owner clients to help them audit their service contracts and ensure their TDS practices align with this new legal clarity."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से संपर्क करें और उनके सर्विस कॉन्ट्रैक्ट्स का ऑडिट करने में मदद करें ताकि उनकी TDS प्रक्रियाएं इस नई कानूनी स्पष्टता के अनुरूप हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

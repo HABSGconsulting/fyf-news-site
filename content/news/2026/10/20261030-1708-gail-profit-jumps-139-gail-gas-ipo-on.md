@@ -33,10 +33,6 @@ action_command_hi:  "संभावित वैल्यू अनलॉकि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "GAIL's strong Q2 results and the upcoming GAIL Gas IPO are positive developments for your portfolio exposure."
-advisor_talking_point_hi: "GAIL के शानदार Q2 परिणाम और आगामी GAIL Gas IPO आपके पोर्टफोलियो के लिए सकारात्मक घटनाक्रम हैं।"
-advisor_opportunity_en:   "Discuss the potential for value unlocking in PSU subsidiaries with clients looking for long-term growth."
-advisor_opportunity_hi:   "लंबी अवधि की वृद्धि चाहने वाले ग्राहकों के साथ PSU सहायक कंपनियों में वैल्यू अनलॉकिंग की संभावना पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

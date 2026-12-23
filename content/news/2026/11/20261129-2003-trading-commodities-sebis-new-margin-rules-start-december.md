@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा ओपन पोजीश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI's new margin rules for commodity derivatives kick in on December 1. Please ensure your trading capital is adjusted to meet these new 6-10% requirements to avoid any margin calls."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि कमोडिटी डेरिवेटिव्स के लिए SEBI के नए मार्जिन नियम 1 दिसंबर से लागू हो रहे हैं। कृपया सुनिश्चित करें कि आपकी ट्रेडिंग कैपिटल इन नए 6-10% नियमों के अनुसार है ताकि किसी भी मार्जिन कॉल से बचा जा सके।"
-advisor_opportunity_en:   "Use this regulatory change to initiate a portfolio health check with your active trading clients, emphasizing risk management and capital efficiency."
-advisor_opportunity_hi:   "इस रेगुलेटरी बदलाव का उपयोग अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ पोर्टफोलियो हेल्थ चेक शुरू करने के लिए करें, जिसमें रिस्क मैनेजमेंट और कैपिटल एफिशिएंसी पर जोर दिया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

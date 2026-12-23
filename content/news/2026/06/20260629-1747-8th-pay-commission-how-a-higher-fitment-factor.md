@@ -32,10 +32,6 @@ action_command_hi:  "अपनी भविष्य की संभावि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission discussions gaining traction, it's a good time to review your long-term financial goals in anticipation of potential salary hikes."
-advisor_talking_point_hi: "8th Pay Commission की चर्चाओं के साथ, यह संभावित सैलरी बढ़ोतरी को ध्यान में रखते हुए अपने दीर्घकालिक वित्तीय लक्ष्यों की समीक्षा करने का अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a conversation starter to increase SIP contributions for clients expecting a salary hike."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ SIP योगदान बढ़ाने के लिए बातचीत शुरू करने के लिए करें, जिन्हें सैलरी बढ़ोतरी की उम्मीद है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

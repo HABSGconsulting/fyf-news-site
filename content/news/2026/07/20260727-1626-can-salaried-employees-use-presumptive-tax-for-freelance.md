@@ -34,10 +34,6 @@ action_command_hi:  "ITR फाइल करने से पहले यह �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have freelance income, you might be eligible for presumptive taxation under section 44ADA. Let's review your ITR filing strategy."
-advisor_talking_point_hi: "यदि आपकी फ्रीलांस आय है, तो आप सेक्शन 44ADA के तहत प्रिजम्पटिव टैक्सेशन के लिए पात्र हो सकते हैं। आइए आपकी ITR फाइलिंग रणनीति की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to offer tax planning services to your salaried clients who have started side hustles or freelance work."
-advisor_opportunity_hi:   "इसका उपयोग उन वेतनभोगी क्लाइंट्स को टैक्स प्लानिंग सेवाएं देने के लिए करें जिन्होंने साइड हसल या फ्रीलांस काम शुरू किया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

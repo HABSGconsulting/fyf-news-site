@@ -34,10 +34,6 @@ action_command_hi:  "लीवरेज्ड IPO फंडिंग का व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that IPO financing options are becoming available for the upcoming Jio issue. While leverage can boost your bid, please ensure you understand the repayment terms and interest costs involved."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि आगामी Jio IPO के लिए फंडिंग के विकल्प उपलब्ध हो रहे हैं। हालांकि लीवरेज आपकी बोली को बढ़ा सकता है, लेकिन कृपया इसमें शामिल पुनर्भुगतान शर्तों और ब्याज लागत को अच्छी तरह समझ लें।"
-advisor_opportunity_en:   "Use this to discuss IPO strategy with clients and ensure they have their KYC and funding accounts ready for the October 21 launch."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ IPO रणनीति पर चर्चा करने और यह सुनिश्चित करने के लिए करें कि 21 अक्टूबर के लॉन्च के लिए उनके KYC और फंडिंग खाते तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

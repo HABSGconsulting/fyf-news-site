@@ -33,10 +33,6 @@ action_command_hi:  "अपने विदेशी पोर्टफोलि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are planning to liquidate your US-listed shares after moving back to India, the currency fluctuation impact is fully taxable. Let's review your exit strategy to ensure your tax planning is efficient."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि यदि आप भारत वापस आने के बाद अपने US-लिस्टेड शेयरों को बेचने की योजना बना रहे हैं, तो करेंसी में उतार-चढ़ाव से होने वाला प्रभाव पूरी तरह से टैक्सेबल है। आइए आपकी एग्जिट स्ट्रैटेजी की समीक्षा करें ताकि आपकी टैक्स प्लानिंग सही रहे।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to NRI clients planning to return to India. Offer a comprehensive tax-efficient liquidation and portfolio restructuring plan."
-advisor_opportunity_hi:   "इसका उपयोग उन NRI क्लाइंट्स से संपर्क करने के लिए करें जो भारत लौटने की योजना बना रहे हैं। उन्हें टैक्स-एफिशिएंट लिक्विडेशन और पोर्टफोलियो रीस्ट्रक्चरिंग की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

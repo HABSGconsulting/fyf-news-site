@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर लॉग इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that EPF transfers are now automated, but they still require your UAN and KYC to be perfectly synced. Please check your portal to ensure your retirement corpus is correctly consolidated."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि EPF ट्रांसफर अब ऑटोमेटेड हैं, लेकिन इसके लिए आपका UAN और KYC पूरी तरह सिंक होना जरूरी है। कृपया अपने पोर्टल पर जांचें कि आपका रिटायरमेंट कॉर्पस सही ढंग से कंसोलिडेट हो गया है।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's overall retirement planning and ensure their EPF, NPS, and other assets are aligned."
-advisor_opportunity_hi:   "इसे क्लाइंट की रिटायरमेंट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके EPF, NPS और अन्य एसेट्स सही दिशा में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

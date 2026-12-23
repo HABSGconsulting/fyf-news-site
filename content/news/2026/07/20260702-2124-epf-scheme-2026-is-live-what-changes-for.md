@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर लॉग इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The new EPF Scheme 2026 has been implemented. I recommend we review your retirement corpus projections to see if these changes affect your long-term goals."
-advisor_talking_point_hi: "नई EPF स्कीम 2026 लागू हो गई है। मैं सुझाव देता हूँ कि हम आपके रिटायरमेंट कॉर्पस के अनुमानों की समीक्षा करें ताकि यह देख सकें कि क्या ये बदलाव आपके दीर्घकालिक लक्ष्यों को प्रभावित करते हैं।"
-advisor_opportunity_en:   "Use this regulatory update to initiate a comprehensive retirement planning review for your salaried clients."
-advisor_opportunity_hi:   "इस रेगुलेटरी अपडेट का उपयोग अपने वेतनभोगी क्लाइंट्स के लिए व्यापक रिटायरमेंट प्लानिंग समीक्षा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

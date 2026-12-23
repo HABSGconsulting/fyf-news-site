@@ -34,10 +34,6 @@ action_command_hi:  "बिक्री को अंतिम रूप दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that if you are planning to sell agricultural land, the tax treatment depends heavily on its location. We should review the urban limits to see if you can optimize your LTCG liability."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि यदि आप कृषि भूमि बेचने की योजना बना रहे हैं, तो उस पर टैक्स का नियम उसकी लोकेशन पर निर्भर करता है। हमें यह जांचना चाहिए कि क्या आप अपनी LTCG देनदारी को कम करने के लिए Section 54F का लाभ उठा सकते हैं।"
-advisor_opportunity_en:   "Use this to initiate tax-planning discussions with HNI clients who hold land assets, potentially leading to new investment mandates for the proceeds."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स के साथ टैक्स-प्लानिंग चर्चा शुरू करने के लिए करें जिनके पास भूमि संपत्ति है, जिससे बिक्री से प्राप्त राशि के लिए नए निवेश के अवसर मिल सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

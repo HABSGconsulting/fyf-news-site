@@ -34,10 +34,6 @@ action_command_hi:  "अपने ट्रेडिंग सॉफ्टवे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Please note the new Closing Auction Session rules for F&O. Ensure your trading desk is updated to avoid execution errors during the market close."
-advisor_talking_point_hi: "कृपया F&O के लिए नए क्लोजिंग ऑक्शन सेशन नियमों पर ध्यान दें। सुनिश्चित करें कि आपका ट्रेडिंग डेस्क अपडेटेड है ताकि मार्केट बंद होते समय एग्जीक्यूशन में कोई गलती न हो।"
-advisor_opportunity_en:   "Host a webinar for active trading clients explaining the technical nuances of the new CAS to build authority and trust."
-advisor_opportunity_hi:   "अपने सक्रिय ट्रेडिंग ग्राहकों के लिए एक वेबिनार आयोजित करें, जिसमें नए CAS की तकनीकी बारीकियों को समझाएं ताकि आपका विश्वास और प्रभाव बढ़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

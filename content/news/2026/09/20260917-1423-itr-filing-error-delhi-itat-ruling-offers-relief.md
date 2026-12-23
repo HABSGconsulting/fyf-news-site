@@ -33,10 +33,6 @@ action_command_hi:  "अपने सबमिट किए गए ITR एकन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent ITAT ruling; it provides a useful precedent if you ever accidentally select the wrong tax regime in your ITR."
-advisor_talking_point_hi: "मैं आपका ध्यान इस हालिया ITAT फैसले की ओर दिलाना चाहता हूँ; यदि कभी ITR में गलती से गलत टैक्स regime चुन लिया जाए, तो यह एक उपयोगी मिसाल साबित हो सकता है।"
-advisor_opportunity_en:   "Use this to emphasize the importance of professional tax filing services to avoid such litigation stress."
-advisor_opportunity_hi:   "इस केस का उपयोग यह समझाने के लिए करें कि ऐसी कानूनी उलझनों से बचने के लिए प्रोफेशनल टैक्स फाइलिंग सेवाएं कितनी जरूरी हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

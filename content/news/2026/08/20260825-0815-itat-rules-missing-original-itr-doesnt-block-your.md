@@ -34,10 +34,6 @@ action_command_hi:  "यदि आपका कोई रिफंड क्ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a positive ITAT ruling that clarifies that a missing original ITR does not automatically disqualify you from a TDS refund."
-advisor_talking_point_hi: "मैं एक सकारात्मक ITAT फैसले के बारे में बताना चाहता था, जो स्पष्ट करता है कि ओरिजिनल ITR न होने पर भी आप TDS रिफंड के लिए अयोग्य नहीं हो जाते।"
-advisor_opportunity_en:   "Proactively reach out to clients who have had refund claims rejected on technical grounds to see if this ruling helps their case."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जिनके रिफंड क्लेम तकनीकी आधार पर खारिज हुए हैं, ताकि यह देखा जा सके कि क्या यह फैसला उनके मामले में मदद कर सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

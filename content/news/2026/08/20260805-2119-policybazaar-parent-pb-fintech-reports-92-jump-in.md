@@ -34,10 +34,6 @@ action_command_hi:  "अपने फिनटेक सेक्टर के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q1 performance from PB Fintech. Their 92% profit growth confirms the scalability of their insurance distribution model."
-advisor_talking_point_hi: "मैं आपको PB Fintech के शानदार Q1 नतीजों के बारे में बताना चाहता था। इनका 92% मुनाफा इनके इंश्योरेंस डिस्ट्रीब्यूशन मॉडल की मजबूती को दर्शाता है।"
-advisor_opportunity_en:   "Use this momentum to discuss the growth potential of digital insurance platforms with clients interested in new-age tech stocks."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग उन क्लाइंट्स के साथ डिजिटल इंश्योरेंस प्लेटफॉर्म की ग्रोथ क्षमता पर चर्चा करने के लिए करें जो नई पीढ़ी के टेक स्टॉक्स में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

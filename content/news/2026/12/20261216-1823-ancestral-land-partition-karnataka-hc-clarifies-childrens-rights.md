@@ -32,10 +32,6 @@ action_command_hi:  "अपने परिवार के बंटवार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am sharing a recent court ruling regarding ancestral property rights that might be relevant for your long-term estate planning."
-advisor_talking_point_hi: "मैं पैतृक संपत्ति के अधिकारों पर आया एक हालिया कोर्ट का फैसला साझा कर रहा हूं, जो आपकी लॉन्ग-टर्म एस्टेट प्लानिंग के लिए महत्वपूर्ण हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate conversations about succession planning and the importance of clear documentation for HNI clients."
-advisor_opportunity_hi:   "इस खबर का उपयोग HNI क्लाइंट्स के साथ सक्सेशन प्लानिंग और स्पष्ट दस्तावेजों के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

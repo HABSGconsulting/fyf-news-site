@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो की व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing to lower the asset threshold for accredited investors. If this passes, it could open up more AIF and private equity avenues for your portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूं कि SEBI ने एक्रेडिटेड इन्वेस्टर के लिए एसेट की सीमा कम करने का प्रस्ताव दिया है। यदि यह लागू होता है, तो यह आपके पोर्टफोलियो के लिए AIF और प्राइवेट इक्विटी के अधिक रास्ते खोल सकता है।"
-advisor_opportunity_en:   "Use this to initiate conversations with HNI clients about the benefits of AIFs and alternative asset allocation strategies."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ AIF के लाभों और वैकल्पिक एसेट एलोकेशन रणनीतियों के बारे में बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

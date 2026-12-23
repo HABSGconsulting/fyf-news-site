@@ -33,10 +33,6 @@ action_command_hi:  "बिक्री को अंतिम रूप दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are considering selling inherited property, let's review the tax implications first. We can structure the sale to optimize your capital gains tax liability."
-advisor_talking_point_hi: "यदि आप विरासत में मिली संपत्ति बेचने पर विचार कर रहे हैं, तो आइए पहले इसके टैक्स प्रभावों की समीक्षा करें। हम आपकी capital gains tax देनदारी को कम करने के लिए बिक्री की योजना बना सकते हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients who have recently inherited assets to offer tax-efficient liquidation strategies."
-advisor_opportunity_hi:   "जिन ग्राहकों को हाल ही में संपत्ति विरासत में मिली है, उनसे संपर्क करें और उन्हें टैक्स-कुशल लिक्विडेशन रणनीतियों की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

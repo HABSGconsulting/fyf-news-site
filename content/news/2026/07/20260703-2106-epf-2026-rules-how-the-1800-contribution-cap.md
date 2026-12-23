@@ -32,10 +32,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new EPF 2026 rules limiting contributions to ₹1,800. If you were relying on higher EPF contributions for your retirement, we should discuss alternative investment avenues to bridge the gap."
-advisor_talking_point_hi: "मैं आपको EPF 2026 के नए नियमों के बारे में सचेत करना चाहता हूँ, जो योगदान को ₹1,800 तक सीमित करते हैं। यदि आप रिटायरमेंट के लिए EPF पर निर्भर थे, तो हमें इस अंतर को भरने के लिए अन्य निवेश विकल्पों पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to salaried clients to re-evaluate their retirement planning and pitch NPS or SIPs to cover the potential shortfall."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स से संपर्क करें और उनके रिटायरमेंट प्लानिंग का पुनर्मूल्यांकन करें। इस कमी को पूरा करने के लिए उन्हें NPS या SIP का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

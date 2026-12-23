@@ -32,10 +32,6 @@ action_command_hi:  "बढ़ोतरी की पुष्टि के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are a government employee, keep an eye on the upcoming Cabinet announcement regarding the DA hike. This could provide a welcome boost to your festive cash flow."
-advisor_talking_point_hi: "यदि आप एक सरकारी कर्मचारी हैं, तो DA बढ़ोतरी के संबंध में आगामी कैबिनेट घोषणा पर नजर रखें। यह आपके त्योहारी कैश फ्लो के लिए एक अच्छा बढ़ावा हो सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss increasing SIP contributions with clients who receive the arrears."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ SIP योगदान बढ़ाने पर चर्चा करने के अवसर के रूप में करें जिन्हें एरियर (बकाया) मिलता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

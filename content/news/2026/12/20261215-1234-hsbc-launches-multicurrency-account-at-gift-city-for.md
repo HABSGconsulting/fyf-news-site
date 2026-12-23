@@ -32,10 +32,6 @@ action_command_hi:  "अपनी अंतरराष्ट्रीय बै
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that HSBC has launched a new multi-currency account at GIFT City, which could be a useful tool if you manage frequent international transactions."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि HSBC ने GIFT City में एक नया मल्टी-करेंसी अकाउंट लॉन्च किया है, जो आपके अंतरराष्ट्रीय लेनदेन को प्रबंधित करने के लिए एक उपयोगी टूल हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate a conversation with HNI clients about their international liquidity management and cross-border investment needs."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ उनकी अंतरराष्ट्रीय लिक्विडिटी मैनेजमेंट और क्रॉस-बॉर्डर निवेश जरूरतों पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

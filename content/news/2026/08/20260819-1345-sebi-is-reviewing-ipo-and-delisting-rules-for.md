@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is currently reviewing IPO and delisting norms for smaller companies. We will monitor these updates to ensure your portfolio remains aligned with the evolving regulatory landscape."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI वर्तमान में छोटी कंपनियों के लिए IPO और delisting नियमों की समीक्षा कर रहा है। हम इन अपडेट्स पर नजर रखेंगे ताकि यह सुनिश्चित हो सके कि आपका पोर्टफोलियो बदलती नियामक स्थितियों के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of quality and liquidity in small-cap selections with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ small-cap चयन में क्वालिटी और लिक्विडिटी के महत्व पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

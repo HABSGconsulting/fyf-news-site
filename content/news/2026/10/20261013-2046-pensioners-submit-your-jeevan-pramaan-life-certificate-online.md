@@ -32,10 +32,6 @@ action_command_hi:  "समय सीमा समाप्त होने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a friendly reminder that the window for Jeevan Pramaan submission is opening soon. Please ensure you complete this to avoid any disruption in your pension payments."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि जीवन प्रमाण पत्र जमा करने की प्रक्रिया जल्द ही शुरू हो रही है। कृपया सुनिश्चित करें कि आप इसे समय पर पूरा कर लें ताकि आपकी पेंशन भुगतान में कोई बाधा न आए।"
-advisor_opportunity_en:   "Assist your senior citizen clients with the digital submission process to deepen trust and provide value-added service."
-advisor_opportunity_hi:   "अपने वरिष्ठ नागरिक क्लाइंट्स को डिजिटल सबमिशन प्रक्रिया में सहायता करें, इससे आपका भरोसा बढ़ेगा और आप बेहतर सेवा प्रदान कर पाएंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

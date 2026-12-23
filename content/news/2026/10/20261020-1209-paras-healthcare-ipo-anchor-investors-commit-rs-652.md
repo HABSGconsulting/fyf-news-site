@@ -32,10 +32,6 @@ action_command_hi:  "21 अक्टूबर को IPO खुलने से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Paras Healthcare has completed its anchor book allotment at Rs 693 per share. If you are considering this IPO, ensure your ASBA application is ready by the opening date."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Paras Healthcare ने 693 रुपये प्रति शेयर पर अपना एंकर बुक अलॉटमेंट पूरा कर लिया है। यदि आप इस IPO में निवेश करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि आपका ASBA आवेदन खुलने की तारीख तक तैयार हो।"
-advisor_opportunity_en:   "Use this anchor book data to discuss the valuation comfort of the IPO with your clients."
-advisor_opportunity_hi:   "इस एंकर बुक डेटा का उपयोग अपने क्लाइंट्स के साथ IPO के वैल्यूएशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

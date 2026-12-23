@@ -35,10 +35,6 @@ action_command_hi:  "अपने इंटरनेशनल इक्विट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the US Fed is maintaining a firm stance on inflation, which suggests interest rates may stay higher for longer. This reinforces the need to stick to your long-term asset allocation rather than chasing short-term market noise."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि US Fed ने inflation को लेकर अपना सख्त रुख बरकरार रखा है, जिसका मतलब है कि ब्याज दरें लंबे समय तक ऊँची रह सकती हैं। यह इस बात की पुष्टि करता है कि हमें शॉर्ट-टर्म मार्केट शोर के बजाय अपने लॉन्ग-टर्म एसेट एलोकेशन पर टिके रहना चाहिए।"
-advisor_opportunity_en:   "Use this clarity to discuss the importance of quality, debt-free companies in client portfolios, as higher-for-longer rates typically favor fundamentally strong businesses."
-advisor_opportunity_hi:   "इस स्पष्टता का उपयोग क्लाइंट्स के साथ क्वालिटी और कर्ज-मुक्त कंपनियों के महत्व पर चर्चा करने के लिए करें, क्योंकि ऊँची ब्याज दरें आमतौर पर फंडामेंटली मजबूत व्यवसायों के पक्ष में होती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

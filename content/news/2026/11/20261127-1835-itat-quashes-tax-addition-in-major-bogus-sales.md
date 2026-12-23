@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको टैक्स रीअसेस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this recent ITAT ruling, which highlights the importance of procedural compliance during tax reassessments. It is a good reminder to keep your documentation robust."
-advisor_talking_point_hi: "मैं आपके साथ ITAT का यह हालिया फैसला साझा करना चाहता हूँ, जो टैक्स रीअसेसमेंट के दौरान प्रक्रियात्मक अनुपालन के महत्व को दर्शाता है। यह याद रखने के लिए अच्छा है कि अपने दस्तावेज़ों को हमेशा व्यवस्थित रखें।"
-advisor_opportunity_en:   "Use this case to advise clients on the importance of maintaining clean audit trails to defend against potential tax reassessments."
-advisor_opportunity_hi:   "इस केस का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि संभावित टैक्स रीअसेसमेंट से बचने के लिए ऑडिट ट्रेल को साफ और व्यवस्थित रखना कितना महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

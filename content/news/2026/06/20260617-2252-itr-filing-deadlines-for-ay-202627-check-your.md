@@ -35,10 +35,6 @@ action_command_hi:  "अपना Form 16, AIS और निवेश के प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that the ITR filing season is approaching. Please ensure you have your financial documents ready so we can complete your filing well before the deadline."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि ITR फाइलिंग का सीजन नजदीक आ रहा है। कृपया सुनिश्चित करें कि आपके वित्तीय दस्तावेज तैयार हैं ताकि हम समय सीमा से काफी पहले आपकी फाइलिंग पूरी कर सकें।"
-advisor_opportunity_en:   "Offer tax-filing assistance or document review services to clients to deepen the relationship and ensure compliance."
-advisor_opportunity_hi:   "क्लाइंट्स को टैक्स-फाइलिंग सहायता या डॉक्यूमेंट रिव्यू सेवाएं प्रदान करें ताकि संबंध गहरे हों और अनुपालन सुनिश्चित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

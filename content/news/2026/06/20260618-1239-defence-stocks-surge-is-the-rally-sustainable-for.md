@@ -32,10 +32,6 @@ action_command_hi:  "FOMO के कारण रैली के पीछे �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent surge in defence stocks, I've had a few queries. While the sector's growth story is strong, I advise against adding fresh positions during such sharp, short-term spikes."
-advisor_talking_point_hi: "डिफेंस स्टॉक्स में हालिया तेजी के बाद, मेरे पास कुछ सवाल आए हैं। हालांकि सेक्टर की ग्रोथ स्टोरी मजबूत है, लेकिन मैं ऐसी तेज और अल्पकालिक उछाल के दौरान नई पोजीशन लेने के खिलाफ सलाह देता हूँ।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios if the defence sector weightage has exceeded the client's risk appetite."
-advisor_opportunity_hi:   "यदि डिफेंस सेक्टर का वेटेज क्लाइंट की रिस्क क्षमता से अधिक हो गया है, तो इसका उपयोग पोर्टफोलियो को रिबैलेंस करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

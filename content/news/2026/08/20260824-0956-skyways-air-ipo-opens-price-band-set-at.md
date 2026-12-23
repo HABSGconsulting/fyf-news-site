@@ -34,10 +34,6 @@ action_command_hi:  "यह समझने के लिए कि कंपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Skyways Air IPO has opened today. It is a good time to review the company's debt profile before deciding on an application."
-advisor_talking_point_hi: "Skyways Air IPO आज खुल गया है। आवेदन करने का निर्णय लेने से पहले कंपनी के डेट प्रोफाइल की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this to educate clients on analyzing IPO objects of the issue, specifically debt reduction plans."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO के ऑब्जेक्ट्स, विशेष रूप से कर्ज कम करने की योजनाओं का विश्लेषण करने के लिए शिक्षित करने में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "IPO में आवेदन करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Gaja Alternative Asset Management IPO is now open. If you are considering this for your portfolio, please review the offer document carefully."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Gaja Alternative Asset Management का IPO अब खुल गया है। यदि आप इसे अपने पोर्टफोलियो के लिए देख रहे हैं, तो कृपया ऑफर डॉक्यूमेंट को ध्यान से पढ़ें।"
-advisor_opportunity_en:   "Use this IPO event to discuss the client's current asset allocation and whether they have surplus liquidity for high-risk bets."
-advisor_opportunity_hi:   "इस IPO इवेंट का उपयोग क्लाइंट के वर्तमान एसेट एलोकेशन पर चर्चा करने के लिए करें और यह देखें कि क्या उनके पास हाई-रिस्क दांव के लिए अतिरिक्त लिक्विडिटी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

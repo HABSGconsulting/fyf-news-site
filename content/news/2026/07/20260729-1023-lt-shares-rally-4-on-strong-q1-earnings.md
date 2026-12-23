@@ -32,10 +32,6 @@ action_command_hi:  "अपनी कोर पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "L&T's latest results are quite encouraging, especially with their strong international order book. It reinforces the stability of our core infrastructure holding."
-advisor_talking_point_hi: "L&T के हालिया नतीजे काफी उत्साहजनक हैं, विशेष रूप से उनकी मजबूत इंटरनेशनल ऑर्डर बुक को देखते हुए। यह हमारी कोर इंफ्रास्ट्रक्चर होल्डिंग की स्थिरता को और पुख्ता करता है।"
-advisor_opportunity_en:   "Highlight this performance to clients to reinforce the value of holding quality blue-chip stocks during market volatility."
-advisor_opportunity_hi:   "बाजार की अस्थिरता के दौरान क्वालिटी ब्लू-चिप स्टॉक्स रखने के महत्व को समझाने के लिए क्लाइंट्स के सामने इस प्रदर्शन का उदाहरण दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "नए क्रेडिट उत्पादों क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that PhonePe has launched a credit tracking tool; it's a good reminder to keep an eye on your CIBIL score if you are planning a loan application soon."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि PhonePe ने एक क्रेडिट ट्रैकिंग टूल लॉन्च किया है; यदि आप जल्द ही लोन के लिए आवेदन करने की योजना बना रहे हैं, तो अपने CIBIL स्कोर पर नज़र रखना एक अच्छा विचार है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the importance of credit history with clients who are planning to take a home or car loan."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ क्रेडिट इतिहास के महत्व पर चर्चा करने के लिए करें जो होम लोन या कार लोन लेने की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

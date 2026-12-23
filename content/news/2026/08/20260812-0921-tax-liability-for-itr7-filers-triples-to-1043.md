@@ -32,10 +32,6 @@ action_command_hi:  "अपने ट्रस्ट के टैक्स छ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent surge in tax liabilities for ITR-7 filers. We should review your trust's current tax strategy to ensure full compliance."
-advisor_talking_point_hi: "मैं आपका ध्यान ITR-7 फाइल करने वालों की बढ़ती टैक्स देनदारी की ओर दिलाना चाहता हूँ। हमें आपके ट्रस्ट की वर्तमान टैक्स रणनीति की समीक्षा करनी चाहिए ताकि पूरी तरह से नियमों का पालन हो सके।"
-advisor_opportunity_en:   "Use this as a trigger to offer tax audit and compliance advisory services to your institutional clients."
-advisor_opportunity_hi:   "इसे अपने संस्थागत क्लाइंट्स को टैक्स ऑडिट और अनुपालन सलाहकार सेवाएं देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

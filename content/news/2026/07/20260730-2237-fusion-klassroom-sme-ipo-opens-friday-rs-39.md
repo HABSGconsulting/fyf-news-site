@@ -33,10 +33,6 @@ action_command_hi:  "इस SME IPO में आवेदन करने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Fusion Klassroom SME IPO opens this Friday. Please remember that SME stocks carry higher liquidity risks compared to mainboard listings."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Fusion Klassroom का SME IPO इस शुक्रवार को खुल रहा है। कृपया ध्यान रखें कि मेनबोर्ड लिस्टिंग की तुलना में SME शेयरों में लिक्विडिटी का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Use this to educate clients on the distinct risk-reward profile of SME IPOs versus mainboard IPOs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को SME IPO और मेनबोर्ड IPO के बीच जोखिम-रिटर्न प्रोफाइल के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

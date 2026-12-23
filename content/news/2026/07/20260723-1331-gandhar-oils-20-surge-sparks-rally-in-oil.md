@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent rally in the specialty oil space following Gandhar Oil's strong Q1 results. It's a good time to review if your current sector allocation still fits your long-term goals."
-advisor_talking_point_hi: "मैं Gandhar Oil के शानदार Q1 नतीजों के बाद स्पेशलिटी ऑयल सेक्टर में आई तेजी की ओर आपका ध्यान दिलाना चाहता था। यह एक अच्छा समय है यह देखने का कि क्या आपका मौजूदा सेक्टर एलोकेशन आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this sector momentum to discuss portfolio rebalancing with clients who have concentrated bets in specialty chemicals."
-advisor_opportunity_hi:   "इस सेक्टर मोमेंटम का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें, जिनका स्पेशलिटी केमिकल्स में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

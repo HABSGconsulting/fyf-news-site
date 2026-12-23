@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी IPO में निवेश करन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has extended the flexible IPO rules until 2027, which should keep the primary market pipeline healthy. This is a positive sign for liquidity and investment opportunities in the coming years."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI ने IPO नियमों में दी गई ढील को 2027 तक बढ़ा दिया है, जिससे प्राइमरी मार्केट में नई कंपनियों का आना जारी रहेगा। यह आने वाले वर्षों में निवेश के अवसरों के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this to discuss upcoming IPO pipeline opportunities with HNI clients looking for primary market allocations."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स के साथ आगामी IPO पाइपलाइन और प्राइमरी मार्केट एलोकेशन के अवसरों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

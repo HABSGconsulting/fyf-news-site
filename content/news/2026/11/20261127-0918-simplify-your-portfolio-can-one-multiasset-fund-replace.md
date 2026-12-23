@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा SIP पोर्टफो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this piece on Multi-Asset Funds, which are becoming a great tool for simplifying portfolio diversification. It's a good time to review if your current allocation needs this kind of balance."
-advisor_talking_point_hi: "मैं Multi-Asset Funds पर यह जानकारी साझा करना चाहता था, जो पोर्टफोलियो डाइवर्सिफिकेशन को सरल बनाने के लिए एक बेहतरीन विकल्प हैं। यह समीक्षा करने का सही समय है कि क्या आपके मौजूदा पोर्टफोलियो को इस तरह के संतुलन की आवश्यकता है।"
-advisor_opportunity_en:   "Use this to educate clients who are overwhelmed by managing multiple funds and suggest a consolidation strategy."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स को शिक्षित करने के लिए करें जो कई फंड्स को मैनेज करने में कठिनाई महसूस करते हैं और उन्हें पोर्टफोलियो समेकन (consolidation) की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

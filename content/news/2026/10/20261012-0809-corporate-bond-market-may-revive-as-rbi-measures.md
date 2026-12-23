@@ -33,10 +33,6 @@ action_command_hi:  "नए कॉर्पोरेट बॉन्ड इश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the rupee stabilizing, we might see more corporate bond activity. This could provide better yield opportunities for your fixed income portfolio."
-advisor_talking_point_hi: "रुपये में स्थिरता आने के साथ, हम कॉर्पोरेट बॉन्ड गतिविधियों में वृद्धि देख सकते हैं। यह आपके फिक्स्ड इनकम पोर्टफोलियो के लिए बेहतर यील्ड के अवसर प्रदान कर सकता है।"
-advisor_opportunity_en:   "Discuss the potential for higher-yielding corporate bonds with your fixed income clients as an alternative to bank FDs."
-advisor_opportunity_hi:   "अपने फिक्स्ड इनकम क्लाइंट्स के साथ बैंक FD के विकल्प के रूप में उच्च यील्ड वाले कॉर्पोरेट बॉन्ड की संभावनाओं पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता जांचने औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the new EPFO 3.0 update makes accessing your PF funds much easier, though I recommend keeping these for your long-term retirement goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि नया EPFO 3.0 अपडेट आपके PF फंड तक पहुंचना बहुत आसान बनाता है, हालांकि मैं सलाह दूंगा कि इन्हें अपने दीर्घकालिक रिटायरमेंट लक्ष्यों के लिए सुरक्षित रखें।"
-advisor_opportunity_en:   "Use this news to discuss the importance of retirement corpus preservation and discourage premature PF withdrawals."
-advisor_opportunity_hi:   "इस खबर का उपयोग रिटायरमेंट कॉर्पस को संरक्षित करने के महत्व पर चर्चा करने और PF की समयपूर्व निकासी को हतोत्साहित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

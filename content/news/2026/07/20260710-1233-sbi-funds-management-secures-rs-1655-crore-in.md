@@ -34,10 +34,6 @@ action_command_hi:  "14 जुलाई को सब्सक्रिप्श
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong institutional interest in the upcoming SBI Funds Management IPO. It signals confidence in the AMC space, which is a positive indicator for the sector."
-advisor_talking_point_hi: "मैं आपको SBI Funds Management के आगामी IPO में बड़े संस्थागत निवेशकों की रुचि के बारे में बताना चाहता था। यह AMC सेक्टर में विश्वास का संकेत है, जो हमारे पोर्टफोलियो के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this news to discuss the growth potential of the Indian financial services sector with your clients."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के साथ भारतीय फाइनेंशियल सर्विसेज सेक्टर की विकास क्षमता पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

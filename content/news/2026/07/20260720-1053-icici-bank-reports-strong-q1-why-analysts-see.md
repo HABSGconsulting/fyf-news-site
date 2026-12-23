@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर ए�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "ICICI Bank's recent results show strong fundamentals. It's a solid performer in the banking space that we should keep an eye on for your portfolio."
-advisor_talking_point_hi: "ICICI Bank के हालिया नतीजे मजबूत फंडामेंटल्स दिखाते हैं। यह बैंकिंग स्पेस में एक अच्छा परफॉर्मर है जिस पर हमें आपके पोर्टफोलियो के लिए नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this report to discuss the strength of private banks with clients and potentially increase allocation in banking-themed funds."
-advisor_opportunity_hi:   "इस रिपोर्ट का उपयोग क्लाइंट्स के साथ प्राइवेट बैंकों की मजबूती पर चर्चा करने और बैंकिंग-थीम वाले फंड्स में एलोकेशन बढ़ाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

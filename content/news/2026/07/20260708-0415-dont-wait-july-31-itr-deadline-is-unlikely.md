@@ -33,10 +33,6 @@ action_command_hi:  "अपना ITR समय पर पूरा करने
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government is unlikely to extend the July 31 ITR deadline this year. Please ensure your tax filings are completed early to avoid the inevitable last-minute portal glitches."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि इस वर्ष 31 जुलाई की ITR डेडलाइन बढ़ने की संभावना बहुत कम है। कृपया अंतिम समय में पोर्टल की तकनीकी समस्याओं से बचने के लिए अपना टैक्स फाइलिंग जल्द पूरा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review your clients' investment proofs to ensure they have maximized their 80C deductions before the year ends."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को टैक्स-फाइलिंग में सहायता प्रदान करें, साथ ही यह सुनिश्चित करें कि उन्होंने वर्ष के अंत से पहले अपनी 80C कटौती का पूरा लाभ उठा लिया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

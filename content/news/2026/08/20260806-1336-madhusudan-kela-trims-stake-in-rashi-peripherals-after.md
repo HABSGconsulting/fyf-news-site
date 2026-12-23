@@ -32,10 +32,6 @@ action_command_hi:  "इस स्टॉक के लिए अपने नि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Madhusudan Kela has trimmed his stake in Rashi Peripherals after the recent rally. It is a good time to review if this stock still fits your risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि हालिया रैली के बाद मधुसूदन केला ने Rashi Peripherals में अपनी हिस्सेदारी कम की है। यह देखने का सही समय है कि क्या यह स्टॉक अभी भी आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss portfolio rebalancing and profit-booking strategies with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग और मुनाफावसूली की रणनीतियों पर चर्चा करने के लिए एक ट्रिगर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

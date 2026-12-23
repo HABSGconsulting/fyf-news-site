@@ -33,10 +33,6 @@ action_command_hi:  "अपने मौजूदा लाइफ इंश्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Irdai is taking steps to reduce life insurance costs by scrutinizing operating expenses. This is a positive move for long-term policyholders."
-advisor_talking_point_hi: "Irdai ऑपरेटिंग खर्चों की जांच करके लाइफ इंश्योरेंस की लागत कम करने के लिए कदम उठा रहा है। यह लॉन्ग-टर्म पॉलिसीधारकों के लिए एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this news to conduct a 'Policy Audit' for your clients to ensure they are not overpaying for insurance."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने क्लाइंट्स के लिए 'पॉलिसी ऑडिट' करने के लिए करें ताकि यह सुनिश्चित हो सके कि वे इंश्योरेंस के लिए अधिक भुगतान नहीं कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

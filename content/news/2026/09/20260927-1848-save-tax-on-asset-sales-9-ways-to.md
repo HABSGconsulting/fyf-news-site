@@ -35,10 +35,6 @@ action_command_hi:  "अपनी हालिया बिक्री की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed you recently liquidated some assets; let's ensure we optimize your tax liability using the available Section 54 exemptions before the deadline."
-advisor_talking_point_hi: "मैंने देखा कि आपने हाल ही में कुछ संपत्तियां बेची हैं; आइए सुनिश्चित करें कि हम समय सीमा से पहले धारा 54 के तहत उपलब्ध छूटों का उपयोग करके आपकी टैक्स देनदारी को ऑप्टिमाइज़ करें।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a portfolio review for clients who have recently booked profits, positioning yourself as a tax-efficient wealth manager."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें जिन्होंने हाल ही में मुनाफा कमाया है, और खुद को एक टैक्स-एफिशिएंट वेल्थ मैनेजर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

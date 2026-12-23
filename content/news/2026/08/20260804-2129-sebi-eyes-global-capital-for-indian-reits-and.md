@@ -33,10 +33,6 @@ action_command_hi:  "SEBI की अंतिम अधिसूचना पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is moving to allow depository receipts for REITs and InvITs, which could significantly boost liquidity in these assets over time."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI अब REITs और InvITs के लिए डिपॉजिटरी रिसीट्स की अनुमति देने पर विचार कर रहा है, जिससे भविष्य में इन एसेट्स में लिक्विडिटी बढ़ सकती है।"
-advisor_opportunity_en:   "Use this development to discuss the growing maturity of the Indian REIT/InvIT market with HNI clients looking for yield-generating assets."
-advisor_opportunity_hi:   "इस विकास का उपयोग अपने HNI क्लाइंट्स के साथ भारतीय REIT/InvIT बाजार की बढ़ती परिपक्वता और यील्ड-जेनरेटिंग एसेट्स के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

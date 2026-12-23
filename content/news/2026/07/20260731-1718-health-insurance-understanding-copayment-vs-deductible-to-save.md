@@ -35,10 +35,6 @@ action_command_hi:  "अगले रिन्यूअल से पहले �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on health insurance clauses. It's a great reference to ensure your medical coverage is cost-effective and fits your current financial plan."
-advisor_talking_point_hi: "मैं हेल्थ इंश्योरेंस क्लॉज पर यह गाइड साझा करना चाहता था। यह सुनिश्चित करने के लिए एक बेहतरीन संदर्भ है कि आपका मेडिकल कवर किफायती है और आपकी वर्तमान वित्तीय योजना के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a conversation starter during annual financial reviews to ensure clients have adequate health coverage without unnecessary premium leakage."
-advisor_opportunity_hi:   "इसे सालाना वित्तीय समीक्षा के दौरान बातचीत शुरू करने के लिए उपयोग करें ताकि यह सुनिश्चित हो सके कि क्लाइंट्स के पास बिना किसी अनावश्यक प्रीमियम लीकेज के पर्याप्त हेल्थ कवर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

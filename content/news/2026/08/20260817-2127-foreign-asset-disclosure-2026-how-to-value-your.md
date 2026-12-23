@@ -33,10 +33,6 @@ action_command_hi:  "नए 2026 दिशानिर्देशों के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the 2026 Foreign Asset Disclosure Scheme approaching, I recommend we review your overseas portfolio to ensure compliance with the new valuation rules."
-advisor_talking_point_hi: "2026 Foreign Asset Disclosure Scheme के करीब आने के साथ, मैं आपको सलाह देता हूं कि हम नए मूल्यांकन नियमों के अनुपालन को सुनिश्चित करने के लिए आपके विदेशी पोर्टफोलियो की समीक्षा करें।"
-advisor_opportunity_en:   "Offer a specialized tax-compliance audit for HNI clients to ensure their foreign assets are correctly valued and reported."
-advisor_opportunity_hi:   "HNI क्लाइंट्स के लिए एक विशेष टैक्स-अनुपालन ऑडिट की पेशकश करें ताकि यह सुनिश्चित हो सके कि उनकी विदेशी संपत्तियों का सही मूल्यांकन और रिपोर्टिंग की गई है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

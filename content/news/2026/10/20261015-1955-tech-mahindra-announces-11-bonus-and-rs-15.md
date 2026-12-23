@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Tech Mahindra has announced a 1:1 bonus and a Rs 15 dividend. This is a positive development for your holdings in the stock."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Tech Mahindra ने 1:1 बोनस और 15 रुपये के डिविडेंड की घोषणा की है। यह आपके पोर्टफोलियो में मौजूद इस स्टॉक के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this event to review the client's IT sector exposure and rebalance if the rally has skewed their portfolio allocation."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के IT सेक्टर एक्सपोजर की समीक्षा करने के लिए करें और यदि रैली के कारण पोर्टफोलियो का एलोकेशन असंतुलित हो गया है, तो उसे रीबैलेंस करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

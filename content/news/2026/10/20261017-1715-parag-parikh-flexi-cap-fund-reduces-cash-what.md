@@ -32,10 +32,6 @@ action_command_hi:  "अपनी SIP जारी रखें; कैश ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the fund manager has deployed more cash into the market. This is a standard part of their strategy and requires no change to your plan."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि फंड मैनेजर ने बाजार में अधिक कैश लगाया है। यह उनकी रणनीति का एक सामान्य हिस्सा है और आपके निवेश प्लान में किसी बदलाव की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this to reinforce the importance of trusting the fund manager's active management style during volatile market cycles."
-advisor_opportunity_hi:   "इसका उपयोग अस्थिर बाजार चक्रों के दौरान फंड मैनेजर की सक्रिय प्रबंधन शैली पर भरोसा करने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप किसी FPO का प्रतिन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am tracking a new SEBI proposal that could significantly improve cash flow for FPOs in the commodity space. It is worth noting if you have clients in the agri-business sector."
-advisor_talking_point_hi: "मैं SEBI के एक नए प्रस्ताव पर नजर रख रहा हूँ जो कमोडिटी क्षेत्र में FPOs के लिए कैश फ्लो में काफी सुधार कर सकता है। यदि आपके क्लाइंट्स एग्री-बिजनेस सेक्टर में हैं, तो यह जानकारी उनके काम की हो सकती है।"
-advisor_opportunity_en:   "Reach out to agri-business clients to discuss how this liquidity improvement might impact their working capital management."
-advisor_opportunity_hi:   "एग्री-बिजनेस क्लाइंट्स से संपर्क करें और चर्चा करें कि यह लिक्विडिटी सुधार उनके वर्किंग कैपिटल मैनेजमेंट को कैसे प्रभावित कर सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

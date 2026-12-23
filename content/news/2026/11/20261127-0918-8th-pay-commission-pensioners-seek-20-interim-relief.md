@@ -33,10 +33,6 @@ action_command_hi:  "अपनी रिटायरमेंट आय पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I am tracking the 8th Pay Commission developments for you. While these are currently just demands, any future implementation could impact your retirement income planning."
-advisor_talking_point_hi: "मैं आपके लिए 8th Pay Commission के घटनाक्रमों पर नज़र रख रहा हूँ। हालाँकि ये अभी केवल मांगें हैं, लेकिन भविष्य में इनका कोई भी कार्यान्वयन आपकी रिटायरमेंट आय योजना को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Proactively discuss retirement corpus adequacy with government-sector clients in light of potential pension revisions."
-advisor_opportunity_hi:   "पेंशन संशोधन की संभावना को देखते हुए सरकारी क्षेत्र के क्लाइंट्स के साथ रिटायरमेंट कॉर्पस की पर्याप्तता पर सक्रिय रूप से चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

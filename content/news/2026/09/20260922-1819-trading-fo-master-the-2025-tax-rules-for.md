@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स प्रोफेशनल �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With tax season approaching, I wanted to share these updated F&O tax rules. Let's ensure your trading records are ready for your accountant."
-advisor_talking_point_hi: "टैक्स सीजन नजदीक है, इसलिए मैं F&O के ये अपडेटेड टैक्स नियम साझा करना चाहता था। आइए सुनिश्चित करें कि आपके ट्रेडिंग रिकॉर्ड आपके अकाउंटेंट के लिए तैयार हैं।"
-advisor_opportunity_en:   "Offer a tax-filing assistance service or partner with a CA to provide value-added support to your active trading clients."
-advisor_opportunity_hi:   "अपने एक्टिव ट्रेडिंग क्लाइंट्स को वैल्यू-एडेड सपोर्ट देने के लिए टैक्स-फाइलिंग सहायता सेवा प्रदान करें या किसी CA के साथ पार्टनरशिप करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

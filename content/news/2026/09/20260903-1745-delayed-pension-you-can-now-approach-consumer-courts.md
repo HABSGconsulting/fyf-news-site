@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको अपनी पेंशन मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "A recent NCDRC ruling provides better protection for your pension rights. It's good to know that legal avenues for redressal are now clearer."
-advisor_talking_point_hi: "हालिया NCDRC का फैसला आपके पेंशन अधिकारों को बेहतर सुरक्षा प्रदान करता है। यह जानकर अच्छा लगा कि अब शिकायत निवारण के कानूनी रास्ते और स्पष्ट हो गए हैं।"
-advisor_opportunity_en:   "Use this to build trust with senior clients by showing you stay updated on their specific legal and financial protections."
-advisor_opportunity_hi:   "इसका उपयोग सीनियर क्लाइंट्स के साथ भरोसा बनाने के लिए करें, यह दिखाकर कि आप उनके विशिष्ट कानूनी और वित्तीय सुरक्षा उपायों पर अपडेट रहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

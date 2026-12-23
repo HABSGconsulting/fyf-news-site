@@ -34,10 +34,6 @@ action_command_hi:  "दो दिनों की बिक्री अवध�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Blackstone is selling its stake in Knowledge Realty Trust to meet regulatory norms. This is a standard compliance move and not a reflection of the asset's quality."
-advisor_talking_point_hi: "Blackstone रेगुलेटरी नियमों को पूरा करने के लिए नॉलेज रियल्टी ट्रस्ट में अपनी हिस्सेदारी बेच रहा है। यह एक सामान्य अनुपालन प्रक्रिया है, एसेट की क्वालिटी पर कोई सवाल नहीं है।"
-advisor_opportunity_en:   "Use this as an opportunity to explain the importance of regulatory compliance in REITs to your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को REITs में रेगुलेटरी अनुपालन के महत्व को समझाने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

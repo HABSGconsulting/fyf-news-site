@@ -34,10 +34,6 @@ action_command_hi:  "साल में एक बार अपना क्र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that many clients mistakenly believe a high salary automatically grants them a high credit score. Please remind your family that consistent EMI repayment is the only real driver of creditworthiness."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता था कि कई क्लाइंट्स को लगता है कि ज्यादा सैलरी होने से क्रेडिट स्कोर अपने आप अच्छा हो जाता है। कृपया अपने परिवार को याद दिलाएं कि केवल समय पर EMI का भुगतान ही क्रेडिट स्कोर को बेहतर बनाता है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your clients' existing debt obligations and offer credit health check-ups."
-advisor_opportunity_hi:   "इसे एक बातचीत की शुरुआत के रूप में उपयोग करें ताकि आप अपने क्लाइंट्स के मौजूदा कर्ज का रिव्यू कर सकें और उन्हें क्रेडिट हेल्थ चेक-अप की सुविधा दे सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

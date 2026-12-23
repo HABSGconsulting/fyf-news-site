@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्राइब करने का नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Caliber Mining & Logistics IPO opens on July 17. We should review their balance sheet and debt reduction strategy before considering an application."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Caliber Mining & Logistics का IPO 17 जुलाई से खुल रहा है। आवेदन करने से पहले हमें उनकी बैलेंस शीट और कर्ज कम करने की रणनीति की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this IPO to discuss the client's current portfolio allocation and whether adding a new logistics play aligns with their long-term risk profile."
-advisor_opportunity_hi:   "इस IPO का उपयोग क्लाइंट के मौजूदा पोर्टफोलियो एलोकेशन पर चर्चा करने के लिए करें और देखें कि क्या नया लॉजिस्टिक्स स्टॉक उनके लॉन्ग-टर्म रिस्क प्रोफाइल के साथ मेल खाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

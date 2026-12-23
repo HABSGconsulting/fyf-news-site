@@ -33,10 +33,6 @@ action_command_hi:  "ग्लोबल यील्ड का भारती�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent volatility in US bond markets due to the surprise buyback announcement. While this is a global event, we are keeping a close watch on how it impacts foreign capital flows into India."
-advisor_talking_point_hi: "मैं आपको US बॉन्ड मार्केट में हालिया उतार-चढ़ाव के बारे में बताना चाहता था, जो अचानक हुए buyback की घोषणा के कारण हुआ है। हालांकि यह एक ग्लोबल घटना है, हम इस पर नजर रख रहे हैं कि इसका भारत में आने वाले विदेशी निवेश पर क्या असर पड़ता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reinforce the importance of geographical diversification in client portfolios to mitigate single-market risk."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि सिंगल-मार्केट रिस्क को कम करने के लिए पोर्टफोलियो में भौगोलिक विविधता (geographical diversification) कितनी जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

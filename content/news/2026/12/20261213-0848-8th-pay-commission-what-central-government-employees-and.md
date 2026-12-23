@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान देनदारिय
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that discussions around the 8th Pay Commission are gaining momentum. If you are a government employee, it might be a good time to revisit your long-term financial goals to account for potential salary revisions."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि 8th Pay Commission को लेकर चर्चाएं तेज हो रही हैं। यदि आप सरकारी कर्मचारी हैं, तो संभावित वेतन वृद्धि को ध्यान में रखते हुए अपने दीर्घकालिक वित्तीय लक्ष्यों की समीक्षा करना एक अच्छा विचार हो सकता है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a portfolio review for government-sector clients, focusing on increasing their SIP contributions once the salary hike is implemented."
-advisor_opportunity_hi:   "इसका उपयोग सरकारी क्षेत्र के ग्राहकों के पोर्टफोलियो की समीक्षा करने के लिए करें, और वेतन वृद्धि लागू होने के बाद उनके SIP योगदान को बढ़ाने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

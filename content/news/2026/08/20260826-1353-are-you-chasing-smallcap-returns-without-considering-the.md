@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the current buzz around small-cap funds, I'd like to review your portfolio to ensure your allocation remains balanced and aligned with your risk profile."
-advisor_talking_point_hi: "स्मॉल-कैप फंड्स को लेकर चल रही चर्चाओं के बीच, मैं आपके पोर्टफोलियो की समीक्षा करना चाहूंगा ताकि यह सुनिश्चित हो सके कि आपका एलोकेशन संतुलित है और आपके रिस्क प्रोफाइल के अनुरूप है।"
-advisor_opportunity_en:   "Conduct portfolio audits for clients to rebalance excess small-cap exposure into large or flexi-cap funds."
-advisor_opportunity_hi:   "क्लाइंट्स के पोर्टफोलियो का ऑडिट करें और स्मॉल-कैप में ज्यादा एक्सपोजर को लार्ज या फ्लेक्सी-कैप फंड्स में रीबैलेंस करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

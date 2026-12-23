@@ -32,10 +32,6 @@ action_command_hi:  "यदि आपका बैंक मार्जिन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the FM's recent comments on gold loans. If any of your clients are worried about their pledged gold, reassure them that the government is pushing for lender flexibility."
-advisor_talking_point_hi: "मैं गोल्ड लोन पर वित्त मंत्री के हालिया बयान के बारे में बताना चाहता था। यदि आपके किसी क्लाइंट को गिरवी रखे सोने को लेकर चिंता है, तो उन्हें आश्वस्त करें कि सरकार बैंकों को लचीला रुख अपनाने के लिए कह रही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' debt obligations and discuss shifting high-cost gold debt to more structured credit lines."
-advisor_opportunity_hi:   "इस मौके का उपयोग अपने क्लाइंट्स के कर्ज का रिव्यू करने और महंगे गोल्ड लोन को अधिक व्यवस्थित क्रेडिट लाइनों में शिफ्ट करने पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

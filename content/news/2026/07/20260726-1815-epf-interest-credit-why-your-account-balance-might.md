@@ -33,10 +33,6 @@ action_command_hi:  "समय-समय पर EPFO पोर्टल पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the 8.25% EPF interest credit is currently in progress. If you don't see it in your account yet, please remain patient as it is an automated process that takes time to reflect."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 8.25% EPF ब्याज क्रेडिट करने की प्रक्रिया शुरू हो गई है। यदि आपको अभी अपने अकाउंट में यह नहीं दिख रहा है, तो कृपया धैर्य रखें क्योंकि यह एक ऑटोमेटेड प्रक्रिया है जिसे अपडेट होने में समय लगता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall retirement corpus and discuss if their current NPS or mutual fund allocation needs adjustment to meet their long-term goals."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट के कुल रिटायरमेंट कॉर्पस की समीक्षा करें। चर्चा करें कि क्या उनके दीर्घकालिक लक्ष्यों को पूरा करने के लिए उनके NPS या mutual fund एलोकेशन में बदलाव की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

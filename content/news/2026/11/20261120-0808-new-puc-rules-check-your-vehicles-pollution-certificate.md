@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान PUC प्रमाण �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the updated PUC rules. It's a small compliance task, but ensuring your vehicle documents are in order helps avoid avoidable penalties."
-advisor_talking_point_hi: "मैं आपको नए PUC नियमों के बारे में बताना चाहता था। यह एक छोटा सा अनुपालन कार्य है, लेकिन अपने वाहन के दस्तावेजों को सही रखने से आप अनावश्यक जुर्माने से बच सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about general document maintenance, including insurance renewals, to deepen the relationship."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को सामान्य दस्तावेज रखरखाव, जैसे बीमा रिन्यूअल, की याद दिलाने के लिए करें ताकि संबंध और मजबूत हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको केवल अपनी वैव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this important legal clarification regarding insurance claims, which ensures that family rights are protected regardless of financial status."
-advisor_talking_point_hi: "मैं इंश्योरेंस क्लेम से संबंधित यह महत्वपूर्ण कानूनी स्पष्टीकरण साझा करना चाहता था, जो यह सुनिश्चित करता है कि आर्थिक स्थिति चाहे जो भी हो, परिवार के अधिकार सुरक्षित हैं।"
-advisor_opportunity_en:   "Use this to initiate conversations about estate planning and the importance of having clear, updated nominations in all insurance policies."
-advisor_opportunity_hi:   "इसका उपयोग एस्टेट प्लानिंग और सभी इंश्योरेंस पॉलिसियों में स्पष्ट और अपडेटेड नॉमिनेशन रखने के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

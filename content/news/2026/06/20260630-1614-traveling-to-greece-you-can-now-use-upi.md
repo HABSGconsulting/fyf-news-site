@@ -33,10 +33,6 @@ action_command_hi:  "अपनी यात्रा से पहले जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With UPI expanding to Greece, it's a great time to discuss efficient ways to manage your international travel expenses."
-advisor_talking_point_hi: "UPI के ग्रीस में विस्तार के साथ, यह आपके अंतरराष्ट्रीय यात्रा खर्चों को प्रबंधित करने के कुशल तरीकों पर चर्चा करने का एक शानदार समय है।"
-advisor_opportunity_en:   "Use this to initiate conversations about financial planning for international travel and the importance of maintaining liquid assets."
-advisor_opportunity_hi:   "इसका उपयोग अंतरराष्ट्रीय यात्रा के लिए वित्तीय नियोजन और लिक्विड एसेट्स बनाए रखने के महत्व के बारे में बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "संभावित नोटिस से बचने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent Madras HC ruling regarding GST notices. It is now more important than ever to ensure your business documentation is audit-ready."
-advisor_talking_point_hi: "मैं आपको GST नोटिस से जुड़े मद्रास हाई कोर्ट के हालिया फैसले के बारे में बताना चाहता था। अब यह पहले से कहीं अधिक महत्वपूर्ण है कि आप अपने बिजनेस के सभी दस्तावेज ऑडिट के लिए तैयार रखें।"
-advisor_opportunity_en:   "Use this to offer tax-compliance audit services to your MSME clients to ensure they are prepared for scrutiny."
-advisor_opportunity_hi:   "इसका उपयोग अपने MSME क्लाइंट्स को टैक्स-अनुपालन ऑडिट सेवाएं देने के लिए करें ताकि वे किसी भी जांच के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

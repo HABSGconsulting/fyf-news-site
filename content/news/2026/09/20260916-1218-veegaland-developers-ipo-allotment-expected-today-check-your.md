@@ -34,10 +34,6 @@ action_command_hi:  "अपने PAN का उपयोग करके अल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you applied for the Veegaland Developers IPO, the allotment status should be out today. Let me know if you need help checking your status or planning your next move post-listing."
-advisor_talking_point_hi: "यदि आपने Veegaland Developers IPO के लिए आवेदन किया था, तो अलॉटमेंट स्टेटस आज आ जाना चाहिए। यदि आपको अपना स्टेटस चेक करने या लिस्टिंग के बाद की रणनीति बनाने में मदद चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "This is a great time to engage with new investors about their IPO experience and discuss long-term portfolio allocation."
-advisor_opportunity_hi:   "नए निवेशकों के साथ उनके IPO अनुभव के बारे में बात करने और लॉन्ग-टर्म पोर्टफोलियो एलोकेशन पर चर्चा करने का यह एक अच्छा समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

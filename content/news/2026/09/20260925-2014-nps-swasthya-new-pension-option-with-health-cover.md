@@ -33,10 +33,6 @@ action_command_hi:  "लॉन्च से पहले यह आकलन क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The new NPS Swasthya scheme launches on Oct 1, integrating health insurance with your pension. I am reviewing the details to see if it adds value to your retirement plan."
-advisor_talking_point_hi: "नई NPS Swasthya स्कीम 1 अक्टूबर से शुरू हो रही है, जो आपकी पेंशन के साथ हेल्थ इंश्योरेंस को जोड़ती है। मैं इसके विवरण की समीक्षा कर रहा हूँ ताकि देख सकूँ कि क्या यह आपके रिटायरमेंट प्लान में कोई अतिरिक्त लाभ जोड़ती है।"
-advisor_opportunity_en:   "Use this launch to conduct a comprehensive review of your clients' retirement and health insurance portfolios."
-advisor_opportunity_hi:   "इस लॉन्च का उपयोग अपने ग्राहकों के रिटायरमेंट और हेल्थ इंश्योरेंस पोर्टफोलियो की व्यापक समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

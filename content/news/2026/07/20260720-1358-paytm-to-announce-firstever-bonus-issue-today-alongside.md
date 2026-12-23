@@ -33,10 +33,6 @@ action_command_hi:  "स्टॉक में होने वाली अस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Paytm is likely announcing a bonus issue today. While this is a corporate action, it doesn't change the fundamental value of your holding; let's discuss if you have any concerns."
-advisor_talking_point_hi: "Paytm आज बोनस इश्यू की घोषणा कर सकता है। हालांकि यह एक कॉर्पोरेट एक्शन है, लेकिन इससे आपकी होल्डिंग की फंडामेंटल वैल्यू नहीं बदलती है; अगर आपको कोई चिंता है तो चलिए चर्चा करते हैं।"
-advisor_opportunity_en:   "Use this event to re-engage with clients holding Paytm and discuss the difference between corporate actions and fundamental value creation."
-advisor_opportunity_hi:   "इस घटना का उपयोग Paytm होल्ड करने वाले क्लाइंट्स से फिर से जुड़ने और कॉर्पोरेट एक्शन बनाम फंडामेंटल वैल्यू क्रिएशन के बीच के अंतर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

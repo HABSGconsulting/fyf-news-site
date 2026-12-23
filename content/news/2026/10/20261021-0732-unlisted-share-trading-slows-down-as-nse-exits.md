@@ -34,10 +34,6 @@ action_command_hi:  "अपने अनलिस्टेड पोर्टफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the unlisted market is seeing a significant liquidity crunch following the NSE exit. If you have holdings in this space, we should discuss how this impacts your planned exit strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि NSE के बाहर होने के बाद अनलिस्टेड मार्केट में लिक्विडिटी की कमी देखी जा रही है। यदि आपके पास इस क्षेत्र में निवेश है, तो हमें चर्चा करनी चाहिए कि यह आपकी एग्जिट स्ट्रैटेजी को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Use this as an opportunity to move clients from high-risk, illiquid unlisted shares into regulated, liquid listed equity portfolios."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को हाई-रिस्क, इलिक्विड अनलिस्टेड शेयरों से निकालकर रेगुलेटेड और लिक्विड लिस्टेड इक्विटी पोर्टफोलियो में शिफ्ट करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

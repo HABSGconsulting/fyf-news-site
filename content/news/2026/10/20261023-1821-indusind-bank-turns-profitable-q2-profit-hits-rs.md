@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your banking exposure: IndusInd Bank has shown a strong turnaround this quarter with improved asset quality."
-advisor_talking_point_hi: "आपके बैंकिंग एक्सपोजर के लिए अच्छी खबर है: IndusInd Bank ने इस तिमाही में बेहतर एसेट क्वालिटी के साथ शानदार सुधार दिखाया है।"
-advisor_opportunity_en:   "Highlight the importance of asset quality in banking stocks to clients to reinforce the value of active management."
-advisor_opportunity_hi:   "क्लाइंट्स को बैंकिंग शेयरों में एसेट क्वालिटी के महत्व के बारे में बताएं ताकि एक्टिव मैनेजमेंट की वैल्यू को सुदृढ़ किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

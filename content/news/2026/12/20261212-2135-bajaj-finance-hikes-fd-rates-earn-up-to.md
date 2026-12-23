@@ -34,10 +34,6 @@ action_command_hi:  "अपने फंड को लॉक करने से
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your fixed income allocation; Bajaj Finance has revised their FD rates upwards. It might be worth reviewing your current liquidity needs."
-advisor_talking_point_hi: "आपके फिक्स्ड इनकम पोर्टफोलियो के लिए अच्छी खबर है; Bajaj Finance ने अपनी FD दरों में बढ़ोतरी की है। अपनी वर्तमान लिक्विडिटी जरूरतों की समीक्षा करना सही रहेगा।"
-advisor_opportunity_en:   "Use this rate hike to discuss the role of corporate FDs versus debt mutual funds in a rising rate environment."
-advisor_opportunity_hi:   "इस दर वृद्धि का उपयोग कॉर्पोरेट FD और डेट mutual fund के बीच के अंतर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

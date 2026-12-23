@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ट्रेडिंग रणनीति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent data on F&O losses. It's a critical time to ensure your portfolio remains focused on fundamental, long-term growth rather than speculative trading."
-advisor_talking_point_hi: "मैं हाल ही में F&O में हुए नुकसान के आंकड़ों की ओर आपका ध्यान दिलाना चाहता था। यह समय है कि हम अपने पोर्टफोलियो को सट्टा ट्रेडिंग के बजाय फंडामेंटल और लॉन्ग-टर्म ग्रोथ पर केंद्रित रखें।"
-advisor_opportunity_en:   "Use this data to pivot speculative clients toward systematic investment plans (SIPs) in diversified mutual funds."
-advisor_opportunity_hi:   "इस डेटा का उपयोग करके सट्टा ट्रेडिंग करने वाले क्लाइंट्स को डायवर्सिफाइड mutual fund में SIP शुरू करने के लिए प्रेरित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

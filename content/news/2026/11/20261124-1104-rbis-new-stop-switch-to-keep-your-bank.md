@@ -35,10 +35,6 @@ action_command_hi:  "अपने बैंक के ऐप नोटिफि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "RBI is introducing new security protocols like 'Stop Switch' to protect your digital transactions. It's a positive step toward safer banking, and I'll guide you on setting these up once banks implement them."
-advisor_talking_point_hi: "RBI आपके डिजिटल ट्रांजेक्शन को सुरक्षित रखने के लिए 'Stop Switch' जैसे नए सुरक्षा प्रोटोकॉल ला रहा है। यह सुरक्षित बैंकिंग की दिशा में एक अच्छा कदम है, और जब बैंक इन्हें लागू करेंगे, तो मैं आपको इन्हें सेट करने में मदद करूँगा।"
-advisor_opportunity_en:   "Position yourself as a trusted advisor by educating clients on these new security features, reinforcing the importance of digital hygiene."
-advisor_opportunity_hi:   "क्लाइंट्स को इन नए सुरक्षा फीचर्स के बारे में शिक्षित करके और डिजिटल सुरक्षा के महत्व को समझाकर एक भरोसेमंद सलाहकार के रूप में अपनी स्थिति मजबूत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

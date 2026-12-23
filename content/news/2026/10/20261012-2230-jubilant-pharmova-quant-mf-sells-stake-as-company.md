@@ -33,10 +33,6 @@ action_command_hi:  "इस बात पर नजर रखें कि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you on the recent block deal in Jubilant Pharmova. While Quant MF has reduced its stake, the company's plan to raise Rs 800 crore suggests a focus on debt-led expansion."
-advisor_talking_point_hi: "मैं आपको Jubilant Pharmova में हाल ही में हुए ब्लॉक डील के बारे में अपडेट करना चाहता हूँ। हालाँकि Quant MF ने अपनी हिस्सेदारी कम की है, लेकिन कंपनी की 800 करोड़ रुपये जुटाने की योजना कर्ज के जरिए विस्तार पर ध्यान केंद्रित करने का संकेत देती है।"
-advisor_opportunity_en:   "Discuss the importance of tracking institutional selling and corporate debt plans in your clients' equity holdings."
-advisor_opportunity_hi:   "अपने क्लाइंट्स की इक्विटी होल्डिंग्स में संस्थागत बिकवाली और कॉर्पोरेट कर्ज की योजनाओं पर नजर रखने के महत्व पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

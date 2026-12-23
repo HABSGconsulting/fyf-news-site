@@ -34,10 +34,6 @@ action_command_hi:  "लिविंग विल तैयार करने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've been reviewing your estate planning and wanted to suggest we look beyond just a will to ensure your assets are protected if you are ever unable to manage them personally."
-advisor_talking_point_hi: "मैं आपकी एस्टेट प्लानिंग की समीक्षा कर रहा था और सुझाव देना चाहता हूँ कि हम केवल वसीयत से आगे बढ़कर देखें ताकि यह सुनिश्चित हो सके कि यदि आप कभी व्यक्तिगत रूप से उनका प्रबंधन करने में असमर्थ हों, तो आपकी संपत्ति सुरक्षित रहे।"
-advisor_opportunity_en:   "Position yourself as a holistic wealth manager by introducing trust-based planning to your HNI clients."
-advisor_opportunity_hi:   "अपने HNI ग्राहकों को ट्रस्ट-आधारित प्लानिंग से परिचित कराकर खुद को एक समग्र वेल्थ मैनेजर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान पेमेंट ग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the government is considering reintroducing MDR on large UPI transactions. If you operate a large business, we should monitor how this might impact your digital payment costs."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार बड़े UPI ट्रांजेक्शन पर MDR को फिर से लागू करने पर विचार कर रही है। यदि आप एक बड़ा व्यवसाय चलाते हैं, तो हमें यह देखना होगा कि यह आपके डिजिटल पेमेंट खर्चों को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss operational efficiency and cost-management strategies with your business-owner clients."
-advisor_opportunity_hi:   "इसे अपने बिजनेस-ओनर क्लाइंट्स के साथ ऑपरेशनल एफिशिएंसी और कॉस्ट-मैनेजमेंट रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

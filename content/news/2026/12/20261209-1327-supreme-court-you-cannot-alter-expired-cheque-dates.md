@@ -33,10 +33,6 @@ action_command_hi:  "कानूनी जटिलताओं से बच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent Supreme Court ruling regarding cheque validity. Please ensure your team or accounting department is aware that altering dates on expired cheques is legally risky."
-advisor_talking_point_hi: "मैं चेक की वैधता से जुड़े सुप्रीम कोर्ट के इस हालिया फैसले के बारे में बताना चाहता था। कृपया सुनिश्चित करें कि आपकी टीम या अकाउंटिंग विभाग को पता हो कि एक्सपायर्ड चेक की तारीख बदलना कानूनी रूप से जोखिम भरा है।"
-advisor_opportunity_en:   "Use this to advise your MSME clients on maintaining better documentation and financial discipline to avoid legal pitfalls."
-advisor_opportunity_hi:   "इसका उपयोग अपने MSME क्लाइंट्स को बेहतर डॉक्यूमेंटेशन और वित्तीय अनुशासन बनाए रखने की सलाह देने के लिए करें ताकि वे कानूनी समस्याओं से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी के रेड हेरिंग प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the A-One Steels IPO opens on September 24. Please review the offer document carefully before making any subscription decisions."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि A-One Steels का IPO 24 सितंबर से खुल रहा है। कृपया निवेश का निर्णय लेने से पहले ऑफर डॉक्यूमेंट को ध्यान से पढ़ें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on how to evaluate IPOs based on debt-reduction strategies."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स को यह सिखाने के लिए करें कि कर्ज कम करने वाली कंपनियों के IPO का मूल्यांकन कैसे किया जाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

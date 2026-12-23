@@ -34,10 +34,6 @@ action_command_hi:  "अपने पिछले टैक्स रिटर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling that could be beneficial if you have received compensation for agricultural land acquisition. It is worth reviewing your tax position with your CA to see if this exemption applies to you."
-advisor_talking_point_hi: "मैं आपका ध्यान ITAT के एक हालिया फैसले की ओर दिलाना चाहता हूँ, जो कृषि भूमि अधिग्रहण के मुआवजे के मामले में आपके लिए फायदेमंद हो सकता है। अपने CA के साथ अपनी टैक्स स्थिति की समीक्षा करना उचित रहेगा कि क्या यह छूट आप पर लागू होती है।"
-advisor_opportunity_en:   "Use this to proactively reach out to clients with agricultural land holdings to offer tax advisory services."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों से संपर्क करने के लिए करें जिनके पास कृषि भूमि है, ताकि उन्हें टैक्स संबंधी सलाह दी जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

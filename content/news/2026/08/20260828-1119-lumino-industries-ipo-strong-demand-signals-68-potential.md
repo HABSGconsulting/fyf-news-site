@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन के लिए आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Lumino Industries IPO is seeing strong interest. While the 68% GMP is attractive, focus on the long-term order book fundamentals."
-advisor_talking_point_hi: "Lumino Industries IPO में काफी दिलचस्पी दिख रही है। हालाँकि 68% का GMP आकर्षक है, लेकिन कंपनी के लॉन्ग-टर्म ऑर्डर बुक फंडामेंटल्स पर ध्यान दें।"
-advisor_opportunity_en:   "Use the analyst 'Subscribe - Long Term' rating to discuss portfolio diversification into power infrastructure with your clients."
-advisor_opportunity_hi:   "एनालिस्ट की 'सब्सक्राइब - लॉन्ग टर्म' रेटिंग का उपयोग करके अपने क्लाइंट्स के साथ पावर इंफ्रास्ट्रक्चर में पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

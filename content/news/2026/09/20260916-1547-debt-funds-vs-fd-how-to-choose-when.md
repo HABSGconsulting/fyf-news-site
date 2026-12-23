@@ -35,10 +35,6 @@ action_command_hi:  "अपने निवेश की अवधि का म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the tax parity, I recommend reviewing your debt allocation to ensure it aligns with your liquidity needs rather than just tax efficiency."
-advisor_talking_point_hi: "टैक्स समानता को देखते हुए, मैं सलाह देता हूँ कि आप अपने डेट एलोकेशन की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह केवल टैक्स दक्षता के बजाय आपकी लिक्विडिटी जरूरतों के अनुरूप है।"
-advisor_opportunity_en:   "Conduct a portfolio review for clients holding legacy debt funds to see if a shift to FDs or more tax-efficient instruments is warranted."
-advisor_opportunity_hi:   "पुराने Debt funds रखने वाले क्लाइंट्स के लिए पोर्टफोलियो समीक्षा करें ताकि यह देखा जा सके कि क्या FD या अधिक टैक्स-कुशल विकल्पों में बदलाव की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

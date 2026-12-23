@@ -33,10 +33,6 @@ action_command_hi:  "अल्पकालिक उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Ola Electric shares due to news regarding vendor payment disputes. It is a good time to review your portfolio allocation to ensure it aligns with your long-term risk appetite."
-advisor_talking_point_hi: "मैं Ola Electric के शेयरों में वेंडर भुगतान विवादों के कारण आई हालिया अस्थिरता की ओर आपका ध्यान आकर्षित करना चाहता था। यह आपके पोर्टफोलियो आवंटन की समीक्षा करने का एक अच्छा समय है ताकि यह सुनिश्चित हो सके कि यह आपके दीर्घकालिक जोखिम क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of diversification and avoiding over-concentration in high-volatility new-age stocks."
-advisor_opportunity_hi:   "इसका उपयोग विविधीकरण (diversification) के महत्व और उच्च-अस्थिरता वाले नए जमाने के शेयरों में अत्यधिक एकाग्रता से बचने पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

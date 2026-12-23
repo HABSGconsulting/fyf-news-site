@@ -34,10 +34,6 @@ action_command_hi:  "बड़े ट्रेड के लिए मार्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some unusual price gaps in bank stocks between exchanges. If you are planning any large trades, please use limit orders to ensure better execution."
-advisor_talking_point_hi: "मैंने एक्सचेंजों के बीच बैंक शेयरों में कुछ असामान्य प्राइस गैप देखे हैं। यदि आप कोई बड़ा ट्रेड करने की योजना बना रहे हैं, तो कृपया बेहतर एग्जीक्यूशन सुनिश्चित करने के लिए लिमिट ऑर्डर का उपयोग करें।"
-advisor_opportunity_en:   "Use this as an educational touchpoint for HNI clients on the importance of execution discipline and the risks of market orders during volatile periods."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स को एग्जीक्यूशन अनुशासन के महत्व और अस्थिर अवधि के दौरान मार्केट ऑर्डर के जोखिमों के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

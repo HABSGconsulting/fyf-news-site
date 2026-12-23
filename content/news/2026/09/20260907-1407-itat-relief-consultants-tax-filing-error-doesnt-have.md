@@ -33,10 +33,6 @@ action_command_hi:  "ITR सबमिट करने से पहले हम
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am sharing this ITAT ruling to remind you how critical it is to verify your tax filing details. Even small errors in selecting your tax regime can lead to unnecessary notices."
-advisor_talking_point_hi: "मैं यह ITAT फैसला आपसे इसलिए साझा कर रहा हूँ ताकि आप अपनी टैक्स फाइलिंग की डिटेल्स को हमेशा क्रॉस-चेक करें। टैक्स रिजीम चुनने में छोटी सी गलती भी आपको अनावश्यक नोटिस दिला सकती है।"
-advisor_opportunity_en:   "Offer a tax-filing audit service to your clients to ensure their ITRs are filed correctly and aligned with their financial goals."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स-फाइलिंग ऑडिट सर्विस ऑफर करें ताकि यह सुनिश्चित हो सके कि उनके ITR सही तरीके से फाइल हुए हैं और उनके वित्तीय लक्ष्यों के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

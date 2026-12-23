@@ -34,10 +34,6 @@ action_command_hi:  "इन कॉर्पोरेट बेनिफिट्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several stocks in your portfolio have upcoming record dates for corporate actions this week. It is a good time to review your holdings to ensure you are positioned correctly for these events."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आपके पोर्टफोलियो में शामिल कुछ स्टॉक्स की इस हफ्ते कॉर्पोरेट एक्शन के लिए रिकॉर्ड डेट्स हैं। यह एक अच्छा समय है कि आप अपनी होल्डिंग्स की समीक्षा कर लें ताकि आप इन बेनिफिट्स का लाभ उठा सकें।"
-advisor_opportunity_en:   "Use these corporate actions to initiate a portfolio review meeting with clients, focusing on long-term wealth compounding through bonus shares and dividends."
-advisor_opportunity_hi:   "इन कॉर्पोरेट एक्शन्स का उपयोग क्लाइंट्स के साथ पोर्टफोलियो रिव्यू मीटिंग करने के लिए करें, जिसमें बोनस शेयर्स और डिविडेंड के जरिए लॉन्ग-टर्म वेल्थ क्रिएशन पर ध्यान केंद्रित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

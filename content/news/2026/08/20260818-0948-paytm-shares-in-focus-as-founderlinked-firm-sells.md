@@ -33,10 +33,6 @@ action_command_hi:  "Paytm में अपने निवेश के नज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent block deal in Paytm shares. While large stake sales can cause short-term volatility, I suggest we stick to our long-term fundamental view on your portfolio holdings."
-advisor_talking_point_hi: "मैं आपको Paytm के शेयरों में हुई हालिया ब्लॉक डील के बारे में बताना चाहता था। हालांकि ऐसी बड़ी बिक्री से अल्पकालिक अस्थिरता आ सकती है, लेकिन मेरा सुझाव है कि हम अपने पोर्टफोलियो के दीर्घकालिक नजरिए पर कायम रहें।"
-advisor_opportunity_en:   "Use this event to discuss risk management and the importance of not reacting impulsively to news-driven price drops."
-advisor_opportunity_hi:   "इस घटना का उपयोग जोखिम प्रबंधन पर चर्चा करने और समाचारों के कारण कीमतों में गिरावट पर जल्दबाजी में प्रतिक्रिया न देने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

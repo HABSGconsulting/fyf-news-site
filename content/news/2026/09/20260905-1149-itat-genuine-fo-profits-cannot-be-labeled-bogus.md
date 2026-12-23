@@ -33,10 +33,6 @@ action_command_hi:  "यदि टैक्स अधिकारी सवा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this important ITAT ruling regarding F&O profits. It provides much-needed protection for genuine traders against arbitrary tax reassessments."
-advisor_talking_point_hi: "मैं F&O मुनाफे के संबंध में ITAT का यह महत्वपूर्ण फैसला आपके साथ साझा करना चाहता हूँ। यह वास्तविक ट्रेडर्स को मनमाने टैक्स रीअसेसमेंट से सुरक्षा प्रदान करता है।"
-advisor_opportunity_en:   "Advise your trading clients to maintain robust documentation of their trades to ensure they are prepared for any future tax inquiries."
-advisor_opportunity_hi:   "अपने ट्रेडिंग क्लाइंट्स को सलाह दें कि वे अपने ट्रेड्स का मजबूत डॉक्यूमेंटेशन रखें ताकि वे भविष्य में किसी भी टैक्स पूछताछ के लिए तैयार रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

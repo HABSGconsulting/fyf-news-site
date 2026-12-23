@@ -34,10 +34,6 @@ action_command_hi:  "आज ही अपने पॉलिसी डॉक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this checklist on motor insurance. It's a quick read that could save you significant hassle during a claim."
-advisor_talking_point_hi: "मैं आपके साथ मोटर इंश्योरेंस पर यह चेकलिस्ट साझा करना चाहता था। इसे पढ़ना आपके लिए फायदेमंद होगा और क्लेम के समय किसी भी परेशानी से बचा सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' general insurance portfolio and ensure their coverage is adequate and compliant."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के जनरल इंश्योरेंस पोर्टफोलियो की समीक्षा करने के लिए करें और सुनिश्चित करें कि उनका कवरेज पर्याप्त और नियमों के अनुसार है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

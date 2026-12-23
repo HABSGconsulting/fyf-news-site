@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पूंजी लगाने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this useful checklist for evaluating new investment products. It's a great reminder to focus on fundamentals before jumping into new trends."
-advisor_talking_point_hi: "मैं नए निवेश उत्पादों के मूल्यांकन के लिए यह उपयोगी चेकलिस्ट साझा करना चाहता था। यह एक बेहतरीन रिमाइंडर है कि नए ट्रेंड्स में कूदने से पहले फंडामेंटल्स पर ध्यान केंद्रित करना चाहिए।"
-advisor_opportunity_en:   "Use this as a conversation starter to review your clients' current portfolios and ensure their recent investments align with these core principles."
-advisor_opportunity_hi:   "इसका उपयोग बातचीत शुरू करने के लिए करें ताकि आप अपने क्लाइंट्स के वर्तमान पोर्टफोलियो की समीक्षा कर सकें और सुनिश्चित कर सकें कि उनके हालिया निवेश इन मूल सिद्धांतों के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

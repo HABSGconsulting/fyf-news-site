@@ -33,10 +33,6 @@ action_command_hi:  "अपनी हेल्थ इंश्योरेंस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With Diwali approaching, I wanted to remind you to check your health insurance coverage for accidental injuries. It's a good time to ensure your family is adequately protected."
-advisor_talking_point_hi: "दिवाली नजदीक है, मैं आपको याद दिलाना चाहता हूँ कि आप एक्सीडेंटल चोटों के लिए अपनी हेल्थ इंश्योरेंस कवरेज की जांच कर लें। यह सुनिश्चित करने का अच्छा समय है कि आपका परिवार पूरी तरह सुरक्षित है।"
-advisor_opportunity_en:   "Use this as a soft nudge to review existing health insurance portfolios and identify any gaps in coverage for your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के मौजूदा हेल्थ इंश्योरेंस पोर्टफोलियो की समीक्षा करने और कवरेज में किसी भी कमी की पहचान करने के लिए एक सॉफ्ट रिमाइंडर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

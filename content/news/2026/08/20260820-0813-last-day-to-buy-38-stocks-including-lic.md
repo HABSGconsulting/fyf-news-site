@@ -33,10 +33,6 @@ action_command_hi:  "अपनी watchlist में इन 38 शेयरो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Several stocks in your portfolio, including LIC Housing Finance, have a dividend record date approaching. If you wish to increase your position, today is the final day to buy."
-advisor_talking_point_hi: "आपके portfolio में शामिल कई शेयरों, जैसे LIC Housing Finance, की dividend record date नजदीक है। यदि आप अपनी हिस्सेदारी बढ़ाना चाहते हैं, तो आज खरीदारी का आखिरी दिन है।"
-advisor_opportunity_en:   "This is a great opportunity to discuss cash flow management and dividend reinvestment strategies with clients."
-advisor_opportunity_hi:   "यह क्लाइंट्स के साथ cash flow management और dividend reinvestment strategies पर चर्चा करने का एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

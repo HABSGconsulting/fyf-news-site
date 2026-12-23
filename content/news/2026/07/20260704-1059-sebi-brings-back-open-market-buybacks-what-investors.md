@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI has reintroduced open market buy-backs. I'm monitoring our portfolio companies to see which ones might use this to improve their ROE."
-advisor_talking_point_hi: "SEBI ने ओपन मार्केट बाय-बैक को फिर से शुरू किया है। मैं हमारी पोर्टफोलियो कंपनियों पर नज़र रख रहा हूँ कि कौन सी कंपनियां अपने ROE को बेहतर बनाने के लिए इसका उपयोग कर सकती हैं।"
-advisor_opportunity_en:   "Use this to discuss capital allocation strategies with HNI clients and identify companies likely to reward shareholders through this route."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ पूंजी आवंटन रणनीतियों पर चर्चा करने और उन कंपनियों की पहचान करने के लिए करें जो इस मार्ग से शेयरधारकों को पुरस्कृत कर सकती हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

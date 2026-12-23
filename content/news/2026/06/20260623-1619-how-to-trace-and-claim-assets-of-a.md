@@ -33,10 +33,6 @@ action_command_hi:  "मृत निवेशक के PAN का उपयो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this guide on using the CAS to trace assets. It is a vital tool for succession planning, and I am here to help you or your family navigate the transmission process if ever needed."
-advisor_talking_point_hi: "मैं एसेट्स को ट्रैक करने के लिए CAS का उपयोग करने वाली इस गाइड को साझा करना चाहता था। यह सक्सेशन प्लानिंग के लिए एक महत्वपूर्ण टूल है, और यदि कभी आवश्यकता हो तो मैं आपको या आपके परिवार को ट्रांसमिशन प्रक्रिया में मदद करने के लिए यहाँ हूँ।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of nominations and estate planning with your clients, deepening the relationship with the entire family."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ नॉमिनेशन और एस्टेट प्लानिंग के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें, जिससे पूरे परिवार के साथ संबंध और गहरे हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

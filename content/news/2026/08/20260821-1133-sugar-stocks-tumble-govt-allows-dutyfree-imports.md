@@ -33,10 +33,6 @@ action_command_hi:  "अपने सेक्टर एक्सपोजर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The government's decision on duty-free sugar imports is impacting the sector. I am monitoring your holdings to ensure they align with your risk profile."
-advisor_talking_point_hi: "ड्यूटी-फ्री शुगर इम्पोर्ट पर सरकार का निर्णय सेक्टर को प्रभावित कर रहा है। मैं आपकी होल्डिंग्स पर नजर रख रहा हूँ ताकि यह सुनिश्चित हो सके कि वे आपके रिस्क प्रोफाइल के अनुरूप हैं।"
-advisor_opportunity_en:   "Proactively reach out to clients with high sectoral concentration to discuss the risks of policy-driven volatility."
-advisor_opportunity_hi:   "पॉलिसी-संचालित अस्थिरता के जोखिमों पर चर्चा करने के लिए उन क्लाइंट्स से सक्रिय रूप से संपर्क करें जिनका सेक्टर-विशिष्ट निवेश अधिक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "पुरानी regime के तहत अपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are earning around ₹20 LPA, the choice between tax regimes is critical this year. I've run a simulation for you; let's discuss which one optimizes your take-home pay."
-advisor_talking_point_hi: "यदि आप लगभग ₹20 लाख सालाना कमा रहे हैं, तो इस वर्ष tax regime का चुनाव बहुत महत्वपूर्ण है। मैंने आपके लिए एक simulation तैयार किया है; आइए चर्चा करें कि कौन सा विकल्प आपकी take-home pay को बेहतर बनाता है।"
-advisor_opportunity_en:   "Use this as a hook to provide a personalized tax-optimization report for your clients, demonstrating your value beyond just investment advice."
-advisor_opportunity_hi:   "इसका उपयोग अपने ग्राहकों के लिए एक personalized tax-optimization रिपोर्ट प्रदान करने के लिए करें, जिससे निवेश सलाह से परे आपका मूल्य प्रदर्शित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

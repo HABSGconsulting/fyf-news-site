@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी संभावित टैक्स �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a cautionary case regarding NRI property purchases; please ensure we have all your NRE transaction records organized to prevent any tax compliance issues."
-advisor_talking_point_hi: "मैं NRI प्रॉपर्टी खरीद से जुड़ा एक सतर्क करने वाला मामला साझा करना चाहता था; कृपया सुनिश्चित करें कि हम आपके सभी NRE ट्रांजेक्शन रिकॉर्ड व्यवस्थित रखें ताकि टैक्स से जुड़ी कोई समस्या न हो।"
-advisor_opportunity_en:   "Proactively advise NRI clients on maintaining documentation for all Indian assets to ensure seamless tax compliance."
-advisor_opportunity_hi:   "NRI क्लाइंट्स को भारत में मौजूद सभी संपत्तियों के लिए दस्तावेजीकरण बनाए रखने की सलाह दें ताकि टैक्स अनुपालन में कोई बाधा न आए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

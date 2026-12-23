@@ -33,10 +33,6 @@ action_command_hi:  "शॉर्ट-टर्म उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent correction in IT stocks, I suggest we review your portfolio allocation to ensure it still aligns with your long-term goals."
-advisor_talking_point_hi: "IT स्टॉक्स में हालिया गिरावट को देखते हुए, मेरा सुझाव है कि हम आपके पोर्टफोलियो एलोकेशन की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह अभी भी आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Proactively reach out to clients to prevent panic selling and discuss rebalancing opportunities within their equity portfolios."
-advisor_opportunity_hi:   "पैनिक सेलिंग को रोकने के लिए क्लाइंट्स से सक्रिय रूप से संपर्क करें और उनके इक्विटी पोर्टफोलियो में रीबैलेंसिंग के अवसरों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

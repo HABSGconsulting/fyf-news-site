@@ -32,10 +32,6 @@ action_command_hi:  "अपनी टैक्स रिजीम बदलन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are considering a change in your tax regime this year, let's discuss the implications for your business income, especially regarding presumptive taxation rules."
-advisor_talking_point_hi: "यदि आप इस वर्ष अपनी टैक्स रिजीम में बदलाव पर विचार कर रहे हैं, तो आइए अपनी व्यावसायिक आय के लिए इसके प्रभावों पर चर्चा करें, विशेष रूप से प्रिजम्पटिव टैक्सेशन नियमों के संदर्भ में।"
-advisor_opportunity_en:   "Proactively reach out to your business owner clients to review their tax strategy and ensure they remain compliant while optimizing their tax liability."
-advisor_opportunity_hi:   "अपने व्यवसायी क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उनकी टैक्स रणनीति की समीक्षा की जा सके और यह सुनिश्चित हो सके कि वे अपनी टैक्स देनदारी को अनुकूलित करते हुए नियमों का पालन कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

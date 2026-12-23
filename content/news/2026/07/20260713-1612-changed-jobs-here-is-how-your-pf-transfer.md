@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are switching jobs, please note that your PF transfer is now automated. You don't need to file manual requests immediately, just ensure your KYC is updated."
-advisor_talking_point_hi: "यदि आप नौकरी बदल रहे हैं, तो कृपया ध्यान दें कि आपका PF ट्रांसफर अब ऑटोमैटिक हो गया है। आपको तुरंत मैन्युअल रिक्वेस्ट डालने की जरूरत नहीं है, बस अपना KYC अपडेट रखें।"
-advisor_opportunity_en:   "This is a great opportunity to help clients consolidate their retirement assets and ensure their KYC is compliant across all platforms."
-advisor_opportunity_hi:   "यह अपने क्लाइंट्स को उनके रिटायरमेंट एसेट्स को व्यवस्थित करने और यह सुनिश्चित करने का अच्छा मौका है कि उनका KYC सभी प्लेटफॉर्म्स पर अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

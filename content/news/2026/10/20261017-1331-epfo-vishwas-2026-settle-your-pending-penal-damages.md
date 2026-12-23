@@ -32,10 +32,6 @@ action_command_hi:  "अपने बकाया सेक्शन 14B डै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have any pending Section 14B penal damages with the EPFO, the new VISHWAS 2026 scheme offers a significant opportunity to settle these at a discount."
-advisor_talking_point_hi: "यदि EPFO के साथ आपका कोई सेक्शन 14B पेनल्टी डैमेज बकाया है, तो नई VISHWAS 2026 स्कीम इसे रियायती दरों पर निपटाने का एक शानदार अवसर देती है।"
-advisor_opportunity_en:   "Reach out to your corporate/MSME clients to help them audit their EPF liabilities and apply for this scheme."
-advisor_opportunity_hi:   "अपने कॉर्पोरेट/MSME क्लाइंट्स से संपर्क करें और उनकी EPF लायबिलिटी को ऑडिट करने और इस स्कीम के लिए आवेदन करने में उनकी मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने वाहन के इंश्योरे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a quick update regarding vehicle insurance compliance. NHAI is testing a system to flag uninsured vehicles at toll plazas, so please ensure your policies are active to avoid unnecessary penalties."
-advisor_talking_point_hi: "मैं वाहन इंश्योरेंस अनुपालन के संबंध में एक त्वरित अपडेट साझा करना चाहता हूँ। NHAI टोल प्लाजा पर बिना इंश्योरेंस वाले वाहनों की पहचान करने के लिए एक सिस्टम का परीक्षण कर रहा है, इसलिए कृपया सुनिश्चित करें कि आपकी पॉलिसी एक्टिव है ताकि अनावश्यक जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Financial Health Check' for your clients, ensuring all their assets, including vehicles, are adequately insured."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के लिए 'फाइनेंशियल हेल्थ चेक' करने के लिए करें, यह सुनिश्चित करते हुए कि उनकी सभी संपत्तियां, जिसमें वाहन भी शामिल हैं, पर्याप्त रूप से बीमित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

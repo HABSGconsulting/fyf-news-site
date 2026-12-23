@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in the wire and cable sector following UltraTech's entry. It is a good time to re-examine the competitive moats of the companies in your portfolio."
-advisor_talking_point_hi: "मैं आपका ध्यान वायर और केबल सेक्टर में आई हालिया अस्थिरता की ओर दिलाना चाहता हूँ। यह समय है कि हम आपके पोर्टफोलियो में मौजूद कंपनियों की कॉम्पिटिटिव एडवांटेज की फिर से समीक्षा करें।"
-advisor_opportunity_en:   "Use this volatility to discuss sector allocation with clients and identify if any high-conviction bets have become attractive due to the price correction."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट्स के साथ सेक्टर एलोकेशन पर चर्चा करने के लिए करें और देखें कि क्या प्राइस करेक्शन के कारण कोई अच्छा स्टॉक अब आकर्षक वैल्यूएशन पर मिल रहा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने रजिस्टर्ड मोबाइल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder for those eligible for the PM-Kisan scheme that the latest instalment is being released tomorrow. Please ensure your KYC is updated to avoid any delays."
-advisor_talking_point_hi: "PM-Kisan योजना के पात्र लाभार्थियों के लिए एक छोटी सी याद दिलाने वाली बात कि अगली किस्त कल जारी की जा रही है। कृपया सुनिश्चित करें कि आपका KYC अपडेटेड है ताकि कोई देरी न हो।"
-advisor_opportunity_en:   "Use this to build rapport with rural clients by providing timely, helpful information on government benefits."
-advisor_opportunity_hi:   "सरकारी योजनाओं पर समय पर और उपयोगी जानकारी प्रदान करके ग्रामीण क्लाइंट्स के साथ बेहतर संबंध बनाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

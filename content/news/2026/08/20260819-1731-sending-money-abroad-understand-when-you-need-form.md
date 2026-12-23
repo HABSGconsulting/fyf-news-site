@@ -34,10 +34,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are planning any significant foreign remittances, there are updated CA certification requirements under Form 146. Let's review your upcoming transfers to ensure your TDS filings are accurate."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि यदि आप विदेश में कोई बड़ी राशि भेजने की योजना बना रहे हैं, तो Form 146 के तहत CA सर्टिफिकेशन के नए नियम लागू हैं। आइए आपके आगामी ट्रांसफर की समीक्षा करें ताकि TDS फाइलिंग में कोई गलती न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the financial planning of HNI clients who frequently send money abroad for education or investments."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI ग्राहकों की वित्तीय योजना की समीक्षा करने के लिए करें जो अक्सर शिक्षा या निवेश के लिए विदेश में पैसे भेजते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

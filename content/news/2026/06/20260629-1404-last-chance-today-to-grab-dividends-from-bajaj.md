@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप आगामी डिविडेंड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that today is the last day to secure dividends from Bajaj Group stocks. If you are looking for short-term cash flow, this is a relevant opportunity to consider."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि Bajaj Group के शेयरों से डिविडेंड पाने का आज आखिरी दिन है। यदि आप शॉर्ट-टर्म कैश फ्लो की तलाश में हैं, तो यह विचार करने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Reach out to clients who prioritize regular income and discuss how dividend-paying stocks fit into their broader income strategy."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जो नियमित आय को प्राथमिकता देते हैं और चर्चा करें कि डिविडेंड देने वाले स्टॉक्स उनकी व्यापक आय रणनीति में कैसे फिट बैठते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

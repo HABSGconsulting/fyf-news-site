@@ -33,10 +33,6 @@ action_command_hi:  "अपने सेवानिवृत्ति कोष
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new NPS Tatkal facility; it's a great way to streamline your retirement contributions."
-advisor_talking_point_hi: "मैं नई NPS Tatkal सुविधा के बारे में बताना चाहता था; यह आपके सेवानिवृत्ति योगदान को सुव्यवस्थित करने का एक शानदार तरीका है।"
-advisor_opportunity_en:   "Use this news to initiate retirement planning conversations with younger clients who prefer digital-first processes."
-advisor_opportunity_hi:   "इस समाचार का उपयोग उन युवा ग्राहकों के साथ सेवानिवृत्ति योजना पर बातचीत शुरू करने के लिए करें जो डिजिटल-फर्स्ट प्रक्रियाओं को प्राथमिकता देते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

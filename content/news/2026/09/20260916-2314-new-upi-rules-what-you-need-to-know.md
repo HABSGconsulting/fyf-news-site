@@ -35,10 +35,6 @@ action_command_hi:  "अपने बड़े मर्चेंट पेम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify that the new UPI merchant fee only applies to specific high-value transactions, not your SIPs or standard AutoPay mandates. Your regular investments remain unaffected."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता हूँ कि UPI की नई मर्चेंट फीस केवल कुछ बड़े ट्रांजेक्शन पर लागू है, न कि आपके SIP या AutoPay मैंडेट पर। आपके नियमित निवेश पर इसका कोई असर नहीं पड़ेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to reassure clients that their SIPs and long-term investment mandates are safe and unaffected by these regulatory changes."
-advisor_opportunity_hi:   "इस मौके का उपयोग क्लाइंट्स को यह भरोसा दिलाने के लिए करें कि उनके SIP और दीर्घकालिक निवेश इन नए नियमों से सुरक्षित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

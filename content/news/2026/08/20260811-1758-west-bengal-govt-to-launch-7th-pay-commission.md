@@ -32,10 +32,6 @@ action_command_hi:  "लॉन्च होने के बाद आधिक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the West Bengal government is launching a new portal for pay commission updates. If you are a government employee, keep an eye on this for your salary planning."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि पश्चिम बंगाल सरकार पे कमीशन अपडेट के लिए एक नया पोर्टल लॉन्च कर रही है। यदि आप सरकारी कर्मचारी हैं, तो अपनी सैलरी प्लानिंग के लिए इस पर नज़र रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss retirement planning and NPS contributions with government employee clients."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग सरकारी कर्मचारी क्लाइंट्स के साथ रिटायरमेंट प्लानिंग और NPS योगदान पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

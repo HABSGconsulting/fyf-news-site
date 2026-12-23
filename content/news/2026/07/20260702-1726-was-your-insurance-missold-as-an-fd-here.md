@@ -33,10 +33,6 @@ action_command_hi:  "अपने पॉलिसी दस्तावेज �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on handling mis-sold insurance. If you ever feel pressured into a product that doesn't fit your goals, please reach out to me first."
-advisor_talking_point_hi: "मैं गलत तरीके से बेची गई बीमा पॉलिसी को संभालने के लिए यह गाइड साझा करना चाहता हूँ। यदि आपको कभी किसी ऐसे उत्पाद के लिए दबाव महसूस हो जो आपके लक्ष्यों के अनुरूप नहीं है, तो कृपया पहले मुझसे संपर्क करें।"
-advisor_opportunity_en:   "Use this to build trust by offering to audit existing insurance policies for clients to ensure they are not mis-sold products."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों की मौजूदा बीमा पॉलिसियों का ऑडिट करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उन्हें गलत उत्पाद नहीं बेचे गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

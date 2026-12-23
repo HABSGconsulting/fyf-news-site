@@ -34,10 +34,6 @@ action_command_hi:  "अपनी FD रिन्यू करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that ICICI Bank and Indian Bank have increased their FD rates effective today. If you have any deposits maturing soon, it might be a good time to review these new rates versus your current options."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि ICICI Bank और Indian Bank ने आज से अपनी FD दरों में बढ़ोतरी की है। यदि आपकी कोई FD जल्द ही मैच्योर होने वाली है, तो इन नई दरों और अपने मौजूदा विकल्पों की तुलना करना एक अच्छा विचार हो सकता है।"
-advisor_opportunity_en:   "Use this update to reach out to clients with maturing FDs to discuss re-investing or diversifying into slightly higher-yielding debt instruments if their risk profile allows."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन ग्राहकों से संपर्क करने के लिए करें जिनकी FD मैच्योर हो रही है, ताकि आप उनके साथ री-इन्वेस्टमेंट या जोखिम प्रोफाइल के अनुसार थोड़े अधिक रिटर्न वाले डेट इंस्ट्रूमेंट्स में निवेश पर चर्चा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

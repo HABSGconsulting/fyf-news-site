@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी लंबित संपत्ति �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag this ITAT ruling regarding property settlements. If you are involved in any long-term land disputes, ensure your tax planning accounts for capital gains treatment on potential payouts."
-advisor_talking_point_hi: "मैं आपको संपत्ति निपटान से जुड़े इस ITAT फैसले के बारे में बताना चाहता था। यदि आप किसी लंबे समय से चल रहे जमीन विवाद में शामिल हैं, तो सुनिश्चित करें कि आपकी टैक्स प्लानिंग में संभावित भुगतान पर capital gains टैक्स का ध्यान रखा गया हो।"
-advisor_opportunity_en:   "Use this to initiate tax-planning conversations with HNI clients holding legacy property assets."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI ग्राहकों के साथ टैक्स-प्लानिंग चर्चा शुरू करने के लिए करें जिनके पास पुरानी संपत्ति है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

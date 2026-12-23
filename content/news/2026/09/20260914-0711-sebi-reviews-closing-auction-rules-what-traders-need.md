@@ -33,10 +33,6 @@ action_command_hi:  "अपनी ऑटोमेटेड ट्रेडिं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is reviewing the closing auction framework. While no immediate action is needed, we should watch for updates on order cancellation rules that might impact your trading execution."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI क्लोजिंग ऑक्शन फ्रेमवर्क की समीक्षा कर रहा है। अभी कोई तत्काल कदम उठाने की आवश्यकता नहीं है, लेकिन हम ऑर्डर कैंसिलेशन नियमों में बदलाव पर नजर रखेंगे जो आपकी ट्रेडिंग को प्रभावित कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss risk management and execution quality with your active trading clients."
-advisor_opportunity_hi:   "अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और एग्जीक्यूशन क्वालिटी पर चर्चा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

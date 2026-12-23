@@ -33,10 +33,6 @@ action_command_hi:  "जांचें कि क्या राजस्व �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "KPIT Tech's recent rally despite a profit drop is interesting. It shows the market is currently prioritizing revenue growth and future outlook over immediate bottom-line performance."
-advisor_talking_point_hi: "मुनाफे में गिरावट के बावजूद KPIT Tech में आई तेजी दिलचस्प है। यह दिखाता है कि बाजार अभी मुनाफे के बजाय राजस्व वृद्धि और भविष्य के आउटलुक को अधिक महत्व दे रहा है।"
-advisor_opportunity_en:   "Discuss the 'market sentiment vs fundamentals' dynamic with clients to help them avoid emotional trading during earnings season."
-advisor_opportunity_hi:   "क्लाइंट्स के साथ 'मार्केट सेंटीमेंट बनाम फंडामेंटल्स' के डायनामिक पर चर्चा करें ताकि वे अर्निंग सीजन के दौरान भावनात्मक ट्रेडिंग से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

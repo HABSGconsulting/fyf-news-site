@@ -34,10 +34,6 @@ action_command_hi:  "EPFO पोर्टल पर अपने आवेदन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have applied for the higher EPS pension, please check your status on the EPFO portal as the government has initiated a drive to clear pending claims."
-advisor_talking_point_hi: "यदि आपने हायर EPS पेंशन के लिए आवेदन किया है, तो कृपया EPFO पोर्टल पर अपना स्टेटस चेक करें क्योंकि सरकार ने पेंडिंग क्लेम निपटाने के लिए विशेष अभियान शुरू किया है।"
-advisor_opportunity_en:   "Reach out to your salaried clients to help them navigate the EPFO portal and verify their claim status."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स से संपर्क करें और EPFO पोर्टल पर उनके क्लेम स्टेटस को वेरिफाई करने में उनकी मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

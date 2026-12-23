@@ -32,10 +32,6 @@ action_command_hi:  "अपना पेमेंट स्टेटस चे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide in case you or someone in your network is facing issues with the latest PM Kisan disbursement. It provides a clear path to resolve any pending payment status."
-advisor_talking_point_hi: "मैं यह जानकारी साझा करना चाहता था, यदि आपको या आपके नेटवर्क में किसी को PM Kisan की किस्त प्राप्त करने में समस्या आ रही है। इसमें लंबित भुगतान की स्थिति को हल करने का स्पष्ट तरीका बताया गया है।"
-advisor_opportunity_en:   "Use this as a touchpoint to engage with rural clients, demonstrating value beyond just investment advice by helping them navigate government portals."
-advisor_opportunity_hi:   "इसका उपयोग ग्रामीण क्लाइंट्स के साथ जुड़ने के लिए करें, उन्हें सरकारी पोर्टल्स को समझने में मदद करके निवेश सलाह से परे अपना मूल्य साबित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

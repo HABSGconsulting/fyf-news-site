@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि विड�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing a helpful guide on EPF withdrawals. It's a good reference if you or your family members are planning to access these funds for any emergency or retirement needs."
-advisor_talking_point_hi: "मैं EPF विड्रॉल पर एक उपयोगी गाइड साझा कर रहा हूँ। यदि आप या आपके परिवार के सदस्य किसी आपातकालीन या रिटायरमेंट की जरूरतों के लिए इन फंड्स का उपयोग करने की योजना बना रहे हैं, तो यह एक अच्छा संदर्भ है।"
-advisor_opportunity_en:   "Use this to initiate a conversation about retirement planning and the importance of not dipping into long-term EPF savings prematurely."
-advisor_opportunity_hi:   "इसका उपयोग रिटायरमेंट प्लानिंग और लॉन्ग-टर्म EPF बचत को समय से पहले न निकालने के महत्व पर बातचीत शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

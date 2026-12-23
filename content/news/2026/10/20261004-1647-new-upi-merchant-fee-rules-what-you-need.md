@@ -35,10 +35,6 @@ action_command_hi:  "अपने वर्तमान पेमेंट ग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming changes to UPI MDR charges starting October 15. If you run a business, it is worth reviewing your payment acceptance costs to ensure your margins remain protected."
-advisor_talking_point_hi: "मैं आपको 15 अक्टूबर से UPI MDR शुल्क में होने वाले बदलावों के बारे में सूचित करना चाहता था। यदि आप कोई व्यवसाय चलाते हैं, तो अपने भुगतान स्वीकार करने की लागत की समीक्षा करना उचित है ताकि आपके मार्जिन सुरक्षित रहें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss cash flow management and digital payment efficiency with your MSME clients."
-advisor_opportunity_hi:   "इसे अपने MSME क्लाइंट्स के साथ कैश फ्लो प्रबंधन और डिजिटल भुगतान दक्षता पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

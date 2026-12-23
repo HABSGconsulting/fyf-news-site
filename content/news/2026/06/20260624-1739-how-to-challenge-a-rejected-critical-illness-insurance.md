@@ -33,10 +33,6 @@ action_command_hi:  "अपनी इंश्योरेंस शिकाय
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you or your family ever face a claim rejection, please reach out to me immediately. Proper documentation is key to resolving these disputes effectively."
-advisor_talking_point_hi: "यदि आपको या आपके परिवार को कभी क्लेम रिजेक्शन का सामना करना पड़े, तो कृपया तुरंत मुझसे संपर्क करें। इन विवादों को प्रभावी ढंग से सुलझाने के लिए सही डॉक्यूमेंटेशन बहुत जरूरी है।"
-advisor_opportunity_en:   "Position yourself as a claims advocate by offering to review documentation for clients during the claim filing process."
-advisor_opportunity_hi:   "क्लेम फाइलिंग प्रक्रिया के दौरान क्लाइंट्स के दस्तावेजों की समीक्षा करने की पेशकश करके खुद को एक क्लेम एडवोकेट के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

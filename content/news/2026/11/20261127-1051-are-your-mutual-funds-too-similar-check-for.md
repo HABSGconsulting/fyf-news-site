@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that holding too many funds from the same house can lead to high portfolio overlap. Let's review your current holdings to ensure you have genuine diversification across different sectors and market caps."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि एक ही fund house की बहुत अधिक स्कीमें रखने से पोर्टफोलियो में काफी ओवरलैप हो सकता है। आइए आपके मौजूदा पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपको अलग-अलग सेक्टर और market cap में सही विविधीकरण मिल रहा है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Portfolio Health Check' for your clients to consolidate redundant funds and improve their risk-adjusted returns."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'पोर्टफोलियो हेल्थ चेक' करने के एक अवसर के रूप में उपयोग करें, ताकि अनावश्यक funds को हटाकर उनके risk-adjusted रिटर्न को बेहतर बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

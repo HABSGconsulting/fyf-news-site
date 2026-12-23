@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंक द्वारा विदे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI is reviewing FCNR deposit flows next week due to global tensions. We should watch for any impact on deposit yields."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि वैश्विक तनाव के कारण RBI अगले सप्ताह FCNR डिपॉजिट फ्लो की समीक्षा करेगा। हमें डिपॉजिट यील्ड पर इसके असर पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss currency hedging and diversified fixed-income strategies with your NRI clients."
-advisor_opportunity_hi:   "इसे अपने NRI क्लाइंट्स के साथ करेंसी हेजिंग और डाइवर्सिफाइड फिक्स्ड-इनकम रणनीतियों पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

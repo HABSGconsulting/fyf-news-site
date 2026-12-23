@@ -33,10 +33,6 @@ action_command_hi:  "रिकॉर्ड डेट की घोषणा क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "TCS has delivered a steady performance this quarter. It remains a reliable anchor for your equity portfolio."
-advisor_talking_point_hi: "TCS ने इस तिमाही में स्थिर प्रदर्शन किया है। यह आपके इक्विटी पोर्टफोलियो के लिए एक भरोसेमंद स्टॉक बना हुआ है।"
-advisor_opportunity_en:   "Use this stability to discuss the importance of holding blue-chip IT stocks for long-term wealth creation."
-advisor_opportunity_hi:   "इस स्थिरता का उपयोग क्लाइंट्स को लॉन्ग-टर्म वेल्थ क्रिएशन के लिए ब्लू-चिप IT स्टॉक्स रखने के महत्व को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

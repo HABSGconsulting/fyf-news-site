@@ -33,10 +33,6 @@ action_command_hi:  "बिडिंग करने से पहले कं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Prasol Chemicals is launching its IPO on September 8. If you are interested in chemical sector exposure, let's review the RHP together."
-advisor_talking_point_hi: "Prasol Chemicals 8 सितंबर को अपना IPO ला रहा है। यदि आप केमिकल सेक्टर में निवेश करने के इच्छुक हैं, तो आइए साथ मिलकर RHP की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to initiate a conversation about the client's current sector exposure and whether an IPO fits their portfolio strategy."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के मौजूदा सेक्टर एक्सपोजर के बारे में बातचीत शुरू करने के लिए करें और यह देखें कि क्या IPO उनके पोर्टफोलियो रणनीति में फिट बैठता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

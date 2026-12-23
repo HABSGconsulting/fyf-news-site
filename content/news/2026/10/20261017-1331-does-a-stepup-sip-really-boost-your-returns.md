@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा SIP की जांच क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing your portfolio and noticed we could potentially boost your long-term corpus by implementing a small annual step-up in your SIPs."
-advisor_talking_point_hi: "मैंने आपके पोर्टफोलियो की समीक्षा की है और मुझे लगता है कि हम आपकी SIP में एक छोटा एनुअल स्टेप-अप लागू करके आपके लॉन्ग-टर्म कॉर्पस को काफी बढ़ा सकते हैं।"
-advisor_opportunity_en:   "Proactively suggest a SIP top-up to clients during their annual review to increase AUM."
-advisor_opportunity_hi:   "AUM बढ़ाने के लिए एनुअल रिव्यू के दौरान क्लाइंट्स को प्रोएक्टिवली SIP टॉप-अप का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

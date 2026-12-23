@@ -33,10 +33,6 @@ action_command_hi:  "इस विस्तार का उपयोग अप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The ITR deadline for audit cases has been extended to November 21. Please ensure your documentation is ready to avoid last-minute rush."
-advisor_talking_point_hi: "ऑडिट मामलों के लिए ITR फाइल करने की समय सीमा 21 नवंबर तक बढ़ा दी गई है। कृपया सुनिश्चित करें कि आपके दस्तावेज तैयार हैं ताकि अंतिम समय की जल्दबाजी से बचा जा सके।"
-advisor_opportunity_en:   "Reach out to your business owner clients to ensure they are utilizing this time for accurate tax filing rather than delaying."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से संपर्क करें ताकि यह सुनिश्चित हो सके कि वे इस समय का उपयोग सटीक टैक्स फाइलिंग के लिए कर रहे हैं, न कि इसे टालने के लिए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

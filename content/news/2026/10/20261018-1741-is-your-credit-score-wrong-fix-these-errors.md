@@ -35,10 +35,6 @@ action_command_hi:  "क्रेडिट ब्यूरो से अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the importance of checking your credit report periodically. A small clerical error can unexpectedly impact your loan eligibility, so it's a good practice to review it annually."
-advisor_talking_point_hi: "मैं आपको समय-समय पर अपनी क्रेडिट रिपोर्ट चेक करने के महत्व के बारे में याद दिलाना चाहता था। एक छोटी सी लिपिकीय गलती आपके लोन की पात्रता को प्रभावित कर सकती है, इसलिए इसे सालाना चेक करना एक अच्छी आदत है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Financial Health Check' service for clients, helping them review their credit reports as part of their annual planning."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के लिए 'फाइनेंशियल हेल्थ चेक' सेवा प्रदान करने के एक अवसर के रूप में उपयोग करें, जिससे उन्हें उनकी वार्षिक प्लानिंग के हिस्से के रूप में क्रेडिट रिपोर्ट की समीक्षा करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

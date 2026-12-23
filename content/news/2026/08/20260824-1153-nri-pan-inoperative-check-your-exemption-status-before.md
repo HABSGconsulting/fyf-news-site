@@ -32,10 +32,6 @@ action_command_hi:  "इनकम टैक्स कानून के तह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed some confusion regarding PAN-Aadhaar linking for NRIs. If your PAN is inoperative, please don't pay the fine until we verify your exemption status."
-advisor_talking_point_hi: "मैंने देखा है कि NRIs के लिए PAN-Aadhaar लिंकिंग को लेकर कुछ भ्रम है। यदि आपका PAN इनऑपरेटिव है, तो कृपया जुर्माना न भरें जब तक हम आपकी छूट की स्थिति की पुष्टि न कर लें।"
-advisor_opportunity_en:   "Proactively reach out to your NRI clients to help them resolve their PAN status, strengthening the trust-based relationship."
-advisor_opportunity_hi:   "अपने NRI क्लाइंट्स से सक्रिय रूप से संपर्क करें और उनके PAN स्टेटस को ठीक करने में मदद करें, जिससे विश्वास का रिश्ता और मजबूत होगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

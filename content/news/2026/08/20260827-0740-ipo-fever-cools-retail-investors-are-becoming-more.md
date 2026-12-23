@@ -33,10 +33,6 @@ action_command_hi:  "सिर्फ लिस्टिंग गेन के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the IPO market is maturing, with retail investors now being more selective. It is a good time to focus on quality rather than chasing every new issue."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि IPO बाजार अब परिपक्व हो रहा है और निवेशक ज्यादा सतर्क हो गए हैं। हर नए इश्यू के पीछे भागने के बजाय क्वालिटी पर ध्यान देना बेहतर है।"
-advisor_opportunity_en:   "Use this trend to reinforce the importance of a diversified mutual fund portfolio over speculative IPO bets."
-advisor_opportunity_hi:   "इस ट्रेंड का उपयोग करके क्लाइंट्स को सट्टा IPO के बजाय एक डायवर्सिफाइड mutual fund पोर्टफोलियो के महत्व को समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

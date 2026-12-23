@@ -34,10 +34,6 @@ action_command_hi:  "अगले वित्तीय वर्ष में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government is simplifying EPF withdrawal documentation by introducing Form 121 from April 2026. It replaces the current 15G/15H forms, so please keep this in mind for your future tax planning."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि सरकार अप्रैल 2026 से EPF निकासी के लिए नया Form 121 ला रही है। यह वर्तमान 15G/15H फॉर्म की जगह लेगा, इसलिए भविष्य की टैक्स प्लानिंग में इसका ध्यान रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' long-term retirement corpus and ensure their KYC and nomination details are updated for seamless future withdrawals."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के रिटायरमेंट कॉर्पस की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि भविष्य की निकासी के लिए उनके KYC और नॉमिनेशन विवरण अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

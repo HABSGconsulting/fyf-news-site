@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Natco Pharma's Q1 results show a significant profit decline. If this stock is a core holding, let's discuss if the thesis remains intact."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Natco Pharma के Q1 नतीजे उम्मीद से कमजोर रहे हैं। यदि यह आपके पोर्टफोलियो का मुख्य हिस्सा है, तो आइए चर्चा करें कि क्या निवेश का आधार अभी भी मजबूत है।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios that have become over-concentrated in specific pharma names."
-advisor_opportunity_hi:   "इसका उपयोग उन पोर्टफोलियो को रीबैलेंस करने के लिए करें जिनमें किसी विशेष फार्मा स्टॉक का वेटेज बहुत अधिक हो गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

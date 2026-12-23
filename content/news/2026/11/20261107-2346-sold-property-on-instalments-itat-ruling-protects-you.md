@@ -34,10 +34,6 @@ action_command_hi:  "अपने संपत्ति बिक्री स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that provides clarity for clients selling property in instalments. It confirms that capital gains tax is linked to actual cash receipt, which is a helpful precedent if you are facing a mismatch with Form 26AS."
-advisor_talking_point_hi: "मैं एक हालिया ITAT फैसले के बारे में बताना चाहता था जो किस्तों में संपत्ति बेचने वाले क्लाइंट्स के लिए बहुत महत्वपूर्ण है। यह स्पष्ट करता है कि capital gains टैक्स वास्तविक नकद प्राप्ति से जुड़ा है, जो Form 26AS के साथ विसंगति होने पर एक अच्छा कानूनी आधार प्रदान करता है।"
-advisor_opportunity_en:   "Use this case to proactively reach out to clients who have sold property recently and are worried about high tax demands based on Form 26AS. It positions you as a tax-aware advisor."
-advisor_opportunity_hi:   "इस मामले का उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने हाल ही में संपत्ति बेची है और Form 26AS के आधार पर अधिक टैक्स डिमांड से चिंतित हैं। यह आपको एक टैक्स-जागरूक सलाहकार के रूप में स्थापित करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

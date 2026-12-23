@@ -34,10 +34,6 @@ action_command_hi:  "स्टॉक ट्रांसफर करने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to gift stocks to family members, let's discuss the tax implications first. We want to ensure the transfer is structured efficiently to avoid any unnecessary tax burden."
-advisor_talking_point_hi: "यदि आप परिवार के सदस्यों को स्टॉक गिफ्ट करने की योजना बना रहे हैं, तो आइए पहले इसके टैक्स प्रभावों पर चर्चा करें। हम यह सुनिश्चित करना चाहते हैं कि ट्रांसफर सही तरीके से हो ताकि किसी भी अनावश्यक टैक्स बोझ से बचा जा सके।"
-advisor_opportunity_en:   "This is a perfect opportunity to discuss succession planning and family wealth distribution with your HNI clients."
-advisor_opportunity_hi:   "यह आपके HNI क्लाइंट्स के साथ सक्सेशन प्लानिंग और पारिवारिक संपत्ति वितरण पर चर्चा करने का एक बेहतरीन अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

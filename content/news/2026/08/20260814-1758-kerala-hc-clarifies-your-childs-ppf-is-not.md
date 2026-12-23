@@ -33,10 +33,6 @@ action_command_hi:  "अपने कुल वार्षिक PPF निव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent Kerala HC ruling regarding PPF accounts for minors. Please ensure your total annual PPF investment across all family accounts remains within the ₹1.5 lakh limit to avoid tax issues."
-advisor_talking_point_hi: "मैं आपको PPF खातों से जुड़े केरल हाई कोर्ट के हालिया फैसले के बारे में बताना चाहता था। कृपया सुनिश्चित करें कि आपके परिवार के सभी PPF खातों में कुल वार्षिक निवेश ₹1.5 लाख की सीमा के भीतर ही रहे ताकि टैक्स संबंधी कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's overall tax-saving portfolio and suggest alternative instruments like ELSS or NPS if they are hitting the 80C limit."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के टैक्स-सेविंग पोर्टफोलियो की समीक्षा करने के अवसर के रूप में उपयोग करें। यदि वे 80C की सीमा तक पहुँच रहे हैं, तो उन्हें ELSS या NPS जैसे अन्य विकल्पों का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

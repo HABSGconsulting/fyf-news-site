@@ -34,10 +34,6 @@ action_command_hi:  "नई FD खोलने या पुरानी रि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent repo rate hike, I am reviewing your fixed income allocation to ensure you are capturing the best available FD rates."
-advisor_talking_point_hi: "हाल ही में हुई रेपो रेट बढ़ोतरी के साथ, मैं आपके फिक्स्ड इनकम एलोकेशन की समीक्षा कर रहा हूँ ताकि यह सुनिश्चित हो सके कि आपको सबसे अच्छी FD दरें मिल रही हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to move clients from low-yield savings accounts into higher-yield debt mutual funds or laddered FD strategies."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को कम यील्ड वाले सेविंग्स अकाउंट से बेहतर यील्ड वाले डेट mutual fund या लैडरिंग FD रणनीतियों में शिफ्ट करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

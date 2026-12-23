@@ -34,10 +34,6 @@ action_command_hi:  "विसंगतियों से बचने के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This ITAT ruling highlights the importance of diligence during ITR filing. I always recommend double-checking your AIS and 26AS before we finalize your returns."
-advisor_talking_point_hi: "यह ITAT फैसला ITR फाइलिंग के दौरान सावधानी के महत्व को दर्शाता है। मैं हमेशा सलाह देता हूं कि रिटर्न फाइनल करने से पहले अपने AIS और 26AS को दोबारा चेक कर लें।"
-advisor_opportunity_en:   "Reinforce your value as a tax-compliant advisor by offering a pre-filing audit of client documents."
-advisor_opportunity_hi:   "क्लाइंट के दस्तावेजों का प्री-फाइलिंग ऑडिट ऑफर करके एक टैक्स-अनुपालन सलाहकार के रूप में अपनी वैल्यू को मजबूत करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

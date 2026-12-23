@@ -32,10 +32,6 @@ action_command_hi:  "किसी भी बुकिंग एग्रीम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this recent MahaRERA ruling; it's a good reminder to always conduct thorough due diligence before committing to property investments."
-advisor_talking_point_hi: "मैं आपका ध्यान हालिया MahaRERA फैसले की ओर दिलाना चाहता हूँ; यह एक अच्छा रिमाइंडर है कि प्रॉपर्टी में निवेश करने से पहले हमेशा पूरी जांच-पड़ताल जरूर करें।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of liquidity and diversification, suggesting they balance real estate exposure with liquid mutual fund investments."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को लिक्विडिटी और डाइवर्सिफिकेशन का महत्व समझाने के लिए करें, और उन्हें रियल एस्टेट के साथ-साथ म्यूचुअल फंड में निवेश का संतुलन बनाने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

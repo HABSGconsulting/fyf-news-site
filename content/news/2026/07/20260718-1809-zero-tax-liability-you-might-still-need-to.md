@@ -34,10 +34,6 @@ action_command_hi:  "अपनी कुल आय और ट्रांजे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that even if your tax liability is nil, you may still need to file your ITR. Let's ensure your compliance is up to date to avoid any notices."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि भले ही आपकी टैक्स लायबिलिटी शून्य हो, फिर भी आपको ITR फाइल करना पड़ सकता है। आइए सुनिश्चित करें कि आपकी फाइलिंग पूरी है ताकि किसी भी नोटिस से बचा जा सके।"
-advisor_opportunity_en:   "Offer a tax-filing review service to your clients to ensure they are compliant, which helps in building trust and identifying potential tax-saving opportunities."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स-फाइलिंग रिव्यू सर्विस ऑफर करें ताकि वे नियमों का पालन कर सकें, इससे भरोसा बढ़ता है और टैक्स बचाने के नए अवसर मिलते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

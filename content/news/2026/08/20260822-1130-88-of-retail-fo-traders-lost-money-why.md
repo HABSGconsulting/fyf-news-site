@@ -34,10 +34,6 @@ action_command_hi:  "अपने ट्रेडिंग रिकॉर्ड
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent SEBI report on F&O losses. It’s a stark reminder that speculative trading is not a substitute for a disciplined, long-term wealth creation plan."
-advisor_talking_point_hi: "मैं आपका ध्यान F&O नुकसान पर आई हालिया SEBI रिपोर्ट की ओर दिलाना चाहता हूँ। यह एक स्पष्ट संकेत है कि सट्टा आधारित ट्रेडिंग अनुशासित और लॉन्ग-टर्म वेल्थ क्रिएशन का विकल्प नहीं हो सकती।"
-advisor_opportunity_en:   "Use this data to initiate conversations with clients about shifting speculative capital into core, long-term mutual fund portfolios."
-advisor_opportunity_hi:   "इस डेटा का उपयोग क्लाइंट्स के साथ बातचीत शुरू करने के लिए करें, ताकि वे अपनी सट्टा आधारित पूंजी को कोर, लॉन्ग-टर्म mutual fund पोर्टफोलियो में स्थानांतरित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

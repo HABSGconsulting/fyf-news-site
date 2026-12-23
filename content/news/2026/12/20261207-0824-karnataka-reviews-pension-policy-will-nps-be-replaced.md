@@ -33,10 +33,6 @@ action_command_hi:  "अपने NPS योगदान को जारी र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the ongoing discussions in Karnataka regarding a potential shift to OPS. While nothing is finalized, it is a good time to review your retirement corpus outside of your government pension."
-advisor_talking_point_hi: "मैं कर्नाटक में OPS पर चल रही चर्चाओं के बारे में आपको सूचित करना चाहता था। अभी कुछ भी अंतिम नहीं है, लेकिन यह आपके सरकारी पेंशन के अलावा अपने रिटायरमेंट कॉर्पस की समीक्षा करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this uncertainty to discuss the importance of building a supplementary retirement portfolio through private mutual funds or voluntary NPS contributions."
-advisor_opportunity_hi:   "इस अनिश्चितता का उपयोग निजी mutual fund या स्वैच्छिक NPS योगदान के माध्यम से एक अतिरिक्त रिटायरमेंट पोर्टफोलियो बनाने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

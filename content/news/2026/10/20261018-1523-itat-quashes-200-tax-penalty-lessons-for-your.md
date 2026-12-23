@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी टैक्स नोटिस मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling where a 200% penalty was quashed due to procedural errors. If you ever receive a tax notice, please share it with me immediately so we can ensure the assessment process is legally sound."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले के बारे में बताना चाहता था जहाँ प्रक्रियात्मक त्रुटियों के कारण 200% पेनल्टी रद्द कर दी गई। यदि आपको कभी कोई टैक्स नोटिस मिले, तो कृपया उसे तुरंत मेरे साथ साझा करें ताकि हम सुनिश्चित कर सकें कि असेसमेंट प्रक्रिया कानूनी रूप से सही है।"
-advisor_opportunity_en:   "Use this case to build trust with clients by offering to review their tax notices for procedural compliance, positioning yourself as a comprehensive wealth partner."
-advisor_opportunity_hi:   "इस मामले का उपयोग क्लाइंट्स के साथ भरोसा बनाने के लिए करें। उन्हें टैक्स नोटिस की प्रक्रियात्मक जांच में मदद करने का प्रस्ताव दें, जिससे आप एक व्यापक वेल्थ पार्टनर के रूप में अपनी भूमिका मजबूत कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

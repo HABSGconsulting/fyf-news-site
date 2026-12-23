@@ -32,10 +32,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that some of your holdings have upcoming ex-dates for dividends and bonuses this week. It is a good time to review your portfolio for any necessary adjustments."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि आपके पोर्टफोलियो के कुछ शेयरों की इस सप्ताह डिविडेंड और बोनस के लिए एक्स-डेट है। यह अपने पोर्टफोलियो की समीक्षा करने का एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios and discuss reinvestment strategies for dividend payouts."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो की समीक्षा करने और डिविडेंड भुगतान के लिए पुनर्निवेश रणनीतियों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

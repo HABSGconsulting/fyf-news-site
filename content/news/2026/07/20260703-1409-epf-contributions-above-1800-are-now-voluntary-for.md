@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new EPF rule. While it offers more flexibility for your monthly cash flow, remember that reducing voluntary contributions impacts your long-term retirement corpus."
-advisor_talking_point_hi: "मैं आपको नए EPF नियम के बारे में बताना चाहता था। हालांकि यह आपके मासिक बजट में लचीलापन देता है, लेकिन याद रखें कि स्वैच्छिक योगदान कम करने से आपके रिटायरमेंट फंड पर असर पड़ सकता है।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a comprehensive retirement planning review for clients who choose to reduce their PF contributions."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के लिए रिटायरमेंट प्लानिंग की समीक्षा करने के अवसर के रूप में उपयोग करें जो अपना PF योगदान कम करने का विकल्प चुनते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

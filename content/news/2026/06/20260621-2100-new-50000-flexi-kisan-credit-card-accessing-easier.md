@@ -32,10 +32,6 @@ action_command_hi:  "नई फ्लेक्सी-क्रेडिट स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new RBI norms for Kisan Credit Cards, which now offer a ₹50,000 flexi-limit to support your agricultural cash flow."
-advisor_talking_point_hi: "मैं आपको RBI द्वारा Kisan Credit Card के लिए जारी नए नियमों के बारे में बताना चाहता था, जिसमें अब आपके कृषि कैश फ्लो को सपोर्ट करने के लिए ₹50,000 की फ्लेक्सी-लिमिट दी गई है।"
-advisor_opportunity_en:   "Use this update to engage with rural clients and assist them in streamlining their credit documentation."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग ग्रामीण क्लाइंट्स के साथ जुड़ने और उनके क्रेडिट डॉक्यूमेंटेशन को व्यवस्थित करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

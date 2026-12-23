@@ -33,10 +33,6 @@ action_command_hi:  "Income tax पोर्टल से अपना AIS औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the ITR deadline approaching, please ensure you have your AIS and TIS statements ready. Let me know if you need help reconciling your income data."
-advisor_talking_point_hi: "ITR की समय सीमा नजदीक आ रही है, कृपया सुनिश्चित करें कि आपके पास अपने AIS और TIS स्टेटमेंट तैयार हैं। यदि आपको अपने income data का मिलान करने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Offer a tax-filing review service to your clients to ensure compliance and build trust during the peak tax season."
-advisor_opportunity_hi:   "अपने ग्राहकों को tax-filing review सेवा प्रदान करें ताकि अनुपालन सुनिश्चित हो सके और टैक्स सीजन के दौरान विश्वास गहरा हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

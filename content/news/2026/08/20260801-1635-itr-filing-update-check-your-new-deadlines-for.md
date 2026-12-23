@@ -34,10 +34,6 @@ action_command_hi:  "अपनी ITR फॉर्म की आवश्यक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that if you are filing ITR-3 or ITR-4, please ensure your documentation is ready before the upcoming August and October deadlines."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप ITR-3 या ITR-4 फाइल कर रहे हैं, तो कृपया सुनिश्चित करें कि आपके दस्तावेज अगस्त और अक्टूबर की आगामी समय-सीमा से पहले तैयार हों।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or review your client's tax-saving investments for the next cycle."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स को टैक्स फाइलिंग में सहायता प्रदान करें या अगले चक्र के लिए उनके टैक्स-सेविंग निवेशों की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

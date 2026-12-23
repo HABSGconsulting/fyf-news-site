@@ -32,10 +32,6 @@ action_command_hi:  "अपने बैंकिंग ऐप के जरि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Hero Motors IPO opens tomorrow. If you are considering applying, let's ensure it fits your risk profile."
-advisor_talking_point_hi: "Hero Motors का IPO कल खुल रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो आइए सुनिश्चित करें कि यह आपके रिस्क प्रोफाइल के अनुकूल है।"
-advisor_opportunity_en:   "Help clients distinguish between speculative listing gains and long-term value investing in IPOs."
-advisor_opportunity_hi:   "क्लाइंट्स को IPO में सट्टा लिस्टिंग गेन और लॉन्ग-टर्म वैल्यू इन्वेस्टिंग के बीच अंतर समझने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने निवेश की मात्रा क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Gland Pharma's recent rally has led to a brokerage downgrade. It might be a good time to review your position."
-advisor_talking_point_hi: "Gland Pharma में हालिया तेजी के बाद ब्रोकरेज ने इसकी रेटिंग घटा दी है। अब अपने निवेश की समीक्षा करने का सही समय हो सकता है।"
-advisor_opportunity_en:   "Advise clients on the importance of profit booking after significant rallies to maintain target asset allocation."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि बड़ी तेजी के बाद प्रॉफिट बुकिंग करना क्यों जरूरी है ताकि टारगेट एसेट एलोकेशन बना रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

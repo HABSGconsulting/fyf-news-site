@@ -33,10 +33,6 @@ action_command_hi:  "दैनिक बाजार की हलचल पर 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that today's market dip is largely driven by external crude oil price pressures. It is a good time to remind ourselves that these short-term fluctuations do not change the fundamental strength of your core holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आज बाजार में गिरावट मुख्य रूप से कच्चे तेल की कीमतों के दबाव के कारण है। यह याद रखने का अच्छा समय है कि ये अल्पकालिक उतार-चढ़ाव आपके पोर्टफोलियो की मूल मजबूती को नहीं बदलते हैं।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of asset allocation and rebalancing with clients who are feeling anxious."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ एसेट एलोकेशन और रीबैलेंसिंग के महत्व पर चर्चा करने के लिए करें जो चिंतित महसूस कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

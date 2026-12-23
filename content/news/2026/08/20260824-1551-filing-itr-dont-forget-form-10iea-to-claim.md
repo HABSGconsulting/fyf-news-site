@@ -34,10 +34,6 @@ action_command_hi:  "अपने टैक्स कंसल्टेंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the Form 10-IEA requirement for your ITR. If we don't file this, the department will default you to the old tax regime."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप अपने ITR के लिए Form 10-IEA की आवश्यकता के बारे में जानते हैं। यदि हम इसे फाइल नहीं करते हैं, तो विभाग आपको पुरानी टैक्स व्यवस्था में डाल देगा।"
-advisor_opportunity_en:   "Proactively reach out to all business-owner clients to confirm their tax regime preference and ensure Form 10-IEA is filed to prevent unnecessary tax leakage."
-advisor_opportunity_hi:   "सभी बिजनेस-ओनर क्लाइंट्स से संपर्क करें ताकि उनकी टैक्स व्यवस्था की प्राथमिकता की पुष्टि हो सके और अनावश्यक टैक्स नुकसान से बचने के लिए Form 10-IEA फाइल करना सुनिश्चित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

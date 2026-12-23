@@ -34,10 +34,6 @@ action_command_hi:  "अपनी विदेशी संपत्ति क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new CBDT window for declaring foreign assets. If you have any undisclosed foreign accounts or ESOPs, we should review your tax filings before the December 31 deadline to avoid potential Black Money Act penalties."
-advisor_talking_point_hi: "मैं आपको विदेशी संपत्ति घोषित करने के लिए CBDT की नई समय सीमा के बारे में सूचित करना चाहता था। यदि आपके पास कोई अघोषित विदेशी खाता या ESOPs हैं, तो हमें 31 दिसंबर की समय सीमा से पहले अपने टैक्स फाइलिंग की समीक्षा करनी चाहिए ताकि Black Money Act के जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as an opportunity to reach out to HNI and NRI clients to ensure their global tax compliance is up to date, strengthening your role as a trusted wealth advisor."
-advisor_opportunity_hi:   "इसे HNI और NRI क्लाइंट्स से संपर्क करने के अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि उनकी ग्लोबल टैक्स कंप्लायंस अपडेट है, जिससे एक विश्वसनीय वेल्थ एडवाइजर के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

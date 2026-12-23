@@ -33,10 +33,6 @@ action_command_hi:  "अपने एरियर का एक हिस्स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the DA arrears are being credited soon. It is a great opportunity to top up your SIPs or clear any high-interest debt."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि DA एरियर जल्द ही क्रेडिट होने वाले हैं। यह आपके SIP को बढ़ाने या किसी भी उच्च-ब्याज वाले कर्ज को चुकाने का एक शानदार अवसर है।"
-advisor_opportunity_en:   "Use this liquidity event to discuss increasing monthly SIP amounts with your salaried clients."
-advisor_opportunity_hi:   "इस लिक्विडिटी इवेंट का उपयोग अपने सैलरीड क्लाइंट्स के साथ मासिक SIP राशि बढ़ाने पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

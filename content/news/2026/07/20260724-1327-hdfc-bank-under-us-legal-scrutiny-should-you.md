@@ -33,10 +33,6 @@ action_command_hi:  "लॉन्ग-टर्म नजरिया बना�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am monitoring the news regarding HDFC Bank closely. Please do not react to short-term volatility; the bank has denied these allegations, and we should wait for more clarity."
-advisor_talking_point_hi: "मैं HDFC Bank से जुड़ी खबरों पर बारीकी से नजर रख रहा हूं। कृपया शॉर्ट-टर्म उतार-चढ़ाव पर प्रतिक्रिया न दें; बैंक ने इन आरोपों का खंडन किया है, और हमें अधिक स्पष्टता का इंतजार करना चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with high HDFC Bank exposure to reassure them and reinforce the importance of portfolio diversification."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का HDFC Bank में अधिक एक्सपोजर है, उनसे सक्रिय रूप से संपर्क करें ताकि उन्हें आश्वस्त किया जा सके और पोर्टफोलियो डाइवर्सिफिकेशन के महत्व को दोहराया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

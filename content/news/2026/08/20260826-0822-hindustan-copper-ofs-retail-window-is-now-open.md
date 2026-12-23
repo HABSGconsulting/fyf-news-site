@@ -34,10 +34,6 @@ action_command_hi:  "अपने ब्रोकर के ट्रेडि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Hindustan Copper OFS is open for retail today. If you have been looking to add to your metals exposure, this is the window to do so."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि हिंदुस्तान कॉपर का OFS आज रिटेल निवेशकों के लिए खुला है। यदि आप मेटल सेक्टर में अपना निवेश बढ़ाना चाहते हैं, तो यह आपके लिए सही समय है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss sector-specific allocation with clients who have an interest in commodity stocks."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ सेक्टर-स्पेसिफिक एलोकेशन पर चर्चा करने के अवसर के रूप में उपयोग करें जिनकी कमोडिटी स्टॉक्स में रुचि है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

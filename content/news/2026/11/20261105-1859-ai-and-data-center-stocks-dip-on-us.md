@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in AI and data center stocks following the US election results. While this is a short-term reaction to regulatory uncertainty, I am monitoring your portfolio to ensure it remains aligned with our long-term goals."
-advisor_talking_point_hi: "मैं आपको US चुनाव के नतीजों के बाद AI और डेटा सेंटर शेयरों में आई अस्थिरता के बारे में बताना चाहता था। हालांकि यह नियामक अनिश्चितता के कारण एक अल्पकालिक प्रतिक्रिया है, मैं आपके पोर्टफोलियो पर नजर रख रहा हूँ ताकि यह हमारे दीर्घकालिक लक्ष्यों के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of geographic and sectoral diversification with your clients. It is a good time to rebalance portfolios that have become over-concentrated in US tech."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ भौगोलिक और सेक्टर विविधीकरण के महत्व पर चर्चा करने के लिए करें। यह उन पोर्टफोलियो को रीबैलेंस करने का सही समय है जो US टेक शेयरों में बहुत अधिक केंद्रित हो गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

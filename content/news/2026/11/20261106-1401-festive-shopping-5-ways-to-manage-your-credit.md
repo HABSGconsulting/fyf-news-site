@@ -33,10 +33,6 @@ action_command_hi:  "अपनी दिवाली की खरीदार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these quick tips on managing credit card debt during the festive season to ensure your financial health remains on track."
-advisor_talking_point_hi: "मैं त्योहारी सीजन के दौरान क्रेडिट कार्ड के कर्ज को प्रबंधित करने के लिए ये कुछ सुझाव साझा करना चाहता था, ताकि आपकी वित्तीय स्थिति सही बनी रहे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss debt consolidation or emergency fund planning with clients who rely heavily on credit."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ कर्ज समेकन या आपातकालीन निधि योजना पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें जो क्रेडिट पर अधिक निर्भर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

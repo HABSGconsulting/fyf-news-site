@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपको रीअसेसमेंट न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag this High Court ruling regarding Section 147A; if you have received any tax notices recently, let's review them to ensure they are procedurally valid."
-advisor_talking_point_hi: "मैं आपका ध्यान Section 147A पर आए High Court के फैसले की ओर दिलाना चाहता हूँ; यदि आपको हाल ही में कोई टैक्स नोटिस मिला है, तो आइए उसकी समीक्षा करें ताकि यह सुनिश्चित हो सके कि वह कानूनी रूप से सही है।"
-advisor_opportunity_en:   "Use this to offer a 'Tax Notice Audit' service, helping clients verify the validity of their notices and providing peace of mind."
-advisor_opportunity_hi:   "इसका उपयोग 'Tax Notice Audit' सेवा प्रदान करने के लिए करें, जिससे आप क्लाइंट्स को उनके नोटिस की वैधता जांचने में मदद कर सकें और उन्हें निश्चिंत कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

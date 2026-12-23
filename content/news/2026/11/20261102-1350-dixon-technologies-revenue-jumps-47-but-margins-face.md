@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के नजरिए की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Dixon Technologies results; while the top-line growth is strong, the margin contraction warrants a closer look at your position."
-advisor_talking_point_hi: "मैं Dixon Technologies के हालिया नतीजों की ओर आपका ध्यान दिलाना चाहता हूँ; रेवेन्यू ग्रोथ तो अच्छी है, लेकिन मार्जिन में आई गिरावट के कारण हमें आपके पोर्टफोलियो में इसकी स्थिति पर फिर से विचार करना चाहिए।"
-advisor_opportunity_en:   "Use this volatility to rebalance sector-specific exposure in client portfolios."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग क्लाइंट पोर्टफोलियो में सेक्टर-स्पेसिफिक एक्सपोजर को रीबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

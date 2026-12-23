@@ -35,10 +35,6 @@ action_command_hi:  "अपने वर्तमान स्वास्थ्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that PFRDA is launching NPS Swasthya soon, which integrates health benefits into the NPS framework. It could be a useful addition for clients looking to optimize their retirement health cover."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि PFRDA जल्द ही NPS Swasthya लॉन्च कर रहा है, जो NPS ढांचे में स्वास्थ्य लाभों को जोड़ता है। यह उन क्लाइंट्स के लिए एक उपयोगी विकल्प हो सकता है जो अपने रिटायरमेंट के समय स्वास्थ्य सुरक्षा को बेहतर बनाना चाहते हैं।"
-advisor_opportunity_en:   "Use this upcoming launch to initiate conversations with clients about their retirement health-gap analysis and review their existing NPS contributions."
-advisor_opportunity_hi:   "इस आगामी लॉन्च का उपयोग क्लाइंट्स के साथ उनके रिटायरमेंट हेल्थ-गैप एनालिसिस पर चर्चा शुरू करने और उनके मौजूदा NPS योगदान की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

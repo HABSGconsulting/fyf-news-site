@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Xtranet Technologies IPO is opening next week. We should review if this fits your current portfolio allocation."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि अगले हफ्ते Xtranet Technologies का IPO आ रहा है। हमें यह देखना चाहिए कि क्या यह आपके मौजूदा पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss primary market risk-reward profiles with clients interested in IPOs."
-advisor_opportunity_hi:   "IPO में रुचि रखने वाले क्लाइंट्स के साथ प्राइमरी मार्केट के रिस्क-रिवॉर्ड प्रोफाइल पर चर्चा करने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

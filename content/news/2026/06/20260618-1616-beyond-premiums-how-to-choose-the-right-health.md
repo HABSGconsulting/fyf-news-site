@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा हेल्थ इंश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share some insights on selecting health insurance. It's crucial to look at claim settlement ratios and coverage depth, not just the premium cost."
-advisor_talking_point_hi: "मैं हेल्थ इंश्योरेंस चुनने के बारे में कुछ सुझाव साझा करना चाहता था। केवल प्रीमियम लागत के बजाय क्लेम सेटलमेंट रेशियो और कवरेज की गहराई को देखना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Offer a complimentary review of the client's current health insurance coverage to identify potential gaps."
-advisor_opportunity_hi:   "क्लाइंट के मौजूदा हेल्थ इंश्योरेंस कवरेज की मुफ्त समीक्षा की पेशकश करें ताकि संभावित कमियों की पहचान की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

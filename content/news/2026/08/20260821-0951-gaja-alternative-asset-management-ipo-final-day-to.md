@@ -34,10 +34,6 @@ action_command_hi:  "बिड सबमिट करने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Gaja Alternative Asset Management IPO closes today. If you are considering an application, please ensure you have reviewed the valuation metrics against your long-term portfolio goals."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि Gaja Alternative Asset Management IPO आज बंद हो रहा है। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो कृपया सुनिश्चित करें कि आपने अपने लॉन्ग-टर्म पोर्टफोलियो लक्ष्यों के आधार पर इसके वैल्यूएशन की समीक्षा कर ली है।"
-advisor_opportunity_en:   "Use this opportunity to discuss the client's asset allocation strategy and whether IPOs fit into their broader wealth management plan."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट की एसेट एलोकेशन रणनीति पर चर्चा करने के लिए करें और यह देखें कि क्या IPO उनके व्यापक वेल्थ मैनेजमेंट प्लान में फिट बैठता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

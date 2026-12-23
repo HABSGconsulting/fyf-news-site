@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो में Sw
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Swiggy is being removed from MSCI indices due to foreign ownership limits. We should monitor the stock for short-term volatility as passive funds rebalance their portfolios."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि फॉरेन ओनरशिप लिमिट के कारण Swiggy को MSCI इंडेक्स से हटाया जा रहा है। जैसे-जैसे पैसिव फंड्स अपने पोर्टफोलियो को रीबैलेंस करेंगे, हमें स्टॉक में शॉर्ट-टर्म उतार-चढ़ाव पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this event to discuss the importance of index-based investing and the risks associated with regulatory compliance in high-growth stocks."
-advisor_opportunity_hi:   "इस घटना का उपयोग इंडेक्स-आधारित निवेश के महत्व और हाई-ग्रोथ स्टॉक्स में रेगुलेटरी अनुपालन से जुड़े जोखिमों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो की स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent order win by HFCL. While the news is positive, please remember that a 200% rally in six months warrants a disciplined approach to profit booking rather than chasing the momentum."
-advisor_talking_point_hi: "मैं HFCL को मिले नए ऑर्डर के बारे में बताना चाहता था। हालांकि यह खबर सकारात्मक है, लेकिन याद रखें कि छह महीने में 200% की तेजी के बाद, मोमेंटम के पीछे भागने के बजाय अनुशासित तरीके से प्रॉफिट बुकिंग करना बेहतर होता है।"
-advisor_opportunity_en:   "Use this as a trigger to review client portfolios for sector concentration risks, especially in high-beta telecom or infrastructure stocks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में सेक्टर कंसंट्रेशन रिस्क की समीक्षा करने के लिए करें, विशेष रूप से हाई-बीटा टेलीकॉम या इंफ्रास्ट्रक्चर स्टॉक्स में।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने नेट बैंकिंग पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that with the recent repo rate hike, it is a good time to review your upcoming FD maturities. Don't let them auto-renew at old rates if better options are available."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हाल ही में हुए repo rate hike के बाद, अपनी आने वाली FD मैच्योरिटी की समीक्षा करना सही रहेगा। यदि बेहतर विकल्प उपलब्ध हैं, तो उन्हें पुरानी दरों पर auto-renew न होने दें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss moving idle cash from low-yield FDs into more tax-efficient debt mutual funds."
-advisor_opportunity_hi:   "इसे कम यील्ड वाली FD से पैसा निकालकर अधिक टैक्स-एफिशिएंट debt mutual funds में निवेश करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल पर त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you ever receive a tax notice regarding a deceased family member, please do not ignore it. Reach out to me so we can register you as the legal representative and resolve it."
-advisor_talking_point_hi: "यदि आपको कभी किसी मृतक परिजन के नाम पर टैक्स नोटिस मिले, तो कृपया उसे नजरअंदाज न करें। मुझसे संपर्क करें ताकि हम आपको लीगल रिप्रेजेंटेटिव के रूप में रजिस्टर कर सकें और मामले को सुलझा सकें।"
-advisor_opportunity_en:   "This is an opportunity to offer estate planning and succession services, helping clients organize their documentation before such situations arise."
-advisor_opportunity_hi:   "यह एस्टेट प्लानिंग और सक्सेशन सर्विसेज देने का एक अच्छा अवसर है, जिससे आप क्लाइंट्स को ऐसी स्थिति आने से पहले ही उनके डॉक्यूमेंट्स व्यवस्थित करने में मदद कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

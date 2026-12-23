@@ -34,10 +34,6 @@ action_command_hi:  "Section 269ST के तहत जांच से बच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that highlights the importance of formalizing family gifts. It’s a good reminder to keep all large transactions documented to avoid unnecessary tax complications."
-advisor_talking_point_hi: "मैं हाल ही में आया एक ITAT का फैसला साझा करना चाहता था जो पारिवारिक गिफ्ट को औपचारिक बनाने के महत्व पर जोर देता है। यह याद रखने के लिए अच्छा है कि अनावश्यक टैक्स जटिलताओं से बचने के लिए सभी बड़े लेनदेन के दस्तावेज रखें।"
-advisor_opportunity_en:   "Use this to advise clients on the importance of gift deeds and digital trails for all intra-family financial transfers."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को सभी पारिवारिक वित्तीय ट्रांसफर के लिए गिफ्ट डीड और डिजिटल ट्रेल के महत्व पर सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

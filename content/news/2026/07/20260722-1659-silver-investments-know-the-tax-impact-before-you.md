@@ -36,10 +36,6 @@ action_command_hi:  "अपने पोर्टफोलियो का आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the tax differences between physical silver and silver ETFs, as many clients often overlook the 3% GST on physical purchases. It is worth considering digital routes for better tax efficiency in your portfolio."
-advisor_talking_point_hi: "मैं आपको फिजिकल सिल्वर और सिल्वर ETF के बीच टैक्स के अंतर के बारे में बताना चाहता था, क्योंकि कई क्लाइंट फिजिकल खरीद पर लगने वाले 3% GST को नजरअंदाज कर देते हैं। पोर्टफोलियो में बेहतर टैक्स दक्षता के लिए डिजिटल विकल्पों पर विचार करना फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss portfolio diversification and move clients from inefficient physical gold/silver holdings to tax-efficient silver ETFs."
-advisor_opportunity_hi:   "इसे पोर्टफोलियो विविधीकरण पर चर्चा शुरू करने के लिए एक अवसर के रूप में उपयोग करें और क्लाइंट्स को फिजिकल होल्डिंग्स से हटाकर टैक्स-एफिशिएंट सिल्वर ETF की ओर ले जाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

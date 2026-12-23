@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Rays of Belief IPO is now open. Please review the fundamentals before making any subscription decisions."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Rays of Belief IPO अब खुल गया है। कृपया निवेश का निर्णय लेने से पहले कंपनी के फंडामेंटल्स की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO launch to discuss the importance of asset allocation and risk management with your clients."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट्स के साथ एसेट एलोकेशन और रिस्क मैनेजमेंट के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

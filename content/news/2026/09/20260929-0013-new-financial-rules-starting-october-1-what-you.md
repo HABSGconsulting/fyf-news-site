@@ -35,10 +35,6 @@ action_command_hi:  "सब्सिडी में रुकावट से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that several regulatory changes take effect from October 1st. Please ensure your Aadhaar-LPG link is verified to avoid any service disruptions."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 1 अक्टूबर से कई नए नियम लागू हो रहे हैं। कृपया सुनिश्चित करें कि आपका आधार-एलपीजी लिंक सत्यापित है ताकि किसी भी सेवा में रुकावट न आए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's KYC status and ensure their financial documentation is up to date."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के केवाईसी स्टेटस की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके वित्तीय दस्तावेज अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

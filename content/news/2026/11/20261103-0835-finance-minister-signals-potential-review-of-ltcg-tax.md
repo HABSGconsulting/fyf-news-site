@@ -33,10 +33,6 @@ action_command_hi:  "अपनी लॉन्ग-टर्म निवेश �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the Finance Minister has indicated a potential review of LTCG taxes. We will keep a close watch on any official announcements, but for now, we should stick to our long-term strategy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि वित्त मंत्री ने LTCG टैक्स की संभावित समीक्षा के संकेत दिए हैं। हम किसी भी आधिकारिक घोषणा पर नजर रखेंगे, लेकिन अभी के लिए हमें अपनी लॉन्ग-टर्म रणनीति पर टिके रहना चाहिए।"
-advisor_opportunity_en:   "Reassure clients that their long-term wealth creation plan remains robust regardless of potential tax changes, reinforcing your role as a steady guide."
-advisor_opportunity_hi:   "क्लाइंट्स को आश्वस्त करें कि संभावित टैक्स बदलावों के बावजूद उनकी लॉन्ग-टर्म वेल्थ क्रिएशन योजना मजबूत है, और एक भरोसेमंद सलाहकार के रूप में अपनी भूमिका को सुदृढ़ करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने इंडेक्स फंड के ट्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that BSE is joining the Nifty 50 index. If you hold passive funds, expect some minor portfolio churn as index funds rebalance."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि BSE अब Nifty 50 इंडेक्स में शामिल हो रहा है। यदि आप पैसिव फंड रखते हैं, तो इंडेक्स फंड्स के रीबैलेंस होने के कारण पोर्टफोलियो में थोड़ा बदलाव देखने को मिल सकता है।"
-advisor_opportunity_en:   "Educate clients on how index rebalancing works and why passive funds are efficient despite these periodic changes."
-advisor_opportunity_hi:   "क्लाइंट्स को शिक्षित करें कि इंडेक्स रीबैलेंसिंग कैसे काम करती है और इन आवधिक बदलावों के बावजूद पैसिव फंड्स क्यों कुशल हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

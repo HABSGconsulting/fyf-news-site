@@ -35,10 +35,6 @@ action_command_hi:  "अपने एसेट एलोकेशन को ब�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that US inflation data is slightly higher than expected. While this might cause some short-term volatility, our long-term strategy remains unchanged."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि अमेरिका में महंगाई के आंकड़े उम्मीद से थोड़े ज्यादा हैं। हालांकि इससे बाजार में थोड़ी अस्थिरता आ सकती है, लेकिन हमारी लॉन्ग-टर्म रणनीति में कोई बदलाव नहीं है।"
-advisor_opportunity_en:   "Use this to reinforce the importance of diversification and staying invested through market cycles."
-advisor_opportunity_hi:   "इसका उपयोग डाइवर्सिफिकेशन के महत्व और बाजार के उतार-चढ़ाव के दौरान निवेशित रहने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंकिंग ऐप पर push notif
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a heads-up that banks are phasing out SMS alerts for small transactions by 2027. It's a good time to get comfortable with your banking app's notification settings."
-advisor_talking_point_hi: "एक छोटी सी जानकारी कि बैंक 2027 तक छोटे लेनदेन के लिए SMS अलर्ट बंद कर रहे हैं। अब सही समय है कि आप अपने बैंकिंग ऐप की notification सेटिंग्स के साथ सहज हो जाएं।"
-advisor_opportunity_en:   "Help your clients set up their banking apps and email alerts to ensure they maintain control over their finances."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को उनके बैंकिंग ऐप और ईमेल अलर्ट सेट करने में मदद करें ताकि यह सुनिश्चित हो सके कि वे अपने वित्त पर नियंत्रण बनाए रखें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

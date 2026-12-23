@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling regarding the Black Money Act. If you hold any foreign assets, please ensure they are correctly reported in your tax filings to avoid significant legal and financial risks."
-advisor_talking_point_hi: "मैं Black Money Act से जुड़े ITAT के हालिया फैसले पर आपका ध्यान आकर्षित करना चाहता था। यदि आपके पास कोई विदेशी संपत्ति है, तो कृपया सुनिश्चित करें कि वे आपके टैक्स फाइलिंग में सही ढंग से घोषित हों ताकि किसी भी कानूनी और वित्तीय जोखिम से बचा जा सके।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients with international exposure to ensure their tax compliance and documentation are up to date."
-advisor_opportunity_hi:   "अंतरराष्ट्रीय निवेश वाले HNI क्लाइंट्स से संपर्क करें और सुनिश्चित करें कि उनका टैक्स अनुपालन और दस्तावेज़ीकरण पूरी तरह अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

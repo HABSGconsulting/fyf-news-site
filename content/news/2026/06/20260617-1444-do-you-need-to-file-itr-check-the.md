@@ -32,10 +32,6 @@ action_command_hi:  "आयकर पोर्टल पर AY 2026-27 के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Many clients delay ITR filing assuming they don't need to file; help them check the mandatory filing criteria."
-advisor_talking_point_hi: "कई ग्राहक ITR दाखिल करने में देरी करते हैं यह मानते हुए कि उन्हें दाखिल करने की जरूरत नहीं है; उन्हें अनिवार्य दाखिल करने की पात्रता जांचने में मदद करें।"
-advisor_opportunity_en:   "Use this as an opportunity to review clients' tax filing status and ensure compliance ahead of the July 31 deadline."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों की कर दाखिल करने की स्थिति की समीक्षा करने और 31 जुलाई की समय सीमा से पहले अनुपालन सुनिश्चित करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

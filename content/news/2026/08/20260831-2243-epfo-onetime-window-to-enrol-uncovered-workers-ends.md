@@ -33,10 +33,6 @@ action_command_hi:  "अपने पेरोल रिकॉर्ड की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the EPFO enrolment deadline to avoid any potential compliance issues for your business."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप EPFO नामांकन की समय सीमा के बारे में जागरूक हैं ताकि आपके व्यवसाय के लिए किसी भी संभावित अनुपालन समस्या से बचा जा सके।"
-advisor_opportunity_en:   "Reach out to MSME clients to help them navigate this compliance window and strengthen your advisory relationship."
-advisor_opportunity_hi:   "MSME ग्राहकों से संपर्क करें ताकि उन्हें इस अनुपालन विंडो को नेविगेट करने में मदद मिल सके और आपके सलाहकार संबंध मजबूत हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

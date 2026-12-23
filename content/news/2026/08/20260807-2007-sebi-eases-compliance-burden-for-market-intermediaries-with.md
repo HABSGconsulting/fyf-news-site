@@ -32,10 +32,6 @@ action_command_hi:  "अपने आंतरिक अनुपालन द�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SEBI is moving toward a more efficient, risk-based inspection framework. This should reduce the administrative burden on your operations over the coming year."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI अब अधिक कुशल, रिस्क-आधारित निरीक्षण ढांचे की ओर बढ़ रहा है। इससे आने वाले वर्ष में आपके संचालन पर प्रशासनिक बोझ कम होना चाहिए।"
-advisor_opportunity_en:   "Use this to discuss compliance efficiency with your corporate clients and demonstrate proactive regulatory tracking."
-advisor_opportunity_hi:   "इसका उपयोग अपने कॉर्पोरेट क्लाइंट्स के साथ अनुपालन दक्षता पर चर्चा करने और सक्रिय नियामक ट्रैकिंग प्रदर्शित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

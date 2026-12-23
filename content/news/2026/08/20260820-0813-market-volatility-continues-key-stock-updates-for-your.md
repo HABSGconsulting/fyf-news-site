@@ -33,10 +33,6 @@ action_command_hi:  "इन विशिष्ट स्टॉक्स मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that market volatility remains elevated; please ensure your current positions align with your risk tolerance."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि बाजार में अस्थिरता बनी हुई है; कृपया सुनिश्चित करें कि आपकी वर्तमान पोजीशन आपके रिस्क टॉलरेंस के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this volatility to discuss rebalancing portfolios with clients who are over-exposed to high-beta stocks."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो रीबैलेंसिंग पर चर्चा करने के लिए करें जिनका हाई-बीटा स्टॉक्स में ज्यादा एक्सपोजर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

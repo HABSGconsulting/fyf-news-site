@@ -34,10 +34,6 @@ action_command_hi:  "अपने कानूनी सलाहकार स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am flagging the new SEBI settlement rules that came into effect on November 7. If you have any ongoing regulatory matters, we should review the new filing deadlines immediately."
-advisor_talking_point_hi: "मैं 7 नवंबर से लागू हुए SEBI के नए settlement नियमों के बारे में सूचित कर रहा हूं। यदि आपका कोई भी विनियामक मामला चल रहा है, तो हमें नई filing deadlines की तुरंत समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with known regulatory exposure to offer guidance on the new settlement framework, positioning yourself as a comprehensive wealth partner."
-advisor_opportunity_hi:   "जिन clients का विनियामक जोखिम है, उनसे सक्रिय रूप से संपर्क करें और नए settlement ढांचे पर मार्गदर्शन प्रदान करें, जिससे आप एक व्यापक wealth partner के रूप में स्थापित हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

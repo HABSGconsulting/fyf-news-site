@@ -34,10 +34,6 @@ action_command_hi:  "मार्केट इंफ्रास्ट्रक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Supreme Court has stayed the order classifying the NSE as a public authority. This maintains the current status quo regarding the exchange's operational disclosures."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सुप्रीम कोर्ट ने NSE को पब्लिक अथॉरिटी घोषित करने वाले आदेश पर रोक लगा दी है। इससे एक्सचेंज के ऑपरेशनल डिस्क्लोजर को लेकर वर्तमान स्थिति बनी रहेगी।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the importance of regulatory stability and governance in Indian capital markets with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ भारतीय कैपिटल मार्केट्स में रेगुलेटरी स्थिरता और गवर्नेंस के महत्व पर चर्चा करने के लिए इसे एक विषय के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "इस लिस्टिंग के लिए अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the potential Jio IPO, which could be a major market event. It's a good time to review your current telecom exposure to ensure it aligns with your long-term goals."
-advisor_talking_point_hi: "मैं Jio IPO के बारे में बताना चाहता था, जो बाजार के लिए एक बड़ी घटना हो सकती है। अपने लॉन्ग-टर्म लक्ष्यों के साथ तालमेल बिठाने के लिए अभी अपने टेलीकॉम सेक्टर के निवेश की समीक्षा करना सही रहेगा।"
-advisor_opportunity_en:   "Use this news to initiate a portfolio review with clients who have concentrated bets in the telecom sector."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने के लिए करें जिनका टेलीकॉम सेक्टर में अधिक निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "कोई भी खरीदारी या बिकव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm monitoring the sharp correction in Aequs. The margin compression is concerning, and we should review your thesis for this holding."
-advisor_talking_point_hi: "मैं Aequs में आई भारी गिरावट पर नजर रख रहा हूँ। मार्जिन में कमी चिंता का विषय है, और हमें इस होल्डिंग के लिए अपने निवेश के नजरिए की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients holding this stock to prevent panic selling and discuss the underlying fundamentals."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि पैनिक सेलिंग को रोका जा सके और बुनियादी बातों पर चर्चा की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

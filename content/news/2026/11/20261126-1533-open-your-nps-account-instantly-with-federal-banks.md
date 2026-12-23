@@ -33,10 +33,6 @@ action_command_hi:  "तुरंत अकाउंट एक्टिवेश
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Federal Bank has simplified the NPS onboarding process, which is great if you've been meaning to start your retirement corpus."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Federal Bank ने NPS अकाउंट खोलने की प्रक्रिया को आसान बना दिया है, जो आपके रिटायरमेंट कॉर्पस की शुरुआत के लिए एक अच्छा विकल्प है।"
-advisor_opportunity_en:   "Use this as a trigger to initiate retirement planning conversations with clients who have been procrastinating on starting their NPS."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के एक अवसर के रूप में उपयोग करें जो NPS शुरू करने में देरी कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "विदेशी निवेश के टैक्स �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed the new access to US markets. While this is great for diversification, let's ensure it aligns with your overall asset allocation strategy before you start."
-advisor_talking_point_hi: "मैंने US मार्केट में निवेश की नई सुविधा देखी है। हालांकि यह डायवर्सिफिकेशन के लिए अच्छा है, लेकिन निवेश शुरू करने से पहले सुनिश्चित करें कि यह आपकी ओवरऑल एसेट एलोकेशन रणनीति के अनुरूप हो।"
-advisor_opportunity_en:   "Use this to discuss international diversification with clients who have a high-risk appetite and want exposure to global tech giants."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ इंटरनेशनल डायवर्सिफिकेशन पर चर्चा करने के लिए करें जिनका रिस्क एपेटाइट ज्यादा है और जो ग्लोबल टेक दिग्गजों में निवेश करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

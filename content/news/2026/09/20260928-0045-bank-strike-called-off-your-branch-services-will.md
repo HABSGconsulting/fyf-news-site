@@ -34,10 +34,6 @@ action_command_hi:  "आप अपने बैंकिंग कार्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to inform you that the bank strike has been deferred. You can proceed with your planned branch transactions without any disruption."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि बैंक हड़ताल को टाल दिया गया है। आप बिना किसी रुकावट के अपने बैंक के काम निपटा सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to check if clients have any pending documentation or KYC updates that require a branch visit."
-advisor_opportunity_hi:   "इस अवसर का उपयोग यह पूछने के लिए करें कि क्या ग्राहकों को कोई लंबित दस्तावेज़ीकरण या KYC अपडेट पूरा करना है जिसके लिए शाखा जाने की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

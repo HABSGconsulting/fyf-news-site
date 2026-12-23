@@ -37,10 +37,6 @@ action_command_hi:  "अपने सभी financial accounts के लिए 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to review your nominee details across all your investments. It is a simple step that ensures your family faces no hurdles in the future."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि आप अपने सभी investments में नॉमिनी विवरण की समीक्षा कर लें। यह एक छोटा सा कदम है जो सुनिश्चित करता है कि भविष्य में आपके परिवार को कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'portfolio health check' service to your clients, strengthening your role as a holistic wealth partner."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'portfolio health check' सेवा प्रदान करने के एक अवसर के रूप में उपयोग करें, जिससे एक holistic wealth partner के रूप में आपका रिश्ता और मजबूत होगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

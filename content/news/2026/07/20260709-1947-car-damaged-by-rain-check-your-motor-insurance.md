@@ -32,10 +32,6 @@ action_command_hi:  "अपनी पॉलिसी में 'इंजन प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that with the current heavy rains, please ensure your car insurance has an engine protection add-on. It is a small cost that saves you from major repair bills if your engine gets flooded."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि भारी बारिश को देखते हुए, सुनिश्चित करें कि आपकी कार इंश्योरेंस में इंजन प्रोटेक्शन ऐड-ऑन हो। यह एक छोटा सा खर्च है जो इंजन में पानी भरने पर आपको बड़े रिपेयर बिल से बचा सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' general insurance portfolio and upsell relevant add-ons like zero-depreciation or engine protection covers."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के जनरल इंश्योरेंस पोर्टफोलियो की समीक्षा करने और जीरो-डेप्रिसिएशन या इंजन प्रोटेक्शन जैसे जरूरी ऐड-ऑन कवर को समझाने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

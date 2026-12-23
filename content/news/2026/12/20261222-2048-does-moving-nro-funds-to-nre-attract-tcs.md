@@ -33,10 +33,6 @@ action_command_hi:  "यह जांचने के लिए कि क्य
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to move funds between your NRO and NRE accounts, please let me know so we can ensure the documentation is correct to avoid unnecessary TCS."
-advisor_talking_point_hi: "यदि आप अपने NRO और NRE खातों के बीच फंड ट्रांसफर करने की योजना बना रहे हैं, तो कृपया मुझे बताएं ताकि हम यह सुनिश्चित कर सकें कि अनावश्यक TCS से बचने के लिए दस्तावेज सही हैं।"
-advisor_opportunity_en:   "Use this to offer specialized tax-planning services for your NRI client base regarding LRS compliance."
-advisor_opportunity_hi:   "इसका उपयोग अपने NRI क्लाइंट्स को LRS अनुपालन के संबंध में विशेष टैक्स-प्लानिंग सेवाएं देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

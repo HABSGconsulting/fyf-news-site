@@ -33,10 +33,6 @@ action_command_hi:  "अपने मोबाइल बैंकिंग ऐ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you hold an ICICI or HDFC credit card, you might want to check your banking app for a pre-approved limit increase. It's a good way to improve your credit utilization ratio if managed responsibly."
-advisor_talking_point_hi: "यदि आपके पास ICICI या HDFC का क्रेडिट कार्ड है, तो आप प्री-अप्रूव्ड लिमिट वृद्धि के लिए अपना बैंकिंग ऐप चेक कर सकते हैं। यदि जिम्मेदारी से प्रबंधित किया जाए, तो यह आपके क्रेडिट यूटिलाइजेशन रेशियो को बेहतर बनाने का एक अच्छा तरीका है।"
-advisor_opportunity_en:   "Advise clients on the importance of maintaining a low credit utilization ratio even after a limit increase to keep their CIBIL score healthy."
-advisor_opportunity_hi:   "ग्राहकों को सलाह दें कि लिमिट बढ़ने के बाद भी कम क्रेडिट यूटिलाइजेशन रेशियो बनाए रखना क्यों महत्वपूर्ण है, ताकि उनका CIBIL स्कोर स्वस्थ रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

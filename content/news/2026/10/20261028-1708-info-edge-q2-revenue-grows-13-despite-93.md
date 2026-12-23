@@ -32,10 +32,6 @@ action_command_hi:  "हेडलाइन प्रॉफिट के बज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Info Edge's profit drop is largely due to a one-time exceptional gain last year, not operational weakness. The core recruitment and 99acres businesses continue to show healthy growth."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Info Edge के मुनाफे में गिरावट का मुख्य कारण पिछले साल का एकमुश्त लाभ है, न कि बिजनेस की कोई कमजोरी। रिक्रूटमेंट और 99acres जैसे कोर बिजनेस में अच्छी ग्रोथ दिख रही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of looking at 'operating profit' versus 'net profit' with your clients to avoid panic selling."
-advisor_opportunity_hi:   "क्लाइंट्स को पैनिक सेलिंग से बचाने के लिए 'ऑपरेटिंग प्रॉफिट' और 'नेट प्रॉफिट' के बीच के अंतर को समझाने के लिए इस मौके का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक NSP वेबसाइट पर �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the government has released significant scholarship funds for agriculture students via DBT. If you have children or family members pursuing these studies, ensure their NSP profiles are updated with current Aadhaar and bank details."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि सरकार ने DBT के माध्यम से कृषि छात्रों के लिए छात्रवृत्ति जारी की है। यदि आपके परिवार में कोई छात्र इस क्षेत्र में पढ़ाई कर रहा है, तो सुनिश्चित करें कि उनका NSP प्रोफाइल Aadhaar और बैंक विवरण के साथ अपडेटेड है।"
-advisor_opportunity_en:   "Use this as an opportunity to engage with younger clients or families with college-going children by helping them navigate government benefit portals."
-advisor_opportunity_hi:   "इसे युवा क्लाइंट्स या कॉलेज जाने वाले बच्चों वाले परिवारों के साथ जुड़ने के अवसर के रूप में उपयोग करें, उन्हें सरकारी लाभ पोर्टल्स को समझने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

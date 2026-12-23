@@ -34,10 +34,6 @@ action_command_hi:  "e-filing पोर्टल पर लॉग इन कर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are waiting for your tax refund, I recommend checking the status on the official portal to ensure there are no pending verification requirements. It is a simple process that gives you clarity on your expected credit timeline."
-advisor_talking_point_hi: "यदि आप अपने tax refund का इंतजार कर रहे हैं, तो मैं आपको सलाह दूंगा कि आधिकारिक पोर्टल पर स्टेटस चेक कर लें ताकि यह सुनिश्चित हो सके कि कोई वेरिफिकेशन पेंडिंग तो नहीं है। यह एक सरल प्रक्रिया है जो आपको रिफंड मिलने के समय के बारे में स्पष्टता देगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer assistance with ITR verification or to discuss tax-saving strategies for the next financial year."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट्स को ITR वेरिफिकेशन में सहायता प्रदान करें या अगले financial year के लिए tax-saving रणनीतियों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

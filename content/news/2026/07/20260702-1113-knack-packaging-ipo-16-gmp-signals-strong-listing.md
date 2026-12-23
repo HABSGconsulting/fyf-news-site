@@ -33,10 +33,6 @@ action_command_hi:  "3 जुलाई की समय सीमा से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Knack Packaging IPO is seeing strong demand with a 16% GMP. Please review your risk appetite before considering an application before July 3."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Knack Packaging IPO में 16% GMP के साथ काफी मांग देखी जा रही है। 3 जुलाई से पहले आवेदन करने का निर्णय लेने से पहले कृपया अपनी रिस्क लेने की क्षमता की समीक्षा करें।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between GMP and actual listing performance."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को GMP और वास्तविक लिस्टिंग प्रदर्शन के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

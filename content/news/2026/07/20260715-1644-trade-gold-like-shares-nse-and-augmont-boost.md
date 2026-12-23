@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the NSE is making it easier to trade gold digitally. It's a great way to add gold to your portfolio without the storage or purity concerns of physical gold."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि NSE अब डिजिटल गोल्ड में निवेश करना और आसान बना रहा है। यह फिजिकल गोल्ड की शुद्धता या स्टोरेज की चिंता किए बिना अपने पोर्टफोलियो में सोना शामिल करने का एक बेहतरीन तरीका है।"
-advisor_opportunity_en:   "Use this to discuss asset allocation with clients who are over-exposed to physical gold and need a more liquid, transparent alternative."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ एसेट एलोकेशन पर चर्चा करने के लिए करें जो फिजिकल गोल्ड में बहुत अधिक निवेशित हैं और उन्हें एक अधिक लिक्विड और पारदर्शी विकल्प की आवश्यकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

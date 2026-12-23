@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले प्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that there are 6 IPOs opening this week. Please ensure you conduct thorough research on the fundamentals before committing capital."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि इस हफ्ते 6 IPO खुल रहे हैं। कृपया निवेश करने से पहले कंपनी के फंडामेंटल्स पर पूरी रिसर्च जरूर कर लें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the difference between IPO investing and long-term portfolio building."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO निवेश और लॉन्ग-टर्म पोर्टफोलियो बनाने के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "यह तय करने से पहले कि क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are a J&K government employee, this NPS to OPS switch is a major decision for your retirement; let's review your current corpus and future projections."
-advisor_talking_point_hi: "यदि आप J&K के सरकारी कर्मचारी हैं, तो NPS से OPS में यह स्विच आपके retirement के लिए एक बड़ा निर्णय है; आइए आपके वर्तमान कॉर्पस और भविष्य के अनुमानों की समीक्षा करें।"
-advisor_opportunity_en:   "Reach out to your J&K-based government employee clients to provide a comparative analysis of NPS vs OPS benefits."
-advisor_opportunity_hi:   "अपने J&K स्थित सरकारी कर्मचारी clients से संपर्क करें और उन्हें NPS बनाम OPS लाभों का तुलनात्मक विश्लेषण प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

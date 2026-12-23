@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा F&O डिलीवरी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that BSE has introduced 3-day SLB contracts, which may help in managing your short-term delivery obligations more efficiently. It is a useful tool for those active in the F&O segment."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि BSE ने 3-दिवसीय SLB कॉन्ट्रैक्ट्स पेश किए हैं, जो आपकी शॉर्ट-टर्म डिलीवरी ऑब्लिगेशन्स को अधिक कुशलता से प्रबंधित करने में मदद कर सकते हैं। यह F&O सेगमेंट में सक्रिय ट्रेडर्स के लिए एक उपयोगी टूल है।"
-advisor_opportunity_en:   "Use this update to discuss risk management and liquidity optimization with your active trading clients."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ रिस्क मैनेजमेंट और लिक्विडिटी ऑप्टिमाइजेशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

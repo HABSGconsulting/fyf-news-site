@@ -35,10 +35,6 @@ action_command_hi:  "सब्सक्रिप्शन विंडो बं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Jio IPO is seeing massive institutional interest. If you are planning to apply, ensure your funds are ready and your KYC is updated."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Jio IPO में संस्थागत निवेशकों की भारी रुचि दिख रही है। यदि आप इसमें आवेदन करने की योजना बना रहे हैं, तो सुनिश्चित करें कि आपके फंड तैयार हैं और KYC अपडेटेड है।"
-advisor_opportunity_en:   "Use this high-profile IPO to discuss portfolio diversification and the role of IPOs in a long-term equity strategy."
-advisor_opportunity_hi:   "इस चर्चित IPO का उपयोग पोर्टफोलियो डाइवर्सिफिकेशन और लॉन्ग-टर्म इक्विटी स्ट्रैटेजी में IPO की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

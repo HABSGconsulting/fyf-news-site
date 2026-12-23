@@ -33,10 +33,6 @@ action_command_hi:  "स्टॉक पर अपने निवेश के 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent earnings dip for Cipla. While short-term volatility is expected, we should review if this aligns with your long-term goals."
-advisor_talking_point_hi: "मैं Cipla के हालिया नतीजों की ओर आपका ध्यान दिलाना चाहता हूँ। हालांकि अल्पकालिक उतार-चढ़ाव सामान्य है, हमें यह देखना चाहिए कि क्या यह आपके दीर्घकालिक लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as an opportunity to rebalance portfolios that have become overweight in specific pharma stocks."
-advisor_opportunity_hi:   "इसका उपयोग उन पोर्टफोलियो को रीबैलेंस करने के लिए करें जिनमें किसी विशिष्ट फार्मा स्टॉक का वजन बहुत अधिक हो गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

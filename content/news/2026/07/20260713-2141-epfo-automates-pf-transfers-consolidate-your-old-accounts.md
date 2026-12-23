@@ -32,10 +32,6 @@ action_command_hi:  "अपने UAN पोर्टल पर लॉग इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that EPFO has automated PF transfers, making it much easier to consolidate your retirement savings. It's a good time to ensure all your past PF accounts are linked to your current UAN."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO ने PF ट्रांसफर को ऑटोमेट कर दिया है, जिससे आपकी रिटायरमेंट बचत को एक जगह करना बहुत आसान हो गया है। यह सुनिश्चित करने का सही समय है कि आपके सभी पुराने PF अकाउंट्स आपके वर्तमान UAN से जुड़े हुए हैं।"
-advisor_opportunity_en:   "Advise clients to consolidate their PF accounts to get a clearer picture of their retirement corpus for better financial planning."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे अपने PF अकाउंट्स को एक जगह करें ताकि बेहतर वित्तीय योजना के लिए उन्हें अपनी रिटायरमेंट राशि की स्पष्ट तस्वीर मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

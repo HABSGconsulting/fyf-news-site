@@ -33,10 +33,6 @@ action_command_hi:  "5-7 साल के बॉन्ड सेगमेंट 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the RBI is shifting its borrowing mix toward shorter-tenure bonds. This may influence yields in the 5-7 year segment, so we should keep an eye on our debt portfolio duration."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI अपने कर्ज लेने के तरीके में बदलाव कर रहा है और छोटी अवधि के बॉन्ड पर ध्यान दे रहा है। इससे 5-7 साल के सेगमेंट में यील्ड प्रभावित हो सकती है, इसलिए हमें अपने डेट पोर्टफोलियो की ड्यूरेशन पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this shift to discuss the benefits of active duration management in debt mutual funds with your HNI clients."
-advisor_opportunity_hi:   "इस बदलाव का उपयोग अपने HNI क्लाइंट्स के साथ डेट म्यूचुअल फंड में एक्टिव ड्यूरेशन मैनेजमेंट के फायदों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

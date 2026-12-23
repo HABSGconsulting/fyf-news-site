@@ -33,10 +33,6 @@ action_command_hi:  "रिकॉर्ड डेट जानने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "A quick update: Waterways Leisure has announced a 1:10 stock split. This is a liquidity move and doesn't change the intrinsic value of your holding."
-advisor_talking_point_hi: "एक छोटा अपडेट: Waterways Leisure ने 1:10 स्टॉक स्प्लिट की घोषणा की है। यह केवल लिक्विडिटी बढ़ाने के लिए है और इससे आपकी होल्डिंग की वैल्यू में कोई बदलाव नहीं आएगा।"
-advisor_opportunity_en:   "Educate clients on why stock splits are neutral events and not a reason to increase position size."
-advisor_opportunity_hi:   "ग्राहकों को समझाएं कि स्टॉक स्प्लिट एक न्यूट्रल घटना है और यह पोजीशन बढ़ाने का कारण नहीं है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने एडवाइजर से चर्चा �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "SEBI is looking to expand investment options for PMS, which is great news for sophisticated portfolios. I am tracking this closely to see how we can optimize your strategy."
-advisor_talking_point_hi: "SEBI अब PMS के लिए निवेश के विकल्पों को बढ़ाने पर विचार कर रहा है, जो कि सोफिस्टिकेटेड पोर्टफोलियो के लिए अच्छी खबर है। मैं इस पर नजर रख रहा हूँ ताकि हम आपकी रणनीति को और बेहतर बना सकें।"
-advisor_opportunity_en:   "Reach out to your HNI clients to discuss how these upcoming regulatory changes could lead to more bespoke investment solutions for them."
-advisor_opportunity_hi:   "अपने HNI क्लाइंट्स से संपर्क करें और चर्चा करें कि कैसे ये आगामी नियामक बदलाव उनके लिए और अधिक कस्टमाइज्ड निवेश समाधान ला सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

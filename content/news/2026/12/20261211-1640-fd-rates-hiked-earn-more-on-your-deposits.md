@@ -33,10 +33,6 @@ action_command_hi:  "नई FD खोलने या पुरानी को 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Indian Overseas Bank and Federal Bank have increased their FD rates. If you have any deposits maturing soon, it might be a good time to compare these new rates before reinvesting."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि इंडियन ओवरसीज बैंक और फेडरल बैंक ने अपनी FD दरों में बढ़ोतरी की है। यदि आपकी कोई FD जल्द मैच्योर होने वाली है, तो दोबारा निवेश करने से पहले इन नई दरों की तुलना करना फायदेमंद हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' liquidity needs and suggest laddering their FD portfolio to capture better yields."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की लिक्विडिटी जरूरतों को समझने के अवसर के रूप में उपयोग करें और बेहतर यील्ड पाने के लिए उन्हें FD लैडरिंग का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

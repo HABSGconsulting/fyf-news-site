@@ -33,10 +33,6 @@ action_command_hi:  "अपने अंतरराष्ट्रीय पो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the ECB is holding rates steady, which signals a cautious approach to global inflation. This stability is generally positive for international market sentiment."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि ECB ने ब्याज दरों को स्थिर रखा है, जो वैश्विक महंगाई को लेकर एक सतर्क दृष्टिकोण दर्शाता है। यह स्थिरता आमतौर पर अंतरराष्ट्रीय बाजार के लिए सकारात्मक है।"
-advisor_opportunity_en:   "Use this update to discuss the importance of geographic diversification with clients who have concentrated domestic portfolios."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन क्लाइंट्स के साथ भौगोलिक विविधीकरण (geographic diversification) के महत्व पर चर्चा करने के लिए करें जिनका पोर्टफोलियो केवल घरेलू बाजार तक सीमित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

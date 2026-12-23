@@ -32,10 +32,6 @@ action_command_hi:  "अपने घरेलू बजट की योजन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the recent news regarding the DA merger. The Finance Ministry has confirmed no changes are planned, so please stick to your existing long-term financial goals."
-advisor_talking_point_hi: "मैं DA मर्जर को लेकर हालिया खबरों पर स्थिति स्पष्ट करना चाहता था। वित्त मंत्रालय ने पुष्टि की है कि कोई बदलाव नहीं होने वाला है, इसलिए कृपया अपने मौजूदा लॉन्ग-टर्म वित्तीय लक्ष्यों पर टिके रहें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of retirement planning beyond government salary hikes."
-advisor_opportunity_hi:   "इसे सरकारी वेतन वृद्धि से परे रिटायरमेंट प्लानिंग के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "एक छोटी FD के बदले सिक्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that having no credit history isn't a negative mark; it's simply a blank slate. If you're just starting your financial journey, let's discuss how to build a strong credit profile early."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता था कि क्रेडिट हिस्ट्री न होना कोई नकारात्मक बात नहीं है, यह बस एक शुरुआत है। यदि आप अपनी वित्तीय यात्रा शुरू कर रहे हैं, तो आइए चर्चा करें कि जल्दी एक मजबूत क्रेडिट प्रोफाइल कैसे बनाया जाए।"
-advisor_opportunity_en:   "Use this as an educational touchpoint to guide young clients on responsible credit usage, which helps in future home or car loan approvals."
-advisor_opportunity_hi:   "इसे एक शैक्षिक अवसर के रूप में उपयोग करें ताकि युवा ग्राहकों को जिम्मेदार क्रेडिट उपयोग के बारे में मार्गदर्शन दिया जा सके, जो भविष्य में होम या कार लोन लेने में मदद करेगा।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

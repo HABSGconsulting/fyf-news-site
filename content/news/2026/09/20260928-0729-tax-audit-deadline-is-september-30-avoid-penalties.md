@@ -34,10 +34,6 @@ action_command_hi:  "अपने वित्तीय विवरणों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the September 30 tax audit deadline is firm. Please ensure your documentation is with your CA today to avoid any last-minute penalties."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि tax audit की 30 सितंबर की समय सीमा निश्चित है। कृपया सुनिश्चित करें कि आपके सभी दस्तावेज आज ही आपके CA के पास पहुँच जाएँ ताकि किसी भी अंतिम समय के जुर्माने से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning services for the next financial year to your business-owner clients."
-advisor_opportunity_hi:   "इसे अपने business-owner क्लाइंट्स के साथ अगले वित्तीय वर्ष के लिए tax-planning सेवाओं पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने bank account में credit हुई रा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Congratulations on the excellent returns from your SGB investment. It's a great time to review how these proceeds fit into your current portfolio goals."
-advisor_talking_point_hi: "आपके SGB investment पर मिले शानदार रिटर्न के लिए बधाई। यह एक अच्छा समय है कि हम समीक्षा करें कि यह राशि आपके वर्तमान portfolio लक्ष्यों में कैसे फिट बैठती है।"
-advisor_opportunity_en:   "Use the liquidity generated from SGB redemption to rebalance client portfolios into equity or other asset classes."
-advisor_opportunity_hi:   "SGB redemption से प्राप्त liquidity का उपयोग client के portfolio को equity या अन्य asset class में rebalance करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

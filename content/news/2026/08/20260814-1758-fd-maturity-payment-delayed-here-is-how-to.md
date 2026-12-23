@@ -34,10 +34,6 @@ action_command_hi:  "बैंक के नोडल अधिकारी क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this update regarding FD maturity rights. If you ever face delays with your bank, there are clear legal channels like the Banking Ombudsman to protect your capital."
-advisor_talking_point_hi: "मैं FD मैच्योरिटी अधिकारों से जुड़ी यह जानकारी आपके साथ साझा करना चाहता था। यदि आपको कभी बैंक से भुगतान में देरी का सामना करना पड़े, तो अपनी पूंजी की सुरक्षा के लिए बैंकिंग ओम्बड्समैन जैसे कानूनी रास्ते उपलब्ध हैं।"
-advisor_opportunity_en:   "Use this to reinforce the importance of diversifying deposits across multiple banks and high-quality debt mutual funds to mitigate concentration risk."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि एकाग्रता जोखिम (concentration risk) को कम करने के लिए FD को कई बैंकों और उच्च गुणवत्ता वाले डेट mutual fund में बांटना क्यों जरूरी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

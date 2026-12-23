@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो का आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Cochin Shipyard OFS saw strong institutional demand today. If you were considering this, ensure your funds are ready for tomorrow's retail window."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Cochin Shipyard OFS में आज संस्थागत निवेशकों की अच्छी मांग देखी गई है। यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो कल की रिटेल विंडो के लिए अपनी तैयारी रखें।"
-advisor_opportunity_en:   "Use this to discuss the role of PSU stocks in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ एक डायवर्सिफाइड पोर्टफोलियो में PSU स्टॉक्स की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

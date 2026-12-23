@@ -34,10 +34,6 @@ action_command_hi:  "बिक्री शुरू करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are planning to sell your inherited overseas property, the tax treatment in India follows specific rules regarding the original owner's cost basis. Let's review your documentation to ensure we calculate your capital gains accurately."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि यदि आप विरासत में मिली विदेशी संपत्ति बेचने की योजना बना रहे हैं, तो भारत में टैक्स के नियम मूल मालिक की लागत के आधार पर तय होते हैं। आइए आपके दस्तावेजों की समीक्षा करें ताकि हम आपके capital gains की सही गणना कर सकें।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a comprehensive audit of your HNI clients' foreign asset portfolios and their associated tax compliance."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI ग्राहकों की विदेशी संपत्ति के पोर्टफोलियो और उससे संबंधित टैक्स अनुपालन का व्यापक ऑडिट करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

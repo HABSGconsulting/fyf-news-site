@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the significant capital gain SBI is set to realize from the NSE IPO. This is a positive development for their balance sheet."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SBI को NSE IPO से बड़ा मुनाफा होने वाला है। यह उनके बैलेंस शीट के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the value of long-term holding and institutional stake unlocking with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ लॉन्ग-टर्म होल्डिंग और वैल्यू अनलॉकिंग के महत्व पर चर्चा करने के लिए एक उदाहरण के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक EPFO नोटिफिकेश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a potential shift in EPFO rules that could allow for more flexible retirement contributions. This could be a great way to boost your long-term corpus once the final guidelines are out."
-advisor_talking_point_hi: "मैं आपको EPFO नियमों में होने वाले एक संभावित बदलाव के बारे में बताना चाहता था, जो रिटायरमेंट योगदान को और अधिक लचीला बना सकता है। अंतिम दिशा-निर्देश आने के बाद यह आपके लॉन्ग-टर्म कॉर्पस को बढ़ाने का एक शानदार तरीका हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate conversations about retirement planning and the importance of voluntary contributions beyond the standard PF limits."
-advisor_opportunity_hi:   "इसका उपयोग रिटायरमेंट प्लानिंग और मानक PF सीमा से परे स्वैच्छिक योगदान के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

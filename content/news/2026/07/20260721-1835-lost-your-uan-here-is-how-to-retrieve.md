@@ -33,10 +33,6 @@ action_command_hi:  "अपना रजिस्टर्ड मोबाइल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder to ensure your UAN and EPFO details are updated, as this is crucial for your retirement planning."
-advisor_talking_point_hi: "बस एक छोटी सी याद दिलाने के लिए कि अपने UAN और EPFO विवरण को अपडेट रखें, क्योंकि यह आपकी रिटायरमेंट प्लानिंग के लिए बहुत महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall retirement corpus and discuss the role of NPS or voluntary PF contributions."
-advisor_opportunity_hi:   "इसे ग्राहक के कुल रिटायरमेंट कॉर्पस की समीक्षा करने और NPS या स्वैच्छिक PF योगदान की भूमिका पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

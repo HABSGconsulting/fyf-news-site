@@ -34,10 +34,6 @@ action_command_hi:  "Aadhaar से जुड़े अपने मोबाइ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed many are facing issues with the EPFO portal recently. If you are having trouble accessing your retirement funds, please ensure your KYC is synced with your Aadhaar."
-advisor_talking_point_hi: "मैंने देखा है कि हाल ही में कई लोगों को EPFO पोर्टल के साथ समस्याओं का सामना करना पड़ रहा है। यदि आपको अपने रिटायरमेंट फंड तक पहुंचने में परेशानी हो रही है, तो कृपया सुनिश्चित करें कि आपका KYC आपके Aadhaar के साथ सिंक है।"
-advisor_opportunity_en:   "Proactively offer to help clients with their KYC status during annual reviews to ensure their retirement corpus is accessible when needed."
-advisor_opportunity_hi:   "वार्षिक समीक्षा के दौरान ग्राहकों को उनके KYC स्टेटस में मदद करने की पेशकश करें ताकि यह सुनिश्चित हो सके कि जरूरत पड़ने पर उनका रिटायरमेंट कॉर्पस सुलभ हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

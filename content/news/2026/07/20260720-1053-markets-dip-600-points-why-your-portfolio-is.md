@@ -34,10 +34,6 @@ action_command_hi:  "घबराहट में बिकवाली न क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the current market volatility due to global tensions. Please remember that short-term dips are part of the journey for your long-term wealth creation."
-advisor_talking_point_hi: "मैं आपको आज बाजार में दिख रही अस्थिरता के बारे में बताना चाहता था। कृपया ध्यान रखें कि छोटी अवधि की गिरावट आपके लॉन्ग-टर्म वेल्थ क्रिएशन का एक हिस्सा है।"
-advisor_opportunity_en:   "Use this dip to reassure clients about their SIPs and discuss the importance of maintaining a balanced portfolio during market corrections."
-advisor_opportunity_hi:   "इस गिरावट का उपयोग क्लाइंट्स को उनके SIP के बारे में आश्वस्त करने और बाजार में सुधार के दौरान संतुलित पोर्टफोलियो बनाए रखने के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

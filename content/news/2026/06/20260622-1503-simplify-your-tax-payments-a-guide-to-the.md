@@ -34,10 +34,6 @@ action_command_hi:  "इनकम टैक्स पोर्टल पर ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on the e-Pay Tax portal to help you streamline your tax payments this season. It covers all available modes to ensure your filings are processed without any technical friction."
-advisor_talking_point_hi: "मैं आपके साथ e-Pay Tax पोर्टल पर यह गाइड साझा करना चाहता था ताकि आप इस सीजन में अपना टैक्स भुगतान आसानी से कर सकें। इसमें सभी उपलब्ध विकल्पों की जानकारी दी गई है ताकि आपकी फाइलिंग बिना किसी तकनीकी बाधा के पूरी हो सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about their upcoming tax liabilities and offer assistance in navigating the portal."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनकी आगामी टैक्स देनदारियों की याद दिलाने और पोर्टल को नेविगेट करने में सहायता प्रदान करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

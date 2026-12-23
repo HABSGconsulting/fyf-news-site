@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that several stocks in your portfolio, including HCL Tech and MRF, have their ex-dividend date today. If you were planning to add to these positions, today is the final day to qualify for the payout."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि आपके पोर्टफोलियो में शामिल HCL Tech और MRF जैसे शेयरों की ex-dividend date आज है। यदि आप इन शेयरों में निवेश बढ़ाना चाहते थे, तो डिविडेंड पाने के लिए आज ही खरीदारी करना आवश्यक है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss cash flow management and the role of dividend-paying stocks in a balanced portfolio."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के साथ कैश फ्लो मैनेजमेंट और संतुलित पोर्टफोलियो में डिविडेंड देने वाले शेयरों की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

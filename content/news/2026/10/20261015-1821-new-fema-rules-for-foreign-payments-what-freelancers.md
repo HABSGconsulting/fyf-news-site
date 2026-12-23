@@ -33,10 +33,6 @@ action_command_hi:  "अपनी इनवॉइसिंग और भुग�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the new RBI reporting requirements for your foreign income. Please ensure your invoices and inward remittance certificates are properly filed to stay compliant."
-advisor_talking_point_hi: "मैं आपको विदेशी आय के लिए RBI के नए रिपोर्टिंग नियमों के बारे में सचेत करना चाहता था। कृपया सुनिश्चित करें कि आपके इनवॉइस और रेमिटेंस सर्टिफिकेट सही तरीके से फाइल किए गए हैं ताकि कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to help your freelance clients organize their financial documentation and tax filings."
-advisor_opportunity_hi:   "इसे अपने फ्रीलांसर क्लाइंट्स के साथ जुड़ने और उनके वित्तीय दस्तावेजों और टैक्स फाइलिंग को व्यवस्थित करने में मदद करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

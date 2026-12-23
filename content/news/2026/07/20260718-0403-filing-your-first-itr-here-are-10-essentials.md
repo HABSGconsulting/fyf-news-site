@@ -34,10 +34,6 @@ action_command_hi:  "फाइलिंग शुरू करने से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this checklist for your ITR filing. It covers the basics to ensure your tax compliance is accurate this year."
-advisor_talking_point_hi: "मैं आपके साथ ITR फाइलिंग के लिए यह चेकलिस्ट साझा करना चाहता था। इसमें उन बुनियादी बातों का उल्लेख है जो इस वर्ष आपकी टैक्स फाइलिंग को सटीक बनाने में मदद करेंगी।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing assistance or to review the client's tax-saving investments (ELSS/NPS) for the current year."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें ताकि आप क्लाइंट को टैक्स फाइलिंग में सहायता दे सकें या चालू वित्त वर्ष के लिए उनके टैक्स-बचत निवेश (ELSS/NPS) की समीक्षा कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

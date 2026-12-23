@@ -32,10 +32,6 @@ action_command_hi:  "अपने डीमैट अकाउंट की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Titan Biotech has announced a 1:4 bonus issue. This is a corporate action that increases liquidity but doesn't change the fundamental value of your holding."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Titan Biotech ने 1:4 बोनस इश्यू की घोषणा की है। यह एक कॉर्पोरेट एक्शन है जो लिक्विडिटी बढ़ाता है, लेकिन आपकी होल्डिंग की फंडामेंटल वैल्यू में कोई बदलाव नहीं करता है।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's current allocation to mid-cap stocks and ensure it still aligns with their risk profile."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के मिड-कैप स्टॉक्स के मौजूदा एलोकेशन की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि यह अभी भी उनके रिस्क प्रोफाइल के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

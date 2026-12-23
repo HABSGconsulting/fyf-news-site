@@ -35,10 +35,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the AceVector IPO is opening on September 25. If you are considering an allocation, let's review the valuation and business model together."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि AceVector का IPO 25 सितंबर से खुल रहा है। यदि आप इसमें निवेश करने पर विचार कर रहे हैं, तो आइए एक बार कंपनी के वैल्यूएशन और बिजनेस मॉडल की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this IPO launch to discuss the role of new-age tech stocks in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इस IPO लॉन्च का उपयोग अपने क्लाइंट्स के साथ एक डायवर्सिफाइड पोर्टफोलियो में न्यू-एज टेक स्टॉक्स की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

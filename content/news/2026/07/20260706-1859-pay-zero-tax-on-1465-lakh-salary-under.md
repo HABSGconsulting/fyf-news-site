@@ -33,10 +33,6 @@ action_command_hi:  "टैक्स बचाने वाले विकल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that with the right salary structuring, your clients earning around ₹14.65 lakh can significantly optimize their tax outgo under the new regime. It is a great time to review their current CTC components."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि सही सैलरी स्ट्रक्चरिंग के साथ, आपके जो क्लाइंट्स ₹14.65 लाख के आसपास कमा रहे हैं, वे नई टैक्स व्यवस्था के तहत अपने टैक्स को काफी कम कर सकते हैं। यह उनके CTC घटकों की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss NPS contributions with your clients to help them reach the zero-tax threshold."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ NPS योगदान पर चर्चा करने के अवसर के रूप में उपयोग करें ताकि उन्हें शून्य-टैक्स सीमा तक पहुँचने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने रेंट एग्रीमेंट औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your tax planning: the new HRA rules allow for better tax efficiency if you are in these metro cities. Ensure your payroll team has your updated rent details."
-advisor_talking_point_hi: "आपकी टैक्स प्लानिंग के लिए अच्छी खबर है: नए HRA नियमों के तहत इन मेट्रो शहरों में आपको बेहतर टैक्स बचत मिल सकती है। सुनिश्चित करें कि आपकी पेरोल टीम के पास आपका अपडेटेड रेंट विवरण है।"
-advisor_opportunity_en:   "Proactively reach out to your salaried clients to help them optimize their salary structure under the Old Tax Regime."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स से सक्रिय रूप से संपर्क करें और Old Tax Regime के तहत उनकी सैलरी स्ट्रक्चर को ऑप्टिमाइज़ करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

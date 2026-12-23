@@ -34,10 +34,6 @@ action_command_hi:  "अपने माइक्रोफाइनेंस प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Fusion Finance's latest results show a healthy turnaround in asset quality. It is a good time to assess if your current exposure to the microfinance space aligns with your risk appetite."
-advisor_talking_point_hi: "Fusion Finance के हालिया नतीजे एसेट क्वालिटी में सुधार दिखाते हैं। यह सही समय है कि आप यह देखें कि माइक्रोफाइनेंस सेक्टर में आपका मौजूदा एक्सपोजर आपके रिस्क लेने की क्षमता के अनुरूप है या नहीं।"
-advisor_opportunity_en:   "Use this recovery to discuss sector-specific risks and the importance of monitoring NPA trends in your client's equity portfolio."
-advisor_opportunity_hi:   "इस रिकवरी का उपयोग सेक्टर-विशिष्ट जोखिमों और क्लाइंट के इक्विटी पोर्टफोलियो में NPA ट्रेंड्स की निगरानी के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

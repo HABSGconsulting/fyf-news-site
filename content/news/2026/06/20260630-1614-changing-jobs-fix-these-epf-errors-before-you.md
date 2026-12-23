@@ -33,10 +33,6 @@ action_command_hi:  "आज ही EPFO पोर्टल पर लॉग इ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that if you are planning a career move, please ensure your EPF records are updated. It saves significant administrative hassle later."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप नौकरी बदलने की योजना बना रहे हैं, तो कृपया सुनिश्चित करें कि आपके EPF रिकॉर्ड अपडेटेड हैं। इससे बाद में होने वाली प्रशासनिक परेशानी से बचा जा सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement planning and NPS contributions during their career transition."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की रिटायरमेंट प्लानिंग और NPS योगदान की समीक्षा करने के अवसर के रूप में उपयोग करें, खासकर जब वे करियर में बदलाव कर रहे हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने CGAS डिपॉजिट की तारी
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you have parked capital gains in a CGAS account, we must ensure they are deployed within the 3-year window to avoid a tax notice. Let's review your account status this week."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आपने CGAS अकाउंट में कैपिटल गेन्स जमा किए हैं, तो हमें यह सुनिश्चित करना होगा कि वे 3 साल की समय सीमा के भीतर उपयोग किए जाएं ताकि कोई टैक्स नोटिस न आए। आइए इस सप्ताह आपके अकाउंट की स्थिति की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios and ensure their capital gains reinvestment plans are on track."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनकी कैपिटल गेन्स रीइन्वेस्टमेंट योजनाएं सही दिशा में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

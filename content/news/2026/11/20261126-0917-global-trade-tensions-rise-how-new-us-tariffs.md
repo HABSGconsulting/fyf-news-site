@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent US tariff announcements, which may cause short-term market volatility. Please stay focused on your long-term goals rather than reacting to daily news cycles."
-advisor_talking_point_hi: "मैं आपको हाल ही में आई US टैरिफ घोषणाओं के बारे में बताना चाहता था, जिससे बाजार में शॉर्ट-टर्म उतार-चढ़ाव हो सकता है। कृपया दैनिक समाचारों के बजाय अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Use this volatility to rebalance portfolios for clients who have drifted from their target asset allocation."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग उन क्लाइंट्स के पोर्टफोलियो को रिबैलेंस करने के लिए करें जिनका एसेट एलोकेशन उनके लक्ष्य से भटक गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

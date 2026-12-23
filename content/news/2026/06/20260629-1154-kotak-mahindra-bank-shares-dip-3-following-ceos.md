@@ -33,10 +33,6 @@ action_command_hi:  "अपने निवेश के उद्देश्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the leadership change at Kotak Mahindra Bank. While the stock is reacting, analysts maintain a 'Buy' rating, suggesting the strategic direction remains stable."
-advisor_talking_point_hi: "मैं Kotak Mahindra Bank में नेतृत्व परिवर्तन के बारे में आपको सूचित करना चाहता था। हालांकि शेयर में हलचल है, लेकिन एनालिस्ट्स ने 'Buy' रेटिंग बरकरार रखी है, जो संकेत देता है कि बैंक की रणनीति स्थिर है।"
-advisor_opportunity_en:   "Use this volatility to discuss the importance of management stability in banking with your clients and reinforce the value of a diversified portfolio."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने क्लाइंट्स के साथ बैंकिंग सेक्टर में मैनेजमेंट की स्थिरता के महत्व पर चर्चा करने और एक डायवर्सिफाइड पोर्टफोलियो के लाभों को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

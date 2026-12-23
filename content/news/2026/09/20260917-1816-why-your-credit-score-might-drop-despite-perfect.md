@@ -35,10 +35,6 @@ action_command_hi:  "अपने क्रेडिट रिपोर्ट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that credit reporting is becoming more frequent starting January 2025. It's a good time to review your credit report to ensure no errors are impacting your borrowing capacity."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि जनवरी 2025 से क्रेडिट रिपोर्टिंग अधिक बार होगी। यह सही समय है कि आप अपनी क्रेडिट रिपोर्ट की समीक्षा कर लें ताकि यह सुनिश्चित हो सके कि कोई भी त्रुटि आपकी लोन लेने की क्षमता को प्रभावित न करे।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss debt management with clients. It's an excellent opportunity to offer a 'financial health check' and build trust by helping them optimize their credit profile."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ डेट मैनेजमेंट पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें। यह 'फाइनेंशियल हेल्थ चेक' की पेशकश करने और उनके क्रेडिट प्रोफाइल को बेहतर बनाने में मदद करके विश्वास गहरा करने का एक शानदार मौका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

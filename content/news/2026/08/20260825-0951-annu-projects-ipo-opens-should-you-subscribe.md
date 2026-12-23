@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्राइब करने का नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Annu Projects IPO has opened for subscription. Given the full valuations, I recommend a cautious approach before committing capital."
-advisor_talking_point_hi: "Annu Projects का IPO सब्सक्रिप्शन के लिए खुल गया है। पूरी वैल्यूएशन को देखते हुए, मैं पूंजी लगाने से पहले सावधानी बरतने की सलाह देता हूँ।"
-advisor_opportunity_en:   "Educate clients on the difference between 'Subscribe' ratings and 'Long Term' potential versus short-term listing gains."
-advisor_opportunity_hi:   "क्लाइंट्स को 'सब्सक्राइब' रेटिंग और 'लॉन्ग टर्म' क्षमता बनाम शॉर्ट-टर्म लिस्टिंग गेन्स के बीच के अंतर के बारे में शिक्षित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

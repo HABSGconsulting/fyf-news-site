@@ -34,10 +34,6 @@ action_command_hi:  "अपने बिजनेस के लिए सटी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the customs tariff value for gold has been updated to US$1,169 per 10 grams. If your business involves gold imports, please update your cost projections."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सोने के लिए कस्टम्स टैरिफ वैल्यू को 1,169 अमेरिकी डॉलर प्रति 10 ग्राम अपडेट किया गया है। यदि आपका बिजनेस सोने के आयात से जुड़ा है, तो कृपया अपने कॉस्ट प्रोजेक्शन को अपडेट कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss supply chain costs and working capital requirements with business owner clients who import gold."
-advisor_opportunity_hi:   "इसका उपयोग उन बिजनेस ओनर क्लाइंट्स के साथ सप्लाई चेन लागत और वर्किंग कैपिटल की जरूरतों पर चर्चा करने के लिए करें जो सोना आयात करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने टैक्स स्लैब की जा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that while FD rates look attractive, the post-tax yield is often lower than expected. Let's review your portfolio to see if we can optimize for better tax efficiency."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि FD की दरें आकर्षक दिखती हैं, लेकिन टैक्स के बाद का रिटर्न अक्सर उम्मीद से कम होता है। आइए आपके पोर्टफोलियो की समीक्षा करें ताकि हम बेहतर टैक्स दक्षता के लिए उसे ऑप्टिमाइज़ कर सकें।"
-advisor_opportunity_en:   "Use this as an opening to discuss tax-efficient debt instruments like Arbitrage Funds or liquid funds for clients in higher tax brackets."
-advisor_opportunity_hi:   "इसका उपयोग उच्च टैक्स स्लैब वाले ग्राहकों के साथ Arbitrage Funds या लिक्विड फंड जैसे टैक्स-कुशल डेट विकल्पों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

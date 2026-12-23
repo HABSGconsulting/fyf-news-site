@@ -33,10 +33,6 @@ action_command_hi:  "अतिरिक्त पेनल्टी और ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed you haven't filed your ITR yet. Please note that filing a belated return attracts penalties, so let's get this completed as soon as possible to avoid further complications."
-advisor_talking_point_hi: "मैंने देखा कि आपने अभी तक अपना ITR फाइल नहीं किया है। कृपया ध्यान दें कि बिलेटेड रिटर्न फाइल करने पर पेनल्टी लगती है, इसलिए आइए इसे जल्द से जल्द पूरा करें ताकि आगे की जटिलताओं से बचा जा सके।"
-advisor_opportunity_en:   "Use this as an opportunity to provide value-added tax filing assistance or refer them to a trusted CA partner."
-advisor_opportunity_hi:   "इसे वैल्यू-एडेड टैक्स फाइलिंग सहायता प्रदान करने या उन्हें किसी भरोसेमंद CA पार्टनर के पास रेफर करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

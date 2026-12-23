@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में FM
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "HUL's strong sales numbers are a positive sign for the FMCG sector, though we are keeping a close watch on rural demand trends."
-advisor_talking_point_hi: "HUL के मजबूत बिक्री आंकड़े FMCG सेक्टर के लिए एक सकारात्मक संकेत हैं, हालांकि हम ग्रामीण मांग के रुझानों पर बारीकी से नजर रख रहे हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to review the FMCG allocation in your clients' portfolios and discuss the impact of rural recovery on long-term growth."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के पोर्टफोलियो में FMCG एलोकेशन की समीक्षा करने और लॉन्ग-टर्म ग्रोथ पर ग्रामीण रिकवरी के प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

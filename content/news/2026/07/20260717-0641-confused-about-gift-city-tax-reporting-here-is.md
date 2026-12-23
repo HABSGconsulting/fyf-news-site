@@ -34,10 +34,6 @@ action_command_hi:  "FEMA और इनकम टैक्स नियमों
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the ongoing reporting ambiguity for GIFT City investments. Please ensure your tax consultant reviews your filings to avoid any potential compliance issues."
-advisor_talking_point_hi: "मैं GIFT City निवेश की रिपोर्टिंग को लेकर चल रही अस्पष्टता के बारे में बताना चाहता था। कृपया सुनिश्चित करें कि आपके टैक्स कंसल्टेंट आपकी फाइलिंग की समीक्षा करें ताकि किसी भी अनुपालन समस्या से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-filing support or connect clients with specialized tax experts to deepen the relationship."
-advisor_opportunity_hi:   "इसका उपयोग टैक्स-फाइलिंग सहायता प्रदान करने या क्लाइंट्स को विशेषज्ञ टैक्स एक्सपर्ट्स से जोड़ने के लिए करें, ताकि संबंध और मजबूत हो सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

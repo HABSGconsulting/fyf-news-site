@@ -34,10 +34,6 @@ action_command_hi:  "अपने Form 16, AIS और TIS दस्तावे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the ITR deadline approaching, I recommend filing early to avoid any last-minute portal issues or penalties. Please let me know if you need help gathering your investment statements."
-advisor_talking_point_hi: "ITR की समय सीमा नजदीक आ रही है, मैं आपको सलाह दूंगा कि अंतिम समय की पोर्टल समस्याओं या पेनल्टी से बचने के लिए अभी फाइल कर लें। यदि आपको अपने निवेश के दस्तावेजों को इकट्ठा करने में मदद चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Proactively reach out to clients to offer assistance with tax documentation, reinforcing your role as a comprehensive financial partner."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करके उन्हें टैक्स डॉक्यूमेंटेशन में मदद की पेशकश करें, इससे एक व्यापक वित्तीय सलाहकार के रूप में आपकी भूमिका और मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

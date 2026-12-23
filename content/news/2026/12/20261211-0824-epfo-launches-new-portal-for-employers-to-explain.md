@@ -33,10 +33,6 @@ action_command_hi:  "अपने रजिस्टर्ड ईमेल म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that EPFO has introduced a new portal for compliance responses. If you have received any notices regarding PF delays, please address them via this portal to avoid potential penalties."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि EPFO ने अनुपालन प्रतिक्रिया के लिए एक नया पोर्टल पेश किया है। यदि आपको PF में देरी के संबंध में कोई नोटिस मिला है, तो कृपया दंड से बचने के लिए इस पोर्टल के माध्यम से उनका समाधान करें।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's payroll compliance health and offer assistance in navigating EPFO digital portals."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के पेरोल अनुपालन की स्थिति की समीक्षा करने और EPFO डिजिटल पोर्टल के उपयोग में सहायता प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

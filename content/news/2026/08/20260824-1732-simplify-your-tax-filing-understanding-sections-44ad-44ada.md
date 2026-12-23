@@ -34,10 +34,6 @@ action_command_hi:  "अपना ITR-4 फाइल करने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of choosing the correct presumptive taxation section. Using the wrong section can lead to unnecessary tax scrutiny."
-advisor_talking_point_hi: "मैं आपको सही presumptive taxation सेक्शन चुनने के महत्व के बारे में बताना चाहता था। गलत सेक्शन चुनने से अनावश्यक टैक्स जांच हो सकती है।"
-advisor_opportunity_en:   "Use this to help clients optimize their tax outflow and ensure their ITR-4 filings are compliant."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके टैक्स आउटफ्लो को ऑप्टिमाइज़ करने और यह सुनिश्चित करने के लिए करें कि उनकी ITR-4 फाइलिंग नियमों के अनुसार है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

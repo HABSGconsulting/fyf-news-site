@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक Subhadra पोर्टल पर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to ensure you are aware that the 5th installment of the Subhadra scheme has been released. Please check your linked bank account to confirm receipt of the funds."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आपको पता हो कि Subhadra scheme की 5वीं किस्त जारी कर दी गई है। कृपया फंड प्राप्त होने की पुष्टि के लिए अपने लिंक किए गए बैंक खाते को चेक करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss financial planning or emergency fund creation with clients who are beneficiaries of such schemes."
-advisor_opportunity_hi:   "इस अवसर का उपयोग उन क्लाइंट्स के साथ फाइनेंशियल प्लानिंग या इमरजेंसी फंड बनाने पर चर्चा करने के लिए करें, जो ऐसी योजनाओं के लाभार्थी हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

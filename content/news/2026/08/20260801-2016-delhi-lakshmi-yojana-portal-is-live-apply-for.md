@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पात्रता मानदंड क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the new Delhi Lakshmi Yojana portal launch. If you or your family members meet the eligibility criteria, it is a good opportunity to register starting August 1."
-advisor_talking_point_hi: "मैं आपको दिल्ली लक्ष्मी योजना पोर्टल के लॉन्च के बारे में बताना चाहता था। यदि आप या आपके परिवार के सदस्य पात्रता मानदंड को पूरा करते हैं, तो 1 अगस्त से पंजीकरण करने का यह एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss financial planning and government benefit integration with your clients' existing bank accounts."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ वित्तीय योजना और सरकारी लाभों को उनके मौजूदा बैंक अकाउंट के साथ जोड़ने पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

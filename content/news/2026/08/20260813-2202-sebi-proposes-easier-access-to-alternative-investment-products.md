@@ -34,10 +34,6 @@ action_command_hi:  "अपने वर्तमान portfolio की सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is proposing to simplify the Accredited Investor framework. This could potentially make you eligible for a wider range of alternative investment products soon."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने Accredited Investor framework को सरल बनाने का प्रस्ताव दिया है। इससे जल्द ही आपके लिए alternative investment products के नए अवसर खुल सकते हैं।"
-advisor_opportunity_en:   "Use this update to initiate conversations with HNI clients about their interest in AIFs and private market opportunities."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग HNI क्लाइंट्स के साथ AIF और private market के अवसरों पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

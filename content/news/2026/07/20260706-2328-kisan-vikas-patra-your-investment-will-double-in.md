@@ -33,10 +33,6 @@ action_command_hi:  "अपने debt पोर्टफोलियो की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the KVP rates for this quarter are unchanged at 7.5%. It remains a reliable option for your capital-protected bucket."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस तिमाही के लिए KVP की ब्याज दरें 7.5% पर स्थिर हैं। यह आपके सुरक्षित निवेश के लिए एक भरोसेमंद विकल्प बना हुआ है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the debt portion of your client's portfolio and ensure their allocation matches their risk appetite."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के पोर्टफोलियो के debt हिस्से की समीक्षा करने के लिए करें और सुनिश्चित करें कि उनका आवंटन उनके जोखिम लेने की क्षमता के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

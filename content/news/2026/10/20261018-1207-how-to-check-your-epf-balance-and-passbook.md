@@ -32,10 +32,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I recommend checking your EPF balance periodically to ensure your retirement savings are on track and contributions are updated."
-advisor_talking_point_hi: "मैं आपको सलाह देता हूँ कि समय-समय पर अपना EPF बैलेंस चेक करते रहें ताकि यह सुनिश्चित हो सके कि आपकी रिटायरमेंट सेविंग्स सही दिशा में हैं और योगदान अपडेट हो रहा है।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients about the importance of consolidating their EPF accounts for better retirement planning."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को बेहतर रिटायरमेंट प्लानिंग के लिए अपने EPF खातों को एक साथ करने (consolidate) के महत्व की याद दिलाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में renewable energy सेक
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Sterling and Wilson has secured significant new orders, which is a positive sign for their execution pipeline. It reinforces the growth potential in the renewable energy space."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Sterling and Wilson ने महत्वपूर्ण नए ऑर्डर्स हासिल किए हैं, जो उनके execution pipeline के लिए एक सकारात्मक संकेत है। यह renewable energy सेक्टर में विकास की संभावनाओं को पुख्ता करता है।"
-advisor_opportunity_en:   "Use this momentum to discuss the broader theme of energy transition with clients who have low exposure to green energy."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग उन क्लाइंट्स के साथ energy transition की थीम पर चर्चा करने के लिए करें जिनका green energy में एक्सपोजर कम है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप आवेदन करना चाहत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are a frequent user of food delivery apps, this new co-branded card might offer some value, but always check the annual fees before applying."
-advisor_talking_point_hi: "यदि आप फूड डिलीवरी ऐप्स का नियमित उपयोग करते हैं, तो यह नया को-ब्रांडेड कार्ड आपके लिए फायदेमंद हो सकता है, लेकिन आवेदन करने से पहले हमेशा वार्षिक शुल्क की जांच जरूर करें।"
-advisor_opportunity_en:   "Discuss credit card utility versus cost with clients to ensure they aren't overspending for minor rewards."
-advisor_opportunity_hi:   "ग्राहकों के साथ क्रेडिट कार्ड की उपयोगिता बनाम लागत पर चर्चा करें ताकि यह सुनिश्चित हो सके कि वे छोटे रिवॉर्ड्स के लिए अधिक खर्च न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "यह सुनिश्चित करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify a common tax query regarding HRA claims for multiple properties to ensure your filings remain compliant."
-advisor_talking_point_hi: "मैं एक से अधिक प्रॉपर्टी के लिए HRA क्लेम से जुड़े एक सामान्य टैक्स सवाल को स्पष्ट करना चाहता था ताकि आपकी फाइलिंग नियमों के अनुसार रहे।"
-advisor_opportunity_en:   "Use this to offer a comprehensive tax-planning review for your salaried clients during the year-end tax filing season."
-advisor_opportunity_hi:   "इसका उपयोग अपने वेतनभोगी क्लाइंट्स को साल के अंत में टैक्स फाइलिंग सीजन के दौरान एक व्यापक टैक्स-प्लानिंग रिव्यू ऑफर करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

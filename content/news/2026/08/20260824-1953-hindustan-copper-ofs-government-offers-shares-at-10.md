@@ -33,10 +33,6 @@ action_command_hi:  "OFS में भाग लेने का निर्ण
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the Hindustan Copper OFS announcement. If you have exposure to the metal sector, we can review if this discount presents a tactical entry or if we should maintain our current position."
-advisor_talking_point_hi: "मैं आपको Hindustan Copper के OFS के बारे में बताना चाहता था। यदि आपके पास मेटल सेक्टर में निवेश है, तो हम देख सकते हैं कि क्या यह डिस्काउंट एक अच्छा अवसर है या हमें अपनी मौजूदा स्थिति बनाए रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's sector-specific allocation and rebalance if the metal sector weightage has drifted."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के सेक्टर-स्पेसिफिक एलोकेशन की समीक्षा करने के लिए करें और यदि मेटल सेक्टर का वेटेज बढ़ गया है, तो पोर्टफोलियो को रीबैलेंस करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

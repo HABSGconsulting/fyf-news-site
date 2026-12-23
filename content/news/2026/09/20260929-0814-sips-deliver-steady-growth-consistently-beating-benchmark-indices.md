@@ -35,10 +35,6 @@ action_command_hi:  "लॉन्ग-टर्म कंपाउंडिंग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that your SIP portfolio is performing well against benchmarks, with small-cap and multi-asset funds showing strong resilience. This confirms that our disciplined approach is working as intended."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आपका SIP पोर्टफोलियो बेंचमार्क के मुकाबले अच्छा प्रदर्शन कर रहा है। small-cap और multi-asset funds की मजबूती यह साबित करती है कि हमारा अनुशासित निवेश का तरीका सही दिशा में है।"
-advisor_opportunity_en:   "Use this data to reassure clients who are worried about market volatility. It is a perfect time to suggest a top-up on their existing SIPs."
-advisor_opportunity_hi:   "बाजार की अस्थिरता से चिंतित ग्राहकों को आश्वस्त करने के लिए इस डेटा का उपयोग करें। यह उनके मौजूदा SIP में टॉप-अप का सुझाव देने का सही समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

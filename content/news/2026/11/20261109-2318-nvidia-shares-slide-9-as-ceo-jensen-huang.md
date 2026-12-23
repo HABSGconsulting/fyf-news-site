@@ -33,10 +33,6 @@ action_command_hi:  "अपने international portfolio का पुनरा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Nvidia due to the CEO's investigation. While this is concerning, it is a good time to ensure your international exposure is still aligned with your long-term goals."
-advisor_talking_point_hi: "मैं Nvidia में हालिया अस्थिरता के बारे में आपको बताना चाहता था। हालांकि यह चिंताजनक है, लेकिन यह सुनिश्चित करने का अच्छा समय है कि आपका international exposure आपके दीर्घकालिक लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this volatility to discuss the benefits of diversification beyond single-stock concentration for your HNI clients."
-advisor_opportunity_hi:   "इस अस्थिरता का उपयोग अपने HNI क्लाइंट्स के साथ सिंगल-स्टॉक एकाग्रता से परे विविधीकरण (diversification) के लाभों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

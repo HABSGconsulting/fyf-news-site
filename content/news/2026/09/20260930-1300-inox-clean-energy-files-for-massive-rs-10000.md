@@ -34,10 +34,6 @@ action_command_hi:  "IPO खुलने से पहले कंपनी क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Inox Clean Energy has filed for a significant IPO. We should monitor their DRHP to see if it aligns with your long-term thematic exposure to green energy."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Inox Clean Energy ने एक बड़े IPO के लिए DRHP दाखिल किया है। हमें उनके DRHP पर नजर रखनी चाहिए ताकि यह देख सकें कि क्या यह ग्रीन एनर्जी में आपके लॉन्ग-टर्म निवेश के अनुरूप है।"
-advisor_opportunity_en:   "Use this news to initiate discussions with clients about their current allocation to the renewable energy theme."
-advisor_opportunity_hi:   "इस खबर का उपयोग क्लाइंट्स के साथ नवीकरणीय ऊर्जा थीम में उनके वर्तमान आवंटन पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

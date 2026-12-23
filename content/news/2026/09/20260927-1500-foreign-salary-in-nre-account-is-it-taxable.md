@@ -32,10 +32,6 @@ action_command_hi:  "टैक्स असेसमेंट के दौर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a recent ITAT ruling that provides clarity on the taxation of foreign salary remitted to NRE accounts. It is a positive development for your tax documentation."
-advisor_talking_point_hi: "मैं आपके साथ हालिया ITAT फैसला साझा करना चाहता था जो NRE खातों में भेजी गई विदेशी सैलरी पर टैक्स के संबंध में स्पष्टता प्रदान करता है। यह आपके टैक्स दस्तावेजों के लिए एक सकारात्मक विकास है।"
-advisor_opportunity_en:   "Use this ruling to advise NRI clients on maintaining robust documentation for their foreign income and residency status."
-advisor_opportunity_hi:   "इस फैसले का उपयोग NRI क्लाइंट्स को उनकी विदेशी आय और रेजिडेंसी स्टेटस के लिए मजबूत दस्तावेज बनाए रखने की सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

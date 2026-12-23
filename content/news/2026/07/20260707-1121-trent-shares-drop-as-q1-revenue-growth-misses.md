@@ -33,10 +33,6 @@ action_command_hi:  "एनालिस्ट्स द्वारा उठा
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Trent's recent performance has raised some valid questions about store productivity. Let's review your exposure to this stock in our next portfolio check-in."
-advisor_talking_point_hi: "Trent के हालिया प्रदर्शन ने स्टोर प्रोडक्टिविटी को लेकर कुछ वाजिब सवाल खड़े किए हैं। आइए, अपनी अगली पोर्टफोलियो समीक्षा में इस स्टॉक में आपके एक्सपोजर पर चर्चा करें।"
-advisor_opportunity_en:   "Use this to schedule a portfolio review for clients heavily invested in retail stocks."
-advisor_opportunity_hi:   "इसका उपयोग रिटेल स्टॉक्स में भारी निवेश करने वाले क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शेड्यूल करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

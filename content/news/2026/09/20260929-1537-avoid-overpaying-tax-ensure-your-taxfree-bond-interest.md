@@ -34,10 +34,6 @@ action_command_hi:  "अपने ITR फाइलिंग की जांच 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding tax-free bonds. Please ensure we review your ITR draft to correctly classify all exempt income and avoid unnecessary tax outflows."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले की ओर आपका ध्यान दिलाना चाहता हूँ। कृपया सुनिश्चित करें कि हम आपके ITR ड्राफ्ट की समीक्षा करें ताकि सभी exempt income को सही तरीके से दिखाया जा सके और अनावश्यक टैक्स भुगतान से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax-Efficiency Audit' for your HNI clients to ensure their ITR filings are accurate and optimized."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के लिए 'Tax-Efficiency Audit' की पेशकश करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनकी ITR फाइलिंग सटीक और अनुकूलित है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

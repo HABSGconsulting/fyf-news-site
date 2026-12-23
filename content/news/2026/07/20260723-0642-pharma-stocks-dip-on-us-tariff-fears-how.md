@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में US-केंद्रि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent news on US tariffs has caused some volatility in pharma stocks. I am monitoring your holdings and suggest we stay calm as these negotiations unfold."
-advisor_talking_point_hi: "US टैरिफ की हालिया खबरों के कारण Pharma स्टॉक्स में कुछ अस्थिरता है। मैं आपके holdings पर नज़र रख रहा हूँ और मेरा सुझाव है कि हम इन वार्ताओं के दौरान धैर्य बनाए रखें।"
-advisor_opportunity_en:   "Proactively reach out to clients with high pharma concentration to rebalance or diversify into domestic-focused sectors."
-advisor_opportunity_hi:   "जिन क्लाइंट्स का Pharma सेक्टर में अधिक निवेश है, उनसे संपर्क करके portfolio को rebalance करने या घरेलू-केंद्रित सेक्टरों में विविधता लाने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

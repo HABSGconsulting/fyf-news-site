@@ -33,10 +33,6 @@ action_command_hi:  "अपने इंडेक्स फंड में श�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to inform you that the Nifty index rebalancing is effective today. You might see some temporary volatility in your index funds, but this is a standard technical process."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि Nifty इंडेक्स रीबैलेंसिंग आज से प्रभावी है। आपको अपने इंडेक्स फंड में कुछ अस्थायी उतार-चढ़ाव दिखाई दे सकते हैं, लेकिन यह एक मानक टेक्निकल प्रक्रिया है।"
-advisor_opportunity_en:   "Use this as an educational moment to explain the mechanics of passive investing and why index tracking requires periodic rebalancing."
-advisor_opportunity_hi:   "इसका उपयोग एक शैक्षिक अवसर के रूप में करें ताकि क्लाइंट्स को पैसिव इन्वेस्टिंग की कार्यप्रणाली और यह समझाया जा सके कि इंडेक्स ट्रैकिंग के लिए समय-समय पर रीबैलेंसिंग क्यों आवश्यक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अलग-अलग हेल्थ पॉलिसी क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing your risk management plan. Since you're self-employed, let's ensure your personal health insurance is robust enough to cover any gaps."
-advisor_talking_point_hi: "मैं आपके रिस्क मैनेजमेंट प्लान की समीक्षा कर रहा था। चूंकि आप खुद का काम करते हैं, इसलिए आइए सुनिश्चित करें कि आपका पर्सनल हेल्थ इंश्योरेंस किसी भी कमी को पूरा करने के लिए पर्याप्त है।"
-advisor_opportunity_en:   "Proactively audit your clients' insurance portfolios to identify coverage gaps for those without employer-provided plans."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के इंश्योरेंस पोर्टफोलियो का ऑडिट करें ताकि उन लोगों के लिए कवरेज गैप की पहचान की जा सके जिनके पास नियोक्ता-प्रदत्त योजनाएं नहीं हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

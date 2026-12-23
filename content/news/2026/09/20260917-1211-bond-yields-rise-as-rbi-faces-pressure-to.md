@@ -33,10 +33,6 @@ action_command_hi:  "अपने डेट पोर्टफोलियो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the potential for an RBI rate hike in October, I recommend we review your current debt holdings to ensure they align with a rising interest rate environment."
-advisor_talking_point_hi: "अक्टूबर में RBI द्वारा दरें बढ़ाने की संभावना को देखते हुए, मैं सुझाव देता हूँ कि हम आपके मौजूदा डेट निवेशों की समीक्षा करें ताकि वे बढ़ती ब्याज दरों के माहौल के अनुकूल रहें।"
-advisor_opportunity_en:   "Advise clients to shift to short-duration debt funds to minimize interest rate risk."
-advisor_opportunity_hi:   "क्लाइंट्स को ब्याज दर के जोखिम को कम करने के लिए शॉर्ट-ड्यूरेशन डेट फंड्स में शिफ्ट होने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

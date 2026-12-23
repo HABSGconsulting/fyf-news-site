@@ -32,10 +32,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to mention the Gland Pharma block deal. While promoter stake sales can create short-term volatility, it doesn't necessarily change the company's long-term fundamentals."
-advisor_talking_point_hi: "मैं Gland Pharma ब्लॉक डील के बारे में बताना चाहता था। हालांकि प्रमोटर द्वारा हिस्सेदारी बेचने से अल्पकालिक अस्थिरता हो सकती है, लेकिन यह जरूरी नहीं कि कंपनी के दीर्घकालिक फंडामेंटल्स बदल जाएं।"
-advisor_opportunity_en:   "Reach out to clients holding the stock to reassure them about the company's growth prospects despite the block deal."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और उन्हें ब्लॉक डील के बावजूद कंपनी की विकास संभावनाओं के बारे में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

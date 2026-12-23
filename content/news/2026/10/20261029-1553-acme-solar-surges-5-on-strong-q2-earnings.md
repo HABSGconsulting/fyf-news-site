@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "ACME Solar's strong Q2 performance and the new long-term NTPC contract provide good visibility for the company's future growth."
-advisor_talking_point_hi: "ACME Solar के मजबूत Q2 नतीजे और NTPC के साथ नया लॉन्ग-टर्म कॉन्ट्रैक्ट कंपनी की भविष्य की ग्रोथ के लिए अच्छे संकेत हैं।"
-advisor_opportunity_en:   "Use this momentum to discuss the broader theme of energy transition with clients interested in thematic equity funds."
-advisor_opportunity_hi:   "इस मोमेंटम का उपयोग उन क्लाइंट्स के साथ एनर्जी ट्रांजिशन थीम पर चर्चा करने के लिए करें जो थीमैटिक इक्विटी फंड्स में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

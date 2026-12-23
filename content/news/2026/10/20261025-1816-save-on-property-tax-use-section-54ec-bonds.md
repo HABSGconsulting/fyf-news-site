@@ -34,10 +34,6 @@ action_command_hi:  "अपनी पात्रता की पुष्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have recently booked profits on a property sale, we should discuss Section 54EC bonds to optimize your tax liability. This is a time-sensitive strategy that requires action within six months."
-advisor_talking_point_hi: "यदि आपने हाल ही में प्रॉपर्टी बेचकर मुनाफा कमाया है, तो हमें आपकी टैक्स देनदारी को कम करने के लिए Section 54EC बॉन्ड्स पर चर्चा करनी चाहिए। यह एक समय-संवेदनशील रणनीति है जिसे छह महीने के भीतर पूरा करना आवश्यक है।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to clients who have recently sold real estate to offer tax-planning advisory services."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों तक पहुँचने के लिए करें जिन्होंने हाल ही में रियल एस्टेट बेचा है, ताकि उन्हें टैक्स-प्लानिंग की सलाह दी जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "ईमेल भेजने वाले के डोम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent rise in phishing emails targeting taxpayers. Please ensure you only access the official Income Tax portal directly and never share your PAN or Aadhaar details via email links."
-advisor_talking_point_hi: "मैं आपको हाल ही में करदाताओं को निशाना बनाने वाले phishing ईमेल के बारे में सतर्क करना चाहता था। कृपया सुनिश्चित करें कि आप केवल आधिकारिक Income Tax पोर्टल का ही उपयोग करें और कभी भी ईमेल लिंक के माध्यम से अपना PAN या Aadhaar साझा न करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to build trust by offering a 'digital hygiene' checklist for your clients' financial documents."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ विश्वास बनाने के अवसर के रूप में उपयोग करें और उन्हें उनके वित्तीय दस्तावेजों के लिए 'डिजिटल हाइजीन' चेकलिस्ट प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

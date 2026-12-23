@@ -33,10 +33,6 @@ action_command_hi:  "अपने दीर्घकालिक वित्त
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the 8th Pay Commission discussions, I suggest we review your current financial plan to account for potential lump-sum inflows."
-advisor_talking_point_hi: "8th Pay Commission की चर्चाओं के साथ, मेरा सुझाव है कि हम संभावित एकमुश्त राशि (lump-sum) को ध्यान में रखते हुए आपकी वर्तमान वित्तीय योजना की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to government employee clients to discuss how to deploy potential arrears into tax-efficient investments."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और चर्चा करें कि संभावित एरियर को टैक्स-कुशल निवेशों में कैसे निवेश किया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

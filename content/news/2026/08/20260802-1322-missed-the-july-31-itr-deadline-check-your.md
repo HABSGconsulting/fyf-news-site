@@ -33,10 +33,6 @@ action_command_hi:  "अपनी टैक्स श्रेणी की ज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that if you missed the July 31 ITR deadline, please check your specific category's extended date to avoid penalties. Let me know if you need help organizing your documents for filing."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आपने 31 जुलाई की ITR डेडलाइन मिस कर दी है, तो कृपया पेनल्टी से बचने के लिए अपनी श्रेणी की विस्तारित तारीख जरूर चेक कर लें। यदि आपको फाइलिंग के लिए दस्तावेजों को व्यवस्थित करने में सहायता चाहिए, तो मुझे बताएं।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients who haven't shared their ITR acknowledgment yet, ensuring their compliance and deepening the advisory relationship."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स से संपर्क करने के लिए करें जिन्होंने अभी तक अपना ITR एकनॉलेजमेंट शेयर नहीं किया है, ताकि उनकी अनुपालन सुनिश्चित हो सके और आपका सलाहकार संबंध और मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

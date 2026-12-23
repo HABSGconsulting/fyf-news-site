@@ -35,10 +35,6 @@ action_command_hi:  "नई इंस्टेंट अकाउंट सु�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the new NPS Tatkal facility, which makes retirement planning much more accessible. It is a great time to evaluate if your current retirement corpus is on track."
-advisor_talking_point_hi: "मैं आपको नई NPS Tatkal सुविधा के बारे में बताना चाहता था, जिससे रिटायरमेंट प्लानिंग बहुत आसान हो गई है। यह मूल्यांकन करने का सही समय है कि क्या आपका वर्तमान रिटायरमेंट कॉर्पस सही दिशा में है।"
-advisor_opportunity_en:   "Use this news to initiate retirement planning conversations with younger clients or those who have been procrastinating on starting their NPS."
-advisor_opportunity_hi:   "इस खबर का उपयोग युवा क्लाइंट्स या उन लोगों के साथ रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के लिए करें जो अपना NPS शुरू करने में देरी कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

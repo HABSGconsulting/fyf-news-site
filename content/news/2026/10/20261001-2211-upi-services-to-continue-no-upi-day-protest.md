@@ -33,10 +33,6 @@ action_command_hi:  "बिना किसी चिंता के अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the planned UPI protest is off. Your digital payment experience remains unaffected."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि प्रस्तावित UPI विरोध प्रदर्शन रद्द हो गया है। आपके डिजिटल भुगतान के अनुभव पर कोई असर नहीं पड़ेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the reliability of digital infrastructure with clients who are hesitant about online payments."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ डिजिटल बुनियादी ढांचे की विश्वसनीयता पर चर्चा करने के लिए करें जो ऑनलाइन भुगतान को लेकर आशंकित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

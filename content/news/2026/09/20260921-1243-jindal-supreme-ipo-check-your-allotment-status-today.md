@@ -33,10 +33,6 @@ action_command_hi:  "अपना अलॉटमेंट स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The Jindal Supreme IPO allotment is out today. If you applied, please check your status and let me know if you need help with the next steps."
-advisor_talking_point_hi: "Jindal Supreme IPO का अलॉटमेंट आज आ गया है। यदि आपने आवेदन किया था, तो कृपया अपना स्टेटस चेक करें और मुझे बताएं कि क्या आपको अगले कदमों के लिए मदद चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss portfolio rebalancing if the client receives a significant listing gain."
-advisor_opportunity_hi:   "यदि क्लाइंट को बड़ा लिस्टिंग गेन मिलता है, तो इसका उपयोग पोर्टफोलियो को रीबैलेंस करने पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

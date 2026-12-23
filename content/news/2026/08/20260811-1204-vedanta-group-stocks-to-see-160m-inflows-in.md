@@ -33,10 +33,6 @@ action_command_hi:  "रीबैलेंसिंग की तारीख �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The upcoming Nifty rejig will likely bring passive inflows into Vedanta entities. It's a technical event that might cause short-term price movement."
-advisor_talking_point_hi: "आने वाला Nifty रीजिग संभवतः Vedanta की कंपनियों में पैसिव इनफ्लो लाएगा। यह एक तकनीकी घटना है जिससे शॉर्ट-टर्म में कीमतों में हलचल हो सकती है।"
-advisor_opportunity_en:   "Use this to educate clients on how passive index funds impact stock prices during rebalancing events."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि रीबैलेंसिंग के दौरान पैसिव इंडेक्स फंड्स स्टॉक की कीमतों को कैसे प्रभावित करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "नए शेयरों के लिए पात्र 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that HEG has set September 7 as the record date for its demerger. If you hold this stock, you will receive shares in the new entity in a 1:1 ratio."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि HEG ने अपने डीमर्जर के लिए 7 सितंबर को रिकॉर्ड डेट तय की है। यदि आपके पास यह स्टॉक है, तो आपको नई इकाई में 1:1 के अनुपात में शेयर प्राप्त होंगे।"
-advisor_opportunity_en:   "Use this as an opportunity to review the client's exposure to the graphite sector and assess if the new entity aligns with their long-term goals."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के ग्रेफाइट सेक्टर में एक्सपोजर की समीक्षा करने और यह आकलन करने के लिए करें कि क्या नई इकाई उनके दीर्घकालिक लक्ष्यों के अनुरूप है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

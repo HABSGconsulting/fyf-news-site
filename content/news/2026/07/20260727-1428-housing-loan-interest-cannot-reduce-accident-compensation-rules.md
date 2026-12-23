@@ -32,10 +32,6 @@ action_command_hi:  "यदि आप इसी तरह के किसी �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share a recent legal update regarding accident compensation. If you or anyone you know is navigating such a claim, this Bombay HC ruling is a crucial precedent to keep in mind."
-advisor_talking_point_hi: "मैं दुर्घटना मुआवजे से संबंधित एक हालिया कानूनी अपडेट साझा करना चाहता था। यदि आप या आपका कोई परिचित ऐसे किसी दावे से गुजर रहा है, तो बॉम्बे HC का यह फैसला ध्यान में रखने के लिए एक महत्वपूर्ण मिसाल है।"
-advisor_opportunity_en:   "Use this to demonstrate comprehensive financial awareness and provide value-add advice to clients beyond just investments."
-advisor_opportunity_hi:   "इसका उपयोग व्यापक वित्तीय जागरूकता प्रदर्शित करने और क्लाइंट्स को केवल निवेश से परे मूल्य-वर्धित सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

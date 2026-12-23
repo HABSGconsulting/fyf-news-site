@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The recent Gujarat HC ruling on PMS taxation is a positive development for your portfolio, clarifying that returns should be treated as capital gains."
-advisor_talking_point_hi: "PMS कराधान पर हालिया गुजरात उच्च न्यायालय का फैसला आपके पोर्टफोलियो के लिए एक सकारात्मक विकास है, जो यह स्पष्ट करता है कि रिटर्न को कैपिटल गेन्स के रूप में माना जाना चाहिए।"
-advisor_opportunity_en:   "Use this to discuss tax-efficient investment structures with HNI clients and review their current portfolio tax efficiency."
-advisor_opportunity_hi:   "इसका उपयोग HNI ग्राहकों के साथ टैक्स-कुशल निवेश संरचनाओं पर चर्चा करने और उनके वर्तमान पोर्टफोलियो की टैक्स दक्षता की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपनी ITR स्थिति की जांच क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that September 1 brings several administrative updates including tax deadlines and KYC requirements. Please ensure your records are current to avoid any last-minute banking or tax issues."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि 1 सितंबर से टैक्स डेडलाइन और KYC जैसे कई प्रशासनिक बदलाव हो रहे हैं। कृपया सुनिश्चित करें कि आपके रिकॉर्ड अपडेटेड हैं ताकि बैंकिंग या टैक्स संबंधी कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'financial health check' for your clients, ensuring their KYC and tax filings are in order."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ 'फाइनेंशियल हेल्थ चेक' करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके KYC और टैक्स फाइलिंग सही हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

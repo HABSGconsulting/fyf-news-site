@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंक खाते का बैले�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that the Ladli Behna Yojana installment is expected shortly. Please ensure your bank account is active to receive the transfer."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि लाडली बहना योजना की किस्त जल्द ही आने वाली है। कृपया सुनिश्चित करें कि आपका बैंक खाता सक्रिय है ताकि आप यह राशि प्राप्त कर सकें।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of maintaining an active, KYC-compliant bank account for all government benefit transfers."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को सरकारी लाभ प्राप्त करने के लिए सक्रिय और KYC-अनुपालन वाले बैंक खाते के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

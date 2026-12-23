@@ -33,10 +33,6 @@ action_command_hi:  "SEBI की वेबसाइट पर ड्राफ्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is working on simplifying the rulebook for exchanges. It is a positive step toward reducing compliance friction for all market participants."
-advisor_talking_point_hi: "SEBI एक्सचेंजों के लिए नियम पुस्तिका को सरल बनाने पर काम कर रहा है। यह सभी मार्केट पार्टिसिपेंट्स के लिए कंप्लायंस के बोझ को कम करने की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Reach out to your corporate or HNI clients to discuss how these regulatory changes might improve their operational efficiency."
-advisor_opportunity_hi:   "अपने कॉर्पोरेट या HNI क्लाइंट्स से संपर्क करें और चर्चा करें कि ये रेगुलेटरी बदलाव उनकी ऑपरेशनल एफिशिएंसी को कैसे बेहतर बना सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

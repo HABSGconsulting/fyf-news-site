@@ -35,10 +35,6 @@ action_command_hi:  "अपने ब्रोकर या RTA पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI has made nomination mandatory for all demat and mutual fund folios by September 1. Please ensure your records are updated to avoid any unnecessary account freezing."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि SEBI ने सभी demat और mutual fund फोलियो के लिए 1 सितंबर तक नॉमिनेशन अनिवार्य कर दिया है। कृपया सुनिश्चित करें कि आपके रिकॉर्ड अपडेटेड हैं ताकि अकाउंट फ्रीज होने जैसी कोई समस्या न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios and ensure KYC is current across all platforms."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट के पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि सभी प्लेटफॉर्म पर उनका KYC अपडेटेड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

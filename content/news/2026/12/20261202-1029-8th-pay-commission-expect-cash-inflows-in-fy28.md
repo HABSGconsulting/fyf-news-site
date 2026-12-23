@@ -33,10 +33,6 @@ action_command_hi:  "इन संभावित कैश इनफ्लो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the projected 8th Pay Commission arrears timeline. It is a good time to start planning how to deploy these future inflows toward your long-term wealth goals."
-advisor_talking_point_hi: "मैं आपको 8th Pay Commission के एरियर के संभावित समय के बारे में बताना चाहता था। यह एक अच्छा समय है कि हम योजना बनाएं कि इन भविष्य के फंड्स का उपयोग आपके दीर्घकालिक निवेश लक्ष्यों के लिए कैसे किया जाए।"
-advisor_opportunity_en:   "Use this news to initiate a 'future cash flow' planning session with government employee clients to optimize their debt-to-investment ratio."
-advisor_opportunity_hi:   "इस खबर का उपयोग सरकारी कर्मचारी क्लाइंट्स के साथ 'फ्यूचर कैश फ्लो' प्लानिंग सेशन शुरू करने के लिए करें, ताकि उनके कर्ज और निवेश के अनुपात को बेहतर बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

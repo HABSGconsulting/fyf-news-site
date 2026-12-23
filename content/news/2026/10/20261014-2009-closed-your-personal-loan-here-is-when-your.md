@@ -34,10 +34,6 @@ action_command_hi:  "45 दिनों के बाद अपना क्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that if you've recently closed a loan, your credit score won't change immediately. It usually takes about 45 days for the bureaus to update their records."
-advisor_talking_point_hi: "मैं यह स्पष्ट करना चाहता था कि यदि आपने हाल ही में अपना लोन बंद किया है, तो आपका क्रेडिट स्कोर तुरंत नहीं बदलेगा। ब्यूरो को रिकॉर्ड अपडेट करने में आमतौर पर 45 दिन का समय लगता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a free credit report review for clients, helping them plan for future credit needs or home loan applications."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ जुड़ने के एक अवसर के रूप में उपयोग करें। आप उन्हें फ्री क्रेडिट रिपोर्ट रिव्यू ऑफर कर सकते हैं, जिससे उन्हें भविष्य के लोन या होम लोन की प्लानिंग में मदद मिलेगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

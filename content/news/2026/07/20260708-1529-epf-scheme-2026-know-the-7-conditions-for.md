@@ -33,10 +33,6 @@ action_command_hi:  "अपने वर्तमान EPF स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the updated EPF withdrawal rules under the 2026 scheme, which clarify exactly when you can access your full corpus. It is a good time to ensure your retirement planning remains robust under these new guidelines."
-advisor_talking_point_hi: "मैं आपको 2026 स्कीम के तहत अपडेटेड EPF निकासी नियमों के बारे में बताना चाहता था, जो स्पष्ट करते हैं कि आप अपना पूरा कॉर्पस कब निकाल सकते हैं। यह सुनिश्चित करने का अच्छा समय है कि आपकी सेवानिवृत्ति योजना इन नए दिशानिर्देशों के तहत मजबूत बनी रहे।"
-advisor_opportunity_en:   "Use this update to initiate a comprehensive retirement planning review with your salaried clients to ensure their liquidity needs are met."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने वेतनभोगी ग्राहकों के साथ व्यापक सेवानिवृत्ति योजना समीक्षा शुरू करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनकी नकदी की जरूरतें पूरी हों।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

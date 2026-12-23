@@ -33,10 +33,6 @@ action_command_hi:  "यदि कोई एजेंट इन नियमो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share these updated RBI guidelines regarding loan recovery. Please reach out if you ever face unprofessional conduct from any collection agency."
-advisor_talking_point_hi: "मैं आपके साथ लोन रिकवरी से जुड़े RBI के नए दिशा-निर्देश साझा करना चाहता था। यदि आपको कभी किसी कलेक्शन एजेंसी से अनुचित व्यवहार का सामना करना पड़े, तो कृपया मुझे तुरंत सूचित करें।"
-advisor_opportunity_en:   "Use this to build trust with clients who have high debt loads by demonstrating you are looking out for their financial well-being."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ विश्वास बनाने के लिए करें जिन पर अधिक कर्ज है, यह दिखाकर कि आप उनकी वित्तीय सुरक्षा के प्रति जागरूक हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

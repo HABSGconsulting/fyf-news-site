@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप अपना क्रेडिट स्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that SBI has launched an FD-backed credit card on YONO, which is a great tool for clients looking to build their credit history safely."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SBI ने YONO पर FD-बैक्ड क्रेडिट कार्ड लॉन्च किया है, जो उन ग्राहकों के लिए एक बेहतरीन विकल्प है जो सुरक्षित तरीके से अपना क्रेडिट स्कोर बनाना चाहते हैं।"
-advisor_opportunity_en:   "Use this to advise younger clients or those with no credit history on how to build a score without the risk of high-interest unsecured debt."
-advisor_opportunity_hi:   "इसका उपयोग युवा ग्राहकों या उन लोगों को सलाह देने के लिए करें जिनका क्रेडिट स्कोर नहीं है, ताकि वे बिना किसी जोखिम के अपना क्रेडिट स्कोर बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

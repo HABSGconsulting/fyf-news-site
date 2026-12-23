@@ -33,10 +33,6 @@ action_command_hi:  "अपनी रेजिडेंट वेलफेयर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you own property in UP, please note the new RERA rules regarding IFMS. It's a good time to ensure your society is compliant to protect your maintenance corpus."
-advisor_talking_point_hi: "यदि आप UP में प्रॉपर्टी के मालिक हैं, तो कृपया IFMS के संबंध में नए RERA नियमों पर ध्यान दें। यह सुनिश्चित करने का अच्छा समय है कि आपकी सोसाइटी इन नियमों का पालन कर रही है ताकि आपका मेंटेनेंस कॉर्पस सुरक्षित रहे।"
-advisor_opportunity_en:   "Use this to reach out to real estate-heavy clients in the NCR region, positioning yourself as a proactive advisor who tracks regulatory updates."
-advisor_opportunity_hi:   "इसका उपयोग NCR क्षेत्र में रियल एस्टेट में अधिक निवेश करने वाले ग्राहकों तक पहुंचने के लिए करें, और खुद को एक ऐसे सक्रिय सलाहकार के रूप में पेश करें जो नियामक अपडेट पर नज़र रखता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

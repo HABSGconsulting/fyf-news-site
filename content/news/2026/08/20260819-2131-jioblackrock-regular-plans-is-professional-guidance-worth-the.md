@@ -34,10 +34,6 @@ action_command_hi:  "पर्सनलाइज्ड फाइनेंशि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that JioBlackRock is launching regular plans. If you value ongoing portfolio monitoring and goal-based advice, the slightly higher expense ratio is a trade-off for professional oversight."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि JioBlackRock अपने रेगुलर प्लान्स लॉन्च कर रहा है। यदि आप निरंतर पोर्टफोलियो मॉनिटरिंग और लक्ष्य-आधारित सलाह को महत्व देते हैं, तो प्रोफेशनल देखरेख के लिए थोड़ा अधिक expense ratio एक उचित विकल्प हो सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to explain the value of your advisory services to clients who are confused by the direct vs. regular plan debate."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स को अपनी एडवाइजरी सर्विसेज की वैल्यू समझाने के अवसर के रूप में उपयोग करें जो direct बनाम रेगुलर प्लान के बीच उलझन में हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

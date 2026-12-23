@@ -34,10 +34,6 @@ action_command_hi:  "ITR फाइल करने से पहले हमे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check your AIS/TIS before we file your ITR, as even small omissions like bank interest can trigger unnecessary notices."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि ITR फाइल करने से पहले अपना AIS/TIS जरूर चेक कर लें, क्योंकि बैंक ब्याज जैसी छोटी चूक भी अनावश्यक नोटिस का कारण बन सकती है।"
-advisor_opportunity_en:   "Offer a comprehensive tax-filing review service to clients to ensure all interest income is captured, positioning yourself as a value-add partner."
-advisor_opportunity_hi:   "क्लाइंट्स को व्यापक टैक्स-फाइलिंग समीक्षा सेवा प्रदान करें ताकि यह सुनिश्चित हो सके कि सभी ब्याज आय दर्ज की गई है, और खुद को एक भरोसेमंद सलाहकार के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

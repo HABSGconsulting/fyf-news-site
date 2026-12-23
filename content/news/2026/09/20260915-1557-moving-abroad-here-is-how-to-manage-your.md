@@ -33,10 +33,6 @@ action_command_hi:  "अपनी रेजिडेंसी स्टेटस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are planning to move abroad, we need to review your Indian investment accounts to ensure compliance. Let's schedule a call to update your KYC and tax status."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि यदि आप विदेश जाने की योजना बना रहे हैं, तो हमें अनुपालन सुनिश्चित करने के लिए आपके भारतीय निवेश खातों की समीक्षा करनी होगी। आइए अपना KYC और टैक्स स्टेटस अपडेट करने के लिए एक कॉल शेड्यूल करें।"
-advisor_opportunity_en:   "Use this as a trigger to offer NRI-specific portfolio restructuring services to clients planning to relocate."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों को NRI-विशिष्ट पोर्टफोलियो पुनर्गठन सेवाएं प्रदान करने के लिए करें जो विदेश जाने की योजना बना रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

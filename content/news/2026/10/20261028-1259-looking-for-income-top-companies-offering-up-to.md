@@ -33,10 +33,6 @@ action_command_hi:  "देखें कि क्या आपके पोर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share some data on high dividend-yielding stocks. If you are looking to boost your passive income, we can evaluate if these fit your portfolio strategy."
-advisor_talking_point_hi: "मैं हाई डिविडेंड यील्ड वाले स्टॉक्स पर कुछ डेटा साझा करना चाहता था। यदि आप अपनी पैसिव इनकम बढ़ाना चाहते हैं, तो हम मूल्यांकन कर सकते हैं कि क्या ये आपकी पोर्टफोलियो रणनीति में फिट बैठते हैं।"
-advisor_opportunity_en:   "Pitch dividend-focused portfolios to retired clients who need regular income but want to maintain equity exposure."
-advisor_opportunity_hi:   "रिटायर्ड क्लाइंट्स को डिविडेंड-केंद्रित पोर्टफोलियो का सुझाव दें, जिन्हें नियमित इनकम की आवश्यकता है लेकिन वे इक्विटी एक्सपोजर बनाए रखना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

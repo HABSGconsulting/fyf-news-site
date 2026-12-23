@@ -35,10 +35,6 @@ action_command_hi:  "IPO की समय-सीमा पर नजर रख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the NSE has officially filed for its IPO. This is a landmark event for the Indian markets, and we should keep an eye on the valuation as the process moves forward."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि NSE ने आधिकारिक तौर पर अपने IPO के लिए फाइल कर दिया है। यह भारतीय बाजारों के लिए एक ऐतिहासिक घटना है, और जैसे-जैसे प्रक्रिया आगे बढ़ेगी, हमें इसके वैल्यूएशन पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients about the maturity of the Indian financial ecosystem and potential IPO allocation strategies."
-advisor_opportunity_hi:   "इसे भारतीय वित्तीय इकोसिस्टम की परिपक्वता और संभावित IPO एलोकेशन रणनीतियों के बारे में क्लाइंट्स के साथ बातचीत शुरू करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

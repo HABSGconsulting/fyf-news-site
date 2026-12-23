@@ -34,10 +34,6 @@ action_command_hi:  "सभी इनवॉइस का विस्तृत �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that tax compliance for international freelance income is under closer scrutiny. Ensure your ITR reflects the correct conversion rates and DTAA claims."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि अंतरराष्ट्रीय फ्रीलांस आय पर टैक्स नियमों का पालन करना बहुत जरूरी है। सुनिश्चित करें कि आपका ITR सही कन्वर्जन रेट और DTAA दावों के साथ फाइल हो।"
-advisor_opportunity_en:   "Use this to offer tax-filing advisory services to your high-earning freelance clients who struggle with cross-border tax complexities."
-advisor_opportunity_hi:   "इसका उपयोग उन फ्रीलांसर क्लाइंट्स को टैक्स फाइलिंग सलाह देने के लिए करें जो अंतरराष्ट्रीय टैक्स जटिलताओं से जूझ रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

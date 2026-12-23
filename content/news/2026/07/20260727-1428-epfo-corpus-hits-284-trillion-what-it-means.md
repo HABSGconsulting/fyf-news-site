@@ -33,10 +33,6 @@ action_command_hi:  "अपनी रिटायरमेंट योजना
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that while EPFO is growing, reliance solely on it for retirement may be risky given the yield challenges mentioned in the latest report. Let's discuss diversifying your retirement corpus."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO का फंड बढ़ रहा है, लेकिन हालिया रिपोर्ट में रिटर्न को लेकर जो चुनौतियां बताई गई हैं, उसे देखते हुए सिर्फ उस पर निर्भर रहना जोखिम भरा हो सकता है। आइए अपने रिटायरमेंट पोर्टफोलियो में विविधता लाने पर चर्चा करें।"
-advisor_opportunity_en:   "Use this as a trigger to conduct a 'Retirement Gap Analysis' for your salaried clients and pitch NPS or long-term equity mutual funds."
-advisor_opportunity_hi:   "इसे अपने वेतनभोगी क्लाइंट्स के लिए 'रिटायरमेंट गैप एनालिसिस' करने और उन्हें NPS या लॉन्ग-टर्म इक्विटी म्यूचुअल फंड्स का सुझाव देने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

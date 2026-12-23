@@ -32,10 +32,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that Dearness Allowance is fully taxable, so please ensure it is correctly captured in your tax filings to avoid any scrutiny."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता था कि Dearness Allowance पूरी तरह से taxable है, इसलिए कृपया सुनिश्चित करें कि इसे आपके tax filings में सही ढंग से दर्ज किया गया है ताकि किसी भी जांच से बचा जा सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a comprehensive ITR review service for your salaried clients."
-advisor_opportunity_hi:   "इसे अपने salaried clients के लिए एक व्यापक ITR समीक्षा सेवा प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

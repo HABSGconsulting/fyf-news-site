@@ -35,10 +35,6 @@ action_command_hi:  "अपने सभी वित्तीय और ईम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the recent rise in digital fraud, I strongly recommend reviewing your account security and ensuring 2FA is active on all platforms."
-advisor_talking_point_hi: "डिजिटल फ्रॉड में हालिया बढ़ोतरी को देखते हुए, मैं आपको सलाह देता हूँ कि आप अपने अकाउंट की सुरक्षा की जांच करें और सुनिश्चित करें कि सभी प्लेटफॉर्म्स पर 2FA एक्टिव है।"
-advisor_opportunity_en:   "Position yourself as a trusted advisor by hosting a quick webinar or sending a guide on digital security for your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के लिए डिजिटल सुरक्षा पर एक वेबिनार आयोजित करके या गाइड भेजकर खुद को एक भरोसेमंद सलाहकार के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

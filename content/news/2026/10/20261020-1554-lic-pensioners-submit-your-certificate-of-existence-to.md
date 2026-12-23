@@ -32,10 +32,6 @@ action_command_hi:  "अपनी पेंशन सक्रिय रखन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reminding my senior clients to complete their LIC life certificate submission to ensure there is no disruption in their monthly cash flow."
-advisor_talking_point_hi: "मैं अपने वरिष्ठ क्लाइंट्स को याद दिला रहा हूँ कि वे अपना LIC जीवन प्रमाण पत्र जमा करना पूरा कर लें ताकि उनके मासिक कैश फ्लो में कोई रुकावट न आए।"
-advisor_opportunity_en:   "This is a great touchpoint to check in on your retired clients' overall liquidity and health of their fixed income portfolio."
-advisor_opportunity_hi:   "यह आपके सेवानिवृत्त क्लाइंट्स की कुल लिक्विडिटी और उनके फिक्स्ड इनकम पोर्टफोलियो की स्थिति की जांच करने का एक अच्छा अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी गारंटी दस्ताव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this important note on loan guarantees. It is a significant commitment that can affect your own credit profile, so please consult me before signing any such documents."
-advisor_talking_point_hi: "मैं लोन गारंटी के बारे में यह महत्वपूर्ण जानकारी साझा करना चाहता था। यह एक बड़ी जिम्मेदारी है जो आपके अपने क्रेडिट प्रोफाइल को प्रभावित कर सकती है, इसलिए ऐसे किसी भी दस्तावेज पर हस्ताक्षर करने से पहले कृपया मुझसे सलाह लें।"
-advisor_opportunity_en:   "Use this to initiate a conversation about financial boundaries and credit health with clients who may be over-leveraging their social capital."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ वित्तीय सीमाओं और क्रेडिट स्वास्थ्य के बारे में बातचीत शुरू करने के लिए करें जो अपनी सामाजिक पूंजी का अत्यधिक उपयोग कर रहे हो सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

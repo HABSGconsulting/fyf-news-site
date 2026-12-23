@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Behari Lal Engineering IPO anchor book is now set, signaling institutional interest ahead of the August 12 launch."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Behari Lal Engineering IPO के लिए एंकर बुक अब तैयार है, जो 12 अगस्त को लॉन्च होने से पहले संस्थागत रुचि का संकेत है।"
-advisor_opportunity_en:   "Use this anchor interest to discuss the risk-reward profile of SME IPOs with clients interested in high-growth industrial stocks."
-advisor_opportunity_hi:   "हाई-ग्रोथ इंडस्ट्रियल स्टॉक्स में रुचि रखने वाले क्लाइंट्स के साथ SME IPO के रिस्क-रिवॉर्ड प्रोफाइल पर चर्चा करने के लिए इस एंकर रुचि का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

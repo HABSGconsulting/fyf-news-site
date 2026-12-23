@@ -33,10 +33,6 @@ action_command_hi:  "आज ही रजिस्ट्रार की वे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you applied for the Ardee Industries IPO, keep an eye on your email or bank account for allotment updates today."
-advisor_talking_point_hi: "यदि आपने Ardee Industries IPO के लिए आवेदन किया है, तो आज अलॉटमेंट अपडेट के लिए अपना ईमेल या बैंक अकाउंट चेक करते रहें।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on the risks vs. rewards of IPO flipping."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO फ्लिपिंग के जोखिम और लाभ के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

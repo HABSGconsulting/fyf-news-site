@@ -32,10 +32,6 @@ action_command_hi:  "अपने वर्तमान GST कंप्ला�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the recent GST Council updates regarding registration cancellation. If you have any pending compliance issues, this might simplify your process."
-advisor_talking_point_hi: "मैं रजिस्ट्रेशन कैंसिलेशन के संबंध में हालिया GST काउंसिल अपडेट को रेखांकित करना चाहता हूँ। यदि आपके पास कोई लंबित कंप्लायंस समस्या है, तो यह आपकी प्रक्रिया को सरल बना सकता है।"
-advisor_opportunity_en:   "Use this update to reach out to your business owner clients, offering a compliance health check to ensure they are aligned with the new rules."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने बिजनेस ओनर क्लाइंट्स से संपर्क करने के लिए करें, और उन्हें कंप्लायंस हेल्थ चेक ऑफर करें ताकि यह सुनिश्चित हो सके कि वे नए नियमों के अनुरूप हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

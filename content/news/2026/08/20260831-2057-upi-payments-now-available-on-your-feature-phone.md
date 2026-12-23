@@ -32,10 +32,6 @@ action_command_hi:  "अपने फीचर फोन में जांच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that digital payment access is expanding to feature phones, which is a great step for financial inclusion in your network."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि डिजिटल भुगतान की सुविधा अब फीचर फोन तक पहुँच गई है, जो वित्तीय समावेशन की दिशा में एक अच्छा कदम है।"
-advisor_opportunity_en:   "Use this to educate clients on the safety and ease of digital payments for their household staff or rural business vendors."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को उनके घरेलू कर्मचारियों या ग्रामीण वेंडर्स के लिए डिजिटल भुगतान की सुरक्षा और सुगमता के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

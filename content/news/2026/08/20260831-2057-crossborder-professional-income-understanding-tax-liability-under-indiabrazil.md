@@ -34,10 +34,6 @@ action_command_hi:  "अपनी विशिष्ट DTAA पात्रत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you have cross-border income, please ensure you are aware of the DTAA benefits to avoid double taxation on your professional fees."
-advisor_talking_point_hi: "यदि आपकी अंतर्राष्ट्रीय आय है, तो कृपया सुनिश्चित करें कि आप DTAA लाभों के बारे में जानते हैं ताकि आपकी पेशेवर फीस पर double taxation से बचा जा सके।"
-advisor_opportunity_en:   "Reach out to NRI clients or business owners with global operations to offer a tax-efficiency audit of their cross-border income streams."
-advisor_opportunity_hi:   "NRI क्लाइंट्स या वैश्विक स्तर पर काम करने वाले व्यवसाय मालिकों से संपर्क करें और उनकी अंतर्राष्ट्रीय आय पर टैक्स-एफिशिएंसी ऑडिट की पेशकश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

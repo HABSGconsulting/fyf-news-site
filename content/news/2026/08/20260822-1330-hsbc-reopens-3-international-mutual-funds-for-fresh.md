@@ -33,10 +33,6 @@ action_command_hi:  "इन फिर से खुले फंडों मे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that HSBC has reopened three international funds for fresh SIPs. If you have been looking to add global exposure to your portfolio, this might be a relevant opportunity to discuss."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि HSBC ने तीन इंटरनेशनल फंडों को नए SIP के लिए फिर से खोल दिया है। यदि आप अपने पोर्टफोलियो में ग्लोबल एक्सपोजर जोड़ना चाह रहे हैं, तो चर्चा करने के लिए यह एक प्रासंगिक अवसर हो सकता है।"
-advisor_opportunity_en:   "Use this to re-engage clients interested in geographical diversification and review their current asset allocation."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ फिर से जुड़ने के लिए करें जो भौगोलिक विविधीकरण में रुचि रखते हैं और उनके वर्तमान एसेट एलोकेशन की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

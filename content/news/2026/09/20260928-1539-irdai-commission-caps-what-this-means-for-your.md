@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मौजूदा इंश्योरें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that IRDAI is looking to streamline insurance commissions. This is a positive move for policyholders as it may lead to more transparent and lower-cost products in the future."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि IRDAI इंश्योरेंस कमीशन को व्यवस्थित करने की योजना बना रहा है। यह पॉलिसीधारकों के लिए एक सकारात्मक कदम है क्योंकि इससे भविष्य में अधिक पारदर्शी और कम लागत वाले प्रोडक्ट्स मिल सकते हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to review your clients' insurance portfolios and discuss the value of low-cost, direct-to-customer insurance products."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के इंश्योरेंस पोर्टफोलियो की समीक्षा करने और कम लागत वाले, सीधे ग्राहकों को बेचे जाने वाले इंश्योरेंस प्रोडक्ट्स के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

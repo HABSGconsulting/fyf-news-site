@@ -35,10 +35,6 @@ action_command_hi:  "IT और ऑयल मार्केटिंग जै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The RBI's successful management of $136 billion in inflows is a strong signal of stability for the rupee. This should help in anchoring imported inflation expectations."
-advisor_talking_point_hi: "RBI द्वारा $136 बिलियन के इनफ्लो का सफल प्रबंधन रुपये के लिए स्थिरता का एक मजबूत संकेत है। इससे इंपोर्टेड महंगाई की उम्मीदों को नियंत्रित करने में मदद मिलेगी।"
-advisor_opportunity_en:   "Discuss the implications of a stable currency on hedging strategies for clients with international exposure."
-advisor_opportunity_hi:   "इंटरनेशनल एक्सपोजर वाले क्लाइंट्स के लिए करेंसी स्टेबिलिटी और हेजिंग रणनीतियों के प्रभावों पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

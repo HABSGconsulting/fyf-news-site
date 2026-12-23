@@ -34,10 +34,6 @@ action_command_hi:  "सख्त स्टॉप-लॉस बनाए रख�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the US Fed is signaling further rate hikes. This may lead to short-term volatility in our markets, so let's keep our risk management tight."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि US Fed और रेट हाइक के संकेत दे रहा है। इससे हमारे बाजारों में शॉर्ट-टर्म उतार-चढ़ाव हो सकता है, इसलिए हमें अपना रिस्क मैनेजमेंट मजबूत रखना चाहिए।"
-advisor_opportunity_en:   "Advise clients to rebalance portfolios towards defensive sectors if they are concerned about global volatility."
-advisor_opportunity_hi:   "यदि क्लाइंट्स वैश्विक उतार-चढ़ाव को लेकर चिंतित हैं, तो उन्हें डिफेंसिव सेक्टर की ओर पोर्टफोलियो को रीबैलेंस करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

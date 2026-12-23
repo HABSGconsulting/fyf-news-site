@@ -33,10 +33,6 @@ action_command_hi:  "सब्सक्राइब करने का नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Annu Projects IPO is currently open. With a 34% subscription rate and zero GMP, it is important to evaluate the fundamentals rather than chasing listing gains."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Annu Projects का IPO अभी खुला है। 34% सब्सक्रिप्शन दर और शून्य GMP के साथ, लिस्टिंग गेन्स के पीछे भागने के बजाय फंडामेंटल्स का मूल्यांकन करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this to guide clients on how to read IPO documents and assess the risk-reward ratio of small-cap public issues."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को IPO दस्तावेजों को पढ़ने और स्मॉल-कैप पब्लिक इश्यू के जोखिम-इनाम अनुपात का आकलन करने के तरीके पर मार्गदर्शन देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

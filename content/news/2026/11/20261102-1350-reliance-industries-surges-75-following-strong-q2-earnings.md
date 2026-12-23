@@ -33,10 +33,6 @@ action_command_hi:  "अपने portfolio में large-cap शेयरो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Reliance's strong Q2 earnings have triggered a significant rally. It is a good time to check if your portfolio's large-cap weightage has drifted due to this move."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Reliance के शानदार Q2 नतीजों के कारण शेयर में अच्छी तेजी आई है। यह देखने का सही समय है कि क्या इस उछाल के कारण आपके portfolio में large-cap का हिस्सा बढ़ गया है।"
-advisor_opportunity_en:   "Use this momentum to rebalance client portfolios that have become overweight on Reliance or the energy sector."
-advisor_opportunity_hi:   "इस तेजी का उपयोग उन clients के portfolio को rebalance करने के लिए करें जिनका Reliance या energy sector में exposure बहुत अधिक हो गया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

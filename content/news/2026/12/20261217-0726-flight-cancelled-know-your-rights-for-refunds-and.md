@@ -33,10 +33,6 @@ action_command_hi:  "रीबुकिंग विकल्पों के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on travel rights in case you or your family are facing travel disruptions due to the recent airline outages. It is important to know that you are entitled to specific protections under DGCA guidelines."
-advisor_talking_point_hi: "मैं यह जानकारी आपके साथ साझा करना चाहता था कि यदि आप या आपका परिवार हालिया एयरलाइन व्यवधानों के कारण यात्रा में परेशानी का सामना कर रहे हैं, तो DGCA के नियमों के तहत आपके क्या अधिकार हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of comprehensive travel insurance and emergency fund planning for travel-related contingencies."
-advisor_opportunity_hi:   "इसे यात्रा से संबंधित आकस्मिकताओं के लिए comprehensive travel insurance और emergency fund प्लानिंग के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

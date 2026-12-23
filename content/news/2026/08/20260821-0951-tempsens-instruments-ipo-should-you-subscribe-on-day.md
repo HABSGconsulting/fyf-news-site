@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने का निर्णय ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Tempsens Instruments IPO. While the subscription numbers look strong, please ensure it aligns with your risk appetite before applying."
-advisor_talking_point_hi: "मैं आपको Tempsens Instruments IPO के बारे में सूचित करना चाहता हूँ। हालाँकि सब्सक्रिप्शन के आंकड़े मजबूत दिख रहे हैं, लेकिन आवेदन करने से पहले सुनिश्चित करें कि यह आपके रिस्क लेने की क्षमता के अनुरूप है।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between grey market premiums and fundamental value."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को ग्रे मार्केट प्रीमियम और फंडामेंटल वैल्यू के बीच के अंतर को समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

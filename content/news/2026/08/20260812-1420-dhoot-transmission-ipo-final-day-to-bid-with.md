@@ -34,10 +34,6 @@ action_command_hi:  "सब्सक्रिप्शन विंडो बं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Dhoot Transmission IPO closes today. With a 29% GMP, it is seeing strong interest, but ensure it aligns with your risk appetite."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Dhoot Transmission IPO आज बंद हो रहा है। 29% GMP के साथ इसमें काफी रुचि देखी जा रही है, लेकिन सुनिश्चित करें कि यह आपके रिस्क प्रोफाइल के अनुरूप हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's IPO allocation strategy and overall equity exposure."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की IPO एलोकेशन रणनीति और कुल इक्विटी एक्सपोजर पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

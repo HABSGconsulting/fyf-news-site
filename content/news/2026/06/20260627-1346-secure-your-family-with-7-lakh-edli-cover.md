@@ -33,10 +33,6 @@ action_command_hi:  "अपने UAN पोर्टल पर लॉग इन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you to check your EPFO nomination status. It ensures your family can access the ₹7 lakh EDLI insurance benefit without any administrative delays."
-advisor_talking_point_hi: "मैं आपको अपने EPFO नॉमिनेशन स्टेटस को चेक करने की याद दिलाना चाहता था। यह सुनिश्चित करता है कि आपके परिवार को बिना किसी परेशानी के ₹7 लाख का EDLI बीमा लाभ मिल सके।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall insurance and estate planning, ensuring their nominations are aligned across all financial assets."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की ओवरऑल इंश्योरेंस और एस्टेट प्लानिंग की समीक्षा करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके सभी फाइनेंशियल एसेट्स में नॉमिनेशन सही हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

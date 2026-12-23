@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Liqvd Digital India SME IPO is opening next week. Please review the risks associated with SME listings before considering any application."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Liqvd Digital India का SME IPO अगले सप्ताह खुल रहा है। किसी भी आवेदन पर विचार करने से पहले कृपया SME लिस्टिंग से जुड़े जोखिमों को समझ लें।"
-advisor_opportunity_en:   "Use this to educate clients on the higher risk-reward profile of SME IPOs compared to mainboard issues."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को मेनबोर्ड इश्यू की तुलना में SME IPO के उच्च जोखिम-इनाम प्रोफाइल के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

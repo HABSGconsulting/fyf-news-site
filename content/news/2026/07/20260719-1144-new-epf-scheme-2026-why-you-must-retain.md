@@ -33,10 +33,6 @@ action_command_hi:  "अपनी इमरजेंसी फंड प्ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the upcoming changes to the EPF withdrawal rules. It is important we review your retirement corpus strategy to ensure you have sufficient liquidity outside of your PF account."
-advisor_talking_point_hi: "मैं आपको EPF निकासी नियमों में होने वाले आगामी बदलावों के बारे में सचेत करना चाहता था। यह महत्वपूर्ण है कि हम आपकी रिटायरमेंट कॉर्पस रणनीति की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपके पास PF अकाउंट के बाहर पर्याप्त लिक्विडिटी मौजूद हो।"
-advisor_opportunity_en:   "This is a perfect trigger to discuss building a separate liquid emergency fund or a diversified investment portfolio to reduce reliance on EPF."
-advisor_opportunity_hi:   "यह एक अलग लिक्विड इमरजेंसी फंड बनाने या EPF पर निर्भरता कम करने के लिए एक डायवर्सिफाइड इन्वेस्टमेंट पोर्टफोलियो पर चर्चा करने का एक बेहतरीन मौका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

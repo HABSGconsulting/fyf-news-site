@@ -33,10 +33,6 @@ action_command_hi:  "दशहरा 2026 के लिए अपने खर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our Sikkim-based clients regarding the 2% DA hike. Let's discuss how to best allocate these upcoming arrears into your investment portfolio."
-advisor_talking_point_hi: "सिक्किम स्थित हमारे ग्राहकों के लिए 2% DA बढ़ोतरी को लेकर अच्छी खबर है। आइए चर्चा करें कि इन आने वाले एरियर को आपके निवेश पोर्टफोलियो में कैसे बेहतर तरीके से लगाया जाए।"
-advisor_opportunity_en:   "Reach out to your Sikkim-based salaried clients to suggest systematic investment of their arrears into high-yield debt or equity funds."
-advisor_opportunity_hi:   "अपने सिक्किम स्थित वेतनभोगी ग्राहकों से संपर्क करें और उन्हें अपने एरियर को हाई-यील्ड डेट या इक्विटी फंड में व्यवस्थित रूप से निवेश करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "EPFO पोर्टल पर लॉग इन करक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are moving to self-employment, your EPF account needs attention to ensure it stays active and continues to earn interest. Let's review your retirement strategy to account for this transition."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप अपना काम शुरू कर रहे हैं, तो अपने EPF खाते पर ध्यान दें ताकि वह सक्रिय रहे और उस पर ब्याज मिलता रहे। आइए इस बदलाव के अनुसार आपकी रिटायरमेंट रणनीति की समीक्षा करें।"
-advisor_opportunity_en:   "Use this as a trigger to discuss comprehensive retirement planning with clients moving into business, highlighting the need for private pension alternatives like NPS."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ रिटायरमेंट प्लानिंग पर चर्चा करने के अवसर के रूप में उपयोग करें जो अपना व्यवसाय शुरू कर रहे हैं, और उन्हें NPS जैसे निजी पेंशन विकल्पों के महत्व के बारे में बताएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

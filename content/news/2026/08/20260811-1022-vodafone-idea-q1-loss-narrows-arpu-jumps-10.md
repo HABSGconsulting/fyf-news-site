@@ -34,10 +34,6 @@ action_command_hi:  "कंपनी के बेहतर ऑपरेशन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Vodafone Idea's latest results show improved operational metrics. Let's discuss if this changes your outlook on your telecom holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Vodafone Idea के नवीनतम परिणाम बेहतर ऑपरेशनल मेट्रिक्स दिखाते हैं। आइए चर्चा करें कि क्या इससे टेलीकॉम होल्डिंग्स पर आपका नजरिया बदलता है।"
-advisor_opportunity_en:   "Use this as a case study to discuss the importance of monitoring ARPU and EBITDA margins in turnaround stock stories."
-advisor_opportunity_hi:   "टर्नअराउंड स्टॉक कहानियों में ARPU और EBITDA मार्जिन की निगरानी के महत्व पर चर्चा करने के लिए इसे एक केस स्टडी के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

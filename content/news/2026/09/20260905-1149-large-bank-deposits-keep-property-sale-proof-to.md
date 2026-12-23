@@ -33,10 +33,6 @@ action_command_hi:  "सभी हाई-वैल्यू ट्रांज�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of documenting all high-value inflows. A simple audit trail can save you from unnecessary tax litigation."
-advisor_talking_point_hi: "मैं सभी हाई-वैल्यू इनफ्लो को डॉक्यूमेंट करने के महत्व पर जोर देना चाहता था। एक साधारण ऑडिट ट्रेल आपको अनावश्यक टैक्स लिटिगेशन से बचा सकता है।"
-advisor_opportunity_en:   "Advise clients to share all major financial transactions with you during the tax planning phase to ensure compliance."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि वे टैक्स प्लानिंग के दौरान सभी बड़े फाइनेंशियल ट्रांजेक्शन आपके साथ साझा करें ताकि कंप्लायंस सुनिश्चित हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

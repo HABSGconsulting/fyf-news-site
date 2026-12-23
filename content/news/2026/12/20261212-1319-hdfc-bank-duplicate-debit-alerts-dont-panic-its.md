@@ -34,10 +34,6 @@ action_command_hi:  "अपने नेट बैंकिंग पोर्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent news about HDFC Bank's duplicate debit alerts. Please rest assured that this is purely a technical glitch and your funds remain safe."
-advisor_talking_point_hi: "मैं आपको HDFC Bank के हालिया डुप्लीकेट डेबिट अलर्ट्स के बारे में बताना चाहता था। कृपया निश्चिंत रहें, यह केवल एक तकनीकी खराबी है और आपका पैसा पूरी तरह सुरक्षित है।"
-advisor_opportunity_en:   "Use this as an opportunity to remind clients about the importance of regularly monitoring their bank statements and maintaining digital hygiene."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स को नियमित रूप से अपना बैंक स्टेटमेंट चेक करने और डिजिटल सुरक्षा के प्रति जागरूक करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

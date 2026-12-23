@@ -33,10 +33,6 @@ action_command_hi:  "सिस्टम के बहाल होने की 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that EPFO services are currently down for system migration. If you were planning any PF withdrawals, please hold off for a few days until the portal is back online."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि सिस्टम माइग्रेशन के कारण EPFO सेवाएं अभी बंद हैं। यदि आप PF निकासी की योजना बना रहे थे, तो कृपया पोर्टल के वापस ऑनलाइन होने तक कुछ दिन प्रतीक्षा करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to check if your clients have updated their KYC or nomination details on the EPFO portal to ensure future liquidity."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और अपने क्लाइंट्स से पूछें कि क्या उन्होंने भविष्य में तरलता सुनिश्चित करने के लिए EPFO पोर्टल पर अपना KYC या नॉमिनेशन अपडेट किया है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "सभी प्रॉपर्टी भुगतान �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that underscores why maintaining clear payment trails for property is vital. Please ensure your family's property documents and funding sources are well-documented to avoid any tax scrutiny."
-advisor_talking_point_hi: "मैं एक हालिया ITAT फैसले की ओर आपका ध्यान आकर्षित करना चाहता हूँ, जो बताता है कि प्रॉपर्टी के लिए भुगतान का स्पष्ट रिकॉर्ड रखना क्यों जरूरी है। कृपया सुनिश्चित करें कि आपके परिवार की प्रॉपर्टी के दस्तावेज और फंडिंग के स्रोत पूरी तरह से स्पष्ट हैं ताकि भविष्य में कोई टैक्स जांच न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' estate planning and ensure their property documentation is audit-ready."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स की एस्टेट प्लानिंग की समीक्षा करने और यह सुनिश्चित करने के अवसर के रूप में उपयोग करें कि उनके प्रॉपर्टी दस्तावेज ऑडिट के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

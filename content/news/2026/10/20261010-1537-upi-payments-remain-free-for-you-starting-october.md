@@ -33,10 +33,6 @@ action_command_hi:  "बिना किसी अतिरिक्त प्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update: UPI remains free for consumers despite new merchant fee rules effective October 15. No action is needed on your end."
-advisor_talking_point_hi: "एक छोटी अपडेट: 15 अक्टूबर से मर्चेंट फीस के नए नियम लागू होने के बावजूद, ग्राहकों के लिए UPI फ्री रहेगा। आपको कुछ करने की आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this to build trust with business owner clients by clarifying their compliance requirements regarding the new MDR."
-advisor_opportunity_hi:   "इसका उपयोग अपने बिजनेस ओनर क्लाइंट्स के साथ विश्वास बनाने के लिए करें और उन्हें नए MDR नियमों के तहत अपनी कंप्लायंस जरूरतों के बारे में स्पष्ट करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

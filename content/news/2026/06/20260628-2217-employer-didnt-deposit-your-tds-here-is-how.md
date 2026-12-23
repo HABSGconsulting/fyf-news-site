@@ -33,10 +33,6 @@ action_command_hi:  "अपने Income Tax पोर्टल पर लॉग
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent ITAT ruling regarding TDS defaults. It is a good practice to periodically check your Form 26AS to ensure your employer is depositing the TDS they deduct from your salary."
-advisor_talking_point_hi: "मैं आपको TDS डिफॉल्ट से जुड़े हालिया ITAT फैसले के बारे में बताना चाहता था। यह सुनिश्चित करने के लिए कि आपका एम्प्लॉयर आपकी सैलरी से काटा गया TDS सही ढंग से जमा कर रहा है, समय-समय पर अपना Form 26AS चेक करना एक अच्छी आदत है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a 'Tax Health Check' service for your clients, helping them reconcile their Form 26AS with their salary slips."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के लिए 'टैक्स हेल्थ चेक' सर्विस देने के एक अवसर के रूप में उपयोग करें, जिससे उन्हें अपने Form 26AS और सैलरी स्लिप का मिलान करने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

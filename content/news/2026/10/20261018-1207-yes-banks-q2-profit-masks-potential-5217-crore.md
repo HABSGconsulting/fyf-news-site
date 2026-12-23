@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में YE
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the potential impact of the Supreme Court's AT1 bond ruling on YES Bank. It is important to monitor how this liability affects the bank's capital adequacy."
-advisor_talking_point_hi: "मैं आपको YES Bank पर सुप्रीम कोर्ट के AT1 बॉन्ड फैसले के संभावित असर के बारे में बताना चाहता था। यह देखना महत्वपूर्ण है कि यह देनदारी बैंक की पूंजी पर्याप्तता को कैसे प्रभावित करती है।"
-advisor_opportunity_en:   "Use this event to discuss risk management and the importance of diversifying exposure away from volatile banking stocks."
-advisor_opportunity_hi:   "इस घटना का उपयोग रिस्क मैनेजमेंट और वोलेटाइल बैंकिंग शेयरों से पोर्टफोलियो को डायवर्सिफाई करने की आवश्यकता पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

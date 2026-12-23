@@ -33,10 +33,6 @@ action_command_hi:  "अपने डिजिटल एसेट ट्रा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent High Court ruling regarding crypto taxation. Even with full ITR disclosure, the tax department requires robust documentation to back up your digital asset trades."
-advisor_talking_point_hi: "मैं आपको क्रिप्टो टैक्सेशन से जुड़े हालिया हाई कोर्ट के फैसले के बारे में बताना चाहता था। ITR में पूरी जानकारी देने के बावजूद, टैक्स विभाग आपके डिजिटल एसेट ट्रेड्स के लिए पुख्ता दस्तावेजों की मांग कर सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' digital asset portfolios and ensure they are maintaining a proper 'tax file' for their crypto transactions."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स के डिजिटल एसेट पोर्टफोलियो की समीक्षा करने के लिए करें और सुनिश्चित करें कि वे अपने क्रिप्टो ट्रांजेक्शन के लिए एक व्यवस्थित 'टैक्स फाइल' बनाए रख रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

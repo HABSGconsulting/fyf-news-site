@@ -34,10 +34,6 @@ action_command_hi:  "हालिया परफॉरमेंस के प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the recent trend of investors moving toward mid and small-cap funds. Let's review your current portfolio to ensure it still matches your risk appetite and isn't over-exposed to volatility."
-advisor_talking_point_hi: "मैंने हाल ही में निवेशकों का मिड और स्मॉल-कैप फंड्स की ओर झुकाव देखा है। आइए आपके मौजूदा पोर्टफोलियो की समीक्षा करें ताकि यह सुनिश्चित हो सके कि यह अभी भी आपके रिस्क प्रोफाइल के अनुरूप है और इसमें जरूरत से ज्यादा रिस्क नहीं है।"
-advisor_opportunity_en:   "Reach out to clients to conduct a portfolio health check and rebalance if they have drifted from their target asset allocation."
-advisor_opportunity_hi:   "क्लाइंट्स से संपर्क करें और उनके पोर्टफोलियो का हेल्थ चेक करें, और यदि वे अपने टारगेट एसेट एलोकेशन से भटक गए हैं तो उसे रीबैलेंस करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

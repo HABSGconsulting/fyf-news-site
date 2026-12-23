@@ -34,10 +34,6 @@ action_command_hi:  "अपने बैंकिंग सेक्टर क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for your banking exposure; IDFC First Bank's strong Q1 results reflect improved asset quality and operational efficiency."
-advisor_talking_point_hi: "आपके बैंकिंग निवेश के लिए अच्छी खबर है; IDFC First Bank के मजबूत Q1 नतीजे बेहतर एसेट क्वालिटी और परिचालन दक्षता को दर्शाते हैं।"
-advisor_opportunity_en:   "Use this performance to discuss the importance of asset quality in banking stocks with your clients."
-advisor_opportunity_hi:   "इस प्रदर्शन का उपयोग अपने क्लाइंट्स के साथ बैंकिंग शेयरों में एसेट क्वालिटी के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

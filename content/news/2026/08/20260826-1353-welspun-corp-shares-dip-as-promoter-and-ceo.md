@@ -31,10 +31,6 @@ action_command_hi:  "कंपनी के प्रति अपने नि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent block deal in Welspun Corp. It's a significant stake sale, but we should evaluate if this changes the fundamental story before reacting."
-advisor_talking_point_hi: "मैं Welspun Corp में हुई हालिया ब्लॉक डील की ओर आपका ध्यान दिलाना चाहता था। यह एक बड़ी हिस्सेदारी की बिक्री है, लेकिन हमें कोई भी फैसला लेने से पहले यह देखना चाहिए कि क्या इससे कंपनी के फंडामेंटल्स पर कोई असर पड़ता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review portfolio concentration risks with clients holding mid-cap stocks."
-advisor_opportunity_hi:   "मिड-कैप शेयरों वाले क्लाइंट्स के साथ पोर्टफोलियो कंसंट्रेशन रिस्क की समीक्षा करने के लिए इसे एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

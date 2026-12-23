@@ -34,10 +34,6 @@ action_command_hi:  "नए ULIP-आधारित midcap उत्पादो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Bajaj Life has launched a new midcap-focused ULIP fund. If you are considering insurance-linked investments, let's discuss if this fits your current risk profile."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Bajaj Life ने एक नया midcap-focused ULIP फंड लॉन्च किया है। यदि आप insurance-linked निवेश पर विचार कर रहे हैं, तो आइए चर्चा करें कि क्या यह आपके वर्तमान risk profile के लिए उपयुक्त है।"
-advisor_opportunity_en:   "Use this as a trigger to review your client's insurance-to-investment ratio and ensure they aren't over-allocating to high-cost ULIPs."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट के insurance-to-investment अनुपात की समीक्षा करने के लिए करें और सुनिश्चित करें कि वे high-cost ULIPs में अधिक निवेश तो नहीं कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

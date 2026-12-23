@@ -33,10 +33,6 @@ action_command_hi:  "ITR फाइल करने से पहले अपन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the tax regime switching rules for your business income. It is important to plan this carefully as the options are restricted."
-advisor_talking_point_hi: "मैं आपकी बिजनेस इनकम के लिए टैक्स रिजीम बदलने के नियमों को स्पष्ट करना चाहता था। इसे सावधानी से प्लान करना जरूरी है क्योंकि विकल्प सीमित हैं।"
-advisor_opportunity_en:   "Proactively reach out to business owner clients to review their tax strategy before the ITR deadline."
-advisor_opportunity_hi:   "ITR डेडलाइन से पहले अपने बिजनेस ओनर क्लाइंट्स से संपर्क करें और उनकी टैक्स रणनीति की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

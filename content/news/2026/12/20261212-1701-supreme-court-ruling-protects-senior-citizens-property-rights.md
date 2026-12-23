@@ -32,10 +32,6 @@ action_command_hi:  "अपनी एस्टेट प्लानिंग �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent Supreme Court ruling regarding gift deeds. It serves as a reminder to ensure your estate planning documents are robust and include clear conditions for your long-term security."
-advisor_talking_point_hi: "मैं हाल ही में आए सुप्रीम कोर्ट के एक फैसले की ओर आपका ध्यान आकर्षित करना चाहता था जो गिफ्ट डीड से संबंधित है। यह हमें याद दिलाता है कि अपनी एस्टेट प्लानिंग के दस्तावेजों को मजबूत रखना और भविष्य की सुरक्षा के लिए स्पष्ट शर्तें शामिल करना कितना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this news to initiate conversations with senior clients about their estate planning and the importance of conditional gift deeds or trusts."
-advisor_opportunity_hi:   "इस खबर का उपयोग अपने वरिष्ठ क्लाइंट्स के साथ एस्टेट प्लानिंग और कंडीशनल गिफ्ट डीड या ट्रस्ट के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

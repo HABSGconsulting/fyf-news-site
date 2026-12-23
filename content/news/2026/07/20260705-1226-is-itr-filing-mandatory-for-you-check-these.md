@@ -33,10 +33,6 @@ action_command_hi:  "अपने वार्षिक वित्तीय �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to ensure you are aware of the mandatory ITR filing conditions, as high-value transactions can trigger this requirement regardless of income."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप अनिवार्य ITR फाइलिंग शर्तों से अवगत हैं, क्योंकि उच्च-मूल्य वाले लेनदेन आय के बावजूद यह आवश्यकता पैदा कर सकते हैं।"
-advisor_opportunity_en:   "Proactively help clients audit their high-value transactions to ensure they are tax-compliant and avoid last-minute filing stress."
-advisor_opportunity_hi:   "क्लाइंट्स को उनके उच्च-मूल्य वाले लेनदेन का ऑडिट करने में सक्रिय रूप से मदद करें ताकि वे टैक्स-अनुपालन सुनिश्चित कर सकें और अंतिम समय की भागदौड़ से बच सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

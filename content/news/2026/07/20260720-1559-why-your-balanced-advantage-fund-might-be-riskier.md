@@ -34,10 +34,6 @@ action_command_hi:  "अपने फंड की लेटेस्ट फै�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that not all Balanced Advantage Funds are the same. Their equity exposure can vary significantly, so ensure your current fund aligns with your risk appetite."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि सभी Balanced Advantage Funds एक जैसे नहीं होते। इनका इक्विटी एक्सपोजर काफी अलग हो सकता है, इसलिए सुनिश्चित करें कि आपका फंड आपके जोखिम लेने की क्षमता के अनुसार है।"
-advisor_opportunity_en:   "Use this as a conversation starter to review client portfolios and ensure their hybrid fund allocation matches their actual risk profile."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि उनका हाइब्रिड फंड एलोकेशन उनके वास्तविक रिस्क प्रोफाइल से मेल खाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

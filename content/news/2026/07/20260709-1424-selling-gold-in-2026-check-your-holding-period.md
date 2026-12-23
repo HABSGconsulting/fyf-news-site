@@ -34,10 +34,6 @@ action_command_hi:  "सोना बेचने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the tax season approaching, I wanted to remind you to check the holding period of your gold investments before making any redemption. Selling at the right time can significantly improve your post-tax returns."
-advisor_talking_point_hi: "टैक्स सीजन नजदीक है, इसलिए मैं आपको याद दिलाना चाहता था कि कोई भी रिडेम्पशन करने से पहले अपने सोने के निवेश के होल्डिंग पीरियड की जांच कर लें। सही समय पर बेचने से आपके post-tax रिटर्न में काफी सुधार हो सकता है।"
-advisor_opportunity_en:   "Use this as a trigger to review your clients' gold allocation and tax efficiency, potentially shifting them to more tax-efficient instruments."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के सोने के आवंटन और टैक्स दक्षता की समीक्षा करने के लिए एक ट्रिगर के रूप में करें, और उन्हें अधिक टैक्स-कुशल साधनों में स्थानांतरित करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

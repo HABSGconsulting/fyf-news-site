@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में IT
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in IT stocks due to US visa news. This is a regulatory headline, not a fundamental shift in the business models of our core IT holdings."
-advisor_talking_point_hi: "मैं आपको IT शेयरों में हालिया उतार-चढ़ाव के बारे में बताना चाहता था जो अमेरिकी वीजा खबरों के कारण है। यह एक रेगुलेटरी हेडलाइन है, न कि हमारे कोर IT होल्डिंग्स के बिजनेस मॉडल में कोई बुनियादी बदलाव।"
-advisor_opportunity_en:   "Use this dip to rebalance portfolios if IT exposure has exceeded your target asset allocation limits."
-advisor_opportunity_hi:   "यदि IT सेक्टर का एक्सपोजर आपके टारगेट एसेट एलोकेशन से अधिक हो गया है, तो इस गिरावट का उपयोग पोर्टफोलियो को रिबैलेंस करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

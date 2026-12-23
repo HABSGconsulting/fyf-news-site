@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that we are seeing positive momentum in some of your large-cap holdings today. It is a good time to ensure your portfolio remains aligned with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि आज आपकी कुछ लार्ज-कैप होल्डिंग्स में सकारात्मक मोमेंटम दिख रहा है। यह सुनिश्चित करने का अच्छा समय है कि आपका पोर्टफोलियो आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप बना रहे।"
-advisor_opportunity_en:   "Use this market rally to rebalance portfolios that have become overweight in underperforming sectors."
-advisor_opportunity_hi:   "इस बाजार तेजी का उपयोग उन पोर्टफोलियो को रिबैलेंस करने के लिए करें जो कम प्रदर्शन करने वाले सेक्टरों में ओवरवेट हो गए हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

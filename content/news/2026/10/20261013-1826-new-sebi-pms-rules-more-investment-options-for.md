@@ -34,10 +34,6 @@ action_command_hi:  "अपने मौजूदा PMS मैंडेट क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the upcoming SEBI PMS framework changes. It opens up new avenues like primary market debt and overseas assets, which could enhance your portfolio's diversification."
-advisor_talking_point_hi: "मैं आपको SEBI के आगामी PMS फ्रेमवर्क बदलावों के बारे में बताना चाहता था। यह प्राइमरी मार्केट डेट और विदेशी एसेट्स जैसे नए रास्ते खोलता है, जो आपके पोर्टफोलियो के विविधीकरण को बेहतर बना सकते हैं।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review with HNI clients and discuss how the PRIM route aligns with their long-term wealth goals."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने और यह चर्चा करने के लिए करें कि PRIM रूट उनके दीर्घकालिक लक्ष्यों के साथ कैसे मेल खाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

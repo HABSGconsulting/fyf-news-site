@@ -32,10 +32,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this update on the Delhi Lakshmi Yojana, as it could be a useful financial support for your family members who meet the criteria."
-advisor_talking_point_hi: "मैं दिल्ली लक्ष्मी योजना पर यह अपडेट साझा करना चाहता था, क्योंकि यह आपके परिवार के उन सदस्यों के लिए एक उपयोगी वित्तीय सहायता हो सकती है जो इसके मानदंडों को पूरा करते हैं।"
-advisor_opportunity_en:   "Use this to build goodwill with clients by proactively sharing relevant government benefit schemes."
-advisor_opportunity_hi:   "प्रासंगिक सरकारी लाभ योजनाओं को सक्रिय रूप से साझा करके क्लाइंट्स के साथ विश्वास बनाने के लिए इसका उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

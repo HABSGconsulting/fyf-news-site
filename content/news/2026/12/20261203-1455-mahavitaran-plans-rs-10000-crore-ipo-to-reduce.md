@@ -35,10 +35,6 @@ action_command_hi:  "निवेश की योजना बनाने स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Mahavitaran has filed its DRHP for a Rs 10,000 crore IPO. We will track the valuation and offer details once they are finalized."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Mahavitaran ने 10,000 करोड़ रुपये के IPO के लिए DRHP दाखिल किया है। हम इसके वैल्यूएशन और ऑफर डिटेल्स पर नजर रखेंगे और आपको अपडेट करेंगे।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients interested in PSU stocks to discuss their current portfolio exposure to the power sector."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ चर्चा शुरू करने के लिए उपयोग करें जो PSU स्टॉक्स में रुचि रखते हैं, ताकि उनके पोर्टफोलियो में पावर सेक्टर के एक्सपोजर पर बात की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

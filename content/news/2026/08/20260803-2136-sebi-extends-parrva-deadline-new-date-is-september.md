@@ -32,10 +32,6 @@ action_command_hi:  "अपने इंटरनल कंप्लायंस
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news on the regulatory front—SEBI has extended the PaRRVA deadline to 2026. This gives us ample time to ensure our performance reporting is perfectly aligned with the new framework."
-advisor_talking_point_hi: "रेगुलेटरी मोर्चे पर अच्छी खबर है—SEBI ने PaRRVA की डेडलाइन 2026 तक बढ़ा दी है। इससे हमें यह सुनिश्चित करने के लिए पर्याप्त समय मिल गया है कि हमारी परफॉरमेंस रिपोर्टिंग नए फ्रेमवर्क के साथ पूरी तरह मेल खाती है।"
-advisor_opportunity_en:   "Use this extra time to audit your historical performance data and ensure your firm's reporting infrastructure is robust before the final deadline."
-advisor_opportunity_hi:   "इस अतिरिक्त समय का उपयोग अपने ऐतिहासिक परफॉरमेंस डेटा का ऑडिट करने के लिए करें और सुनिश्चित करें कि अंतिम समय सीमा से पहले आपकी फर्म का रिपोर्टिंग इंफ्रास्ट्रक्चर मजबूत हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

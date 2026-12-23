@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to clarify that the expected hike in EPS-95 pension has not been announced. It is a good time to review your retirement portfolio to ensure you aren't over-reliant on government schemes."
-advisor_talking_point_hi: "मैं आपको स्पष्ट करना चाहता हूँ कि EPS-95 पेंशन में अपेक्षित वृद्धि की घोषणा नहीं हुई है। यह आपके रिटायरमेंट पोर्टफोलियो की समीक्षा करने का सही समय है ताकि आप केवल सरकारी योजनाओं पर निर्भर न रहें।"
-advisor_opportunity_en:   "Use this as a trigger to discuss retirement gap analysis with clients who are nearing retirement and relying heavily on EPFO."
-advisor_opportunity_hi:   "इसे उन क्लाइंट्स के साथ रिटायरमेंट गैप एनालिसिस पर चर्चा करने के अवसर के रूप में उपयोग करें जो रिटायरमेंट के करीब हैं और EPFO पर बहुत अधिक निर्भर हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

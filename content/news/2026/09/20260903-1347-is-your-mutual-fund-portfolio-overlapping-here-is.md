@@ -32,10 +32,6 @@ action_command_hi:  "अपने फंड होल्डिंग्स क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've been reviewing your portfolio to ensure we don't have unnecessary overlap between your funds. It's a good practice to maintain a clean, diversified structure."
-advisor_talking_point_hi: "मैं आपके पोर्टफोलियो की समीक्षा कर रहा हूँ ताकि यह सुनिश्चित हो सके कि आपके फंड्स के बीच अनावश्यक ओवरलैप न हो। एक साफ और डाइवर्सिफाइड स्ट्रक्चर बनाए रखना एक अच्छी प्रैक्टिस है।"
-advisor_opportunity_en:   "Offer a portfolio audit service to clients to help them consolidate their holdings and optimize their fund selection."
-advisor_opportunity_hi:   "क्लाइंट्स को पोर्टफोलियो ऑडिट सर्विस ऑफर करें ताकि उन्हें अपनी होल्डिंग्स को कंसोलिडेट करने और फंड सिलेक्शन को ऑप्टिमाइज़ करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "ITR फाइलिंग प्रक्रिया श�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "As we approach the tax filing season, please ensure you have a consolidated list of all your active bank accounts ready to avoid any issues with your income tax refund."
-advisor_talking_point_hi: "जैसे-जैसे टैक्स फाइलिंग का सीजन नजदीक आ रहा है, कृपया सुनिश्चित करें कि आपके पास अपने सभी सक्रिय बैंक अकाउंट्स की एक लिस्ट तैयार है, ताकि इनकम टैक्स रिफंड में कोई समस्या न आए।"
-advisor_opportunity_en:   "Offer tax filing assistance or a checklist to your clients to add value and ensure their compliance is error-free."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को टैक्स फाइलिंग में सहायता या चेकलिस्ट प्रदान करें ताकि उन्हें वैल्यू मिले और उनकी कंप्लायंस त्रुटि-मुक्त रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

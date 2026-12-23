@@ -32,10 +32,6 @@ action_command_hi:  "अपने बैंक स्टॉक्स की ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Arcil IPO has significantly unlocked value for SBI and Federal Bank shareholders. It's a good time to review your banking sector exposure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Arcil IPO ने SBI और Federal Bank के शेयरधारकों के लिए वैल्यू अनलॉक की है। अपने बैंकिंग सेक्टर के एक्सपोजर की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this event to discuss the value of 'hidden assets' within large banking portfolios with your clients."
-advisor_opportunity_hi:   "इस घटना का उपयोग अपने क्लाइंट्स के साथ बड़े बैंकिंग पोर्टफोलियो में 'हिडन एसेट्स' की वैल्यू पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

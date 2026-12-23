@@ -34,10 +34,6 @@ action_command_hi:  "जांचें कि क्या आपका को�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you missed the July 31 deadline, please let me know so we can prioritize your belated return filing. It is important to clear any tax dues early to avoid additional interest penalties."
-advisor_talking_point_hi: "यदि आप 31 जुलाई की समय सीमा चूक गए हैं, तो कृपया मुझे बताएं ताकि हम आपके belated return फाइलिंग को प्राथमिकता दे सकें। अतिरिक्त ब्याज और पेनल्टी से बचने के लिए किसी भी बकाया टैक्स का भुगतान जल्द करना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Proactively reach out to clients who haven't shared their ITR acknowledgment yet to offer assistance with belated filing, reinforcing your role as a trusted financial partner."
-advisor_opportunity_hi:   "उन क्लाइंट्स से सक्रिय रूप से संपर्क करें जिन्होंने अभी तक अपना ITR एकनॉलेजमेंट साझा नहीं किया है, और उन्हें belated फाइलिंग में सहायता की पेशकश करें, जिससे एक भरोसेमंद वित्तीय भागीदार के रूप में आपकी भूमिका मजबूत होगी।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

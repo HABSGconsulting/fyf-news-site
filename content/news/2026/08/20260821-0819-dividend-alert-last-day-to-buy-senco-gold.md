@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप डिविडेंड प्राप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Several companies including Senco Gold and NALCO have dividend record dates approaching. If you are looking for cash flow, today is the deadline to buy."
-advisor_talking_point_hi: "Senco Gold और NALCO सहित कई कंपनियों की डिविडेंड रिकॉर्ड डेट नजदीक है। यदि आप कैश फ्लो की तलाश में हैं, तो आज खरीदारी की अंतिम तिथि है।"
-advisor_opportunity_en:   "Discuss the tax implications of dividends versus capital gains with your clients to ensure they are making tax-efficient choices."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ डिविडेंड बनाम कैपिटल गेन्स के टैक्स प्रभावों पर चर्चा करें ताकि वे टैक्स-एफिशिएंट निर्णय ले सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

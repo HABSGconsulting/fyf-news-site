@@ -32,10 +32,6 @@ action_command_hi:  "अटकलों के आधार पर अपने 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that while market sentiment is positive due to potential tax reviews, it is important to avoid reacting to speculative news."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि हालांकि संभावित टैक्स समीक्षा के कारण बाजार की धारणा सकारात्मक है, लेकिन अटकलों वाली खबरों पर प्रतिक्रिया देने से बचना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this as an opportunity to reinforce the importance of tax-efficient investing and long-term holding periods regardless of tax structure changes."
-advisor_opportunity_hi:   "इसका उपयोग टैक्स-कुशल निवेश और टैक्स संरचना में बदलाव की परवाह किए बिना दीर्घकालिक निवेश अवधि के महत्व को सुदृढ़ करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

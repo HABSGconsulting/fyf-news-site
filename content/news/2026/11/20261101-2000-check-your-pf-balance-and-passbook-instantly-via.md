@@ -32,10 +32,6 @@ action_command_hi:  "अपने अकाउंट की जानकार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that EPFO has launched WhatsApp services, making it much easier for you to track your PF balance and passbook on the go."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि EPFO ने WhatsApp सेवाएं शुरू की हैं, जिससे अब आपके लिए अपना PF बैलेंस और पासबुक ट्रैक करना बहुत आसान हो गया है।"
-advisor_opportunity_en:   "Use this update to initiate a conversation with your salaried clients about their retirement corpus and the importance of tracking their EPFO contributions regularly."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने salaried क्लाइंट्स के साथ उनके रिटायरमेंट कॉर्पस और EPFO योगदान को नियमित रूप से ट्रैक करने के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

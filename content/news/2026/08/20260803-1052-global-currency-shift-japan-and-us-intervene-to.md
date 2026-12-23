@@ -33,10 +33,6 @@ action_command_hi:  "इमर्जिंग मार्केट करें
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the coordinated intervention by Japan and the US in currency markets. While this is a global macro event, we are monitoring its impact on broader market volatility."
-advisor_talking_point_hi: "मैं आपको जापान और अमेरिका द्वारा करेंसी मार्केट्स में किए गए संयुक्त हस्तक्षेप के बारे में बताना चाहता था। हालांकि यह एक ग्लोबल मैक्रो इवेंट है, हम बाजार की व्यापक अस्थिरता पर इसके प्रभाव की निगरानी कर रहे हैं।"
-advisor_opportunity_en:   "Use this as a talking point to discuss the importance of geographic diversification in client portfolios to mitigate localized currency risks."
-advisor_opportunity_hi:   "इसे क्लाइंट्स के साथ चर्चा के लिए एक पॉइंट के रूप में उपयोग करें कि कैसे जियोग्राफिक डाइवर्सिफिकेशन स्थानीय करेंसी रिस्क को कम करने में मदद करता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

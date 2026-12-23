@@ -33,10 +33,6 @@ action_command_hi:  "नए एकीकृत NISM Series V-D आवश्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that SEBI has streamlined the certification process for mutual fund and SIF distributors with the new NISM Series V-D exam."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI ने नए NISM Series V-D परीक्षा के साथ म्यूचुअल फंड और SIF वितरकों के लिए प्रमाणन प्रक्रिया को सरल बना दिया है।"
-advisor_opportunity_en:   "Use this to encourage your team or network to expand their product offerings into SIFs now that the barrier to entry is lower."
-advisor_opportunity_hi:   "इसका उपयोग अपनी टीम या नेटवर्क को SIFs में अपने उत्पाद की पेशकश का विस्तार करने के लिए प्रोत्साहित करने के लिए करें, क्योंकि अब प्रवेश की बाधा कम हो गई है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

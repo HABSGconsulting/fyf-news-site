@@ -34,10 +34,6 @@ action_command_hi:  "अपने मासिक विवेकाधीन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With inflation crossing the 6% mark, I suggest we review your cash flow requirements to ensure your emergency corpus remains sufficient for the current cost of living."
-advisor_talking_point_hi: "महंगाई के 6% के स्तर को पार करने के साथ, मेरा सुझाव है कि हम आपकी कैश फ्लो आवश्यकताओं की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपका इमरजेंसी कॉर्पस वर्तमान जीवन-यापन की लागत के लिए पर्याप्त बना रहे।"
-advisor_opportunity_en:   "Use this as a trigger to discuss inflation-hedging strategies like equity SIPs or gold ETFs with clients concerned about purchasing power."
-advisor_opportunity_hi:   "इसे महंगाई से बचाव की रणनीतियों जैसे कि इक्विटी SIP या गोल्ड ETF पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें, विशेषकर उन क्लाइंट्स के साथ जो अपनी परचेजिंग पावर को लेकर चिंतित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

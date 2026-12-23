@@ -35,10 +35,6 @@ action_command_hi:  "सब्सक्रिप्शन के लिए आ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that we have a busy IPO week ahead. While the grey market premiums look attractive, please remember that listing gains are speculative and not guaranteed."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस हफ्ते कई IPO आ रहे हैं। ग्रे मार्केट प्रीमियम भले ही आकर्षक लग रहे हों, लेकिन कृपया याद रखें कि लिस्टिंग गेन्स सट्टा होते हैं और इनकी कोई गारंटी नहीं होती।"
-advisor_opportunity_en:   "Use this high-activity period to educate clients on the difference between long-term fundamental investing and speculative IPO flipping."
-advisor_opportunity_hi:   "इस सक्रियता के दौर का उपयोग क्लाइंट्स को लॉन्ग-टर्म फंडामेंटल निवेश और सट्टा IPO फ्लिपिंग के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

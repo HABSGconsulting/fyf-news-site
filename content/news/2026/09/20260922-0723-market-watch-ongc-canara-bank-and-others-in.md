@@ -34,10 +34,6 @@ action_command_hi:  "अपने पोर्टफोलियो पर न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Several stocks in your portfolio are seeing news-driven movement today. I am monitoring the developments closely to ensure they remain aligned with our long-term strategy."
-advisor_talking_point_hi: "आपके पोर्टफोलियो में शामिल कुछ शेयरों में आज खबरों के कारण हलचल है। मैं इन घटनाक्रमों पर बारीकी से नज़र रख रहा हूँ ताकि यह सुनिश्चित हो सके कि वे हमारी लॉन्ग-टर्म रणनीति के अनुरूप बने रहें।"
-advisor_opportunity_en:   "Reach out to clients holding these specific stocks to provide context and prevent panic selling during volatility."
-advisor_opportunity_hi:   "इन विशिष्ट शेयरों को रखने वाले ग्राहकों से संपर्क करें ताकि उन्हें संदर्भ प्रदान किया जा सके और अस्थिरता के दौरान घबराहट में बिकवाली को रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

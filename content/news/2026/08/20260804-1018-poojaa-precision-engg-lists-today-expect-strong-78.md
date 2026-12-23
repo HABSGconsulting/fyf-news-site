@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप लिस्टिंग-डे का म
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Poojaa Precision is listing today with strong expectations. If you were allotted shares, we should discuss whether to book the 78% gain or hold for the long term."
-advisor_talking_point_hi: "Poojaa Precision आज मजबूत उम्मीदों के साथ लिस्ट हो रहा है। यदि आपको शेयर मिले हैं, तो हमें चर्चा करनी चाहिए कि क्या 78% का मुनाफा बुक करना है या लंबी अवधि के लिए होल्ड करना है।"
-advisor_opportunity_en:   "Use this success to educate clients on the risks and rewards of SME IPOs and the importance of liquidity management."
-advisor_opportunity_hi:   "इस सफलता का उपयोग क्लाइंट्स को SME IPO के जोखिमों और फायदों तथा लिक्विडिटी मैनेजमेंट के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने एक्सचेंज की सुरक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Binance security breach. It serves as a reminder to prioritize security for any digital assets you hold."
-advisor_talking_point_hi: "मैं आपको हाल ही में हुए Binance सुरक्षा उल्लंघन के बारे में सचेत करना चाहता था। यह आपके डिजिटल एसेट की सुरक्षा को प्राथमिकता देने की याद दिलाता है।"
-advisor_opportunity_en:   "Use this event to discuss the importance of asset diversification and cold storage solutions with clients interested in crypto."
-advisor_opportunity_hi:   "इस घटना का उपयोग क्रिप्टो में रुचि रखने वाले ग्राहकों के साथ एसेट डाइवर्सिफिकेशन और कोल्ड स्टोरेज समाधानों के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

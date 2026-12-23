@@ -33,10 +33,6 @@ action_command_hi:  "अपने आभूषणों के बिल मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the recent hike in hallmarking fees is a minor regulatory change and will not significantly impact your overall gold investment cost."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि हॉलमार्किंग शुल्क में हालिया बढ़ोतरी एक छोटा नियामक बदलाव है और इसका आपके सोने के निवेश की कुल लागत पर कोई बड़ा असर नहीं पड़ेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of hallmarking and purity with clients who treat gold as a long-term investment."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ हॉलमार्किंग और शुद्धता के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें जो सोने को दीर्घकालिक निवेश मानते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

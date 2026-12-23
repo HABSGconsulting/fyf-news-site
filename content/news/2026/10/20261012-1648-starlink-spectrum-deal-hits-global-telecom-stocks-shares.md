@@ -31,10 +31,6 @@ action_command_hi:  "सैटेलाइट-आधारित कनेक्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Global telecom stocks are facing pressure due to Starlink's expansion. I am monitoring how this might influence the broader tech and infrastructure landscape."
-advisor_talking_point_hi: "Starlink के विस्तार के कारण ग्लोबल टेलीकॉम शेयरों पर दबाव है। मैं इस बात पर नजर रख रहा हूं कि यह व्यापक टेक और इंफ्रास्ट्रक्चर परिदृश्य को कैसे प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this to review sector allocation in client portfolios, especially those heavily weighted in legacy tech/telecom."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट पोर्टफोलियो में सेक्टर आवंटन की समीक्षा करने के लिए करें, विशेष रूप से उन पोर्टफोलियो में जो लेगेसी टेक/टेलीकॉम में अधिक केंद्रित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

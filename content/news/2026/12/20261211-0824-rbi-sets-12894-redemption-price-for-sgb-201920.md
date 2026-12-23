@@ -34,10 +34,6 @@ action_command_hi:  "अपनी होल्डिंग अवधि की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Good news for your portfolio—the RBI has announced the redemption price for your SGB 2019-20 Series I holdings. Let's discuss if this exit aligns with your current financial goals."
-advisor_talking_point_hi: "आपके पोर्टफोलियो के लिए अच्छी खबर है—RBI ने आपकी SGB 2019-20 सीरीज I होल्डिंग्स के लिए रिडेम्पशन मूल्य की घोषणा की है। आइए चर्चा करें कि क्या यह निकासी आपके वर्तमान वित्तीय लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Reach out to clients holding SGBs to discuss rebalancing proceeds into equity or debt funds based on their current asset allocation needs."
-advisor_opportunity_hi:   "SGB रखने वाले क्लाइंट्स से संपर्क करें और उनकी वर्तमान एसेट एलोकेशन जरूरतों के आधार पर रिडेम्पशन राशि को इक्विटी या डेट फंड में पुनर्निवेश करने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

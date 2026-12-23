@@ -34,10 +34,6 @@ action_command_hi:  "अपने Aadhaar और UAN विवरण को अ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the new E-PRAAPTI portal will be a great tool for you to consolidate your retirement corpus. It’s a good time to ensure your UAN is linked to your current Aadhaar."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि नया E-PRAAPTI पोर्टल आपके रिटायरमेंट कॉर्पस को एक जगह लाने के लिए एक बेहतरीन टूल होगा। यह सही समय है कि आप सुनिश्चित करें कि आपका UAN आपके वर्तमान Aadhaar से लिंक है।"
-advisor_opportunity_en:   "Proactively reach out to clients to help them audit their old employment records and ensure their KYC is compliant."
-advisor_opportunity_hi:   "क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उन्हें उनके पुराने एम्प्लॉयमेंट रिकॉर्ड्स की जांच करने और KYC अनुपालन सुनिश्चित करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

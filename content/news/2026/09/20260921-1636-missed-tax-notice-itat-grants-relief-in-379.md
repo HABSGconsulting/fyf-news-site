@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This recent ITAT ruling highlights the importance of keeping your tax communication channels active. Please ensure your PAN-linked email is monitored regularly to avoid missing critical notices."
-advisor_talking_point_hi: "यह हालिया ITAT फैसला बताता है कि टैक्स कम्युनिकेशन के चैनलों को एक्टिव रखना कितना जरूरी है। कृपया सुनिश्चित करें कि आपके PAN से लिंक ईमेल को नियमित रूप से चेक किया जा रहा है ताकि कोई जरूरी नोटिस मिस न हो।"
-advisor_opportunity_en:   "Use this to offer a 'Tax Compliance Audit' service to your business owner clients to ensure their contact details and filings are current."
-advisor_opportunity_hi:   "इसका उपयोग अपने बिजनेस ओनर क्लाइंट्स को 'टैक्स कंप्लायंस ऑडिट' सर्विस ऑफर करने के लिए करें, ताकि यह सुनिश्चित हो सके कि उनके संपर्क विवरण और फाइलिंग अपडेटेड हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

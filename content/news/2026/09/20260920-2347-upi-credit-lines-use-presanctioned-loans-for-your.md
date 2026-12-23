@@ -35,10 +35,6 @@ action_command_hi:  "अपने UPI ऐप में क्रेडिट ल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that UPI credit lines are becoming mainstream; ensure you understand the interest costs before using them for routine expenses."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि UPI क्रेडिट लाइन अब मुख्यधारा में आ रही है; नियमित खर्चों के लिए इनका उपयोग करने से पहले ब्याज लागत को अच्छी तरह समझ लें।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between 'convenience credit' and 'debt traps', reinforcing the importance of maintaining an emergency fund."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को 'सुविधाजनक क्रेडिट' और 'कर्ज के जाल' के बीच का अंतर समझाने के लिए करें, ताकि वे इमरजेंसी फंड बनाए रखने के महत्व को समझ सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

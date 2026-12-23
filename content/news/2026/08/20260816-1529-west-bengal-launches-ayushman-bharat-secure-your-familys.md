@@ -34,10 +34,6 @@ action_command_hi:  "अपनी पात्रता की जांच क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the Ayushman Bharat scheme is now active in West Bengal. It is a vital step for financial planning to ensure your family's health risks are covered."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि पश्चिम बंगाल में आयुष्मान भारत योजना अब सक्रिय हो गई है। यह आपके परिवार के स्वास्थ्य जोखिमों को कवर करने के लिए वित्तीय नियोजन का एक महत्वपूर्ण हिस्सा है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the importance of health insurance and emergency funds with your clients."
-advisor_opportunity_hi:   "इसे अपने ग्राहकों के साथ स्वास्थ्य बीमा और आपातकालीन निधि के महत्व पर चर्चा करने के लिए एक शुरुआती बिंदु के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

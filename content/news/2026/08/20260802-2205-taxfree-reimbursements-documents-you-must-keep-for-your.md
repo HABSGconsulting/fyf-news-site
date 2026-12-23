@@ -34,10 +34,6 @@ action_command_hi:  "अपने दावों से संबंधित �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With ITR filing in progress, ensure you have all your reimbursement invoices organized. It is a simple step that saves you from potential tax scrutiny later."
-advisor_talking_point_hi: "ITR फाइलिंग जारी है, इसलिए सुनिश्चित करें कि आपके पास सभी रिम्बर्समेंट इनवॉइस व्यवस्थित हैं। यह एक छोटा सा कदम है जो आपको भविष्य में टैक्स स्क्रूटनी से बचा सकता है।"
-advisor_opportunity_en:   "Send this as a value-add checklist to your salaried clients to build trust and demonstrate proactive tax planning."
-advisor_opportunity_hi:   "अपने वेतनभोगी क्लाइंट्स को वैल्यू-ऐड चेकलिस्ट के रूप में इसे भेजें ताकि भरोसा बढ़े और प्रोएक्टिव टैक्स प्लानिंग का प्रदर्शन हो सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

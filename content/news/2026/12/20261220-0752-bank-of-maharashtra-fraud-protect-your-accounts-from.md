@@ -35,10 +35,6 @@ action_command_hi:  "टू-फैक्टर ऑथेंटिकेशन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent Bank of Maharashtra cyber fraud incident. It is a timely reminder to review your digital banking security settings and ensure your transaction limits are set appropriately."
-advisor_talking_point_hi: "मैं बैंक ऑफ महाराष्ट्र में हुई हालिया साइबर धोखाधड़ी के बारे में आपको सतर्क करना चाहता था। यह आपके डिजिटल बैंकिंग सुरक्षा सेटिंग्स की समीक्षा करने और ट्रांजैक्शन लिमिट को सही ढंग से सेट करने का एक सही समय है।"
-advisor_opportunity_en:   "Use this event to conduct a 'security audit' review with your clients, building trust by helping them secure their financial assets beyond just investments."
-advisor_opportunity_hi:   "इस घटना का उपयोग अपने क्लाइंट्स के साथ 'सिक्योरिटी ऑडिट' समीक्षा करने के लिए करें। उनकी निवेश के अलावा अन्य वित्तीय संपत्तियों को सुरक्षित रखने में मदद करके आप अपना भरोसा और गहरा कर सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

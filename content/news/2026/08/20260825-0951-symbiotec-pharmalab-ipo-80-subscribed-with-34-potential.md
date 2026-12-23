@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले कंप�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Symbiotec Pharmalab's IPO is currently active. While the debt reduction plan is positive, the premium valuation is something we should discuss before you commit capital."
-advisor_talking_point_hi: "Symbiotec Pharmalab का IPO अभी चल रहा है। हालांकि कर्ज कम करने की योजना सकारात्मक है, लेकिन प्रीमियम वैल्यूएशन ऐसी चीज है जिस पर हमें पूंजी लगाने से पहले चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss fundamental analysis versus market hype with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ फंडामेंटल एनालिसिस बनाम मार्केट हाइप पर चर्चा करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "देखें कि क्या मौजूदा त�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Munjal Auto has seen a strong rally following their Q1 turnaround. It is a good time to review your position in this stock."
-advisor_talking_point_hi: "Q1 में टर्नअराउंड के बाद Munjal Auto में अच्छी तेजी देखी गई है। इस स्टॉक में अपनी स्थिति की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this as a trigger to discuss profit-booking or rebalancing strategies with clients who have seen significant gains."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ प्रॉफिट-बुकिंग या रीबैलेंसिंग रणनीतियों पर चर्चा करने के लिए करें, जिन्हें इस स्टॉक में अच्छा मुनाफा हुआ है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

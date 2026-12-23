@@ -32,10 +32,6 @@ action_command_hi:  "बढ़ी हुई सैलरी के अनुस�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our Bihar-based clients—the recent DA hike will increase your monthly disposable income. Let's discuss how to best utilize this surplus in your portfolio."
-advisor_talking_point_hi: "बिहार में हमारे ग्राहकों के लिए अच्छी खबर है—हालिया DA बढ़ोतरी से आपकी मासिक डिस्पोजेबल आय बढ़ेगी। आइए चर्चा करें कि इस अतिरिक्त राशि का आपके पोर्टफोलियो में सबसे अच्छा उपयोग कैसे किया जाए।"
-advisor_opportunity_en:   "Reach out to state government employees to top up their SIPs or accelerate debt repayment using the increased monthly cash flow."
-advisor_opportunity_hi:   "राज्य सरकार के कर्मचारियों से संपर्क करें ताकि वे अपनी SIP को टॉप-अप कर सकें या बढ़ी हुई मासिक आय का उपयोग करके कर्ज को जल्दी चुका सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

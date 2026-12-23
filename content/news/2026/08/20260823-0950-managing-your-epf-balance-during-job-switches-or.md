@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that your EPF corpus remains secure even when you switch jobs. Please ensure your UAN is linked to your current PAN and Aadhaar to avoid any transfer delays."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि नौकरी बदलने पर भी आपका EPF कॉर्पस पूरी तरह सुरक्षित रहता है। कृपया सुनिश्चित करें कि आपका UAN आपके PAN और Aadhaar से लिंक है ताकि ट्रांसफर में कोई देरी न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall retirement strategy, especially if they are moving from a corporate role to a business venture."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट की रिटायरमेंट प्लानिंग को रिव्यू करने के एक अवसर के रूप में उपयोग करें, खासकर यदि वे कॉर्पोरेट नौकरी छोड़कर अपना बिजनेस शुरू कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

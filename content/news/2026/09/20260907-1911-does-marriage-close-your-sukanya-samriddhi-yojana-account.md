@@ -33,10 +33,6 @@ action_command_hi:  "अपनी बेटी के SSY अकाउंट क
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify a common query regarding Sukanya Samriddhi Yojana; marriage does not trigger an automatic account closure, providing you more flexibility for your daughter's future."
-advisor_talking_point_hi: "मैं Sukanya Samriddhi Yojana से जुड़ी एक आम शंका स्पष्ट करना चाहता था; शादी होने पर अकाउंट अपने आप बंद नहीं होता है, जिससे आपको अपनी बेटी के भविष्य के लिए अधिक लचीलापन मिलता है।"
-advisor_opportunity_en:   "Use this to initiate a conversation about long-term goal planning for children and review the adequacy of their current corpus."
-advisor_opportunity_hi:   "इसका उपयोग बच्चों के लिए दीर्घकालिक लक्ष्य योजना पर चर्चा शुरू करने और उनके वर्तमान निवेश की पर्याप्तता की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

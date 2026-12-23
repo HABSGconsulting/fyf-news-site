@@ -33,10 +33,6 @@ action_command_hi:  "शॉर्ट-टर्म उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in Tata Group stocks. Please don't panic; we are monitoring the situation and will adjust if the fundamentals change."
-advisor_talking_point_hi: "मैं Tata Group के शेयरों में हालिया उतार-चढ़ाव के बारे में आपको बताना चाहता था। कृपया घबराएं नहीं; हम स्थिति पर नजर रखे हुए हैं और यदि फंडामेंटल्स बदलते हैं तो हम तदनुसार कदम उठाएंगे।"
-advisor_opportunity_en:   "Reach out to clients with high exposure to Tata stocks to reassure them and prevent panic selling."
-advisor_opportunity_hi:   "Tata स्टॉक्स में अधिक एक्सपोजर वाले क्लाइंट्स से संपर्क करें ताकि उन्हें आश्वस्त किया जा सके और पैनिक सेलिंग को रोका जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

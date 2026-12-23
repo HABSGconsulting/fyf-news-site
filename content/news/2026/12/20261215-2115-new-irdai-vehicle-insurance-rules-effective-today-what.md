@@ -33,10 +33,6 @@ action_command_hi:  "अपनी पॉलिसी रिन्यूअल �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Just a heads-up that new IRDAI rules for vehicle insurance are effective today. When you renew your policy, ensure you review the new coverage sections to avoid any surprises."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि वाहन बीमा के लिए IRDAI के नए नियम आज से लागू हो गए हैं। जब आप अपनी पॉलिसी रिन्यू कराएं, तो नए कवरेज सेक्शन को जरूर देख लें ताकि बाद में कोई परेशानी न हो।"
-advisor_opportunity_en:   "This is a great touchpoint to discuss comprehensive insurance planning and risk management with your clients beyond just investments."
-advisor_opportunity_hi:   "यह क्लाइंट्स के साथ केवल निवेश से परे, व्यापक बीमा योजना और जोखिम प्रबंधन पर चर्चा करने का एक बेहतरीन मौका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

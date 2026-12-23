@@ -33,10 +33,6 @@ action_command_hi:  "रिडीम करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the SGB 2019-20 Series V redemption window open, I want to ensure you are aware of the Budget 2026 tax changes. Let's calculate your exact tax liability before you proceed with the redemption."
-advisor_talking_point_hi: "SGB 2019-20 Series V का रिडेम्पशन विंडो खुला है, मैं सुनिश्चित करना चाहता हूँ कि आप बजट 2026 के टैक्स बदलावों से अवगत हैं। रिडेम्पशन के लिए आगे बढ़ने से पहले आइए आपकी सटीक टैक्स देनदारी की गणना कर लें।"
-advisor_opportunity_en:   "This is a perfect opportunity to advise clients on reinvesting the proceeds into tax-efficient instruments like debt mutual funds or hybrid products."
-advisor_opportunity_hi:   "यह क्लाइंट्स को रिडेम्पशन से मिली राशि को डेट म्यूचुअल फंड या हाइब्रिड प्रोडक्ट्स जैसे टैक्स-कुशल विकल्पों में फिर से निवेश करने की सलाह देने का सही मौका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

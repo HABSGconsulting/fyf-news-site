@@ -33,10 +33,6 @@ action_command_hi:  "सभी प्रॉपर्टी लेनदेन �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This ITAT ruling underscores the importance of maintaining clear documentation for all property deals to avoid unnecessary tax penalties."
-advisor_talking_point_hi: "यह ITAT फैसला इस बात पर जोर देता है कि अनावश्यक टैक्स पेनल्टी से बचने के लिए सभी प्रॉपर्टी सौदों के स्पष्ट दस्तावेज रखना कितना महत्वपूर्ण है।"
-advisor_opportunity_en:   "Use this case to advise clients on the necessity of professional tax planning and documentation before executing large property transactions."
-advisor_opportunity_hi:   "इस मामले का उपयोग ग्राहकों को बड़ी प्रॉपर्टी लेनदेन करने से पहले प्रोफेशनल टैक्स प्लानिंग और दस्तावेजीकरण की आवश्यकता के बारे में सलाह देने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

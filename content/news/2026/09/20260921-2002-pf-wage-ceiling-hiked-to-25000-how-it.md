@@ -34,10 +34,6 @@ action_command_hi:  "अपनी take-home pay पर पड़ने वाल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent hike in the PF wage ceiling to ₹25,000. While this may slightly reduce your immediate take-home pay, it significantly strengthens your long-term retirement security through higher mandatory savings."
-advisor_talking_point_hi: "मैं आपको PF वेतन सीमा के ₹25,000 तक बढ़ने के बारे में बताना चाहता था। हालांकि इससे आपकी take-home pay थोड़ी कम हो सकती है, लेकिन यह अनिवार्य बचत बढ़ाकर आपकी retirement security को काफी मजबूत करता है।"
-advisor_opportunity_en:   "Use this shift to discuss the importance of retirement planning with your salaried clients and re-evaluate their overall investment allocation."
-advisor_opportunity_hi:   "इस बदलाव का उपयोग अपने वेतनभोगी ग्राहकों के साथ retirement planning के महत्व पर चर्चा करने और उनके कुल investment allocation का पुनर्मूल्यांकन करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

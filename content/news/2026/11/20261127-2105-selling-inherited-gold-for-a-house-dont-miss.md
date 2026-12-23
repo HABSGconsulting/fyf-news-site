@@ -33,10 +33,6 @@ action_command_hi:  "अपनी टैक्स छूट के दावो�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share a recent tax case regarding property transactions to ensure you maintain proper documentation for any future asset sales."
-advisor_talking_point_hi: "मैं संपत्ति लेनदेन से संबंधित एक हालिया टैक्स मामला साझा करना चाहता था ताकि आप भविष्य में किसी भी संपत्ति की बिक्री के लिए उचित दस्तावेज बनाए रखें।"
-advisor_opportunity_en:   "Proactively advise clients on tax planning before they execute large property transactions."
-advisor_opportunity_hi:   "बड़े संपत्ति लेनदेन करने से पहले ग्राहकों को टैक्स प्लानिंग पर सक्रिय रूप से सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

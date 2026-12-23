@@ -33,10 +33,6 @@ action_command_hi:  "बाजार बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Alpine Texworld IPO is closing today. While GMP signals a modest 5% pop, please ensure this aligns with your long-term investment strategy rather than just chasing listing gains."
-advisor_talking_point_hi: "Alpine Texworld IPO आज बंद हो रहा है। हालांकि GMP 5% के लिस्टिंग गेन का संकेत दे रहा है, कृपया सुनिश्चित करें कि यह आपकी लॉन्ग-टर्म निवेश रणनीति के अनुरूप है, न कि केवल लिस्टिंग गेन के लिए।"
-advisor_opportunity_en:   "Use this to educate clients on the difference between fundamental investing and speculative IPO flipping."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को फंडामेंटल इन्वेस्टिंग और सट्टा लिस्टिंग गेन्स के बीच का अंतर समझाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "शॉर्ट-टर्म डेट फंड यील�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the RBI is tightening liquidity by Rs 1 lakh crore. This might impact short-term debt yields, so we'll keep a close watch on your debt portfolio."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि RBI 1 लाख करोड़ रुपये की लिक्विडिटी कम कर रहा है। इससे शॉर्ट-टर्म डेट यील्ड पर असर पड़ सकता है, इसलिए हम आपके डेट पोर्टफोलियो पर नजर रखेंगे।"
-advisor_opportunity_en:   "Use this to discuss the importance of duration management in debt portfolios with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ डेट पोर्टफोलियो में ड्यूरेशन मैनेजमेंट के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag a recent court ruling regarding PPF accounts. It serves as a good reminder to ensure that all family investments are structured correctly to avoid legal complications."
-advisor_talking_point_hi: "मैं आपको PPF खातों के संबंध में हाल ही में आए एक अदालती फैसले के बारे में बताना चाहता हूँ। यह याद दिलाने का एक अच्छा अवसर है कि कानूनी जटिलताओं से बचने के लिए सभी पारिवारिक निवेशों को सही ढंग से व्यवस्थित किया जाना चाहिए।"
-advisor_opportunity_en:   "Review your clients' family estate plans and ensure that guardianship and account access are clearly defined."
-advisor_opportunity_hi:   "अपने ग्राहकों की पारिवारिक estate planning की समीक्षा करें और सुनिश्चित करें कि अभिभावक और खाते तक पहुँच के नियम स्पष्ट रूप से परिभाषित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

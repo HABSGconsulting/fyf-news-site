@@ -33,10 +33,6 @@ action_command_hi:  "अपने क्रेडिट कार्ड वे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that several banks are revising their credit card reward structures and fees starting January 2027. Please review your card's updated terms to ensure you aren't caught off guard by higher charges."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि जनवरी 2027 से कई बैंक अपने क्रेडिट कार्ड रिवॉर्ड स्ट्रक्चर और शुल्क में बदलाव कर रहे हैं। कृपया अपने कार्ड की अपडेटेड शर्तों की समीक्षा करें ताकि आप पर कोई अतिरिक्त शुल्क न लगे।"
-advisor_opportunity_en:   "Help clients optimize their credit card usage by reviewing their current portfolio of cards against the new fee structures."
-advisor_opportunity_hi:   "ग्राहकों को उनके क्रेडिट कार्ड के पोर्टफोलियो की समीक्षा करने में मदद करें ताकि वे नई शुल्क संरचनाओं के अनुसार अपने खर्च को अनुकूलित कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to remind you that if your business income exceeds ₹1 crore, you must report your assets and liabilities in Schedule AL. Please ensure this is completed before the August 31 deadline to avoid compliance issues."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आपकी बिजनेस इनकम ₹1 करोड़ से अधिक है, तो आपको शेड्यूल AL में अपनी एसेट्स और लायबिलिटीज की जानकारी देनी होगी। कृपया अनुपालन संबंधी समस्याओं से बचने के लिए 31 अगस्त की डेडलाइन से पहले इसे पूरा करना सुनिश्चित करें।"
-advisor_opportunity_en:   "Proactively reach out to your business owner clients to ensure their tax filings are compliant and avoid last-minute stress."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि यह सुनिश्चित हो सके कि उनकी टैक्स फाइलिंग अनुपालन के अनुरूप है और अंतिम समय की परेशानी से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "बिक्री को अंतिम रूप दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "If you are planning to sell a property where you bought out a co-owner, please let me know. The tax math is tricky and we need to plan it correctly."
-advisor_talking_point_hi: "यदि आप ऐसी संपत्ति बेचने की योजना बना रहे हैं जिसमें आपने सह-मालिक का हिस्सा खरीदा है, तो कृपया मुझे बताएं। इसकी टैक्स गणना जटिल है और हमें इसे सही ढंग से प्लान करने की आवश्यकता है।"
-advisor_opportunity_en:   "Position yourself as a holistic wealth manager by helping clients optimize their tax liability on real estate transactions."
-advisor_opportunity_hi:   "रियल एस्टेट ट्रांजेक्शन पर क्लाइंट्स की टैक्स देनदारी को ऑप्टिमाइज़ करने में मदद करके खुद को एक होलिस्टिक वेल्थ मैनेजर के रूप में स्थापित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

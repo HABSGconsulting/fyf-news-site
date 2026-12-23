@@ -33,10 +33,6 @@ action_command_hi:  "हर फेल डिजिटल भुगतान क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this recent ruling regarding UPI failures. It highlights the importance of keeping records of all your digital transactions."
-advisor_talking_point_hi: "मैं UPI फेलियर से जुड़े इस हालिया फैसले को आपके साथ साझा करना चाहता था। यह सभी डिजिटल ट्रांजैक्शन का रिकॉर्ड रखने के महत्व को दर्शाता है।"
-advisor_opportunity_en:   "Use this to educate clients on digital hygiene and the importance of maintaining transaction logs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डिजिटल स्वच्छता और ट्रांजैक्शन लॉग बनाए रखने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

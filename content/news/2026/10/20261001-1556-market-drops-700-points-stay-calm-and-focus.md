@@ -35,10 +35,6 @@ action_command_hi:  "अपने पोर्टफोलियो को र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I know today's market drop is concerning, but it is a normal part of equity investing. Please stay focused on your long-term goals and do not make impulsive decisions."
-advisor_talking_point_hi: "मुझे पता है कि आज बाजार में आई गिरावट चिंताजनक है, लेकिन यह इक्विटी निवेश का एक सामान्य हिस्सा है। कृपया अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखें और कोई भी जल्दबाजी में निर्णय न लें।"
-advisor_opportunity_en:   "Reach out to nervous clients to reinforce their asset allocation strategy and remind them of the power of compounding during dips."
-advisor_opportunity_hi:   "घबराए हुए क्लाइंट्स से संपर्क करें, उन्हें उनकी एसेट एलोकेशन रणनीति के बारे में आश्वस्त करें और गिरावट के दौरान कंपाउंडिंग की शक्ति की याद दिलाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

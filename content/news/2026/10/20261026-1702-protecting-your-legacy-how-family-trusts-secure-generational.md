@@ -34,10 +34,6 @@ action_command_hi:  "यह मूल्यांकन करने के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this insight on family trusts as you consider your long-term estate planning. It is a vital tool for ensuring your wealth is preserved and passed on according to your wishes."
-advisor_talking_point_hi: "मैं आपके साथ फैमिली ट्रस्ट पर यह जानकारी साझा करना चाहता था, क्योंकि आप अपनी दीर्घकालिक उत्तराधिकार योजना पर विचार कर रहे हैं। यह सुनिश्चित करने के लिए कि आपकी संपत्ति सुरक्षित रहे और आपकी इच्छा के अनुसार अगली पीढ़ी को मिले, यह एक महत्वपूर्ण उपकरण है।"
-advisor_opportunity_en:   "Use this to initiate conversations with HNI clients about estate planning, helping them transition from simple investment management to comprehensive wealth structuring."
-advisor_opportunity_hi:   "इसका उपयोग HNI ग्राहकों के साथ एस्टेट प्लानिंग पर चर्चा शुरू करने के लिए करें, जिससे उन्हें साधारण निवेश प्रबंधन से व्यापक वेल्थ स्ट्रक्चरिंग की ओर बढ़ने में मदद मिले।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

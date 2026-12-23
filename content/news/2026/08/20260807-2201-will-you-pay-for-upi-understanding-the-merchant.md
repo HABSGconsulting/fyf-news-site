@@ -35,10 +35,6 @@ action_command_hi:  "बिना किसी चिंता के UPI का
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify the recent news about UPI charges. There is currently no change for retail users, so please continue your digital payments without concern."
-advisor_talking_point_hi: "मैं UPI पर हाल ही में आई खबरों के बारे में स्पष्ट करना चाहता हूँ। फिलहाल रिटेल ग्राहकों के लिए कोई बदलाव नहीं है, इसलिए आप निश्चिंत होकर अपने डिजिटल ट्रांजेक्शन जारी रखें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the broader shift toward digital financial inclusion and the importance of tracking regulatory policy updates with clients."
-advisor_opportunity_hi:   "इसे डिजिटल वित्तीय समावेशन की ओर बढ़ते कदम और ग्राहकों के साथ नियामक नीति अपडेट पर चर्चा करने के एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

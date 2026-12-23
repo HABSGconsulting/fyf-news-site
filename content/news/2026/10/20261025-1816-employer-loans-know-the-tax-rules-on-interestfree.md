@@ -33,10 +33,6 @@ action_command_hi:  "अपनी सैलरी स्लिप की सम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that employer-provided loans can have tax implications. If you have availed of such a facility, ensure it is correctly accounted for in your annual tax planning."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि एम्प्लॉयर द्वारा दिए गए लोन पर टैक्स का असर हो सकता है। यदि आपने ऐसी सुविधा का लाभ उठाया है, तो सुनिश्चित करें कि आपकी वार्षिक टैक्स प्लानिंग में इसे सही ढंग से शामिल किया गया है।"
-advisor_opportunity_en:   "Use this to initiate a comprehensive tax-planning review for salaried clients during the year-end tax filing season."
-advisor_opportunity_hi:   "इसका उपयोग साल के अंत में टैक्स फाइलिंग सीजन के दौरान वेतनभोगी ग्राहकों के लिए व्यापक टैक्स-प्लानिंग समीक्षा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

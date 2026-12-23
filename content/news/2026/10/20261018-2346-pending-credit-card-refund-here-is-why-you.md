@@ -33,10 +33,6 @@ action_command_hi:  "लेट फीस और ब्याज से बचन
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to remind you that if you're expecting a refund on your credit card, please ensure you pay your full bill by the due date. It's safer to pay first and let the refund adjust your balance later to avoid unnecessary interest."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि यदि आप अपने क्रेडिट कार्ड पर रिफंड की प्रतीक्षा कर रहे हैं, तो कृपया ड्यू डेट तक अपने पूरे बिल का भुगतान सुनिश्चित करें। अनावश्यक ब्याज से बचने के लिए पहले भुगतान करना और बाद में रिफंड को बैलेंस में एडजस्ट होने देना सुरक्षित है।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on credit card hygiene and the importance of maintaining a clean credit score."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को क्रेडिट कार्ड के सही उपयोग और क्रेडिट स्कोर को बेहतर बनाए रखने के महत्व के बारे में शिक्षित करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

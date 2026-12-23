@@ -33,10 +33,6 @@ action_command_hi:  "यह जानने के लिए कि क्या
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to flag the new CBDT disclosure scheme. If you have any foreign assets, let's discuss this to ensure you are fully compliant."
-advisor_talking_point_hi: "मैं आपको CBDT की नई डिस्क्लोजर स्कीम के बारे में बताना चाहता हूँ। यदि आपके पास कोई विदेशी संपत्ति है, तो आइए इस पर चर्चा करें ताकि आप पूरी तरह से कंप्लायंट रहें।"
-advisor_opportunity_en:   "Proactively reach out to HNI clients to offer tax advisory services regarding this disclosure window."
-advisor_opportunity_hi:   "इस डिस्क्लोजर विंडो के संबंध में टैक्स एडवाइजरी सेवाएं देने के लिए अपने HNI क्लाइंट्स से सक्रिय रूप से संपर्क करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

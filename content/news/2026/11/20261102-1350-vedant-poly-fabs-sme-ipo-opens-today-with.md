@@ -33,10 +33,6 @@ action_command_hi:  "आवेदन करने से पहले SME liquid
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed interest in the Vedant Poly Fabs SME IPO. Please remember that SME stocks carry higher liquidity risks compared to mainboard listings."
-advisor_talking_point_hi: "मैंने Vedant Poly Fabs के SME IPO में आपकी रुचि देखी। कृपया ध्यान रखें कि mainboard listings की तुलना में SME शेयरों में liquidity का जोखिम अधिक होता है।"
-advisor_opportunity_en:   "Educate clients on the specific risks of SME IPOs versus mainboard IPOs to build trust and long-term advisory value."
-advisor_opportunity_hi:   "Clients को SME IPO और mainboard IPO के बीच के अंतर और जोखिमों के बारे में समझाएं ताकि आप एक भरोसेमंद सलाहकार के रूप में अपनी पहचान बना सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

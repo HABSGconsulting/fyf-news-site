@@ -33,10 +33,6 @@ action_command_hi:  "रिन्यूएबल एनर्जी सेक्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Shakti Pumps has secured a significant order, which is a positive development for your holdings in the renewable energy space."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Shakti Pumps को एक बड़ा ऑर्डर मिला है, जो आपके रिन्यूएबल एनर्जी पोर्टफोलियो के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Use this news to discuss the growth potential of the green energy sector with clients interested in thematic equity funds."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ ग्रीन एनर्जी सेक्टर की ग्रोथ पर चर्चा करने के लिए करें जो थीमेटिक फंड्स में रुचि रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

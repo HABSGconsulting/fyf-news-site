@@ -33,10 +33,6 @@ action_command_hi:  "G-Secs पर अपने पोस्ट-टैक्स 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've noticed some confusion regarding the taxation of G-Secs. I'm sharing a guide to help you understand how these impact your net returns."
-advisor_talking_point_hi: "मैंने देखा है कि G-Secs पर टैक्स को लेकर कुछ उलझन है। मैं एक गाइड साझा कर रहा हूँ जो आपको यह समझने में मदद करेगी कि ये आपके नेट रिटर्न को कैसे प्रभावित करते हैं।"
-advisor_opportunity_en:   "Use this to educate clients on why post-tax yield is the only metric that matters when comparing G-Secs to traditional bank FDs."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह समझाने के लिए करें कि G-Secs और बैंक FD की तुलना करते समय केवल पोस्ट-टैक्स यील्ड ही मायने रखता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

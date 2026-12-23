@@ -33,10 +33,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the proposed EPFO systematic withdrawal plan, which could offer a tax-efficient way to manage your retirement income without depleting your capital."
-advisor_talking_point_hi: "मैं आपको EPFO के प्रस्तावित सिस्टमैटिक विड्रॉल प्लान के बारे में बताना चाहता था, जो आपके मूलधन को सुरक्षित रखते हुए रिटायरमेंट आय को मैनेज करने का एक बेहतर तरीका हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate retirement planning discussions with clients approaching 55-58 years of age."
-advisor_opportunity_hi:   "इसका उपयोग 55-58 वर्ष की आयु के ग्राहकों के साथ रिटायरमेंट प्लानिंग पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

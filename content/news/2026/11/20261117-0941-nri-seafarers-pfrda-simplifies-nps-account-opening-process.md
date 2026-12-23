@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप एक NRI सीफारेर हैं
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for our NRI clients in the maritime sector—PFRDA has finally eased the KYC address proof requirements for NPS."
-advisor_talking_point_hi: "मैरीटाइम सेक्टर में हमारे NRI क्लाइंट्स के लिए अच्छी खबर है—PFRDA ने आखिरकार NPS के लिए KYC एड्रेस प्रूफ नियमों में ढील दे दी है।"
-advisor_opportunity_en:   "Proactively reach out to your NRI seafarer clients who were previously unable to open an NPS account due to documentation issues."
-advisor_opportunity_hi:   "अपने उन NRI सीफारेर क्लाइंट्स से संपर्क करें जो पहले डॉक्यूमेंटेशन की समस्याओं के कारण NPS खाता नहीं खोल पा रहे थे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने नाम पर पंजीकृत सभ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Security is paramount for your financial health. Please take a moment to verify your Aadhaar-linked mobile numbers to ensure your identity isn't being misused."
-advisor_talking_point_hi: "आपकी वित्तीय सुरक्षा के लिए सुरक्षा सर्वोपरि है। कृपया अपने Aadhaar से जुड़े मोबाइल नंबरों को सत्यापित करने के लिए थोड़ा समय निकालें ताकि यह सुनिश्चित हो सके कि आपकी पहचान का दुरुपयोग नहीं हो रहा है।"
-advisor_opportunity_en:   "Position yourself as a holistic wealth guardian by helping clients secure their digital identity, which builds immense trust."
-advisor_opportunity_hi:   "ग्राहकों को उनकी डिजिटल पहचान सुरक्षित करने में मदद करके खुद को एक समग्र धन संरक्षक के रूप में स्थापित करें, जिससे गहरा विश्वास बनता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

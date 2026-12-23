@@ -34,10 +34,6 @@ action_command_hi:  "आगामी SEBI सर्कुलर पर नजर
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share that SEBI is working on simplifying FPI rules. This is a positive move that could improve foreign capital flow into our markets over the long term."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI, FPI नियमों को सरल बनाने पर काम कर रहा है। यह एक सकारात्मक कदम है जो लंबे समय में हमारे बाजारों में विदेशी पूंजी प्रवाह को बेहतर बना सकता है।"
-advisor_opportunity_en:   "Use this to reinforce the long-term attractiveness of the Indian equity market to your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI ग्राहकों को भारतीय इक्विटी बाजार के दीर्घकालिक आकर्षण के बारे में आश्वस्त करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

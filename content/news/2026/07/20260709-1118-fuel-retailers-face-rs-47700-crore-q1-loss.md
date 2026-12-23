@@ -34,10 +34,6 @@ action_command_hi:  "फ्यूल की कीमतों में बढ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm keeping a close watch on the energy sector. The projected Q1 losses for fuel retailers are significant, and we need to see how management plans to navigate these margin pressures."
-advisor_talking_point_hi: "मैं एनर्जी सेक्टर पर कड़ी नजर रख रहा हूं। फ्यूल रिटेलर्स के लिए अनुमानित Q1 नुकसान काफी अधिक है, और हमें यह देखना होगा कि मैनेजमेंट इन मार्जिन दबावों से निपटने की क्या योजना बनाता है।"
-advisor_opportunity_en:   "Proactively reach out to clients with heavy energy sector exposure to discuss the impact of crude volatility on their portfolio's risk profile."
-advisor_opportunity_hi:   "एनर्जी सेक्टर में अधिक निवेश वाले क्लाइंट्स से संपर्क करें और उनके पोर्टफोलियो के रिस्क प्रोफाइल पर कच्चे तेल की अस्थिरता के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

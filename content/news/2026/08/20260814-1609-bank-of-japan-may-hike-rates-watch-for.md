@@ -33,10 +33,6 @@ action_command_hi:  "आने वाले हफ्तों में ग्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the Bank of Japan potentially hiking rates, we might see some global market volatility. I am monitoring your portfolio for any necessary adjustments."
-advisor_talking_point_hi: "Bank of Japan द्वारा ब्याज दरें बढ़ाने की संभावना के चलते ग्लोबल मार्केट में उतार-चढ़ाव हो सकता है। मैं आपके पोर्टफोलियो पर नजर रख रहा हूँ ताकि जरूरत पड़ने पर बदलाव किए जा सकें।"
-advisor_opportunity_en:   "Advise clients to maintain defensive positions or hedge against volatility if they are heavily invested in global-linked assets."
-advisor_opportunity_hi:   "क्लाइंट्स को सलाह दें कि यदि वे ग्लोबल-लिंक्ड एसेट्स में अधिक निवेशित हैं, तो वे डिफेंसिव पोजीशन बनाए रखें या हेजिंग का सहारा लें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

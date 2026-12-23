@@ -35,10 +35,6 @@ action_command_hi:  "RBI के दिशानिर्देशों के �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share an update on the new RBI guidelines regarding digital fraud protection. It is a positive step that will make banks more accountable for unauthorized transactions."
-advisor_talking_point_hi: "मैं डिजिटल धोखाधड़ी सुरक्षा के संबंध में RBI के नए दिशानिर्देशों पर एक अपडेट साझा करना चाहता था। यह एक सकारात्मक कदम है जो अनधिकृत ट्रांजेक्शन के लिए बैंकों को अधिक जवाबदेह बनाएगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to educate clients on digital hygiene and reinforce your role as their trusted financial guardian."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को डिजिटल सुरक्षा के प्रति जागरूक करने और उनके विश्वसनीय वित्तीय सलाहकार के रूप में अपनी भूमिका को मजबूत करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

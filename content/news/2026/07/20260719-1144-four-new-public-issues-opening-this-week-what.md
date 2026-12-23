@@ -34,10 +34,6 @@ action_command_hi:  "आवेदन करने से पहले प्र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that four new public issues are opening this week. If you are interested in participating, let's review the offer documents together to see if they align with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस हफ्ते चार नए पब्लिक इश्यू खुल रहे हैं। यदि आप इनमें निवेश करने के इच्छुक हैं, तो आइए साथ मिलकर इनके ऑफर डॉक्यूमेंट्स की समीक्षा करें ताकि यह देख सकें कि क्या ये आपके लॉन्ग-टर्म लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss asset allocation and whether an InvIT fits into the client's income-generating portfolio."
-advisor_opportunity_hi:   "इसे एसेट एलोकेशन पर चर्चा करने के अवसर के रूप में उपयोग करें और यह देखें कि क्या InvIT क्लाइंट के इनकम-जनरेटिंग पोर्टफोलियो के लिए उपयुक्त है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "Income Tax पोर्टल पर अपना रिफ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on ITR refunds in case you are tracking yours. It is a standard process, but do ensure your bank account is linked correctly on the portal."
-advisor_talking_point_hi: "अगर आप अपने ITR रिफंड का इंतज़ार कर रहे हैं, तो यह जानकारी आपके काम आएगी। यह एक सामान्य प्रक्रिया है, बस यह सुनिश्चित करें कि आपका बैंक अकाउंट पोर्टल पर सही तरीके से लिंक है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer a quick portfolio review while discussing their tax filing status."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और क्लाइंट के साथ उनके टैक्स फाइलिंग स्टेटस पर चर्चा करते हुए एक संक्षिप्त पोर्टफोलियो रिव्यू ऑफर करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

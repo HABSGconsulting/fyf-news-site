@@ -32,10 +32,6 @@ action_command_hi:  "अपने ओरिजिनल इन्वेस्ट
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Puravankara's Q1 results show a strong operational turnaround. It is a positive development for your real estate exposure."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Puravankara के Q1 परिणाम एक मजबूत ऑपरेशनल टर्नअराउंड दिखाते हैं। यह आपके रियल एस्टेट एक्सपोजर के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this performance update to discuss the broader recovery in the real estate sector with clients holding realty stocks."
-advisor_opportunity_hi:   "इस परफॉरमेंस अपडेट का उपयोग उन क्लाइंट्स के साथ रियल एस्टेट सेक्टर में रिकवरी पर चर्चा करने के लिए करें, जिनके पास रियल्टी स्टॉक्स हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

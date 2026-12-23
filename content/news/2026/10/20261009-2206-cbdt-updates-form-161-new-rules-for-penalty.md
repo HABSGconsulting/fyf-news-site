@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स सलाहकार से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The CBDT has updated Form 161 regarding penalty waivers. If you are currently in the process of resolving any tax notices, please let me know so we can review your documentation."
-advisor_talking_point_hi: "CBDT ने पेनल्टी माफी के संबंध में Form 161 को अपडेट किया है। यदि आप वर्तमान में किसी टैक्स नोटिस को सुलझाने की प्रक्रिया में हैं, तो कृपया मुझे बताएं ताकि हम आपके दस्तावेजों की समीक्षा कर सकें।"
-advisor_opportunity_en:   "Proactively reach out to clients with pending tax disputes to offer assistance with the updated filing process."
-advisor_opportunity_hi:   "जिन ग्राहकों के टैक्स विवाद लंबित हैं, उनसे सक्रिय रूप से संपर्क करें और उन्हें अपडेटेड फाइलिंग प्रक्रिया में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

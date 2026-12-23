@@ -35,10 +35,6 @@ action_command_hi:  "अपने पैसे को 444-दिन के ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag these 444-day special FD rates as a good option for your idle cash. It is a simple way to boost your portfolio yield while maintaining capital safety."
-advisor_talking_point_hi: "मैं आपको इन 444-दिन की स्पेशल FD दरों के बारे में बताना चाहता था, जो आपके खाली पड़े कैश के लिए एक अच्छा विकल्प हैं। यह capital safety बनाए रखते हुए आपके portfolio की yield बढ़ाने का एक सरल तरीका है।"
-advisor_opportunity_en:   "Use this data to initiate a portfolio review for clients holding excessive cash in savings accounts."
-advisor_opportunity_hi:   "इस डेटा का उपयोग उन क्लाइंट्स के साथ portfolio review शुरू करने के लिए करें जिनके savings account में बहुत अधिक कैश पड़ा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

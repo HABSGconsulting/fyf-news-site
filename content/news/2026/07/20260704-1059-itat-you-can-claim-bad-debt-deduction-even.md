@@ -33,10 +33,6 @@ action_command_hi:  "अपने टैक्स एडवाइजर से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "This ITAT ruling is a helpful clarification for your tax planning, allowing for earlier deduction of bad debts."
-advisor_talking_point_hi: "यह ITAT का फैसला आपकी टैक्स प्लानिंग के लिए एक उपयोगी स्पष्टीकरण है, जो बैड डेट्स के जल्द डिडक्शन की अनुमति देता है।"
-advisor_opportunity_en:   "Proactively reach out to business clients who have significant outstanding receivables to optimize their current tax liability."
-advisor_opportunity_hi:   "उन बिजनेस क्लाइंट्स से संपर्क करें जिनके पास महत्वपूर्ण बकाया राशि है, ताकि वे अपनी वर्तमान टैक्स लायबिलिटी को ऑप्टिमाइज़ कर सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

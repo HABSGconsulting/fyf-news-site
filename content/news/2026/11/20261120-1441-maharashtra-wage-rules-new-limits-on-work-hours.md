@@ -33,10 +33,6 @@ action_command_hi:  "अपनी हालिया सैलरी स्ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you have clients running businesses in Maharashtra, they should review their payroll compliance immediately to avoid potential labor disputes."
-advisor_talking_point_hi: "यदि आपके क्लाइंट्स महाराष्ट्र में व्यवसाय चलाते हैं, तो उन्हें लेबर विवादों से बचने के लिए तुरंत अपनी पेरोल अनुपालन (payroll compliance) की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Reach out to your MSME business owner clients to offer assistance in auditing their payroll systems for the new regulatory changes."
-advisor_opportunity_hi:   "अपने MSME व्यवसाय मालिक क्लाइंट्स से संपर्क करें और उन्हें नए विनियामक परिवर्तनों के लिए अपने पेरोल सिस्टम का ऑडिट करने में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

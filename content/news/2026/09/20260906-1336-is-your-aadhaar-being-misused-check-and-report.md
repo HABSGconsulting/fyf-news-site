@@ -40,10 +40,6 @@ action_command_hi:  "अपने Aadhaar से जुड़े सभी म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I'm sharing a critical security update regarding your Aadhaar. Please take a moment to verify your linked mobile numbers on the Sanchar Saathi portal to prevent potential identity fraud."
-advisor_talking_point_hi: "मैं आपके Aadhaar से संबंधित एक महत्वपूर्ण सुरक्षा अपडेट साझा कर रहा हूं। कृपया संभावित धोखाधड़ी से बचने के लिए Sanchar Saathi पोर्टल पर अपने लिंक किए गए मोबाइल नंबरों की जांच करने के लिए थोड़ा समय निकालें।"
-advisor_opportunity_en:   "This is a great trust-building exercise. By proactively guiding clients to secure their digital identity, you reinforce your role as a guardian of their overall financial health."
-advisor_opportunity_hi:   "यह विश्वास बनाने का एक बेहतरीन तरीका है। क्लाइंट्स को उनकी डिजिटल पहचान सुरक्षित करने के लिए मार्गदर्शन देकर, आप उनके समग्र वित्तीय स्वास्थ्य के रक्षक के रूप में अपनी भूमिका को मजबूत करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

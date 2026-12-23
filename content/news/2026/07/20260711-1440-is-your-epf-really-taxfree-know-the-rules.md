@@ -33,10 +33,6 @@ action_command_hi:  "निकासी की योजना बनाने �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that EPF taxation isn't as straightforward as many believe, especially if you have had career breaks or multiple job switches. It is worth reviewing your withdrawal timeline to avoid unnecessary tax hits."
-advisor_talking_point_hi: "मैं यह बताना चाहता था कि EPF पर टैक्स के नियम उतने सरल नहीं हैं जितना लोग समझते हैं, खासकर यदि आपने करियर में ब्रेक लिया है या नौकरी बदली है। अनावश्यक टैक्स से बचने के लिए अपनी निकासी की समय-सीमा की समीक्षा करना उचित होगा।"
-advisor_opportunity_en:   "Use this as a conversation starter to review a client's overall retirement corpus and ensure their EPF, NPS, and mutual fund strategy is tax-optimized."
-advisor_opportunity_hi:   "इसे एक बातचीत शुरू करने के माध्यम के रूप में उपयोग करें ताकि क्लाइंट के रिटायरमेंट कॉर्पस की समीक्षा की जा सके और यह सुनिश्चित किया जा सके कि उनकी EPF, NPS और mutual fund रणनीति टैक्स-ऑप्टिमाइज़्ड है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

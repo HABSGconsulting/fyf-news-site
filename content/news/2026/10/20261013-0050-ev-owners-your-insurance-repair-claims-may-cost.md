@@ -33,10 +33,6 @@ action_command_hi:  "अपनी मोटर इंश्योरेंस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that EV maintenance and insurance costs are trending higher than traditional vehicles. Please ensure your policy covers specific EV components adequately."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि EV का मेंटेनेंस और इंश्योरेंस खर्च पारंपरिक वाहनों की तुलना में अधिक है। कृपया सुनिश्चित करें कि आपकी पॉलिसी में EV के विशिष्ट पार्ट्स के लिए पर्याप्त कवरेज है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' general insurance portfolios and ensure they have adequate add-ons for their vehicles."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के जनरल इंश्योरेंस पोर्टफोलियो की समीक्षा करने और यह सुनिश्चित करने के लिए करें कि उनके वाहनों के लिए पर्याप्त ऐड-ऑन मौजूद हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

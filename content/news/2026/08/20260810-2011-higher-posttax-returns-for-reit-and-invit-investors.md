@@ -34,10 +34,6 @@ action_command_hi:  "अपने नवीनतम वितरण विव�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that recent tax updates for REITs and InvITs could improve your post-tax yields. Please check your latest distribution statement to see how much of your payout is now tax-free."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि REIT और InvIT के लिए हालिया टैक्स अपडेट से आपके पोस्ट-टैक्स रिटर्न में सुधार हो सकता है। कृपया अपने नवीनतम वितरण विवरण की जांच करें कि आपके पेआउट का कितना हिस्सा अब टैक्स-फ्री है।"
-advisor_opportunity_en:   "Use this clarity to re-evaluate REITs and InvITs as a tax-efficient income source for your HNI clients."
-advisor_opportunity_hi:   "इस स्पष्टता का उपयोग अपने HNI क्लाइंट्स के लिए REITs और InvITs को एक टैक्स-एफिशिएंट इनकम सोर्स के रूप में फिर से पेश करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

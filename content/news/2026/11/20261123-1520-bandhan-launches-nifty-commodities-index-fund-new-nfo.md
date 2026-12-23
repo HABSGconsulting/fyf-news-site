@@ -33,10 +33,6 @@ action_command_hi:  "अपने पोर्टफोलियो के स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new Bandhan Nifty Commodities Index Fund NFO. It is a thematic play, so we should only consider it if you are looking to increase your tactical exposure to cyclical sectors."
-advisor_talking_point_hi: "मैं आपको Bandhan Nifty Commodities Index Fund के नए NFO के बारे में बताना चाहता था। यह एक थीमेटिक फंड है, इसलिए हमें इसे तभी देखना चाहिए यदि आप साइक्लिकल सेक्टर में अपना एक्सपोजर बढ़ाना चाहते हैं।"
-advisor_opportunity_en:   "Use this NFO to initiate a conversation about sector-specific risks and the role of thematic funds in a core-satellite portfolio."
-advisor_opportunity_hi:   "इस NFO का उपयोग सेक्टर-विशिष्ट जोखिमों और कोर-सैटेलाइट पोर्टफोलियो में थीमेटिक फंड की भूमिका पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "अपना अलॉटमेंट स्टेटस �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the Gaja Alternative Asset Management IPO allotment is expected today. Please check your status via the registrar portal."
-advisor_talking_point_hi: "मैं आपको अपडेट करना चाहता था कि Gaja Alternative Asset Management IPO का अलॉटमेंट आज आने की उम्मीद है। कृपया रजिस्ट्रार पोर्टल के माध्यम से अपना स्टेटस चेक करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's IPO strategy and portfolio allocation for future listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की IPO रणनीति और भविष्य की लिस्टिंग के लिए पोर्टफोलियो एलोकेशन पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

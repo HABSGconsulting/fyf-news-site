@@ -34,10 +34,6 @@ action_command_hi:  "यदि आप एक अलॉटी हैं, तो �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the recent volatility in Ardee Industries, I recommend reviewing your holding. If you are sitting on gains, it might be prudent to protect them with a stop-loss."
-advisor_talking_point_hi: "Ardee Industries में हालिया उतार-चढ़ाव को देखते हुए, मैं आपको अपनी होल्डिंग की समीक्षा करने की सलाह देता हूँ। यदि आप मुनाफे में हैं, तो स्टॉप-लॉस के साथ इसे सुरक्षित करना समझदारी हो सकती है।"
-advisor_opportunity_en:   "Reach out to clients who participated in the IPO to discuss their exit strategy and risk management."
-advisor_opportunity_hi:   "IPO में भाग लेने वाले क्लाइंट्स से संपर्क करें और उनकी एग्जिट स्ट्रैटेजी और रिस्क मैनेजमेंट पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपने बैंक की आधिकारिक �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Several banks have updated their credit card fee structures this month. It is worth reviewing your current card usage to ensure you are still getting the best value."
-advisor_talking_point_hi: "कई बैंकों ने इस महीने अपने क्रेडिट कार्ड शुल्क ढांचे को अपडेट किया है। यह सुनिश्चित करने के लिए कि आपको अभी भी सर्वोत्तम लाभ मिल रहा है, अपने वर्तमान कार्ड उपयोग की समीक्षा करना उचित है।"
-advisor_opportunity_en:   "Advise clients to switch to cards that offer better rewards for their specific spending patterns."
-advisor_opportunity_hi:   "ग्राहकों को उन कार्डों पर स्विच करने की सलाह दें जो उनके विशिष्ट खर्च पैटर्न के लिए बेहतर रिवॉर्ड प्रदान करते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

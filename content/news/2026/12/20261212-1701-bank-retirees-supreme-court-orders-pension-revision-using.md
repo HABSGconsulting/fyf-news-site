@@ -32,10 +32,6 @@ action_command_hi:  "अपने नवीनतम पेंशन स्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "This is a positive development for our retired banking clients. Please check your pension statements for any updates following this Supreme Court order."
-advisor_talking_point_hi: "यह हमारे सेवानिवृत्त बैंकिंग क्लाइंट्स के लिए एक सकारात्मक खबर है। कृपया इस सुप्रीम कोर्ट के आदेश के बाद किसी भी अपडेट के लिए अपने पेंशन स्टेटमेंट की जांच करें।"
-advisor_opportunity_en:   "Reach out to retired banking clients to help them calculate their expected pension arrears and reinvest the surplus."
-advisor_opportunity_hi:   "सेवानिवृत्त बैंकिंग क्लाइंट्स से संपर्क करें ताकि उन्हें उनके अपेक्षित पेंशन एरियर की गणना करने और अतिरिक्त राशि को फिर से निवेश करने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

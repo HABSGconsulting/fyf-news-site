@@ -31,10 +31,6 @@ action_command_hi:  "यदि आप आगामी डिविडेंड �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that Indraprastha Medical has posted solid Q1 numbers and announced a dividend. If you hold this stock, please note the record date is September 18."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Indraprastha Medical ने Q1 के अच्छे नतीजे पेश किए हैं और डिविडेंड की घोषणा की है। यदि आपके पास यह शेयर है, तो कृपया ध्यान दें कि रिकॉर्ड डेट 18 सितंबर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's healthcare sector exposure and confirm if they wish to reinvest the upcoming dividend."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट के हेल्थकेयर सेक्टर एक्सपोजर की समीक्षा करने और यह पुष्टि करने के लिए करें कि क्या वे आगामी डिविडेंड को फिर से निवेश करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

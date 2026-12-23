@@ -33,10 +33,6 @@ action_command_hi:  "सिर्फ headline profit पर ध्यान द�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that Ambuja Cements' 90% profit drop is a technical accounting adjustment, not a decline in business health. The 10% revenue growth shows the core business remains stable."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि Ambuja Cements के मुनाफे में 90% की गिरावट एक तकनीकी accounting adjustment है, न कि व्यापारिक कमजोरी। 10% की revenue growth दिखाती है कि मुख्य व्यवसाय स्थिर है।"
-advisor_opportunity_en:   "Use this to educate clients on distinguishing between accounting noise and operational performance in their portfolio companies."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि कैसे उनके portfolio की कंपनियों में accounting noise और operational performance के बीच अंतर किया जाए।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अपनी अगली क्रेडिट आवश�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed a trend in rising gold loan usage. If you are considering credit for short-term needs, let's discuss if a gold loan is more cost-effective than a personal loan for your situation."
-advisor_talking_point_hi: "मैंने गोल्ड लोन के बढ़ते उपयोग का एक ट्रेंड देखा है। यदि आप अल्पकालिक जरूरतों के लिए क्रेडिट पर विचार कर रहे हैं, तो आइए चर्चा करें कि क्या आपकी स्थिति के लिए पर्सनल लोन की तुलना में गोल्ड लोन अधिक किफायती है।"
-advisor_opportunity_en:   "Discuss debt restructuring with clients who have high-interest personal loans by comparing them with gold loan alternatives."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ कर्ज पुनर्गठन (debt restructuring) पर चर्चा करें जिनके पास उच्च ब्याज वाले पर्सनल लोन हैं, और उनकी तुलना गोल्ड लोन के विकल्पों से करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "अपने रिटायरमेंट कॉर्प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the Karnataka HC ruling on EPS-95, which confirms that pension payouts will remain as per current amendments. We should review your retirement cash flow plan to ensure your other investments can bridge any expected shortfall."
-advisor_talking_point_hi: "मैं आपको EPS-95 पर कर्नाटक HC के फैसले के बारे में बताना चाहता था, जिससे यह स्पष्ट हो गया है कि पेंशन भुगतान मौजूदा संशोधनों के अनुसार ही रहेंगे। हमें आपकी रिटायरमेंट कैश फ्लो योजना की समीक्षा करनी चाहिए ताकि यह सुनिश्चित हो सके कि आपके अन्य निवेश किसी भी संभावित कमी को पूरा कर सकें।"
-advisor_opportunity_en:   "Use this clarity to initiate a comprehensive retirement gap analysis for clients, positioning NPS or annuity products as a solution for the pension shortfall."
-advisor_opportunity_hi:   "इस स्पष्टता का उपयोग क्लाइंट्स के लिए व्यापक रिटायरमेंट गैप एनालिसिस करने के लिए करें, और पेंशन की कमी को पूरा करने के लिए NPS या एन्युटी प्रोडक्ट्स को एक समाधान के रूप में पेश करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

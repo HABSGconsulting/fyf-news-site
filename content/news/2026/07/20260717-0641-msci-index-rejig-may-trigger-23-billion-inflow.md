@@ -34,10 +34,6 @@ action_command_hi:  "शॉर्ट-टर्म उतार-चढ़ाव �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the upcoming MSCI rebalancing could lead to some short-term volatility in specific large-cap stocks. We should keep an eye on these movements as passive funds adjust their holdings."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि आगामी MSCI रीबैलेंसिंग के कारण कुछ लार्ज-कैप शेयरों में शॉर्ट-टर्म उतार-चढ़ाव हो सकता है। जैसे-जैसे पैसिव फंड्स अपनी होल्डिंग्स को एडजस्ट करेंगे, हमें इन गतिविधियों पर नजर रखनी चाहिए।"
-advisor_opportunity_en:   "Use this as a touchpoint to review client portfolios for quality stocks that might benefit from institutional buying pressure."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के पोर्टफोलियो की समीक्षा करने के लिए करें, ताकि उन क्वालिटी शेयरों की पहचान की जा सके जिन्हें संस्थागत खरीदारी से फायदा हो सकता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

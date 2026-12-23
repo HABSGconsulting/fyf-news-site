@@ -33,10 +33,6 @@ action_command_hi:  "कंपनी की वित्तीय स्थि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that Inox Air Products has filed for an IPO. We will monitor the DRHP to see if it fits your portfolio strategy."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Inox Air Products ने IPO के लिए आवेदन किया है। हम DRHP पर नजर रखेंगे कि क्या यह आपके पोर्टफोलियो के लिए सही है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss your client's interest in new listings and their current IPO allocation strategy."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के साथ नई लिस्टिंग में रुचि और उनकी IPO एलोकेशन रणनीति पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

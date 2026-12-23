@@ -34,10 +34,6 @@ action_command_hi:  "अपना पासपोर्ट और विदे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is moving toward digital KYC for NRIs, which will make onboarding much faster. I will keep you updated as soon as the final guidelines are released."
-advisor_talking_point_hi: "SEBI अब NRI के लिए डिजिटल KYC की ओर बढ़ रहा है, जिससे निवेश प्रक्रिया बहुत तेज हो जाएगी। जैसे ही अंतिम दिशानिर्देश जारी होंगे, मैं आपको सूचित कर दूंगा।"
-advisor_opportunity_en:   "Reach out to your NRI prospects to discuss their investment goals, as the barrier to entry is set to decrease significantly."
-advisor_opportunity_hi:   "अपने NRI संभावित ग्राहकों से उनके निवेश लक्ष्यों पर चर्चा करने के लिए संपर्क करें, क्योंकि प्रवेश की बाधा काफी कम होने वाली है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

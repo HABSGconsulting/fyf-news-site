@@ -33,10 +33,6 @@ action_command_hi:  "अपने PAN का उपयोग करके रज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to update you that the Laser Power & Infra IPO allotment is expected today. If you applied, please check your status on the registrar's portal."
-advisor_talking_point_hi: "मैं आपको अपडेट करना चाहता था कि Laser Power & Infra IPO का अलॉटमेंट आज आने की उम्मीद है। यदि आपने आवेदन किया है, तो कृपया रजिस्ट्रार के पोर्टल पर अपना स्टेटस चेक करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's IPO strategy and ensure their demat account is ready for listing day."
-advisor_opportunity_hi:   "इसे क्लाइंट की IPO रणनीति पर चर्चा करने के लिए एक अवसर के रूप में उपयोग करें और सुनिश्चित करें कि उनका demat अकाउंट लिस्टिंग डे के लिए तैयार है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "अपने इंटरनेशनल फंड एल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the recent US-China tech developments. While this may cause short-term volatility in global tech stocks, it does not change the long-term thesis for your international investments."
-advisor_talking_point_hi: "मैं आपको US-China के बीच हालिया tech घटनाक्रमों के बारे में बताना चाहता था। हालांकि इससे ग्लोबल tech स्टॉक्स में अल्पकालिक अस्थिरता आ सकती है, लेकिन यह आपके इंटरनेशनल निवेश के दीर्घकालिक नजरिए को नहीं बदलता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the diversification benefits of international funds with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ इंटरनेशनल फंड्स के डायवर्सिफिकेशन लाभों की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

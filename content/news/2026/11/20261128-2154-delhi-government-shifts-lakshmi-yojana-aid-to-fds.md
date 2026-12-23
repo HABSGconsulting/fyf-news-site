@@ -33,10 +33,6 @@ action_command_hi:  "अपने पंजीकृत बैंक खात�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Delhi government is moving Lakshmi Yojana payouts to FDs temporarily due to technical issues. If you have clients relying on these government transfers, please advise them to monitor their bank statements."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि तकनीकी समस्याओं के कारण दिल्ली सरकार लक्ष्मी योजना का भुगतान अस्थायी रूप से FD के माध्यम से कर रही है। यदि आपके क्लाइंट्स इस योजना का लाभ ले रहे हैं, तो उन्हें अपने बैंक स्टेटमेंट पर नज़र रखने की सलाह दें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on the safety and utility of FDs as a parking vehicle for liquidity during administrative transitions."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट्स को यह समझाने के लिए करें कि प्रशासनिक बदलावों के दौरान लिक्विडिटी के लिए FD एक सुरक्षित विकल्प है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

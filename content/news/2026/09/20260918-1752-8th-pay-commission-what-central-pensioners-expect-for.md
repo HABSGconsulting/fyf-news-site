@@ -32,10 +32,6 @@ action_command_hi:  "अपने पेंशन ढांचे में स�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "As discussions around the 8th Pay Commission progress, I am keeping a close watch on how these changes might impact your retirement income planning."
-advisor_talking_point_hi: "जैसे-जैसे 8th Pay Commission के आसपास चर्चा आगे बढ़ रही है, मैं इस पर कड़ी नजर रख रहा हूं कि ये बदलाव आपकी सेवानिवृत्ति आय योजना को कैसे प्रभावित कर सकते हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the overall retirement corpus of government-employed clients to ensure they aren't over-reliant on pension alone."
-advisor_opportunity_hi:   "सरकारी नौकरी वाले क्लाइंट्स के साथ उनके कुल रिटायरमेंट कॉर्पस की समीक्षा करने के लिए इसे एक अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि वे केवल पेंशन पर ही निर्भर न रहें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

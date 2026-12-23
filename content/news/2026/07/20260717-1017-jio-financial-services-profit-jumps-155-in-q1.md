@@ -34,10 +34,6 @@ action_command_hi:  "अपने इक्विटी पोर्टफोल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Jio Financial Services has posted very strong Q1 growth. It is worth monitoring how this momentum impacts your financial sector allocation."
-advisor_talking_point_hi: "Jio Financial Services ने Q1 में बहुत मजबूत ग्रोथ दर्ज की है। यह देखना महत्वपूर्ण है कि यह मोमेंटम आपके फाइनेंशियल सेक्टर के एलोकेशन को कैसे प्रभावित करता है।"
-advisor_opportunity_en:   "Discuss the growth potential of the fintech lending space with clients looking for new-age financial stock exposure."
-advisor_opportunity_hi:   "जो क्लाइंट्स नए जमाने के फाइनेंशियल शेयरों में निवेश करना चाहते हैं, उनके साथ फिनटेक लेंडिंग स्पेस की ग्रोथ संभावनाओं पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

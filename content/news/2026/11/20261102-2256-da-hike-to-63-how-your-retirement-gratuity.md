@@ -32,10 +32,6 @@ action_command_hi:  "नई DA दर और ₹25 लाख की ग्रे
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the recent DA hike, it is a good time to review your retirement plan. If you are a central government employee, your gratuity projections may have improved."
-advisor_talking_point_hi: "हाल ही में हुई DA बढ़ोतरी के साथ, अब अपने रिटायरमेंट प्लान की समीक्षा करने का सही समय है। यदि आप केंद्र सरकार के कर्मचारी हैं, तो आपकी ग्रेच्युटी का अनुमान बेहतर हो सकता है।"
-advisor_opportunity_en:   "Use this to initiate a retirement planning review with salaried clients who are government employees."
-advisor_opportunity_hi:   "इसका उपयोग उन वेतनभोगी क्लाइंट्स के साथ रिटायरमेंट प्लानिंग की समीक्षा शुरू करने के लिए करें जो सरकारी कर्मचारी हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

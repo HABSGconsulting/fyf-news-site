@@ -33,10 +33,6 @@ action_command_hi:  "अपना PAN कार्ड साथ रखें औ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the importance of keeping your financial records clean during the festive gold buying season. Please ensure you use digital modes for high-value purchases to avoid unnecessary tax scrutiny."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि त्योहारी सीजन में सोना खरीदते समय अपने वित्तीय रिकॉर्ड को व्यवस्थित रखें। अनावश्यक टैक्स जांच से बचने के लिए बड़ी खरीदारी के लिए डिजिटल माध्यमों का ही उपयोग करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss moving gold investments from physical assets to Sovereign Gold Bonds (SGBs) for better tax efficiency."
-advisor_opportunity_hi:   "इसे एक अवसर के रूप में उपयोग करें और ग्राहकों को भौतिक सोने के बजाय बेहतर टैक्स दक्षता के लिए सॉवरेन गोल्ड बॉन्ड (SGB) में निवेश करने की सलाह दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

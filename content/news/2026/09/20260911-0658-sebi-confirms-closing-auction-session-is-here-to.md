@@ -34,10 +34,6 @@ action_command_hi:  "दिन के अंत में अपनी ट्र
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI has confirmed the Closing Auction Session is here to stay. This provides long-term stability for price discovery at the market close."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI ने स्पष्ट कर दिया है कि Closing Auction Session जारी रहेगा। यह बाजार बंद होने के समय प्राइस डिस्कवरी के लिए दीर्घकालिक स्थिरता प्रदान करता है।"
-advisor_opportunity_en:   "Use this update to discuss execution efficiency with HNI clients who participate in large-block trades at market close."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग उन HNI क्लाइंट्स के साथ निष्पादन दक्षता पर चर्चा करने के लिए करें जो बाजार बंद होने के समय बड़े ब्लॉक ट्रेडों में भाग लेते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

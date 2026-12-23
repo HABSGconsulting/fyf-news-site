@@ -32,10 +32,6 @@ action_command_hi:  "अपने वॉलेट को सक्रिय र�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that digital wallets are now charging inactivity fees; please ensure your accounts are active to avoid unnecessary charges."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि डिजिटल वॉलेट अब निष्क्रियता पर शुल्क लगा रहे हैं; अनावश्यक शुल्क से बचने के लिए सुनिश्चित करें कि आपके खाते सक्रिय हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to help clients consolidate their digital financial accounts and improve their overall KYC hygiene."
-advisor_opportunity_hi:   "इसका उपयोग ग्राहकों को उनके डिजिटल वित्तीय खातों को व्यवस्थित करने और उनके KYC स्वच्छता में सुधार करने में मदद करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

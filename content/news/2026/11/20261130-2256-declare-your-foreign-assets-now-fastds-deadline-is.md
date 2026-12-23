@@ -33,10 +33,6 @@ action_command_hi:  "अपने वित्तीय इतिहास म�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the FAST-DS scheme deadline for any foreign assets you might have held historically. It is a critical window to regularise your tax filings and avoid future penalties."
-advisor_talking_point_hi: "मैं आपको FAST-DS योजना की समय सीमा के बारे में याद दिलाना चाहता था, यदि आपके पास ऐतिहासिक रूप से कोई विदेशी संपत्ति रही है। यह अपने टैक्स फाइलिंग को नियमित करने और भविष्य के जुर्माने से बचने का एक महत्वपूर्ण अवसर है।"
-advisor_opportunity_en:   "Use this to reach out to HNI clients who may have legacy foreign accounts to ensure their tax compliance is up to date."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI ग्राहकों तक पहुंचने के लिए करें जिनके पास पुरानी विदेशी खाते हो सकते हैं, ताकि यह सुनिश्चित किया जा सके कि उनका टैक्स अनुपालन अपडेट है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

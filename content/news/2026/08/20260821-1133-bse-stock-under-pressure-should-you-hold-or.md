@@ -33,10 +33,6 @@ action_command_hi:  "कोई भी नया निवेश निर्ण�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent volatility in BSE shares due to regulatory changes. It's a good time to review your exposure to exchange stocks in your portfolio."
-advisor_talking_point_hi: "मैं BSE शेयरों में हालिया रेगुलेटरी बदलावों के कारण आई अस्थिरता के बारे में बताना चाहता था। अपने पोर्टफोलियो में एक्सचेंज शेयरों के एक्सपोजर की समीक्षा करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this correction to discuss risk management and portfolio diversification with clients heavily invested in financial services."
-advisor_opportunity_hi:   "इस करेक्शन का उपयोग उन क्लाइंट्स के साथ रिस्क मैनेजमेंट और पोर्टफोलियो डाइवर्सिफिकेशन पर चर्चा करने के लिए करें, जिनका फाइनेंशियल सर्विसेज में भारी निवेश है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

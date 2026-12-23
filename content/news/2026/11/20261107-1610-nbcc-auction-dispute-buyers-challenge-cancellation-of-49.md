@@ -34,10 +34,6 @@ action_command_hi:  "नीलामी के सभी नियमों औ�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the ongoing legal dispute regarding the NBCC auction to ensure you are aware of the risks involved in government property bidding. Transparency in such processes is critical, and we should exercise extra caution with similar future opportunities."
-advisor_talking_point_hi: "मैं NBCC नीलामी को लेकर चल रहे कानूनी विवाद के बारे में आपको सचेत करना चाहता था, ताकि आप सरकारी प्रॉपर्टी की नीलामी में शामिल होने वाले जोखिमों को समझ सकें। ऐसी प्रक्रियाओं में पारदर्शिता बहुत महत्वपूर्ण है, और हमें भविष्य के ऐसे अवसरों में अतिरिक्त सावधानी बरतनी चाहिए।"
-advisor_opportunity_en:   "Use this as a case study to advise clients on the importance of due diligence and legal vetting when participating in high-value government auctions."
-advisor_opportunity_hi:   "इसे एक केस स्टडी के रूप में उपयोग करें और क्लाइंट्स को सलाह दें कि उच्च-मूल्य वाली सरकारी नीलामियों में भाग लेते समय उचित परिश्रम (due diligence) और कानूनी जांच कितनी महत्वपूर्ण है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

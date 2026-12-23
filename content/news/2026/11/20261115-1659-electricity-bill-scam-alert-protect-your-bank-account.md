@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी अनचाहे पेमेंट �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the rise in sophisticated electricity bill scams, I urge you to be cautious. Please remember that no legitimate utility provider will ask for your KYC details or bank credentials over a phone call."
-advisor_talking_point_hi: "बिजली बिल से जुड़े बढ़ते फ्रॉड को देखते हुए, मैं आपसे सतर्क रहने का आग्रह करता हूँ। कृपया याद रखें कि कोई भी वैध यूटिलिटी प्रदाता फोन कॉल पर आपसे KYC विवरण या बैंक क्रेडेंशियल्स नहीं मांगेगा।"
-advisor_opportunity_en:   "Position yourself as a trusted advisor by proactively educating clients on digital hygiene and security, strengthening the client-advisor bond."
-advisor_opportunity_hi:   "डिजिटल सुरक्षा और हाइजीन पर क्लाइंट्स को शिक्षित करके एक भरोसेमंद सलाहकार के रूप में अपनी छवि मजबूत करें और क्लाइंट-एडवाइजर संबंध को गहरा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

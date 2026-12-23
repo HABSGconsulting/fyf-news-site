@@ -33,10 +33,6 @@ action_command_hi:  "चालू वित्तीय वर्ष में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that if you are planning an extended stay in India, we should review your residency status to ensure your global income remains tax-efficient. It is better to plan your travel dates now to avoid any unexpected tax complications."
-advisor_talking_point_hi: "मैं आपको यह बताना चाहता था कि यदि आप भारत में लंबी अवधि तक रहने की योजना बना रहे हैं, तो हमें आपके रेजिडेंसी स्टेटस की समीक्षा करनी चाहिए ताकि आपकी वैश्विक आय टैक्स-कुशल बनी रहे। किसी भी अनपेक्षित टैक्स जटिलता से बचने के लिए अभी अपनी यात्रा की तारीखों की योजना बनाना बेहतर है।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning services to your NRI clients. Proactively managing their stay duration is a high-value advisory service."
-advisor_opportunity_hi:   "इसे अपने NRI क्लाइंट्स को टैक्स-प्लानिंग सेवाएं प्रदान करने के एक अवसर के रूप में उपयोग करें। उनके प्रवास की अवधि को सक्रिय रूप से प्रबंधित करना एक उच्च-मूल्य वाली सलाहकार सेवा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

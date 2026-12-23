@@ -35,10 +35,6 @@ action_command_hi:  "विदेश पैसे भेजने से पह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Good news for those with family or education expenses abroad. New RBI rules mean you can now demand full transparency on your bank's forex charges."
-advisor_talking_point_hi: "विदेश में परिवार या शिक्षा के खर्च वाले लोगों के लिए अच्छी खबर है। RBI के नए नियमों का मतलब है कि अब आप अपने बैंक से फॉरेक्स चार्ज पर पूरी पारदर्शिता की मांग कर सकते हैं।"
-advisor_opportunity_en:   "Help your clients optimize their international transfers by guiding them on how to compare bank rates and avoid excessive markups."
-advisor_opportunity_hi:   "अपने ग्राहकों को बैंक रेट की तुलना करने और अत्यधिक मार्कअप से बचने के तरीके बताकर उनके अंतरराष्ट्रीय ट्रांसफर को ऑप्टिमाइज़ करने में मदद करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

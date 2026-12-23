@@ -32,10 +32,6 @@ action_command_hi:  "अगले वेतन चक्र से शुरू 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The government has confirmed the 3% DA hike. If you are a central government employee, let's discuss how to channel this extra cash into your long-term goals."
-advisor_talking_point_hi: "सरकार ने 3% DA बढ़ोतरी की पुष्टि कर दी है। यदि आप एक केंद्रीय कर्मचारी हैं, तो आइए चर्चा करें कि इस अतिरिक्त राशि को आपके लॉन्ग-टर्म लक्ष्यों में कैसे निवेश किया जाए।"
-advisor_opportunity_en:   "Use this news to initiate a financial planning review with government employee clients who may have idle cash."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन सरकारी कर्मचारी क्लाइंट्स के साथ वित्तीय योजना की समीक्षा शुरू करने के लिए करें जिनके पास अतिरिक्त नकदी हो सकती है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

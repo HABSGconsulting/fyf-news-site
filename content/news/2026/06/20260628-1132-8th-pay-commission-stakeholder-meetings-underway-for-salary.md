@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य में संभावित वे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "With the 8th Pay Commission discussions progressing, it is a good time to revisit your long-term investment strategy. We can plan for potential surplus income to optimize your portfolio once the new pay structure is announced."
-advisor_talking_point_hi: "8th pay commission की चर्चाएं आगे बढ़ रही हैं, तो यह अपनी दीर्घकालिक निवेश रणनीति पर फिर से विचार करने का सही समय है। नई वेतन संरचना घोषित होने के बाद हम अतिरिक्त आय को निवेश में बदलने की योजना बना सकते हैं।"
-advisor_opportunity_en:   "Proactively reach out to government employee clients to discuss how they can allocate potential future salary hikes into SIPs or NPS to maximize long-term wealth."
-advisor_opportunity_hi:   "सरकारी कर्मचारी क्लाइंट्स से संपर्क करें और चर्चा करें कि वे भविष्य में होने वाली वेतन वृद्धि को SIP या NPS में निवेश करके अपनी संपत्ति कैसे बढ़ा सकते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

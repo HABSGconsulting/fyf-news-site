@@ -35,10 +35,6 @@ action_command_hi:  "कल बाजार खुलने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the NSE IPO lists tomorrow. With a modest 2.4% premium expected, it is a good time to review your allocation if you were allotted shares."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि NSE IPO कल लिस्ट हो रहा है। 2.4% के मामूली प्रीमियम की उम्मीद है, इसलिए यदि आपको शेयर आवंटित हुए हैं, तो यह आपके पोर्टफोलियो एलोकेशन की समीक्षा करने का सही समय है।"
-advisor_opportunity_en:   "Use this listing to discuss long-term wealth creation vs. short-term listing gains with clients who received allotment."
-advisor_opportunity_hi:   "जिन्हें शेयर मिले हैं, उनके साथ लॉन्ग-टर्म वेल्थ क्रिएशन बनाम शॉर्ट-टर्म लिस्टिंग गेन पर चर्चा करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

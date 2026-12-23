@@ -35,10 +35,6 @@ action_command_hi:  "अंतिम नियमों के लागू ह�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The RBI is introducing more user-centric security controls for digital payments. It is a great step toward safer transactions for your daily needs."
-advisor_talking_point_hi: "RBI डिजिटल भुगतान के लिए अधिक उपयोगकर्ता-केंद्रित सुरक्षा नियंत्रण ला रहा है। यह आपकी दैनिक जरूरतों के लिए सुरक्षित लेनदेन की दिशा में एक बड़ा कदम है।"
-advisor_opportunity_en:   "Educate your clients on these upcoming features to build trust and demonstrate your commitment to their financial security."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को इन आगामी सुविधाओं के बारे में शिक्षित करें ताकि विश्वास बढ़े और आप उनकी वित्तीय सुरक्षा के प्रति अपनी प्रतिबद्धता दिखा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

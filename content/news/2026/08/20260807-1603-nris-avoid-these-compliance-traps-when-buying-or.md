@@ -34,10 +34,6 @@ action_command_hi:  "अपने TDS दायित्वों को सत�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that property transactions in India require strict adherence to FEMA and TDS rules. Please ensure we review your documentation before you finalize any sale or purchase."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता हूँ कि भारत में प्रॉपर्टी ट्रांजेक्शन के लिए FEMA और TDS नियमों का सख्ती से पालन करना आवश्यक है। कृपया सुनिश्चित करें कि कोई भी बिक्री या खरीद फाइनल करने से पहले हम आपके कागजात की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer tax-planning services for your NRI clients' property portfolios."
-advisor_opportunity_hi:   "इसे अपने NRI क्लाइंट्स के प्रॉपर्टी पोर्टफोलियो के लिए टैक्स-प्लानिंग सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "थीमैटिक घोषणाओं के का�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the sudden volatility in Reliance Power following their AI pivot announcement. It is a speculative move, so please avoid chasing this rally if it doesn't fit your risk profile."
-advisor_talking_point_hi: "मैं आपको Reliance Power में आई अचानक तेजी के बारे में बताना चाहता था, जो उनकी AI रणनीति की घोषणा के बाद हुई है। यह एक सट्टा कदम हो सकता है, इसलिए यदि यह आपके रिस्क प्रोफाइल में फिट नहीं बैठता है, तो इस रैली के पीछे भागने से बचें।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss the difference between fundamental value and thematic hype with your clients."
-advisor_opportunity_hi:   "अपने क्लाइंट्स के साथ फंडामेंटल वैल्यू और थीमैटिक हाइप के बीच के अंतर पर चर्चा करने के लिए इसे एक बातचीत की शुरुआत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

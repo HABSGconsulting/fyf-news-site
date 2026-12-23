@@ -33,10 +33,6 @@ action_command_hi:  "भविष्य के किसी भी टैक्�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the recent festive gold purchases, ensure you have documented the source of funds. It helps in maintaining a clean tax profile for your wealth."
-advisor_talking_point_hi: "हाल ही में की गई सोने की खरीदारी के साथ, सुनिश्चित करें कि आपके पास फंड के स्रोत का डॉक्यूमेंटेशन है। यह आपकी संपत्ति के लिए एक साफ टैक्स प्रोफाइल बनाए रखने में मदद करता है।"
-advisor_opportunity_en:   "Use this to discuss moving physical gold to Sovereign Gold Bonds (SGBs) for better tax efficiency and safety for your HNI clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने HNI क्लाइंट्स के साथ बेहतर टैक्स दक्षता और सुरक्षा के लिए फिजिकल सोने को सॉवरेन गोल्ड बॉन्ड (SGB) में बदलने पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

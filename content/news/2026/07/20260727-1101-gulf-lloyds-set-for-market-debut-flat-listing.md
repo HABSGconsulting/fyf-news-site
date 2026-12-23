@@ -33,10 +33,6 @@ action_command_hi:  "अपने मूल निवेश लक्ष्य �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Gulf Lloyds is listing today. If you were allotted shares, remember to track the price movement against your target exit price."
-advisor_talking_point_hi: "Gulf Lloyds आज लिस्ट हो रहा है। यदि आपको शेयर मिले हैं, तो अपने target exit price के मुकाबले कीमत की चाल पर नजर रखना याद रखें।"
-advisor_opportunity_en:   "Use this as an opportunity to educate new clients on the risks associated with SME IPOs and the importance of liquidity."
-advisor_opportunity_hi:   "इसे नए clients को SME IPO से जुड़े जोखिमों और liquidity के महत्व के बारे में शिक्षित करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

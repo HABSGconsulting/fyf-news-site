@@ -35,10 +35,6 @@ action_command_hi:  "यदि आप किसी डिजिटल घोट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "Given the rise in digital arrest scams, I want to remind you to stay vigilant and report any suspicious activity to your bank and the authorities immediately."
-advisor_talking_point_hi: "डिजिटल अरेस्ट स्कैम के बढ़ते मामलों को देखते हुए, मैं आपको सतर्क रहने और किसी भी संदिग्ध गतिविधि की सूचना तुरंत अपने बैंक और अधिकारियों को देने की सलाह देता हूँ।"
-advisor_opportunity_en:   "Educate your clients on digital hygiene and the importance of securing their financial accounts to build trust and long-term advisory value."
-advisor_opportunity_hi:   "अपने क्लाइंट्स को डिजिटल सुरक्षा और उनके वित्तीय खातों को सुरक्षित रखने के महत्व के बारे में शिक्षित करें ताकि विश्वास और दीर्घकालिक सलाहकार मूल्य बनाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

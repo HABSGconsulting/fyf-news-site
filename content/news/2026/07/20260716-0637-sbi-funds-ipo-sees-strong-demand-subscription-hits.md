@@ -35,10 +35,6 @@ action_command_hi:  "गुरुवार को सब्सक्रिप्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight that the SBI Funds IPO is seeing strong traction, especially from NIIs. If you are considering an application, ensure you evaluate it based on long-term fundamentals rather than just the current subscription hype."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SBI Funds IPO में काफी अच्छी मांग देखी जा रही है, खासकर NII सेगमेंट से। यदि आप इसमें आवेदन करने पर विचार कर रहे हैं, तो सुनिश्चित करें कि आप केवल सब्सक्रिप्शन के उत्साह के बजाय इसके लॉन्ग-टर्म फंडामेंटल्स के आधार पर निर्णय लें।"
-advisor_opportunity_en:   "Use this momentum to discuss the growth potential of the Indian asset management industry with your clients. It's a great time to review their existing mutual fund portfolio allocation."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स के साथ भारतीय एसेट मैनेजमेंट इंडस्ट्री की विकास क्षमता पर चर्चा करने के लिए करें। यह उनके मौजूदा mutual fund पोर्टफोलियो एलोकेशन की समीक्षा करने का एक अच्छा समय है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

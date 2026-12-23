@@ -33,10 +33,6 @@ action_command_hi:  "IPO के लिए आवेदन करने का �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The Deepa Jewellers IPO is opening soon. If you are interested in applying, let's review the valuation and your current portfolio allocation first."
-advisor_talking_point_hi: "दीपा ज्वेलर्स का IPO जल्द ही खुल रहा है। यदि आप इसमें आवेदन करने के इच्छुक हैं, तो आइए पहले इसके वैल्यूएशन और आपके वर्तमान पोर्टफोलियो एलोकेशन की समीक्षा कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's risk appetite and whether IPOs fit into their overall investment strategy."
-advisor_opportunity_hi:   "क्लाइंट के रिस्क एपेटाइट पर चर्चा करने के लिए इसका उपयोग करें और यह देखें कि क्या IPO उनकी समग्र निवेश रणनीति में फिट बैठता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

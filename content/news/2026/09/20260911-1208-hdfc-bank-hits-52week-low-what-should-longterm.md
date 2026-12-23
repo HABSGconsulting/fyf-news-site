@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपका होल्डिंग पीर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I've received queries regarding the HDFC Bank dip. While the price action is concerning, the fundamental legal win is a positive development; let's stick to our long-term plan."
-advisor_talking_point_hi: "मुझे HDFC Bank की गिरावट को लेकर कुछ सवाल मिले हैं। हालांकि प्राइस एक्शन चिंताजनक है, लेकिन कानूनी जीत एक सकारात्मक विकास है; आइए हम अपने लॉन्ग-टर्म प्लान पर टिके रहें।"
-advisor_opportunity_en:   "Proactively reach out to clients holding the stock to prevent panic selling and reinforce the value of fundamental analysis."
-advisor_opportunity_hi:   "पैनिक सेलिंग को रोकने और फंडामेंटल एनालिसिस के महत्व को समझाने के लिए उन क्लाइंट्स से सक्रिय रूप से संपर्क करें जिनके पास यह स्टॉक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

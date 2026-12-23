@@ -33,10 +33,6 @@ action_command_hi:  "अपनी रिवॉर्ड पॉइंट जम�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that HDFC Bank is capping reward points on SmartBuy vouchers starting July 1. If you use these cards for regular shopping, it might be worth checking your current point balance and redeeming them before the changes kick in."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि HDFC Bank 1 जुलाई से SmartBuy वाउचर पर रिवॉर्ड पॉइंट्स की सीमा तय कर रहा है। यदि आप इन कार्ड्स का नियमित उपयोग करते हैं, तो बेहतर होगा कि आप अपने पॉइंट्स की जाँच कर लें और बदलाव लागू होने से पहले उन्हें रिडीम कर लें।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your client's overall credit card portfolio and ensure they are maximizing rewards across their various cards."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के क्रेडिट कार्ड पोर्टफोलियो की समीक्षा करने के एक अवसर के रूप में उपयोग करें ताकि यह सुनिश्चित हो सके कि वे अपने विभिन्न कार्ड्स पर रिवॉर्ड्स का अधिकतम लाभ उठा रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

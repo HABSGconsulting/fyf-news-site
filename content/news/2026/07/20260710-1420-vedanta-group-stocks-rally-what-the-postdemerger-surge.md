@@ -32,10 +32,6 @@ action_command_hi:  "नई कंपनियों में अपनी व�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "The post-demerger performance of Vedanta entities has been strong. It is a good time to re-verify if the individual entities align with your specific investment goals."
-advisor_talking_point_hi: "Vedanta की कंपनियों का डीमर्जर के बाद का प्रदर्शन काफी मजबूत रहा है। यह जांचने का अच्छा समय है कि क्या ये व्यक्तिगत कंपनियां आपके विशिष्ट निवेश लक्ष्यों के अनुरूप हैं।"
-advisor_opportunity_en:   "Discuss the value unlocking potential of the demerged entities with clients who hold the parent stock."
-advisor_opportunity_hi:   "उन क्लाइंट्स के साथ डीमर्जर वाली कंपनियों की वैल्यू अनलॉक करने की क्षमता पर चर्चा करें जिनके पास पैरेंट स्टॉक है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

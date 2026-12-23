@@ -34,10 +34,6 @@ action_command_hi:  "इश्यू बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Annu Projects IPO closes today. With a modest 7% GMP, it is a high-risk play for listing gains."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि Annu Projects IPO आज बंद हो रहा है। 7% के मामूली GMP को देखते हुए, यह लिस्टिंग गेन्स के लिए एक हाई-रिस्क विकल्प है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the client's IPO strategy and ensure they aren't over-allocating to speculative listings."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट की IPO रणनीति पर चर्चा करने के लिए करें और सुनिश्चित करें कि वे सट्टा लिस्टिंग में बहुत अधिक निवेश न करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

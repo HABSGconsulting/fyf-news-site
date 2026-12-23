@@ -31,10 +31,6 @@ action_command_hi:  "उत्पादन में कमी के कार�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I noticed the volatility in Bharat Coking Coal today. Let's discuss if this fits your current risk profile or if we should rebalance."
-advisor_talking_point_hi: "मैंने आज Bharat Coking Coal में अस्थिरता देखी। आइए चर्चा करें कि क्या यह आपके वर्तमान जोखिम प्रोफाइल के अनुरूप है या हमें रीबैलेंसिंग करनी चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of diversification and stop-loss strategies with clients holding volatile stocks."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ डायवर्सिफिकेशन और स्टॉप-लॉस रणनीतियों के महत्व पर चर्चा करने के अवसर के रूप में करें, विशेषकर उन क्लाइंट्स के साथ जो अस्थिर स्टॉक रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

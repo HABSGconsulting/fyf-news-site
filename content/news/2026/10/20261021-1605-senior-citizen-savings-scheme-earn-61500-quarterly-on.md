@@ -33,10 +33,6 @@ action_command_hi:  "निवेश करने से पहले अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you are looking for safe, fixed-income options for your retirement corpus, the Senior Citizen Savings Scheme is currently offering a competitive 8.2% return."
-advisor_talking_point_hi: "यदि आप अपने सेवानिवृत्ति कोष के लिए सुरक्षित और निश्चित आय के विकल्पों की तलाश कर रहे हैं, तो Senior Citizen Savings Scheme वर्तमान में 8.2% का आकर्षक रिटर्न दे रही है।"
-advisor_opportunity_en:   "Proactively reach out to clients approaching retirement to discuss allocating a portion of their corpus into SCSS for guaranteed quarterly income."
-advisor_opportunity_hi:   "सेवानिवृत्ति के करीब पहुंच रहे क्लाइंट्स से संपर्क करें और उन्हें गारंटीकृत तिमाही आय के लिए अपने कोष का एक हिस्सा SCSS में निवेश करने पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

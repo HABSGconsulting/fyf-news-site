@@ -32,10 +32,6 @@ action_command_hi:  "विलय के बाद अपने पोर्ट�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the IHCL-Oriental Hotels merger announcement. If you hold Oriental Hotels, your holdings will transition to IHCL shares based on the 25:117 ratio."
-advisor_talking_point_hi: "मैं आपको IHCL और Oriental Hotels के विलय की घोषणा के बारे में बताना चाहता था। यदि आपके पास Oriental Hotels के शेयर हैं, तो वे 25:117 के अनुपात में IHCL के शेयरों में बदल जाएंगे।"
-advisor_opportunity_en:   "Use this event to re-evaluate the client's exposure to the hospitality sector and discuss the long-term growth prospects of the consolidated IHCL entity."
-advisor_opportunity_hi:   "इस घटना का उपयोग क्लाइंट के हॉस्पिटैलिटी सेक्टर में एक्सपोजर का पुनर्मूल्यांकन करने और एकीकृत IHCL इकाई की लॉन्ग-टर्म विकास संभावनाओं पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "आगामी कंसल्टेशन पेपर्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "SEBI is planning significant reforms for the IPO and SME space. I am monitoring these developments to ensure our investment strategy remains aligned with the evolving regulatory framework."
-advisor_talking_point_hi: "SEBI IPO और SME स्पेस के लिए महत्वपूर्ण सुधारों की योजना बना रहा है। मैं इन घटनाक्रमों पर नजर रख रहा हूं ताकि यह सुनिश्चित हो सके कि हमारी निवेश रणनीति विकसित होते नियामक ढांचे के अनुरूप बनी रहे।"
-advisor_opportunity_en:   "Position yourself as a thought leader by hosting a webinar on how these upcoming SEBI reforms will impact retail IPO investors."
-advisor_opportunity_hi:   "इस पर एक वेबिनार आयोजित करके खुद को एक थॉट लीडर के रूप में स्थापित करें कि ये आगामी SEBI सुधार रिटेल IPO निवेशकों को कैसे प्रभावित करेंगे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

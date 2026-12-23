@@ -33,10 +33,6 @@ action_command_hi:  "SEBI के आगामी सार्वजनिक प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is formalizing rules for pre-IPO platforms. This is a positive step toward transparency for those holding unlisted shares."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि SEBI प्री-IPO प्लेटफॉर्म्स के लिए नियम बना रहा है। अनलिस्टेड शेयर रखने वाले निवेशकों के लिए यह पारदर्शिता की दिशा में एक सकारात्मक कदम है।"
-advisor_opportunity_en:   "Use this to discuss the risks and regulatory evolution of unlisted assets with HNI clients who hold pre-IPO shares."
-advisor_opportunity_hi:   "इसका उपयोग उन HNI क्लाइंट्स के साथ अनलिस्टेड एसेट्स के जोखिमों और नियामक विकास पर चर्चा करने के लिए करें जो प्री-IPO शेयर रखते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "किसी भी ETF को खरीदने से �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "high"
-advisor_talking_point_en: "I wanted to flag the recent volatility in the Motilal Oswal Nasdaq Q50 ETF. It is a reminder to always use limit orders and verify the NAV before buying ETFs."
-advisor_talking_point_hi: "मैं Motilal Oswal Nasdaq Q50 ETF में हालिया उतार-चढ़ाव के बारे में आपको सचेत करना चाहता था। यह एक रिमाइंडर है कि ETF खरीदते समय हमेशा लिमिट ऑर्डर का उपयोग करें और NAV जरूर चेक करें।"
-advisor_opportunity_en:   "Use this as a teachable moment to explain the difference between market price and NAV to your clients to build trust."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स को मार्केट प्राइस और NAV के बीच का अंतर समझाने के लिए एक अवसर के रूप में उपयोग करें ताकि उनका भरोसा बढ़े।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

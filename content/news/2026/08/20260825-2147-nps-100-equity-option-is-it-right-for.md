@@ -33,10 +33,6 @@ action_command_hi:  "अपने NPS पोर्टफोलियो मे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share that NPS now offers a 100% equity option. While it's a powerful tool for growth, we should discuss if it aligns with your specific retirement risk profile."
-advisor_talking_point_hi: "मैं यह साझा करना चाहता था कि NPS अब 100% इक्विटी विकल्प प्रदान करता है। हालांकि यह विकास के लिए एक शक्तिशाली उपकरण है, हमें चर्चा करनी चाहिए कि क्या यह आपके विशिष्ट सेवानिवृत्ति जोखिम प्रोफाइल के साथ मेल खाता है।"
-advisor_opportunity_en:   "Use this to review the asset allocation of your clients' NPS accounts and offer a rebalancing consultation."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के NPS खातों के एसेट एलोकेशन की समीक्षा करने और रीबैलेंसिंग परामर्श प्रदान करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

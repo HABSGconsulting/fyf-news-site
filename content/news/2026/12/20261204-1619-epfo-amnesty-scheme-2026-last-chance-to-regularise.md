@@ -33,10 +33,6 @@ action_command_hi:  "अपने ट्रस्ट के अनुपाल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "If you manage an exempted PF trust, please ensure you review the EPFO Amnesty Scheme 2026 guidelines before the December deadline to avoid future compliance issues."
-advisor_talking_point_hi: "यदि आप एक छूट प्राप्त PF ट्रस्ट का प्रबंधन करते हैं, तो कृपया भविष्य में अनुपालन संबंधी समस्याओं से बचने के लिए दिसंबर की समय सीमा से पहले EPFO Amnesty Scheme 2026 के दिशानिर्देशों की समीक्षा अवश्य करें।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer compliance audit services or connect business owners with specialized legal/tax consultants."
-advisor_opportunity_hi:   "इसका उपयोग अनुपालन ऑडिट सेवाओं की पेशकश करने या व्यावसायिक मालिकों को विशेष कानूनी/टैक्स सलाहकारों से जोड़ने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "मूल्यांकन करें कि क्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Bata India's latest results show that operational efficiency is driving growth. It's a positive sign for your consumer discretionary holdings."
-advisor_talking_point_hi: "Bata India के नवीनतम परिणाम दिखाते हैं कि ऑपरेशनल दक्षता विकास को गति दे रही है। यह आपकी कंज्यूमर डिस्क्रिशनरी होल्डिंग्स के लिए एक सकारात्मक संकेत है।"
-advisor_opportunity_en:   "Discuss the impact of premiumization in retail stocks with clients interested in consumer themes."
-advisor_opportunity_hi:   "कंज्यूमर थीम्स में रुचि रखने वाले क्लाइंट्स के साथ रिटेल स्टॉक्स में प्रीमियम उत्पादों के प्रभाव पर चर्चा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

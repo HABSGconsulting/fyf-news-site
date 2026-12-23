@@ -34,10 +34,6 @@ action_command_hi:  "अपनी दिन के अंत की एग्ज
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that SEBI is finalizing changes to the Closing Auction Session. This may impact how large orders are settled at the end of the day."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि SEBI Closing Auction Session में बदलावों को अंतिम रूप दे रहा है। यह दिन के अंत में बड़े ऑर्डर्स के सेटलमेंट को प्रभावित कर सकता है।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss execution efficiency and risk management with your active trading clients."
-advisor_opportunity_hi:   "इसे अपने एक्टिव ट्रेडिंग क्लाइंट्स के साथ एग्जीक्यूशन एफिशिएंसी और रिस्क मैनेजमेंट पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

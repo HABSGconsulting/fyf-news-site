@@ -33,10 +33,6 @@ action_command_hi:  "शेयर की छोटी अवधि की ते
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the strong Q1 performance from Kalyan Jewellers. It highlights the resilience of the jewellery sector despite seasonal challenges."
-advisor_talking_point_hi: "मैं आपको Kalyan Jewellers के मजबूत Q1 प्रदर्शन के बारे में बताना चाहता था। यह मौसमी चुनौतियों के बावजूद ज्वेलरी सेक्टर की मजबूती को दर्शाता है।"
-advisor_opportunity_en:   "Use this to discuss the importance of sector-specific research with clients interested in consumption themes."
-advisor_opportunity_hi:   "इसका उपयोग उन क्लाइंट्स के साथ कंजम्पशन थीम पर सेक्टर-स्पेसिफिक रिसर्च के महत्व पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

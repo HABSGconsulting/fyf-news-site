@@ -33,10 +33,6 @@ action_command_hi:  "क्रेडिट राशि और मैच्य�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to ensure you are aware of the Delhi Lakshmi Yojana maturity credits. Please verify your linked bank account to ensure the funds are received correctly."
-advisor_talking_point_hi: "मैं यह सुनिश्चित करना चाहता था कि आप दिल्ली लक्ष्मी योजना की मैच्योरिटी क्रेडिट के बारे में जागरूक हैं। कृपया अपने लिंक किए गए बैंक खाते की जांच करें ताकि यह सुनिश्चित हो सके कि फंड सही ढंग से प्राप्त हो गया है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review the client's overall savings and liquidity management beyond government schemes."
-advisor_opportunity_hi:   "इसे क्लाइंट की सरकारी योजनाओं से परे उनकी कुल बचत और लिक्विडिटी मैनेजमेंट की समीक्षा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

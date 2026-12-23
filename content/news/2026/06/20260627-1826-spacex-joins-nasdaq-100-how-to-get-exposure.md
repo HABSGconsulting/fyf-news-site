@@ -34,10 +34,6 @@ action_command_hi:  "यह जांचें कि क्या आपका 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With SpaceX joining the Nasdaq 100, your international index fund holdings will now include this stock. It's a good time to review your global diversification strategy."
-advisor_talking_point_hi: "SpaceX के Nasdaq 100 में शामिल होने के साथ, आपके इंटरनेशनल इंडेक्स फंड होल्डिंग्स में अब यह स्टॉक भी शामिल होगा। अपनी ग्लोबल डाइवर्सिफिकेशन रणनीति की समीक्षा करने का यह एक अच्छा समय है।"
-advisor_opportunity_en:   "Use this event to discuss the benefits of passive international investing and rebalance portfolios for clients seeking tech exposure."
-advisor_opportunity_hi:   "पैसिव इंटरनेशनल इन्वेस्टिंग के लाभों पर चर्चा करने और टेक एक्सपोजर चाहने वाले क्लाइंट्स के लिए पोर्टफोलियो को रीबैलेंस करने के लिए इस अवसर का उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

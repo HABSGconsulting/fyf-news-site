@@ -34,10 +34,6 @@ action_command_hi:  "अगले दो वर्षों तक बिना 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight that the proposed UPI MDR charges have been deferred to 2027. This provides much-needed cost stability for your business operations in the medium term."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि प्रस्तावित UPI MDR चार्जेस को 2027 तक टाल दिया गया है। यह आपके बिजनेस ऑपरेशंस के लिए मीडियम टर्म में लागत स्थिरता सुनिश्चित करेगा।"
-advisor_opportunity_en:   "Use this update to discuss long-term digital transformation strategies with your MSME clients, focusing on cost-efficient payment integration."
-advisor_opportunity_hi:   "इस अपडेट का उपयोग अपने MSME क्लाइंट्स के साथ लॉन्ग-टर्म डिजिटल ट्रांसफॉर्मेशन रणनीतियों पर चर्चा करने के लिए करें, जिसमें कॉस्ट-एफिशिएंट पेमेंट इंटीग्रेशन पर ध्यान केंद्रित हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

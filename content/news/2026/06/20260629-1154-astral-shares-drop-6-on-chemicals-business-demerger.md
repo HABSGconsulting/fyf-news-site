@@ -32,10 +32,6 @@ action_command_hi:  "नई इकाई, Astral Chemie की लॉन्ग-�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the recent demerger announcement by Astral. While the market is reacting to the news, these structural changes are often aimed at long-term value creation."
-advisor_talking_point_hi: "मैं Astral द्वारा हाल ही में की गई डीमर्जर की घोषणा के बारे में आपको बताना चाहता था। हालांकि बाजार इस खबर पर प्रतिक्रिया दे रहा है, लेकिन इस तरह के स्ट्रक्चरल बदलाव अक्सर लॉन्ग-टर्म वैल्यू क्रिएशन के लिए होते हैं।"
-advisor_opportunity_en:   "Reach out to clients holding Astral to explain the demerger process and the potential for value unlocking in the separate entities."
-advisor_opportunity_hi:   "Astral के शेयर रखने वाले क्लाइंट्स से संपर्क करें और उन्हें डीमर्जर की प्रक्रिया और अलग-अलग इकाइयों में वैल्यू अनलॉक होने की संभावना के बारे में समझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

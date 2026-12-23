@@ -32,10 +32,6 @@ action_command_hi:  "अपना Form 26AS चेक करें और सु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update for our NRI clients regarding dividend income and ITR filing exemptions. It could simplify your tax compliance this year."
-advisor_talking_point_hi: "मैं हमारे NRI क्लाइंट्स के साथ डिविडेंड इनकम और ITR फाइलिंग छूट के संबंध में यह अपडेट साझा करना चाहता था। यह इस साल आपकी टैक्स कंप्लायंस को आसान बना सकता है।"
-advisor_opportunity_en:   "Use this to reach out to NRI clients to offer tax-filing assistance or review their investment income structure."
-advisor_opportunity_hi:   "इसका उपयोग NRI क्लाइंट्स से संपर्क करने और उन्हें टैक्स फाइलिंग में सहायता देने या उनके निवेश आय ढांचे की समीक्षा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "उन कंपनियों के रेड हेर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that we have a busy week for IPOs. Let's review your current portfolio allocation before committing capital to new issues."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि इस हफ्ते कई IPO आ रहे हैं। नए इश्यू में निवेश करने से पहले आइए आपके मौजूदा पोर्टफोलियो एलोकेशन की समीक्षा करें।"
-advisor_opportunity_en:   "Use this IPO rush to discuss portfolio diversification and risk management with clients tempted by listing gains."
-advisor_opportunity_hi:   "इस IPO रश का उपयोग उन क्लाइंट्स के साथ पोर्टफोलियो डाइवर्सिफिकेशन और रिस्क मैनेजमेंट पर चर्चा करने के लिए करें जो लिस्टिंग गेन्स के प्रति आकर्षित हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

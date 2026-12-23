@@ -34,10 +34,6 @@ action_command_hi:  "सुनिश्चित करें कि आपक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Income Tax Department has initiated a nationwide verification drive for foreign remittances. If you have made significant international transfers recently, please ensure your documentation and tax filings are perfectly aligned."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि Income Tax Department ने विदेशी रेमिटेंस के लिए एक राष्ट्रव्यापी सत्यापन अभियान शुरू किया है। यदि आपने हाल ही में कोई बड़ा अंतरराष्ट्रीय ट्रांसफर किया है, तो कृपया सुनिश्चित करें कि आपके दस्तावेज और टैक्स फाइलिंग पूरी तरह से सही हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to offer a 'Tax Compliance Audit' service to your HNI clients, ensuring their international transaction records are audit-ready."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स को 'टैक्स कंप्लायंस ऑडिट' सेवा प्रदान करने के अवसर के रूप में उपयोग करें, ताकि यह सुनिश्चित हो सके कि उनके अंतरराष्ट्रीय लेनदेन के रिकॉर्ड ऑडिट के लिए तैयार हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

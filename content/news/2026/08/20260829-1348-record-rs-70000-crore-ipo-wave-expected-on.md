@@ -35,10 +35,6 @@ action_command_hi:  "अपने कैश रिजर्व की समी�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that September might be a very busy month for IPOs. Let's ensure your liquidity is managed so you don't miss out on quality issues."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि सितंबर IPO के लिए बहुत व्यस्त महीना हो सकता है। आइए सुनिश्चित करें कि आपकी लिक्विडिटी मैनेज्ड है ताकि आप अच्छे इश्यूज से न चूकें।"
-advisor_opportunity_en:   "Use this expected IPO rush to review client portfolios for 'dry powder' and discuss asset allocation strategies for primary market participation."
-advisor_opportunity_hi:   "इस संभावित IPO रश का उपयोग क्लाइंट पोर्टफोलियो में 'ड्राई पाउडर' की समीक्षा करने और प्राइमरी मार्केट में भागीदारी के लिए एसेट एलोकेशन रणनीतियों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

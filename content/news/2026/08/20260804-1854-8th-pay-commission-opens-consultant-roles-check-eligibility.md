@@ -31,10 +31,6 @@ action_command_hi:  "आधिकारिक अधिसूचना में
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this update regarding the 8th Pay Commission recruitment, as it may be of interest to your professional network or family members."
-advisor_talking_point_hi: "मैं 8th Pay Commission की भर्ती के बारे में यह अपडेट साझा करना चाहता था, जो आपके पेशेवर नेटवर्क या परिवार के सदस्यों के लिए उपयोगी हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to engage with clients who are nearing retirement or looking for post-retirement consulting opportunities."
-advisor_opportunity_hi:   "इसका उपयोग उन ग्राहकों के साथ जुड़ने के लिए करें जो सेवानिवृत्ति के करीब हैं या सेवानिवृत्ति के बाद परामर्श के अवसर तलाश रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

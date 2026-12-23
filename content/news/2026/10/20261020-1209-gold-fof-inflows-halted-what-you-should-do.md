@@ -33,10 +33,6 @@ action_command_hi:  "यदि आप गोल्ड में निवेश 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am reaching out to clarify the recent halt on Gold FoF inflows. If you have an active SIP in these funds, we should discuss shifting your strategy to Gold ETFs."
-advisor_talking_point_hi: "मैं Gold FoF में निवेश पर लगी हालिया रोक के बारे में स्पष्ट करना चाहता था। यदि आपकी इन फंड्स में सक्रिय SIP है, तो हमें आपकी रणनीति को Gold ETFs में बदलने पर चर्चा करनी चाहिए।"
-advisor_opportunity_en:   "Proactively reach out to clients with Gold FoF SIPs to rebalance their portfolio into domestic Gold ETFs or SGBs, ensuring their asset allocation remains intact."
-advisor_opportunity_hi:   "Gold FoF SIP वाले क्लाइंट्स से सक्रिय रूप से संपर्क करें ताकि उनके पोर्टफोलियो को घरेलू Gold ETFs या SGBs में रीबैलेंस किया जा सके और उनका एसेट एलोकेशन बना रहे।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

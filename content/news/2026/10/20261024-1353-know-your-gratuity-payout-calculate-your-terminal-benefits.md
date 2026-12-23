@@ -32,10 +32,6 @@ action_command_hi:  "अपनी संभावित ग्रैच्यु
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this guide on gratuity calculations, as it's a key component of your terminal benefits that often gets overlooked in long-term financial planning."
-advisor_talking_point_hi: "मैं आपके साथ ग्रैच्युटी गणना पर यह जानकारी साझा करना चाहता था, क्योंकि यह आपके सेवानिवृत्ति लाभों का एक महत्वपूर्ण हिस्सा है जिसे अक्सर वित्तीय योजना में अनदेखा कर दिया जाता है।"
-advisor_opportunity_en:   "Use this as a conversation starter during annual portfolio reviews to help clients map their expected terminal benefits against their retirement corpus goals."
-advisor_opportunity_hi:   "वार्षिक पोर्टफोलियो समीक्षा के दौरान इसे बातचीत शुरू करने के लिए उपयोग करें ताकि ग्राहकों को उनके अपेक्षित सेवानिवृत्ति लाभों और उनके रिटायरमेंट लक्ष्यों के बीच तालमेल बिठाने में मदद मिल सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

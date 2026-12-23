@@ -33,10 +33,6 @@ action_command_hi:  "अपना पैसा लॉक करने से प
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag the new SBI Sapta Nidhi-777 FD for your consideration if you have idle cash. It offers a decent yield for a 777-day tenure, which might suit your current liquidity needs."
-advisor_talking_point_hi: "अगर आपके पास अतिरिक्त नकदी है, तो मैं आपको SBI की नई Sapta Nidhi-777 FD पर विचार करने की सलाह दूंगा। यह 777 दिनों की अवधि के लिए अच्छा रिटर्न दे रही है, जो आपकी वर्तमान लिक्विडिटी जरूरतों के लिए उपयुक्त हो सकता है।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' cash allocation and ensure their emergency funds are earning optimal interest."
-advisor_opportunity_hi:   "इस अवसर का उपयोग अपने क्लाइंट्स के कैश एलोकेशन की समीक्षा करने के लिए करें और सुनिश्चित करें कि उनका इमरजेंसी फंड सही ब्याज कमा रहा है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

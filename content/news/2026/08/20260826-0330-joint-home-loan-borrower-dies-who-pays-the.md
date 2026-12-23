@@ -33,10 +33,6 @@ action_command_hi:  "अपने लोन एग्रीमेंट की �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to highlight the importance of having adequate term insurance for both partners in a joint home loan. It is a critical part of your family's financial security."
-advisor_talking_point_hi: "मैं जॉइंट होम लोन में दोनों पार्टनर्स के लिए पर्याप्त टर्म इंश्योरेंस होने के महत्व पर जोर देना चाहता हूँ। यह आपके परिवार की वित्तीय सुरक्षा का एक महत्वपूर्ण हिस्सा है।"
-advisor_opportunity_en:   "Proactively reach out to all clients with joint loans to review their insurance coverage and estate planning documents."
-advisor_opportunity_hi:   "सभी जॉइंट लोन वाले क्लाइंट्स से संपर्क करें और उनके इंश्योरेंस कवरेज और एस्टेट प्लानिंग दस्तावेजों की समीक्षा करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "अतिरिक्त खर्चों से बच�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that Axis Bank is updating its credit card fee and reward structure from August 28. Please review your usage to avoid any surprises."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि Axis Bank 28 अगस्त से अपने क्रेडिट कार्ड के शुल्क और रिवॉर्ड स्ट्रक्चर में बदलाव कर रहा है। कृपया अपने उपयोग की समीक्षा करें ताकि कोई परेशानी न हो।"
-advisor_opportunity_en:   "Use this to help clients optimize their credit card usage or suggest better alternatives if the new terms don't suit them."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके क्रेडिट कार्ड के उपयोग को बेहतर बनाने में मदद करने के लिए करें, या यदि नए नियम उनके अनुकूल नहीं हैं तो बेहतर विकल्प सुझाएं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

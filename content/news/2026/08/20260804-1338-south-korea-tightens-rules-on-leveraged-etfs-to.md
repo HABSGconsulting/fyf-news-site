@@ -32,10 +32,6 @@ action_command_hi:  "अपने पोर्टफोलियो में �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that global regulators are increasingly scrutinizing leveraged ETFs. It's a timely reminder to ensure your portfolio's risk profile aligns with your long-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि वैश्विक नियामक leveraged ETF पर कड़ी नजर रख रहे हैं। यह एक अच्छा समय है यह सुनिश्चित करने का कि आपके पोर्टफोलियो का जोखिम आपके दीर्घकालिक लक्ष्यों के अनुरूप है।"
-advisor_opportunity_en:   "Use this as a conversation starter to discuss risk management and the dangers of over-leveraging with your active trading clients."
-advisor_opportunity_hi:   "अपने सक्रिय ट्रेडिंग क्लाइंट्स के साथ जोखिम प्रबंधन और ओवर-लीवरेजिंग के खतरों पर चर्चा करने के लिए इसे एक बातचीत की शुरुआत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

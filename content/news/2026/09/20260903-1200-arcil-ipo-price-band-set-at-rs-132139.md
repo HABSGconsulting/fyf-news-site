@@ -34,10 +34,6 @@ action_command_hi:  "IPO में आवेदन करने से पहल
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Arcil is entering the market with an IPO on September 9. If you are interested in the asset reconstruction space, we should review their financials together."
-advisor_talking_point_hi: "Arcil 9 सितंबर को IPO ला रहा है। यदि आप एसेट रिकंस्ट्रक्शन सेक्टर में रुचि रखते हैं, तो हमें साथ में उनके फाइनेंशियल्स की समीक्षा करनी चाहिए।"
-advisor_opportunity_en:   "Use this as an opportunity to educate clients on how to evaluate IPOs beyond just the price band."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह सिखाने के लिए करें कि IPO का मूल्यांकन केवल प्राइस बैंड से परे कैसे किया जाता है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -32,10 +32,6 @@ action_command_hi:  "बिना किसी चिंता के अपन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I've received queries about cheque book validity; please note the RBI has confirmed there is no change, and your current books remain valid."
-advisor_talking_point_hi: "मुझे चेक बुक की वैधता के बारे में कुछ सवाल मिले थे; कृपया ध्यान दें कि RBI ने पुष्टि की है कि कोई बदलाव नहीं है और आपकी वर्तमान चेक बुक मान्य रहेगी।"
-advisor_opportunity_en:   "Use this to reinforce your role as a trusted source of verified financial information for your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के लिए सत्यापित वित्तीय जानकारी के विश्वसनीय स्रोत के रूप में अपनी भूमिका को मजबूत करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

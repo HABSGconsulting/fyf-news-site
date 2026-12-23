@@ -32,10 +32,6 @@ action_command_hi:  "IIFL Finance में अपनी स्थिति क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "There are reports of Fairfax Financial planning to exit their stake in IIFL Finance. If you hold this stock, expect some volatility in the coming days as the market digests this news."
-advisor_talking_point_hi: "ऐसी खबरें हैं कि Fairfax Financial IIFL Finance में अपनी हिस्सेदारी बेचने की योजना बना रहा है। यदि आपके पास यह स्टॉक है, तो आने वाले दिनों में कुछ वोलेटिलिटी की उम्मीद रखें क्योंकि बाजार इस खबर को प्रोसेस कर रहा है।"
-advisor_opportunity_en:   "Proactively reach out to clients holding this stock to discuss their risk tolerance and whether they want to trim their position ahead of the sale."
-advisor_opportunity_hi:   "इस स्टॉक को रखने वाले क्लाइंट्स से संपर्क करें और उनके रिस्क टॉलरेंस पर चर्चा करें कि क्या वे बिक्री से पहले अपनी पोजीशन कम करना चाहते हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

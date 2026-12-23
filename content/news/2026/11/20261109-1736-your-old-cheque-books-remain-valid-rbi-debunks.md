@@ -33,10 +33,6 @@ action_command_hi:  "सोशल मीडिया पर चल रही अ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to clarify that the viral news about cheque books expiring is false. Your current cheque books remain valid, so there is no need to visit your branch."
-advisor_talking_point_hi: "मैं स्पष्ट करना चाहता हूँ कि चेक बुक के एक्सपायर होने की वायरल खबर गलत है। आपकी वर्तमान चेक बुक मान्य है, इसलिए आपको बैंक शाखा जाने की कोई आवश्यकता नहीं है।"
-advisor_opportunity_en:   "Use this as a touchpoint to remind clients to verify financial news through official RBI channels rather than social media."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को यह याद दिलाने के लिए करें कि वे वित्तीय खबरों की पुष्टि सोशल मीडिया के बजाय आधिकारिक RBI चैनलों के माध्यम से करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

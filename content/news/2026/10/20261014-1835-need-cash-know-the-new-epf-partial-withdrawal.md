@@ -33,10 +33,6 @@ action_command_hi:  "किसी भी निकासी की योजन�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share these updated EPF withdrawal rules. It's important to keep your retirement corpus intact, so please reach out if you need help with liquidity planning."
-advisor_talking_point_hi: "मैं आपके साथ EPF निकासी के ये अपडेटेड नियम साझा करना चाहता था। अपने retirement corpus को सुरक्षित रखना महत्वपूर्ण है, इसलिए यदि आपको liquidity planning में मदद की आवश्यकता हो तो कृपया संपर्क करें।"
-advisor_opportunity_en:   "Use this as a trigger to discuss holistic retirement planning with clients, ensuring they don't dip into EPF unless absolutely necessary."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स के साथ समग्र retirement planning पर चर्चा करने के लिए करें, यह सुनिश्चित करते हुए कि वे केवल तभी EPF से पैसे निकालें जब बिल्कुल आवश्यक हो।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

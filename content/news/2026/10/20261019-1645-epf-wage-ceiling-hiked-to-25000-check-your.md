@@ -34,10 +34,6 @@ action_command_hi:  "अपनी नवीनतम सैलरी स्ल�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The EPF wage ceiling hike is a major update for your retirement planning. Please review your monthly deductions to understand the impact on your take-home pay."
-advisor_talking_point_hi: "EPF वेतन सीमा में बढ़ोतरी आपकी रिटायरमेंट प्लानिंग के लिए एक बड़ा अपडेट है। कृपया अपनी मासिक कटौती की समीक्षा करें ताकि आप अपने टेक-होम वेतन पर इसके प्रभाव को समझ सकें।"
-advisor_opportunity_en:   "Use this to initiate a conversation about retirement planning and the importance of increasing voluntary contributions (VPF) for long-term wealth."
-advisor_opportunity_hi:   "इसका उपयोग रिटायरमेंट प्लानिंग और लंबी अवधि के धन सृजन के लिए स्वैच्छिक योगदान (VPF) बढ़ाने के महत्व पर चर्चा शुरू करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

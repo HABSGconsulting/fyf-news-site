@@ -34,10 +34,6 @@ action_command_hi:  "अपनी विदेशी होल्डिंग्
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "The I-T department has clarified that you can now disclose multiple foreign assets under the FAST-DS scheme for a single Rs 1 lakh fee. If you have any pending foreign asset reporting, let's review this option."
-advisor_talking_point_hi: "आयकर विभाग ने स्पष्ट किया है कि अब आप FAST-DS योजना के तहत 1 लाख रुपये के एकल शुल्क पर कई विदेशी संपत्तियों का खुलासा कर सकते हैं। यदि आपकी कोई विदेशी संपत्ति रिपोर्टिंग लंबित है, तो आइए इस विकल्प की समीक्षा करें।"
-advisor_opportunity_en:   "Proactively reach out to HNI and NRI clients who may have legacy foreign assets to ensure they are compliant using this cost-effective route."
-advisor_opportunity_hi:   "उन HNI और NRI क्लाइंट्स से सक्रिय रूप से संपर्क करें जिनके पास पुरानी विदेशी संपत्तियां हो सकती हैं, ताकि यह सुनिश्चित किया जा सके कि वे इस किफायती मार्ग का उपयोग करके अनुपालन कर रहे हैं।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

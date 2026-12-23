@@ -35,10 +35,6 @@ action_command_hi:  "अपना इंश्योरेंस प्रपो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I'm sharing a guide on filling out health insurance forms correctly. Ensuring your disclosures are accurate is the best way to protect your family's financial security."
-advisor_talking_point_hi: "मैं हेल्थ इंश्योरेंस फॉर्म सही तरीके से भरने के लिए एक गाइड साझा कर रहा हूं। अपनी मेडिकल जानकारी सही देना आपके परिवार की वित्तीय सुरक्षा सुनिश्चित करने का सबसे अच्छा तरीका है।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to clients and offer a review of their existing insurance documentation to ensure everything is in order."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स से संपर्क करने और उनके मौजूदा इंश्योरेंस दस्तावेजों की समीक्षा करने के लिए करें ताकि यह सुनिश्चित हो सके कि सब कुछ सही है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

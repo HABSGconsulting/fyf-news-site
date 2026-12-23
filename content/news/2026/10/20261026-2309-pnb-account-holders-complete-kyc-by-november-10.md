@@ -32,10 +32,6 @@ action_command_hi:  "अपने नजदीकी PNB ब्रांच प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I am flagging this PNB account closure notice for your attention. Please ensure your KYC is up to date if you hold any dormant accounts with this bank."
-advisor_talking_point_hi: "मैं PNB के इस खाता बंद होने के नोटिस पर आपका ध्यान आकर्षित कर रहा हूं। कृपया सुनिश्चित करें कि यदि आपका इस बैंक में कोई निष्क्रिय खाता है, तो आपका KYC अपडेटेड है।"
-advisor_opportunity_en:   "Use this as an opportunity to help clients consolidate their dormant bank accounts and streamline their financial documentation."
-advisor_opportunity_hi:   "इसका उपयोग क्लाइंट्स को उनके निष्क्रिय बैंक खातों को समेकित करने और उनके वित्तीय दस्तावेजों को व्यवस्थित करने में मदद करने के अवसर के रूप में करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

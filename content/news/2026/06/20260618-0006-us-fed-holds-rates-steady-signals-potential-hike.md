@@ -35,10 +35,6 @@ action_command_hi:  "अपने इंटरनेशनल portfolio allocati
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the latest US Fed update; while rates are steady now, the signal for a 2026 hike suggests that global liquidity might remain tighter for longer. It is a good time to ensure your portfolio remains diversified across geographies."
-advisor_talking_point_hi: "मैं आपको US Fed के लेटेस्ट अपडेट के बारे में बताना चाहता था; हालांकि अभी दरें स्थिर हैं, लेकिन 2026 में बढ़ोतरी के संकेत बताते हैं कि वैश्विक लिक्विडिटी लंबे समय तक टाइट रह सकती है। यह सुनिश्चित करने का सही समय है कि आपका portfolio अलग-अलग क्षेत्रों में अच्छी तरह से डायवर्सिफाइड है।"
-advisor_opportunity_en:   "Use this news to discuss the importance of geographic diversification with clients who are over-concentrated in domestic equities. It is also an opportunity to rebalance international fund allocations."
-advisor_opportunity_hi:   "इस खबर का उपयोग उन क्लाइंट्स के साथ भौगोलिक विविधीकरण (geographic diversification) के महत्व पर चर्चा करने के लिए करें, जिनका निवेश केवल घरेलू इक्विटी में केंद्रित है। यह इंटरनेशनल फंड एलोकेशन को रीबैलेंस करने का भी एक अवसर है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

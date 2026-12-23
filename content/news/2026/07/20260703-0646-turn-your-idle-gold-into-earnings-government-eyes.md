@@ -34,10 +34,6 @@ action_command_hi:  "आधिकारिक घोषणाओं पर न�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the government is looking to revamp the Gold Monetisation Scheme by involving jewellers. It might be a good way to earn passive income on your idle gold once the details are out."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सरकार ज्वेलर्स को शामिल करके Gold Monetisation Scheme में बदलाव करने पर विचार कर रही है। एक बार विवरण आने पर, यह आपके बेकार पड़े सोने से पैसिव इनकम कमाने का एक अच्छा जरिया हो सकता है।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients who hold large amounts of physical gold to discuss asset allocation and the benefits of financialising gold holdings."
-advisor_opportunity_hi:   "जिन ग्राहकों के पास भारी मात्रा में भौतिक सोना है, उनके साथ एसेट एलोकेशन और सोने को वित्तीय रूप देने के लाभों पर चर्चा करने के लिए इसे एक बातचीत की शुरुआत के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "31 अगस्त की डेडलाइन से प�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to share this quick checklist from the Income Tax Department to help you select the correct ITR form for this assessment year. Choosing the right form now will prevent any potential notices or processing delays later."
-advisor_talking_point_hi: "मैं आपके साथ Income Tax Department की यह चेकलिस्ट साझा करना चाहता था ताकि आप इस असेसमेंट ईयर के लिए सही ITR फॉर्म चुन सकें। सही फॉर्म चुनने से भविष्य में किसी भी नोटिस या प्रोसेसिंग में देरी से बचा जा सकेगा।"
-advisor_opportunity_en:   "Use this as a touchpoint to reach out to your business owner clients and offer assistance in reviewing their tax documents before the filing deadline."
-advisor_opportunity_hi:   "इसे अपने बिजनेस ओनर क्लाइंट्स के साथ संपर्क करने के एक अवसर के रूप में उपयोग करें और फाइलिंग डेडलाइन से पहले उनके टैक्स डॉक्यूमेंट्स की समीक्षा करने में सहायता प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

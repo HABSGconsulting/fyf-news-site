@@ -34,10 +34,6 @@ action_command_hi:  "बोनस और डिविडेंड के लि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the strong Q2 results from Tech Mahindra. The 1:1 bonus and dividend are positive signals for your long-term holding in the stock."
-advisor_talking_point_hi: "मैं आपको Tech Mahindra के शानदार Q2 नतीजों के बारे में बताना चाहता था। 1:1 बोनस और डिविडेंड आपके लॉन्ग-टर्म निवेश के लिए सकारात्मक संकेत हैं।"
-advisor_opportunity_en:   "Use this event to review client portfolios for IT sector exposure and discuss the impact of bonus issues on cost-basis and liquidity."
-advisor_opportunity_hi:   "इस अवसर का उपयोग क्लाइंट पोर्टफोलियो में IT सेक्टर के एक्सपोजर की समीक्षा करने और बोनस इश्यू के कॉस्ट-बेसिस और लिक्विडिटी पर प्रभाव पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -35,10 +35,6 @@ action_command_hi:  "टॉप बैंकों की मौजूदा FD �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that FD rates are currently trending upward due to liquidity pressures. It is a good time to review your cash holdings and lock in these higher rates for your short-term goals."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि लिक्विडिटी के दबाव के कारण FD की दरें बढ़ रही हैं। अपने कैश होल्डिंग्स की समीक्षा करने और अपने शॉर्ट-टर्म लक्ष्यों के लिए इन बेहतर दरों को लॉक करने का यह सही समय है।"
-advisor_opportunity_en:   "Use this rate hike to initiate conversations with conservative clients about optimizing their idle cash. It is an excellent opportunity to demonstrate value by helping them select the best tenure for their liquidity needs."
-advisor_opportunity_hi:   "इस दर वृद्धि का उपयोग अपने कंजर्वेटिव क्लाइंट्स के साथ उनके खाली पड़े कैश को ऑप्टिमाइज़ करने के लिए करें। यह उन्हें उनकी लिक्विडिटी जरूरतों के हिसाब से सही टेन्योर चुनने में मदद करके अपना महत्व साबित करने का एक शानदार मौका है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

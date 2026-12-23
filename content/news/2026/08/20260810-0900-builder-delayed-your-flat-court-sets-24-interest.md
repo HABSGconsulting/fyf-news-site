@@ -33,10 +33,6 @@ action_command_hi:  "यदि आपका प्रोजेक्ट दे�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to share this important legal update regarding delayed property possession, as it sets a strong precedent for buyers."
-advisor_talking_point_hi: "मैं प्रॉपर्टी पजेशन में देरी से जुड़ा यह महत्वपूर्ण कानूनी अपडेट आपके साथ साझा करना चाहता था, क्योंकि यह खरीदारों के लिए एक मजबूत उदाहरण सेट करता है।"
-advisor_opportunity_en:   "Proactively reach out to clients with real estate exposure to offer guidance on their rights."
-advisor_opportunity_hi:   "रियल एस्टेट एक्सपोजर वाले क्लाइंट्स से संपर्क करें और उन्हें उनके अधिकारों पर मार्गदर्शन प्रदान करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

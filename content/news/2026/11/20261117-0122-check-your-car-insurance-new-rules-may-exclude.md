@@ -34,10 +34,6 @@ action_command_hi:  "अपनी वर्तमान पॉलिसी क�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that motor insurance rules are changing on December 15. Please review your policy to ensure your family members are still adequately covered under the new four-section structure."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि 15 दिसंबर से मोटर इंश्योरेंस के नियम बदल रहे हैं। कृपया अपनी पॉलिसी की समीक्षा करें ताकि यह सुनिश्चित हो सके कि आपके परिवार के सदस्य नई चार-सेक्शन संरचना के तहत पूरी तरह सुरक्षित हैं।"
-advisor_opportunity_en:   "Use this as a touchpoint to review your clients' overall insurance portfolio, including life and health, to identify any other coverage gaps."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के संपूर्ण इंश्योरेंस पोर्टफोलियो, जिसमें लाइफ और हेल्थ इंश्योरेंस शामिल हैं, की समीक्षा करने के अवसर के रूप में उपयोग करें ताकि किसी भी अन्य कवरेज अंतराल की पहचान की जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -33,10 +33,6 @@ action_command_hi:  "पैनिक सेलिंग से बचें; द
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag the current market dip. It is a normal part of the cycle, and our long-term strategy remains unchanged."
-advisor_talking_point_hi: "मैं आपको बाजार में आई मौजूदा गिरावट के बारे में बताना चाहता था। यह बाजार चक्र का एक सामान्य हिस्सा है, और हमारी लॉन्ग-टर्म रणनीति में कोई बदलाव नहीं है।"
-advisor_opportunity_en:   "Reach out to clients who might be anxious about the dip to reinforce the importance of SIP discipline."
-advisor_opportunity_hi:   "उन क्लाइंट्स से संपर्क करें जो गिरावट को लेकर चिंतित हो सकते हैं, ताकि उन्हें SIP अनुशासन के महत्व के बारे में याद दिलाया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

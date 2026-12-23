@@ -33,10 +33,6 @@ action_command_hi:  "बाजार बंद होने से पहले 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the IRFC OFS is open today. If you have been looking to increase your exposure to PSU stocks, this might be an opportunity to consider."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि IRFC का OFS आज खुला है। यदि आप PSU शेयरों में अपना निवेश बढ़ाना चाह रहे हैं, तो यह आपके लिए एक अवसर हो सकता है।"
-advisor_opportunity_en:   "Use this event to discuss the role of PSU stocks in a diversified portfolio with your clients."
-advisor_opportunity_hi:   "इस घटना का उपयोग अपने क्लाइंट्स के साथ एक विविध पोर्टफोलियो में PSU शेयरों की भूमिका पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

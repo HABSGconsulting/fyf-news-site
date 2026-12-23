@@ -34,10 +34,6 @@ action_command_hi:  "बाजार में होने वाली सं�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "We are expecting some volatility this week due to global central bank meetings. I recommend staying focused on your long-term goals."
-advisor_talking_point_hi: "ग्लोबल सेंट्रल बैंक की मीटिंग्स के कारण इस हफ्ते बाजार में कुछ उतार-चढ़ाव की उम्मीद है। मेरी सलाह है कि आप अपने लॉन्ग-टर्म लक्ष्यों पर ध्यान केंद्रित रखें।"
-advisor_opportunity_en:   "Reach out to clients who are prone to panic-selling to reassure them about their portfolio strategy."
-advisor_opportunity_hi:   "जो क्लाइंट्स घबराकर बिकवाली कर सकते हैं, उनसे संपर्क करें और उन्हें उनकी पोर्टफोलियो स्ट्रैटेजी के बारे में आश्वस्त करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

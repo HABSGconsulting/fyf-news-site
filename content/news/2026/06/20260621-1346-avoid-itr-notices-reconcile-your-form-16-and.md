@@ -33,10 +33,6 @@ action_command_hi:  "पोर्टल से दोनों दस्ता�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that tax filing season is approaching; please ensure your Form 16 and Form 26AS are reconciled to avoid any unnecessary scrutiny from the tax authorities."
-advisor_talking_point_hi: "मैं आपको याद दिलाना चाहता था कि टैक्स फाइलिंग का समय आ रहा है; कृपया सुनिश्चित करें कि आपका Form 16 और Form 26AS मेल खाता है ताकि टैक्स अधिकारियों की ओर से कोई अनावश्यक पूछताछ न हो।"
-advisor_opportunity_en:   "Use this as a touchpoint to offer ITR filing assistance or tax planning services to your clients."
-advisor_opportunity_hi:   "इसे अपने ग्राहकों को ITR फाइलिंग सहायता या टैक्स प्लानिंग सेवाएं प्रदान करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

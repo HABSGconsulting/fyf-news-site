@@ -33,10 +33,6 @@ action_command_hi:  "अपने मासिक बजट की समीक�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight the 8% DA hike for Punjab state employees. It is a good opportunity to review your surplus cash flow and potentially increase your monthly SIPs."
-advisor_talking_point_hi: "मैं पंजाब राज्य सरकार के कर्मचारियों के लिए 8% DA हाइक के बारे में बताना चाहता था। यह आपके अतिरिक्त कैश फ्लो की समीक्षा करने और संभवतः अपनी मासिक SIP बढ़ाने का एक अच्छा अवसर है।"
-advisor_opportunity_en:   "Use this as a trigger to reach out to state government clients to optimize their increased disposable income into tax-efficient investment vehicles."
-advisor_opportunity_hi:   "इसका उपयोग राज्य सरकार के ग्राहकों से संपर्क करने के लिए करें ताकि उनकी बढ़ी हुई डिस्पोजेबल आय को टैक्स-एफिशिएंट निवेश विकल्पों में निवेश किया जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

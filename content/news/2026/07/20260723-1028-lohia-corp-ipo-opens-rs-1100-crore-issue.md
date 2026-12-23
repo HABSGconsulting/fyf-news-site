@@ -33,10 +33,6 @@ action_command_hi:  "शेयरों के लिए बोली लगा�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Lohia Corp IPO has opened for subscription. Since it is entirely an OFS, remember that the funds raised won't be used for the company's growth, which is a key factor to consider in your analysis."
-advisor_talking_point_hi: "Lohia Corp IPO सब्सक्रिप्शन के लिए खुल गया है। चूंकि यह पूरी तरह से OFS है, इसलिए ध्यान रखें कि जुटाया गया पैसा कंपनी की ग्रोथ में नहीं लगेगा, जो आपके विश्लेषण के लिए एक महत्वपूर्ण कारक है।"
-advisor_opportunity_en:   "Educate clients on the difference between fresh issue and OFS to help them make informed investment decisions."
-advisor_opportunity_hi:   "क्लाइंट्स को फ्रेश इश्यू और OFS के बीच का अंतर समझाएं ताकि वे सूचित निवेश निर्णय ले सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

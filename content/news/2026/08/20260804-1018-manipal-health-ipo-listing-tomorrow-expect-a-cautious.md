@@ -34,10 +34,6 @@ action_command_hi:  "कल सुबह अपने ब्रोकरेज �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that the Manipal Health IPO listing tomorrow might be muted based on current GMP. If you were allotted shares, don't rush to exit if the opening is soft."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि मौजूदा GMP के आधार पर कल Manipal Health IPO की लिस्टिंग सुस्त रह सकती है। यदि आपको शेयर मिले हैं, तो शुरुआती गिरावट देखकर घबराएं नहीं।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss the importance of long-term holding versus listing-day flipping with your clients."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट्स के साथ लिस्टिंग-डे पर मुनाफावसूली बनाम लंबी अवधि के निवेश के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

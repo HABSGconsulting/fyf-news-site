@@ -32,10 +32,6 @@ action_command_hi:  "अपने अकाउंटिंग सॉफ्टव
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "With the new GST changes coming into effect on December 1, I recommend reviewing your current registration and refund processes to avoid any compliance gaps."
-advisor_talking_point_hi: "1 दिसंबर से लागू होने वाले GST के नए नियमों को देखते हुए, मैं आपको सलाह देता हूँ कि आप अपनी वर्तमान रजिस्ट्रेशन और रिफंड प्रक्रियाओं की समीक्षा कर लें ताकि अनुपालन में कोई कमी न रहे।"
-advisor_opportunity_en:   "Reach out to your business owner clients to offer a compliance audit or help them update their GST filing systems."
-advisor_opportunity_hi:   "अपने बिजनेस ओनर क्लाइंट्स से संपर्क करें और उन्हें कंप्लायंस ऑडिट या GST फाइलिंग सिस्टम को अपडेट करने में मदद करने का प्रस्ताव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

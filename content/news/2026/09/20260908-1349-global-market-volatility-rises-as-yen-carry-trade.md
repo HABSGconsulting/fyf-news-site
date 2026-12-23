@@ -32,10 +32,6 @@ action_command_hi:  "अपनी वैश्विक डेरिवेटि
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that the Yen carry trade is unwinding, which may cause short-term ripples in global markets. We are monitoring your international holdings for any unusual volatility."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता था कि Yen carry trade में बदलाव हो रहा है, जिससे वैश्विक बाजारों में अल्पकालिक अस्थिरता आ सकती है। हम आपके अंतरराष्ट्रीय निवेशों पर नजर रख रहे हैं।"
-advisor_opportunity_en:   "Use this as an opportunity to discuss the importance of geographic diversification and currency hedging with your HNI clients."
-advisor_opportunity_hi:   "इसे अपने HNI क्लाइंट्स के साथ भौगोलिक विविधीकरण और मुद्रा हेजिंग के महत्व पर चर्चा करने के अवसर के रूप में उपयोग करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

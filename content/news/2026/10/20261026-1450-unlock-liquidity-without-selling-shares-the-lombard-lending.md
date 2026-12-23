@@ -32,10 +32,6 @@ action_command_hi:  "अपने वेल्थ मैनेजर से च�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that if you are facing a liquidity crunch, we can explore Lombard lending to avoid selling your core equity holdings and triggering unnecessary capital gains tax."
-advisor_talking_point_hi: "मैं आपको बताना चाहता था कि यदि आपको नकदी की आवश्यकता है, तो हम अपने मुख्य पोर्टफोलियो को बेचे बिना और अनावश्यक capital gains tax से बचने के लिए लोम्बार्ड लेंडिंग पर विचार कर सकते हैं।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review with HNI clients and discuss tax-efficient liquidity management strategies."
-advisor_opportunity_hi:   "इसका उपयोग HNI क्लाइंट्स के साथ पोर्टफोलियो समीक्षा शुरू करने और टैक्स-एफिशिएंट लिक्विडिटी मैनेजमेंट रणनीतियों पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

@@ -34,10 +34,6 @@ action_command_hi:  "नई FD खोलने या पुरानी रि�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I noticed some banks are offering attractive FD rates currently. If you have idle cash, we could review if these align with your short-term liquidity needs."
-advisor_talking_point_hi: "मैंने देखा है कि कुछ बैंक अभी आकर्षक FD दरें दे रहे हैं। यदि आपके पास अतिरिक्त नकदी है, तो हम यह देख सकते हैं कि क्या ये आपकी अल्पकालिक तरलता आवश्यकताओं के अनुरूप हैं।"
-advisor_opportunity_en:   "Use this to initiate a portfolio review for conservative clients who hold excess cash in low-yield savings accounts."
-advisor_opportunity_hi:   "इसका उपयोग उन रूढ़िवादी क्लाइंट्स के लिए पोर्टफोलियो समीक्षा शुरू करने के लिए करें जिनके पास कम ब्याज वाले बचत खातों में अतिरिक्त नकदी है।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

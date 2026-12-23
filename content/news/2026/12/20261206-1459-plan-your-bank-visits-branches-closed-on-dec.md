@@ -33,10 +33,6 @@ action_command_hi:  "बंद होने की तारीखों से 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a reminder that bank branches in your region will be closed from Dec 9-11. Please plan any urgent transactions accordingly."
-advisor_talking_point_hi: "बस एक रिमाइंडर कि आपके क्षेत्र में बैंक शाखाएं 9-11 दिसंबर तक बंद रहेंगी। कृपया किसी भी जरूरी लेनदेन की योजना उसी अनुसार बनाएं।"
-advisor_opportunity_en:   "Encourage clients to shift to digital banking platforms to avoid disruptions caused by physical branch closures."
-advisor_opportunity_hi:   "ग्राहकों को भौतिक शाखा बंद होने से होने वाली बाधाओं से बचने के लिए डिजिटल बैंकिंग प्लेटफॉर्म पर शिफ्ट होने के लिए प्रोत्साहित करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

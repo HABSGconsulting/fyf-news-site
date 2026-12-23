@@ -32,10 +32,6 @@ action_command_hi:  "अपने मासिक LPG खर्चों पर 
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick update for your household planning: there is a new LPG enrollment scheme that could help reduce your monthly kitchen expenses."
-advisor_talking_point_hi: "आपकी घरेलू प्लानिंग के लिए एक छोटी सी अपडेट: LPG की एक नई एनरोलमेंट स्कीम आई है, जो आपके मासिक रसोई खर्च को कम करने में मदद कर सकती है।"
-advisor_opportunity_en:   "Use this as a touchpoint to discuss overall household expense optimization and budget tracking with your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स के साथ कुल घरेलू खर्चों के अनुकूलन और बजट ट्रैकिंग पर चर्चा करने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

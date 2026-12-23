@@ -34,10 +34,6 @@ action_command_hi:  "अंतिम दिशा-निर्देशों �
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to flag that SEBI is opening up the bond market for retail investors through a new channel partner network. This could soon allow us to offer you a wider range of fixed-income instruments directly."
-advisor_talking_point_hi: "मैं आपको सूचित करना चाहता हूँ कि SEBI एक नए चैनल पार्टनर नेटवर्क के माध्यम से रिटेल निवेशकों के लिए बॉन्ड मार्केट को सुलभ बना रहा है। इससे जल्द ही हम आपको फिक्स्ड इनकम के और भी बेहतर विकल्प प्रदान कर सकेंगे।"
-advisor_opportunity_en:   "Use this as a conversation starter with clients who rely heavily on FDs to discuss the potential for tax-efficient, higher-yield corporate bond alternatives once the framework is live."
-advisor_opportunity_hi:   "इसे उन ग्राहकों के साथ चर्चा शुरू करने के लिए उपयोग करें जो केवल FD पर निर्भर हैं, ताकि जब यह फ्रेमवर्क लाइव हो जाए, तो आप उन्हें टैक्स-एफिशिएंट और बेहतर यील्ड वाले कॉर्पोरेट बॉन्ड के विकल्प सुझा सकें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

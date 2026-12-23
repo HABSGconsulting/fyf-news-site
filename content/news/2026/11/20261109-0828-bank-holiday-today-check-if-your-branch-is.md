@@ -33,10 +33,6 @@ action_command_hi:  "शाखा जाने के बजाय जरूर�
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "Just a quick reminder that bank branches are closed today for the festival. Please ensure any urgent transfers are handled via net banking."
-advisor_talking_point_hi: "एक छोटी सी याद दिलाने के लिए कि त्योहार के कारण आज बैंक की शाखाएं बंद हैं। कृपया सुनिश्चित करें कि कोई भी जरूरी ट्रांसफर net banking के माध्यम से किया जाए।"
-advisor_opportunity_en:   "Use this to reinforce the reliability and necessity of digital banking platforms for your clients."
-advisor_opportunity_hi:   "इसका उपयोग अपने क्लाइंट्स को डिजिटल बैंकिंग प्लेटफॉर्म की विश्वसनीयता और उपयोगिता के बारे में याद दिलाने के लिए करें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

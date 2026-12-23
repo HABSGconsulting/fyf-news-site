@@ -34,10 +34,6 @@ action_command_hi:  "अधिक लोन लेने से पहले अ
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "medium"
-advisor_talking_point_en: "I wanted to flag that with rising gold prices, lenders may offer you higher loan amounts. Please ensure your cash flow can support the increased EMI before opting for a top-up."
-advisor_talking_point_hi: "मैं आपको बताना चाहता हूँ कि सोने की बढ़ती कीमतों के कारण बैंक आपको अधिक लोन ऑफर कर सकते हैं। कृपया टॉप-अप लेने से पहले सुनिश्चित करें कि आपकी आय बढ़ी हुई EMI का बोझ उठाने में सक्षम है।"
-advisor_opportunity_en:   "Use this as an opportunity to review your client's overall debt structure and suggest consolidating high-cost debt instead of taking new gold loans."
-advisor_opportunity_hi:   "इसे अपने क्लाइंट के कुल कर्ज के ढांचे की समीक्षा करने के अवसर के रूप में उपयोग करें और नए गोल्ड लोन लेने के बजाय महंगे कर्ज को कम करने का सुझाव दें।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []

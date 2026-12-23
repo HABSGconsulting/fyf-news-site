@@ -33,10 +33,6 @@ action_command_hi:  "अपनी विदेशी संपत्तियो
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          "low"
-advisor_talking_point_en: "I wanted to highlight a recent ITAT ruling that provides clarity for NRIs regarding foreign life insurance policies. It confirms that these aren't automatically classified as undisclosed assets, which is a positive development for your tax planning."
-advisor_talking_point_hi: "मैं हाल ही में आए ITAT के एक फैसले के बारे में बताना चाहता था जो विदेशी लाइफ इंश्योरेंस पॉलिसी रखने वाले NRIs के लिए बहुत स्पष्टता लाता है। यह पुष्टि करता है कि इन्हें स्वतः ही अघोषित संपत्ति नहीं माना जाएगा, जो आपकी टैक्स प्लानिंग के लिए एक सकारात्मक खबर है।"
-advisor_opportunity_en:   "Use this case to initiate a portfolio review for your NRI clients, ensuring their foreign assets are correctly documented to avoid future tax disputes."
-advisor_opportunity_hi:   "इस मामले का उपयोग अपने NRI क्लाइंट्स के पोर्टफोलियो रिव्यू के लिए करें, ताकि यह सुनिश्चित हो सके कि उनकी विदेशी संपत्तियां सही ढंग से डॉक्यूमेंटेड हैं और भविष्य में किसी टैक्स विवाद से बचा जा सके।"
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: []
