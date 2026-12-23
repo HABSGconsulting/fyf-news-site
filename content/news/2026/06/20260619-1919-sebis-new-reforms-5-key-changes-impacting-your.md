@@ -3,7 +3,7 @@
 title:           "SEBI's new reforms: 5 key changes impacting your investments"
 title_hi:        "SEBI के नए सुधार: आपके निवेश को प्रभावित करने वाले 5 बड़े बदलाव"
 date:            2026-06-19T19:19:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "NSE files for mega IPO; India's largest exchange prepares to list"
 title_hi:        "NSE ने मेगा IPO के लिए DRHP दाखिल किया; भारत का सबसे बड़ा एक्सचेंज लिस्टिंग की तैयारी में"
 date:            2026-06-17T22:52:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

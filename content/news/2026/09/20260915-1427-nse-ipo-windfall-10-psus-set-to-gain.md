@@ -3,7 +3,7 @@
 title:           "NSE IPO windfall: 10 PSUs set to gain Rs 12,802 crore"
 title_hi:        "NSE IPO का फायदा: 10 PSUs को हो सकती है 12,802 करोड़ की कमाई"
 date:            2026-09-15T14:27:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

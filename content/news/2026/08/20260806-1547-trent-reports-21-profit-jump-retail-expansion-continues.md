@@ -3,7 +3,7 @@
 title:           "Trent reports 21% profit jump; retail expansion continues"
 title_hi:        "ट्रेंट का मुनाफा 21% बढ़ा; रिटेल सेक्टर में तेजी जारी"
 date:            2026-08-06T15:47:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

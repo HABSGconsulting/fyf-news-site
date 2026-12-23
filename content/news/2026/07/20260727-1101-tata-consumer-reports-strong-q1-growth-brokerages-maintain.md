@@ -3,7 +3,7 @@
 title:           "Tata Consumer reports strong Q1 growth; brokerages maintain bullish outlook"
 title_hi:        "Tata Consumer का शानदार Q1 प्रदर्शन; ब्रोकरेज ने जताया भरोसा"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

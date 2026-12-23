@@ -3,7 +3,7 @@
 title:           "Anthropic IPO sees massive demand with 6x oversubscription"
 title_hi:        "Anthropic IPO में भारी मांग, 6 गुना ओवरसब्सक्रिप्शन"
 date:            2026-11-13T09:05:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

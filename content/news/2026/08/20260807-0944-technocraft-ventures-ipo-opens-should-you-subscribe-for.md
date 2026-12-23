@@ -3,7 +3,7 @@
 title:           "Technocraft Ventures IPO opens: Should you subscribe for the long term?"
 title_hi:        "Technocraft Ventures IPO खुला: क्या आपको लंबी अवधि के लिए सब्सक्राइब करना चाहिए?"
 date:            2026-08-07T09:44:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "LIC reports 23% profit jump; strong Q1 performance for shareholders"
 title_hi:        "LIC का मुनाफा 23% बढ़ा; शेयरधारकों के लिए मजबूत Q1 प्रदर्शन"
 date:            2026-08-06T18:50:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

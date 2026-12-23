@@ -3,7 +3,7 @@
 title:           "Dilip Buildcon wins Rs 1,800 crore LPG project; shares jump 12%"
 title_hi:        "Dilip Buildcon को 1,800 करोड़ रुपये का LPG प्रोजेक्ट मिला, शेयर 12% उछले"
 date:            2026-09-10T13:53:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

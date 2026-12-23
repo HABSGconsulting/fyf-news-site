@@ -3,7 +3,7 @@
 title:           "RBI sets ₹12,894 redemption price for SGB 2019-20 Series I"
 title_hi:        "RBI ने SGB 2019-20 सीरीज I के लिए ₹12,894 का रिडेम्पशन मूल्य तय किया"
 date:            2026-12-11T08:24:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Behari Lal Engineering IPO: Final day to bid; GMP signals 28% premium"
 title_hi:        "Behari Lal Engineering IPO: आज बोली लगाने का आखिरी दिन; GMP 28% प्रीमियम का संकेत"
 date:            2026-08-14T10:48:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Horizon Industrial Parks IPO: Check your allotment status today"
 title_hi:        "Horizon Industrial Parks IPO: आज चेक करें अपना अलॉटमेंट स्टेटस"
 date:            2026-08-20T09:49:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

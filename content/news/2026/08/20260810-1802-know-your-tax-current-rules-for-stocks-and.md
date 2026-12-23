@@ -3,7 +3,7 @@
 title:           "Know your tax: Current rules for stocks and equity mutual funds"
 title_hi:        "टैक्स के नियम: स्टॉक्स और इक्विटी mutual fund पर अब क्या है टैक्स"
 date:            2026-08-10T18:02:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

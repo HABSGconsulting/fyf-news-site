@@ -3,7 +3,7 @@
 title:           "Market volatility: Key stocks in focus after recent developments"
 title_hi:        "बाजार में उतार-चढ़ाव: इन प्रमुख शेयरों पर रखें नजर"
 date:            2026-06-24T07:01:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

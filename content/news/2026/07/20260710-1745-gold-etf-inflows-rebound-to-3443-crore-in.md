@@ -3,7 +3,7 @@
 title:           "Gold ETF inflows rebound to ₹3,443 crore in June"
 title_hi:        "जून में Gold ETF में ₹3,443 करोड़ का निवेश वापस लौटा"
 date:            2026-07-10T17:45:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

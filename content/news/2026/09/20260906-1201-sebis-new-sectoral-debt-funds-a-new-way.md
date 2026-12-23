@@ -3,7 +3,7 @@
 title:           "SEBI's new sectoral debt funds: A new way to boost yields?"
 title_hi:        "SEBI के नए सेक्टरल डेट फंड: क्या यील्ड बढ़ाने का नया जरिया?"
 date:            2026-09-06T12:01:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

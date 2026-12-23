@@ -3,7 +3,7 @@
 title:           "Trent shares drop as Q1 revenue growth misses street estimates"
 title_hi:        "Q1 रेवेन्यू ग्रोथ उम्मीद से कम रहने पर Trent के शेयर गिरे"
 date:            2026-07-07T11:21:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

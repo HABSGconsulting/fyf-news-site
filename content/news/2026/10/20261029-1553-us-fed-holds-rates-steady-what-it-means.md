@@ -3,7 +3,7 @@
 title:           "US Fed holds rates steady: What it means for your gold investments"
 title_hi:        "US Fed ने ब्याज दरें स्थिर रखीं: आपके गोल्ड निवेश पर क्या असर होगा"
 date:            2026-10-29T15:53:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

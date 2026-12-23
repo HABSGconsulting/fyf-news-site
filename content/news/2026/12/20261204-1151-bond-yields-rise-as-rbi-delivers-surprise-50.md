@@ -3,7 +3,7 @@
 title:           "Bond yields rise as RBI delivers surprise 50 bps repo rate hike"
 title_hi:        "RBI द्वारा 50 bps repo rate में बढ़ोतरी के बाद बॉन्ड यील्ड में उछाल"
 date:            2026-12-04T11:51:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

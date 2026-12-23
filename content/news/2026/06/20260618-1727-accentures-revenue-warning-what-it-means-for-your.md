@@ -3,7 +3,7 @@
 title:           "Accenture's revenue warning: What it means for your IT stocks"
 title_hi:        "Accenture की चेतावनी: आपके IT स्टॉक्स पर इसका क्या असर होगा"
 date:            2026-06-18T17:27:34+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Falling crude oil prices boost Indian bond market sentiment"
 title_hi:        "कच्चे तेल की गिरती कीमतों से भारतीय बॉन्ड बाजार में सुधार"
 date:            2026-11-02T13:50:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

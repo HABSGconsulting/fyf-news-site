@@ -3,7 +3,7 @@
 title:           "Top 10 Mutual Funds: Why hybrid schemes are dominating investor portfolios"
 title_hi:        "टॉप 10 म्यूचुअल फंड: हाइब्रिड स्कीम्स निवेशकों के पोर्टफोलियो पर क्यों हावी हैं"
 date:            2026-09-28T15:39:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

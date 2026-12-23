@@ -3,7 +3,7 @@
 title:           "Bond yields hit 18-month high; what it means for your debt funds"
 title_hi:        "Bond yields 18 महीने के उच्चतम स्तर पर; आपके debt funds पर क्या असर?"
 date:            2026-10-14T18:35:03+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

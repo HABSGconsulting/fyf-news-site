@@ -3,7 +3,7 @@
 title:           "NSE IPO gets green light: Grey market signals strong demand"
 title_hi:        "NSE IPO को मिली मंजूरी: ग्रे मार्केट में बढ़ी हलचल"
 date:            2026-09-07T06:48:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

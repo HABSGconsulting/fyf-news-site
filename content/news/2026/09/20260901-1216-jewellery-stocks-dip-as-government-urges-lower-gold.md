@@ -3,7 +3,7 @@
 title:           "Jewellery stocks dip as government urges lower gold consumption"
 title_hi:        "सरकार की अपील के बाद ज्वेलरी शेयरों में 6% तक की गिरावट"
 date:            2026-09-01T12:16:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

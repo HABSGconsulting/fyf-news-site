@@ -3,7 +3,7 @@
 title:           "Credent Connect N Care IPO: Anchor investors show strong support"
 title_hi:        "Credent Connect N Care IPO: एंकर निवेशकों ने दिखाया भरोसा"
 date:            2026-08-13T12:32:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

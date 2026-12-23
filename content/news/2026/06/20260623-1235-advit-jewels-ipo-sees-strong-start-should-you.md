@@ -3,7 +3,7 @@
 title:           "Advit Jewels IPO sees strong start; should you apply?"
 title_hi:        "Advit Jewels IPO की मजबूत शुरुआत; क्या आपको निवेश करना चाहिए?"
 date:            2026-06-23T12:35:20+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

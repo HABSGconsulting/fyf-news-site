@@ -3,7 +3,7 @@
 title:           "Global giants launch hybrid funds blending public and private assets"
 title_hi:        "ग्लोबल दिग्गजों ने पब्लिक और प्राइवेट एसेट वाले हाइब्रिड फंड लॉन्च किए"
 date:            2026-07-23T10:28:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "SEBI is reviewing IPO and delisting rules for smaller companies"
 title_hi:        "SEBI छोटी कंपनियों के लिए IPO और delisting नियमों की समीक्षा कर रहा है"
 date:            2026-08-19T13:45:42+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "neutral"

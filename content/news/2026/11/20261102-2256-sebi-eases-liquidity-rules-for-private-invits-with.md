@@ -3,7 +3,7 @@
 title:           "SEBI eases liquidity rules for private InvITs with shorter cooling-off period"
 title_hi:        "SEBI ने प्राइवेट InvITs के लिए लिक्विडिटी नियम आसान किए, कूलिंग-ऑफ अवधि घटाई"
 date:            2026-11-02T22:56:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

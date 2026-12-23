@@ -3,7 +3,7 @@
 title:           "Bajaj Finance to raise Rs 17,500 crore: What it means for you"
 title_hi:        "Bajaj Finance 17,500 करोड़ रुपये जुटाएगी: आपके लिए क्या मायने हैं"
 date:            2026-10-02T13:02:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

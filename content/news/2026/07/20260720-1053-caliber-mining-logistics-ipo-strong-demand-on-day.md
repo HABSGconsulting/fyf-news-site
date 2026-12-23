@@ -3,7 +3,7 @@
 title:           "Caliber Mining & Logistics IPO: Strong demand on Day 2"
 title_hi:        "Caliber Mining & Logistics IPO: दूसरे दिन मजबूत मांग"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

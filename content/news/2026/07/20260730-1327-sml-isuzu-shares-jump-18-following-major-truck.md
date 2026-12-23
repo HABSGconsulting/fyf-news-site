@@ -3,7 +3,7 @@
 title:           "SML Isuzu shares jump 18% following major truck division acquisition"
 title_hi:        "ट्रक डिवीजन के अधिग्रहण के बाद SML Isuzu के शेयरों में 18% की उछाल"
 date:            2026-07-30T13:27:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

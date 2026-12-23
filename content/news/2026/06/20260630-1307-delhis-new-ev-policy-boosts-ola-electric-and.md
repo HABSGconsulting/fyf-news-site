@@ -3,7 +3,7 @@
 title:           "Delhi's new EV policy boosts Ola Electric and Ather Energy shares"
 title_hi:        "दिल्ली की नई EV पॉलिसी से Ola Electric और Ather Energy के शेयरों में उछाल"
 date:            2026-06-30T13:07:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

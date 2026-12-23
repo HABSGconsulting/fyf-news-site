@@ -3,7 +3,7 @@
 title:           "Gold prices dip 5%: Should you buy now or wait for further drops?"
 title_hi:        "सोने की कीमतों में 5% की गिरावट: क्या अभी खरीदें या और गिरावट का इंतजार करें?"
 date:            2026-10-21T16:05:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

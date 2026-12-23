@@ -3,7 +3,7 @@
 title:           "Why balanced hybrid funds are gaining traction for your portfolio"
 title_hi:        "आपके पोर्टफोलियो के लिए बैलेंस्ड हाइब्रिड फंड्स क्यों बेहतर विकल्प हैं"
 date:            2026-07-06T15:12:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

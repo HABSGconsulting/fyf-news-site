@@ -3,7 +3,7 @@
 title:           "SBI Funds Management IPO gets SEBI nod; launch expected in July"
 title_hi:        "SBI Funds Management के IPO को SEBI की मंजूरी, जुलाई में लॉन्च की उम्मीद"
 date:            2026-06-20T10:11:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

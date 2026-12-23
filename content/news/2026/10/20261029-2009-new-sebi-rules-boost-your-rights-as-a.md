@@ -3,7 +3,7 @@
 title:           "New SEBI rules boost your rights as a REIT investor"
 title_hi:        "REIT निवेशकों के लिए SEBI के नए नियम, बढ़ेगा आपका अधिकार"
 date:            2026-10-29T20:09:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

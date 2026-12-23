@@ -3,7 +3,7 @@
 title:           "Trade US stocks like Nvidia and Apple during your daytime hours"
 title_hi:        "अब भारतीय समय के अनुसार करें Nvidia और Apple जैसे US स्टॉक्स में ट्रेड"
 date:            2026-12-05T15:18:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

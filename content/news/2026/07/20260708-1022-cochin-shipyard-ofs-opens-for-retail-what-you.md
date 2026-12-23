@@ -3,7 +3,7 @@
 title:           "Cochin Shipyard OFS opens for retail: What you need to know"
 title_hi:        "कोचीन शिपयार्ड OFS खुदरा निवेशकों के लिए खुला: आपको क्या जानना चाहिए"
 date:            2026-07-08T10:22:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

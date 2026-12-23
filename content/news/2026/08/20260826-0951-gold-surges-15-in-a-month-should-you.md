@@ -3,7 +3,7 @@
 title:           "Gold surges 15% in a month: Should you add more to your portfolio?"
 title_hi:        "गोल्ड में एक महीने में 15% की तेजी: क्या आपको अपने पोर्टफोलियो में और निवेश करना चाहिए?"
 date:            2026-08-26T09:51:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

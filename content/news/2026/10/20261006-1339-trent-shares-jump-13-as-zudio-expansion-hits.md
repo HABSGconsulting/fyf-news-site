@@ -3,7 +3,7 @@
 title:           "Trent shares jump 13% as Zudio expansion hits 1,000-store milestone"
 title_hi:        "Zudio के 1,000 स्टोर पूरे होने पर Trent के शेयरों में 13% की उछाल"
 date:            2026-10-06T13:39:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

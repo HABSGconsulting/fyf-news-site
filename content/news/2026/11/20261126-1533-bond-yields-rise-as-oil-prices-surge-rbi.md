@@ -3,7 +3,7 @@
 title:           "Bond yields rise as oil prices surge; RBI signals inflation caution"
 title_hi:        "तेल की कीमतों में उछाल से बॉन्ड यील्ड बढ़ी; RBI ने महंगाई पर चेताया"
 date:            2026-11-26T15:33:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

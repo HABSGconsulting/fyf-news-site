@@ -3,7 +3,7 @@
 title:           "Foreign investors shift focus to consumption stocks over capital expenditure"
 title_hi:        "विदेशी निवेशकों का रुख बदला, कैपिटल गुड्स के बजाय कंजम्पशन शेयरों पर भरोसा"
 date:            2026-08-08T11:54:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

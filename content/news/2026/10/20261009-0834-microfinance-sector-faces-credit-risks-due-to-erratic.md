@@ -3,7 +3,7 @@
 title:           "Microfinance sector faces credit risks due to erratic rainfall"
 title_hi:        "कम बारिश के कारण माइक्रोफाइनेंस सेक्टर पर बढ़ा क्रेडिट रिस्क"
 date:            2026-10-09T08:34:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

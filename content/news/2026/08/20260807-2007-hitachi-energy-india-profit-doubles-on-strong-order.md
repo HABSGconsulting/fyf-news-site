@@ -3,7 +3,7 @@
 title:           "Hitachi Energy India profit doubles on strong order book"
 title_hi:        "Hitachi Energy India का मुनाफा दोगुना, मजबूत ऑर्डर बुक का असर"
 date:            2026-08-07T20:07:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

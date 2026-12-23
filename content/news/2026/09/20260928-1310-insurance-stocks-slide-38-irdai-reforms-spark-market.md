@@ -3,7 +3,7 @@
 title:           "Insurance stocks slide 38%: IRDAI reforms spark market concern"
 title_hi:        "इंश्योरेंस स्टॉक्स में 38% तक की गिरावट: IRDAI के सुधारों से बाजार चिंतित"
 date:            2026-09-28T13:10:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

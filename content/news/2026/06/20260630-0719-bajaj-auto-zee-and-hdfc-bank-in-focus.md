@@ -3,7 +3,7 @@
 title:           "Bajaj Auto, ZEE, and HDFC Bank in focus today"
 title_hi:        "Bajaj Auto, ZEE और HDFC Bank आज खबरों में"
 date:            2026-06-30T07:19:29+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

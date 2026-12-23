@@ -3,7 +3,7 @@
 title:           "Rising global interest rates may pressure your bond portfolio returns"
 title_hi:        "वैश्विक ब्याज दरों में बढ़ोतरी से आपके बॉन्ड पोर्टफोलियो पर दबाव"
 date:            2026-08-17T08:16:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

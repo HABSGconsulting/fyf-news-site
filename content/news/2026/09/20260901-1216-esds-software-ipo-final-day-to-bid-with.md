@@ -3,7 +3,7 @@
 title:           "ESDS Software IPO: Final day to bid with 74% GMP"
 title_hi:        "ESDS Software IPO: 74% GMP के साथ बोली लगाने का आखिरी दिन"
 date:            2026-09-01T12:16:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

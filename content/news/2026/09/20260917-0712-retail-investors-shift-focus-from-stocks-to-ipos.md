@@ -3,7 +3,7 @@
 title:           "Retail investors shift focus from stocks to IPOs for quick gains"
 title_hi:        "रिटेल निवेशक स्टॉक से हटकर IPO में लगा रहे पैसा"
 date:            2026-09-17T07:12:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

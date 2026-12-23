@@ -3,7 +3,7 @@
 title:           "AU Small Finance Bank surges 5% on strong Q1 profit growth"
 title_hi:        "AU Small Finance Bank के मुनाफे में 37% उछाल, शेयर 5% चढ़ा"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

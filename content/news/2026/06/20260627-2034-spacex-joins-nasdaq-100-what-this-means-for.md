@@ -3,7 +3,7 @@
 title:           "SpaceX joins Nasdaq 100: What this means for your portfolio"
 title_hi:        "SpaceX अब Nasdaq 100 में शामिल: आपके पोर्टफोलियो पर इसका असर"
 date:            2026-06-27T20:34:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

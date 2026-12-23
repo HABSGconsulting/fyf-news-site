@@ -3,7 +3,7 @@
 title:           "Manipal Health IPO listing tomorrow: Expect a cautious market debut"
 title_hi:        "Manipal Health IPO की कल लिस्टिंग: सतर्क शुरुआत की उम्मीद"
 date:            2026-08-04T10:18:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

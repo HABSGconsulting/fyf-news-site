@@ -3,7 +3,7 @@
 title:           "SEBI's new ETF rules aim to make your trades smoother"
 title_hi:        "SEBI के नए ETF नियम: अब आपकी ट्रेडिंग होगी और आसान"
 date:            2026-06-17T21:35:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

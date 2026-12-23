@@ -3,7 +3,7 @@
 title:           "IRFC shares drop 5% as government launches stake sale"
 title_hi:        "सरकार द्वारा हिस्सेदारी बिक्री के बाद IRFC के शेयर 5% गिरे"
 date:            2026-06-24T11:21:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

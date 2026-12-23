@@ -3,7 +3,7 @@
 title:           "NPS Retirement Income: How your corpus generates regular payouts"
 title_hi:        "NPS रिटायरमेंट इनकम: आपका कॉर्पस कैसे नियमित भुगतान देता है"
 date:            2026-10-02T19:38:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

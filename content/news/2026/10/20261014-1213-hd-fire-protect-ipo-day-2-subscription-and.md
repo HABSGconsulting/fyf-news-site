@@ -3,7 +3,7 @@
 title:           "HD Fire Protect IPO: Day 2 subscription and 34% GMP update"
 title_hi:        "HD Fire Protect IPO: दूसरे दिन का सब्सक्रिप्शन और 34% GMP अपडेट"
 date:            2026-10-14T12:13:34+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

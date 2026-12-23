@@ -3,7 +3,7 @@
 title:           "Augmont Enterprises IPO: Final day to bid"
 title_hi:        "Augmont Enterprises IPO: बोली लगाने का आखिरी दिन"
 date:            2026-08-25T09:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

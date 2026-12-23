@@ -3,7 +3,7 @@
 title:           "Gulf Lloyds set for market debut; flat listing expected"
 title_hi:        "Gulf Lloyds की बाजार में एंट्री; फ्लैट लिस्टिंग की उम्मीद"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

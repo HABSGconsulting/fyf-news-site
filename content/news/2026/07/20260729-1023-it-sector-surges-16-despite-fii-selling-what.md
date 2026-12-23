@@ -3,7 +3,7 @@
 title:           "IT sector surges 16% despite FII selling; what it means for you"
 title_hi:        "FII की बिकवाली के बावजूद IT सेक्टर में 16% की तेजी, आपके लिए क्या मायने हैं"
 date:            2026-07-29T10:23:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

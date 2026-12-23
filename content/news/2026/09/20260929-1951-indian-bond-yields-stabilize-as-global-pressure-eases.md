@@ -3,7 +3,7 @@
 title:           "Indian bond yields stabilize as global pressure eases slightly"
 title_hi:        "ग्लोबल दबाव कम होने से भारतीय बॉन्ड यील्ड में स्थिरता"
 date:            2026-09-29T19:51:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

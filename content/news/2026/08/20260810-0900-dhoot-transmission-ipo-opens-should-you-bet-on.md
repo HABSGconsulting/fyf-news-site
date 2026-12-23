@@ -3,7 +3,7 @@
 title:           "Dhoot Transmission IPO opens: Should you bet on the 30% GMP?"
 title_hi:        "Dhoot Transmission IPO खुला: क्या 30% GMP के भरोसे निवेश करना सही है?"
 date:            2026-08-10T09:00:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

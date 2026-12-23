@@ -3,7 +3,7 @@
 title:           "Unlisted share trading slows down as NSE exits the market"
 title_hi:        "NSE के बाहर होने से अनलिस्टेड शेयरों की ट्रेडिंग में आई सुस्ती"
 date:            2026-10-21T07:32:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

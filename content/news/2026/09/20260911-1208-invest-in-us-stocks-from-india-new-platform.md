@@ -3,7 +3,7 @@
 title:           "Invest in US stocks from India: New platform offers global access"
 title_hi:        "अब भारत से करें US स्टॉक्स में निवेश: नया प्लेटफॉर्म लाया ग्लोबल एक्सेस"
 date:            2026-09-11T12:08:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

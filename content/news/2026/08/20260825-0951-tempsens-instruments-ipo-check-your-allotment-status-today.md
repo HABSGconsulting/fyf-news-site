@@ -3,7 +3,7 @@
 title:           "Tempsens Instruments IPO: Check your allotment status today"
 title_hi:        "Tempsens Instruments IPO: आज चेक करें अपना अलॉटमेंट स्टेटस"
 date:            2026-08-25T09:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

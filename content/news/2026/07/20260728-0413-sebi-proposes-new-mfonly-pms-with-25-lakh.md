@@ -3,7 +3,7 @@
 title:           "SEBI proposes new MF-only PMS with ₹25 lakh entry threshold"
 title_hi:        "SEBI ने ₹25 लाख की एंट्री के साथ नए MF-only PMS का प्रस्ताव रखा"
 date:            2026-07-28T04:13:02+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

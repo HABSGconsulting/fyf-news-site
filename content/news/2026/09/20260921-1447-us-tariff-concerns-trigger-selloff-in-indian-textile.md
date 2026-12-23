@@ -3,7 +3,7 @@
 title:           "US tariff concerns trigger sell-off in Indian textile stocks"
 title_hi:        "अमेरिकी टैरिफ की चिंता से भारतीय टेक्सटाइल शेयरों में गिरावट"
 date:            2026-09-21T14:47:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

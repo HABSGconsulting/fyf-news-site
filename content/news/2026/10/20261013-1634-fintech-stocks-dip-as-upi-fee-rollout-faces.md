@@ -3,7 +3,7 @@
 title:           "Fintech stocks dip as UPI fee rollout faces delay"
 title_hi:        "UPI फीस लागू होने में देरी से Fintech शेयरों में गिरावट"
 date:            2026-10-13T16:34:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

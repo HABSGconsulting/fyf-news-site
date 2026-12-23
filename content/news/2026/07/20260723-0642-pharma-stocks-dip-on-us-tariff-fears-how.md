@@ -3,7 +3,7 @@
 title:           "Pharma stocks dip on US tariff fears; how to manage risk"
 title_hi:        "US टैरिफ की आशंका से Pharma स्टॉक्स में गिरावट; जोखिम कैसे संभालें"
 date:            2026-07-23T06:42:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

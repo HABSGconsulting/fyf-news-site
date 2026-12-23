@@ -3,7 +3,7 @@
 title:           "Bond markets rally as inflation cools; RBI rate hikes may ease"
 title_hi:        "महंगाई घटने से बॉन्ड मार्केट में तेजी; RBI की दरें बढ़ने की संभावना कम"
 date:            2026-12-14T21:53:03+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

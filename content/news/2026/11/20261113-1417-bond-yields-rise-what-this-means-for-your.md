@@ -3,7 +3,7 @@
 title:           "Bond yields rise: What this means for your debt investments"
 title_hi:        "बॉन्ड यील्ड में बढ़ोतरी: आपके डेट निवेश के लिए क्या हैं मायने"
 date:            2026-11-13T14:17:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

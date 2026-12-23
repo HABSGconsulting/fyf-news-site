@@ -3,7 +3,7 @@
 title:           "Caliber Mining & Logistics IPO: Final day to bid for 22% gains"
 title_hi:        "Caliber Mining & Logistics IPO: 22% मुनाफे के लिए आज बोली लगाने का आखिरी मौका"
 date:            2026-07-21T10:22:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

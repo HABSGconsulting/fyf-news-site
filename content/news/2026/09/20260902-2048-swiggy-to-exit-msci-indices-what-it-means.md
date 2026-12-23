@@ -3,7 +3,7 @@
 title:           "Swiggy to exit MSCI indices: What it means for your holdings"
 title_hi:        "Swiggy MSCI इंडेक्स से बाहर: आपके निवेश पर क्या होगा असर"
 date:            2026-09-02T20:48:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

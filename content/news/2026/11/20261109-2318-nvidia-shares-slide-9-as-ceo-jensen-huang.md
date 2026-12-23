@@ -3,7 +3,7 @@
 title:           "Nvidia shares slide 9% as CEO Jensen Huang faces investigation"
 title_hi:        "CEO Jensen Huang के विवाद के बाद Nvidia के शेयर 9% गिरे"
 date:            2026-11-09T23:18:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

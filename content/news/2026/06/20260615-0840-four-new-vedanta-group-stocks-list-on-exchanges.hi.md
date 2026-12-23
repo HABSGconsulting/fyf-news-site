@@ -1,7 +1,7 @@
 ---
 title: "Vedanta Group के चार नए स्टॉक्स आज लिस्ट हुए"
 date: 2026-06-15T08:40:35+05:30
-draft: false
+draft: true
 language: hi
 category: "Performance"
 sentiment: "neutral"

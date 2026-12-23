@@ -3,7 +3,7 @@
 title:           "Selling gold in 2026? Check your holding period for tax efficiency"
 title_hi:        "2026 में सोना बेच रहे हैं? टैक्स बचाने के लिए होल्डिंग पीरियड देखें"
 date:            2026-07-09T14:24:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

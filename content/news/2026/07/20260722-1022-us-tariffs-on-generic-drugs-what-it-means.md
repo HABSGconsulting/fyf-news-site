@@ -3,7 +3,7 @@
 title:           "US tariffs on generic drugs: What it means for your pharma stocks"
 title_hi:        "जेनेरिक दवाओं पर अमेरिकी टैरिफ: आपके फार्मा स्टॉक्स के लिए क्या मायने हैं?"
 date:            2026-07-22T10:22:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

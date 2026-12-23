@@ -3,7 +3,7 @@
 title:           "Parag Parikh Flexi Cap Fund reduces cash: What investors should know"
 title_hi:        "Parag Parikh Flexi Cap Fund ने कैश कम किया: निवेशकों के लिए क्या है मायने?"
 date:            2026-10-17T17:15:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Bond market volatility rises as RBI signals hawkish stance"
 title_hi:        "RBI के रुख से बॉन्ड मार्केट में हलचल, निवेशकों की चिंता बढ़ी"
 date:            2026-08-21T19:47:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

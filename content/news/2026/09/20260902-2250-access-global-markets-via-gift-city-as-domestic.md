@@ -3,7 +3,7 @@
 title:           "Access global markets via GIFT City as domestic international funds face limits"
 title_hi:        "GIFT City के जरिए ग्लोबल मार्केट में निवेश करें, जब घरेलू फंड्स पर सीमाएं हों"
 date:            2026-09-02T22:50:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "28 International Funds Halt SIPs: What This Means for Your Portfolio"
 title_hi:        "28 इंटरनेशनल फंड्स ने SIP रोकी: आपके पोर्टफोलियो पर क्या असर होगा?"
 date:            2026-08-09T17:33:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

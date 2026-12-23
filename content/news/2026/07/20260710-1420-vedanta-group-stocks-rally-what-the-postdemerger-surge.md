@@ -3,7 +3,7 @@
 title:           "Vedanta group stocks rally: What the post-demerger surge means"
 title_hi:        "Vedanta ग्रुप के शेयरों में तेजी: डीमर्जर के बाद की हलचल का मतलब"
 date:            2026-07-10T14:20:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

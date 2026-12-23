@@ -3,7 +3,7 @@
 title:           "Two new SME IPOs open for subscription; check GMP trends"
 title_hi:        "दो नए SME IPO सब्सक्रिप्शन के लिए खुले; GMP ट्रेंड्स देखें"
 date:            2026-08-28T11:19:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

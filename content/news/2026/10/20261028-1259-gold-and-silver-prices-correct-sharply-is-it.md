@@ -3,7 +3,7 @@
 title:           "Gold and silver prices correct sharply: Is it time to buy?"
 title_hi:        "सोना और चांदी की कीमतों में भारी गिरावट: क्या खरीदारी का सही समय है?"
 date:            2026-10-28T12:59:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "neutral"

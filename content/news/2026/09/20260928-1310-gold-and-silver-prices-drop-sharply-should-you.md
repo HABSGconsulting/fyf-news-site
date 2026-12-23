@@ -3,7 +3,7 @@
 title:           "Gold and silver prices drop sharply; should you adjust your portfolio?"
 title_hi:        "Gold और silver की कीमतों में बड़ी गिरावट; क्या आपको अपना portfolio बदलना चाहिए?"
 date:            2026-09-28T13:10:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

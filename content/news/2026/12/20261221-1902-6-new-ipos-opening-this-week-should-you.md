@@ -3,7 +3,7 @@
 title:           "6 new IPOs opening this week: Should you apply?"
 title_hi:        "इस हफ्ते 6 नए IPO खुल रहे हैं: क्या आपको निवेश करना चाहिए?"
 date:            2026-12-21T19:02:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

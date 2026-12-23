@@ -3,7 +3,7 @@
 title:           "Market momentum builds as HDFC Bank and YES Bank lead rally"
 title_hi:        "HDFC Bank और YES Bank की अगुवाई में बाजार में तेजी"
 date:            2026-07-06T06:52:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

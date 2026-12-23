@@ -3,7 +3,7 @@
 title:           "Ardee Industries slips 7% post-listing: How to manage your position"
 title_hi:        "Ardee Industries लिस्टिंग के बाद 7% फिसला: अपनी पोजीशन कैसे मैनेज करें"
 date:            2026-08-12T16:12:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

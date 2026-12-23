@@ -3,7 +3,7 @@
 title:           "Easier risk tracking: SEBI proposes colour-coded meters for debt securities"
 title_hi:        "जोखिम समझना हुआ आसान: SEBI ने डेट सिक्योरिटीज के लिए कलर-कोडेड मीटर का प्रस्ताव रखा"
 date:            2026-08-14T12:28:21+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

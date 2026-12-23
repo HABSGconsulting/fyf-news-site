@@ -3,7 +3,7 @@
 title:           "Lohia Corp IPO opens July 23: Should you subscribe?"
 title_hi:        "Lohia Corp IPO 23 जुलाई को खुल रहा है: क्या आपको निवेश करना चाहिए?"
 date:            2026-07-18T18:09:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

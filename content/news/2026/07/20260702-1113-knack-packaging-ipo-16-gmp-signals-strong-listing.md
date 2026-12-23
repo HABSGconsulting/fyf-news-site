@@ -3,7 +3,7 @@
 title:           "Knack Packaging IPO: 16% GMP signals strong listing potential"
 title_hi:        "Knack Packaging IPO: 16% GMP मजबूत लिस्टिंग के संकेत दे रहा है"
 date:            2026-07-02T11:13:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Waterways Leisure Tourism IPO: Should you bid on the final day?"
 title_hi:        "Waterways Leisure Tourism IPO: क्या आखिरी दिन निवेश करना सही है?"
 date:            2026-06-25T12:32:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Government launches LIC Offer for Sale at ₹382 per share"
 title_hi:        "सरकार ने ₹382 प्रति शेयर पर LIC का Offer for Sale पेश किया"
 date:            2026-08-04T06:35:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

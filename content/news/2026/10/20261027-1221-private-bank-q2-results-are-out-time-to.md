@@ -3,7 +3,7 @@
 title:           "Private bank Q2 results are out; time to review your portfolio"
 title_hi:        "प्राइवेट बैंकों के Q2 नतीजे जारी; अपने पोर्टफोलियो की समीक्षा करें"
 date:            2026-10-27T12:21:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

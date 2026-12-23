@@ -3,7 +3,7 @@
 title:           "US Fed holds firm on 2% inflation target, signaling no rate cuts"
 title_hi:        "US Fed ने 2% inflation target पर रुख बरकरार रखा, दरें घटने की उम्मीद कम"
 date:            2026-07-02T04:24:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

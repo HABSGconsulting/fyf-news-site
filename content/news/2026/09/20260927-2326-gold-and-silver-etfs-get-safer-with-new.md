@@ -3,7 +3,7 @@
 title:           "Gold and Silver ETFs get safer with new SEBI vault rules"
 title_hi:        "SEBI के नए नियमों से सुरक्षित हुए आपके Gold और Silver ETF"
 date:            2026-09-27T23:26:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

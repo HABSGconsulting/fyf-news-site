@@ -3,7 +3,7 @@
 title:           "Lalithaa Jewellery Mart IPO: 69% subscribed with 15% potential listing gains"
 title_hi:        "Lalithaa Jewellery Mart IPO: 69% सब्सक्राइब हुआ, 15% लिस्टिंग गेन की उम्मीद"
 date:            2026-08-18T09:48:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

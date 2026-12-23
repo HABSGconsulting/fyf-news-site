@@ -3,7 +3,7 @@
 title:           "How your debt fund tax treatment changes based on holding period"
 title_hi:        "होल्डिंग अवधि के आधार पर आपके डेट फंड का कर उपचार कैसे बदलता है"
 date:            2026-06-17T16:46:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Mutual Funds"
 sentiment:       "neutral"

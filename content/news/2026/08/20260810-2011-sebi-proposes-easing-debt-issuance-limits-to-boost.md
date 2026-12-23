@@ -3,7 +3,7 @@
 title:           "SEBI proposes easing debt issuance limits to boost market liquidity"
 title_hi:        "SEBI ने मार्केट लिक्विडिटी बढ़ाने के लिए डेट जारी करने की सीमा में ढील का प्रस्ताव दिया"
 date:            2026-08-10T20:11:30+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

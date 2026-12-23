@@ -3,7 +3,7 @@
 title:           "Manappuram Finance profit surges four-fold; dividend declared"
 title_hi:        "Manappuram Finance का मुनाफा चार गुना बढ़ा, डिविडेंड की घोषणा"
 date:            2026-08-11T22:02:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

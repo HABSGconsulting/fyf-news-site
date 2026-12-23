@@ -3,7 +3,7 @@
 title:           "Gold and silver prices drop as US Fed raises interest rates"
 title_hi:        "US Fed द्वारा ब्याज दरें बढ़ाने से सोने और चांदी की कीमतों में गिरावट"
 date:            2026-09-17T12:11:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

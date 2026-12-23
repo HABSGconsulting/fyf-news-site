@@ -3,7 +3,7 @@
 title:           "BLS Polymers IPO: Check your allotment status for potential 45% gains"
 title_hi:        "BLS Polymers IPO: 45% संभावित मुनाफे के लिए अपना अलॉटमेंट स्टेटस चेक करें"
 date:            2026-10-30T13:14:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

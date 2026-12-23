@@ -3,7 +3,7 @@
 title:           "Pranav Constructions IPO opens: GMP signals 36% potential listing gain"
 title_hi:        "Pranav Constructions IPO खुला: GMP 36% संभावित लिस्टिंग गेन का संकेत"
 date:            2026-09-07T12:08:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

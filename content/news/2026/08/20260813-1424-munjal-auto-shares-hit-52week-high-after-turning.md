@@ -3,7 +3,7 @@
 title:           "Munjal Auto shares hit 52-week high after turning profitable"
 title_hi:        "मुनाफे में आने के बाद Munjal Auto के शेयर 52-हफ्ते के उच्चतम स्तर पर"
 date:            2026-08-13T14:24:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

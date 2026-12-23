@@ -3,7 +3,7 @@
 title:           "Dish TV losses widen to Rs 286 crore"
 title_hi:        "Dish TV का नुकसान बढ़कर 286 करोड़ रुपये हुआ"
 date:            2026-08-11T22:02:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

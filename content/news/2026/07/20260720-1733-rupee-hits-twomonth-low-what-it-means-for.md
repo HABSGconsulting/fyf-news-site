@@ -3,7 +3,7 @@
 title:           "Rupee hits two-month low: What it means for your portfolio"
 title_hi:        "रुपया दो महीने के निचले स्तर पर: आपके पोर्टफोलियो पर क्या असर होगा?"
 date:            2026-07-20T17:33:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

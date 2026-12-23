@@ -3,7 +3,7 @@
 title:           "Simplify your portfolio: Can one Multi-Asset Fund replace five separate investments?"
 title_hi:        "पोर्टफोलियो को सरल बनाएं: क्या एक Multi-Asset Fund पांच अलग निवेशों की जगह ले सकता है?"
 date:            2026-11-27T09:18:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Plan your retirement: Invest ₹12.20 lakh in SCSS for ₹25,000 quarterly"
 title_hi:        "रिटायरमेंट प्लानिंग: ₹25,000 की तिमाही आय के लिए SCSS में ₹12.20 लाख निवेश करें"
 date:            2026-08-24T13:55:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

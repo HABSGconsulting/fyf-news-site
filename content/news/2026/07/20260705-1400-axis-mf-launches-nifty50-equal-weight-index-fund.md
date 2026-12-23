@@ -3,7 +3,7 @@
 title:           "Axis MF launches Nifty50 Equal Weight Index Fund: Should you invest?"
 title_hi:        "Axis MF ने लॉन्च किया Nifty50 Equal Weight Index Fund: क्या आपको निवेश करना चाहिए?"
 date:            2026-07-05T14:00:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

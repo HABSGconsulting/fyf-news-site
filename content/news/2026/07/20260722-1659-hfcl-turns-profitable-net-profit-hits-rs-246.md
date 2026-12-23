@@ -3,7 +3,7 @@
 title:           "HFCL turns profitable: Net profit hits Rs 246 crore in Q1"
 title_hi:        "HFCL मुनाफे में: Q1 में 246 करोड़ रुपये का शुद्ध लाभ दर्ज"
 date:            2026-07-22T16:59:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

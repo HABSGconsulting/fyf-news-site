@@ -3,7 +3,7 @@
 title:           "Asian markets launch rescue measures following global stock rout"
 title_hi:        "ग्लोबल मार्केट में गिरावट के बाद एशियाई देशों ने बचाव के उपाय शुरू किए"
 date:            2026-11-23T07:29:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "watch"

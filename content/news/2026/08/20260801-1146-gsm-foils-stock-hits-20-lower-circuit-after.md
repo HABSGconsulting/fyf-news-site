@@ -3,7 +3,7 @@
 title:           "GSM Foils stock hits 20% lower circuit after management crisis"
 title_hi:        "मैनेजमेंट संकट के बाद GSM Foils का शेयर 20% टूटा"
 date:            2026-08-01T11:46:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

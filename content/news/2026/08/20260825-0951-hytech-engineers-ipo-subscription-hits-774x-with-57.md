@@ -3,7 +3,7 @@
 title:           "Hy-Tech Engineers IPO: Subscription hits 7.74x with 57% potential gain"
 title_hi:        "Hy-Tech Engineers IPO: 7.74 गुना सब्सक्राइब, 57% मुनाफे की उम्मीद"
 date:            2026-08-25T09:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

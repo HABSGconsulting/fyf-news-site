@@ -3,7 +3,7 @@
 title:           "Laser Power & Infra IPO: Check your allotment status today"
 title_hi:        "Laser Power & Infra IPO: आज चेक करें अपना अलॉटमेंट स्टेटस"
 date:            2026-07-14T10:04:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

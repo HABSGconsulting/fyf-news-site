@@ -3,7 +3,7 @@
 title:           "BSE stock under pressure: Should you hold or exit?"
 title_hi:        "BSE स्टॉक दबाव में: क्या आपको होल्ड करना चाहिए या निकल जाना चाहिए?"
 date:            2026-08-21T11:33:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

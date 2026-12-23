@@ -3,7 +3,7 @@
 title:           "SEBI proposes Rs 5 crore asset threshold for accredited investor status"
 title_hi:        "SEBI ने accredited investor स्टेटस के लिए 5 करोड़ रुपये की संपत्ति का प्रस्ताव रखा"
 date:            2026-08-13T18:03:20+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Symbiotec Pharmalab IPO: 80% subscribed with 34% potential upside"
 title_hi:        "Symbiotec Pharmalab IPO: 80% सब्सक्राइब, 34% संभावित तेजी"
 date:            2026-08-25T09:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

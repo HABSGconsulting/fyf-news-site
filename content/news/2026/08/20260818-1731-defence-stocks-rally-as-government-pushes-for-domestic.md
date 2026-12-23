@@ -3,7 +3,7 @@
 title:           "Defence stocks rally as government pushes for domestic manufacturing"
 title_hi:        "डिफेंस सेक्टर में तेजी, सरकार ने घरेलू मैन्युफैक्चरिंग को दिया बढ़ावा"
 date:            2026-08-18T17:31:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

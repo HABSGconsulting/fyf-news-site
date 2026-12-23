@@ -3,7 +3,7 @@
 title:           "Electronics manufacturing gets a boost with Rs 62,500 crore scheme"
 title_hi:        "62,500 करोड़ रुपये की योजना से इलेक्ट्रॉनिक्स मैन्युफैक्चरिंग को मिला बढ़ावा"
 date:            2026-08-24T11:53:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

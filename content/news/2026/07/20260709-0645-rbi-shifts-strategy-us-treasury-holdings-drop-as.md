@@ -3,7 +3,7 @@
 title:           "RBI shifts strategy: US Treasury holdings drop as gold reserves rise"
 title_hi:        "RBI की नई रणनीति: US ट्रेजरी होल्डिंग घटी, गोल्ड रिजर्व में बढ़ोतरी"
 date:            2026-07-09T06:45:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

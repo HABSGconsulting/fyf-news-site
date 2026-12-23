@@ -3,7 +3,7 @@
 title:           "IT stocks surge: Rs 26,340 crore added to market value in minutes"
 title_hi:        "IT शेयरों में उछाल: कुछ ही मिनटों में बाजार मूल्य में 26,340 करोड़ रुपये जुड़े"
 date:            2026-10-13T13:59:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

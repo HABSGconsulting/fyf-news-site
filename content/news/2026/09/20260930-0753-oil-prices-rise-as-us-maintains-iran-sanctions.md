@@ -3,7 +3,7 @@
 title:           "Oil prices rise as US maintains Iran sanctions; watch your portfolio"
 title_hi:        "ईरान पर प्रतिबंध बरकरार रहने से बढ़े कच्चे तेल के दाम; पोर्टफोलियो पर रखें नजर"
 date:            2026-09-30T07:53:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

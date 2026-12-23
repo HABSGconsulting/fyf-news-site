@@ -3,7 +3,7 @@
 title:           "Short-term yields climb as bank CD rates cross 8% mark"
 title_hi:        "बैंक CD रेट्स 8% के पार, शॉर्ट-टर्म यील्ड में बढ़त"
 date:            2026-11-03T08:35:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

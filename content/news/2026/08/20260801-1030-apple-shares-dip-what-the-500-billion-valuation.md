@@ -3,7 +3,7 @@
 title:           "Apple shares dip: What the $500 billion valuation drop means for you"
 title_hi:        "Apple के शेयरों में गिरावट: $500 बिलियन की वैल्यू कम होने का आपके निवेश पर असर"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

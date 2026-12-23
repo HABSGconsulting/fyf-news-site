@@ -3,7 +3,7 @@
 title:           "Astra Microwave hits 52-week high on Rs 2,205 crore HAL order"
 title_hi:        "Astra Microwave को HAL से 2,205 करोड़ का ऑर्डर, शेयर 52-week high पर"
 date:            2026-07-31T10:48:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

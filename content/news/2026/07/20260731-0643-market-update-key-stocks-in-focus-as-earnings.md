@@ -3,7 +3,7 @@
 title:           "Market Update: Key stocks in focus as earnings season continues"
 title_hi:        "मार्केट अपडेट: अर्निंग्स सीजन के बीच इन स्टॉक्स पर रखें नज़र"
 date:            2026-07-31T06:43:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

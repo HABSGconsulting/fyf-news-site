@@ -3,7 +3,7 @@
 title:           "Franklin Templeton launches new US Equity fund via GIFT City"
 title_hi:        "Franklin Templeton ने GIFT City के जरिए नया US Equity फंड लॉन्च किया"
 date:            2026-11-20T17:39:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

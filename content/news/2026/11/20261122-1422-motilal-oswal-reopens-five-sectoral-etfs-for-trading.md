@@ -3,7 +3,7 @@
 title:           "Motilal Oswal re-opens five sectoral ETFs for trading on Nov 26"
 title_hi:        "Motilal Oswal के पांच सेक्टरल ETF 26 नवंबर से ट्रेडिंग के लिए खुलेंगे"
 date:            2026-11-22T14:22:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

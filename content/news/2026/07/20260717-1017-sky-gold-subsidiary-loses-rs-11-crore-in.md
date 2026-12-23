@@ -3,7 +3,7 @@
 title:           "Sky Gold subsidiary loses Rs 11 crore in deepfake scam"
 title_hi:        "Sky Gold की सब्सिडियरी को डीपफेक स्कैम में 11 करोड़ का चूना"
 date:            2026-07-17T10:17:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "negative"

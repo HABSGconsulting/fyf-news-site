@@ -3,7 +3,7 @@
 title:           "Hospital stocks rise despite new price caps on cancer drugs"
 title_hi:        "कैंसर दवाओं की कीमतों पर कैप के बावजूद हॉस्पिटल शेयरों में तेजी"
 date:            2026-10-09T13:31:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

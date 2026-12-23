@@ -3,7 +3,7 @@
 title:           "Waterways Leisure Tourism IPO: Price band set at Rs 769-808"
 title_hi:        "Waterways Leisure Tourism IPO: प्राइस बैंड 769-808 रुपये तय"
 date:            2026-06-18T17:27:34+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Nestle India faces FSSAI scrutiny; what it means for your portfolio"
 title_hi:        "Nestle India पर FSSAI की कार्रवाई; आपके पोर्टफोलियो पर क्या असर?"
 date:            2026-09-18T15:33:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

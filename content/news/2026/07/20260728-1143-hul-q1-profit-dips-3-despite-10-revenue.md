@@ -3,7 +3,7 @@
 title:           "HUL Q1 profit dips 3% despite 10% revenue growth"
 title_hi:        "HUL का Q1 मुनाफा 3% घटा, राजस्व में 10% की वृद्धि"
 date:            2026-07-28T11:43:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

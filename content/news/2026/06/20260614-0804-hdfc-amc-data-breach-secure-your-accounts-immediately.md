@@ -1,7 +1,7 @@
 ---
 title: "HDFC AMC data breach — secure your accounts immediately"
 date: 2026-06-14T08:04:45+05:30
-draft: false
+draft: true
 language: en
 category: "Regulatory"
 sentiment: "negative"

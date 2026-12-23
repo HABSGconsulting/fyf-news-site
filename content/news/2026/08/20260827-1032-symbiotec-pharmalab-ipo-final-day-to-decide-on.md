@@ -3,7 +3,7 @@
 title:           "Symbiotec Pharmalab IPO: Final day to decide on 5.31x subscription"
 title_hi:        "Symbiotec Pharmalab IPO: 5.31 गुना सब्सक्रिप्शन पर फैसला लेने का आखिरी दिन"
 date:            2026-08-27T10:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

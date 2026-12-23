@@ -3,7 +3,7 @@
 title:           "Parag Parikh Flexi Cap adds Netflix, exits Meta in October"
 title_hi:        "Parag Parikh Flexi Cap ने अक्टूबर में Netflix जोड़ा, Meta से बाहर निकला"
 date:            2026-11-09T23:18:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

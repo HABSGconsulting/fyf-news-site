@@ -3,7 +3,7 @@
 title:           "IT sector growth slows: What it means for your equity portfolio"
 title_hi:        "IT सेक्टर की सुस्त रफ्तार: आपके इक्विटी पोर्टफोलियो पर क्या असर?"
 date:            2026-07-24T06:38:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Bandhan MF launches Nifty India Defence Index Fund NFO"
 title_hi:        "Bandhan MF ने Nifty India Defence Index Fund NFO लॉन्च किया"
 date:            2026-12-20T12:37:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

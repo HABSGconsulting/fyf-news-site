@@ -3,7 +3,7 @@
 title:           "Bajaj Auto buyback: Tender your shares between July 1 and July 7"
 title_hi:        "Bajaj Auto buyback: 1 जुलाई से 7 जुलाई के बीच अपने शेयर टेंडर करें"
 date:            2026-06-29T17:47:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

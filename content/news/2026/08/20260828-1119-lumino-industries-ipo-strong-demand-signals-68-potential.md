@@ -3,7 +3,7 @@
 title:           "Lumino Industries IPO: Strong demand signals 68% potential gains"
 title_hi:        "Lumino Industries IPO: मजबूत मांग से 68% लिस्टिंग गेन्स के संकेत"
 date:            2026-08-28T11:19:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Fly-Hi Maritime and Farm Peace set for BSE SME debut today"
 title_hi:        "Fly-Hi Maritime और Farm Peace की आज BSE SME पर लिस्टिंग"
 date:            2026-09-08T12:03:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Nazara Tech reports Rs 82.5 crore loss; CEO to step down"
 title_hi:        "Nazara Tech का 82.5 करोड़ रुपये का नुकसान; CEO पद छोड़ेंगे"
 date:            2026-08-04T10:18:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

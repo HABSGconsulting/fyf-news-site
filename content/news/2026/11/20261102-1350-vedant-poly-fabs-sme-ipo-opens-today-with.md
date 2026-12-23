@@ -3,7 +3,7 @@
 title:           "Vedant Poly Fabs SME IPO opens today with 16% GMP"
 title_hi:        "Vedant Poly Fabs का SME IPO आज खुला, 16% GMP के साथ शुरुआत"
 date:            2026-11-02T13:50:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

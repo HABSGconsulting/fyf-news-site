@@ -3,7 +3,7 @@
 title:           "Corporate India shows resilience with 22% revenue growth in Q1"
 title_hi:        "Q1 में कॉर्पोरेट इंडिया का प्रदर्शन मजबूत, रेवेन्यू में 22% की वृद्धि"
 date:            2026-08-13T14:24:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "US Fed rate hike bets rise; expect market volatility ahead"
 title_hi:        "US Fed द्वारा दरें बढ़ाने की संभावना, बाजार में उतार-चढ़ाव संभव"
 date:            2026-06-20T10:11:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

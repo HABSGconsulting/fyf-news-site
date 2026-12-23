@@ -3,7 +3,7 @@
 title:           "IT sector growth concerns rise after KPIT outlook shock"
 title_hi:        "KPIT के आउटलुक के बाद IT सेक्टर की ग्रोथ को लेकर चिंताएं बढ़ीं"
 date:            2026-07-02T07:19:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

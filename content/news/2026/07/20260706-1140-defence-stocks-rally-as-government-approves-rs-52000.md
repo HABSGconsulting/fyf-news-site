@@ -3,7 +3,7 @@
 title:           "Defence stocks rally as government approves Rs 52,000 crore procurement plan"
 title_hi:        "सरकार की 52,000 करोड़ की मंजूरी से डिफेंस स्टॉक्स में तेजी"
 date:            2026-07-06T11:40:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

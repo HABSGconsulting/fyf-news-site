@@ -3,7 +3,7 @@
 title:           "Bond yields rise as inflation concerns mount; what it means for you"
 title_hi:        "महंगाई की चिंता से बॉन्ड यील्ड में उछाल; आपके लिए क्या हैं मायने"
 date:            2026-11-26T21:17:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

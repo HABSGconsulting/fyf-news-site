@@ -3,7 +3,7 @@
 title:           "RBI withdraws Rs 50,000 crore liquidity via bond sales"
 title_hi:        "RBI ने बॉन्ड बेचकर बाजार से 50,000 करोड़ रुपये की लिक्विडिटी निकाली"
 date:            2026-09-17T15:55:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

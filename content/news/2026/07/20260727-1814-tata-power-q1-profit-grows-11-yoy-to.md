@@ -3,7 +3,7 @@
 title:           "Tata Power Q1 profit grows 11% YoY to Rs 1,176 crore"
 title_hi:        "Tata Power का Q1 मुनाफा 11% बढ़कर Rs 1,176 करोड़ हुआ"
 date:            2026-07-27T18:14:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

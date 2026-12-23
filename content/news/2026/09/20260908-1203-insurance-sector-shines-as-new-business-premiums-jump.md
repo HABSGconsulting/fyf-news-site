@@ -3,7 +3,7 @@
 title:           "Insurance sector shines as new business premiums jump 33% in August"
 title_hi:        "अगस्त में इंश्योरेंस सेक्टर में तेजी, नया बिजनेस प्रीमियम 33% बढ़ा"
 date:            2026-09-08T12:03:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

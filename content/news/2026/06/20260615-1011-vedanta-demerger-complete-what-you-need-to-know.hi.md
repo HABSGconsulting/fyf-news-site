@@ -1,7 +1,7 @@
 ---
 title: "Vedanta का demerger पूरा — आपको क्या जानना चाहिए"
 date: 2026-06-15T10:11:42+05:30
-draft: false
+draft: true
 language: hi
 category: "Sectoral"
 sentiment: "neutral"

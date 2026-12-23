@@ -3,7 +3,7 @@
 title:           "Lower your tax bill by offsetting mutual fund gains with stock losses"
 title_hi:        "स्टॉक के नुकसान से म्यूचुअल फंड के मुनाफे पर टैक्स कम करें"
 date:            2026-10-10T13:15:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Muthoot FinCorp launches NCD issue offering up to 9.25% annual yield"
 title_hi:        "Muthoot FinCorp का NCD इश्यू आया, 9.25% तक का सालाना रिटर्न"
 date:            2026-09-07T16:13:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

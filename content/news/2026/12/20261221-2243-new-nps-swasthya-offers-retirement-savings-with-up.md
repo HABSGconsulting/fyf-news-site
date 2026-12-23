@@ -3,7 +3,7 @@
 title:           "New NPS Swasthya offers retirement savings with up to ₹30 lakh health cover"
 title_hi:        "नया NPS Swasthya: रिटायरमेंट बचत के साथ ₹30 लाख तक का हेल्थ कवर"
 date:            2026-12-21T22:43:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

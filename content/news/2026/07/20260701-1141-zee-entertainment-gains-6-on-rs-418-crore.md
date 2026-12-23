@@ -3,7 +3,7 @@
 title:           "Zee Entertainment gains 6% on Rs 418 crore FDI approval"
 title_hi:        "Zee Entertainment के शेयरों में 6% की तेजी, 418 करोड़ के FDI को मंजूरी"
 date:            2026-07-01T11:41:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

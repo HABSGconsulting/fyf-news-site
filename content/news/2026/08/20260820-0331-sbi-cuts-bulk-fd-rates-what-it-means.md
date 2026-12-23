@@ -3,7 +3,7 @@
 title:           "SBI cuts bulk FD rates: What it means for your business treasury"
 title_hi:        "SBI ने बल्क FD दरें घटाईं: आपके बिजनेस ट्रेजरी पर क्या असर होगा?"
 date:            2026-08-20T03:31:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

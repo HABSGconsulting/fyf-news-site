@@ -3,7 +3,7 @@
 title:           "Jio Platforms files DRHP: A look at the massive wealth creation"
 title_hi:        "Jio Platforms ने DRHP फाइल किया: जानिए वेल्थ क्रिएशन की कहानी"
 date:            2026-06-22T15:03:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Bond yields rise as oil prices and RBI liquidity shifts impact markets"
 title_hi:        "तेल की कीमतों और RBI की लिक्विडिटी में बदलाव से बॉन्ड यील्ड में उछाल"
 date:            2026-08-18T13:37:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

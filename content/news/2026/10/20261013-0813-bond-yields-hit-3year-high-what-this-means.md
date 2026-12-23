@@ -3,7 +3,7 @@
 title:           "Bond yields hit 3-year high: What this means for your investments"
 title_hi:        "बॉन्ड यील्ड 3 साल के उच्चतम स्तर पर: आपके निवेश पर क्या असर होगा"
 date:            2026-10-13T08:13:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Banking giants report strong Q1 results; market sentiment improves"
 title_hi:        "बैंकिंग दिग्गजों के मजबूत Q1 नतीजे, मार्केट सेंटीमेंट में सुधार"
 date:            2026-07-20T08:36:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

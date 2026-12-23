@@ -3,7 +3,7 @@
 title:           "Earnings week: 129 companies including HDFC Bank to report Q2 results"
 title_hi:        "Earnings week: HDFC Bank समेत 129 कंपनियां Q2 नतीजे घोषित करेंगी"
 date:            2026-10-11T13:20:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

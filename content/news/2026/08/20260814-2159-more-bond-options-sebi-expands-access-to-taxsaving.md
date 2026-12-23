@@ -3,7 +3,7 @@
 title:           "More bond options: SEBI expands access to tax-saving and global products"
 title_hi:        "अब और भी विकल्प: SEBI ने टैक्स-सेविंग और ग्लोबल बॉन्ड्स में निवेश आसान बनाया"
 date:            2026-08-14T21:59:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

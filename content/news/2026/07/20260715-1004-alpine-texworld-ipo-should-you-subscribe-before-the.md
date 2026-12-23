@@ -3,7 +3,7 @@
 title:           "Alpine Texworld IPO: Should you subscribe before the July 16 deadline?"
 title_hi:        "Alpine Texworld IPO: क्या 16 जुलाई की समय सीमा से पहले आवेदन करें?"
 date:            2026-07-15T10:04:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

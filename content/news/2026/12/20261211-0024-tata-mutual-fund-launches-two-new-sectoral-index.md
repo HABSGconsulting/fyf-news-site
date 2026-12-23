@@ -3,7 +3,7 @@
 title:           "Tata Mutual Fund launches two new sectoral index funds"
 title_hi:        "Tata Mutual Fund ने दो नए सेक्टरल index fund लॉन्च किए"
 date:            2026-12-11T00:24:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

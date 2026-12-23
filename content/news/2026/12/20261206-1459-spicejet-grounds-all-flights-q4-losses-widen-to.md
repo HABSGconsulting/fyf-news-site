@@ -3,7 +3,7 @@
 title:           "SpiceJet grounds all flights; Q4 losses widen to Rs 705 crore"
 title_hi:        "SpiceJet ने सभी उड़ानें रोकीं; Q4 में घाटा बढ़कर 705 करोड़ रुपये हुआ"
 date:            2026-12-06T14:59:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

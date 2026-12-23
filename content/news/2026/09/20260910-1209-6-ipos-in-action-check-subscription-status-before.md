@@ -3,7 +3,7 @@
 title:           "6 IPOs in action: Check subscription status before you apply"
 title_hi:        "6 IPOs का मौका: आवेदन करने से पहले सब्सक्रिप्शन स्टेटस चेक करें"
 date:            2026-09-10T12:09:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

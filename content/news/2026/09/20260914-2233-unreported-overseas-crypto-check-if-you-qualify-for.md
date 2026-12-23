@@ -3,7 +3,7 @@
 title:           "Unreported overseas crypto? Check if you qualify for FAST-DS 2026"
 title_hi:        "अनरिपोर्टेड विदेशी क्रिप्टो? चेक करें कि क्या आप FAST-DS 2026 के लिए योग्य हैं"
 date:            2026-09-14T22:33:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "watch"

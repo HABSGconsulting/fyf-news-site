@@ -3,7 +3,7 @@
 title:           "BLS Polymers IPO: Subscription hits 42.47 times on final day"
 title_hi:        "BLS Polymers IPO: अंतिम दिन 42.47 गुना सब्सक्राइब हुआ"
 date:            2026-10-29T13:11:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

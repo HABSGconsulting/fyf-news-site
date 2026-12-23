@@ -3,7 +3,7 @@
 title:           "Adani group plans Rs 2,000 crore public bond sale"
 title_hi:        "Adani group Rs 2,000 crore ka public bond sale laane ki taiyari mein"
 date:            2026-11-26T10:58:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "neutral"

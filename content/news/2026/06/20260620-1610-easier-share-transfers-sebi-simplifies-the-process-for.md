@@ -3,7 +3,7 @@
 title:           "Easier share transfers: SEBI simplifies the process for your legal heirs"
 title_hi:        "शेयर ट्रांसफर अब आसान: SEBI ने कानूनी उत्तराधिकारियों के लिए प्रक्रिया सरल की"
 date:            2026-06-20T16:10:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

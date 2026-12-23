@@ -3,7 +3,7 @@
 title:           "Sunshine Pictures IPO: Subscription opens today with 20% grey market premium"
 title_hi:        "Sunshine Pictures IPO: सब्सक्रिप्शन आज से खुला, 20% का ग्रे मार्केट प्रीमियम"
 date:            2026-08-18T09:48:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

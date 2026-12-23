@@ -3,7 +3,7 @@
 title:           "International investing options shrink as more funds halt new subscriptions"
 title_hi:        "इंटरनेशनल निवेश के विकल्प घटे, कई फंड्स ने नई सब्सक्रिप्शन रोकी"
 date:            2026-11-07T19:50:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "negative"

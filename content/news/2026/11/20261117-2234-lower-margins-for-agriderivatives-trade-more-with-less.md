@@ -3,7 +3,7 @@
 title:           "Lower margins for agri-derivatives: Trade more with less capital"
 title_hi:        "एग्री-डेरिवेटिव्स के लिए मार्जिन कम: कम कैपिटल में करें अधिक ट्रेडिंग"
 date:            2026-11-17T22:34:03+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

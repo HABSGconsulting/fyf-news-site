@@ -3,7 +3,7 @@
 title:           "Diversify your portfolio: Why Indian investors are looking at global markets"
 title_hi:        "अपने पोर्टफोलियो को डायवर्सिफाई करें: भारतीय निवेशक ग्लोबल मार्केट्स की ओर क्यों देख रहे हैं"
 date:            2026-10-28T12:59:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

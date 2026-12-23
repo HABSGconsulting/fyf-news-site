@@ -3,7 +3,7 @@
 title:           "HDFC MF launches new hybrid long-short fund; NFO open now"
 title_hi:        "HDFC MF ने नया हाइब्रिड लॉन्ग-शॉर्ट फंड लॉन्च किया; NFO खुला है"
 date:            2026-11-13T21:11:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

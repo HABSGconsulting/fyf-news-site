@@ -1,7 +1,7 @@
 ---
 title: "विदेशी निवेशकों के लिए नियम होंगे आसान — बाजार में आ सकती है नई तेजी"
 date: 2026-06-13T04:53:25Z
-draft: false
+draft: true
 language: hi
 category: "Regulatory"
 sentiment: "neutral"

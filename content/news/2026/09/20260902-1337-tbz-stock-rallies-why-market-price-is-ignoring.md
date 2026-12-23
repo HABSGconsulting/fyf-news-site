@@ -3,7 +3,7 @@
 title:           "TBZ stock rallies: Why market price is ignoring the acquisition offer"
 title_hi:        "TBZ शेयर में तेजी: बाजार भाव अधिग्रहण ऑफर से इतना ऊपर क्यों है?"
 date:            2026-09-02T13:37:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "watch"

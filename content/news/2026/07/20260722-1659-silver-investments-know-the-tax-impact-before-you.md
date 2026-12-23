@@ -3,7 +3,7 @@
 title:           "Silver investments: Know the tax impact before you buy"
 title_hi:        "सिल्वर निवेश: खरीदने से पहले टैक्स के असर को समझें"
 date:            2026-07-22T16:59:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "China's market intervention: What it means for global investors"
 title_hi:        "चीन का मार्केट इंटरवेंशन: ग्लोबल इन्वेस्टर्स के लिए इसके क्या मायने हैं"
 date:            2026-07-20T12:04:42+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Macro"
 sentiment:       "neutral"

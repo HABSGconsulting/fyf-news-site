@@ -3,7 +3,7 @@
 title:           "Milky Mist Dairy IPO opens tomorrow: Should you apply?"
 title_hi:        "Milky Mist Dairy IPO कल खुल रहा है: क्या आपको निवेश करना चाहिए?"
 date:            2026-08-10T12:26:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

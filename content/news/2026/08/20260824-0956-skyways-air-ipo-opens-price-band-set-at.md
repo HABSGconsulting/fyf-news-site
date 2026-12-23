@@ -3,7 +3,7 @@
 title:           "Skyways Air IPO opens: Price band set at Rs 131-138"
 title_hi:        "Skyways Air IPO खुला: प्राइस बैंड 131-138 रुपये तय"
 date:            2026-08-24T09:56:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

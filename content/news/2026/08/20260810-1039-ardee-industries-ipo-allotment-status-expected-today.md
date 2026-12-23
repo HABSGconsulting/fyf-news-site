@@ -3,7 +3,7 @@
 title:           "Ardee Industries IPO: Allotment status expected today"
 title_hi:        "Ardee Industries IPO: अलॉटमेंट स्टेटस आज आने की उम्मीद"
 date:            2026-08-10T10:39:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

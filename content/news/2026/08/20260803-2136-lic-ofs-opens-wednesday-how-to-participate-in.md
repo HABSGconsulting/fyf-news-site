@@ -3,7 +3,7 @@
 title:           "LIC OFS opens Wednesday: How to participate in the stake sale"
 title_hi:        "LIC OFS बुधवार को खुलेगा: स्टेक सेल में भाग लेने का तरीका"
 date:            2026-08-03T21:36:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

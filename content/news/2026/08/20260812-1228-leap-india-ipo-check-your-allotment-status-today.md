@@ -3,7 +3,7 @@
 title:           "LEAP India IPO: Check your allotment status today for potential gains"
 title_hi:        "LEAP India IPO: आज चेक करें अपना अलॉटमेंट स्टेटस और संभावित लिस्टिंग गेन"
 date:            2026-08-12T12:28:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

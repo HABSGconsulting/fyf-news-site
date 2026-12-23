@@ -3,7 +3,7 @@
 title:           "Bank of Japan signals rate hike; watch for global market ripples"
 title_hi:        "Bank of Japan ने दिए दरें बढ़ाने के संकेत, वैश्विक बाजार पर नजर रखें"
 date:            2026-08-10T14:31:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

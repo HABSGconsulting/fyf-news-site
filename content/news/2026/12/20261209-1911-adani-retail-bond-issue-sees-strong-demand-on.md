@@ -3,7 +3,7 @@
 title:           "Adani retail bond issue sees strong demand on day one"
 title_hi:        "Adani के रिटेल बॉन्ड इश्यू को पहले दिन मिली जोरदार प्रतिक्रिया"
 date:            2026-12-09T19:11:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

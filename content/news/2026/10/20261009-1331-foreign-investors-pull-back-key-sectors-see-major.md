@@ -3,7 +3,7 @@
 title:           "Foreign investors pull back: Key sectors see major selloff in September"
 title_hi:        "विदेशी निवेशकों की बिकवाली: सितंबर में इन सेक्टर्स में दिखा दबाव"
 date:            2026-10-09T13:31:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

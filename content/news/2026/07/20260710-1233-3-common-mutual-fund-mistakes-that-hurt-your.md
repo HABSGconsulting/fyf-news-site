@@ -3,7 +3,7 @@
 title:           "3 common mutual fund mistakes that hurt your long-term returns"
 title_hi:        "3 सामान्य mutual fund गलतियाँ जो आपके लॉन्ग-टर्म रिटर्न को नुकसान पहुँचाती हैं"
 date:            2026-07-10T12:33:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

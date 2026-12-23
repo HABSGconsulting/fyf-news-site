@@ -3,7 +3,7 @@
 title:           "Fibe parent files for IPO: What you need to know"
 title_hi:        "Fibe की पैरेंट कंपनी ने IPO के लिए फाइल किया ड्राफ्ट"
 date:            2026-06-30T14:15:44+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Why is HDFC Small Cap Fund trailing in 2026?"
 title_hi:        "2026 में HDFC Small Cap Fund का प्रदर्शन पीछे क्यों है?"
 date:            2026-10-15T15:47:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

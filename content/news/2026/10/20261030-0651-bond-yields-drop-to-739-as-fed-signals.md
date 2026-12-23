@@ -3,7 +3,7 @@
 title:           "Bond yields drop to 7.39% as Fed signals softer stance"
 title_hi:        "Fed के नरम रुख से 10-year G-Sec यील्ड घटकर 7.39% पर"
 date:            2026-10-30T06:51:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

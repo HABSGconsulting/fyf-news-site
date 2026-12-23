@@ -3,7 +3,7 @@
 title:           "Advit Jewels IPO opens tomorrow: Should you subscribe?"
 title_hi:        "Advit Jewels IPO कल खुलेगा: क्या आपको सब्सक्राइब करना चाहिए?"
 date:            2026-06-22T12:35:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

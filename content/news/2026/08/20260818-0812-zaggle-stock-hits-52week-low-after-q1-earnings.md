@@ -3,7 +3,7 @@
 title:           "Zaggle stock hits 52-week low after Q1 earnings miss"
 title_hi:        "Q1 नतीजों के बाद Zaggle का शेयर 52-week low पर"
 date:            2026-08-18T08:12:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

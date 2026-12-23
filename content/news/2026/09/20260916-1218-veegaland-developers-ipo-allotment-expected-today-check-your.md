@@ -3,7 +3,7 @@
 title:           "Veegaland Developers IPO allotment expected today; check your status"
 title_hi:        "Veegaland Developers IPO अलॉटमेंट आज संभव; अपना स्टेटस चेक करें"
 date:            2026-09-16T12:18:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

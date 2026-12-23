@@ -3,7 +3,7 @@
 title:           "Laurus Labs surges 4% as Q1 profits double on CDMO growth"
 title_hi:        "CDMO ग्रोथ के चलते Laurus Labs का मुनाफा दोगुना, शेयर में 4% की तेजी"
 date:            2026-07-27T12:21:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

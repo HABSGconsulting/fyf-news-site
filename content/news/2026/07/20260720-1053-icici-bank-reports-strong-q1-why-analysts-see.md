@@ -3,7 +3,7 @@
 title:           "ICICI Bank reports strong Q1: Why analysts see 32% upside"
 title_hi:        "ICICI Bank के नतीजे मजबूत: एनालिस्ट्स को 32% तक की तेजी क्यों दिख रही है?"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

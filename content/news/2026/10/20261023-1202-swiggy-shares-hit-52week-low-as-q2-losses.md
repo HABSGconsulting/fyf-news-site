@@ -3,7 +3,7 @@
 title:           "Swiggy shares hit 52-week low as Q2 losses spark sell-off"
 title_hi:        "Q2 में भारी नुकसान के बाद Swiggy के शेयर 52-हफ्ते के निचले स्तर पर"
 date:            2026-10-23T12:02:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

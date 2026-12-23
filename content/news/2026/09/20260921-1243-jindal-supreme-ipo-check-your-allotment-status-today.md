@@ -3,7 +3,7 @@
 title:           "Jindal Supreme IPO: Check your allotment status today"
 title_hi:        "Jindal Supreme IPO: आज ही अपना अलॉटमेंट स्टेटस चेक करें"
 date:            2026-09-21T12:43:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

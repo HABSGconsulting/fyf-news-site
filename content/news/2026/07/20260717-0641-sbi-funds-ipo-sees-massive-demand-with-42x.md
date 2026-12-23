@@ -3,7 +3,7 @@
 title:           "SBI Funds IPO sees massive demand with 42x subscription"
 title_hi:        "SBI Funds IPO को मिला जबरदस्त रिस्पॉन्स, 42 गुना सब्सक्राइब हुआ"
 date:            2026-07-17T06:41:29+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

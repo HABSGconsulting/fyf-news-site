@@ -3,7 +3,7 @@
 title:           "Invesco resumes existing SIPs in 3 international funds from August 18"
 title_hi:        "Invesco ने 18 अगस्त से 3 इंटरनेशनल फंड्स में मौजूदा SIP को फिर से शुरू किया"
 date:            2026-08-17T15:45:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

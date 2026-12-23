@@ -3,7 +3,7 @@
 title:           "Kusumgar IPO opens July 8: Price band set at Rs 398–419"
 title_hi:        "Kusumgar IPO 8 जुलाई को खुलेगा: प्राइस बैंड 398–419 रुपये तय"
 date:            2026-07-03T15:47:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

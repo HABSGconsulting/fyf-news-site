@@ -3,7 +3,7 @@
 title:           "Mahanadi Coalfields IPO gets SEBI nod: What you need to know"
 title_hi:        "Mahanadi Coalfields IPO को SEBI की मंजूरी: जानिए आपके लिए क्या है"
 date:            2026-11-05T09:14:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

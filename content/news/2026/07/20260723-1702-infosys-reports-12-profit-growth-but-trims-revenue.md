@@ -3,7 +3,7 @@
 title:           "Infosys reports 12% profit growth but trims revenue guidance"
 title_hi:        "Infosys का मुनाफा 12% बढ़ा, लेकिन रेवेन्यू गाइडेंस में कटौती"
 date:            2026-07-23T17:02:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

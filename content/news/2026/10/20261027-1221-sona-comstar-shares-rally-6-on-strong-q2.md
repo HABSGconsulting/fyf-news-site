@@ -3,7 +3,7 @@
 title:           "Sona Comstar shares rally 6% on strong Q2 earnings growth"
 title_hi:        "Sona Comstar के शेयर 6% उछले, Q2 के नतीजे रहे शानदार"
 date:            2026-10-27T12:21:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

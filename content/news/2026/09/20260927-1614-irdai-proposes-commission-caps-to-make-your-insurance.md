@@ -3,7 +3,7 @@
 title:           "Irdai proposes commission caps to make your insurance cheaper"
 title_hi:        "Irdai ने बीमा सस्ता करने के लिए कमीशन पर सीमा का प्रस्ताव रखा"
 date:            2026-09-27T16:14:59+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "NSE IPO is finally coming: What you need to know"
 title_hi:        "NSE IPO की तैयारी: जानिए आपके लिए क्या है खास"
 date:            2026-09-13T16:07:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

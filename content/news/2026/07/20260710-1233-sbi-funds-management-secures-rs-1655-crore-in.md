@@ -3,7 +3,7 @@
 title:           "SBI Funds Management secures Rs 1,655 crore in pre-IPO round"
 title_hi:        "SBI Funds Management ने प्री-IPO राउंड में 1,655 करोड़ रुपये जुटाए"
 date:            2026-07-10T12:33:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

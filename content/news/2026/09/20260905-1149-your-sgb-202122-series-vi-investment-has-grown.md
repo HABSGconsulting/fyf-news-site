@@ -3,7 +3,7 @@
 title:           "Your SGB 2021-22 Series VI investment has grown over 227%"
 title_hi:        "आपका SGB 2021-22 Series VI निवेश 227% से अधिक बढ़ गया है"
 date:            2026-09-05T11:49:34+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

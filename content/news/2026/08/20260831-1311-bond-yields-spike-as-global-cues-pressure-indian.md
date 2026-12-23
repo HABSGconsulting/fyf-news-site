@@ -3,7 +3,7 @@
 title:           "Bond yields spike as global cues pressure Indian debt markets"
 title_hi:        "ग्लोबल संकेतों के कारण भारतीय बॉन्ड यील्ड में उछाल"
 date:            2026-08-31T13:11:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

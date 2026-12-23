@@ -3,7 +3,7 @@
 title:           "Gland Pharma rallies 12% on strong Q1; brokerage downgrades stock"
 title_hi:        "Gland Pharma में 12% की तेजी, लेकिन ब्रोकरेज ने रेटिंग घटाई"
 date:            2026-08-11T12:04:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

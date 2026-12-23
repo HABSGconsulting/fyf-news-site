@@ -3,7 +3,7 @@
 title:           "Kotak Mahindra Bank shares rally 4% on strong Q2 profit growth"
 title_hi:        "Kotak Mahindra Bank के शेयरों में 4% की तेजी, Q2 में शानदार मुनाफा"
 date:            2026-10-26T12:31:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

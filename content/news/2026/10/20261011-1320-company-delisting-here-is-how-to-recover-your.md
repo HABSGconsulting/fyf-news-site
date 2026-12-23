@@ -3,7 +3,7 @@
 title:           "Company delisting? Here is how to recover your investment"
 title_hi:        "कंपनी डीलिस्ट हो रही है? अपना निवेश वापस पाने का तरीका जानें"
 date:            2026-10-11T13:20:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

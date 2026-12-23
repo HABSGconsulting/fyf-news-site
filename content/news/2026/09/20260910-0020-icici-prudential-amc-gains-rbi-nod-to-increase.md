@@ -3,7 +3,7 @@
 title:           "ICICI Prudential AMC gains RBI nod to increase bank stock holdings"
 title_hi:        "ICICI Prudential AMC को बैंकों में हिस्सेदारी बढ़ाने के लिए RBI की मंजूरी"
 date:            2026-09-10T00:20:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

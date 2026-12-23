@@ -3,7 +3,7 @@
 title:           "Kisan Vikas Patra: Your investment will double in 115 months"
 title_hi:        "Kisan Vikas Patra: आपका निवेश 115 महीनों में दोगुना होगा"
 date:            2026-07-06T23:28:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

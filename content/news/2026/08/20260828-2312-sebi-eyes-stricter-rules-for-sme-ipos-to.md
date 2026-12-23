@@ -3,7 +3,7 @@
 title:           "SEBI eyes stricter rules for SME IPOs to protect your capital"
 title_hi:        "SME IPO में निवेश अब होगा सुरक्षित, SEBI ला रहा है कड़े नियम"
 date:            2026-08-28T23:12:28+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "positive"

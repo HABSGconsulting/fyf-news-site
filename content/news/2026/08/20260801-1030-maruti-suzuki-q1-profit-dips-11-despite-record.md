@@ -3,7 +3,7 @@
 title:           "Maruti Suzuki Q1 profit dips 11% despite record car sales"
 title_hi:        "रिकॉर्ड बिक्री के बावजूद मारुति सुजुकी का Q1 मुनाफा 11% घटा"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Tempsens Instruments IPO closes today: Should you apply?"
 title_hi:        "Tempsens Instruments IPO आज बंद हो रहा है: क्या आपको आवेदन करना चाहिए?"
 date:            2026-08-24T09:56:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

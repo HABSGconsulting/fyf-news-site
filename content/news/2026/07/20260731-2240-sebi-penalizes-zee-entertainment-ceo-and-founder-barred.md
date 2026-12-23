@@ -3,7 +3,7 @@
 title:           "SEBI penalizes Zee Entertainment; CEO and Founder barred from markets"
 title_hi:        "SEBI ने Zee Entertainment पर लगाया जुर्माना; CEO और फाउंडर पर बाजार में प्रतिबंध"
 date:            2026-07-31T22:40:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

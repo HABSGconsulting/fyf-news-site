@@ -3,7 +3,7 @@
 title:           "Cupid rallies 11% as company upgrades FY27 revenue outlook"
 title_hi:        "Cupid के शेयरों में 11% की तेजी, FY27 के रेवेन्यू गाइडेंस में बढ़ोतरी"
 date:            2026-07-06T11:40:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

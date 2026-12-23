@@ -3,7 +3,7 @@
 title:           "Shankesh Jewellers IPO: Final day to bid for the issue"
 title_hi:        "Shankesh Jewellers IPO: बोली लगाने का आज आखिरी दिन"
 date:            2026-08-20T09:49:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

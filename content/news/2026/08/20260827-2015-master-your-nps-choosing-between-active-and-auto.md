@@ -3,7 +3,7 @@
 title:           "Master your NPS: Choosing between Active and Auto investment options"
 title_hi:        "NPS को समझें: एक्टिव और ऑटो इन्वेस्टमेंट विकल्पों में से चुनें"
 date:            2026-08-27T20:15:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Purple Style Labs lists at a discount: Should you hold or exit?"
 title_hi:        "Purple Style Labs की कमजोर लिस्टिंग: क्या आपको शेयर होल्ड करना चाहिए?"
 date:            2026-09-07T16:13:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "India's first REIT index fund arrives: Is it right for you?"
 title_hi:        "भारत का पहला REIT इंडेक्स फंड आ रहा है: क्या यह आपके लिए सही है?"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

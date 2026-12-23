@@ -3,7 +3,7 @@
 title:           "Bajaj Auto buyback: What you need to know before the record date"
 title_hi:        "Bajaj Auto बायबैक: रिकॉर्ड डेट से पहले आपको क्या जानना चाहिए"
 date:            2026-06-22T12:35:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

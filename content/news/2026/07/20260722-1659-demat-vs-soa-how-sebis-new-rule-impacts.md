@@ -3,7 +3,7 @@
 title:           "Demat vs SOA: How SEBI's new rule impacts your mutual fund investments"
 title_hi:        "Demat बनाम SOA: SEBI का नया नियम आपके mutual fund निवेश को कैसे बदलेगा"
 date:            2026-07-22T16:59:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Zee Entertainment announces Rs 600-crore buyback at Rs 91 per share"
 title_hi:        "Zee Entertainment ने 91 रुपये प्रति शेयर पर 600 करोड़ रुपये के बायबैक की घोषणा की"
 date:            2026-11-12T19:28:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

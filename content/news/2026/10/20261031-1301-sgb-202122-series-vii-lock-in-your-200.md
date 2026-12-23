@@ -3,7 +3,7 @@
 title:           "SGB 2021-22 Series VII: Lock in your 200% gains now"
 title_hi:        "SGB 2021-22 Series VII: 200% का मुनाफा बुक करने का मौका"
 date:            2026-10-31T13:01:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

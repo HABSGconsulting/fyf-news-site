@@ -3,7 +3,7 @@
 title:           "Sugar stocks tumble as government halts ethanol diversion"
 title_hi:        "सरकार द्वारा इथेनॉल डायवर्जन पर रोक से शुगर स्टॉक्स में गिरावट"
 date:            2026-10-19T12:23:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

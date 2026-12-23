@@ -3,7 +3,7 @@
 title:           "ICICI Prudential AMC shares dip as promoter plans 2% stake sale"
 title_hi:        "ICICI Prudential AMC के शेयर गिरे, प्रमोटर 2% हिस्सेदारी बेचेंगे"
 date:            2026-08-27T10:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

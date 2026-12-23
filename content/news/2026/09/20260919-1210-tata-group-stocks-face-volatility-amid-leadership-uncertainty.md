@@ -3,7 +3,7 @@
 title:           "Tata group stocks face volatility amid leadership uncertainty"
 title_hi:        "नेतृत्व पर अनिश्चितता के बीच टाटा ग्रुप के शेयरों में हलचल"
 date:            2026-09-19T12:10:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "negative"

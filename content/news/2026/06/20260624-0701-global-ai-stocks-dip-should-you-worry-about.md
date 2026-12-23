@@ -3,7 +3,7 @@
 title:           "Global AI stocks dip: Should you worry about your portfolio?"
 title_hi:        "ग्लोबल AI स्टॉक्स में गिरावट: क्या आपको अपने पोर्टफोलियो की चिंता करनी चाहिए?"
 date:            2026-06-24T07:01:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

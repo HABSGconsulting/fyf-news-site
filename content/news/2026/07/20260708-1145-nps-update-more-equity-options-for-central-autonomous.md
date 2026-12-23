@@ -3,7 +3,7 @@
 title:           "NPS Update: More equity options for central autonomous body employees"
 title_hi:        "NPS अपडेट: केंद्रीय स्वायत्त निकायों के कर्मचारियों के लिए अधिक इक्विटी विकल्प"
 date:            2026-07-08T11:45:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

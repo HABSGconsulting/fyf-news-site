@@ -3,7 +3,7 @@
 title:           "Zerodha launches new BSE Top 10 Banks ETF for focused exposure"
 title_hi:        "Zerodha ने भारत के टॉप 10 बैंकों के लिए नया ETF लॉन्च किया"
 date:            2026-10-21T18:44:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

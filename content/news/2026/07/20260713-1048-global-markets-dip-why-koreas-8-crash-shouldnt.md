@@ -3,7 +3,7 @@
 title:           "Global markets dip: Why Korea's 8% crash shouldn't rattle your portfolio"
 title_hi:        "ग्लोबल मार्केट में गिरावट: कोरिया के 8% क्रैश से घबराएं नहीं"
 date:            2026-07-13T10:48:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

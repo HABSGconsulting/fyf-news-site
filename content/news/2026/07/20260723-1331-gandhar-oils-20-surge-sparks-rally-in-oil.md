@@ -3,7 +3,7 @@
 title:           "Gandhar Oil's 20% surge sparks rally in oil sector stocks"
 title_hi:        "Gandhar Oil में 20% की तेजी से ऑयल सेक्टर के शेयरों में उछाल"
 date:            2026-07-23T13:31:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

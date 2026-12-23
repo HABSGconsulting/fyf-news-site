@@ -3,7 +3,7 @@
 title:           "Court sets aside refund order for Franklin Templeton"
 title_hi:        "अदालत ने फ्रैंकलिन टेम्पलटन के लिए रिफंड का आदेश रद्द किया"
 date:            2026-12-23T14:37:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Regulatory"

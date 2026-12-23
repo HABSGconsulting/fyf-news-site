@@ -3,7 +3,7 @@
 title:           "Why your gold holdings are under pressure as US yields rise"
 title_hi:        "US bond yields में उछाल से सोने की कीमतों पर दबाव"
 date:            2026-10-05T13:12:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

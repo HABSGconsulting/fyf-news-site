@@ -3,7 +3,7 @@
 title:           "Bond prices slide for fifth week as global yields hit peaks"
 title_hi:        "ग्लोबल यील्ड बढ़ने से बॉन्ड कीमतों में लगातार पांचवें हफ्ते गिरावट"
 date:            2026-09-18T19:22:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

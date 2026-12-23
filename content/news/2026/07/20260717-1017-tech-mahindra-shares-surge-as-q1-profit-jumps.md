@@ -3,7 +3,7 @@
 title:           "Tech Mahindra shares surge as Q1 profit jumps 28%"
 title_hi:        "Tech Mahindra के शेयर में उछाल, Q1 मुनाफा 28% बढ़ा"
 date:            2026-07-17T10:17:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

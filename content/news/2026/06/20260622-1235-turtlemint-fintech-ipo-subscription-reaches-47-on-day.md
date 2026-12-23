@@ -3,7 +3,7 @@
 title:           "Turtlemint Fintech IPO: Subscription reaches 47% on day two"
 title_hi:        "Turtlemint Fintech IPO: दूसरे दिन 47% सब्सक्राइब हुआ इश्यू"
 date:            2026-06-22T12:35:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

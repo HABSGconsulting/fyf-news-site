@@ -3,7 +3,7 @@
 title:           "ACME Solar surges 5% on strong Q2 earnings and new NTPC deal"
 title_hi:        "ACME Solar के शेयर 5% उछले, शानदार Q2 नतीजे और NTPC डील का असर"
 date:            2026-10-29T15:53:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

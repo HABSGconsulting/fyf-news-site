@@ -3,7 +3,7 @@
 title:           "Declare your foreign assets now: New one-time tax window opened"
 title_hi:        "विदेशी संपत्ति की घोषणा करें: सरकार ने खोला वन-टाइम टैक्स विंडो"
 date:            2026-08-15T13:29:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "positive"

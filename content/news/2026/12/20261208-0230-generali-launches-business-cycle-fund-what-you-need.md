@@ -3,7 +3,7 @@
 title:           "Generali launches Business Cycle Fund: What you need to know"
 title_hi:        "Generali ने बिजनेस साइकिल फंड लॉन्च किया: जानिए क्या है खास"
 date:            2026-12-08T02:30:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Adani Group plans $4 billion raise; check your portfolio exposure"
 title_hi:        "Adani Group की $4 बिलियन जुटाने की योजना; अपने पोर्टफोलियो की जांच करें"
 date:            2026-07-29T15:47:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "neutral"

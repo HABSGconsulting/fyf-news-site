@@ -3,7 +3,7 @@
 title:           "SEBI brings back open market buy-backs: What investors should know"
 title_hi:        "SEBI ने ओपन मार्केट बाय-बैक वापस शुरू किया: निवेशकों के लिए जानकारी"
 date:            2026-07-04T10:59:25+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

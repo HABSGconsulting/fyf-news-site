@@ -3,7 +3,7 @@
 title:           "See which stocks mutual funds added to their portfolios in October"
 title_hi:        "जानिए अक्टूबर में किन स्टॉक्स पर mutual fund मैनेजर्स ने जताया भरोसा"
 date:            2026-11-17T09:41:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Adani Green Q1 profit rises 19% as renewable capacity expands"
 title_hi:        "Adani Green का Q1 मुनाफा 19% बढ़ा, रिन्यूएबल कैपेसिटी में हुई बढ़ोतरी"
 date:            2026-07-22T15:36:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

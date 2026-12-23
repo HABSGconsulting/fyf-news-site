@@ -3,7 +3,7 @@
 title:           "India's first REIT mutual fund: Edelweiss NFO opens August 5"
 title_hi:        "भारत का पहला REIT mutual fund: Edelweiss NFO 5 अगस्त से शुरू"
 date:            2026-07-25T18:15:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

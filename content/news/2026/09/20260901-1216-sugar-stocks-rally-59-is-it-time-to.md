@@ -3,7 +3,7 @@
 title:           "Sugar stocks rally 59%: Is it time to book profits?"
 title_hi:        "शुगर स्टॉक्स में 59% की तेजी: क्या मुनाफा बुक करने का समय है?"
 date:            2026-09-01T12:16:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "watch"

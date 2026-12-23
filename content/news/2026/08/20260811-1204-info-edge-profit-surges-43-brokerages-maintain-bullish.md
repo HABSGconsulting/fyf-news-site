@@ -3,7 +3,7 @@
 title:           "Info Edge profit surges 43%; brokerages maintain bullish outlook"
 title_hi:        "Info Edge का मुनाफा 43% बढ़ा; ब्रोकरेज का नजरिया सकारात्मक"
 date:            2026-08-11T12:04:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

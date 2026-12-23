@@ -3,7 +3,7 @@
 title:           "Motilal Oswal launches Nifty Energy Index Fund: Should you invest?"
 title_hi:        "Motilal Oswal ने लॉन्च किया Nifty Energy Index Fund: क्या आपको निवेश करना चाहिए?"
 date:            2026-12-22T18:28:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -1,7 +1,7 @@
 ---
 title: "Silver की कीमतें 50% गिरीं — आपके portfolio पर असर"
 date: 2026-06-14T13:35:00+05:30
-draft: false
+draft: true
 language: hi
 category: "Performance"
 sentiment: "negative"

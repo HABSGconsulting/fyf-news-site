@@ -3,7 +3,7 @@
 title:           "Zee Entertainment shares tumble following massive loan haircut news"
 title_hi:        "लोन हेयरकट की खबर के बाद Zee Entertainment के शेयरों में भारी गिरावट"
 date:            2026-08-31T13:11:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

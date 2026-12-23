@@ -3,7 +3,7 @@
 title:           "AWL Agri Business revenue jumps 24% YoY in Q2"
 title_hi:        "AWL Agri Business का Q2 रेवेन्यू 24% बढ़ा"
 date:            2026-10-06T13:39:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "SEBI closes case against Religare, clearing regulatory uncertainty"
 title_hi:        "SEBI ने Religare के खिलाफ मामला बंद किया, नियामक अनिश्चितता खत्म"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

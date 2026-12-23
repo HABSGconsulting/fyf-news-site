@@ -3,7 +3,7 @@
 title:           "Maximize your Post Office MIS: Understanding investment limits and multiple accounts"
 title_hi:        "Post Office MIS का अधिकतम लाभ: निवेश सीमा और मल्टीपल अकाउंट्स के नियम"
 date:            2026-09-18T15:33:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

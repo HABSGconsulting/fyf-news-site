@@ -3,7 +3,7 @@
 title:           "SBI Funds IPO sees strong demand; subscription hits 2.77 times"
 title_hi:        "SBI Funds IPO में जोरदार मांग; सब्सक्रिप्शन 2.77 गुना पहुंचा"
 date:            2026-07-16T06:37:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

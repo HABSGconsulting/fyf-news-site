@@ -3,7 +3,7 @@
 title:           "Caliber Mining IPO: 61% subscribed on Day 1; what should you do?"
 title_hi:        "Caliber Mining IPO: पहले दिन 61% सब्सक्राइब; आपको क्या करना चाहिए?"
 date:            2026-07-17T15:00:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

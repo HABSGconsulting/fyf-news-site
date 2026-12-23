@@ -3,7 +3,7 @@
 title:           "SGB 2020-21 Series II redemption: Investors see gains up to 194%"
 title_hi:        "SGB 2020-21 सीरीज II रिडेम्पशन: निवेशकों को 194% तक का मुनाफा"
 date:            2026-11-19T08:19:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

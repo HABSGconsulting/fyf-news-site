@@ -3,7 +3,7 @@
 title:           "Government to sell 2% stake in IRFC via OFS starting Wednesday"
 title_hi:        "सरकार बुधवार से OFS के जरिए IRFC में 2% हिस्सेदारी बेचेगी"
 date:            2026-06-23T21:43:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

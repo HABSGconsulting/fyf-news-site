@@ -3,7 +3,7 @@
 title:           "Advit Jewels IPO: 41% GMP signals strong potential listing gains"
 title_hi:        "Advit Jewels IPO: 41% GMP का संकेत, लिस्टिंग में मिल सकता है मुनाफा"
 date:            2026-06-24T11:21:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

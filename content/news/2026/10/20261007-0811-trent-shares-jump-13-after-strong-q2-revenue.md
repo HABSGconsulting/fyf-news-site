@@ -3,7 +3,7 @@
 title:           "Trent shares jump 13% after strong Q2 revenue growth"
 title_hi:        "Q2 में शानदार रेवेन्यू ग्रोथ के बाद Trent के शेयर 13% उछले"
 date:            2026-10-07T08:11:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

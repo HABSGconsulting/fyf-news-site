@@ -3,7 +3,7 @@
 title:           "Foreign asset disclosure: Pay one flat Rs 1 lakh fee for multiple assets"
 title_hi:        "विदेशी संपत्ति का खुलासा: अब कई संपत्तियों के लिए केवल 1 लाख रुपये का फ्लैट शुल्क"
 date:            2026-11-23T19:08:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "positive"

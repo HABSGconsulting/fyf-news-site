@@ -3,7 +3,7 @@
 title:           "Maruti Suzuki Q2 profit drops 26%: What this means for your holdings"
 title_hi:        "Maruti Suzuki का Q2 मुनाफा 26% गिरा: आपकी होल्डिंग्स के लिए इसका क्या मतलब है"
 date:            2026-10-28T12:59:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "IT stocks under pressure: Why your tech portfolio is dipping today"
 title_hi:        "IT शेयरों में गिरावट: जानिए आज आपका टेक पोर्टफोलियो क्यों गिर रहा है"
 date:            2026-09-21T12:43:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

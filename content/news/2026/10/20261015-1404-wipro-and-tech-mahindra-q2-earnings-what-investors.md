@@ -3,7 +3,7 @@
 title:           "Wipro and Tech Mahindra Q2 earnings: What investors should watch today"
 title_hi:        "Wipro और Tech Mahindra Q2 नतीजे: आज निवेशकों को क्या देखना चाहिए"
 date:            2026-10-15T14:04:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

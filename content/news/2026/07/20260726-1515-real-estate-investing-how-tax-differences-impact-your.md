@@ -3,7 +3,7 @@
 title:           "Real estate investing: How tax differences impact your actual returns"
 title_hi:        "रियल एस्टेट निवेश: टैक्स के अंतर से आपकी कमाई पर क्या असर पड़ता है"
 date:            2026-07-26T15:15:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

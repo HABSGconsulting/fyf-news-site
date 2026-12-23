@@ -3,7 +3,7 @@
 title:           "HDFC Bank reports 15% growth in advances for Q1"
 title_hi:        "HDFC Bank के Q1 बिजनेस अपडेट में एडवांसेज 15% बढ़े"
 date:            2026-07-04T10:59:25+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

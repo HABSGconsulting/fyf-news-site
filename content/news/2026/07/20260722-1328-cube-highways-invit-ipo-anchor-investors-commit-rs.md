@@ -3,7 +3,7 @@
 title:           "Cube Highways InvIT IPO: Anchor investors commit Rs 1,687 crore"
 title_hi:        "Cube Highways InvIT IPO: एंकर निवेशकों ने 1,687 करोड़ रुपये का निवेश किया"
 date:            2026-07-22T13:28:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

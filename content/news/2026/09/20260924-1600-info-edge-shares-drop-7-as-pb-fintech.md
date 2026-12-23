@@ -3,7 +3,7 @@
 title:           "Info Edge shares drop 7% as PB Fintech stake value erodes"
 title_hi:        "PB Fintech के शेयरों में गिरावट से Info Edge के शेयरों में 7% की कमी"
 date:            2026-09-24T16:00:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

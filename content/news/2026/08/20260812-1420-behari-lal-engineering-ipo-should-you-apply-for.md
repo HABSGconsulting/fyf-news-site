@@ -3,7 +3,7 @@
 title:           "Behari Lal Engineering IPO: Should you apply for this Rs 302-crore issue?"
 title_hi:        "Behari Lal Engineering IPO: क्या आपको 302 करोड़ रुपये के इस इश्यू में निवेश करना चाहिए?"
 date:            2026-08-12T14:20:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

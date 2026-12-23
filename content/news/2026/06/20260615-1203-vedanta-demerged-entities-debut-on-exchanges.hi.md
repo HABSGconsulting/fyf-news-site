@@ -1,7 +1,7 @@
 ---
 title: "Vedanta की अलग हुई इकाइयां शेयर बाजार में लिस्ट हुईं"
 date: 2026-06-15T12:03:42+05:30
-draft: false
+draft: true
 language: hi
 category: "Sectoral"
 sentiment: "neutral"

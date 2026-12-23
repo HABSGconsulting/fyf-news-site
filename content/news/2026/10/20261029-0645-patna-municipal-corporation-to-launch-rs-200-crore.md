@@ -3,7 +3,7 @@
 title:           "Patna Municipal Corporation to launch Rs 200 crore bond issuance"
 title_hi:        "पटना नगर निगम 200 करोड़ रुपये का म्युनिसिपल बॉन्ड जारी करेगा"
 date:            2026-10-29T06:45:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

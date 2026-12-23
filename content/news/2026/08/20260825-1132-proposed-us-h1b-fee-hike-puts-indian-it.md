@@ -3,7 +3,7 @@
 title:           "Proposed US H-1B fee hike puts Indian IT stocks in focus"
 title_hi:        "US में H-1B वीजा फीस बढ़ने के प्रस्ताव से IT स्टॉक्स पर असर"
 date:            2026-08-25T11:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Regulatory"
 sentiment:       "negative"

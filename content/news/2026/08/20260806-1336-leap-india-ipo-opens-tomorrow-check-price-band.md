@@ -3,7 +3,7 @@
 title:           "LEAP India IPO opens tomorrow: Check price band and key details"
 title_hi:        "LEAP India IPO कल खुलेगा: प्राइस बैंड और अन्य विवरण देखें"
 date:            2026-08-06T13:36:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Market volatility hits Nifty; check your exposure to volatile stocks"
 title_hi:        "बाजार में गिरावट; अपने पोर्टफोलियो में अस्थिर शेयरों की जांच करें"
 date:            2026-09-25T07:24:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "RBI steps in to stabilize Rupee as currency nears record lows"
 title_hi:        "रुपये में गिरावट रोकने के लिए RBI ने बाजार में किया हस्तक्षेप"
 date:            2026-07-30T15:33:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

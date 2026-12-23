@@ -3,7 +3,7 @@
 title:           "Tata Elxsi shares drop 7% following peer's weak revenue guidance"
 title_hi:        "KPIT की कमजोर गाइडेंस के बाद Tata Elxsi के शेयरों में 7% की गिरावट"
 date:            2026-07-01T14:30:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

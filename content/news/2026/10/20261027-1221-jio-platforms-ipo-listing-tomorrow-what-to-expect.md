@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO listing tomorrow: What to expect at market open"
 title_hi:        "Jio Platforms IPO की कल लिस्टिंग: बाजार खुलने पर क्या उम्मीद करें"
 date:            2026-10-27T12:21:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

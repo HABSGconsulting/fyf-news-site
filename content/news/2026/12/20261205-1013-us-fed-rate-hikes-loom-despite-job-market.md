@@ -3,7 +3,7 @@
 title:           "US Fed rate hikes loom despite job market cooling"
 title_hi:        "US Fed की दरें बढ़ने की संभावना, जॉब मार्केट में सुस्ती के बावजूद"
 date:            2026-12-05T10:13:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

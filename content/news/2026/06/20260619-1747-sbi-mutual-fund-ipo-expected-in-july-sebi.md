@@ -3,7 +3,7 @@
 title:           "SBI Mutual Fund IPO expected in July; Sebi approval likely soon"
 title_hi:        "SBI Mutual Fund का IPO जुलाई में आने की उम्मीद; जल्द मिल सकती है SEBI मंजूरी"
 date:            2026-06-19T17:47:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

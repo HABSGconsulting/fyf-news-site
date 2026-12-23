@@ -3,7 +3,7 @@
 title:           "Gaja Alternative Asset Management IPO: Check your allotment status today"
 title_hi:        "Gaja Alternative Asset Management IPO: आज चेक करें अपना अलॉटमेंट स्टेटस"
 date:            2026-08-24T09:56:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

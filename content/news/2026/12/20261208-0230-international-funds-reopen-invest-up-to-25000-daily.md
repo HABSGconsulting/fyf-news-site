@@ -3,7 +3,7 @@
 title:           "International funds reopen: Invest up to ₹25,000 daily in select schemes"
 title_hi:        "इंटरनेशनल फंड्स खुले: चुनिंदा स्कीमों में प्रतिदिन ₹25,000 तक निवेश करें"
 date:            2026-12-08T02:30:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

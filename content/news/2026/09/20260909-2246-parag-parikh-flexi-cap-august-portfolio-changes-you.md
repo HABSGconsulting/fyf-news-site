@@ -3,7 +3,7 @@
 title:           "Parag Parikh Flexi Cap: August portfolio changes you should know"
 title_hi:        "Parag Parikh Flexi Cap: अगस्त के पोर्टफोलियो बदलाव जो आपको जानने चाहिए"
 date:            2026-09-09T22:46:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

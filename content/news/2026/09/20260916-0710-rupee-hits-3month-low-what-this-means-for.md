@@ -3,7 +3,7 @@
 title:           "Rupee hits 3-month low; what this means for your investments"
 title_hi:        "Rupee 3 महीने के निचले स्तर पर; आपके निवेश पर क्या असर?"
 date:            2026-09-16T07:10:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

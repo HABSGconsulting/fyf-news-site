@@ -3,7 +3,7 @@
 title:           "Cochin Shipyard OFS: Retail bidding opens after strong institutional demand"
 title_hi:        "Cochin Shipyard OFS: संस्थागत मांग के बाद अब रिटेल निवेशकों के लिए खुला"
 date:            2026-07-08T06:40:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Lohia Corp IPO: Final day bidding concludes with muted response"
 title_hi:        "Lohia Corp IPO: अंतिम दिन की बोली, सुस्त रिस्पॉन्स के साथ समापन"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

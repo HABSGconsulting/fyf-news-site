@@ -3,7 +3,7 @@
 title:           "OFSS shares drop 5% on Oracle project delay concerns"
 title_hi:        "Oracle प्रोजेक्ट में देरी के चलते OFSS के शेयर 5% गिरे"
 date:            2026-09-25T12:10:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

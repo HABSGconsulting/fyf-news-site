@@ -3,7 +3,7 @@
 title:           "Start your investment journey with just ₹10 daily via Rozana SIP"
 title_hi:        "Rozana SIP के जरिए केवल ₹10 प्रतिदिन से अपनी निवेश यात्रा शुरू करें"
 date:            2026-06-18T19:13:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"
