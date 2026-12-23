@@ -37,7 +37,7 @@
   {{- $dayIso := .Date | time.Format "2006-01-02" }}
   {{- if in $allowedJsonDays $dayIso }}
     {{- $p := .Params }}
-    {{- $policyJson = $policyJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "title" .Title "ministry" ($p.ministry | default "Government of India") "decisionType" ($p.decision_type | default "Policy") "horizon" ($p.horizon | default "") "sentiment" ($p.sentiment | default "neutral") "score" ($p.relevance_score | default 6) "materiality" ($p.materiality_flag | default false) "sourceUrl" ($p.source_url | default "") "context" ($p.context_and_trigger | default "") "mechanism" ($p.mechanism_of_impact | default "") "outlook" ($p.forward_outlook | default "") "personas" ($p.personas_affected | default slice) "sectors" ($p.sectors_affected | default slice)) }}
+    {{- $policyJson = $policyJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "title" .Title "ministry" ($p.ministry | default "Government of India") "decisionType" ($p.decision_type | default "Policy") "horizon" ($p.horizon | default "") "sentiment" ($p.sentiment | default "neutral") "score" ($p.relevance_score | default 6) "materiality" ($p.materiality_flag | default false) "sourceUrl" ($p.source_url | default "") "context" ($p.context_and_trigger | default "") "mechanism" ($p.mechanism_of_impact | default "") "outlook" ($p.forward_outlook | default "") "points" ($p.key_points | default slice) "figures" ($p.key_figures | default slice) "personas" ($p.personas_affected | default slice) "sectors" ($p.sectors_affected | default slice)) }}
   {{- end }}
 {{- end }}
 
@@ -161,6 +161,7 @@
   <div class="nd-drawer-body" id="polDrawerBody"></div>
 </aside>
 
+<script src="/js/story.js"></script>
 <script type="application/json" id="fyfPolicyData">{{ $policyJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfPolicyCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
 <script>
@@ -481,21 +482,14 @@
     var waMsg = it.title + " (" + it.ministry + ") — " + (it.outlook || it.mechanism || "") + " " + it.permalink;
 
     drawerBody.innerHTML =
-      '<div class="nd-card-top">' +
+      '<div class="nd-story-head">' +
+        scoreRing(String(it.sentiment || "neutral").toLowerCase(), Math.max(1, Math.min(10, parseInt(it.score, 10) || 6))) +
+        '<span class="nd-who">' + esc(it.decisionType) + '</span>' +
         '<span class="nd-time">' + esc(it.dayFull) + '</span>' +
-        '<span class="nd-persona-tag">' + esc(it.decisionType) + '</span>' +
-        (it.horizon ? '<span class="nd-horizon-tag">' + esc(it.horizon) + '</span>' : '') +
       '</div>' +
-      '<div class="nd-pol-ministry-line">' + esc(it.ministry) + '</div>' +
+      '<div class="nd-pol-ministry-line">' + esc(it.ministry) + (it.horizon ? ' · ' + esc(it.horizon) : '') + '</div>' +
       '<h2 class="nd-drawer-title" id="polDrawerTitle">' + esc(it.title) + '</h2>' +
-      '<div class="nd-drawer-meter">' + renderPips(it.score) +
-        '<span class="nd-sentiment nd-sentiment--' + esc(it.sentiment) + '">' + esc(sentimentLabel(it.sentiment)) + '</span>' +
-      '</div>' +
-      '<div class="nd-brief-box">' +
-        (it.context ? '<div class="nd-brief-row"><strong>' + (SITE_IS_HI ? 'पृष्ठभूमि:' : 'Context & Trigger:') + '</strong><p>' + esc(it.context) + '</p></div>' : '') +
-        (it.mechanism ? '<div class="nd-brief-row"><strong>' + (SITE_IS_HI ? 'प्रभाव तंत्र:' : 'Impact Mechanism:') + '</strong><p>' + esc(it.mechanism) + '</p></div>' : '') +
-        (it.outlook ? '<div class="nd-brief-row"><strong>' + (SITE_IS_HI ? 'आगे की दिशा:' : 'Forward Outlook:') + '</strong><p>' + esc(it.outlook) + '</p></div>' : '') +
-      '</div>' +
+      window.FYFStory.policy(it, SITE_IS_HI) +
       '<div class="nd-drawer-sources">' +
         '<span class="nd-foot-label">' + (SITE_IS_HI ? 'आधिकारिक स्रोत व साझाकरण' : 'Official Source & Share') + '</span>' +
         '<div class="nd-foot-links">' +

@@ -1890,3 +1890,25 @@ body:has(#deskVisual[data-desk="policy"]) .nd-edition-hero{background:linear-gra
   .nd-leads-grid { grid-template-columns: minmax(0, 1fr); }
   .nd-leads-grid .nd-story:first-child { padding: 20px 20px 16px; }
 }
+
+/* Opened story */
+.st { display: flex; flex-direction: column; gap: 22px; margin: 18px 0 26px; }
+.st-figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.st-fig { background: var(--fyf-ink); color: #FFFFFF; border-radius: 12px; padding: 14px 16px; }
+.st-fig b { display: block; font-family: var(--fyf-serif); font-size: 1.55rem; line-height: 1.15; color: #FFD58A; overflow-wrap: anywhere; }
+.st-fig span { display: block; margin-top: 4px; font-size: 12px; line-height: 1.4; color: #D9E6E2; }
+.st-sec h3, .st-path h3 { margin: 0 0 6px; font-family: var(--fyf-sans); font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fyf-teal-dark); }
+.st-sec p, .st-path p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--fyf-body); }
+.st-lead > p { font-family: var(--fyf-serif); font-size: 1.14rem; line-height: 1.6; color: var(--fyf-ink); }
+.st-points { list-style: none; margin: 0; padding: 0; }
+.st-points li { position: relative; padding: 9px 0 9px 26px; border-top: 1px solid var(--fyf-line); font-size: 14.5px; line-height: 1.55; color: var(--fyf-ink); }
+.st-points li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 8px; height: 8px; border-radius: 2px; background: #D97706; transform: rotate(45deg); }
+.st-why { background: #F1F8F6; border-left: 3px solid var(--fyf-teal); border-radius: 0 12px 12px 0; padding: 14px 16px; }
+.st-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+.st-two:empty { display: none; }
+.st-path { list-style: none; counter-reset: st; margin: 0; padding: 0; }
+.st-path li { position: relative; counter-increment: st; padding: 0 0 18px 42px; }
+.st-path li::before { content: counter(st); position: absolute; left: 0; top: -3px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--fyf-ink); color: #FFFFFF; font-size: 12.5px; font-weight: 800; }
+.st-path li:not(:last-child)::after { content: ""; position: absolute; left: 13px; top: 29px; bottom: 4px; width: 2px; background: var(--fyf-line); }
+.nd-drawer-body .nd-story-head { flex-wrap: wrap; row-gap: 6px; }
+.nd-drawer-body .nd-story-head .nd-time { white-space: nowrap; }

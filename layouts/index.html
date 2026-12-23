@@ -45,7 +45,10 @@
   {{- $sc := $p.scoring | default dict }}
   {{- $score := $sc.editorial_impact_score | default ($p.editorial_impact_score | default 5) }}
   {{- $dayIso := .Date | time.Format "2006-01-02" }}
+  {{- /* Posts before December 2026 stored a label instead of the key */}}
+  {{- $legacyPersona := dict "Business Owner" "business_owner" "Fixed Income Investor" "fixed_income_investor" "New Investor" "new_investor" "SIP Investor" "mutual_fund_investor" }}
   {{- $personaKey := $p.primary_persona | default "" }}
+  {{- with index $legacyPersona $personaKey }}{{ $personaKey = . }}{{ end }}
   {{- $personaLbl := cond (ne $personaKey "") (index $personaLabels $personaKey | default ($personaKey | humanize | title)) "" }}
   {{- $srcList := slice }}
   {{- range ($p.source_links | default slice) }}
@@ -58,7 +61,7 @@
   {{- range ($p.learn_links | default slice) }}
     {{- $learnList = $learnList | append (dict "url" (.url | default "") "label" (.label | default "Read on The Study")) }}
   {{- end }}
-  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "advTpEn" ($p.advisor_talking_point_en | default "") "advTpHi" ($p.advisor_talking_point_hi | default "") "advOppEn" ($p.advisor_opportunity_en | default "") "advOppHi" ($p.advisor_opportunity_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList) }}
+  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "advTpEn" ($p.advisor_talking_point_en | default "") "advTpHi" ($p.advisor_talking_point_hi | default "") "advOppEn" ($p.advisor_opportunity_en | default "") "advOppHi" ($p.advisor_opportunity_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList "happenedEn" ($p.what_happened_en | default "") "happenedHi" ($p.what_happened_hi | default "") "whyEn" ($p.why_it_matters_en | default "") "whyHi" ($p.why_it_matters_hi | default "") "pointsEn" ($p.key_points_en | default slice) "pointsHi" ($p.key_points_hi | default slice) "figsEn" ($p.key_figures_en | default slice) "figsHi" ($p.key_figures_hi | default slice)) }}
 {{- end }}
 
 {{- /* Capped More Reads: strictly last 4 active days, deduplicated by URL */}}
@@ -234,6 +237,7 @@
   <div class="nd-drawer-body" id="ndDrawerBody"></div>
 </aside>
 
+<script src="/js/story.js"></script>
 <script type="application/json" id="fyfNewsData">{{ $newsJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfMoreReadsData">{{ $cappedMoreReads | jsonify | safeJS }}</script>
@@ -706,22 +710,19 @@
         '</div>';
     }
 
+    var pick = function (en, hiVal) { return useHi && hiVal && hiVal.length ? hiVal : en; };
     drawerBody.innerHTML =
-      '<div class="nd-card-top">' +
+      '<div class="nd-story-head">' +
+        scoreRing(String(it.sentiment || "neutral").toLowerCase(), Math.max(1, Math.min(10, parseInt(it.score, 10) || 5))) +
+        (it.personaLabel ? '<span class="nd-who">' + esc(it.personaLabel) + '</span>' : '') +
         '<span class="nd-time">' + esc(it.dayFull) + '</span>' +
-        '<span class="nd-cat-tag">' + esc(it.category) + '</span>' +
-        (it.horizon ? '<span class="nd-horizon-tag">' + esc(it.horizon) + '</span>' : '') +
-        (it.behavioralRisk ? '<span class="nd-horizon-tag">' + (useHi ? 'व्यवहार जोखिम: ' : 'Behavioral Risk: ') + esc(it.behavioralRisk) + '</span>' : '') +
       '</div>' +
       '<h2 class="nd-drawer-title" id="ndDrawerTitle">' + esc(title) + '</h2>' +
-      '<div class="nd-drawer-meter">' + renderPips(it.score) +
-        (it.personaLabel ? '<span class="nd-persona-tag">' + esc(it.personaLabel) + '</span>' : '') +
-      '</div>' +
-      '<div class="nd-brief-box">' +
-        (who ? '<div class="nd-brief-row"><strong>' + (useHi ? 'प्रभावित वर्ग:' : 'Who Is Affected:') + '</strong><p>' + esc(who) + '</p></div>' : '') +
-        (what ? '<div class="nd-brief-row"><strong>' + (useHi ? 'क्या बदलता है:' : 'What Changes:') + '</strong><p>' + esc(what) + '</p></div>' : '') +
-        (doTxt ? '<div class="nd-brief-row"><strong>' + (useHi ? 'मुख्य निष्कर्ष:' : 'Key Takeaway:') + '</strong><p>' + esc(doTxt) + '</p></div>' : '') +
-      '</div>' +
+      window.FYFStory.news({
+        happened: pick(it.happenedEn, it.happenedHi), why: pick(it.whyEn, it.whyHi),
+        points: pick(it.pointsEn, it.pointsHi), figures: pick(it.figsEn, it.figsHi),
+        what: what, who: who, act: doTxt
+      }, useHi) +
       advisorHtml +
       learnHtml +
       '<div class="nd-drawer-sources">' +
