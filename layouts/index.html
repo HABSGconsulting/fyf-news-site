@@ -68,8 +68,9 @@
 {{- if and (not $isHindi) $distinctDays }}
   {{- $top := slice }}
   {{- /* the whole day, with what the home page needs to pick the same five as brief.js */}}
-  {{- range where $newsJson "day" (index $distinctDays 0) }}
-    {{- $top = $top | append (dict "en" .titleEn "hi" .titleHi "url" .permalink "score" .score "risk" .behavioralRisk "horizon" .horizon "category" .category "ts" .ts "what" .whatEn "fig" (gt (len .figsEn) 0)) }}
+  {{- /* two days, so the home page can still show five early in the day */}}
+  {{- range where $newsJson "day" "in" (first 2 $distinctDays) }}
+    {{- $top = $top | append (dict "day" .day "en" .titleEn "hi" .titleHi "url" .permalink "score" .score "risk" .behavioralRisk "horizon" .horizon "category" .category "ts" .ts "what" .whatEn "fig" (gt (len .figsEn) 0)) }}
   {{- end }}
   {{- $feed := resources.FromString "today.json" (dict "day" (index $distinctDays 0) "stories" $top | jsonify) }}
   {{- $feed.Publish }}
