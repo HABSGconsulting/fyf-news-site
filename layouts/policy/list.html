@@ -103,6 +103,7 @@
       <div>
         <span class="nd-tier-eyebrow">{{ if $isHindi }}शीर्ष 3 नीतिगत निर्णय{{ else }}Top 3 Policy Briefs{{ end }}</span>
         <h2 id="polActiveDayHeading">{{ with (index $calendarDays 0) }}{{ .full }}{{ end }}</h2>
+        <p class="nd-key">{{ if $isHindi }}<i class="is-positive"></i>सकारात्मक <i class="is-neutral"></i>तटस्थ <i class="is-negative"></i>नकारात्मक <span>अंक = 10 में से प्रासंगिकता</span>{{ else }}<i class="is-positive"></i>Positive <i class="is-neutral"></i>Neutral <i class="is-negative"></i>Negative <span>Number = relevance out of 10</span>{{ end }}</p>
       </div>
       <div class="nd-tier-actions">
         <button type="button" class="nd-rotate-btn" id="polRotateBtn" style="display:none">
@@ -269,49 +270,45 @@
     return copy;
   }
 
-  // TIER 1: 6-Cell Architectural Policy Lead Card
+  // One indicator for tone and impact: ring colour = tone, number = score out of 10
+  function scoreRing(sent, score) {
+    var tone = sent === "positive" || sent === "negative" ? sent : "neutral";
+    var names = SITE_IS_HI
+      ? { positive: "सकारात्मक", negative: "नकारात्मक", neutral: "तटस्थ" }
+      : { positive: "Positive", negative: "Negative", neutral: "Neutral" };
+    var label = names[tone] + " · " + score + "/10";
+    return '<span class="nd-ring nd-ring--' + tone + '" style="--ring:' + (score * 10) + '" role="img" aria-label="' + label + '" title="' + label + '"><b>' + score + '</b></span>';
+  }
+
+  // TIER 1: ring + decision type and ministry, then the decision itself
   function renderLeadCard(it) {
     var isRead = !!readIds[it.id];
     var sent = String(it.sentiment || "neutral").toLowerCase();
-    var scoreVal = parseInt(it.score, 10) || 6;
-    var pct = Math.max(20, Math.min(100, scoreVal * 10));
-    var minShort = shortMinistry(it.ministry);
+    var scoreVal = Math.max(1, Math.min(10, parseInt(it.score, 10) || 6));
     return (
-      '<article class="nd-lead6' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-band3 nd-band3--top">' +
-          '<div class="nd-bcell nd-bcell--sent nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent)) + '</div>' +
-          '<div class="nd-bcell nd-bcell--rating" style="--r-pct:' + pct + '%"><span>' + scoreVal + '/10</span></div>' +
-          '<div class="nd-bcell nd-bcell--source" title="' + esc(it.horizon || "Policy") + '">' + esc(it.horizon || "Policy") + '</div>' +
+      '<article class="nd-lead6 nd-story' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-story-head">' +
+          scoreRing(sent, scoreVal) +
+          '<span class="nd-who" title="' + esc(it.ministry) + '">' + esc(it.decisionType) + ' · ' + esc(shortMinistry(it.ministry)) + '</span>' +
         '</div>' +
-        '<div class="nd-lead6-body">' +
-          '<h3 class="nd-lead6-title">' + esc(it.title) + '</h3>' +
-          (it.context ? '<p class="nd-lead6-desc">' + esc(it.context) + '</p>' : '') +
-        '</div>' +
-        '<div class="nd-band3 nd-band3--bot">' +
-          '<div class="nd-bcell nd-bcell--persona">' + esc(it.decisionType) + '</div>' +
-          '<div class="nd-bcell nd-bcell--cat" title="' + esc(it.ministry) + '">' + esc(minShort) + '</div>' +
-          '<div class="nd-bcell nd-bcell--go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</div>' +
-        '</div>' +
+        '<h3 class="nd-story-title">' + esc(it.title) + '</h3>' +
+        (it.context ? '<p class="nd-story-desc">' + esc(it.context) + '</p>' : '') +
+        '<span class="nd-story-go" aria-hidden="true">' + (SITE_IS_HI ? "पढ़ें →" : "Read →") + '</span>' +
       '</article>'
     );
   }
 
-  // TIER 2: Compact 6-Cell Top Strip + 3-Column Context | Impact Mechanism | Forward Outlook
+  // TIER 2: Ring + type + 3-Column Context | Impact Mechanism | Forward Outlook
   function renderRestCard(it) {
     var isRead = !!readIds[it.id];
     var sent = String(it.sentiment || "neutral").toLowerCase();
     var scoreVal = parseInt(it.score, 10) || 6;
-    var pct = Math.max(20, Math.min(100, scoreVal * 10));
     var minShort = shortMinistry(it.ministry);
     return (
       '<article class="nd-rest6 nd-clickable-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-rest6-strip">' +
-          '<span class="nd-rs-cell nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent)) + '</span>' +
-          '<span class="nd-rs-cell nd-rs-rating" style="--r-pct:' + pct + '%">' + scoreVal + '/10</span>' +
-          '<span class="nd-rs-cell nd-rs-src" title="' + esc(it.horizon || "Policy") + '">' + esc(it.horizon || "Policy") + '</span>' +
-          '<span class="nd-rs-cell nd-rs-persona">' + esc(it.decisionType) + '</span>' +
-          '<span class="nd-rs-cell nd-rs-cat" title="' + esc(it.ministry) + '">' + esc(minShort) + '</span>' +
-          '<span class="nd-rs-cell nd-rs-go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</span>' +
+        '<div class="nd-story-head nd-story-head--rest">' +
+          scoreRing(sent, scoreVal) +
+          '<span class="nd-who" title="' + esc(it.ministry) + '">' + esc(it.decisionType) + ' · ' + esc(minShort) + '</span>' +
         '</div>' +
         '<div class="nd-rest6-inner">' +
           '<h3 class="nd-card-title">' + esc(it.title) + '</h3>' +

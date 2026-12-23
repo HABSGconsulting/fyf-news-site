@@ -159,6 +159,7 @@
       <div>
         <span class="nd-tier-eyebrow">{{ if $isHindi }}शीर्ष 3 प्रमुख विश्लेषण{{ else }}Top 3 Lead Briefs{{ end }}</span>
         <h2 id="ndActiveDayHeading">{{ with (index $calendarDays 0) }}{{ .full }}{{ end }}</h2>
+        <p class="nd-key">{{ if $isHindi }}<i class="is-positive"></i>सकारात्मक <i class="is-neutral"></i>तटस्थ <i class="is-negative"></i>नकारात्मक <span>अंक = 10 में से प्रभाव</span>{{ else }}<i class="is-positive"></i>Positive <i class="is-neutral"></i>Neutral <i class="is-negative"></i>Negative <span>Number = impact out of 10</span>{{ end }}</p>
       </div>
       <div class="nd-tier-actions">
         <button type="button" class="nd-rotate-btn" id="ndRotateBtn" style="display:none" title="Cycle next 3 stories from this day">
@@ -363,54 +364,51 @@
     return copy;
   }
 
-  // TIER 1 Card: Lean 3-cell Top Bar | White Title + Description | Lean 3-cell Bottom Bar
+  // One indicator for tone and impact: ring colour = tone, number = score out of 10
+  function scoreRing(sent, score) {
+    var tone = sent === "positive" || sent === "negative" ? sent : "neutral";
+    var names = SITE_IS_HI
+      ? { positive: "सकारात्मक", negative: "नकारात्मक", neutral: "तटस्थ" }
+      : { positive: "Positive", negative: "Negative", neutral: "Neutral" };
+    var label = names[tone] + " · " + score + "/10";
+    return '<span class="nd-ring nd-ring--' + tone + '" style="--ring:' + (score * 10) + '" role="img" aria-label="' + label + '" title="' + label + '"><b>' + score + '</b></span>';
+  }
+
+  // TIER 1 Card: ring + audience, then the story itself
   function renderLeadCard(it) {
     var title = getTitle(it, SITE_IS_HI);
     var what = getWhat(it, SITE_IS_HI);
     var isRead = !!readIds[it.id];
     var sent = String(it.sentiment || "neutral").toLowerCase();
-    var srcName = (it.sources && it.sources.length) ? sourceDisplayName(it.sources[0].url, it.sources[0].label) : "FYF Desk";
-    var scoreVal = parseInt(it.score, 10) || 5;
-    var pct = Math.max(20, Math.min(100, scoreVal * 10));
+    var scoreVal = Math.max(1, Math.min(10, parseInt(it.score, 10) || 5));
+    var who = it.persona && it.personaLabel && !/^all readers$/i.test(it.personaLabel) ? it.personaLabel : "";
     return (
-      '<article class="nd-lead6' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-band3 nd-band3--top">' +
-          '<div class="nd-bcell nd-bcell--sent nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent, SITE_IS_HI)) + '</div>' +
-          '<div class="nd-bcell nd-bcell--rating" style="--r-pct:' + pct + '%"><span>' + scoreVal + '/10</span></div>' +
-          '<div class="nd-bcell nd-bcell--source" title="' + esc(srcName) + '">' + esc(srcName) + '</div>' +
+      '<article class="nd-lead6 nd-story' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
+        '<div class="nd-story-head">' +
+          scoreRing(sent, scoreVal) +
+          (who ? '<span class="nd-who">' + esc(who) + '</span>' : '') +
         '</div>' +
-        '<div class="nd-lead6-body">' +
-          '<h3 class="nd-lead6-title">' + esc(title) + '</h3>' +
-          (what ? '<p class="nd-lead6-desc">' + esc(what) + '</p>' : '') +
-        '</div>' +
-        '<div class="nd-band3 nd-band3--bot">' +
-          '<div class="nd-bcell nd-bcell--persona" title="' + esc(it.personaLabel || "All Readers") + '">' + esc(it.personaLabel || (SITE_IS_HI ? "सभी पाठक" : "All Readers")) + '</div>' +
-          '<div class="nd-bcell nd-bcell--cat">' + esc(it.category || "General") + '</div>' +
-          '<div class="nd-bcell nd-bcell--go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</div>' +
-        '</div>' +
+        '<h3 class="nd-story-title">' + esc(title) + '</h3>' +
+        (what ? '<p class="nd-story-desc">' + esc(what) + '</p>' : '') +
+        '<span class="nd-story-go" aria-hidden="true">' + (SITE_IS_HI ? "पढ़ें →" : "Read →") + '</span>' +
       '</article>'
     );
   }
 
-  // TIER 2 Card: Clean single top 6-item strip + Headline + Left/Right Summary & Key Takeaway
+  // TIER 2 Card: Ring + audience + Headline + Left/Right Summary & Key Takeaway
   function renderRestCard(it) {
     var title = getTitle(it, SITE_IS_HI);
     var what = getWhat(it, SITE_IS_HI);
     var doTxt = getDo(it, SITE_IS_HI);
     var isRead = !!readIds[it.id];
     var sent = String(it.sentiment || "neutral").toLowerCase();
-    var srcName = (it.sources && it.sources.length) ? sourceDisplayName(it.sources[0].url, it.sources[0].label) : "FYF Desk";
     var scoreVal = parseInt(it.score, 10) || 5;
-    var pct = Math.max(20, Math.min(100, scoreVal * 10));
+    var who = it.persona && it.personaLabel && !/^all readers$/i.test(it.personaLabel) ? it.personaLabel : "";
     return (
       '<article class="nd-rest6 nd-clickable-card' + (isRead ? ' is-read' : '') + '" data-open-id="' + esc(it.id) + '" tabindex="0" role="button">' +
-        '<div class="nd-rest6-strip">' +
-          '<span class="nd-rs-cell nd-sent-bg--' + esc(sent) + '">' + esc(sentimentLabel(sent, SITE_IS_HI)) + '</span>' +
-          '<span class="nd-rs-cell nd-rs-rating" style="--r-pct:' + pct + '%">' + scoreVal + '/10</span>' +
-          '<span class="nd-rs-cell nd-rs-src">' + esc(srcName) + '</span>' +
-          '<span class="nd-rs-cell nd-rs-persona">' + esc(it.personaLabel || (SITE_IS_HI ? "सभी पाठक" : "All Readers")) + '</span>' +
-          '<span class="nd-rs-cell nd-rs-cat">' + esc(it.category || "General") + '</span>' +
-          '<span class="nd-rs-cell nd-rs-go">' + (SITE_IS_HI ? "विवरण →" : "Brief →") + '</span>' +
+        '<div class="nd-story-head nd-story-head--rest">' +
+          scoreRing(sent, scoreVal) +
+          (who ? '<span class="nd-who">' + esc(who) + '</span>' : '') +
         '</div>' +
         '<div class="nd-rest6-inner">' +
           '<h3 class="nd-card-title">' + esc(title) + '</h3>' +
