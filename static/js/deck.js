@@ -44,14 +44,19 @@
     var m = (it.titleEn + ". " + it.whatEn).match(/(₹\s?\d[\d,.]*(\s?(lakh crore|crore|lakh))?|\d+(\.\d+)?%|\d[\d,.]*\s?(crore|lakh)|\d+-day)/i);
     return m ? { value: m[0].replace(/[.,]$/, ""), label: "" } : null;
   }
-  var COMMON = " the and for your you new how what with from are now may can will this that has have into over under check know get its their more about after when who why ";
+  // words too common in money headlines to show that two stories are one event
+  var COMMON = " the and for your you new how what with from are now may can will this that has have into over under check know get its their more about after when who why to of on in at by up as is be it an or need today online rule update government share market stock investor crore lakh guide detail key launch announce interest rate fd day sebi rbi ";
   var words = function (s) {
-    return (String(s).toLowerCase().match(/[a-z]{3,}/g) || []).filter(function (w) { return COMMON.indexOf(" " + w + " ") < 0; });
+    var list = (String(s).toLowerCase().match(/[a-z]{2,}|\d+/g) || []).map(function (w) { return w.length > 4 && w.slice(-1) === "s" ? w.slice(0, -1) : w; });
+    return list.filter(function (w, i) { return COMMON.indexOf(" " + w + " ") < 0 && list.indexOf(w) === i; });
   };
+  var numbers = function (list) { return list.filter(function (w) { return /^\d+$/.test(w); }); };
   function sameStory(a, b) {
     var x = words(a.titleEn), y = words(b.titleEn);
+    var n = numbers(x), m = numbers(y);
+    if (n.length && m.length && !n.some(function (w) { return m.indexOf(w) > -1; })) return false;
     var shared = x.filter(function (w) { return y.indexOf(w) > -1; }).length;
-    return shared >= 3 && shared >= Math.min(x.length, y.length) * 0.6;
+    return shared >= 3 && shared >= Math.min(x.length, y.length) * 0.4;
   }
   function weight(it) {
     return (Number(it.score) || 0) + (it.behavioralRisk === "high" ? 0.8 : 0) + (/immediate/i.test(it.horizon) ? 0.5 : 0) + (figureOf(it) ? 0.3 : 0);
