@@ -218,19 +218,6 @@
   <aside class="nd-rail"><section class="dv" id="deskVisual" data-desk="news"></section></aside>
   </div>
 
-  <!-- TIER 4: Further Reading — Auto-Classified Themed Topic Rectangles (Last 4 Days) -->
-  {{- if $cappedMoreReads }}
-  <section class="nd-more-reads" id="moreReadsSection">
-    <div class="nd-more-head">
-      <div>
-        <h2>{{ if $isHindi }}अतिरिक्त पठन · विषयवार लिंक (अधिकतम {{ $moreMaxDays }} दिन){{ else }}Further Reading · By Topic (Last {{ $moreMaxDays }} Days){{ end }}</h2>
-        <p>{{ if $isHindi }}सीमित अवधि के संदर्भ लिंक — केवल पिछले {{ $moreMaxDays }} सक्रिय दिनों तक विषय के अनुसार व्यवस्थित।{{ else }}Grouped automatically by investor theme and capped to the latest {{ $moreMaxDays }} active days.{{ end }}</p>
-      </div>
-      <span class="nd-more-count">{{ len $cappedMoreReads }} {{ if eq (len $cappedMoreReads) 1 }}link{{ else }}links{{ end }}</span>
-    </div>
-    <div class="nd-topic-boxes-grid" id="ndMoreReadsGrouped"></div>
-  </section>
-  {{- end }}
 </div>
 
 <!-- Slide-Over Paper Briefing Drawer -->
@@ -250,7 +237,7 @@
 </aside>
 
 <script src="/js/story.js"></script>
-<script src="/js/brief.js" defer></script>
+<script src="/js/deck.js" defer></script>
 <script src="/js/desk-notes.js"></script>
 <script type="application/json" id="fyfNewsData">{{ $newsJson | jsonify | safeJS }}</script>
 <script type="application/json" id="fyfCalDays">{{ $calendarDays | jsonify | safeJS }}</script>
