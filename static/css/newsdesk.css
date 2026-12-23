@@ -2294,10 +2294,16 @@ html[lang="hi"] .tp .tp-story h2 { line-height: 1.45; }
   .tp-move { padding-top: 10px; }
   .tp-margin { gap: 4px; padding-top: 8px; font-size: 1rem; }
   .tp-count { display: none; }
-  .tp .tp-also button:nth-of-type(n+3) { display: none; }
   .tp .tp-also button { padding: 7px 0; }
   .tp-sign { padding-top: 6px; padding-bottom: 6px; font-size: .8125rem; }
 }
+.tp .tp-tabs .tp-pause { flex: none; flex-direction: row; align-items: center; padding: 0 12px; border: 1px solid #ffffff66; border-radius: 999px; font-size: .875rem; }
+.tp-line { max-height: 42svh; overflow-y: auto; }
+.tp .tp-also button.seen { opacity: .6; }
+.tp-turn .tp-story { animation: tp-in .6s ease both; }
+@keyframes tp-in { from { opacity: 0; transform: translateX(24px); } }
+@media (prefers-reduced-motion: reduce) { .tp-turn .tp-story { animation: none; } }
+@media (max-width: 639px) { .tp-line { max-height: 9.5rem; } }
 .tp-shot { margin: auto; width: min(420px, 94vw); max-height: 94svh; border: 0; border-radius: 18px; padding: 14px; background: #14231F; color: #fff; }
 .tp-shot::backdrop { background: #000c; }
 .tp-pics { display: flex; justify-content: center; gap: 8px; overflow-x: auto; }

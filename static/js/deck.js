@@ -16,22 +16,25 @@
   var WHO = t("Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668",
               "अखिलेश गुरुरानी · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668");
 
-  // In screen order. A story joins the first topic whose words its headline carries.
+  // In screen order. An older story joins the first topic whose words its headline carries.
   var TOPICS = [
     { key: "loans", c: "#8A2E2A", name: t("Loans and credit", "ऋण और साख"), re: /\b(loans?|emi|credit|cibil|borrow\w*|lenders?)\b/ },
     { key: "save", c: "#0F5E58", name: t("Savings and rates", "बचत और ब्याज दरें"), re: /\b(fds?|deposits?|savings|interest rates?|small savings|ppf|repo)\b/ },
     { key: "tax", c: "#5A3E86", name: t("Tax and pension", "कर और पेंशन"), re: /\b(tax\w*|itr|tds|tcs|gst|pension\w*|pay commission|epf\w*|nps|gratuity|retire\w*)\b/ },
+    { key: "ipo", c: "#7A2F4B", name: t("IPOs", "आईपीओ"), re: /\b(ipos?|listing|price band|allotment)\b/ },
+    { key: "policy", c: "#3D3A7C", name: t("RBI and Government", "आरबीआई और सरकार"), re: /\b(rbi|sebi|finance minister|government|govt|cabinet|ministry|budget|parliament)\b/ },
     { key: "invest", c: "#24466E", name: t("Investing", "निवेश"), re: /\b(funds?|sip|ipo|shares?|stocks?|etf|nifty|sensex|sebi|buyback|nfo|gold|bonds?|invest\w*)\b/ },
     { key: "rules", c: "#8A4B0F", name: t("Rules and safety", "नियम और सुरक्षा"), re: /./ }
   ];
-  var ORDER = [0, 1, 2, 3, 4];
+  var ORDER = TOPICS.map(function (_, i) { return i; });
   function topicOf(it) {
     // The writer names the topic; older stories are placed by the words in the headline
-    var named = TOPICS.map(function (x) { return x.key; }).indexOf({ loans: "loans", savings: "save", tax: "tax", investing: "invest", rules: "rules" }[it.topic]);
+    var keys = TOPICS.map(function (x) { return x.key; });
+    var named = keys.indexOf({ savings: "save", investing: "invest" }[it.topic] || it.topic);
     if (named > -1) return named;
     var s = String(it.titleEn).toLowerCase();
     var n = ORDER.filter(function (i) { return TOPICS[i].re.test(s); })[0];
-    return n === undefined ? 4 : n;
+    return n === undefined ? TOPICS.length - 1 : n;
   }
 
   function figureOf(it) {
@@ -73,7 +76,9 @@
   var deck = TOPICS.map(function (topic, i) {
     var mine = recent.filter(function (it) { return topicOf(it) === i; });
     var day = mine.length && mine[0].day;
-    return { topic: topic, stories: mine.filter(function (it) { return it.day === day; }).slice(0, 4), at: 0 };
+    var stories = mine.filter(function (it) { return it.day === day; });
+    // line: the order still to come; a story that has been shown goes to the bottom of it
+    return { topic: topic, stories: stories, at: 0, line: stories.map(function (_, n) { return n; }).slice(1), seen: {} };
   }).filter(function (d) { return d.stories.length; });
   if (!deck.length) return;
 
@@ -81,7 +86,7 @@
 
   function slide(d, i) {
     var it = d.stories[d.at], fig = figureOf(it), act = pick(it, "do"), when = from(it);
-    var others = d.stories.map(function (x, n) { return [x, n]; }).filter(function (p) { return p[1] !== d.at; });
+    var others = d.line.map(function (n) { return [d.stories[n], n]; });
     var next = deck[i + 1];
     return '<div class="tp-page">' +
       '<article class="tp-story">' +
@@ -94,9 +99,11 @@
       "</article>" +
       '<aside class="tp-margin">' +
         '<p class="tp-count">' + esc(dayName(it.day)) + " · " + (i + 1) + " / " + deck.length + "</p>" +
-        (others.length ? '<div class="tp-also"><h3>' + t("Also in this topic", "इसी विषय में") + "</h3>" + others.map(function (p) {
-          return '<button type="button" data-tp-pick="' + i + "-" + p[1] + '">' + esc(pick(p[0], "title")) + "</button>";
-        }).join("") + "</div>" : "") +
+        (others.length ? '<div class="tp-also"><h3>' + t("Next in this topic", "इसी विषय में आगे") + " (" + d.stories.length + ")</h3>" +
+          '<div class="tp-line">' + others.map(function (p) {
+            return '<button type="button" data-tp-pick="' + i + "-" + p[1] + '"' + (d.seen[p[1]] ? ' class="seen"' : "") + ">" +
+              (d.seen[p[1]] ? "✓ " : "") + esc(pick(p[0], "title")) + "</button>";
+          }).join("") + "</div></div>" : "") +
         '<div class="tp-tools">' +
           (mfd ? '<button type="button" class="tp-share" data-tp-pic="' + i + '">' + t("Instagram picture", "Instagram तस्वीर") + " ↗</button>" : "") +
           '<button type="button" data-tp-link="' + i + '">' + t("Send link", "लिंक भेजें") + " ↗</button></div>" +
@@ -122,22 +129,56 @@
     host.innerHTML =
       '<nav class="tp-tabs">' + deck.map(function (d, i) {
         return '<button type="button" data-tp-go="' + i + '" aria-label="' + esc(d.topic.name) + '" style="--c:' + d.topic.c + '"><i></i><span>' + esc(d.topic.name) + "</span></button>";
-      }).join("") + "</nav>" +
+      }).join("") + '<button type="button" class="tp-pause" data-tp-pause>' + pauseLabel() + "</button></nav>" +
       deck.map(function (d, i) { return '<section class="tp-slide" style="--c:' + d.topic.c + '">' + slide(d, i) + "</section>"; }).join("") +
       '<section class="tp-slide tp-end"><div><b>✓</b><h2>' + t("You’re done for today.", "आज के लिए बस इतना।") + "</h2>" +
         '<a href="https://' + HOME + '/">' + t("Visit " + HOME, HOME + " पर जाएँ") + " →</a></div></section>";
     if ("IntersectionObserver" in window) {
-      var tabs = host.querySelectorAll(".tp-tabs button");
+      var tabs = host.querySelectorAll(".tp-tabs button[data-tp-go]");
       var seen = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
           if (!e.isIntersecting) return;
           var n = Array.prototype.indexOf.call(host.querySelectorAll(".tp-slide"), e.target);
+          visible = n;
+          wait();
           tabs.forEach(function (b, i) { b.classList.toggle("on", i === Math.min(n, tabs.length - 1)); });
         });
       }, { rootMargin: "-45% 0px -45% 0px" });
       host.querySelectorAll(".tp-slide").forEach(function (s) { seen.observe(s); });
     }
   }
+  /* ---- the cycle: the screen in view moves to its next story, the one shown settles at the bottom ---- */
+  var EVERY = 12000;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var paused = still, hovering = false, visible = -1, timer = 0;
+  try { if (localStorage.getItem("fyf_deck_pause") === "1") paused = true; } catch (e) {}
+  var pauseLabel = function () { return paused ? "▶ " + t("Play", "चलाएँ") : "❚❚ " + t("Pause", "रोकें"); };
+  function turn(i, n) {
+    var d = deck[i];
+    d.seen[d.at] = true;
+    d.line = d.line.filter(function (x) { return x !== n; });
+    d.line.push(d.at);
+    d.at = n;
+    if (d.line.every(function (x) { return d.seen[x]; })) d.seen = {};   // a new round
+    var section = host.querySelectorAll(".tp-slide")[i];
+    section.style.minHeight = section.offsetHeight + "px";           // never let the page jump
+    section.innerHTML = slide(d, i);
+    section.classList.remove("tp-turn"); void section.offsetWidth; section.classList.add("tp-turn");
+  }
+  function wait() {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      var d = deck[visible], drawer = document.getElementById("ndBriefDrawer");
+      var busy = paused || hovering || document.hidden || (drawer && !drawer.hidden) || (dialog && dialog.open) || host.contains(document.activeElement);
+      if (d && d.line.length && !busy) turn(visible, d.line[0]);
+      wait();
+    }, EVERY);
+  }
+  host.addEventListener("pointerover", function (e) { if (e.pointerType === "mouse") hovering = !!e.target.closest(".tp-story, .tp-margin"); });
+  host.addEventListener("pointerleave", function () { hovering = false; });
+  host.addEventListener("touchstart", wait, { passive: true });     // a touch gives the reader a fresh wait
+  window.addEventListener("scroll", wait, { passive: true });
+
   var go = function (n) { var s = host.querySelectorAll(".tp-slide")[n]; if (s) s.scrollIntoView({ behavior: "smooth", block: "start" }); };
 
   /* ---- Instagram pictures (distributor only) ---- */
@@ -260,13 +301,19 @@
   host.addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (!b) return;
-    if (b.dataset.tpGo !== undefined) go(Number(b.dataset.tpGo));
+    if (b.hasAttribute("data-tp-pause")) {
+      paused = !paused;
+      try { localStorage.setItem("fyf_deck_pause", paused ? "1" : "0"); } catch (x) {}
+      b.textContent = pauseLabel();
+      b.blur();
+      wait();
+    } else if (b.dataset.tpGo !== undefined) go(Number(b.dataset.tpGo));
     else if (b.dataset.tpPick) {
       var p = b.dataset.tpPick.split("-").map(Number);
-      deck[p[0]].at = p[1];
-      var section = host.querySelectorAll(".tp-slide")[p[0]];
-      section.innerHTML = slide(deck[p[0]], p[0]);
+      turn(p[0], p[1]);
+      b.blur();
       go(p[0]);
+      wait();
     } else if (b.dataset.tpPic !== undefined) preview(Number(b.dataset.tpPic), "story");
     else if (b.dataset.tpLink !== undefined) sendLink(Number(b.dataset.tpLink), b);
   });
