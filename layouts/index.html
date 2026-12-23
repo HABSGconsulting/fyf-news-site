@@ -61,7 +61,7 @@
   {{- range ($p.learn_links | default slice) }}
     {{- $learnList = $learnList | append (dict "url" (.url | default "") "label" (.label | default "Read on The Study")) }}
   {{- end }}
-  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList "happenedEn" ($p.what_happened_en | default "") "happenedHi" ($p.what_happened_hi | default "") "whyEn" ($p.why_it_matters_en | default "") "whyHi" ($p.why_it_matters_hi | default "") "pointsEn" ($p.key_points_en | default slice) "pointsHi" ($p.key_points_hi | default slice) "figsEn" ($p.key_figures_en | default slice) "figsHi" ($p.key_figures_hi | default slice)) }}
+  {{- $newsJson = $newsJson | append (dict "id" (.RelPermalink | md5) "url" .RelPermalink "permalink" .Permalink "day" $dayIso "dayFull" (.Date | time.Format "Monday, 2 January 2006") "ts" .Date.Unix "topic" ($p.topic | default "") "category" ($p.category | default "General") "sentiment" ($p.sentiment | default "neutral") "horizon" ($p.impact_horizon | default "") "behavioralRisk" ($p.behavioral_risk | default "") "score" $score "persona" $personaKey "personaLabel" $personaLbl "titleEn" .Title "titleHi" ($p.title_hi | default "") "whoEn" ($p.who_affected_en | default "") "whoHi" ($p.who_affected_hi | default "") "whatEn" ($p.what_changes_en | default "") "whatHi" ($p.what_changes_hi | default "") "doEn" ($p.action_command_en | default "") "doHi" ($p.action_command_hi | default "") "waCaption" ($p.whatsapp_caption | default "") "sources" $srcList "learnLinks" $learnList "happenedEn" ($p.what_happened_en | default "") "happenedHi" ($p.what_happened_hi | default "") "whyEn" ($p.why_it_matters_en | default "") "whyHi" ($p.why_it_matters_hi | default "") "pointsEn" ($p.key_points_en | default slice) "pointsHi" ($p.key_points_hi | default slice) "figsEn" ($p.key_figures_en | default slice) "figsHi" ($p.key_figures_hi | default slice)) }}
 {{- end }}
 
 {{- /* /today.json: the latest day's strongest headlines, read by the home page of fundyourfreedom.in */}}
@@ -379,11 +379,8 @@
 
   // One quiet line for every story: tone dot, tone, who it is for
   function metaLine(it) {
-    var tone = String(it.sentiment || "neutral").toLowerCase();
-    if (tone !== "positive" && tone !== "negative") tone = "neutral";
     var who = it.persona && it.personaLabel && !/^all readers$/i.test(it.personaLabel) ? it.personaLabel : "";
-    return '<span class="rd-meta"><i class="rd-dot rd-dot--' + tone + '"></i>' + esc(sentimentLabel(tone, SITE_IS_HI)) +
-      (who ? '<span class="rd-sep">·</span>' + esc(who) : '') + '</span>';
+    return '<span class="rd-meta">' + esc(who) + '</span>';
   }
 
   function story(it, cls, withSummary) {

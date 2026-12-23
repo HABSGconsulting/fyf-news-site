@@ -26,6 +26,9 @@
   ];
   var ORDER = [0, 1, 2, 3, 4];
   function topicOf(it) {
+    // The writer names the topic; older stories are placed by the words in the headline
+    var named = TOPICS.map(function (x) { return x.key; }).indexOf({ loans: "loans", savings: "save", tax: "tax", investing: "invest", rules: "rules" }[it.topic]);
+    if (named > -1) return named;
     var s = String(it.titleEn).toLowerCase();
     var n = ORDER.filter(function (i) { return TOPICS[i].re.test(s); })[0];
     return n === undefined ? 4 : n;
@@ -64,8 +67,9 @@
   // Each topic takes its latest day with news (within three days), so early mornings are still full
   var recent = [];
   all.filter(function (it) { return days.indexOf(it.day) < 3; })
-    .sort(function (a, b) { return b.day.localeCompare(a.day) || weight(b) - weight(a) || b.ts - a.ts; })
+    .sort(function (a, b) { return b.ts - a.ts; })     // a newer report of the same event replaces the older
     .forEach(function (it) { if (!recent.some(function (o) { return sameStory(o, it); })) recent.push(it); });
+  recent.sort(function (a, b) { return b.day.localeCompare(a.day) || weight(b) - weight(a) || b.ts - a.ts; });
   var deck = TOPICS.map(function (topic, i) {
     var mine = recent.filter(function (it) { return topicOf(it) === i; });
     var day = mine.length && mine[0].day;

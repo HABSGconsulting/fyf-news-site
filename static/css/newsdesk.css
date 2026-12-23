@@ -1893,6 +1893,8 @@ body:has(#deskVisual[data-desk="policy"]) .nd-edition-hero{background:linear-gra
 
 /* Opened story */
 .st { display: flex; flex-direction: column; gap: 22px; margin: 18px 0 26px; }
+.st-sign { margin: 0; padding-top: 12px; border-top: 1px solid var(--fyf-line); font-size: 12.5px; line-height: 1.5; color: var(--fyf-body); }
+.st-sign b { font-family: var(--fyf-serif); color: var(--fyf-ink); }
 .st-figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
 .st-fig { background: var(--fyf-ink); color: #FFFFFF; border-radius: 12px; padding: 14px 16px; }
 .st-fig b { display: block; font-family: var(--fyf-serif); font-size: 1.55rem; line-height: 1.15; color: #FFD58A; overflow-wrap: anywhere; }

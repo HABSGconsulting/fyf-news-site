@@ -20,23 +20,36 @@ window.FYFStory = (function () {
       : "";
   }
 
+  function signature(hi) {
+    return '<p class="st-sign"><b>fundyourfreedom.in</b> ' + (hi
+      ? "अखिलेश गुरुरानी · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · केवल जानकारी के लिए, निवेश सलाह नहीं"
+      : "Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668 · For information only, not investment advice") + "</p>";
+  }
+  function headings(hi) {
+    return hi
+      ? { happened: "क्या हुआ", family: "आपके परिवार के लिए इसका अर्थ", act: "आप क्या कर सकते हैं", dates: "तिथियाँ और शर्तें" }
+      : { happened: "What happened", family: "What it means for your family", act: "What you can do", dates: "Dates and conditions" };
+  }
+
+  // What happened, the numbers, what it means, what to do, then dates and who it covers
   function news(d, hi) {
-    var t = hi
-      ? { happened: "क्या हुआ", changes: "क्या बदलता है", points: "ध्यान रखें", why: "आपके लिए मायने", who: "किस पर लागू", act: "आप क्या कर सकते हैं" }
-      : { happened: "What happened", changes: "What changes", points: "Keep in mind", why: "Why it matters to you", who: "Who it applies to", act: "What you can do" };
-    var intro = d.happened || d.what;
+    var t = headings(hi);
+    if (hi) t.dates = "तिथियाँ और नियम";
+    var conditions = (d.points || []).slice();
+    if (d.who) conditions.push(d.who);
     return '<div class="st">' +
-      (intro ? '<p class="st-intro">' + esc(intro) + "</p>" : "") +
+      section(t.happened, para(d.happened || d.what), "st-lead") +
       figures(d.figures) +
-      (d.happened ? section(t.changes, para(d.what)) : "") +
-      section(t.points, points(d.points)) +
-      section(t.why, para(d.why)) +
-      section(t.who, para(d.who)) +
+      section(t.family, para(d.why), "st-why") +
       section(t.act, para(d.act)) +
+      section(t.dates, points(conditions)) +
+      signature(hi) +
       "</div>";
   }
 
+  // Family-style policy cards read like a news story; older ones keep the analyst headings
   function policy(d, hi) {
+    if (d.family) return news({ happened: d.context, figures: d.figures, why: d.mechanism, act: d.outlook, points: d.points }, hi);
     var t = hi
       ? { points: "निर्णय के मुख्य तथ्य", path: ["क्यों", "कैसे", "आगे क्या"] }
       : { points: "What was decided", path: ["Why now", "How it works", "What to watch"] };
@@ -47,6 +60,7 @@ window.FYFStory = (function () {
       figures(d.figures) +
       section(t.points, points(d.points), "st-lead") +
       (steps ? '<ol class="st-path">' + steps + "</ol>" : "") +
+      signature(hi) +
       "</div>";
   }
 
