@@ -76,7 +76,8 @@
   var deck = TOPICS.map(function (topic, i) {
     var mine = recent.filter(function (it) { return topicOf(it) === i; });
     var day = mine.length && mine[0].day;
-    var stories = mine.filter(function (it) { return it.day === day; });
+    // every story of that day, topped up to five from the days before when the topic is still quiet
+    var stories = mine.filter(function (it, n) { return it.day === day || n < 5; });
     // line: the order still to come; a story that has been shown goes to the bottom of it
     return { topic: topic, stories: stories, at: 0, line: stories.map(function (_, n) { return n; }).slice(1), seen: {} };
   }).filter(function (d) { return d.stories.length; });
