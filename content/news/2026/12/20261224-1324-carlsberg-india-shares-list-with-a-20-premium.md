@@ -3,7 +3,7 @@
 title:           "Carlsberg India shares list with a 20% premium"
 title_hi:        "कार्लसबर्ग इंडिया के शेयर 20% प्रीमियम पर सूचीबद्ध हुए"
 date:            2026-12-24T13:24:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Performance"

@@ -3,7 +3,7 @@
 title:           "ICICI Lombard shares drop 15% after weak quarterly earnings report"
 title_hi:        "कमजोर तिमाही नतीजों के बाद ICICI Lombard के शेयरों में 15% की गिरावट"
 date:            2026-07-16T13:17:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

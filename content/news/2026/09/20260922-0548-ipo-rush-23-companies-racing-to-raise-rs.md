@@ -3,7 +3,7 @@
 title:           "IPO rush: 23 companies racing to raise Rs 40,775 crore by September 30"
 title_hi:        "IPO की बाढ़: 30 सितंबर तक 40,775 करोड़ जुटाने की होड़ में 23 कंपनियां"
 date:            2026-09-22T05:48:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

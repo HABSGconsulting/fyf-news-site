@@ -3,7 +3,7 @@
 title:           "NDR InvIT Trust files for Rs 750 crore IPO"
 title_hi:        "NDR InvIT Trust ने 750 करोड़ रुपये के IPO के लिए आवेदन किया"
 date:            2026-08-12T16:12:36+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Product"
 sentiment:       "positive"

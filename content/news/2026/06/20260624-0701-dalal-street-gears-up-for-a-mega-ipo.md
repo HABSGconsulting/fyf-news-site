@@ -3,7 +3,7 @@
 title:           "Dalal Street gears up for a mega IPO wave in July"
 title_hi:        "जुलाई में दलाल स्ट्रीट पर IPO की बहार, बड़े इश्यूज आने की तैयारी"
 date:            2026-06-24T07:01:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Last chance to buy Bizotic Commercial for 5:1 bonus shares"
 title_hi:        "Bizotic Commercial के 5:1 बोनस शेयर पाने का आज आखिरी मौका"
 date:            2026-08-14T09:21:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

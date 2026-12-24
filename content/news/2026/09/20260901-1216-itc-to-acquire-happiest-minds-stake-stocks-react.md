@@ -3,7 +3,7 @@
 title:           "ITC to acquire Happiest Minds stake; stocks react sharply"
 title_hi:        "ITC खरीदेगी Happiest Minds में हिस्सेदारी; शेयरों में बड़ी हलचल"
 date:            2026-09-01T12:16:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Asian Paints announces Rs 5.75 dividend: Key Q2 highlights"
 title_hi:        "Asian Paints ने 5.75 रुपये के dividend की घोषणा की: Q2 के मुख्य बिंदु"
 date:            2026-10-29T15:53:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

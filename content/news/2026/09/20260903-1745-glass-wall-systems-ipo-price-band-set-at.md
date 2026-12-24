@@ -3,7 +3,7 @@
 title:           "Glass Wall Systems IPO: Price band set at Rs 172-182"
 title_hi:        "Glass Wall Systems IPO: प्राइस बैंड 172-182 रुपये तय"
 date:            2026-09-03T17:45:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

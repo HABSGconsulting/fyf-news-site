@@ -3,7 +3,7 @@
 title:           "Juniper Green Energy IPO opens July 30: Price band set at Rs 214-225"
 title_hi:        "Juniper Green Energy IPO 30 जुलाई से: प्राइस बैंड 214-225 रुपये तय"
 date:            2026-07-28T06:32:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

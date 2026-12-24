@@ -3,7 +3,7 @@
 title:           "NSE IPO buzz: IFCI rallies 8% as exchange listing optimism grows"
 title_hi:        "NSE IPO चर्चा: एक्सचेंज लिस्टिंग की उम्मीद बढ़ने से IFCI 8% चढ़ा"
 date:            2026-06-17T16:46:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "KPIT Tech shares rally 10% despite 32% profit decline"
 title_hi:        "KPIT Tech: 32% मुनाफा गिरने के बाद भी शेयरों में 10% की तेजी"
 date:            2026-07-29T15:47:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

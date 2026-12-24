@@ -3,7 +3,7 @@
 title:           "Indo MIM IPO attracts Rs 1,141 crore from marquee anchor investors"
 title_hi:        "Indo MIM IPO: एंकर निवेशकों से जुटाए 1,141 करोड़ रुपये"
 date:            2026-07-23T13:31:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

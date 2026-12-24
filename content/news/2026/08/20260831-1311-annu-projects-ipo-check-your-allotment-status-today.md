@@ -3,7 +3,7 @@
 title:           "Annu Projects IPO: Check your allotment status today"
 title_hi:        "Annu Projects IPO: आज चेक करें अपना अलॉटमेंट स्टेटस"
 date:            2026-08-31T13:11:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

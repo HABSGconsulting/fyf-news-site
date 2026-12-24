@@ -3,7 +3,7 @@
 title:           "Chavda Infra announces 1:1 bonus issue for shareholders"
 title_hi:        "Chavda Infra ने शेयरधारकों के लिए 1:1 बोनस इश्यू की घोषणा की"
 date:            2026-08-07T14:08:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

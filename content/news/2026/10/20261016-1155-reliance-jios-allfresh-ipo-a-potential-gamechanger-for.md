@@ -3,7 +3,7 @@
 title:           "Reliance Jio's all-fresh IPO: A potential game-changer for your portfolio?"
 title_hi:        "Reliance Jio का ऑल-फ्रेश IPO: क्या यह आपके पोर्टफोलियो के लिए गेम-चेंजर होगा?"
 date:            2026-10-16T11:55:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

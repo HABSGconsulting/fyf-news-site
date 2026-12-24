@@ -1,7 +1,7 @@
 ---
 title: "सरकार GIC में 5% हिस्सेदारी OFS के जरिए डिस्काउंट पर बेचेगी"
 date: 2026-06-16T10:38:07+05:30
-draft: false
+draft: true
 language: hi
 category: "Sectoral"
 sentiment: "negative"

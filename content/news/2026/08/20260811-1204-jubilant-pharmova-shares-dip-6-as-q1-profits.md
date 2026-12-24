@@ -3,7 +3,7 @@
 title:           "Jubilant Pharmova shares dip 6% as Q1 profits drop 45%"
 title_hi:        "Jubilant Pharmova के शेयर 6% गिरे, Q1 मुनाफा 45% घटा"
 date:            2026-08-11T12:04:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

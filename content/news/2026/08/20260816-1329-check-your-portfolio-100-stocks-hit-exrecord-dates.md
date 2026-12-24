@@ -3,7 +3,7 @@
 title:           "Check your portfolio: 100 stocks hit ex-record dates this week"
 title_hi:        "अपने पोर्टफोलियो की जांच करें: इस सप्ताह 100 स्टॉक एक्स-रिकॉर्ड डेट पर"
 date:            2026-08-16T13:29:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

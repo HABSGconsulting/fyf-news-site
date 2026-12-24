@@ -3,7 +3,7 @@
 title:           "NTPC Green shares jump 9% on strong Q1 earnings growth"
 title_hi:        "NTPC Green के शेयरों में 9% की उछाल, Q1 में शानदार प्रदर्शन"
 date:            2026-07-23T13:31:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Dhoot Transmission secures Rs 918 crore from anchor investors before IPO"
 title_hi:        "IPO से पहले Dhoot Transmission ने एंकर निवेशकों से जुटाए 918 करोड़ रुपये"
 date:            2026-08-08T11:54:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

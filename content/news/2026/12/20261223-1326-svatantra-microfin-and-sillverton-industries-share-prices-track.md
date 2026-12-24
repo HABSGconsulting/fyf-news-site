@@ -3,7 +3,7 @@
 title:           "Svatantra Microfin and Sillverton Industries share prices track listing day volatility"
 title_hi:        "Svatantra Microfin और Sillverton Industries के शेयरों में लिस्टिंग के दिन उतार-चढ़ाव"
 date:            2026-12-23T13:26:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Performance"

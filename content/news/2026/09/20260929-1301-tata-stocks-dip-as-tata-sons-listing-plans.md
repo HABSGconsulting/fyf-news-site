@@ -3,7 +3,7 @@
 title:           "Tata stocks dip as Tata Sons listing plans face uncertainty"
 title_hi:        "Tata Sons की लिस्टिंग पर अनिश्चितता, Tata ग्रुप के शेयरों में गिरावट"
 date:            2026-09-29T13:01:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

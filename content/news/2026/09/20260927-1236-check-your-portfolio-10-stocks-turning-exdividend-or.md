@@ -3,7 +3,7 @@
 title:           "Check your portfolio: 10 stocks turning ex-dividend or bonus this week"
 title_hi:        "अपने पोर्टफोलियो की जांच करें: इस सप्ताह 10 शेयर एक्स-डिविडेंड या बोनस होंगे"
 date:            2026-09-27T12:36:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

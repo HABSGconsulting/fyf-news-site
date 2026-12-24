@@ -3,7 +3,7 @@
 title:           "Nestle India shares dip 7% despite 36% profit jump: Should you worry?"
 title_hi:        "36% मुनाफे के बावजूद Nestle India के शेयर 7% गिरे: क्या आपको चिंता करनी चाहिए?"
 date:            2026-10-15T14:04:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

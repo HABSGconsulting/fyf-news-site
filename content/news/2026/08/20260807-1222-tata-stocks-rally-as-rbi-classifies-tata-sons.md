@@ -3,7 +3,7 @@
 title:           "Tata stocks rally as RBI classifies Tata Sons as upper-layer NBFC"
 title_hi:        "RBI द्वारा Tata Sons को NBFC घोषित करने के बाद Tata शेयरों में तेजी"
 date:            2026-08-07T12:22:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

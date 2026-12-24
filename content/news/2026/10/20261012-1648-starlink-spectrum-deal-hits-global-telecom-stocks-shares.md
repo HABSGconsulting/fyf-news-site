@@ -3,7 +3,7 @@
 title:           "Starlink spectrum deal hits global telecom stocks, shares sink 13%"
 title_hi:        "Starlink के स्पेक्ट्रम सौदे से ग्लोबल टेलीकॉम शेयरों में गिरावट, 13% तक टूटे"
 date:            2026-10-12T16:48:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

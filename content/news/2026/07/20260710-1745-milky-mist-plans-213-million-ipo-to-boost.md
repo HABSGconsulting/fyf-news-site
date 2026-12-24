@@ -3,7 +3,7 @@
 title:           "Milky Mist plans $213 million IPO to boost dairy expansion"
 title_hi:        "Milky Mist $213 मिलियन का IPO लाने की तैयारी में"
 date:            2026-07-10T17:45:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Vama Wovenfab SME IPO opens September 15: Key details inside"
 title_hi:        "Vama Wovenfab का SME IPO 15 सितंबर से खुलेगा: मुख्य विवरण"
 date:            2026-09-11T20:43:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

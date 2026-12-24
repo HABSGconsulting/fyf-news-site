@@ -3,7 +3,7 @@
 title:           "Pranav Constructions IPO: Price band set at Rs 118-124"
 title_hi:        "Pranav Constructions IPO: प्राइस बैंड 118-124 रुपये तय"
 date:            2026-09-02T17:47:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

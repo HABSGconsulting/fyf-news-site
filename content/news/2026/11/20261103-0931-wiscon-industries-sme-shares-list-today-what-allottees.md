@@ -3,7 +3,7 @@
 title:           "Wiscon Industries SME shares list today: What allottees should know"
 title_hi:        "Wiscon Industries SME शेयर आज लिस्ट होंगे: अलॉटीज के लिए जरूरी जानकारी"
 date:            2026-11-03T09:31:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

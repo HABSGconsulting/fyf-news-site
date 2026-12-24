@@ -3,7 +3,7 @@
 title:           "BSE shares face pressure as new auction rules impact trading volumes"
 title_hi:        "BSE के शेयरों पर दबाव, नए ऑक्शन नियमों से ट्रेडिंग वॉल्यूम प्रभावित"
 date:            2026-08-19T11:31:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

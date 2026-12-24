@@ -3,7 +3,7 @@
 title:           "Astral shares drop 6% on chemicals business demerger news"
 title_hi:        "केमिकल्स बिजनेस के डीमर्जर की खबर के बाद Astral के शेयरों में 6% की गिरावट"
 date:            2026-06-29T11:54:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

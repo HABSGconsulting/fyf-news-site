@@ -3,7 +3,7 @@
 title:           "Infosys announces Rs 26 dividend: Key dates for your calendar"
 title_hi:        "Infosys ने 26 रुपये का डिविडेंड घोषित किया: आपके कैलेंडर के लिए जरूरी तारीखें"
 date:            2026-10-23T18:21:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Vedanta Iron & Steel rallies 89% post-listing; institutional interest fuels surge"
 title_hi:        "Vedanta Iron & Steel में लिस्टिंग के बाद 89% की रैली, संस्थागत निवेश का असर"
 date:            2026-07-01T11:41:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

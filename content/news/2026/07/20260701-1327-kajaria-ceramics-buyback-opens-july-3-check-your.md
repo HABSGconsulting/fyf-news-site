@@ -3,7 +3,7 @@
 title:           "Kajaria Ceramics buyback opens July 3: Check your eligibility now"
 title_hi:        "Kajaria Ceramics का बायबैक 3 जुलाई से शुरू: अपनी पात्रता जांचें"
 date:            2026-07-01T13:27:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

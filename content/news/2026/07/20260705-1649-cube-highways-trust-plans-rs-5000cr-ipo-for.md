@@ -3,7 +3,7 @@
 title:           "Cube Highways Trust plans Rs 5,000-cr IPO for infrastructure exposure"
 title_hi:        "Cube Highways Trust का 5,000 करोड़ रुपये का IPO, इंफ्रास्ट्रक्चर में निवेश का मौका"
 date:            2026-07-05T16:49:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

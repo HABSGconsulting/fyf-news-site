@@ -3,7 +3,7 @@
 title:           "Ardee Industries IPO opens August 5: Key details for your radar"
 title_hi:        "Ardee Industries IPO 5 अगस्त को खुलेगा: निवेश से पहले ये जानकारी रखें"
 date:            2026-07-30T10:11:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

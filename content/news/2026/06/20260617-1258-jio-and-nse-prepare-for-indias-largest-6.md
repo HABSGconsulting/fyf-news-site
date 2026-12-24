@@ -3,7 +3,7 @@
 title:           "Jio and NSE prepare for India's largest-6"
 title_hi:        "Jio और NSE भारत के सबसे बड़े IPO की तैयारी में"
 date:            2026-06-17T12:58:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "IPO"
 sentiment:       "positive"

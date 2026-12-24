@@ -3,7 +3,7 @@
 title:           "Vedanta announces Rs 5 per share dividend; record date October 14"
 title_hi:        "Vedanta ने 5 रुपये प्रति शेयर डिविडेंड की घोषणा की; रिकॉर्ड डेट 14 अक्टूबर"
 date:            2026-10-09T06:58:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

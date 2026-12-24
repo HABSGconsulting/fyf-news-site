@@ -3,7 +3,7 @@
 title:           "PVR Inox hits 52-week high as board considers first-ever share buyback"
 title_hi:        "PVR Inox 52-सप्ताह के उच्च स्तर पर; बोर्ड पहली बार शेयर बायबैक पर करेगा विचार"
 date:            2026-08-25T11:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

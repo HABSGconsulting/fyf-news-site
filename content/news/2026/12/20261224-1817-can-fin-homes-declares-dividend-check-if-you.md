@@ -3,7 +3,7 @@
 title:           "Can Fin Homes declares dividend: Check if you are eligible"
 title_hi:        "Can Fin Homes ने लाभांश घोषित किया: अपनी पात्रता की जाँच करें"
 date:            2026-12-24T18:17:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"

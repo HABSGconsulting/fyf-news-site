@@ -3,7 +3,7 @@
 title:           "LIC strengthens stake in NSE ahead of major IPO"
 title_hi:        "बड़े IPO से पहले LIC ने NSE में अपनी हिस्सेदारी मजबूत की"
 date:            2026-09-17T18:16:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

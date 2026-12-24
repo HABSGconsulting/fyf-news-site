@@ -40,8 +40,8 @@
 
 {{- /* Build clean JSON payload for client-side edition engine */}}
 {{- $newsJson := slice }}
-{{- /* only the last seven days travel with the page; older stories keep their own addresses */}}
-{{- $recentDays := first 7 $distinctDays }}
+{{- /* only the days the desk shows travel with the page; older stories keep their own addresses */}}
+{{- $recentDays := first $homeDays $distinctDays }}
 {{- range where $sorted "Date" "ge" (time.AsTime (printf "%sT00:00:00+05:30" (index $recentDays (sub (len $recentDays) 1)))) }}
   {{- $p := .Params }}
   {{- $sc := $p.scoring | default dict }}

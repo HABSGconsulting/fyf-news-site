@@ -3,7 +3,7 @@
 title:           "ICICI Lombard shares dip 15% after Q1 profit slump"
 title_hi:        "Q1 में मुनाफा गिरने के बाद ICICI Lombard के शेयर 15% टूटे"
 date:            2026-07-16T11:32:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

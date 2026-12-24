@@ -3,7 +3,7 @@
 title:           "Vedanta Aluminium announces ₹3,400 crore share buyback at ₹425 per share"
 title_hi:        "वेदांता एल्युमीनियम ने ₹425 प्रति शेयर पर ₹3,400 करोड़ के शेयर बायबैक की घोषणा की"
 date:            2026-12-23T13:29:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Macro"

@@ -3,7 +3,7 @@
 title:           "JSW Dulux reports profit dip; board proposes 1:10 stock split"
 title_hi:        "JSW Dulux का मुनाफा घटा; बोर्ड ने 1:10 के स्टॉक स्प्लिट का प्रस्ताव दिया"
 date:            2026-08-11T22:02:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "NSE updates IPO plans: What you need to know"
 title_hi:        "NSE ने IPO की योजना बदली: जानिए आपके लिए क्या है खास"
 date:            2026-09-10T06:57:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

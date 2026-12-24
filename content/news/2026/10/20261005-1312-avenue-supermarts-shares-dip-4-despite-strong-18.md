@@ -3,7 +3,7 @@
 title:           "Avenue Supermarts shares dip 4% despite strong 18% revenue growth"
 title_hi:        "18% रेवेन्यू ग्रोथ के बावजूद Avenue Supermarts के शेयर में 4% की गिरावट"
 date:            2026-10-05T13:12:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Priority Jewels IPO: Anchor investors commit Rs 27 crore ahead of launch"
 title_hi:        "Priority Jewels IPO: लॉन्च से पहले एंकर निवेशकों ने 27 करोड़ रुपये जुटाए"
 date:            2026-08-27T23:54:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "HG Infra Engineering shares jump 8% on new REC order win"
 title_hi:        "REC से नया ऑर्डर मिलने के बाद HG Infra Engineering के शेयरों में 8% की उछाल"
 date:            2026-08-19T13:45:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

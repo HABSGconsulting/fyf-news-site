@@ -3,7 +3,7 @@
 title:           "Caliber Mining & Logistics IPO opens July 17: Key details inside"
 title_hi:        "Caliber Mining & Logistics का IPO 17 जुलाई से खुलेगा: मुख्य विवरण"
 date:            2026-07-14T11:25:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Solar Industries shares drop 9% following massive Rs 12,951 crore acquisition"
 title_hi:        "Solar Industries के शेयर 9% गिरे, 12,951 करोड़ रुपये का बड़ा अधिग्रहण"
 date:            2026-09-15T12:15:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

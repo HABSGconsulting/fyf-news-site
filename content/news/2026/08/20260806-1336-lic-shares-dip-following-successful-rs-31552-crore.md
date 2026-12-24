@@ -3,7 +3,7 @@
 title:           "LIC shares dip following successful Rs 31,552 crore OFS"
 title_hi:        "31,552 करोड़ रुपये के OFS के बाद LIC के शेयरों में मामूली गिरावट"
 date:            2026-08-06T13:36:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

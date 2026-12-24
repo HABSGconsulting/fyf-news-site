@@ -3,7 +3,7 @@
 title:           "R.K. Fashion Accessories SME IPO: Subscription details and price band"
 title_hi:        "R.K. Fashion Accessories SME IPO: सब्सक्रिप्शन और प्राइस बैंड की जानकारी"
 date:            2026-10-05T13:12:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

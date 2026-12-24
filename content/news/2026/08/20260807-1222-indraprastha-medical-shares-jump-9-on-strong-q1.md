@@ -3,7 +3,7 @@
 title:           "Indraprastha Medical shares jump 9% on strong Q1 profit growth"
 title_hi:        "Indraprastha Medical के शेयर 9% उछले, Q1 मुनाफे में शानदार वृद्धि"
 date:            2026-08-07T12:22:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

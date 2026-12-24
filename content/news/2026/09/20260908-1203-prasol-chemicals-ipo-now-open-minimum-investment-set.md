@@ -3,7 +3,7 @@
 title:           "Prasol Chemicals IPO now open: Minimum investment set at Rs 14,872"
 title_hi:        "Prasol Chemicals का IPO खुला, न्यूनतम निवेश Rs 14,872"
 date:            2026-09-08T12:03:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

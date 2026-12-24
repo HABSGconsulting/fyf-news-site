@@ -3,7 +3,7 @@
 title:           "Ola Electric shares slide 9%: What you need to know"
 title_hi:        "Ola Electric के शेयरों में 9% की गिरावट: निवेशकों के लिए जरूरी जानकारी"
 date:            2026-07-07T14:24:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

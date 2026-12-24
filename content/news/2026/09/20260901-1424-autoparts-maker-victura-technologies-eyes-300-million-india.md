@@ -3,7 +3,7 @@
 title:           "Auto-parts maker Victura Technologies eyes $300 million India IPO"
 title_hi:        "ऑटो-पार्ट्स निर्माता Victura Technologies $300 मिलियन के IPO की तैयारी में"
 date:            2026-09-01T14:24:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

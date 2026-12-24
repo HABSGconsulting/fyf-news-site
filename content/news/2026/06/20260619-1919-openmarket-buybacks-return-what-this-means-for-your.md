@@ -3,7 +3,7 @@
 title:           "Open-market buybacks return: What this means for your stocks"
 title_hi:        "ओपन-मार्केट buyback की वापसी: आपके शेयरों के लिए क्या मायने हैं"
 date:            2026-06-19T19:19:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

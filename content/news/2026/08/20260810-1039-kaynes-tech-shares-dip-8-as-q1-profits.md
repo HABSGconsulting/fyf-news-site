@@ -3,7 +3,7 @@
 title:           "Kaynes Tech shares dip 8% as Q1 profits miss expectations"
 title_hi:        "Kaynes Tech के शेयर 8% गिरे, Q1 नतीजे उम्मीदों से कमजोर"
 date:            2026-08-10T10:39:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

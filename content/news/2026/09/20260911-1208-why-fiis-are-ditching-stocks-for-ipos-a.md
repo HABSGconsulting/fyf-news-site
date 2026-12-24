@@ -3,7 +3,7 @@
 title:           "Why FIIs are ditching stocks for IPOs: A shift in strategy"
 title_hi:        "FIIs क्यों छोड़ रहे हैं stocks और चुन रहे हैं IPOs: रणनीति में बड़ा बदलाव"
 date:            2026-09-11T12:08:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

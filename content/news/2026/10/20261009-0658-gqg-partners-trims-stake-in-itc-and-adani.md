@@ -3,7 +3,7 @@
 title:           "GQG Partners trims stake in ITC and Adani; Rs 24,400 cr offloaded"
 title_hi:        "GQG Partners ने ITC और Adani में हिस्सेदारी घटाई; 24,400 करोड़ रुपये के शेयर बेचे"
 date:            2026-10-09T06:58:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

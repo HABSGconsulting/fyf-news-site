@@ -3,7 +3,7 @@
 title:           "Millworks Tech secures Rs 44 crore from anchor investors ahead of IPO"
 title_hi:        "IPO से पहले Millworks Tech ने एंकर निवेशकों से जुटाए 44 करोड़ रुपये"
 date:            2026-07-13T21:41:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

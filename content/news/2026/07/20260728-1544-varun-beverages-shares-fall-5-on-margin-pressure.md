@@ -3,7 +3,7 @@
 title:           "Varun Beverages shares fall 5% on margin pressure post-acquisition"
 title_hi:        "अधिग्रहण के बाद मार्जिन दबाव से Varun Beverages के शेयर 5% गिरे"
 date:            2026-07-28T15:44:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "watch"

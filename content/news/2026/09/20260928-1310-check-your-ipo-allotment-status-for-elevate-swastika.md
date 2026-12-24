@@ -3,7 +3,7 @@
 title:           "Check your IPO allotment status for Elevate, Swastika, and ArMee today"
 title_hi:        "Elevate, Swastika और ArMee IPO का अलॉटमेंट स्टेटस आज चेक करें"
 date:            2026-09-28T13:10:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

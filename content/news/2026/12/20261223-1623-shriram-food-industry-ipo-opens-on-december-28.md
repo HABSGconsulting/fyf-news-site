@@ -3,7 +3,7 @@
 title:           "Shriram Food Industry IPO opens on December 28"
 title_hi:        "Shriram Food Industry का IPO 28 दिसंबर को खुलेगा"
 date:            2026-12-23T16:23:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Product"

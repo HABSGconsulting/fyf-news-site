@@ -3,7 +3,7 @@
 title:           "IPO rush: 34 companies to raise Rs 45,000 crore by September"
 title_hi:        "IPO की बाढ़: 34 कंपनियां सितंबर तक 45,000 करोड़ रुपये जुटाएंगी"
 date:            2026-08-11T08:52:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

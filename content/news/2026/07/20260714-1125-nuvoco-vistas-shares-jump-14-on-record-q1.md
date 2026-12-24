@@ -3,7 +3,7 @@
 title:           "Nuvoco Vistas shares jump 14% on record Q1 earnings"
 title_hi:        "Nuvoco Vistas के शेयर 14% उछले, Q1 में शानदार प्रदर्शन"
 date:            2026-07-14T11:25:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

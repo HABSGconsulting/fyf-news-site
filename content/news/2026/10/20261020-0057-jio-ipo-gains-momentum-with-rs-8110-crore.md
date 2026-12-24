@@ -3,7 +3,7 @@
 title:           "Jio IPO gains momentum with Rs 8,110 crore from anchor investors"
 title_hi:        "Jio IPO को मिला बड़ा समर्थन, एंकर निवेशकों ने लगाए 8,110 करोड़ रुपये"
 date:            2026-10-20T00:57:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

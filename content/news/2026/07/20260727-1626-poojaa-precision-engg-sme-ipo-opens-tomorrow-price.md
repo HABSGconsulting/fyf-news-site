@@ -3,7 +3,7 @@
 title:           "Poojaa Precision Engg SME IPO opens tomorrow; price band Rs 285–301"
 title_hi:        "Poojaa Precision Engg का SME IPO कल खुलेगा; प्राइस बैंड 285–301 रुपये"
 date:            2026-07-27T16:26:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Molbio Diagnostics secures Rs 281 crore from anchor investors ahead of IPO"
 title_hi:        "Molbio Diagnostics ने IPO से पहले एंकर निवेशकों से 281 करोड़ रुपये जुटाए"
 date:            2026-08-08T13:51:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

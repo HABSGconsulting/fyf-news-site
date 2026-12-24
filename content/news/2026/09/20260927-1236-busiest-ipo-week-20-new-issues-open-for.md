@@ -3,7 +3,7 @@
 title:           "Busiest IPO week: 20 new issues open for subscription"
 title_hi:        "IPO का सबसे व्यस्त सप्ताह: 20 नए इश्यू सब्सक्रिप्शन के लिए खुले"
 date:            2026-09-27T12:36:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

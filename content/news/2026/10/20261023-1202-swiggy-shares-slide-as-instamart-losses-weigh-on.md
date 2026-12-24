@@ -3,7 +3,7 @@
 title:           "Swiggy shares slide as Instamart losses weigh on investor sentiment"
 title_hi:        "Instamart के घाटे से Swiggy के शेयरों में गिरावट, निवेशकों की चिंता बढ़ी"
 date:            2026-10-23T12:02:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Persistent Systems shares drop 11% on Nagarro acquisition concerns"
 title_hi:        "Persistent Systems के शेयरों में 11% की गिरावट, Nagarro डील पर चिंता"
 date:            2026-06-29T14:04:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

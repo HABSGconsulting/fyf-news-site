@@ -3,7 +3,7 @@
 title:           "Tata Motors shares slide 10% after JLR guidance cut"
 title_hi:        "JLR गाइडेंस कटौती के बाद Tata Motors के शेयर 10% फिसले"
 date:            2026-06-17T16:46:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

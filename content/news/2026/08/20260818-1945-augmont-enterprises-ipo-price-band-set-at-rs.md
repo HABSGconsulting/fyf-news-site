@@ -3,7 +3,7 @@
 title:           "Augmont Enterprises IPO: Price band set at Rs 750-788"
 title_hi:        "Augmont Enterprises IPO: प्राइस बैंड 750-788 रुपये तय"
 date:            2026-08-18T19:45:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

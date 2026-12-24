@@ -3,7 +3,7 @@
 title:           "Tata Sons IPO plans gain momentum as leadership tenure extended"
 title_hi:        "Tata Sons के IPO की योजना ने पकड़ी रफ्तार, चेयरमैन का कार्यकाल बढ़ा"
 date:            2026-09-17T15:55:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

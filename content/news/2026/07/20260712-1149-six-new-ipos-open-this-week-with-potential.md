@@ -3,7 +3,7 @@
 title:           "Six new IPOs open this week with potential listing gains"
 title_hi:        "इस हफ्ते छह नए IPO खुल रहे हैं, लिस्टिंग गेन्स की उम्मीद"
 date:            2026-07-12T11:49:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

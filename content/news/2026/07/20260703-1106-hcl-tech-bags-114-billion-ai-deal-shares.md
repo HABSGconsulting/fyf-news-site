@@ -3,7 +3,7 @@
 title:           "HCL Tech bags $1.14 billion AI deal, shares surge 6%"
 title_hi:        "HCL Tech को मिला 1.14 बिलियन डॉलर का AI डील, शेयर 6% उछले"
 date:            2026-07-03T11:06:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

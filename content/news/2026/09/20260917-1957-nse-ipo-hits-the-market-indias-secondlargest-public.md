@@ -3,7 +3,7 @@
 title:           "NSE IPO hits the market: India's second-largest public issue is here"
 title_hi:        "NSE IPO बाजार में: भारत का दूसरा सबसे बड़ा पब्लिक इश्यू आया"
 date:            2026-09-17T19:57:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Emami announces Rs 282 crore share buyback at 29% premium"
 title_hi:        "Emami ने 29% प्रीमियम पर 282 करोड़ रुपये के शेयर बायबैक की घोषणा की"
 date:            2026-09-17T18:16:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

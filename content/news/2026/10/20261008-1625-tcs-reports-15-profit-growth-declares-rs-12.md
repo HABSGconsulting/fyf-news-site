@@ -3,7 +3,7 @@
 title:           "TCS reports 15% profit growth; declares Rs 12 per share dividend"
 title_hi:        "TCS का मुनाफा 15% बढ़ा; 12 रुपये प्रति शेयर डिविडेंड की घोषणा"
 date:            2026-10-08T16:25:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

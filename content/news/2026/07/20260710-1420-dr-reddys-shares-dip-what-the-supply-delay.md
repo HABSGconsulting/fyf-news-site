@@ -3,7 +3,7 @@
 title:           "Dr Reddy's shares dip: What the supply delay means for you"
 title_hi:        "Dr Reddy's के शेयरों में गिरावट: सप्लाई में देरी का आपके निवेश पर असर"
 date:            2026-07-10T14:20:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

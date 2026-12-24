@@ -3,7 +3,7 @@
 title:           "IDBI Bank shares drop 11% as acquisition offer price disappoints"
 title_hi:        "IDBI Bank के शेयरों में 11% की गिरावट, अधिग्रहण की कीमत से निवेशक निराश"
 date:            2026-09-08T15:35:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

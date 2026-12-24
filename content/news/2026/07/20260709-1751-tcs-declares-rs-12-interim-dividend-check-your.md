@@ -3,7 +3,7 @@
 title:           "TCS declares Rs 12 interim dividend: Check your eligibility"
 title_hi:        "TCS ने 12 रुपये का अंतरिम डिविडेंड घोषित किया: अपनी पात्रता जांचें"
 date:            2026-07-09T17:51:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Anant Raj to demerge data centre arm: What shareholders need to know"
 title_hi:        "Anant Raj का डेटा सेंटर कारोबार अलग होगा: शेयरधारकों के लिए जानकारी"
 date:            2026-07-22T13:28:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

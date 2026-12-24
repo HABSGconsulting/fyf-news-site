@@ -3,7 +3,7 @@
 title:           "Manipal Health gets SEBI green light for Rs 10,000-cr IPO"
 title_hi:        "Manipal Health को Rs 10,000-cr IPO के लिए SEBI की मंजूरी"
 date:            2026-07-07T06:53:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Fusion CX IPO opens October 14: Check price band and key dates"
 title_hi:        "Fusion CX IPO 14 अक्टूबर से: प्राइस बैंड और जरूरी तारीखें जानें"
 date:            2026-10-09T13:31:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

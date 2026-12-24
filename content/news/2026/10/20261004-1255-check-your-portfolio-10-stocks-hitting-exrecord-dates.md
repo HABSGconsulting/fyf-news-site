@@ -3,7 +3,7 @@
 title:           "Check your portfolio: 10 stocks hitting ex-record dates this week"
 title_hi:        "अपना पोर्टफोलियो चेक करें: इस हफ्ते 10 स्टॉक्स की एक्स-रिकॉर्ड डेट"
 date:            2026-10-04T12:55:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

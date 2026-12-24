@@ -3,7 +3,7 @@
 title:           "Gland Pharma promoter to sell 5% stake via Rs 2,279 crore block deal"
 title_hi:        "Gland Pharma के प्रमोटर 2,279 करोड़ रुपये के ब्लॉक डील के जरिए 5% हिस्सेदारी बेचेंगे"
 date:            2026-09-03T22:41:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

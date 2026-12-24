@@ -3,7 +3,7 @@
 title:           "Dividend alert: Last day to buy these 8 stocks for payouts"
 title_hi:        "डिविडेंड अलर्ट: इन 8 शेयरों से डिविडेंड पाने के लिए आज है खरीदारी का आखिरी मौका"
 date:            2026-11-03T08:35:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

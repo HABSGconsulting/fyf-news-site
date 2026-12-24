@@ -3,7 +3,7 @@
 title:           "NSE IPO: Analyzing the risks and rewards in the RHP"
 title_hi:        "NSE IPO: RHP में छिपे जोखिम और अवसरों को समझें"
 date:            2026-09-12T12:01:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

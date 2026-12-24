@@ -3,7 +3,7 @@
 title:           "Gaja Alternative Asset Management IPO: Anchor investors commit Rs 165 crore"
 title_hi:        "Gaja Alternative Asset Management IPO: एंकर निवेशकों ने 165 करोड़ रुपये लगाए"
 date:            2026-08-19T03:29:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

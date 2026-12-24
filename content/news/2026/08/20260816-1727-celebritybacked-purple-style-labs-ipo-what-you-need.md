@@ -3,7 +3,7 @@
 title:           "Celebrity-backed Purple Style Labs IPO: What you need to know"
 title_hi:        "सेलिब्रिटी-समर्थित Purple Style Labs IPO: आपके लिए क्या है खास"
 date:            2026-08-16T17:27:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

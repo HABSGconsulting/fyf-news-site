@@ -3,7 +3,7 @@
 title:           "Deepa Jewellers IPO: Anchor investors pour in Rs 138 crore"
 title_hi:        "Deepa Jewellers IPO: एंकर निवेशकों ने लगाए 138 करोड़ रुपये"
 date:            2026-08-31T22:43:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

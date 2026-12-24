@@ -3,7 +3,7 @@
 title:           "Equitas SFB shares drop 27% following CEO's sudden resignation"
 title_hi:        "CEO के इस्तीफे के बाद Equitas SFB के शेयरों में 27% की गिरावट"
 date:            2026-10-30T13:14:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "KKR-backed LEAP India IPO opens August 7; price band Rs 151-159"
 title_hi:        "KKR-समर्थित LEAP India का IPO 7 अगस्त को खुलेगा; प्राइस बैंड 151-159 रुपये"
 date:            2026-08-03T14:20:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

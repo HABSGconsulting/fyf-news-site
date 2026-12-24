@@ -3,7 +3,7 @@
 title:           "Hindustan Copper OFS: Retail bidding opens on August 26"
 title_hi:        "Hindustan Copper OFS: खुदरा निवेशकों के लिए बोली 26 अगस्त को खुलेगी"
 date:            2026-08-25T19:56:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

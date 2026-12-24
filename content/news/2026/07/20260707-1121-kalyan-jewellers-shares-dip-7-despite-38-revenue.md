@@ -3,7 +3,7 @@
 title:           "Kalyan Jewellers shares dip 7% despite 38% revenue growth"
 title_hi:        "38% रेवेन्यू ग्रोथ के बावजूद Kalyan Jewellers के शेयर 7% गिरे"
 date:            2026-07-07T11:21:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Choice International announces 1:1 bonus share issue for shareholders"
 title_hi:        "Choice International ने शेयरधारकों के लिए 1:1 बोनस शेयर की घोषणा की"
 date:            2026-11-03T16:49:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

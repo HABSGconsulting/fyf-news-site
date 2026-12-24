@@ -3,7 +3,7 @@
 title:           "Lohia Corp IPO: Price band set at Rs 404–425 per share"
 title_hi:        "Lohia Corp IPO: प्राइस बैंड 404–425 रुपये प्रति शेयर तय"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

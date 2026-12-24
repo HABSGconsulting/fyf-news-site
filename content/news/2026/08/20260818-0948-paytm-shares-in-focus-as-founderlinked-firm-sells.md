@@ -3,7 +3,7 @@
 title:           "Paytm shares in focus as founder-linked firm sells Rs 2,949 crore stake"
 title_hi:        "Paytm के शेयरों पर दबाव, प्रमोटर से जुड़ी फर्म ने 2,949 करोड़ रुपये की हिस्सेदारी बेची"
 date:            2026-08-18T09:48:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

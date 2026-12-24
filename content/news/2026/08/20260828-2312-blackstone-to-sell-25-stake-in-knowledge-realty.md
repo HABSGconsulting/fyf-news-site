@@ -3,7 +3,7 @@
 title:           "Blackstone to sell 25% stake in Knowledge Realty Trust"
 title_hi:        "Blackstone नॉलेज रियल्टी ट्रस्ट में 25% हिस्सेदारी बेचेगा"
 date:            2026-08-28T23:12:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

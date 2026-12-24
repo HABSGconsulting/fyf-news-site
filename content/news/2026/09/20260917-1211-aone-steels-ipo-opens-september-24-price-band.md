@@ -3,7 +3,7 @@
 title:           "A-One Steels IPO opens September 24: Price band set at Rs 385-405"
 title_hi:        "A-One Steels IPO 24 सितंबर से खुलेगा: प्राइस बैंड 385-405 रुपये तय"
 date:            2026-09-17T12:11:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

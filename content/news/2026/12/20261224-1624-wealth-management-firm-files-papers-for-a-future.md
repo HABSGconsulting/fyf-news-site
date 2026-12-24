@@ -3,7 +3,7 @@
 title:           "Wealth management firm files papers for a future public share sale"
 title_hi:        "वेल्थ मैनेजमेंट कंपनी ने भविष्य में शेयर बाजार में आने के लिए आवेदन किया"
 date:            2026-12-24T16:24:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Regulatory"

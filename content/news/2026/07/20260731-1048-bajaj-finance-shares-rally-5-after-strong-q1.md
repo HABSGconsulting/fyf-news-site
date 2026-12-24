@@ -3,7 +3,7 @@
 title:           "Bajaj Finance shares rally 5% after strong Q1 earnings"
 title_hi:        "Bajaj Finance के शानदार Q1 नतीजों से शेयर में 5% की तेजी"
 date:            2026-07-31T10:48:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "MV Electrosystems IPO opens July 30; price band Rs 400-425"
 title_hi:        "MV Electrosystems IPO 30 जुलाई को खुलेगा; प्राइस बैंड 400-425 रुपये"
 date:            2026-07-28T15:44:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

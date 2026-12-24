@@ -3,7 +3,7 @@
 title:           "Swiggy shares dip as FSSAI issues food safety notices"
 title_hi:        "FSSAI द्वारा खाद्य सुरक्षा नोटिस जारी करने के बाद Swiggy के शेयरों में गिरावट"
 date:            2026-07-13T16:12:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

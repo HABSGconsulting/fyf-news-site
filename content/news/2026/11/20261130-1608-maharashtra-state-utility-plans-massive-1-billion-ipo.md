@@ -3,7 +3,7 @@
 title:           "Maharashtra state utility plans massive $1 billion IPO"
 title_hi:        "महाराष्ट्र की बिजली कंपनी ला रही है 1 बिलियन डॉलर का बड़ा IPO"
 date:            2026-11-30T16:08:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

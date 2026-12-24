@@ -3,7 +3,7 @@
 title:           "Mrs Bectors Food rallies 11% following major institutional block deal"
 title_hi:        "बड़े ब्लॉक डील के बाद Mrs Bectors Food के शेयरों में 11% की तेजी"
 date:            2026-07-16T11:32:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

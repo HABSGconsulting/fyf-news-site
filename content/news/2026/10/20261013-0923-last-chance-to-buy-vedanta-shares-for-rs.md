@@ -3,7 +3,7 @@
 title:           "Last chance to buy Vedanta shares for Rs 5 dividend"
 title_hi:        "Vedanta के 5 रुपये प्रति शेयर डिविडेंड के लिए खरीदारी का आज आखिरी मौका"
 date:            2026-10-13T09:23:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

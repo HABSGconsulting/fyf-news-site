@@ -3,7 +3,7 @@
 title:           "Biocon Electric files for IPO: What you need to know"
 title_hi:        "Biocon Electric का IPO आने वाला है: जानिए पूरी जानकारी"
 date:            2026-10-05T18:09:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

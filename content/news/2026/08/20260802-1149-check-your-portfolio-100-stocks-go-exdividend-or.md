@@ -3,7 +3,7 @@
 title:           "Check your portfolio: 100 stocks go ex-dividend or split this week"
 title_hi:        "अपना पोर्टफोलियो चेक करें: इस हफ्ते 100 शेयर एक्स-डिविडेंड या स्प्लिट होंगे"
 date:            2026-08-02T11:49:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

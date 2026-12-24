@@ -3,7 +3,7 @@
 title:           "Jio Financial Services sets dividend record date: Check your eligibility"
 title_hi:        "Jio Financial Services ने डिविडेंड के लिए रिकॉर्ड डेट तय की: अपनी पात्रता जांचें"
 date:            2026-08-03T14:20:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

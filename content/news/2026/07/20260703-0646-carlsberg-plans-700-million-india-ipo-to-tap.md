@@ -3,7 +3,7 @@
 title:           "Carlsberg plans $700 million India IPO to tap beer market growth"
 title_hi:        "Carlsberg भारत में 700 मिलियन डॉलर का IPO लाने की तैयारी में"
 date:            2026-07-03T06:46:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Bandhan Bank shares tumble despite profit jump: What you should know"
 title_hi:        "Bandhan Bank के मुनाफे में उछाल के बावजूद शेयर गिरे: जानें क्या हुआ"
 date:            2026-07-22T11:43:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

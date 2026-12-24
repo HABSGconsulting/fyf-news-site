@@ -3,7 +3,7 @@
 title:           "Kay Jay Forgings and Polite Powertech receive SEBI approval for IPOs"
 title_hi:        "Kay Jay Forgings और Polite Powertech को IPO के लिए SEBI की मंजूरी"
 date:            2026-07-31T21:17:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

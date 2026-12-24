@@ -3,7 +3,7 @@
 title:           "PVR Inox buyback opens Sept 10: Check your eligibility and price"
 title_hi:        "PVR Inox का बायबैक 10 सितंबर से शुरू: अपनी पात्रता और कीमत जांचें"
 date:            2026-09-08T13:49:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

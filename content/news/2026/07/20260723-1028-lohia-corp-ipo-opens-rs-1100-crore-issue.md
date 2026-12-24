@@ -3,7 +3,7 @@
 title:           "Lohia Corp IPO opens: Rs 1,100 crore issue is entirely OFS"
 title_hi:        "Lohia Corp IPO खुला: 1,100 करोड़ का इश्यू पूरी तरह से OFS है"
 date:            2026-07-23T10:28:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

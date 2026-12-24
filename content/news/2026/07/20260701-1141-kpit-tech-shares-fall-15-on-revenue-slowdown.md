@@ -3,7 +3,7 @@
 title:           "KPIT Tech shares fall 15% on revenue slowdown warning"
 title_hi:        "रेवेन्यू में सुस्ती की चेतावनी के बाद KPIT Tech के शेयर 15% गिरे"
 date:            2026-07-01T11:41:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

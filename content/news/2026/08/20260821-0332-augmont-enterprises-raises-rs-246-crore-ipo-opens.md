@@ -3,7 +3,7 @@
 title:           "Augmont Enterprises raises Rs 246 crore; IPO opens August 21"
 title_hi:        "Augmont Enterprises ने 246 करोड़ जुटाए; IPO 21 अगस्त को खुलेगा"
 date:            2026-08-21T03:32:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

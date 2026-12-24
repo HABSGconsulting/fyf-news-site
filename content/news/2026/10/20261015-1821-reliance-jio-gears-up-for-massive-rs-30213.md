@@ -3,7 +3,7 @@
 title:           "Reliance Jio gears up for massive Rs 30,213 crore IPO"
 title_hi:        "Reliance Jio 30,213 करोड़ रुपये के बड़े IPO की तैयारी में"
 date:            2026-10-15T18:21:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

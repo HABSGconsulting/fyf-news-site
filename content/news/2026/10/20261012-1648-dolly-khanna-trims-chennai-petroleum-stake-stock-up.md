@@ -3,7 +3,7 @@
 title:           "Dolly Khanna trims Chennai Petroleum stake; stock up 82% annually"
 title_hi:        "Dolly Khanna ने Chennai Petroleum में हिस्सेदारी घटाई; स्टॉक 82% ऊपर"
 date:            2026-10-12T16:48:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

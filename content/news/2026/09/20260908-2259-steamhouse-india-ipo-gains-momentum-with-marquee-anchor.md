@@ -3,7 +3,7 @@
 title:           "Steamhouse India IPO gains momentum with marquee anchor investor backing"
 title_hi:        "Steamhouse India IPO को मिला बड़े निवेशकों का साथ, एंकर बुक में जुटाए 124 करोड़"
 date:            2026-09-08T22:59:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Xtranet Technologies IPO: Subscription hits 1.96x on final day"
 title_hi:        "Xtranet Technologies IPO: आखिरी दिन 1.96 गुना सब्सक्राइब हुआ"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

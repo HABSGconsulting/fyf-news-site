@@ -3,7 +3,7 @@
 title:           "Schneider Electric shares drop 12% following 70% profit decline"
 title_hi:        "Schneider Electric के मुनाफे में 70% की गिरावट, शेयर 12% टूटा"
 date:            2026-08-17T13:54:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

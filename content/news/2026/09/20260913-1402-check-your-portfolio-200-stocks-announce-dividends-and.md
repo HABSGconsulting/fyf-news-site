@@ -3,7 +3,7 @@
 title:           "Check your portfolio: 200+ stocks announce dividends and splits this week"
 title_hi:        "अपना पोर्टफोलियो चेक करें: इस हफ्ते 200+ कंपनियों के डिविडेंड और स्टॉक स्प्लिट"
 date:            2026-09-13T14:02:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

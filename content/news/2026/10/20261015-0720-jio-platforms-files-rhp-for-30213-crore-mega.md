@@ -3,7 +3,7 @@
 title:           "Jio Platforms files RHP for ₹30,213 crore mega IPO"
 title_hi:        "Jio Platforms का ₹30,213 करोड़ का मेगा IPO, RHP फाइल हुआ"
 date:            2026-10-15T07:20:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Ratnamani Metals rallies 21% on massive Rs 2,700 crore export order"
 title_hi:        "Ratnamani Metals में 21% की तेजी, 2,700 करोड़ का बड़ा एक्सपोर्ट ऑर्डर मिला"
 date:            2026-08-25T13:51:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

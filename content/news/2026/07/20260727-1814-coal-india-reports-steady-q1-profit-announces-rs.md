@@ -3,7 +3,7 @@
 title:           "Coal India reports steady Q1 profit; announces Rs 5.5 interim dividend"
 title_hi:        "Coal India का Q1 मुनाफा स्थिर; Rs 5.5 का अंतरिम डिविडेंड घोषित"
 date:            2026-07-27T18:14:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

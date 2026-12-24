@@ -3,7 +3,7 @@
 title:           "Karamtara Engineering IPO: Price band set at Rs 241-254"
 title_hi:        "Karamtara Engineering IPO: प्राइस बैंड 241-254 रुपये तय"
 date:            2026-09-05T13:21:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Waaree Energies bags 2 GW solar module order, shares rise 2%"
 title_hi:        "Waaree Energies को मिला 2 GW का सोलर मॉड्यूल ऑर्डर, शेयर 2% चढ़े"
 date:            2026-09-22T12:18:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

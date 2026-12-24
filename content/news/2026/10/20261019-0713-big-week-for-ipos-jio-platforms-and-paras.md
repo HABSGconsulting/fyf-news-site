@@ -3,7 +3,7 @@
 title:           "Big week for IPOs: Jio Platforms and Paras Healthcare lead the way"
 title_hi:        "IPO के लिए बड़ा हफ्ता: Jio Platforms और Paras Healthcare का आईपीओ आ रहा है"
 date:            2026-10-19T07:13:03+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

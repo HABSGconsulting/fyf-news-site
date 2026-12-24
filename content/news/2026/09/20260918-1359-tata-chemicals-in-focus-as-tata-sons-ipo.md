@@ -3,7 +3,7 @@
 title:           "Tata Chemicals in focus as Tata Sons IPO speculation intensifies"
 title_hi:        "Tata Sons IPO की चर्चा के बीच Tata Chemicals पर निवेशकों की नजर"
 date:            2026-09-18T13:59:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

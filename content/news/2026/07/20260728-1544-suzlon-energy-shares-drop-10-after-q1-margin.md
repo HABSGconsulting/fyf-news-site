@@ -3,7 +3,7 @@
 title:           "Suzlon Energy shares drop 10% after Q1 margin pressure"
 title_hi:        "Q1 में मार्जिन दबाव के बाद Suzlon Energy के शेयर 10% गिरे"
 date:            2026-07-28T15:44:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

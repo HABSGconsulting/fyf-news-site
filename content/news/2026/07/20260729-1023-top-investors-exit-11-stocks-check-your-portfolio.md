@@ -3,7 +3,7 @@
 title:           "Top investors exit 11 stocks: Check your portfolio today"
 title_hi:        "दिग्गज निवेशकों ने 11 शेयरों से बनाई दूरी: अपना पोर्टफोलियो चेक करें"
 date:            2026-07-29T10:23:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

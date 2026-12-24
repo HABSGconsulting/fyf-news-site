@@ -3,7 +3,7 @@
 title:           "Indian Gas Exchange files for IPO: What it means for IEX investors"
 title_hi:        "Indian Gas Exchange ने IPO के लिए फाइल किया: IEX निवेशकों के लिए क्या मायने हैं"
 date:            2026-07-15T10:04:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

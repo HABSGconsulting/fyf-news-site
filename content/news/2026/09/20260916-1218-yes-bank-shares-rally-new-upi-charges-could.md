@@ -3,7 +3,7 @@
 title:           "Yes Bank shares rally: New UPI charges could boost earnings"
 title_hi:        "Yes Bank के शेयरों में उछाल: UPI शुल्क से आय बढ़ने की उम्मीद"
 date:            2026-09-16T12:18:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

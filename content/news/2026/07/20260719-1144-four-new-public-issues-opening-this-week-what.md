@@ -3,7 +3,7 @@
 title:           "Four new public issues opening this week: What you should know"
 title_hi:        "इस हफ्ते खुल रहे हैं चार नए पब्लिक इश्यू: जानें क्या है खास"
 date:            2026-07-19T11:44:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

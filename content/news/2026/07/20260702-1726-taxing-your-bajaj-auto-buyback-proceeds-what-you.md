@@ -3,7 +3,7 @@
 title:           "Taxing your Bajaj Auto buyback proceeds: What you need to know"
 title_hi:        "Bajaj Auto बायबैक: आपकी कमाई पर टैक्स का नया नियम"
 date:            2026-07-02T17:26:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Taxation"
 sentiment:       "neutral"

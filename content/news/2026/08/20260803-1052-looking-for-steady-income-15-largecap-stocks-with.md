@@ -3,7 +3,7 @@
 title:           "Looking for steady income? 15 large-cap stocks with high dividend yields"
 title_hi:        "क्या आप स्थिर आय की तलाश में हैं? हाई डिविडेंड यील्ड वाले 15 लार्ज-कैप स्टॉक्स"
 date:            2026-08-03T10:52:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

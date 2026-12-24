@@ -3,7 +3,7 @@
 title:           "IPO fever cools: Retail investors are becoming more selective"
 title_hi:        "IPO का क्रेज कम हुआ: रिटेल निवेशक अब ज्यादा सतर्क हो रहे हैं"
 date:            2026-08-27T07:40:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "neutral"

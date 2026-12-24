@@ -3,7 +3,7 @@
 title:           "Zee Entertainment gets SAT relief; stock jumps 8%"
 title_hi:        "Zee Entertainment को SAT से राहत, शेयर में 8% की उछाल"
 date:            2026-08-14T14:18:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Indian Oil Corporation announces dividend: Check your eligibility"
 title_hi:        "Indian Oil Corporation ने लाभांश घोषित किया: अपनी पात्रता की जाँच करें"
 date:            2026-12-24T18:17:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"

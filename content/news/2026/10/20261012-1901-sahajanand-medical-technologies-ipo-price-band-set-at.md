@@ -3,7 +3,7 @@
 title:           "Sahajanand Medical Technologies IPO: Price band set at Rs 327-344"
 title_hi:        "Sahajanand Medical Technologies IPO: प्राइस बैंड 327-344 रुपये तय"
 date:            2026-10-12T19:01:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

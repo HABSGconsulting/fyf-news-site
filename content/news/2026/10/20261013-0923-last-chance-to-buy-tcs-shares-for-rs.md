@@ -3,7 +3,7 @@
 title:           "Last chance to buy TCS shares for Rs 12 dividend"
 title_hi:        "TCS के 12 रुपये डिविडेंड के लिए खरीदारी का आज आखिरी मौका"
 date:            2026-10-13T09:23:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

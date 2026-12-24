@@ -3,7 +3,7 @@
 title:           "VST Industries shares dip as Q1 profit slumps 25%"
 title_hi:        "VST Industries के शेयरों में गिरावट, Q1 मुनाफा 25% घटा"
 date:            2026-07-29T10:23:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

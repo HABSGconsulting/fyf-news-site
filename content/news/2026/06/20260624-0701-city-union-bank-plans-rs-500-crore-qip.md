@@ -3,7 +3,7 @@
 title:           "City Union Bank plans Rs 500 crore QIP and dividend"
 title_hi:        "City Union Bank 500 करोड़ रुपये का QIP और डिविडेंड की योजना बना रहा है"
 date:            2026-06-24T07:01:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

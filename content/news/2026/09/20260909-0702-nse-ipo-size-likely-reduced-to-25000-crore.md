@@ -3,7 +3,7 @@
 title:           "NSE IPO size likely reduced to ₹25,000 crore"
 title_hi:        "NSE का IPO साइज घटकर ₹25,000 करोड़ होने की संभावना"
 date:            2026-09-09T07:02:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

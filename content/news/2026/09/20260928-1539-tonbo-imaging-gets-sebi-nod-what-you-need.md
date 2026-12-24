@@ -3,7 +3,7 @@
 title:           "Tonbo Imaging gets SEBI nod: What you need to know about the IPO"
 title_hi:        "Tonbo Imaging को SEBI की मंजूरी: IPO के बारे में जानें जरूरी बातें"
 date:            2026-09-28T15:39:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

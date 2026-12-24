@@ -3,7 +3,7 @@
 title:           "Sonaselection India IPO: Subscription opens September 17 at Rs 94-99"
 title_hi:        "Sonaselection India IPO: 17 सितंबर से Rs 94-99 के भाव पर निवेश का मौका"
 date:            2026-09-10T17:52:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

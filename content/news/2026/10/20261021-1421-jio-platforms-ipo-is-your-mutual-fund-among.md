@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO: Is your mutual fund among the top investors?"
 title_hi:        "Jio Platforms IPO: क्या आपका mutual fund इसके प्रमुख निवेशकों में शामिल है?"
 date:            2026-10-21T14:21:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

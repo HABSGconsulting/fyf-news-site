@@ -3,7 +3,7 @@
 title:           "Fusion Klassroom SME IPO opens Friday: Rs 39 crore issue details"
 title_hi:        "Fusion Klassroom का SME IPO शुक्रवार को खुलेगा: 39 करोड़ रुपये का इश्यू"
 date:            2026-07-30T22:37:25+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

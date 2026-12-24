@@ -3,7 +3,7 @@
 title:           "IPO rush: 9 companies to launch issues this week"
 title_hi:        "IPO की धूम: इस हफ्ते 9 कंपनियां ला रही हैं अपना इश्यू"
 date:            2026-07-26T13:27:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

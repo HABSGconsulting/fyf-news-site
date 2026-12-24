@@ -3,7 +3,7 @@
 title:           "ARCIL IPO gains momentum with Rs 220 crore anchor investment"
 title_hi:        "ARCIL IPO: 220 करोड़ रुपये के एंकर राउंड के साथ IPO को मिली गति"
 date:            2026-09-09T00:27:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

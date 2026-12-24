@@ -3,7 +3,7 @@
 title:           "Prasol Chemicals secures Rs 150 crore from anchor investors before IPO"
 title_hi:        "Prasol Chemicals ने IPO से पहले एंकर निवेशकों से 150 करोड़ रुपये जुटाए"
 date:            2026-09-07T23:52:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

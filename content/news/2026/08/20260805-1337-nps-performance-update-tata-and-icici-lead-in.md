@@ -3,7 +3,7 @@
 title:           "NPS performance update: Tata and ICICI lead in equity returns"
 title_hi:        "NPS प्रदर्शन अपडेट: इक्विटी रिटर्न में टाटा और ICICI सबसे आगे"
 date:            2026-08-05T13:37:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

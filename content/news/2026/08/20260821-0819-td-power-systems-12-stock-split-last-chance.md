@@ -3,7 +3,7 @@
 title:           "TD Power Systems 1:2 stock split: Last chance to buy today"
 title_hi:        "TD Power Systems 1:2 stock split: आज खरीदारी का आखिरी मौका"
 date:            2026-08-21T08:19:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

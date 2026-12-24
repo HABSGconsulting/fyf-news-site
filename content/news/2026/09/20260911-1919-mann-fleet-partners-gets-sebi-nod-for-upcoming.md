@@ -3,7 +3,7 @@
 title:           "Mann Fleet Partners gets SEBI nod for upcoming IPO"
 title_hi:        "Mann Fleet Partners को आगामी IPO के लिए SEBI की मंजूरी मिली"
 date:            2026-09-11T19:19:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

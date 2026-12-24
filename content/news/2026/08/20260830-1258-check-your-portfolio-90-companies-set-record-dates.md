@@ -3,7 +3,7 @@
 title:           "Check your portfolio: 90 companies set record dates for dividends and bonuses"
 title_hi:        "अपने पोर्टफोलियो की जांच करें: 90 कंपनियां डिविडेंड और बोनस के लिए रिकॉर्ड डेट तय कर रही हैं"
 date:            2026-08-30T12:58:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

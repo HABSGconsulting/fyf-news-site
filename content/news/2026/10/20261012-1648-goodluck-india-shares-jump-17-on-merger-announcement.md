@@ -3,7 +3,7 @@
 title:           "Goodluck India shares jump 17% on merger announcement"
 title_hi:        "मर्जर की खबर से Goodluck India के शेयरों में 17% की उछाल"
 date:            2026-10-12T16:48:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

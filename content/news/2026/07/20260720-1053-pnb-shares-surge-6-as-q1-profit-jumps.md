@@ -3,7 +3,7 @@
 title:           "PNB shares surge 6% as Q1 profit jumps 214%"
 title_hi:        "PNB के शेयरों में 6% की उछाल, Q1 मुनाफा 214% बढ़ा"
 date:            2026-07-20T10:53:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

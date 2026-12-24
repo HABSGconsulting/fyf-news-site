@@ -3,7 +3,7 @@
 title:           "Vedanta demerged entities see mixed Q1 results; shares fall up to 8%"
 title_hi:        "Vedanta की अलग हुई इकाइयों के Q1 नतीजे मिले-जुले, शेयर 8% तक गिरे"
 date:            2026-07-06T11:40:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

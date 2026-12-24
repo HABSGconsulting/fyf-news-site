@@ -3,7 +3,7 @@
 title:           "Last chance: Buy Fredun Pharma today for 2:1 bonus shares"
 title_hi:        "अंतिम मौका: 2:1 बोनस शेयर के लिए आज ही खरीदें फ्रेडुन फार्मा"
 date:            2026-07-15T11:27:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Adani Enterprises upsizes QIP to Rs 15,000 crore amid strong demand"
 title_hi:        "मजबूत मांग के बीच Adani Enterprises ने QIP का आकार बढ़ाकर 15,000 करोड़ रुपये किया"
 date:            2026-07-03T11:06:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

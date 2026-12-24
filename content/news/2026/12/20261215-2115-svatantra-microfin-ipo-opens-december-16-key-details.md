@@ -3,7 +3,7 @@
 title:           "Svatantra Microfin IPO opens December 16: Key details for investors"
 title_hi:        "Svatantra Microfin IPO 16 दिसंबर से: निवेशकों के लिए जरूरी जानकारी"
 date:            2026-12-15T21:15:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

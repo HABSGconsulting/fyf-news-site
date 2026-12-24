@@ -3,7 +3,7 @@
 title:           "NSE IPO pricing: Are your unlisted shares facing potential losses?"
 title_hi:        "NSE IPO प्राइसिंग: क्या आपके अनलिस्टेड शेयर्स को नुकसान हो सकता है?"
 date:            2026-09-09T17:58:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "watch"

@@ -3,7 +3,7 @@
 title:           "LIC OFS sees strong retail interest with 1.82x subscription"
 title_hi:        "LIC OFS को मिला शानदार रिस्पॉन्स, 1.82 गुना सब्सक्राइब हुआ"
 date:            2026-08-05T17:15:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

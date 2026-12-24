@@ -3,7 +3,7 @@
 title:           "Muthoot Fincorp gears up for a ₹3,000-crore IPO"
 title_hi:        "Muthoot Fincorp ₹3,000-करोड़ के IPO की तैयारी में"
 date:            2026-08-12T06:12:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

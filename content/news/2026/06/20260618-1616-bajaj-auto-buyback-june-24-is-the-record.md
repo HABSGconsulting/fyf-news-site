@@ -3,7 +3,7 @@
 title:           "Bajaj Auto buyback: June 24 is the record date for shareholders"
 title_hi:        "Bajaj Auto बायबैक: शेयरधारकों के लिए 24 जून रिकॉर्ड डेट तय"
 date:            2026-06-18T16:16:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

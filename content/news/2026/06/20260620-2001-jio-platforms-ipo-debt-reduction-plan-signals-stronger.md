@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO: Debt reduction plan signals stronger future growth"
 title_hi:        "Jio Platforms IPO: कर्ज कम करने की योजना से भविष्य की विकास दर मजबूत"
 date:            2026-06-20T20:01:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

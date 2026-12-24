@@ -3,7 +3,7 @@
 title:           "Acko plans D-Street debut: What you need to know about the IPO"
 title_hi:        "Acko की बाजार में एंट्री: IPO के बारे में ये 5 बातें जानें"
 date:            2026-12-22T16:15:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

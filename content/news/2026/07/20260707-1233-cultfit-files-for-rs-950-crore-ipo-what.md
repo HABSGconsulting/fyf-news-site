@@ -3,7 +3,7 @@
 title:           "Cult.fit files for Rs 950 crore IPO: What you should know"
 title_hi:        "Cult.fit का 950 करोड़ रुपये का IPO: निवेशकों के लिए जरूरी जानकारी"
 date:            2026-07-07T12:33:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

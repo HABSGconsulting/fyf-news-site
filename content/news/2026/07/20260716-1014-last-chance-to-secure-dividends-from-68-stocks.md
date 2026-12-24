@@ -3,7 +3,7 @@
 title:           "Last chance to secure dividends from 68 stocks including HCL Tech"
 title_hi:        "HCL Tech और MRF सहित 68 शेयरों से डिविडेंड पाने का आज आखिरी मौका"
 date:            2026-07-16T10:14:29+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

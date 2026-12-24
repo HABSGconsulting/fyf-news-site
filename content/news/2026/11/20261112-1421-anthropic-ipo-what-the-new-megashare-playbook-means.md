@@ -3,7 +3,7 @@
 title:           "Anthropic IPO: What the new mega-share playbook means for global markets"
 title_hi:        "Anthropic IPO: ग्लोबल मार्केट के लिए नए मेगा-शेयर प्लेबुक का क्या मतलब है"
 date:            2026-11-12T14:21:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

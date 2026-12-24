@@ -3,7 +3,7 @@
 title:           "Four companies debut on stock exchanges after raising ₹4,690 crore"
 title_hi:        "4,690 करोड़ रुपये जुटाने के बाद चार कंपनियाँ शेयर बाजार में उतरीं"
 date:            2026-12-24T09:12:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Performance"

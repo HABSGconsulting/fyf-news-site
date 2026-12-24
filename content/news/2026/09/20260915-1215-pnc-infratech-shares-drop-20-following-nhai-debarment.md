@@ -3,7 +3,7 @@
 title:           "PNC Infratech shares drop 20% following NHAI debarment news"
 title_hi:        "NHAI द्वारा प्रतिबंधित होने के बाद PNC Infratech के शेयर 20% गिरे"
 date:            2026-09-15T12:15:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

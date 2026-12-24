@@ -3,7 +3,7 @@
 title:           "Jio IPO to target Rs 30,213 crore for debt-free goal"
 title_hi:        "Jio IPO का लक्ष्य 30,213 करोड़ रुपये जुटाकर कर्ज मुक्त होना"
 date:            2026-10-15T19:55:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

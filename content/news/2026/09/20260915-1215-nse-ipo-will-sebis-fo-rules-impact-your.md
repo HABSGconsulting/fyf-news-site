@@ -3,7 +3,7 @@
 title:           "NSE IPO: Will Sebi's F&O rules impact your investment?"
 title_hi:        "NSE IPO: क्या Sebi के F&O नियम आपके निवेश को प्रभावित करेंगे?"
 date:            2026-09-15T12:15:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "watch"

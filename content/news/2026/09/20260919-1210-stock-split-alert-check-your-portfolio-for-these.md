@@ -3,7 +3,7 @@
 title:           "Stock split alert: Check your portfolio for these three upcoming splits"
 title_hi:        "स्टॉक स्प्लिट अलर्ट: इन तीन कंपनियों के शेयरों में होने वाला है विभाजन"
 date:            2026-09-19T12:10:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

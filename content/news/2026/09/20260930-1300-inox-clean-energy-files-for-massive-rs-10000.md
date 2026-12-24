@@ -3,7 +3,7 @@
 title:           "Inox Clean Energy files for massive Rs 10,000 crore IPO"
 title_hi:        "Inox Clean Energy ने 10,000 करोड़ रुपये के बड़े IPO के लिए DRHP दाखिल किया"
 date:            2026-09-30T13:00:39+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

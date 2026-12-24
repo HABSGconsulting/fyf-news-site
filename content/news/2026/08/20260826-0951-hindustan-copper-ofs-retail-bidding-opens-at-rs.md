@@ -3,7 +3,7 @@
 title:           "Hindustan Copper OFS: Retail bidding opens at Rs 514 floor price"
 title_hi:        "Hindustan Copper OFS: रिटेल निवेशकों के लिए 514 रुपये के फ्लोर प्राइस पर बोली शुरू"
 date:            2026-08-26T09:51:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

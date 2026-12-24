@@ -3,7 +3,7 @@
 title:           "NSE's Rs 30,000 crore IPO: What it means for market participants"
 title_hi:        "NSE का ₹30,000 करोड़ का IPO: मार्केट पार्टिसिपेंट्स के लिए इसके मायने"
 date:            2026-06-20T20:01:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "neutral"

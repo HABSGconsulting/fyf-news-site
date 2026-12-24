@@ -3,7 +3,7 @@
 title:           "Skytech Infinite IPO: Rs 22.68 crore SME issue opens August 14"
 title_hi:        "Skytech Infinite IPO: 22.68 करोड़ रुपये का SME इश्यू 14 अगस्त को खुलेगा"
 date:            2026-08-11T22:02:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

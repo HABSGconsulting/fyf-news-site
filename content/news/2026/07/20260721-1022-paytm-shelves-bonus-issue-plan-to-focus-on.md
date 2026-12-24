@@ -3,7 +3,7 @@
 title:           "Paytm shelves bonus issue plan to focus on profitability"
 title_hi:        "Paytm ने बोनस इश्यू का प्लान रद्द किया, अब मुनाफे पर रहेगा फोकस"
 date:            2026-07-21T10:22:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

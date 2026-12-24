@@ -3,7 +3,7 @@
 title:           "Lenskart shares dip 3% following large-scale block deal"
 title_hi:        "ब्लॉक डील के बाद Lenskart के शेयरों में 3% की गिरावट"
 date:            2026-09-21T12:43:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

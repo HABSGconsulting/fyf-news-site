@@ -3,7 +3,7 @@
 title:           "Arcil IPO: Price band set at Rs 132-139; opens September 9"
 title_hi:        "Arcil IPO: प्राइस बैंड 132-139 रुपये तय; 9 सितंबर से खुलेगा"
 date:            2026-09-03T12:00:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

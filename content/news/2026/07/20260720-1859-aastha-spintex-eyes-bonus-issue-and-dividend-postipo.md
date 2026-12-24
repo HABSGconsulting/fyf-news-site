@@ -3,7 +3,7 @@
 title:           "Aastha Spintex eyes bonus issue and dividend post-IPO"
 title_hi:        "Aastha Spintex IPO के बाद बोनस और डिविडेंड पर विचार करेगी"
 date:            2026-07-20T18:59:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

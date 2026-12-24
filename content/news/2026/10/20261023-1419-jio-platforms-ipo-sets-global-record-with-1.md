@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO sets global record with 1 crore applications"
 title_hi:        "Jio Platforms IPO ने बनाया वैश्विक रिकॉर्ड, 1 करोड़ से अधिक आवेदन"
 date:            2026-10-23T14:19:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

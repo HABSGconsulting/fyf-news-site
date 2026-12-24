@@ -3,7 +3,7 @@
 title:           "Groww shares dip 3% following Rs 1,914 crore block deal"
 title_hi:        "Groww के शेयरों में 3% की गिरावट, 1,914 करोड़ रुपये का ब्लॉक डील"
 date:            2026-08-26T09:51:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

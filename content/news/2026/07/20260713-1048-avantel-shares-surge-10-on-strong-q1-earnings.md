@@ -3,7 +3,7 @@
 title:           "Avantel shares surge 10% on strong Q1 earnings growth"
 title_hi:        "Avantel के शेयरों में 10% की उछाल, Q1 में शानदार मुनाफा"
 date:            2026-07-13T10:48:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

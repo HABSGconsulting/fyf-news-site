@@ -3,7 +3,7 @@
 title:           "MRPL shares jump 11% on strong Q1 turnaround"
 title_hi:        "शानदार Q1 नतीजों के बाद MRPL के शेयर 11% उछले"
 date:            2026-07-16T11:32:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"
