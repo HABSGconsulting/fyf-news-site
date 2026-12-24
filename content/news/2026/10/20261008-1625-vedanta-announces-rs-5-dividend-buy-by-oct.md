@@ -3,7 +3,7 @@
 title:           "Vedanta announces Rs 5 dividend; buy by Oct 13 to qualify"
 title_hi:        "Vedanta ने 5 रुपये डिविडेंड की घोषणा की; पात्र होने के लिए 13 अक्टूबर तक खरीदें"
 date:            2026-10-08T16:25:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

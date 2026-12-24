@@ -3,7 +3,7 @@
 title:           "Two companies fix record dates for bonus and rights issues"
 title_hi:        "दो कंपनियों ने बोनस और राइट्स इश्यू की रिकॉर्ड तिथि तय की"
 date:            2026-12-24T16:24:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"

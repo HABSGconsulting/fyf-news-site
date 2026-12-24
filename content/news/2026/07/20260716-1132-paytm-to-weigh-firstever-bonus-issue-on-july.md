@@ -3,7 +3,7 @@
 title:           "Paytm to weigh first-ever bonus issue on July 20"
 title_hi:        "Paytm 20 जुलाई को पहली बार बोनस शेयर पर करेगा विचार"
 date:            2026-07-16T11:32:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

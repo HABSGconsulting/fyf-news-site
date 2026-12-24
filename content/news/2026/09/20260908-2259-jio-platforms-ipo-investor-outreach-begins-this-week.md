@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO: Investor outreach begins this week"
 title_hi:        "Jio Platforms IPO: इस हफ्ते शुरू होगी निवेशकों के साथ बातचीत"
 date:            2026-09-08T22:59:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "ESDS Software IPO opens August 28; price band set at Rs 408-429"
 title_hi:        "ESDS Software का IPO 28 अगस्त से खुलेगा; प्राइस बैंड 408-429 रुपये तय"
 date:            2026-08-25T11:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

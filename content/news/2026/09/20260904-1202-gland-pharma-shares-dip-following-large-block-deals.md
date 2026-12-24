@@ -3,7 +3,7 @@
 title:           "Gland Pharma shares dip following large block deals"
 title_hi:        "बड़े ब्लॉक डील के बाद Gland Pharma के शेयरों में गिरावट"
 date:            2026-09-04T12:02:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

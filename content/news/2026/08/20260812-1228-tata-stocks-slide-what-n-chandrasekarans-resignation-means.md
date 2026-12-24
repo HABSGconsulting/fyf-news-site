@@ -3,7 +3,7 @@
 title:           "Tata stocks slide: What N Chandrasekaran's resignation means for your portfolio"
 title_hi:        "Tata स्टॉक्स में गिरावट: N Chandrasekaran के इस्तीफे का आपके पोर्टफोलियो पर असर"
 date:            2026-08-12T12:28:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

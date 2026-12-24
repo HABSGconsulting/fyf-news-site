@@ -3,7 +3,7 @@
 title:           "Sri Lotus Developers OFS: Opportunity to buy shares at a discount"
 title_hi:        "Sri Lotus Developers OFS: डिस्काउंट पर शेयर खरीदने का मौका"
 date:            2026-11-02T22:56:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

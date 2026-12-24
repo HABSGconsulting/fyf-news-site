@@ -3,7 +3,7 @@
 title:           "Piramal Finance posts 67% profit jump; shares rise 4%"
 title_hi:        "Piramal Finance का मुनाफा 67% बढ़ा, शेयर में 4% की तेजी"
 date:            2026-10-21T14:21:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

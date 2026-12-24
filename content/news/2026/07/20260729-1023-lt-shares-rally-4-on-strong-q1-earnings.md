@@ -3,7 +3,7 @@
 title:           "L&T shares rally 4% on strong Q1 earnings growth"
 title_hi:        "L&T के शेयरों में 4% की तेजी, शानदार Q1 नतीजे"
 date:            2026-07-29T10:23:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "NSE eyes Rs 5.26 lakh crore valuation for upcoming IPO"
 title_hi:        "NSE के आगामी IPO के लिए ₹5.26 लाख करोड़ के वैल्यूएशन का लक्ष्य"
 date:            2026-08-18T13:37:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "12 IPOs hitting the market this week: What you need to know"
 title_hi:        "इस हफ्ते 12 IPO आ रहे हैं: निवेश से पहले ये बातें जानें"
 date:            2026-12-14T11:23:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

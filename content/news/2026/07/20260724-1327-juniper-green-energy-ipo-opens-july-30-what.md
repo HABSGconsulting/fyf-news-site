@@ -3,7 +3,7 @@
 title:           "Juniper Green Energy IPO opens July 30: What you need to know"
 title_hi:        "Juniper Green Energy का IPO 30 जुलाई से खुलेगा: जानें पूरी जानकारी"
 date:            2026-07-24T13:27:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

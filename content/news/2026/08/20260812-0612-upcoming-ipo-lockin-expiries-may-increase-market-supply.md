@@ -3,7 +3,7 @@
 title:           "Upcoming IPO lock-in expiries may increase market supply"
 title_hi:        "IPO लॉक-इन अवधि समाप्त होने से बाजार में शेयरों की आपूर्ति बढ़ सकती है"
 date:            2026-08-12T06:12:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "watch"

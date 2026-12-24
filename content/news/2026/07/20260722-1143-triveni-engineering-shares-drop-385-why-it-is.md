@@ -3,7 +3,7 @@
 title:           "Triveni Engineering shares drop 38.5%: Why it is not a loss"
 title_hi:        "Triveni Engineering के शेयर 38.5% गिरे: यह नुकसान क्यों नहीं है"
 date:            2026-07-22T11:43:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

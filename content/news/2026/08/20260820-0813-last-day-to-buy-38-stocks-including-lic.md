@@ -3,7 +3,7 @@
 title:           "Last day to buy 38 stocks including LIC Housing for dividends"
 title_hi:        "LIC Housing सहित 38 शेयरों पर डिविडेंड पाने का आज आखिरी मौका"
 date:            2026-08-20T08:13:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

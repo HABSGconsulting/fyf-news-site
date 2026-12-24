@@ -3,7 +3,7 @@
 title:           "Last chance: Buy LIC shares today for Rs 10 dividend"
 title_hi:        "अंतिम मौका: 10 रुपये के डिविडेंड के लिए आज ही खरीदें LIC के शेयर"
 date:            2026-06-24T11:21:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

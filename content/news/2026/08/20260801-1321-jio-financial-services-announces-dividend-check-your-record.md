@@ -3,7 +3,7 @@
 title:           "Jio Financial Services announces dividend: Check your record date status"
 title_hi:        "Jio Financial Services ने डिविडेंड की घोषणा की: अपनी रिकॉर्ड डेट चेक करें"
 date:            2026-08-01T13:21:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

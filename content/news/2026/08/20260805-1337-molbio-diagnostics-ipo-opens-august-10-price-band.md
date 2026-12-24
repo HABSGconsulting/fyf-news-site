@@ -3,7 +3,7 @@
 title:           "Molbio Diagnostics IPO opens August 10; price band Rs 768-807"
 title_hi:        "Molbio Diagnostics का IPO 10 अगस्त से; प्राइस बैंड 768-807 रुपये"
 date:            2026-08-05T13:37:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

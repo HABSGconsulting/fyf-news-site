@@ -3,7 +3,7 @@
 title:           "MakeMyTrip India gets SEBI nod for upcoming IPO"
 title_hi:        "MakeMyTrip India को IPO लाने के लिए SEBI से मिली मंजूरी"
 date:            2026-11-09T14:11:14+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

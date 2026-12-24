@@ -3,7 +3,7 @@
 title:           "NSE IPO draws strong interest with Rs 6,746 crore anchor book"
 title_hi:        "NSE IPO को मिला शानदार रिस्पॉन्स, एंकर बुक से जुटाए 6,746 करोड़ रुपये"
 date:            2026-09-17T07:12:22+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

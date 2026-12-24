@@ -3,7 +3,7 @@
 title:           "Pernia's Pop-Up Shop eyes Rs 660 crore IPO by August-end"
 title_hi:        "Pernia's Pop-Up Shop अगस्त के अंत तक ला सकता है 660 करोड़ का IPO"
 date:            2026-08-14T21:59:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

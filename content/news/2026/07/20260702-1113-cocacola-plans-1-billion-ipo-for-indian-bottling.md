@@ -3,7 +3,7 @@
 title:           "Coca-Cola plans $1 billion IPO for Indian bottling arm"
 title_hi:        "Coca-Cola अपनी भारतीय बॉटलिंग इकाई के लिए $1 बिलियन का IPO ला सकती है"
 date:            2026-07-02T11:13:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

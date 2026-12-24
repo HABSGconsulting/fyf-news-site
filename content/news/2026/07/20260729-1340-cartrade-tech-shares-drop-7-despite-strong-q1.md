@@ -3,7 +3,7 @@
 title:           "CarTrade Tech shares drop 7% despite strong Q1 profit growth"
 title_hi:        "CarTrade Tech के मुनाफे में 19% की बढ़त के बावजूद शेयर 7% गिरे"
 date:            2026-07-29T13:40:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

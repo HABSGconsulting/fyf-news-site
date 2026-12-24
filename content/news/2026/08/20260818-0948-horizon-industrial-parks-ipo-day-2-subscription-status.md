@@ -3,7 +3,7 @@
 title:           "Horizon Industrial Parks IPO: Day 2 subscription status and key details"
 title_hi:        "Horizon Industrial Parks IPO: दूसरे दिन का सब्सक्रिप्शन स्टेटस और मुख्य विवरण"
 date:            2026-08-18T09:48:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

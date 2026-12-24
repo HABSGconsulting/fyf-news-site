@@ -3,7 +3,7 @@
 title:           "Rs 24,500 crore IPO rush: What you need to know this week"
 title_hi:        "24,500 करोड़ रुपये का IPO रश: इस हफ्ते आपको क्या जानना चाहिए"
 date:            2026-09-14T07:11:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

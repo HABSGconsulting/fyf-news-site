@@ -3,7 +3,7 @@
 title:           "Varun Beverages shares drop 4% as packaging costs hit margins"
 title_hi:        "पैकेजिंग लागत के कारण Varun Beverages के शेयरों में 4% की गिरावट"
 date:            2026-10-30T15:56:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "watch"

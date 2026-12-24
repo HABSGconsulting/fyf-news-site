@@ -3,7 +3,7 @@
 title:           "Welspun Corp shares dip as promoter and CEO sell stake"
 title_hi:        "Welspun Corp के शेयरों में गिरावट, प्रमोटर और CEO ने हिस्सेदारी बेची"
 date:            2026-08-26T13:53:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

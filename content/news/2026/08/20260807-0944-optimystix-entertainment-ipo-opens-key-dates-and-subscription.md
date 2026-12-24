@@ -3,7 +3,7 @@
 title:           "Optimystix Entertainment IPO opens: Key dates and subscription details"
 title_hi:        "Optimystix Entertainment IPO खुला: महत्वपूर्ण तारीखें और सब्सक्रिप्शन विवरण"
 date:            2026-08-07T09:44:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Thangamayil Jewellery stock tanks 10% despite 86% profit surge"
 title_hi:        "Thangamayil Jewellery का मुनाफा 86% बढ़ा, फिर भी शेयर 10% लुढ़के"
 date:            2026-07-29T13:40:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "SEBI bans Trafiksol ITS for misleading IPO disclosures"
 title_hi:        "SEBI ने Trafiksol ITS पर लगाया बैन, IPO में दी थी गलत जानकारी"
 date:            2026-08-28T23:12:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

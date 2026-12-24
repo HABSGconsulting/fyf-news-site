@@ -3,7 +3,7 @@
 title:           "Mold-Tek Packaging announces 1:1 bonus issue and Rs 3 dividend"
 title_hi:        "Mold-Tek Packaging ने 1:1 बोनस इश्यू और 3 रुपये डिविडेंड की घोषणा की"
 date:            2026-08-26T15:48:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

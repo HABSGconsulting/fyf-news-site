@@ -3,7 +3,7 @@
 title:           "Silverstorm Parks IPO is now open: Key details for your bid"
 title_hi:        "Silverstorm Parks का IPO खुला: बोली लगाने के लिए जरूरी जानकारी"
 date:            2026-07-24T15:29:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

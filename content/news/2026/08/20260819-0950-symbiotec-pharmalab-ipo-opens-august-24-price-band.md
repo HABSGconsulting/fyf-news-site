@@ -3,7 +3,7 @@
 title:           "Symbiotec Pharmalab IPO opens August 24; price band set at ₹938-988"
 title_hi:        "Symbiotec Pharmalab का IPO 24 अगस्त से खुलेगा, प्राइस बैंड ₹938-988 तय"
 date:            2026-08-19T09:50:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

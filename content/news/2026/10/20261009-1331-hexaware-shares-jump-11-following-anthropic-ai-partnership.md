@@ -3,7 +3,7 @@
 title:           "Hexaware shares jump 11% following Anthropic AI partnership"
 title_hi:        "Anthropic AI के साथ साझेदारी के बाद Hexaware के शेयरों में 11% की उछाल"
 date:            2026-10-09T13:31:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

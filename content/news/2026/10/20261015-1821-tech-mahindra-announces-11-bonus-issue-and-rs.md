@@ -3,7 +3,7 @@
 title:           "Tech Mahindra announces 1:1 bonus issue and Rs 15 dividend"
 title_hi:        "Tech Mahindra ने 1:1 बोनस इश्यू और 15 रुपये डिविडेंड की घोषणा की"
 date:            2026-10-15T18:21:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

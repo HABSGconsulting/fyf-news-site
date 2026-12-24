@@ -3,7 +3,7 @@
 title:           "Manipal Health plans $1-billion IPO: What you need to know"
 title_hi:        "Manipal Health का $1-billion का IPO जल्द: जानें पूरी जानकारी"
 date:            2026-07-24T06:38:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

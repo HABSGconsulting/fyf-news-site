@@ -3,7 +3,7 @@
 title:           "Boost your Jio IPO bid with up to 60% funding"
 title_hi:        "Jio IPO में 60% तक फंडिंग के साथ अपनी बोली बढ़ाएं"
 date:            2026-10-22T16:08:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

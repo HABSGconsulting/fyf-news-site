@@ -3,7 +3,7 @@
 title:           "Oracle shares hit 52-week low amid credit downgrade concerns"
 title_hi:        "क्रेडिट डाउनग्रेड की चिंताओं के बीच Oracle के शेयर 52-हफ्ते के निचले स्तर पर"
 date:            2026-07-21T13:27:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

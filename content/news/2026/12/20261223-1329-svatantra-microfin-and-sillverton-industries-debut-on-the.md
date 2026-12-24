@@ -3,7 +3,7 @@
 title:           "Svatantra Microfin and Sillverton Industries debut on the stock market"
 title_hi:        "Svatantra Microfin और Sillverton Industries की शेयर बाजार में शुरुआत"
 date:            2026-12-23T13:29:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Performance"

@@ -3,7 +3,7 @@
 title:           "IRCTC to consider interim dividend; record date set for January"
 title_hi:        "IRCTC अंतरिम लाभांश पर विचार करेगा; रिकॉर्ड तिथि जनवरी में तय"
 date:            2026-12-24T13:24:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"

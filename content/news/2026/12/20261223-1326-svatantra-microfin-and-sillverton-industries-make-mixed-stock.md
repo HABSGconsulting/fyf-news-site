@@ -3,7 +3,7 @@
 title:           "Svatantra Microfin and Sillverton Industries make mixed stock market debuts"
 title_hi:        "Svatantra Microfin और Sillverton Industries की शेयर बाजार में मिली-जुली शुरुआत"
 date:            2026-12-23T13:26:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Performance"

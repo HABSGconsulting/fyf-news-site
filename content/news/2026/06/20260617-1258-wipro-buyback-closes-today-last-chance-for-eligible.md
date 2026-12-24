@@ -3,7 +3,7 @@
 title:           "Wipro buyback closes today: Last chance for eligible shareholders"
 title_hi:        "Wipro का बायबैक आज बंद: पात्र शेयरधारकों के लिए आखिरी मौका"
 date:            2026-06-17T12:58:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

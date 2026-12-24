@@ -3,7 +3,7 @@
 title:           "SIS shares jump 12% on buyback news; what should you do?"
 title_hi:        "Buyback की खबर पर SIS के शेयर 12% उछले; अब आपको क्या करना चाहिए?"
 date:            2026-06-24T12:32:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

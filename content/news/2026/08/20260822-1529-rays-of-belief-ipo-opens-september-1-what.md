@@ -3,7 +3,7 @@
 title:           "Rays of Belief IPO opens September 1: What you need to know"
 title_hi:        "Rays of Belief का IPO 1 सितंबर को खुलेगा: जानें जरूरी बातें"
 date:            2026-08-22T15:29:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

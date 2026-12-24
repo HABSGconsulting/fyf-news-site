@@ -3,7 +3,7 @@
 title:           "FIIs trim stakes in 12 stocks; prices drop up to 27%"
 title_hi:        "FIIs ने 12 शेयरों में हिस्सेदारी घटाई; कीमतें 27% तक गिरीं"
 date:            2026-10-12T16:48:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "negative"

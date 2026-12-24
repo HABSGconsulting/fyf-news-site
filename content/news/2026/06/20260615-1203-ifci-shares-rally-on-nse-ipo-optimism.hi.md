@@ -1,7 +1,7 @@
 ---
 title: "NSE IPO की उम्मीद से IFCI के शेयरों में तेजी"
 date: 2026-06-15T12:03:42+05:30
-draft: false
+draft: true
 language: hi
 category: "Sectoral"
 sentiment: "positive"

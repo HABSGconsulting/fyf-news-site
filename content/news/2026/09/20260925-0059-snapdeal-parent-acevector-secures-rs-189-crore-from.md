@@ -3,7 +3,7 @@
 title:           "Snapdeal parent AceVector secures Rs 189 crore from anchor investors"
 title_hi:        "Snapdeal की पैरेंट कंपनी AceVector ने एंकर निवेशकों से 189 करोड़ जुटाए"
 date:            2026-09-25T00:59:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

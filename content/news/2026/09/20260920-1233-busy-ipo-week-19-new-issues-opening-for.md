@@ -3,7 +3,7 @@
 title:           "Busy IPO week: 19 new issues opening for subscription"
 title_hi:        "IPO की धूम: इस हफ्ते 19 नए इश्यू सब्सक्रिप्शन के लिए खुलेंगे"
 date:            2026-09-20T12:33:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

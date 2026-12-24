@@ -3,7 +3,7 @@
 title:           "IPO activity heats up: 5 companies to raise Rs 5,499 crore"
 title_hi:        "IPO की धूम: 5 कंपनियां जुटाएंगी 5,499 करोड़ रुपये"
 date:            2026-08-15T15:28:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Lumino Industries IPO opens August 27; anchor book raises Rs 207 crore"
 title_hi:        "Lumino Industries का IPO 27 अगस्त से खुलेगा; एंकर निवेशकों से 207 करोड़ जुटाए"
 date:            2026-08-26T03:30:55+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Juniper Green Energy IPO: Minimum investment details and subscription guide"
 title_hi:        "Juniper Green Energy IPO: न्यूनतम निवेश और सब्सक्रिप्शन गाइड"
 date:            2026-07-30T10:11:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

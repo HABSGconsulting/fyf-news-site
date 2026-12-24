@@ -3,7 +3,7 @@
 title:           "Hindustan Zinc shares dip as government allows large silver imports"
 title_hi:        "सरकार द्वारा चांदी के भारी आयात की अनुमति के बाद Hindustan Zinc के शेयर गिरे"
 date:            2026-10-23T12:02:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

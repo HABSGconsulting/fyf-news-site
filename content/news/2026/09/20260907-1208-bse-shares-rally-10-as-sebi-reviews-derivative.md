@@ -3,7 +3,7 @@
 title:           "BSE shares rally 10% as SEBI reviews derivative settlement rules"
 title_hi:        "SEBI के डेरिवेटिव नियमों की समीक्षा से BSE के शेयरों में 10% की तेजी"
 date:            2026-09-07T12:08:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

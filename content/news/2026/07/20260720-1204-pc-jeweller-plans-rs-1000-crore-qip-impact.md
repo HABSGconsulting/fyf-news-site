@@ -3,7 +3,7 @@
 title:           "PC Jeweller plans Rs 1,000 crore QIP: Impact on your shares"
 title_hi:        "PC Jeweller की 1,000 करोड़ रुपये की QIP योजना: आपके शेयरों पर असर"
 date:            2026-07-20T12:04:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

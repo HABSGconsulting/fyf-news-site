@@ -3,7 +3,7 @@
 title:           "NSE likely to revise IPO price range to Rs 1,700-1,785"
 title_hi:        "NSE IPO: प्राइस रेंज घटकर 1,700-1,785 रुपये होने की संभावना"
 date:            2026-09-09T00:27:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

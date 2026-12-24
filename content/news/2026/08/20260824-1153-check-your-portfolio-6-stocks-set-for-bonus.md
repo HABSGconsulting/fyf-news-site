@@ -3,7 +3,7 @@
 title:           "Check your portfolio: 6 stocks set for bonus or split this week"
 title_hi:        "अपना पोर्टफोलियो चेक करें: इस हफ्ते 6 शेयरों में बोनस या स्प्लिट"
 date:            2026-08-24T11:53:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

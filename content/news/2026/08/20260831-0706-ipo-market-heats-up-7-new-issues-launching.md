@@ -3,7 +3,7 @@
 title:           "IPO market heats up: 7 new issues launching this week"
 title_hi:        "IPO बाजार में हलचल: इस हफ्ते 7 नए इश्यू आ रहे हैं"
 date:            2026-08-31T07:06:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

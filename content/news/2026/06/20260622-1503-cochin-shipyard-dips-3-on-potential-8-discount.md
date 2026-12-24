@@ -3,7 +3,7 @@
 title:           "Cochin Shipyard dips 3% on potential 8% discount OFS news"
 title_hi:        "Cochin Shipyard के शेयर में 3% की गिरावट, OFS की चर्चा से दबाव"
 date:            2026-06-22T15:03:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "PB Fintech shares crash: Is the 42% drop a buying opportunity?"
 title_hi:        "PB Fintech के शेयरों में भारी गिरावट: क्या यह खरीदारी का मौका है?"
 date:            2026-09-29T13:01:47+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

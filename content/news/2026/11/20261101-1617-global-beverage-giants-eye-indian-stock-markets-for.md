@@ -3,7 +3,7 @@
 title:           "Global beverage giants eye Indian stock markets for major IPOs"
 title_hi:        "ग्लोबल बेवरेज कंपनियां भारत में IPO लाने की तैयारी में"
 date:            2026-11-01T16:17:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

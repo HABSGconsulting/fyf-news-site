@@ -3,7 +3,7 @@
 title:           "Steamhouse IPO opens September 9: Price band set at Rs 77–81"
 title_hi:        "Steamhouse IPO 9 सितंबर से खुलेगा: प्राइस बैंड 77–81 रुपये तय"
 date:            2026-09-07T12:08:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Hindustan Zinc dips as government considers new stake sale via OFS"
 title_hi:        "Hindustan Zinc में गिरावट, सरकार OFS के जरिए हिस्सेदारी बेचने पर कर रही विचार"
 date:            2026-08-25T15:40:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

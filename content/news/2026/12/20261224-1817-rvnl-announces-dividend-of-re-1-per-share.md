@@ -3,7 +3,7 @@
 title:           "RVNL announces dividend of Re 1 per share"
 title_hi:        "RVNL ने प्रति शेयर 1 रुपये लाभांश की घोषणा की"
 date:            2026-12-24T18:17:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"

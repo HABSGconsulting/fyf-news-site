@@ -3,7 +3,7 @@
 title:           "Jio Platforms IPO sees strong demand, subscribed 5.57 times"
 title_hi:        "Jio Platforms IPO में भारी मांग, 5.57 गुना सब्सक्राइब हुआ"
 date:            2026-10-23T07:28:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

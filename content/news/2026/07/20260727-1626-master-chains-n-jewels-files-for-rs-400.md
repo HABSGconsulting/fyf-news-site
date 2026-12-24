@@ -3,7 +3,7 @@
 title:           "Master Chains N Jewels files for Rs 400 crore IPO"
 title_hi:        "Master Chains N Jewels ने 400 करोड़ रुपये के IPO के लिए आवेदन किया"
 date:            2026-07-27T16:26:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

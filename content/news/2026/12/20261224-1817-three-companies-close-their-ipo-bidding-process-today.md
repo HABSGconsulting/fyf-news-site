@@ -3,7 +3,7 @@
 title:           "Three companies close their IPO bidding process today"
 title_hi:        "तीन कंपनियों के IPO के लिए आवेदन का आज अंतिम दिन"
 date:            2026-12-24T18:17:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Sectoral"

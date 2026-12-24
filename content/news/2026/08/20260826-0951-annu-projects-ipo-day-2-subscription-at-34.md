@@ -3,7 +3,7 @@
 title:           "Annu Projects IPO: Day 2 subscription at 34%"
 title_hi:        "Annu Projects IPO: दूसरे दिन 34% सब्सक्राइब हुआ"
 date:            2026-08-26T09:51:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

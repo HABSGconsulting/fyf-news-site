@@ -3,7 +3,7 @@
 title:           "HDFC Bank shares hit 52-week low amid new legal concerns"
 title_hi:        "कानूनी चिंताओं के बीच HDFC Bank के शेयर 52-हफ्ते के निचले स्तर पर"
 date:            2026-08-27T17:32:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

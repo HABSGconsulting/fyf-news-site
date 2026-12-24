@@ -3,7 +3,7 @@
 title:           "KPIT Tech shares tumble 17%: What should you do now?"
 title_hi:        "KPIT Tech के शेयरों में 17% की गिरावट: अब आपको क्या करना चाहिए?"
 date:            2026-07-01T13:27:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

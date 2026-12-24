@@ -3,7 +3,7 @@
 title:           "Paytm to announce first-ever bonus issue today alongside Q1 results"
 title_hi:        "Paytm आज Q1 नतीजों के साथ अपने पहले बोनस इश्यू की घोषणा करेगा"
 date:            2026-07-20T13:58:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

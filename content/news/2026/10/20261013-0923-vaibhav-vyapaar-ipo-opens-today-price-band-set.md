@@ -3,7 +3,7 @@
 title:           "Vaibhav Vyapaar IPO opens today: Price band set at Rs 51-54"
 title_hi:        "Vaibhav Vyapaar IPO आज खुला: प्राइस बैंड 51-54 रुपये तय"
 date:            2026-10-13T09:23:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

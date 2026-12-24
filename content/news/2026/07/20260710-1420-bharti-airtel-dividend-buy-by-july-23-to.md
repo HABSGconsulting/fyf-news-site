@@ -3,7 +3,7 @@
 title:           "Bharti Airtel dividend: Buy by July 23 to claim Rs 24/share"
 title_hi:        "Bharti Airtel डिविडेंड: 24 रुपये प्रति शेयर पाने के लिए 23 जुलाई तक खरीदें"
 date:            2026-07-10T14:20:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

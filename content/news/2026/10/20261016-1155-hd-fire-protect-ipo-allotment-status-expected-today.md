@@ -3,7 +3,7 @@
 title:           "HD Fire Protect IPO: Allotment status expected today"
 title_hi:        "HD Fire Protect IPO: अलॉटमेंट स्टेटस आज आने की उम्मीद"
 date:            2026-10-16T11:55:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

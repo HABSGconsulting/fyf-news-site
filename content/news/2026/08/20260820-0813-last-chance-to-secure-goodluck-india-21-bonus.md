@@ -3,7 +3,7 @@
 title:           "Last chance to secure Goodluck India 2:1 bonus shares today"
 title_hi:        "Goodluck India के 2:1 बोनस शेयर पाने का आज आखिरी मौका"
 date:            2026-08-20T08:13:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

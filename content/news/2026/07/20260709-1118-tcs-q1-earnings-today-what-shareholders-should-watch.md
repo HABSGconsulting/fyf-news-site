@@ -3,7 +3,7 @@
 title:           "TCS Q1 earnings today: What shareholders should watch for"
 title_hi:        "TCS के Q1 नतीजे आज: शेयरधारकों को किन बातों पर ध्यान देना चाहिए"
 date:            2026-07-09T11:18:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "watch"

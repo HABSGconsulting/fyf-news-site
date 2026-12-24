@@ -3,7 +3,7 @@
 title:           "IndiGo shares rise 2% as Q2 losses narrow; brokerages maintain 'Buy'"
 title_hi:        "IndiGo के शेयर 2% बढ़े, Q2 में घाटा कम हुआ; ब्रोकरेज ने 'Buy' रेटिंग बरकरार रखी"
 date:            2026-10-30T13:14:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

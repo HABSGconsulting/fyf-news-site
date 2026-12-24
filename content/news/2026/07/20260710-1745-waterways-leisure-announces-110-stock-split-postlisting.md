@@ -3,7 +3,7 @@
 title:           "Waterways Leisure announces 1:10 stock split post-listing"
 title_hi:        "Waterways Leisure ने लिस्टिंग के बाद 1:10 स्टॉक स्प्लिट की घोषणा की"
 date:            2026-07-10T17:45:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

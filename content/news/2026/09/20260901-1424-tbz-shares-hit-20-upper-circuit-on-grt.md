@@ -3,7 +3,7 @@
 title:           "TBZ shares hit 20% upper circuit on GRT open offer"
 title_hi:        "GRT के ओपन ऑफर के बाद TBZ के शेयर 20% ऊपर, अपर सर्किट लगा"
 date:            2026-09-01T14:24:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

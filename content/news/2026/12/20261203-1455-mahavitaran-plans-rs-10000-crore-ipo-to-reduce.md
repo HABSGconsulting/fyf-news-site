@@ -3,7 +3,7 @@
 title:           "Mahavitaran plans Rs 10,000 crore IPO to reduce debt burden"
 title_hi:        "Mahavitaran का 10,000 करोड़ रुपये का IPO, कर्ज कम करने की तैयारी"
 date:            2026-12-03T14:55:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

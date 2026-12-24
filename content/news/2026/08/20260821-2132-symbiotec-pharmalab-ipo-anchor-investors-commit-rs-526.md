@@ -3,7 +3,7 @@
 title:           "Symbiotec Pharmalab IPO: Anchor investors commit Rs 526 crore"
 title_hi:        "Symbiotec Pharmalab IPO: एंकर निवेशकों ने 526 करोड़ रुपये का निवेश किया"
 date:            2026-08-21T21:32:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

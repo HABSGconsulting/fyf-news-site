@@ -3,7 +3,7 @@
 title:           "Fintech firm Paramotor Digital Technology gets SEBI nod for IPO"
 title_hi:        "फिनटेक फर्म Paramotor Digital Technology को IPO के लिए SEBI की मंजूरी"
 date:            2026-08-27T17:32:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

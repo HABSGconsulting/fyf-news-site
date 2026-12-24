@@ -3,7 +3,7 @@
 title:           "Suzlon Energy shares dip 7% as Q1 profit misses expectations"
 title_hi:        "Suzlon Energy के शेयर 7% गिरे; Q1 मुनाफा उम्मीदों से कम"
 date:            2026-07-28T15:44:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

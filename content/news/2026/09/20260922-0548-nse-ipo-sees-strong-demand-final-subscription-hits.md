@@ -3,7 +3,7 @@
 title:           "NSE IPO sees strong demand, final subscription hits 5.71 times"
 title_hi:        "NSE IPO को मिला शानदार रिस्पॉन्स, 5.71 गुना सब्सक्राइब हुआ"
 date:            2026-09-22T05:48:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

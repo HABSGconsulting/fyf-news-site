@@ -3,7 +3,7 @@
 title:           "Thyrocare shares drop 8% following promoter stake sale"
 title_hi:        "प्रमोटर द्वारा हिस्सेदारी बेचने के बाद Thyrocare के शेयर 8% गिरे"
 date:            2026-08-13T14:24:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "negative"

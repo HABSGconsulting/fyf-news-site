@@ -3,7 +3,7 @@
 title:           "Purple Style Labs IPO opens August 31: Price band set at Rs 546-575"
 title_hi:        "Purple Style Labs IPO 31 अगस्त से: प्राइस बैंड 546-575 रुपये तय"
 date:            2026-08-26T11:34:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

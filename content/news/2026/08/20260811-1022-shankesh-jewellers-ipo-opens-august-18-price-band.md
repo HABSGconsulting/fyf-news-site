@@ -3,7 +3,7 @@
 title:           "Shankesh Jewellers IPO opens August 18; price band set at Rs 88-93"
 title_hi:        "Shankesh Jewellers का IPO 18 अगस्त से खुलेगा; प्राइस बैंड 88-93 रुपये तय"
 date:            2026-08-11T10:22:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

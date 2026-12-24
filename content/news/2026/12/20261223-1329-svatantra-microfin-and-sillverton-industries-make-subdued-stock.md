@@ -3,7 +3,7 @@
 title:           "Svatantra Microfin and Sillverton Industries make subdued stock market debuts"
 title_hi:        "स्वतंत्र माइक्रोफिन और सिल्verton इंडस्ट्रीज की शेयर बाजार में फीकी शुरुआत"
 date:            2026-12-23T13:29:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Macro"

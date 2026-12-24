@@ -3,7 +3,7 @@
 title:           "Pernod Ricard India eyes $1 billion IPO via confidential filing"
 title_hi:        "Pernod Ricard India की $1 बिलियन IPO लाने की तैयारी"
 date:            2026-12-21T08:10:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

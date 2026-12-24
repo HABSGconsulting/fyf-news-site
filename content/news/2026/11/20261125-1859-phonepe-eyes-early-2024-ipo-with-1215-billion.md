@@ -3,7 +3,7 @@
 title:           "PhonePe eyes early 2024 IPO with $12-15 billion valuation"
 title_hi:        "PhonePe की 2024 में IPO लाने की तैयारी, $12-15 बिलियन का मूल्यांकन"
 date:            2026-11-25T18:59:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "NSE IPO gets Sebi approval: What investors should watch"
 title_hi:        "NSE IPO को Sebi की मंजूरी: निवेशकों को क्या ध्यान रखना चाहिए"
 date:            2026-09-05T13:21:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

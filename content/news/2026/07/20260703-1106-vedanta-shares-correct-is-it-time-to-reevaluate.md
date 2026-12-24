@@ -3,7 +3,7 @@
 title:           "Vedanta shares correct: Is it time to re-evaluate your holdings?"
 title_hi:        "Vedanta के शेयरों में गिरावट: क्या अपनी होल्डिंग्स की समीक्षा का समय है?"
 date:            2026-07-03T11:06:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

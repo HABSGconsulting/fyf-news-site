@@ -3,7 +3,7 @@
 title:           "Deepa Jewellers IPO opens Sept 1: Price band set at Rs 168-177"
 title_hi:        "दीपा ज्वेलर्स का IPO 1 सितंबर को खुलेगा: प्राइस बैंड ₹168-177 तय"
 date:            2026-08-27T10:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

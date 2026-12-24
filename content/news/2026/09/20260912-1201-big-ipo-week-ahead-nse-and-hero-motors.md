@@ -3,7 +3,7 @@
 title:           "Big IPO week ahead: NSE and Hero Motors lead the pack"
 title_hi:        "अगले हफ्ते IPO की धूम: NSE और Hero Motors समेत 11 इश्यू"
 date:            2026-09-12T12:01:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

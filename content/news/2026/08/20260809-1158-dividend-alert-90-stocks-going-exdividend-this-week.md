@@ -3,7 +3,7 @@
 title:           "Dividend alert: 90 stocks going ex-dividend this week"
 title_hi:        "डिविडेंड अलर्ट: इस हफ्ते 90 स्टॉक्स एक्स-डिविडेंड हो रहे हैं"
 date:            2026-08-09T11:58:03+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

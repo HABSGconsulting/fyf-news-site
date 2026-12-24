@@ -3,7 +3,7 @@
 title:           "Four new SME IPOs opening October 30: What you need to know"
 title_hi:        "चार नए SME IPO 30 अक्टूबर से खुल रहे हैं: आपको क्या जानना चाहिए"
 date:            2026-10-30T13:14:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Inox Clean Energy eyes massive ₹10,000 crore IPO"
 title_hi:        "Inox Clean Energy ₹10,000 करोड़ के बड़े IPO की तैयारी में"
 date:            2026-09-25T07:24:46+05:30
-draft:           false
+draft:           true
 content_type:    "regulatory_draft"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Costco shares dip 4% despite 10.6% sales growth; momentum slows"
 title_hi:        "Costco के शेयर 4% गिरे, 10.6% सेल्स ग्रोथ के बावजूद सुस्त पड़ी रफ्तार"
 date:            2026-07-10T14:20:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

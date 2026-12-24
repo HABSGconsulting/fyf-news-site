@@ -3,7 +3,7 @@
 title:           "HEG demerger set for September 1; record date is September 7"
 title_hi:        "HEG का डिमर्जर 1 सितंबर से; रिकॉर्ड डेट 7 सितंबर तय"
 date:            2026-08-25T19:56:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

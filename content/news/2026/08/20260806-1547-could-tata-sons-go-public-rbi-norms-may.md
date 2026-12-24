@@ -3,7 +3,7 @@
 title:           "Could Tata Sons go public? RBI norms may force a change"
 title_hi:        "क्या टाटा संस का IPO आएगा? RBI के नए नियमों से बढ़ सकती है हलचल"
 date:            2026-08-06T15:47:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

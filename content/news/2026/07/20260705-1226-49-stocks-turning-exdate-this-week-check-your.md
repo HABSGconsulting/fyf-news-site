@@ -3,7 +3,7 @@
 title:           "49 stocks turning ex-date this week: Check your portfolio for benefits"
 title_hi:        "इस हफ्ते 49 शेयरों में कॉर्पोरेट एक्शन: अपने पोर्टफोलियो की जांच करें"
 date:            2026-07-05T12:26:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

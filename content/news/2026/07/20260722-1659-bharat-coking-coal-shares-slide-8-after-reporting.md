@@ -3,7 +3,7 @@
 title:           "Bharat Coking Coal shares slide 8% after reporting Q1 loss"
 title_hi:        "Q1 में नुकसान के बाद Bharat Coking Coal के शेयरों में 8% की गिरावट"
 date:            2026-07-22T16:59:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

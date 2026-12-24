@@ -3,7 +3,7 @@
 title:           "Jio IPO sets new record for institutional demand in India"
 title_hi:        "Jio IPO ने बनाया भारत में संस्थागत मांग का नया रिकॉर्ड"
 date:            2026-10-22T20:10:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

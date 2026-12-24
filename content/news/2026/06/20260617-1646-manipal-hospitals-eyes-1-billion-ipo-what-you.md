@@ -3,7 +3,7 @@
 title:           "Manipal Hospitals eyes $1 billion IPO: What you need to know"
 title_hi:        "मणिपाल हॉस्पिटल्स की $1 बिलियन IPO योजना: आपको क्या जानना चाहिए"
 date:            2026-06-17T16:46:00+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "IPO"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Prasol Chemicals IPO opens September 8; price band Rs 643-676"
 title_hi:        "Prasol Chemicals का IPO 8 सितंबर को खुलेगा; प्राइस बैंड 643-676 रुपये"
 date:            2026-09-03T13:47:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

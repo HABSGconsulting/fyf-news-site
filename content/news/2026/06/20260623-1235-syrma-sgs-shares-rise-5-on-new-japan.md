@@ -3,7 +3,7 @@
 title:           "Syrma SGS shares rise 5% on new Japan partnership"
 title_hi:        "जापान के साथ साझेदारी की खबर से Syrma SGS के शेयर 5% बढ़े"
 date:            2026-06-23T12:35:20+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

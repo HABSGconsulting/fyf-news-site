@@ -3,7 +3,7 @@
 title:           "Last chance today to grab dividends from Bajaj Group stocks"
 title_hi:        "Bajaj Group के शेयरों से डिविडेंड पाने का आज आखिरी मौका"
 date:            2026-06-29T14:04:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

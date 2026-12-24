@@ -3,7 +3,7 @@
 title:           "Transline Technologies sets price band for upcoming share offering"
 title_hi:        "ट्रांसलाइन टेक्नोलॉजीज ने आरंभ होने वाले शेयर निर्गम का मूल्य दायरा तय किया"
 date:            2026-12-24T09:12:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Macro"

@@ -3,7 +3,7 @@
 title:           "Paras Healthcare IPO gains momentum with Rs 652.50 crore anchor funding"
 title_hi:        "Paras Healthcare IPO: एंकर निवेशकों से जुटाए 652.50 करोड़ रुपये"
 date:            2026-10-20T15:54:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Godrej Consumer shares drop 10% following sudden CEO resignation"
 title_hi:        "CEO के अचानक इस्तीफे के बाद Godrej Consumer के शेयरों में 10% की गिरावट"
 date:            2026-08-12T10:47:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "negative"

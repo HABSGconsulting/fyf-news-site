@@ -3,7 +3,7 @@
 title:           "UltraTech enters cable business; Polycab and KEI shares face pressure"
 title_hi:        "UltraTech का केबल कारोबार में प्रवेश; Polycab और KEI शेयरों पर दबाव"
 date:            2026-09-04T12:02:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

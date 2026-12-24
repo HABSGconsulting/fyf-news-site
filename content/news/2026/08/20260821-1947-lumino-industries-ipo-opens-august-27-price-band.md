@@ -3,7 +3,7 @@
 title:           "Lumino Industries IPO opens August 27: Price band set at Rs 78-82"
 title_hi:        "Lumino Industries का IPO 27 अगस्त से खुलेगा, प्राइस बैंड 78-82 रुपये"
 date:            2026-08-21T19:47:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

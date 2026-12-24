@@ -3,7 +3,7 @@
 title:           "Wiscon Industries SME IPO is now open for subscription"
 title_hi:        "Wiscon Industries का SME IPO आज से निवेश के लिए खुला"
 date:            2026-10-27T12:21:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Aeroflex Industries rallies 13% ahead of key expansion board meeting"
 title_hi:        "Aeroflex Industries के शेयर में 13% की तेजी, बोर्ड मीटिंग पर नजर"
 date:            2026-10-12T13:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Straive plans $400 million IPO: What you should know"
 title_hi:        "Straive $400 मिलियन का IPO लाने की तैयारी में: जानिए क्या है खास"
 date:            2026-07-07T06:53:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

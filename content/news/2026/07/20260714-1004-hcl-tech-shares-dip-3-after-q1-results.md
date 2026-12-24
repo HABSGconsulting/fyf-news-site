@@ -3,7 +3,7 @@
 title:           "HCL Tech shares dip 3% after Q1 results; guidance disappoints"
 title_hi:        "Q1 नतीजों के बाद HCL Tech के शेयर 3% गिरे; गाइडेंस से निराशा"
 date:            2026-07-14T10:04:44+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Redington shares rally as Apple signals potential price hikes"
 title_hi:        "Apple द्वारा मूल्य वृद्धि के संकेत के बाद Redington के शेयरों में उछाल"
 date:            2026-06-18T16:16:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

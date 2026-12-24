@@ -3,7 +3,7 @@
 title:           "Last chance: Buy this travel stock today to qualify for split"
 title_hi:        "अंतिम मौका: स्टॉक स्प्लिट के लिए आज ही खरीदें यह ट्रैवल स्टॉक"
 date:            2026-08-25T08:15:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

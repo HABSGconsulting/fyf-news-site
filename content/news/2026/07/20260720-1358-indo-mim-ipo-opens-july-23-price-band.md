@@ -3,7 +3,7 @@
 title:           "Indo MIM IPO opens July 23: Price band set at Rs 461-485"
 title_hi:        "Indo MIM का IPO 23 जुलाई से खुलेगा: प्राइस बैंड 461-485 रुपये"
 date:            2026-07-20T13:58:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

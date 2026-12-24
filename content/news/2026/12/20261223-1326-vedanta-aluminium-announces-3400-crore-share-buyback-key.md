@@ -3,7 +3,7 @@
 title:           "Vedanta Aluminium announces ₹3,400 crore share buyback: Key dates and details"
 title_hi:        "Vedanta Aluminium ने ₹3,400 करोड़ के शेयर बायबैक की घोषणा की: महत्वपूर्ण तिथियां और विवरण"
 date:            2026-12-23T13:26:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Regulatory"

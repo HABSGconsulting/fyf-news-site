@@ -3,7 +3,7 @@
 title:           "ARCIL IPO opens September 9: What you need to know"
 title_hi:        "ARCIL का IPO 9 सितंबर से खुलेगा: जानें जरूरी बातें"
 date:            2026-09-02T17:47:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

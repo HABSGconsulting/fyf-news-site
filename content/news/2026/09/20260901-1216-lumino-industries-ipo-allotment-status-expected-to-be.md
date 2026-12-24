@@ -3,7 +3,7 @@
 title:           "Lumino Industries IPO: Allotment status expected to be finalized today"
 title_hi:        "Lumino Industries IPO: आज फाइनल हो सकता है अलॉटमेंट स्टेटस"
 date:            2026-09-01T12:16:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

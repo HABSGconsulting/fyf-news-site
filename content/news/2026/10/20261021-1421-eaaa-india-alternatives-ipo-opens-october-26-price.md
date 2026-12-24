@@ -3,7 +3,7 @@
 title:           "EAAA India Alternatives IPO opens October 26; price band Rs 1,585-1,665"
 title_hi:        "EAAA India Alternatives का IPO 26 अक्टूबर को खुलेगा, प्राइस बैंड 1,585-1,665 रुपये"
 date:            2026-10-21T14:21:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

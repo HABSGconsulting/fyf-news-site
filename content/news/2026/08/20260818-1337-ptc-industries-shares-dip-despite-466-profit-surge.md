@@ -3,7 +3,7 @@
 title:           "PTC Industries shares dip despite 466% profit surge in Q1"
 title_hi:        "Q1 में 466% मुनाफे के बावजूद PTC Industries के शेयरों में गिरावट"
 date:            2026-08-18T13:37:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

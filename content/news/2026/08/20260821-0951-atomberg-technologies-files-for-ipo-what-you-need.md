@@ -3,7 +3,7 @@
 title:           "Atomberg Technologies files for IPO: What you need to know"
 title_hi:        "Atomberg Technologies ने IPO के लिए आवेदन किया: जानिए क्या है खास"
 date:            2026-08-21T09:51:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

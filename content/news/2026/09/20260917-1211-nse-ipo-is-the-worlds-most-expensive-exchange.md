@@ -3,7 +3,7 @@
 title:           "NSE IPO: Is the world's most expensive exchange worth the premium?"
 title_hi:        "NSE IPO: क्या दुनिया का सबसे महंगा एक्सचेंज प्रीमियम के लायक है?"
 date:            2026-09-17T12:11:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Bonfiglioli Transmissions IPO: Price band set at Rs 558-586"
 title_hi:        "Bonfiglioli Transmissions IPO: प्राइस बैंड 558-586 रुपये तय"
 date:            2026-10-12T13:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

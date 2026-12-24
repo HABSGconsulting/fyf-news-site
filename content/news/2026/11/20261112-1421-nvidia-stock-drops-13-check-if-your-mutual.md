@@ -3,7 +3,7 @@
 title:           "Nvidia stock drops 13%: Check if your mutual fund is affected"
 title_hi:        "Nvidia का शेयर 13% गिरा: देखें क्या आपका mutual fund प्रभावित है"
 date:            2026-11-12T14:21:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

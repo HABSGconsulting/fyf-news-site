@@ -3,7 +3,7 @@
 title:           "Mankind Pharma profit jumps 38%; stock surges 8%"
 title_hi:        "Mankind Pharma का मुनाफा 38% बढ़ा; शेयर में 8% की उछाल"
 date:            2026-10-27T14:49:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

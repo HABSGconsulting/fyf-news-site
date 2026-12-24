@@ -3,7 +3,7 @@
 title:           "Stock Split Alert: Ensure you buy before the record date"
 title_hi:        "Stock Split अलर्ट: रिकॉर्ड डेट से पहले खरीदारी सुनिश्चित करें"
 date:            2026-07-20T08:36:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

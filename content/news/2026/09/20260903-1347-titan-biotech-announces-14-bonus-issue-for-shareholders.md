@@ -3,7 +3,7 @@
 title:           "Titan Biotech announces 1:4 bonus issue for shareholders"
 title_hi:        "Titan Biotech ने शेयरधारकों के लिए 1:4 बोनस इश्यू की घोषणा की"
 date:            2026-09-03T13:47:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

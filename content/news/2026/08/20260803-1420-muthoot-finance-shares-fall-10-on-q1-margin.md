@@ -3,7 +3,7 @@
 title:           "Muthoot Finance shares fall 10% on Q1 margin concerns"
 title_hi:        "Muthoot Finance के शेयर 10% गिरे; Q1 नतीजों में मार्जिन का दबाव"
 date:            2026-08-03T14:20:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

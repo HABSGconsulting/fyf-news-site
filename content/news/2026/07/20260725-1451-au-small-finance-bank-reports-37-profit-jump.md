@@ -3,7 +3,7 @@
 title:           "AU Small Finance Bank reports 37% profit jump; dividend record date set"
 title_hi:        "AU Small Finance Bank का मुनाफा 37% बढ़ा, डिविडेंड के लिए रिकॉर्ड डेट तय"
 date:            2026-07-25T14:51:26+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

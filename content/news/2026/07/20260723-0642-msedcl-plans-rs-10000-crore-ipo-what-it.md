@@ -3,7 +3,7 @@
 title:           "MSEDCL plans Rs 10,000 crore IPO; what it means for you"
 title_hi:        "MSEDCL की 10,000 करोड़ रुपये की IPO योजना; आपके लिए क्या मायने हैं"
 date:            2026-07-23T06:42:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

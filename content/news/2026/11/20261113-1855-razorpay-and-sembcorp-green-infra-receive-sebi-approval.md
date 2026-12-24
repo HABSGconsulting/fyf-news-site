@@ -3,7 +3,7 @@
 title:           "Razorpay and Sembcorp Green Infra receive SEBI approval for IPOs"
 title_hi:        "Razorpay और Sembcorp Green Infra को IPO के लिए SEBI की मंजूरी"
 date:            2026-11-13T18:55:54+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "positive"

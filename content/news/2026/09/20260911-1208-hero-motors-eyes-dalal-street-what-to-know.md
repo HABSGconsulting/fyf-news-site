@@ -3,7 +3,7 @@
 title:           "Hero Motors eyes Dalal Street: What to know about the Rs 1,000cr IPO"
 title_hi:        "Hero Motors की दलाल स्ट्रीट पर नजर: ₹1,000 करोड़ के IPO के बारे में जानें"
 date:            2026-09-11T12:08:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

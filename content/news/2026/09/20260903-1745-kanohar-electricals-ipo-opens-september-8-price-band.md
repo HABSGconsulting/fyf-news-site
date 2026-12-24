@@ -3,7 +3,7 @@
 title:           "Kanohar Electricals IPO opens September 8: Price band Rs 601–632"
 title_hi:        "Kanohar Electricals का IPO 8 सितंबर को खुलेगा: प्राइस बैंड 601–632 रुपये"
 date:            2026-09-03T17:45:36+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

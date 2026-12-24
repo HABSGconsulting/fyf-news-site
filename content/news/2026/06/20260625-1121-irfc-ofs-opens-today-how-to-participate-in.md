@@ -3,7 +3,7 @@
 title:           "IRFC OFS opens today: How to participate in the stake sale"
 title_hi:        "IRFC OFS आज खुला: हिस्सेदारी बिक्री में कैसे भाग लें"
 date:            2026-06-25T11:21:33+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

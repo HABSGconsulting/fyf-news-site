@@ -1,7 +1,7 @@
 ---
 title: "IFCI shares rally on NSE IPO optimism"
 date: 2026-06-15T12:03:42+05:30
-draft: false
+draft: true
 language: en
 category: "Sectoral"
 sentiment: "positive"

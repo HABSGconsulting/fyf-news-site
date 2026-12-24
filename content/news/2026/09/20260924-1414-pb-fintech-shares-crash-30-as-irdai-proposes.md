@@ -3,7 +3,7 @@
 title:           "PB Fintech shares crash 30% as IRDAI proposes commission reforms"
 title_hi:        "IRDAI के नए नियमों से PB Fintech के शेयर 30% गिरे"
 date:            2026-09-24T14:14:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

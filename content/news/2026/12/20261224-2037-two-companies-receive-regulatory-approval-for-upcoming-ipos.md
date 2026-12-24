@@ -3,7 +3,7 @@
 title:           "Two companies receive regulatory approval for upcoming IPOs"
 title_hi:        "दो कंपनियों को आगामी IPO के लिए नियामक मंजूरी मिली"
 date:            2026-12-24T20:37:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Macro"

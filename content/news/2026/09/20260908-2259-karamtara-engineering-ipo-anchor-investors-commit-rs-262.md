@@ -3,7 +3,7 @@
 title:           "Karamtara Engineering IPO: Anchor investors commit Rs 262 crore"
 title_hi:        "Karamtara Engineering IPO: एंकर निवेशकों ने 262 करोड़ रुपये का निवेश किया"
 date:            2026-09-08T22:59:11+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

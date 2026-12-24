@@ -3,7 +3,7 @@
 title:           "Rentomojo IPO to launch September 9 at ₹4,246 crore valuation"
 title_hi:        "Rentomojo का IPO 9 सितंबर को, ₹4,246 करोड़ का वैल्यूएशन"
 date:            2026-09-05T11:49:34+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

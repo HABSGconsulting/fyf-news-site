@@ -3,7 +3,7 @@
 title:           "Global giants line up for NSE IPO; Rs 22,600 crore issue expected"
 title_hi:        "NSE IPO के लिए ग्लोबल दिग्गज तैयार; 22,600 करोड़ रुपये का इश्यू आने की उम्मीद"
 date:            2026-09-15T12:15:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

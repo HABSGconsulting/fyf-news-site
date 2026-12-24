@@ -3,7 +3,7 @@
 title:           "Two new SME IPOs open for subscription today"
 title_hi:        "दो नए SME IPO आज सब्सक्रिप्शन के लिए खुले"
 date:            2026-07-27T14:28:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

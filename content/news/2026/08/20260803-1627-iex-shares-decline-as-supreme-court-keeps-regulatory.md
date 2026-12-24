@@ -3,7 +3,7 @@
 title:           "IEX shares decline as Supreme Court keeps regulatory uncertainty alive"
 title_hi:        "सुप्रीम कोर्ट द्वारा रेगुलेटरी अनिश्चितता बरकरार रखने से IEX के शेयरों में गिरावट"
 date:            2026-08-03T16:27:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

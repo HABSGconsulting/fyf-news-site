@@ -3,7 +3,7 @@
 title:           "IPO alert: 5 new issues to raise Rs 1,600 crore next week"
 title_hi:        "IPO अलर्ट: अगले सप्ताह 1,600 करोड़ रुपये जुटाने के लिए 5 नए IPO"
 date:            2026-10-11T13:20:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

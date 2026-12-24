@@ -3,7 +3,7 @@
 title:           "Corporate actions: 14 stocks including TCS and Vedanta turn ex-date"
 title_hi:        "कॉर्पोरेट एक्शन: TCS और Vedanta समेत 14 शेयरों की ex-date इस सप्ताह"
 date:            2026-10-11T13:20:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

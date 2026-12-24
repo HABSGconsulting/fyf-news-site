@@ -3,7 +3,7 @@
 title:           "Coforge shares rally 5% following strong Q1 earnings report"
 title_hi:        "Coforge के शानदार Q1 नतीजों के बाद शेयरों में 5% की तेजी"
 date:            2026-07-29T13:40:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

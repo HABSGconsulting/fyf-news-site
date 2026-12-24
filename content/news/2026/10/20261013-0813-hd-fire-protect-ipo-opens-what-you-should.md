@@ -3,7 +3,7 @@
 title:           "HD Fire Protect IPO opens: What you should know before applying"
 title_hi:        "HD Fire Protect IPO खुला: निवेश करने से पहले ये बातें जानें"
 date:            2026-10-13T08:13:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

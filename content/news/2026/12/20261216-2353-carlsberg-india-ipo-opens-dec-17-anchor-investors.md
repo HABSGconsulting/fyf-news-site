@@ -3,7 +3,7 @@
 title:           "Carlsberg India IPO opens Dec 17: Anchor investors pour in ₹1,102 crore"
 title_hi:        "Carlsberg India IPO 17 दिसंबर को खुलेगा: एंकर निवेशकों ने ₹1,102 करोड़ लगाए"
 date:            2026-12-16T23:53:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Liqvd Digital India SME IPO opens Sep 23; price band Rs 51-54"
 title_hi:        "Liqvd Digital India का SME IPO 23 सितंबर से खुलेगा; प्राइस बैंड 51-54 रुपये"
 date:            2026-09-20T18:08:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

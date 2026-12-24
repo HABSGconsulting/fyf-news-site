@@ -3,7 +3,7 @@
 title:           "HDFC Bank shares rise 2% on strong Q1 growth update"
 title_hi:        "HDFC Bank के Q1 अपडेट के बाद शेयर में 2% की बढ़त"
 date:            2026-07-06T11:40:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

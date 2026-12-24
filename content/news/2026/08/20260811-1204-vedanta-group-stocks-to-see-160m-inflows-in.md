@@ -3,7 +3,7 @@
 title:           "Vedanta group stocks to see $160M inflows in Nifty rejig"
 title_hi:        "Nifty रीजिग में Vedanta ग्रुप के स्टॉक्स में 160 मिलियन डॉलर का इनफ्लो"
 date:            2026-08-11T12:04:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

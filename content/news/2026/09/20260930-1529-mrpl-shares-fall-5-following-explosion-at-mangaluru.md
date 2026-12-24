@@ -3,7 +3,7 @@
 title:           "MRPL shares fall 5% following explosion at Mangaluru plant"
 title_hi:        "मंगलुरु प्लांट में विस्फोट के बाद MRPL के शेयरों में 5% की गिरावट"
 date:            2026-09-30T15:29:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "PVR Inox shares drop 8% over Rs 200 crore kickback probe"
 title_hi:        "200 करोड़ रुपये के किकबैक मामले में PVR Inox के शेयर 8% गिरे"
 date:            2026-09-07T12:08:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Behavioral"
 sentiment:       "negative"

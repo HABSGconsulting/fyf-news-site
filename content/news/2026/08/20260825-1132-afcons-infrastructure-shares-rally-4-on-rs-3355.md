@@ -3,7 +3,7 @@
 title:           "Afcons Infrastructure shares rally 4% on Rs 335.5 crore arbitration win"
 title_hi:        "Afcons Infrastructure के शेयर 335.5 करोड़ रुपये के आर्बिट्रेशन अवार्ड से 4% उछले"
 date:            2026-08-25T11:32:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

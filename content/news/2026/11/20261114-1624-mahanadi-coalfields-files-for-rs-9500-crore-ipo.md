@@ -3,7 +3,7 @@
 title:           "Mahanadi Coalfields files for Rs 9,500 crore IPO"
 title_hi:        "Mahanadi Coalfields ने 9,500 करोड़ रुपये के IPO के लिए आवेदन किया"
 date:            2026-11-14T16:24:40+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

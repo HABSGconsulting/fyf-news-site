@@ -3,7 +3,7 @@
 title:           "Kotak Mahindra Bank shares dip 3% following CEO's sudden resignation"
 title_hi:        "CEO के इस्तीफे के बाद Kotak Mahindra Bank के शेयरों में 3% की गिरावट"
 date:            2026-06-29T11:54:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

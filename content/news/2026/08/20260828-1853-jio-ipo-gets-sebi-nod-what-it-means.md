@@ -3,7 +3,7 @@
 title:           "Jio IPO gets SEBI nod: What it means for your portfolio"
 title_hi:        "Jio IPO को SEBI की मंजूरी: आपके पोर्टफोलियो के लिए क्या मायने हैं"
 date:            2026-08-28T18:53:09+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "KRN Heat Exchanger shares rally as Q1 profit doubles"
 title_hi:        "Q1 में मुनाफा दोगुना होने से KRN Heat Exchanger के शेयर में तेजी"
 date:            2026-08-13T14:24:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

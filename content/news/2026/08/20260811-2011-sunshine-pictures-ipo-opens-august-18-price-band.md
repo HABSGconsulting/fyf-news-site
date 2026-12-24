@@ -3,7 +3,7 @@
 title:           "Sunshine Pictures IPO opens August 18: Price band ₹342-360"
 title_hi:        "Sunshine Pictures का IPO 18 अगस्त को खुलेगा: प्राइस बैंड ₹342-360"
 date:            2026-08-11T20:11:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

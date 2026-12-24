@@ -3,7 +3,7 @@
 title:           "M&M Financial shares drop 10%: Should you worry about asset quality?"
 title_hi:        "M&M Financial के शेयर 10% गिरे: क्या एसेट क्वालिटी को लेकर चिंता है?"
 date:            2026-10-22T12:06:52+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Indo-MIM trims IPO size to $420 million for July launch"
 title_hi:        "Indo-MIM ने जुलाई लॉन्च के लिए IPO का आकार घटाकर $420 मिलियन किया"
 date:            2026-07-14T18:22:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

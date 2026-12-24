@@ -3,7 +3,7 @@
 title:           "Sudarshan Chemical to buy back shares worth ₹210 crore"
 title_hi:        "सुदर्शन केमिकल 210 करोड़ रुपये के शेयर वापस खरीदेगी"
 date:            2026-12-24T13:24:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Regulatory"

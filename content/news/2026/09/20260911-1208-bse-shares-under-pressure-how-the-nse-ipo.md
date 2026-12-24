@@ -3,7 +3,7 @@
 title:           "BSE shares under pressure: How the NSE IPO changes the landscape"
 title_hi:        "BSE के शेयरों पर दबाव: NSE IPO से बाजार का समीकरण कैसे बदलेगा"
 date:            2026-09-11T12:08:38+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "negative"

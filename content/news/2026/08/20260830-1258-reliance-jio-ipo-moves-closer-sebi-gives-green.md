@@ -3,7 +3,7 @@
 title:           "Reliance Jio IPO moves closer: SEBI gives green light"
 title_hi:        "Reliance Jio IPO के करीब: SEBI ने दी मंजूरी"
 date:            2026-08-30T12:58:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Paras Healthcare IPO: Anchor investors commit Rs 652 crore before launch"
 title_hi:        "Paras Healthcare IPO: लॉन्च से पहले एंकर निवेशकों ने लगाए 652 करोड़ रुपये"
 date:            2026-10-20T12:09:28+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

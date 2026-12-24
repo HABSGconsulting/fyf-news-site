@@ -3,7 +3,7 @@
 title:           "Ola Electric shares slide 9% as market weighs funding needs"
 title_hi:        "फंडिंग चिंताओं के बीच Ola Electric के शेयर 9% गिरे"
 date:            2026-09-25T12:10:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Milky Mist IPO: India's largest dairy offering coming in August"
 title_hi:        "Milky Mist IPO: अगस्त में आएगा भारत का सबसे बड़ा डेयरी IPO"
 date:            2026-07-24T10:24:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

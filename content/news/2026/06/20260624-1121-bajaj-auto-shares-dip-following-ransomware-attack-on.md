@@ -3,7 +3,7 @@
 title:           "Bajaj Auto shares dip following ransomware attack on systems"
 title_hi:        "सिस्टम पर रैनसमवेयर हमले के बाद Bajaj Auto के शेयरों में गिरावट"
 date:            2026-06-24T11:21:04+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

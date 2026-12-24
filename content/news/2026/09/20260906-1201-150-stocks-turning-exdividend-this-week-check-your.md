@@ -3,7 +3,7 @@
 title:           "150+ stocks turning ex-dividend this week: Check your portfolio"
 title_hi:        "इस हफ्ते 150 से ज्यादा स्टॉक्स एक्स-डिविडेंड हो रहे हैं: अपना पोर्टफोलियो चेक करें"
 date:            2026-09-06T12:01:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

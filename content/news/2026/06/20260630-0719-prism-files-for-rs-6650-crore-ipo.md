@@ -3,7 +3,7 @@
 title:           "PRISM files for Rs 6,650 crore IPO"
 title_hi:        "PRISM ने 6,650 करोड़ रुपये के IPO के लिए फाइल किया"
 date:            2026-06-30T07:19:29+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "neutral"

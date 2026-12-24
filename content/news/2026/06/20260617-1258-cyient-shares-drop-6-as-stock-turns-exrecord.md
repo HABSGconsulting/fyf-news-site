@@ -3,7 +3,7 @@
 title:           "Cyient shares drop 6% as stock turns ex-record date for buyback"
 title_hi:        "बायबैक के लिए एक्स-रिकॉर्ड डेट होने पर Cyient के शेयरों में 6% की गिरावट"
 date:            2026-06-17T12:58:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

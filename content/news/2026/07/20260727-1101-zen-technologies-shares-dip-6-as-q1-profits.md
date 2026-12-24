@@ -3,7 +3,7 @@
 title:           "Zen Technologies shares dip 6% as Q1 profits decline 28%"
 title_hi:        "Zen Technologies के शेयर 6% गिरे, Q1 मुनाफा 28% घटा"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Aequs shares plunge 19% as quarterly losses double"
 title_hi:        "तिमाही घाटा दोगुना होने से Aequs के शेयर 19% गिरे"
 date:            2026-10-27T12:21:12+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "HAL announces Rs 10 dividend; record date set for August 14"
 title_hi:        "HAL ने 10 रुपये के डिविडेंड की घोषणा की, रिकॉर्ड डेट 14 अगस्त"
 date:            2026-06-29T15:42:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

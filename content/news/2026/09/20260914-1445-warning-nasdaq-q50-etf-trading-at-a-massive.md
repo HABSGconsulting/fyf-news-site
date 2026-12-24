@@ -3,7 +3,7 @@
 title:           "Warning: Nasdaq Q50 ETF trading at a massive 41% premium"
 title_hi:        "सावधान: Nasdaq Q50 ETF अपने NAV से 41% प्रीमियम पर ट्रेड कर रहा है"
 date:            2026-09-14T14:45:02+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

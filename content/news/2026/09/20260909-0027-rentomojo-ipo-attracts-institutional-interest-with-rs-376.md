@@ -3,7 +3,7 @@
 title:           "Rentomojo IPO attracts institutional interest with Rs 376 crore anchor round"
 title_hi:        "Rentomojo IPO: 376 करोड़ रुपये के एंकर राउंड में बड़े निवेशकों ने दिखाया भरोसा"
 date:            2026-09-09T00:27:27+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Details behind the Svatantra Microfin and Sillverton Industries IPO listings"
 title_hi:        "Svatantra Microfin और Sillverton Industries IPO लिस्टिंग की विस्तृत जानकारी"
 date:            2026-12-23T13:29:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "ipo"
 category:        "Performance"

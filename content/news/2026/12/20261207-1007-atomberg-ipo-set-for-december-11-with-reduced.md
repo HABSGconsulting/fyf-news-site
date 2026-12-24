@@ -3,7 +3,7 @@
 title:           "Atomberg IPO set for December 11 with reduced issue size"
 title_hi:        "Atomberg का IPO 11 दिसंबर को, इश्यू साइज में कटौती"
 date:            2026-12-07T10:07:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

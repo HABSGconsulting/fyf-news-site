@@ -3,7 +3,7 @@
 title:           "NCC shares rise 5% on new Rs 1,286 crore road order"
 title_hi:        "1,286 करोड़ रुपये के नए रोड प्रोजेक्ट ऑर्डर से NCC के शेयर 5% चढ़े"
 date:            2026-10-09T13:31:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

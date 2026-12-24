@@ -3,7 +3,7 @@
 title:           "Jio IPO filing: What you need to know about the $3B plan"
 title_hi:        "Jio IPO फाइलिंग: 3 बिलियन डॉलर की योजना के बारे में जानें"
 date:            2026-06-19T19:19:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Deccan Gold Mines rallies 13% on maiden gold production"
 title_hi:        "पहली बार गोल्ड प्रोडक्शन के बाद डेक्कन गोल्ड माइन्स के शेयर 13% चढ़े"
 date:            2026-08-06T15:47:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

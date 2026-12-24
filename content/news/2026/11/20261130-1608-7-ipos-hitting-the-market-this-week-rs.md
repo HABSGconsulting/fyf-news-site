@@ -3,7 +3,7 @@
 title:           "7 IPOs hitting the market this week: Rs 5,122 crore opportunity"
 title_hi:        "इस हफ्ते 7 IPO खुल रहे हैं: 5,122 करोड़ रुपये जुटाने की तैयारी"
 date:            2026-11-30T16:08:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

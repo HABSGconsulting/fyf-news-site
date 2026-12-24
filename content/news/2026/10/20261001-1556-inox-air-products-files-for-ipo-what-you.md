@@ -3,7 +3,7 @@
 title:           "Inox Air Products files for IPO: What you need to know"
 title_hi:        "Inox Air Products ने IPO के लिए आवेदन किया: जानें पूरी जानकारी"
 date:            2026-10-01T15:56:48+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

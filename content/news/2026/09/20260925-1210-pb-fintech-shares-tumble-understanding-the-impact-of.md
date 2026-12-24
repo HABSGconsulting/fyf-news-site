@@ -3,7 +3,7 @@
 title:           "PB Fintech shares tumble: Understanding the impact of new IRDAI rules"
 title_hi:        "PB Fintech के शेयरों में गिरावट: IRDAI के नए नियमों का असर समझें"
 date:            2026-09-25T12:10:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Regulatory"
 sentiment:       "negative"

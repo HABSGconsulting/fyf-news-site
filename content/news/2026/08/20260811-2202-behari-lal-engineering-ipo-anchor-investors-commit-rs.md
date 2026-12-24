@@ -3,7 +3,7 @@
 title:           "Behari Lal Engineering IPO: Anchor investors commit Rs 90.5 crore"
 title_hi:        "Behari Lal Engineering IPO: एंकर निवेशकों ने 90.5 करोड़ रुपये का निवेश किया"
 date:            2026-08-11T22:02:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

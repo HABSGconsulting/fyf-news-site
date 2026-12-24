@@ -3,7 +3,7 @@
 title:           "Aarti Pharmalabs rallies 33% on strong Q1 profit growth"
 title_hi:        "Aarti Pharmalabs में 33% की तेजी, Q1 में मुनाफे में जबरदस्त उछाल"
 date:            2026-08-11T14:07:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

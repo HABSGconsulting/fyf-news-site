@@ -3,7 +3,7 @@
 title:           "Paras Healthcare IPO price band set at Rs 660-693"
 title_hi:        "Paras Healthcare IPO का प्राइस बैंड 660-693 रुपये तय"
 date:            2026-10-15T19:55:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

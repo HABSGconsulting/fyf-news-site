@@ -3,7 +3,7 @@
 title:           "Vedanta shares dip 6% following a massive Rs 2,149 crore block deal"
 title_hi:        "2,149 करोड़ रुपये के ब्लॉक डील के बाद Vedanta के शेयरों में 6% की गिरावट"
 date:            2026-06-23T11:22:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

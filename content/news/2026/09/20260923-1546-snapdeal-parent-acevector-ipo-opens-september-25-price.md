@@ -3,7 +3,7 @@
 title:           "Snapdeal parent AceVector IPO opens September 25: Price band set"
 title_hi:        "Snapdeal की पैरेंट कंपनी AceVector का IPO 25 सितंबर से खुलेगा"
 date:            2026-09-23T15:46:46+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

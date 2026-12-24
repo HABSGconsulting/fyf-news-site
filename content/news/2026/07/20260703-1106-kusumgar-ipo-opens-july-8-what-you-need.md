@@ -3,7 +3,7 @@
 title:           "Kusumgar IPO opens July 8: What you need to know"
 title_hi:        "Kusumgar का IPO 8 जुलाई से खुलेगा: जानें जरूरी बातें"
 date:            2026-07-03T11:06:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

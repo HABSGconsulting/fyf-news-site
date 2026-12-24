@@ -3,7 +3,7 @@
 title:           "Gaja Alternative Asset Management IPO opens August 19"
 title_hi:        "Gaja Alternative Asset Management का IPO 19 अगस्त से खुलेगा"
 date:            2026-08-13T12:32:06+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Busy week ahead: 5 IPOs opening for subscription next week"
 title_hi:        "अगले हफ्ते बाजार में हलचल: 5 IPO सब्सक्रिप्शन के लिए खुलेंगे"
 date:            2026-07-18T11:21:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

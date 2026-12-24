@@ -3,7 +3,7 @@
 title:           "NSE IPO details are out: Mark your calendar for September 17"
 title_hi:        "NSE IPO की तारीख तय: 17 सितंबर से करें आवेदन"
 date:            2026-09-11T20:43:21+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

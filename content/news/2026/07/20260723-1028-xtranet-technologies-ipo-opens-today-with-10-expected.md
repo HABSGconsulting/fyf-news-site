@@ -3,7 +3,7 @@
 title:           "Xtranet Technologies IPO opens today with 10% expected listing premium"
 title_hi:        "Xtranet Technologies IPO आज खुला, 10% लिस्टिंग प्रीमियम की उम्मीद"
 date:            2026-07-23T10:28:10+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "positive"

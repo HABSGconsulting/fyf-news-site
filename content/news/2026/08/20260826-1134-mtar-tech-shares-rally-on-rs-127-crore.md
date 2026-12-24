@@ -3,7 +3,7 @@
 title:           "MTAR Tech shares rally on Rs 127 crore nuclear sector order"
 title_hi:        "MTAR Tech के शेयरों में तेजी, 127 करोड़ रुपये का न्यूक्लियर ऑर्डर मिला"
 date:            2026-08-26T11:34:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

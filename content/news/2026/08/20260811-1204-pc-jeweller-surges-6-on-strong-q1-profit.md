@@ -3,7 +3,7 @@
 title:           "PC Jeweller surges 6% on strong Q1 profit growth"
 title_hi:        "PC Jeweller के शेयर 6% उछले, Q1 मुनाफे में 37% की बढ़ोतरी"
 date:            2026-08-11T12:04:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

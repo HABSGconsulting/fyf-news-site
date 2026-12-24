@@ -3,7 +3,7 @@
 title:           "ESDS Software shares crash 30% in six sessions; what you should know"
 title_hi:        "ESDS Software के शेयर 6 दिनों में 30% गिरे; जानें क्या है कारण"
 date:            2026-10-05T13:12:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

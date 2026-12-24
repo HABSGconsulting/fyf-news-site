@@ -3,7 +3,7 @@
 title:           "Xtranet Technologies IPO opens July 23: Price band set at Rs 120-127"
 title_hi:        "Xtranet Technologies का IPO 23 जुलाई से खुलेगा: प्राइस बैंड 120-127 रुपये"
 date:            2026-07-18T11:21:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Product"
 sentiment:       "neutral"

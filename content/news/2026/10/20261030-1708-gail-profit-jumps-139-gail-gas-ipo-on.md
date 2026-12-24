@@ -3,7 +3,7 @@
 title:           "GAIL profit jumps 139%; GAIL Gas IPO on the horizon"
 title_hi:        "GAIL का मुनाफा 139% बढ़ा; GAIL Gas का IPO आने की तैयारी"
 date:            2026-10-30T17:08:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

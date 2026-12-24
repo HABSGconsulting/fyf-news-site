@@ -3,7 +3,7 @@
 title:           "IRCON International declares dividend of Rs 2 per share"
 title_hi:        "IRCON International ने प्रति शेयर 2 रुपये लाभांश की घोषणा की"
 date:            2026-12-24T18:17:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"
