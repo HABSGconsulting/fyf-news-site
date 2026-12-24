@@ -2,7 +2,7 @@
 {{ $isHi := eq .Site.Language.Lang "hi" }}
 <div class="fyf-wrap" style="padding-top:56px;padding-bottom:56px">
   <h1>{{ if $isHi }}यह पृष्ठ नहीं मिला{{ else }}Page not found{{ end }}</h1>
-  <p>{{ if $isHi }}समाचार पुराना होने पर हट सकता है, या पता गलत हो सकता है।{{ else }}The story may have been removed, or the address may be wrong.{{ end }}
+  <p>{{ if $isHi }}समाचार पुराना होने पर हट सकता है, या पता अशुद्ध हो सकता है।{{ else }}The story may have been removed, or the address may be wrong.{{ end }}
     <a href="{{ if $isHi }}/hi/{{ else }}/{{ end }}">{{ if $isHi }}आज के समाचार देखें →{{ else }}See today's news →{{ end }}</a></p>
 </div>
 {{ end }}
