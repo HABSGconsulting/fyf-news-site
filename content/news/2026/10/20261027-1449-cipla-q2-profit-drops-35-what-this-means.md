@@ -3,7 +3,7 @@
 title:           "Cipla Q2 profit drops 35%; what this means for your portfolio"
 title_hi:        "Cipla का Q2 मुनाफा 35% गिरा; आपके पोर्टफोलियो पर असर"
 date:            2026-10-27T14:49:57+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

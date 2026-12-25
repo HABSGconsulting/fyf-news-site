@@ -3,7 +3,7 @@
 title:           "Adani Energy profit zooms 124% in Q1; revenue climbs 42%"
 title_hi:        "Adani Energy का मुनाफा Q1 में 124% बढ़ा; रेवेन्यू में 42% की उछाल"
 date:            2026-07-21T15:37:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

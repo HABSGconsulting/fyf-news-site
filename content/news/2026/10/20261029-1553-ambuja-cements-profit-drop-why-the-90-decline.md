@@ -3,7 +3,7 @@
 title:           "Ambuja Cements profit drop: Why the 90% decline is technical"
 title_hi:        "Ambuja Cements का मुनाफा गिरा: 90% की गिरावट के पीछे का तकनीकी कारण"
 date:            2026-10-29T15:53:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

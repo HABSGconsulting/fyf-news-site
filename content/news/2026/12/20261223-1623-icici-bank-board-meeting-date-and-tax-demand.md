@@ -3,7 +3,7 @@
 title:           "ICICI Bank board meeting date and tax demand update"
 title_hi:        "ICICI बैंक की बोर्ड बैठक और GST मांग की जानकारी"
 date:            2026-12-23T16:23:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"

@@ -3,7 +3,7 @@
 title:           "Bansal Wire Industries reports 38% jump in quarterly net profit"
 title_hi:        "Bansal Wire Industries का तिमाही शुद्ध लाभ 38% बढ़ा"
 date:            2026-10-23T12:02:08+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

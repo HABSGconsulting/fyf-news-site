@@ -3,7 +3,7 @@
 title:           "Jefferies reports 50% of companies see Q2 earnings upgrades"
 title_hi:        "Jefferies की रिपोर्ट: 50% कंपनियों के Q2 अर्निंग्स अनुमानों में बढ़त"
 date:            2026-10-30T13:14:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

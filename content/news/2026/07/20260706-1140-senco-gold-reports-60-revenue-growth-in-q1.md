@@ -3,7 +3,7 @@
 title:           "Senco Gold reports 60% revenue growth in Q1 update"
 title_hi:        "Senco Gold ने Q1 अपडेट में 60% रेवेन्यू ग्रोथ दर्ज की"
 date:            2026-07-06T11:40:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

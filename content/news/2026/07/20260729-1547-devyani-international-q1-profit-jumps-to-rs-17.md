@@ -3,7 +3,7 @@
 title:           "Devyani International Q1 profit jumps to Rs 17 crore"
 title_hi:        "Devyani International: Q1 मुनाफा बढ़कर 17 करोड़ रुपये हुआ"
 date:            2026-07-29T15:47:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

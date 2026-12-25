@@ -3,7 +3,7 @@
 title:           "JK Tyre profit falls 73% as input costs rise"
 title_hi:        "JK Tyre का मुनाफा 73% गिरा, इनपुट लागत में हुई बढ़ोतरी"
 date:            2026-08-07T20:07:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "PC Jeweller eyes debt-free status after 21% revenue jump"
 title_hi:        "PC Jeweller का रेवेन्यू 21% बढ़ा, कंपनी जल्द होगी कर्ज-मुक्त"
 date:            2026-07-03T11:06:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

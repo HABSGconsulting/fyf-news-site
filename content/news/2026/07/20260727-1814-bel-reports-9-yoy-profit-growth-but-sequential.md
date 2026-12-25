@@ -3,7 +3,7 @@
 title:           "BEL reports 9% YoY profit growth, but sequential earnings decline sharply"
 title_hi:        "BEL का मुनाफा सालाना 9% बढ़ा, लेकिन तिमाही आधार पर बड़ी गिरावट"
 date:            2026-07-27T18:14:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "watch"

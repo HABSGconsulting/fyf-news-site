@@ -3,7 +3,7 @@
 title:           "TCS Q1 results today: What investors should watch for"
 title_hi:        "TCS के Q1 नतीजे आज: निवेशकों को किन बातों पर ध्यान देना चाहिए"
 date:            2026-07-09T14:24:43+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

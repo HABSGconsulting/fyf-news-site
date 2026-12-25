@@ -3,7 +3,7 @@
 title:           "Premier Energies profit jumps 53% on strong demand"
 title_hi:        "Premier Energies का मुनाफा 53% बढ़ा, मांग में रही तेजी"
 date:            2026-08-07T20:07:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Info Edge Q2: Revenue grows 13% despite 93% profit drop"
 title_hi:        "Info Edge Q2: 93% मुनाफे में गिरावट के बावजूद रेवेन्यू में 13% की वृद्धि"
 date:            2026-10-28T17:08:37+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

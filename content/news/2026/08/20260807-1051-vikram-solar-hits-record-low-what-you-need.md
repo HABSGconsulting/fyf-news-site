@@ -3,7 +3,7 @@
 title:           "Vikram Solar hits record low: What you need to know"
 title_hi:        "Vikram Solar के शेयर रिकॉर्ड निचले स्तर पर: निवेशकों के लिए अपडेट"
 date:            2026-08-07T10:51:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

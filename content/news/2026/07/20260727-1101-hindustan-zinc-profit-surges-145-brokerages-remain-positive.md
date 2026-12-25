@@ -3,7 +3,7 @@
 title:           "Hindustan Zinc profit surges 145%; brokerages remain positive"
 title_hi:        "Hindustan Zinc का मुनाफा 145% बढ़ा; ब्रोकरेज का रुख सकारात्मक"
 date:            2026-07-27T11:01:23+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

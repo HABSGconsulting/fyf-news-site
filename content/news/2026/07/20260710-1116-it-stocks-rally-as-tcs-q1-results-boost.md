@@ -3,7 +3,7 @@
 title:           "IT stocks rally as TCS Q1 results boost sector optimism"
 title_hi:        "TCS के Q1 नतीजों से IT शेयरों में तेजी, सेक्टर को लेकर बढ़ा भरोसा"
 date:            2026-07-10T11:16:30+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Sectoral"
 sentiment:       "positive"

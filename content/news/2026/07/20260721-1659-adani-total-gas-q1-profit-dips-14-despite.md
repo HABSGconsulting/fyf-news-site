@@ -3,7 +3,7 @@
 title:           "Adani Total Gas Q1: Profit dips 14% despite revenue growth"
 title_hi:        "Adani Total Gas Q1: रेवेन्यू में उछाल के बावजूद मुनाफा 14% गिरा"
 date:            2026-07-21T16:59:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

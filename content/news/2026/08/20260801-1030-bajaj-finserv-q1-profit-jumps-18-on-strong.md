@@ -3,7 +3,7 @@
 title:           "Bajaj Finserv Q1 profit jumps 18% on strong consumer finance demand"
 title_hi:        "Bajaj Finserv का Q1 मुनाफा 18% बढ़ा, consumer finance की मांग रही मजबूत"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

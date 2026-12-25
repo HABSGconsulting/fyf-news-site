@@ -3,7 +3,7 @@
 title:           "Nifty Q1 earnings beat expectations with 11% growth"
 title_hi:        "Nifty Q1 नतीजे: 11% की ग्रोथ के साथ उम्मीदों से बेहतर प्रदर्शन"
 date:            2026-08-03T14:20:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

@@ -3,7 +3,7 @@
 title:           "Orient Electric reports strong Q2 growth; profit doubles to Rs 27 crore"
 title_hi:        "Orient Electric का Q2 प्रदर्शन शानदार; मुनाफा दोगुना होकर 27 करोड़ रुपये हुआ"
 date:            2026-10-15T15:47:51+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

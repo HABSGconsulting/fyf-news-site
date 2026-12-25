@@ -3,7 +3,7 @@
 title:           "Foxconn Q2 revenue jumps 40% on massive AI server demand"
 title_hi:        "AI सर्वर की भारी मांग से Foxconn का Q2 रेवेन्यू 40% बढ़ा"
 date:            2026-07-06T11:40:42+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Macro"
 sentiment:       "positive"

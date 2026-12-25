@@ -3,7 +3,7 @@
 title:           "Nike Q4 earnings beat expectations despite ongoing China challenges"
 title_hi:        "चीन की चुनौतियों के बावजूद Nike की Q4 कमाई उम्मीद से बेहतर"
 date:            2026-07-01T11:41:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

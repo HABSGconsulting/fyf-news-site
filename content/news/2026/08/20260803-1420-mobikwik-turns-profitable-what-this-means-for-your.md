@@ -3,7 +3,7 @@
 title:           "MobiKwik turns profitable: What this means for your fintech holdings"
 title_hi:        "MobiKwik मुनाफे में: आपके फिनटेक निवेश के लिए क्या हैं मायने"
 date:            2026-08-03T14:20:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

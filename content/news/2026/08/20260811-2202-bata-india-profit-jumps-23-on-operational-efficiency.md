@@ -3,7 +3,7 @@
 title:           "Bata India profit jumps 23% on operational efficiency"
 title_hi:        "Bata India का मुनाफा 23% बढ़ा, ऑपरेशनल दक्षता का मिला लाभ"
 date:            2026-08-11T22:02:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

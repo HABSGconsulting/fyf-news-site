@@ -3,7 +3,7 @@
 title:           "Fuel retailers face Rs 47,700 crore Q1 loss amid rising crude prices"
 title_hi:        "कच्चे तेल की कीमतों के कारण फ्यूल रिटेलर्स को Q1 में 47,700 करोड़ का नुकसान"
 date:            2026-07-09T11:18:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

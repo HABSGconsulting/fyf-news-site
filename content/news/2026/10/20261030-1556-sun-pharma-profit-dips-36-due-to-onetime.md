@@ -3,7 +3,7 @@
 title:           "Sun Pharma profit dips 36% due to one-time exceptional charges"
 title_hi:        "Sun Pharma का मुनाफा 36% गिरा, एकमुश्त खर्चों का असर"
 date:            2026-10-30T15:56:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

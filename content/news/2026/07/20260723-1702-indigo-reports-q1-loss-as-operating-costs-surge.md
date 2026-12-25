@@ -3,7 +3,7 @@
 title:           "IndiGo reports Q1 loss as operating costs surge"
 title_hi:        "IndiGo को Q1 में नुकसान, बढ़ती लागत का असर"
 date:            2026-07-23T17:02:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

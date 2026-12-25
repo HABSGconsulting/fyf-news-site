@@ -3,7 +3,7 @@
 title:           "Tata Chemicals profit drops 81%: What it means for your portfolio"
 title_hi:        "Tata Chemicals का मुनाफा 81% गिरा: आपके पोर्टफोलियो पर क्या असर?"
 date:            2026-07-27T19:29:20+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

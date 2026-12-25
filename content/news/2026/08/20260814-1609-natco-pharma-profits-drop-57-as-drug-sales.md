@@ -3,7 +3,7 @@
 title:           "Natco Pharma profits drop 57% as drug sales slow"
 title_hi:        "Natco Pharma का मुनाफा 57% गिरा, दवा की बिक्री में सुस्ती"
 date:            2026-08-14T16:09:32+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"
