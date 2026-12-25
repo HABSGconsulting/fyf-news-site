@@ -3,7 +3,7 @@
 title:           "Puravankara Q1 results: Revenue jumps 63% as profits turn positive"
 title_hi:        "Puravankara Q1 परिणाम: रेवेन्यू में 63% की उछाल, मुनाफा हुआ पॉजिटिव"
 date:            2026-08-17T19:34:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

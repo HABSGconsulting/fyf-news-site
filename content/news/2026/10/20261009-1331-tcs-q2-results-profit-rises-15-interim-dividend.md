@@ -3,7 +3,7 @@
 title:           "TCS Q2 results: Profit rises 15%, interim dividend declared"
 title_hi:        "TCS Q2 नतीजे: मुनाफा 15% बढ़ा, अंतरिम डिविडेंड का ऐलान"
 date:            2026-10-09T13:31:18+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

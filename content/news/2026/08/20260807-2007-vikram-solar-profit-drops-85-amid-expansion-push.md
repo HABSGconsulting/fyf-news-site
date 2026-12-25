@@ -3,7 +3,7 @@
 title:           "Vikram Solar profit drops 85% amid expansion push"
 title_hi:        "Vikram Solar का मुनाफा 85% गिरा, विस्तार पर है जोर"
 date:            2026-08-07T20:07:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

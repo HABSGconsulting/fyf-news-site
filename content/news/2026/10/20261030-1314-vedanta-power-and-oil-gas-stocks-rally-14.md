@@ -3,7 +3,7 @@
 title:           "Vedanta Power and Oil & Gas stocks rally 14% on Q2 results"
 title_hi:        "Q2 नतीजों के बाद Vedanta Power और Oil & Gas के शेयरों में 14% की तेजी"
 date:            2026-10-30T13:14:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

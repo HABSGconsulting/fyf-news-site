@@ -3,7 +3,7 @@
 title:           "Vodafone Idea Q1 loss narrows; ARPU jumps 10% to Rs 195"
 title_hi:        "Vodafone Idea का Q1 घाटा कम हुआ; ARPU 10% बढ़कर 195 रुपये हुआ"
 date:            2026-08-11T10:22:15+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

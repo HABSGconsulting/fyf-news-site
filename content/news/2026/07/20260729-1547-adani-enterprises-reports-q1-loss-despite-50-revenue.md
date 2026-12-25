@@ -3,7 +3,7 @@
 title:           "Adani Enterprises reports Q1 loss despite 50% revenue surge"
 title_hi:        "Adani Enterprises: 50% राजस्व वृद्धि के बावजूद Q1 में घाटा"
 date:            2026-07-29T15:47:19+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

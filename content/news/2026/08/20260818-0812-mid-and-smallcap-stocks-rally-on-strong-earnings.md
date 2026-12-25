@@ -3,7 +3,7 @@
 title:           "Mid and small-cap stocks rally on strong earnings growth"
 title_hi:        "मजबूत नतीजों से Mid और Small-cap शेयरों में तेजी"
 date:            2026-08-18T08:12:01+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

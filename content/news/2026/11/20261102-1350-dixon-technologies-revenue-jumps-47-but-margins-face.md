@@ -3,7 +3,7 @@
 title:           "Dixon Technologies revenue jumps 47%, but margins face pressure"
 title_hi:        "Dixon Technologies का रेवेन्यू 47% बढ़ा, लेकिन मार्जिन पर दबाव"
 date:            2026-11-02T13:50:16+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

@@ -3,7 +3,7 @@
 title:           "Adani Power reports 42% profit jump; board approves Rs 15,000 crore fundraise"
 title_hi:        "Adani Power का मुनाफा 42% बढ़ा, 15,000 करोड़ रुपये जुटाने की योजना को मंजूरी"
 date:            2026-07-22T15:36:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

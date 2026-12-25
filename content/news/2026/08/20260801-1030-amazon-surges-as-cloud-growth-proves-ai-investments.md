@@ -3,7 +3,7 @@
 title:           "Amazon surges as cloud growth proves AI investments are paying off"
 title_hi:        "Amazon के शेयरों में उछाल: Cloud growth ने AI निवेश को किया साबित"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

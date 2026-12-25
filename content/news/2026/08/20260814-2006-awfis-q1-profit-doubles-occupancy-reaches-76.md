@@ -3,7 +3,7 @@
 title:           "Awfis Q1 profit doubles; occupancy reaches 76%"
 title_hi:        "Awfis का Q1 मुनाफा दोगुना; ऑक्यूपेंसी 76% तक पहुंची"
 date:            2026-08-14T20:06:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

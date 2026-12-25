@@ -3,7 +3,7 @@
 title:           "Yes Bank profit jumps, but AT1 bond verdict looms"
 title_hi:        "Yes Bank का मुनाफा बढ़ा, लेकिन AT1 बॉन्ड मामले का दबाव बरकरार"
 date:            2026-10-19T12:23:59+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

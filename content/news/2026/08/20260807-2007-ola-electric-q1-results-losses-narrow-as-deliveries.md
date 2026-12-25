@@ -3,7 +3,7 @@
 title:           "Ola Electric Q1 results: Losses narrow as deliveries pick up pace"
 title_hi:        "Ola Electric Q1 परिणाम: डिलीवरी बढ़ने से घाटा कम हुआ"
 date:            2026-08-07T20:07:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

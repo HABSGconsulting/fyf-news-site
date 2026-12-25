@@ -3,7 +3,7 @@
 title:           "TCS to discuss quarterly results and dividend on January 12"
 title_hi:        "TCS 12 जनवरी को तिमाही नतीजों और लाभांश पर चर्चा करेगा"
 date:            2026-12-23T19:34:56+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 topic:           "investing"
 category:        "Performance"

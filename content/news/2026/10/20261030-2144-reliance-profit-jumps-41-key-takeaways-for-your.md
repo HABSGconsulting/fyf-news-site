@@ -3,7 +3,7 @@
 title:           "Reliance profit jumps 41%: Key takeaways for your equity holdings"
 title_hi:        "Reliance का मुनाफा 41% बढ़ा: आपकी इक्विटी होल्डिंग्स के लिए मुख्य बातें"
 date:            2026-10-30T21:44:31+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

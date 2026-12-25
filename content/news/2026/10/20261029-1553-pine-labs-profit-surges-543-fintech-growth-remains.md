@@ -3,7 +3,7 @@
 title:           "Pine Labs profit surges 543%: Fintech growth remains robust"
 title_hi:        "Pine Labs का मुनाफा 543% बढ़ा: Fintech क्षेत्र में मजबूत विकास"
 date:            2026-10-29T15:53:24+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

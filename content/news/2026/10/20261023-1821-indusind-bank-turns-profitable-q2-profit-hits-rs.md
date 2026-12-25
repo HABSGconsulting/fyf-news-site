@@ -3,7 +3,7 @@
 title:           "IndusInd Bank turns profitable: Q2 profit hits Rs 1,176 crore"
 title_hi:        "IndusInd Bank मुनाफे में: Q2 में 1,176 करोड़ रुपये का लाभ"
 date:            2026-10-23T18:21:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

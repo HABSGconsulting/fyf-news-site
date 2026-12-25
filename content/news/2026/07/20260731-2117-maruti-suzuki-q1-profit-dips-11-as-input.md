@@ -3,7 +3,7 @@
 title:           "Maruti Suzuki Q1 profit dips 11% as input costs rise"
 title_hi:        "इनपुट लागत बढ़ने से Maruti Suzuki का Q1 मुनाफा 11% गिरा"
 date:            2026-07-31T21:17:50+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Corporate earnings show strong growth, led by banking sector"
 title_hi:        "बैंकिंग सेक्टर के दम पर कॉर्पोरेट अर्निंग्स में मजबूत बढ़त"
 date:            2026-07-20T08:36:05+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

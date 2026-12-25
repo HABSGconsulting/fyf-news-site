@@ -3,7 +3,7 @@
 title:           "Arvind Fashions Q1 profit rises 11% to Rs 27.61 crore"
 title_hi:        "Arvind Fashions का Q1 मुनाफा 11% बढ़कर 27.61 करोड़ रुपये हुआ"
 date:            2026-07-21T15:37:49+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

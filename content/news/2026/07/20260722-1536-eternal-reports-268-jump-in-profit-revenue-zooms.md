@@ -3,7 +3,7 @@
 title:           "Eternal reports 268% jump in profit; revenue zooms 182%"
 title_hi:        "Eternal का मुनाफा 268% बढ़ा, रेवेन्यू में 182% की जबरदस्त उछाल"
 date:            2026-07-22T15:36:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

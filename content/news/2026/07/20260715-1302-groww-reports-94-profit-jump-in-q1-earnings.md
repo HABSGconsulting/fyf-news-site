@@ -3,7 +3,7 @@
 title:           "Groww reports 94% profit jump in Q1 earnings"
 title_hi:        "Groww का Q1 मुनाफा 94% बढ़ा"
 date:            2026-07-15T13:02:07+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"

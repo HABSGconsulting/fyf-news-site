@@ -3,7 +3,7 @@
 title:           "ITC profit dips 18% in Q2 despite revenue growth"
 title_hi:        "ITC का मुनाफा Q2 में 18% घटा, रेवेन्यू में मामूली बढ़त"
 date:            2026-11-02T22:56:13+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

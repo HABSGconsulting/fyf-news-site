@@ -3,7 +3,7 @@
 title:           "ITC profit dips 27%: Is your long-term thesis intact?"
 title_hi:        "ITC का मुनाफा 27% गिरा: क्या आपका लॉन्ग-टर्म निवेश सुरक्षित है?"
 date:            2026-08-01T10:30:17+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

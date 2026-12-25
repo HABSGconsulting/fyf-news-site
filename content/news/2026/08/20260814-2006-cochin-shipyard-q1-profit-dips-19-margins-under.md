@@ -3,7 +3,7 @@
 title:           "Cochin Shipyard Q1 profit dips 19%; margins under pressure"
 title_hi:        "Cochin Shipyard का Q1 मुनाफा 19% गिरा; मार्जिन पर दबाव"
 date:            2026-08-14T20:06:41+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

@@ -3,7 +3,7 @@
 title:           "Blue Star margins dip 2% as input costs rise this summer"
 title_hi:        "Blue Star के मार्जिन में 2% की गिरावट, लागत बढ़ने का असर"
 date:            2026-06-29T15:42:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

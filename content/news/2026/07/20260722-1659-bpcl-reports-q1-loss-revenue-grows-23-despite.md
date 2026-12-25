@@ -3,7 +3,7 @@
 title:           "BPCL reports Q1 loss; revenue grows 23% despite rising costs"
 title_hi:        "BPCL का Q1 में घाटा; लागत बढ़ने के बावजूद रेवेन्यू में 23% की बढ़त"
 date:            2026-07-22T16:59:45+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

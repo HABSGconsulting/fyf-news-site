@@ -3,7 +3,7 @@
 title:           "BPCL reports quarterly loss of Rs 3,962 crore amid rising costs"
 title_hi:        "BPCL को पहली तिमाही में 3,962 करोड़ रुपये का घाटा, लागत बढ़ी"
 date:            2026-07-22T15:36:35+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "negative"

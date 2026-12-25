@@ -3,7 +3,7 @@
 title:           "Q1 Earnings: Revenue growth strong, but input costs squeeze margins"
 title_hi:        "Q1 नतीजे: रेवेन्यू में अच्छी ग्रोथ, लेकिन इनपुट कॉस्ट ने मार्जिन पर दबाव डाला"
 date:            2026-08-11T08:52:58+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "neutral"

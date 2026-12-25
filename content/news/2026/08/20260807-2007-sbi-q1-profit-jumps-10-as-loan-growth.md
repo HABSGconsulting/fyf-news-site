@@ -3,7 +3,7 @@
 title:           "SBI Q1 profit jumps 10% as loan growth remains robust"
 title_hi:        "SBI का Q1 मुनाफा 10% बढ़ा, लोन ग्रोथ रही मजबूत"
 date:            2026-08-07T20:07:53+05:30
-draft:           false
+draft:           true
 content_type:    "news"
 category:        "Performance"
 sentiment:       "positive"
